@@ -23,14 +23,6 @@ title: Iterasi NodeList Java – Panduan Lengkap
 url: /id/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterasi NodeList Java – Panduan Lengkap
 
 Perlu **iterate over NodeList Java** untuk mengambil URL tautan? Dalam tutorial ini kami akan memandu Anda melalui contoh dunia nyata yang melakukan hal tersebut. Baik Anda sedang membangun crawler, skrip migrasi data, atau hanya perlu mengambil beberapa tag anchor, langkah‑langkah di bawah ini akan membawa Anda dari file HTML mentah ke daftar nilai `href` dalam hitungan detik.
@@ -132,10 +124,6 @@ https://example.com/page2
 
 ## Bonus – Ringkasan Visual
 
-![Diagram iterasi NodeList Java yang menunjukkan langkah pemuatan, pendaftaran namespace, querySelectorAll, dan iterasi](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Kesimpulan
@@ -145,8 +133,3 @@ Anda kini tahu cara **iterate over NodeList Java**, menggunakan **how to queryse
 Apa selanjutnya? Coba ganti selector dengan elemen lain (`x|div`, `x|span[data-id]`) atau ekspor URL yang terkumpul ke file CSV. Anda juga dapat bereksperimen dengan pemuatan asynchronous jika memproses puluhan file secara paralel.
 
 Silakan tinggalkan komentar jika Anda menemui kendala, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

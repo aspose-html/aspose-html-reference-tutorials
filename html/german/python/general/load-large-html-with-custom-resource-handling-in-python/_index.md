@@ -32,10 +32,6 @@ title: Lade großes HTML mit benutzerdefinierter Ressourcenverarbeitung in Pytho
 url: /de/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Große HTML‑Dateien mit benutzerdefinierter Ressourcen‑Verarbeitung in Python laden
 
 Wenn Sie **große HTML**‑Dateien in Python **laden** müssen, zeigt Ihnen diese Anleitung, wie das mit Aspose.HTML funktioniert. Mit **benutzerdefinierter Ressourcen‑Verarbeitung** können Sie die Tiefe verschachtelter Ressourcen begrenzen, den Speicherverbrauch vorhersehbar halten und endlose Rekursion vermeiden, wenn eine Seite viele externe Assets referenziert.
@@ -55,7 +51,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 * Python 3.8 oder neuer installiert.  
 * Eine aktive Aspose.HTML‑für‑Python‑Lizenz (oder eine kostenlose Testversion).  
-* Das Paket `aspose.html` installiert via `pip install aspose-html`.  
+* Das Paket `aspose.html` installiert via `pip install aspose-html-net`.  
 * Eine große HTML‑Datei (z. B. `big.html`), die Sie testen möchten.  
 
 Weitere Drittanbieter‑Bibliotheken sind nicht erforderlich.
@@ -231,8 +227,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

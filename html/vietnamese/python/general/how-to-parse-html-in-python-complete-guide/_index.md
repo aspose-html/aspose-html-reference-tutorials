@@ -52,10 +52,6 @@ title: Cách phân tích HTML trong Python – Hướng dẫn toàn diện
 url: /vi/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Phân Tích HTML trong Python – Hướng Dẫn Toàn Diện
 
 Bạn có bao giờ tự hỏi **cách phân tích HTML** trong một script Python mà không cần tải một trình duyệt nặng? Bạn không phải là người duy nhất. Hầu hết chúng ta chỉ cần **tải tệp HTML**, thu thập một vài tiêu đề, và có thể lấy một hoặc hai liên kết tải xuống. Trong hướng dẫn này, tôi sẽ chỉ cho bạn cách làm đó—sử dụng một thư viện nhỏ, một CSS selector, và một ví dụ XPath contains để **lấy giá trị thuộc tính href**.
@@ -232,8 +228,6 @@ Chạy script sẽ cho ra cùng kết quả như trước, nhưng bây giờ nó
 
 ![Sơ đồ luồng cách phân tích HTML cho thấy tải tệp → CSS selector → XPath contains → lấy thuộc tính href](how-to-parse-html-flow.png "Sơ đồ luồng cách phân tích HTML")
 
-*Văn bản thay thế bao gồm từ khóa chính để đáp ứng SEO.*
-
 ---
 
 ## Kết Luận
@@ -253,8 +247,3 @@ Chúc bạn parsing vui vẻ, và nhớ—khi bạn đã nắm vững những ki
 - [Tải Tài Liệu HTML từ Tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

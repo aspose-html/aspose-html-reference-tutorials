@@ -15,10 +15,6 @@ url: /ja/java/configuring-environment/use-message-handlers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java における Aspose.HTML メッセージハンドラを使用した HTML から PNG への変換
 
 ## HTML から PNG への変換の概要
@@ -153,13 +149,6 @@ A: コードは Aspose.HTML for Java 22.10 以降で動作します。
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-05-04  
+**テスト環境:** Aspose.HTML for Java 24.11  
+**作者:** Aspose  

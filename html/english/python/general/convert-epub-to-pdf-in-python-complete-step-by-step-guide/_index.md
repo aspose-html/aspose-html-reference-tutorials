@@ -49,10 +49,8 @@ schemas:
   - answer: Replace the `page_width` and `page_height` values with 612 × 792 points
       (8.5 × 11 in). The same `PDFSaveOptions` object works for any dimensions.
     question: What if I need a different page size, like Letter?
-  - answer: 'Yes. The library is pure Python and relies only on the underlying OS
-      for file I/O, so it’s cross‑platform. ## Conclusion We’ve just covered **how
-      to convert EPUB to PDF** using Python, demonstrated **how to set A4** dimensions,
-      and explored the nuances of **PDF page dimensions**. By following the fi'
+  - answer: Yes. The library is pure Python and relies only on the underlying OS for
+      file I/O, so it’s cross‑platform.
     question: Does this work on macOS and Linux?
   type: FAQPage
 tags:
@@ -62,10 +60,6 @@ tags:
 title: Convert EPUB to PDF in Python – Complete Step‑by‑Step Guide
 url: /python/general/convert-epub-to-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Convert EPUB to PDF in Python – Complete Step‑by‑Step Guide
 
@@ -263,17 +257,10 @@ What’s next? Try tweaking the `PDFSaveOptions` to add watermarks, experiment w
 
 If you hit any snags, drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Custom PDF Page Size - Specifying PDF Save Options for EPUB to PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
 - [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

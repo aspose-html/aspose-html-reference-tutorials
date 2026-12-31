@@ -50,10 +50,6 @@ title: PythonでdocxをMarkdownに変換する方法 – 完全ガイド
 url: /ja/python/general/how-to-convert-docx-to-markdown-with-python-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでdocxをMarkdownに変換する方法 – 完全ガイド
 
 docxを**markdownに変換**したい場合、このガイドではAspose.Words for Pythonを使用したシンプルな方法を示します。また、**docxをmdにエクスポート**する方法、フォーマッタのカスタマイズ方法、そして**Wordをmarkdownとして保存**する方法を、1つの再利用可能なスクリプトで学べます。
@@ -236,8 +232,3 @@ md_opts.export_notes = True
 - [Markdown を HTML に変換 – PDF 出力付き Java ガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown を PDF に変換（Java） – 完全ガイド](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

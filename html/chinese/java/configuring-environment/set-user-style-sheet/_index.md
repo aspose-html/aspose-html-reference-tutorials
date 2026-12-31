@@ -15,10 +15,6 @@ url: /zh/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表
 
 ## 介绍
@@ -150,10 +146,3 @@ A: 可以，Aspose.HTML 支持使用相应的 `SaveOptions` 类转换为 XPS、T
 **最后更新：** 2026-04-05  
 **测试环境：** Aspose.HTML for Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

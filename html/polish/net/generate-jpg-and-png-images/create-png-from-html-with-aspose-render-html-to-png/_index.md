@@ -57,10 +57,6 @@ title: tworzenie png z html przy użyciu Aspose – renderowanie html do png
 url: /pl/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tworzenie png z html – Kompletny przewodnik C# z Aspose.HTML
 
 Zastanawiałeś się kiedyś, jak **tworzyć png z html** bez używania wielu narzędzi wiersza poleceń? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują szybkiego zrzutu obrazu fragmentu HTML — może to być miniatura e‑maila, podgląd raportu lub karta w mediach społecznościowych. Dobra wiadomość? Z Aspose.HTML możesz **renderować html do png** w kilku linijkach kodu i pozostaniesz w pełni w ekosystemie .NET.
@@ -75,8 +71,6 @@ W tym samouczku przejdziemy przez wszystko, co potrzebne, aby **konwertować htm
 - Uprawnienia do zapisu w folderze, w którym zostanie zapisany PNG
 
 To wszystko — nie są wymagane dodatkowe pliki binarne ani czcionki systemowe, ponieważ Aspose dostarcza własny silnik renderujący. Gotowy? Zaczynajmy.
-
-![create png from html example](placeholder.png "create png from html example")
 
 ## tworzenie png z html – Przewodnik krok po kroku
 
@@ -221,15 +215,10 @@ class Program
 
         // Step 2: Set rendering options (font, DPI, etc.).
         var renderingOptions =
-
+```
 
 ## Powiązane samouczki
 
 - [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Jak renderować HTML do PNG z Aspose – Kompletny przewodnik](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Renderowanie HTML jako PNG w .NET z Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

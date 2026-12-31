@@ -21,10 +21,6 @@ title: 遍歷 NodeList（Java）完整指南
 url: /zh-hant/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 迭代 NodeList Java – 完整指南
 
 需要 **iterate over NodeList Java** 來取得連結 URL 嗎？在本教學中，我們將帶您一步步完成一個真實案例。無論您是在開發爬蟲、資料遷移腳本，或只是想抓取少量 `<a>` 標籤，以下步驟都能在幾秒鐘內把原始 HTML 檔案轉換成 `href` 值的清單。
@@ -126,10 +122,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![NodeList Java 迭代圖示，展示載入、命名空間註冊、querySelectorAll 與迭代步驟](https://example.com/iterate-nodelist-java.png "NodeList Java 迭代")
-
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Conclusion
@@ -139,8 +131,3 @@ https://example.com/page2
 接下來可以嘗試把選擇器換成其他元素（`x|div`、`x|span[data-id]`），或將收集到的 URL 匯出為 CSV 檔案。若您需要同時處理大量檔案，也可以探索非同步載入的方式。
 
 如有任何問題，歡迎留言討論，祝 coding 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

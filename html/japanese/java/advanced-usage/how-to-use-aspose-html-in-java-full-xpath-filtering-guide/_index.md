@@ -66,10 +66,6 @@ title: Aspose HTML を使用した Java での NodeList の反復方法
 url: /ja/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NodeList を Java で反復処理する方法（Aspose HTML 使用）
 
 「**how to use Aspose**」でカスタムパーサーを書かずに HTML カタログからデータを取得できるか、考えたことはありませんか？ あなただけではありません。多くの Java 開発者は、XPath 3.1 で HTML ファイルをクエリする必要があるとき、特に特定のノードの **get element text java** を取得したい場合に壁にぶつかります。
@@ -137,7 +133,7 @@ Aspose.HTML は **50+ input and output formats** をサポートし、HTML、XML
 
 ## Aspose HTML を使用してドキュメントをロードおよびフィルタリングする方法
 
-この見出しは **primary keyword** を SEO ルールが要求する場所に正確に配置しています。以下では、プロセスを小さなステップに分割し、各ステップは自然に **secondary keyword** を含むサブ見出しを持ちます。
+以下では、プロセスを小さなステップに分割し、各ステップは自然に **secondary keyword** を含むサブ見出しを持ちます。
 
 ### Aspose HTML for Java のセットアップ方法
 
@@ -287,8 +283,6 @@ A: はい。`NodeList` を反復処理した後、各価格を `StringBuilder` �
 
 ---
 
-![Aspose HTML を Java で使用する例](https://example.com/images/aspose-java-xpath.png "Aspose HTML を Java で使用する – ビジュアル概要")
-
 [Aspose HTML を Java で使用する例](https://example.com/images/aspose-java-xpath.png "Aspose HTML を Java で使用する – ビジュアル概要")
 
 *上の図は、ドキュメントのロードからフィルタリングされた価格の出力までのフローを視覚化しています。*
@@ -302,10 +296,3 @@ A: はい。`NodeList` を反復処理した後、各価格を `StringBuilder` �
 - [Java で Nodelist を反復処理して HTML から画像 src を取得](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Java で XPath を使用して HTML を読み取りテキストを抽出する方法](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Java で Aspose HTML を使用した完全な XPath フィルタリングガイド](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

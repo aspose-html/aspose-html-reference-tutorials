@@ -24,10 +24,6 @@ title: C#'ta Assembly Sürümünü Al – Kütüphane Sürümünü Getirmek İç
 url: /tr/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Assembly Versiyonunu Al – Hızlı Rehber
 
 Hiç üçüncü‑taraf bir DLL'in **get assembly version**'ını almanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici hata ayıklama veya kütüphane detaylarını kaydederken bu engelle karşılaşıyor. İyi haber şu ki .NET, ekstra paketler eklemeden **how to get version**'ı yapmanızı sağlayan düzenli bir reflection API'siyle geliyor.
@@ -224,8 +220,3 @@ C#'ta **get assembly version** için ihtiyacınız olan her şeyi ele aldık—b
 Bu kod parçacıklarıyla donanmış olarak, Aspose.HTML, Newtonsoft.Json ya da kendi oluşturduğunuz özel bir eklenti olsun, herhangi bir .NET kütüphanesi için “**how to get version**” sorusuna güvenle yanıt verebilirsiniz. Sonraki adımlar? Uygulama başlangıcında versiyonu loglamayı deneyin ya da tüm yüklü assembly'leri ve versiyonlarını listeleyen küçük bir tanı sayfası oluşturun—destek talepleri ve uyumluluk denetimleri için harika.
 
 Kodlamaktan keyif alın ve unutmayın: hızlı bir reflection çağrısı genellikle **retrieve library version** elde etmek ve yazılımınızı şeffaf tutmak için yeterlidir. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

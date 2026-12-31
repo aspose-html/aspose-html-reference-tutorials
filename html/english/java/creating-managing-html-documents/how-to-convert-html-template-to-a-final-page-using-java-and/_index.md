@@ -60,10 +60,6 @@ title: How to convert HTML template to a final page using Java and Aspose.HTML
 url: /java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML template with Java – complete programming guide
 
 If you need to **convert HTML template** into a ready‑to‑use page, this guide shows you exactly how. You’ll see how to load JSON data in Java, merge it with an HTML file, and finally **save the converted HTML file** on disk. The approach works for email bodies, reports, or any dynamic web content you generate on the fly.
@@ -269,17 +265,10 @@ You now know how to **convert HTML template** in Java using Aspose.HTML, how to 
 
 Feel free to adapt the code for your own projects, experiment with different data sources, and share your results with the community!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

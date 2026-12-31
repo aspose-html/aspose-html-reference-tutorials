@@ -23,10 +23,6 @@ title: Tạo PDF từ EPUB – Hướng dẫn Java từng bước
 url: /vi/java/converting-epub-to-pdf/create-pdf-from-epub-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ EPUB – Hướng dẫn Java đầy đủ  
 
 Bạn đã bao giờ cần **tạo PDF từ EPUB** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp phải rào cản này khi xây dựng trình đọc sách điện tử, quy trình quản lý nội dung, hoặc công cụ xuất bản tự động.  
@@ -240,8 +236,3 @@ Tất cả những điều này đều thuộc chủ đề rộng hơn **cách c
 Chúng tôi vừa trình bày mọi thứ bạn cần để **tạo PDF từ EPUB** bằng Aspose.HTML cho Java: từ thiết lập dự án, cấu hình số trang và kích thước, đến xử lý lỗi và xác minh đầu ra. Đoạn mã hoàn chỉnh ở trên hoạt động ngay từ đầu, và các mẹo tùy chọn giúp bạn mở rộng giải pháp cho khối lượng công việc thực tế.
 
 Hãy thử ngay — thay đổi đường dẫn tệp, chơi với `setPageCount`, và xem PDF thay đổi như thế nào. Khi đã quen, khám phá các tùy chọn cấu hình nâng cao và tiếp tục  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

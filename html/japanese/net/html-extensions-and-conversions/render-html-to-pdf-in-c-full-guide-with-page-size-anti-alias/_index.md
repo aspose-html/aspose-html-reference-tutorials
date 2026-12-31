@@ -20,10 +20,6 @@ title: C#でHTMLをPDFにレンダリングする – ページサイズとア�
 url: /ja/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換 – 完全な C# チュートリアル
 
 Ever needed to **render HTML to PDF** but weren’t sure which settings give you a crisp, printable result? You’re not the only one. In many web‑to‑document projects the output looks fuzzy, pages are the wrong size, or the text simply doesn’t line up. The good news? With Aspose.Html you can control every detail—from page dimensions to anti‑aliasing—so the final PDF looks exactly like the browser view.
@@ -247,8 +243,3 @@ class Program
 次のステップとして、**export html as pdf** にウォーターマーク、暗号化、デジタル署名といった追加機能を組み込んでみてください。ページサイズや DPI、テキストレンダリングヒントを変えて実験すれば、最終文書の品質がどのように変化するかを体感できます。
 
 何か独自の工夫や質問があればコメントで共有してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

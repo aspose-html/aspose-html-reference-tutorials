@@ -20,10 +20,6 @@ title: 在 Java 中设置设备像素比 – 将 HTML 渲染为 PNG
 url: /zh/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置设备像素比 – 将 HTML 渲染为 PNG
 
 是否曾经在 Java 中生成网页截图时需要 **set device pixel ratio**？也许你正在为移动设备构建预览服务，或者只想要在 Retina 屏幕上看起来清晰的缩略图。无论哪种情况，你来对地方了。在本教程中，我们将完整演示 **html to png conversion** 过程，并展示如何使用 Aspose.HTML 库 **save webpage as png**。
@@ -202,8 +198,3 @@ public class MobileRenderTutorial {
 准备好下一步了吗？尝试将 URL 换成动态页面，实验不同的 `devicePixelRatio` 值，或将此代码片段集成到返回 PNG 的 Spring Boot 接口中。只要掌握了基础，扩展此方案将轻而易举，前景无限。
 
 祝编码愉快，欢迎留下评论
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

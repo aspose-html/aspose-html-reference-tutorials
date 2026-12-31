@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 將 HTML 轉換為 MHTML – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 將 HTML 轉換為 MHTML – 完整 Java 指南
 
 是否曾需要 **將 HTML 轉換為 MHTML**，卻不知從何下手？你並不孤單——許多開發者在需要將網頁存成單一檔案以供離線瀏覽或嵌入電郵時，都會遇到這個問題。好消息是？使用 Aspose.HTML 只需幾行程式碼，本教學將會即時示範 **如何轉換 HTML**。
@@ -143,8 +139,6 @@ public class HtmlToMhtml {
 
 > **Expected output:** 執行程式後，你會在 `output` 資料夾內看到 `sample.mhtml`。在瀏覽器（Chrome、Edge 或 Firefox）開啟它，應該會完整呈現儲存 HTML 時的原始頁面。
 
-![convert html to mhtml example diagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## 如何轉換 HTML – 準備環境
@@ -202,8 +196,3 @@ System.out.println("File size: " + converted.length + " bytes");
 接下來可以嘗試轉換透過 AJAX 取得資料的動態頁面——先取得渲染後的 HTML，再交給相同的轉換器。或是將 `ConversionFormat.MHTML` 改為 `ConversionFormat.PDF`、`ConversionFormat.PNG` 等，探索其他格式。可能性無窮，而相同的核心邏輯將持續為你服務。
 
 有任何問題，或發現了巧妙的調整方式？在下方留言、分享你的經驗，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

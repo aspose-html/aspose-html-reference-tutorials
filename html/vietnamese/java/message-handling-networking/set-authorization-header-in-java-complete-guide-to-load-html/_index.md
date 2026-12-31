@@ -26,10 +26,6 @@ title: Thiết lập tiêu đề Authorization trong Java – Hướng dẫn to�
 url: /vi/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Header Ủy quyền – Tải HTML từ URL bằng Aspose.HTML
 
 Bạn đã bao giờ cần **set authorization header** khi lấy một trang web được bảo vệ trong Java chưa? Có thể bạn đang lấy một báo cáo từ API nội bộ, hoặc quét một bảng điều khiển mà chỉ token dịch vụ của bạn mới có thể mở khóa. Tin tốt là bạn không cần phải tự viết mã `HttpURLConnection` mức thấp. Với Aspose.HTML, bạn có thể đính kèm các header HTTP tùy chỉnh—*bao gồm* header `Authorization` quan trọng—trực tiếp vào bộ tải tài liệu.
@@ -210,8 +206,3 @@ You now know how to **set authorization header**, **set accept header**, and **c
 Next, you might want to **add HTTP headers Java** for POST requests, parse the retrieved DOM, or integrate this snippet into a larger web‑scraping framework. Whatever you choose, the pattern stays the same: build a header map, attach it via `HTMLDocumentLoadOptions`, and let Aspose.HTML do the heavy lifting.
 
 Happy coding, and may your HTTP calls always return the data you need!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

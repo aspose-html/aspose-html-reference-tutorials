@@ -25,14 +25,6 @@ title: Wie man HTML in Java zu PNG rendert – Komplettanleitung
 url: /de/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in PNG in Java rendert – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man HTML** direkt in eine Bilddatei rendert, ohne einen Browser zu öffnen? Vielleicht benötigen Sie ein Thumbnail für eine E‑Mail oder einen schnellen Schnappschuss eines dynamischen Berichts. In jedem Fall ist das Problem dasselbe: Sie haben Markup, eventuell mit CSS Grid, und Sie wollen ein PNG, das exakt so aussieht, wie es ein Browser darstellen würde.
@@ -150,8 +142,6 @@ Im Hintergrund parsed Aspose.HTML das Markup, baut ein DOM, wendet CSS an und ra
 ## Schritt 5: Ergebnis prüfen (Was Sie erwarten können)
 
 Führen Sie das Programm aus Ihrer IDE oder via `java -cp ...` aus und schauen Sie sich `output/cssGrid.png` an. Sie sollten ein 400 × 200 px großes Rechteck mit zwei farbigen Zellen sehen, die mit „A“ bzw. „B“ beschriftet sind, getrennt durch einen 10‑Pixel‑Abstand und von einer dunklen Linie umrandet.
-
-![how to render html to PNG example](https://example.com/assets/cssGrid.png "Result of rendering HTML to PNG using Aspose.HTML")
 
 *Alt‑Text:* **wie man HTML rendert** Beispiel, das ein CSS‑Grid als PNG darstellt.
 
@@ -273,8 +263,3 @@ Wir haben gezeigt, **wie man HTML** in ein PNG‑Bild in Java mit Aspose.HTML re
 Bereit für die nächste Herausforderung? Versuchen Sie, ein mehrseitiges HTML‑Dokument in eine Reihe von PNGs zu rendern, oder experimentieren Sie mit PDF‑Ausgabe, indem Sie `SaveFormat.PNG` durch `SaveFormat.PDF` ersetzen. Die gleiche API macht es mühelos.
 
 Wenn Ihnen diese Anleitung geholfen hat, teilen Sie sie, hinterlassen Sie einen Kommentar mit Ihrem Anwendungsfall oder entdecken Sie Asposes weitere HTML‑Verarbeitungs‑Features wie PDF‑Konvertierung und DOM‑Manipulation. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

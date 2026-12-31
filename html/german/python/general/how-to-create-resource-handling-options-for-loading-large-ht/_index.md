@@ -67,10 +67,6 @@ title: Wie man Optionen zur Ressourcenverwaltung für das Laden großer HTML‑D
 url: /de/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Optionen zur Ressourcenverwaltung für das Laden großer HTML-Dokumente in Python erstellt
 
 Wenn Sie **Ressourcenverwaltungsoptionen** für eine riesige HTML‑Datei erstellen müssen, zeigt Ihnen dieses Tutorial genau, wie das geht. Das Laden großer HTML‑Dokumente kann schnell Speicher verbrauchen oder Rekursionsgrenzen erreichen, aber durch die richtige Konfiguration der Optionen bleibt der Prozess stabil und leistungsfähig.
@@ -80,7 +76,7 @@ In diesem Leitfaden lernen Sie außerdem, wie Sie **große HTML‑Dokumente** mi
 ## Voraussetzungen
 
 * Python 3.8 oder neuer installiert.
-* Die Aspose.HTML für Python Bibliothek (`aspose-html`) installiert via `pip install aspose-html`.
+* Die Aspose.HTML für Python Bibliothek (`aspose-html`) installiert via `pip install aspose-html-net`.
 * Eine umfangreiche HTML‑Datei (z. B. `bigpage.html`), die verschachtelte Ressourcen wie Bilder, CSS oder iFrames enthält.
 
 Falls einer dieser Punkte fehlt, installieren Sie ihn zuerst; die nachfolgenden Schritte gehen von einer bereitgestellten Umgebung aus.
@@ -261,8 +257,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML‑Dokument mit Aspose.HTML erstellen – Schritt‑für‑Schritt‑Leitfaden](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

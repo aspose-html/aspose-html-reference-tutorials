@@ -46,10 +46,6 @@ title: Πώς να αποδώσετε HTML σε PNG με το Aspose.HTML σε C
 url: /el/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε HTML σε PNG με Aspose.HTML σε C#
 
 Αν χρειάζεστε **render HTML to PNG** σε μια εφαρμογή .NET, αυτό το tutorial σας παρουσιάζει μια πλήρη, έτοιμη για παραγωγή λύση. Θα δείτε πώς να **convert HTML to image** ενώ ελέγχετε το antialiasing, το text hinting και τα web‑font styles. Ο οδηγός σας καθοδηγεί μέσα από κάθε απαιτούμενο βήμα, εξηγεί γιατί κάθε ρύθμιση είναι σημαντική, και παρέχει ένα έτοιμο προς εκτέλεση δείγμα κώδικα.
@@ -262,7 +258,6 @@ imageOptions.Resolution = 300; // DPI
 
 ![Διαδικασία απόδοσης HTML σε PNG](/images/render-html-to-png-workflow.png "Διάγραμμα που δείχνει τη διαδικασία απόδοσης HTML σε PNG χρησιμοποιώντας το Aspose.HTML")
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -270,8 +265,3 @@ imageOptions.Resolution = 300; // DPI
 - [Πώς να αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Απόδοση HTML ως PNG σε .NET με Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML से PNG बनाएं – पूर्ण C# गाइड
 url: /hi/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PNG बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी **HTML से PNG बनाना** पड़ा है लेकिन आप यह नहीं जानते थे कि कौनसी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई वेब‑से‑डेस्कटॉप परिदृश्यों में—जैसे ईमेल थंबनेल, रिपोर्ट स्नैपशॉट, या PDF प्री‑व्यू—HTML पेज को PNG इमेज में बदलना एक सामान्य, लेकिन आश्चर्यजनक रूप से जटिल, कार्य है।  
@@ -169,8 +165,6 @@ A: हाँ। फ़ाइल एक्सटेंशन को `.jpg` बद
 **Q: अगर मेरा HTML रिमोट फ़ॉन्ट्स को रेफ़र करता है तो क्या होगा?**  
 A: रिमोट फ़ॉन्ट्स इंटरनेट एक्सेस होने पर स्वचालित रूप से डाउनलोड हो जाते हैं। ऑफ़लाइन परिदृश्यों के लिए, फ़ॉन्ट्स को `@font-face` के साथ Base64 डेटा URI के रूप में एम्बेड करें।
 
-![HTML फ़ाइल → Aspose.HTML रेंडरिंग इंजन → PNG आउटपुट के प्रवाह को दर्शाने वाला आरेख](https://example.com/placeholder.png "HTML से PNG बनाएं वर्कफ़्लो आरेख")
-
 *इमेज वैकल्पिक पाठ:* **HTML से PNG बनाएं वर्कफ़्लो आरेख**
 
 ---
@@ -188,8 +182,3 @@ A: रिमोट फ़ॉन्ट्स इंटरनेट एक्स�
 * `ImageDevice` एप्रोच का उपयोग करके गैलरी व्यू के लिए थंबनेल जनरेट करें।
 
 यदि कुछ अस्पष्ट लगे, तो नीचे टिप्पणी छोड़ें। हैप्पी कोडिंग, और HTML को सुंदर PNG में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

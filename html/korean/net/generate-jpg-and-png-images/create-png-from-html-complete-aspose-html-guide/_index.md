@@ -52,10 +52,6 @@ title: HTML에서 PNG 만들기 – 완전한 Aspose.HTML 가이드
 url: /ko/net/generate-jpg-and-png-images/create-png-from-html-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PNG 만들기 – Aspose.HTML 완전 가이드
 
 헤드리스 브라우저를 사용하거나 외부 서비스를 다루지 않고 **HTML에서 PNG를 만들** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이메일 썸네일, 보고서 도구, 웹 앱의 동적 미리보기 등에서 마크업의 빠른 시각적 스냅샷이 필요할 때 벽에 부딪히곤 합니다.
@@ -242,8 +238,3 @@ Aspose.HTML for .NET을 이용해 **HTML에서 PNG를 만들**는 전체 워크�
 - [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML으로 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

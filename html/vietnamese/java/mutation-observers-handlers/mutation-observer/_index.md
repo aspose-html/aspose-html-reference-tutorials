@@ -59,10 +59,6 @@ url: /vi/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Tài Liệu HTML Java với Aspose.HTML – Trình Quan Sát Đột Biến Nâng Cao
 
 ## Giới thiệu
@@ -210,11 +206,3 @@ System.in.read();
 - [Thêm Phần Tử vào Body với Aspose.HTML cho Java sử dụng DOM Mutation Observer](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Tạo Tài Liệu HTML từ Chuỗi trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Xử lý Sự Kiện Tải Tài Liệu trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

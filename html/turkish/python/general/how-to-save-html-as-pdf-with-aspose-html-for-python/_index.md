@@ -58,10 +58,6 @@ title: Aspose.HTML for Python ile HTML'yi PDF olarak nasıl kaydedilir
 url: /tr/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python ile HTML'yi PDF Olarak Kaydetme
 
 Ağır bir tarayıcı kurmadan **HTML'yi PDF olarak kaydetmeniz** gerekiyorsa, Aspose.HTML for Python hafif, sunucu‑tarafı bir çözüm sunar. Kaynak dosya mütevazı bir web sayfası ya da çok megabaytlık devasa bir belge olsun, birkaç satır kodla belleği kontrol ederken PDF'ye dönüştürebilirsiniz.
@@ -72,7 +68,7 @@ Bu rehberde **HTML'yi PDF'ye dönüştürmeyi**, kaynak yönetimini sınırsız 
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.  
 * Aktif bir Aspose.HTML for Python lisansı (veya geçici bir değerlendirme anahtarı).  
-* `aspose-html` paketini `pip install aspose-html` ile kurmuş.  
+* `aspose-html` paketini `pip install aspose-html-net` ile kurmuş.  
 * Dönüştürmek istediğiniz HTML dosyasının yerel bir kopyası (öğreticide `huge.html` bir yer tutucu olarak kullanılıyor).
 
 > **Pro ipucu:** HTML dosyasını ve çıktı PDF'yi aynı dizinde tutarak yol yönetimini basitleştirin, özellikle büyük dosyaları test ederken.
@@ -219,8 +215,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
 - [Java ile HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

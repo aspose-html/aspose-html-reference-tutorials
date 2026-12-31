@@ -25,10 +25,6 @@ title: Yazı Tipi Stilini Programatik Olarak Uygula – Hızlı C# Kılavuzu
 url: /tr/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font Stilini Programatik Olarak Uygula – Hızlı C# Rehberi
 
 Hiç bir UI öğesine **font stili uygulamak** gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—çoğu geliştirici, dinamik metin biçimlendirmeye ilk kez dokunduğunda aynı sorunu yaşar. İyi haber? Birkaç dakika içinde bir etiketin görünümünü nasıl değiştireceğinizi, metinden alt çizgiyi nasıl kaldıracağınızı ve **bold** metni programatik olarak nasıl ayarlayacağınızı sonsuz dokümantasyon içinde kaybolmadan öğreneceksiniz.
@@ -232,10 +228,3 @@ Sırada ne var? Bu yaklaşımı kullanıcı‑tabanlı ayarlarla birleştirin ya
 Bu **metin biçimlendirme öğreticisinden** faydalandıysanız, bir yorum bırakın ya da kendi varyasyonlarınızı paylaşın. İyi kodlamalar, UI’niz her zaman istediğiniz gibi görünsün!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

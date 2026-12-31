@@ -45,10 +45,6 @@ title: วิธีตั้งค่า DPI เมื่อแปลง HTML �
 url: /th/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า DPI เมื่อแปลง HTML เป็น PNG – คู่มือ Aspose HTML ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตั้งค่า DPI** สำหรับ PNG ที่คุณสร้างจากหน้า HTML หรือไม่? ในหลายกรณีของการรายงานหรือการทำสกรีนช็อตอัตโนมัติ ค่า 96 dpi เริ่มต้นมักไม่คมพอ ข่าวดีคือ Aspose.HTML for Java ให้คุณควบคุมการจำลองหน้าจอและความละเอียดของภาพได้เต็มที่ คุณจึงสามารถเพิ่ม DPI ไปที่ 300 หรือแม้กระทั่ง 600 เพียงไม่กี่บรรทัดของโค้ด
@@ -250,8 +246,3 @@ Files.list(Paths.get("C:/temp/html"))
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to BMP with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-bmp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

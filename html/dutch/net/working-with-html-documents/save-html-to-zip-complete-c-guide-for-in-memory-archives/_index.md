@@ -54,22 +54,7 @@ schemas:
       restricted, you can override `HandleResource` to provide a fallback stream (e.g.,
       an empty file or a locally cached copy).
     question: What if my CSS references fonts hosted on a CDN?
-  - answer: 'Not strictly—once the method returns, the `using` block ## What Should
-      You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-      - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-      - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Not strictly—once the method returns, the `using` block
     question: Do I need to call `Dispose` on the `MemoryStream`?
   type: FAQPage
 tags:
@@ -80,10 +65,6 @@ tags:
 title: HTML opslaan naar zip – Complete C#‑gids voor in‑memory‑archieven
 url: /nl/net/working-with-html-documents/save-html-to-zip-complete-c-guide-for-in-memory-archives/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML opslaan naar Zip – Complete C#-gids voor In‑Memory archieven
 
@@ -312,8 +293,3 @@ A: De handler zal proberen de resource te downloaden. Als netwerktoegang beperkt
 
 **Q: Moet ik `Dispose` aanroepen op de `MemoryStream`?**  
 A: Niet strikt noodzakelijk — zodra de methode terugkeert, wordt het `using`‑blok
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

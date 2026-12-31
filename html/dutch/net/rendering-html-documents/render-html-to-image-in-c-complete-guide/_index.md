@@ -64,10 +64,6 @@ title: HTML naar afbeelding renderen in C# – Complete gids
 url: /nl/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML naar afbeelding in C# – Complete gids
 
 Heb je ooit **HTML naar afbeelding renderen** moeten doen in een .NET‑app, maar wist je niet waar te beginnen? Je bent niet de enige. Of je nu een thumbnail‑generator voor web‑previews bouwt of e‑mail‑templates omzet naar deelbare PNG’s, heldere graphics en leesbare tekst zijn cruciaal.
@@ -86,8 +82,6 @@ In deze tutorial lopen we stap voor stap een eenvoudige, productie‑klare manie
 - .NET 6+ (de code werkt ook op .NET Framework 4.6+).  
 - Een referentie naar de HTML‑renderbibliotheek die je gebruikt (bijv. **HtmlRenderer**, **HtmlAgilityPack**, of elke bibliotheek die `HtmlRenderer.Render` exposeert).  
 - Een bestaand `HtmlDocument`‑object (we gaan ervan uit dat het al is geladen vanuit een bestand of string).
-
-![Render HTML naar afbeelding voorbeeld](https://example.com/render-html-to-image.png "Render HTML naar afbeelding voorbeeld – een schone PNG‑snapshot van een gestylede webpagina")
 
 ## Stap 1 – Configureer afbeeldingsrenderopties (Antialiasing)
 
@@ -222,8 +216,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hoe HTML als PNG te renderen – Complete C#‑gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML als PNG in .NET met Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

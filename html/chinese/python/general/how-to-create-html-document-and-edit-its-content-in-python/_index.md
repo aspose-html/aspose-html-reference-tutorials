@@ -54,10 +54,6 @@ title: 如何在 Python 中创建 HTML 文档并编辑其内容
 url: /zh/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中创建 HTML 文档并编辑其内容
 
 如果您需要从头**create html document**并以编程方式更改其元素，本指南将准确展示操作方法。您将看到一个简短且可运行的脚本，它会创建文件、使用 CSS 选择器选择段落、更新文本，并将结果写回磁盘。
@@ -229,8 +225,3 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 - [使用 Aspose.HTML 创建 HTML 文档 – 步骤指南](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [在 Aspose.HTML for Java 中保存 HTML 文档](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose sandbox java를 만드는 방법 – 완전 가이드
 url: /ko/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose sandbox java 만들기 – 완전 가이드
 
 Aspose HTML sandbox를 **만들어야** 했지만 로드된 페이지를 메인 JVM에서 격리하는 방법을 몰랐던 적이 있나요? 웹 스크래퍼, 테스트 하니스 구축, 혹은 원격 페이지를 부작용 없이 실험하고 싶을 때가 있을 겁니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 안내하고, sandbox 내부에서 **페이지 제목을 가져오는 방법(java)**도 보여드립니다.  
@@ -243,8 +239,6 @@ A: `SandboxOptions`에서 `User-Agent` 문자열을 커스터마이즈하거나 
 **Q: 로드된 페이지의 스크린샷을 캡처할 방법이 있나요?**  
 A: 있습니다. 문서를 로드한 뒤 `document.save("snapshot.png", SaveFormat.Png);`를 호출하면 렌더링된 페이지의 PNG 이미지를 저장할 수 있습니다.
 
-
-
 **마지막 업데이트:** 2026-09-03  
 **테스트 환경:** Aspose.HTML for Java 23.1  
 **작성자:** Aspose
@@ -254,11 +248,3 @@ A: 있습니다. 문서를 로드한 뒤 `document.save("snapshot.png", SaveForm
 - [How To Use Sandbox For Html To Pdf Java Step By Step Guide](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

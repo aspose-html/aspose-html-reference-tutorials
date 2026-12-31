@@ -15,10 +15,6 @@ url: /hi/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.HTML के साथ HTML फ़ाइलें लोड कैसे करें
 
 ## परिचय
@@ -103,31 +99,23 @@ Aspose.HTML for Java एक शक्तिशाली लाइब्रेर
 ### मैं Aspose.HTML के लिए लाइसेंस कैसे खरीदूँ?
 आप लाइसेंस को [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy) से खरीद सकते हैं।
 
-## अक्सर पूछे जाने वाले प्रश्न
-**प्रश्न: क्या मैं फ़ाइल की बजाय एक HTML स्ट्रिंग लोड कर सकता हूँ?**  
-उत्तर: हाँ, आप `HTMLDocument` को एक `String` या `InputStream` के साथ इंस्टैंशिएट कर सकते हैं जिसमें HTML मार्कअप हो।
+### क्या मैं फ़ाइल की बजाय एक HTML स्ट्रिंग लोड कर सकता हूँ?
+हाँ, आप `HTMLDocument` को एक `String` या `InputStream` के साथ इंस्टैंशिएट कर सकते हैं जिसमें HTML मार्कअप हो।
 
-**प्रश्न: क्या Aspose.HTML CSS और JavaScript निष्पादन का समर्थन करता है?**  
-उत्तर: यह लेआउट गणनाओं के लिए CSS को पूरी तरह पार्स करता है, लेकिन JavaScript को निष्पादित नहीं करता। यदि स्क्रिप्ट निष्पादन आवश्यक है तो हेडलेस ब्राउज़र का उपयोग करें।
+### क्या Aspose.HTML CSS और JavaScript निष्पादन का समर्थन करता है?
+यह लेआउट गणनाओं के लिए CSS को पूरी तरह पार्स करता है, लेकिन JavaScript को निष्पादित नहीं करता। यदि स्क्रिप्ट निष्पादन आवश्यक है तो हेडलेस ब्राउज़र का उपयोग करें।
 
-**प्रश्न: लोड किए गए HTML को PDF में कैसे बदलूँ?**  
-उत्तर: लोड करने के बाद, `com.aspose.html.rendering.pdf.PdfSaveOptions` को `document.save()` मेथड के साथ उपयोग करके PDF फ़ाइल जनरेट करें।
+### लोड किए गए HTML को PDF में कैसे बदलूँ?
+लोड करने के बाद, `com.aspose.html.rendering.pdf.PdfSaveOptions` को `document.save()` मेथड के साथ उपयोग करके PDF फ़ाइल जनरेट करें।
 
-**प्रश्न: लोड करने के बाद DOM को संशोधित करना संभव है क्या?**  
-उत्तर: बिल्कुल। आप `HTMLDocument` ऑब्जेक्ट पर `getElementById`, `createElement`, और `appendChild` जैसे मानक DOM मेथड्स का उपयोग कर सकते हैं।
+### लोड करने के बाद DOM को संशोधित करना संभव है क्या?
+बिल्कुल। आप `HTMLDocument` ऑब्जेक्ट पर `getElementById`, `createElement`, और `appendChild` जैसे मानक DOM मेथड्स का उपयोग कर सकते हैं।
 
-**प्रश्न: बड़े HTML फ़ाइलों के लिए मेमोरी संबंधी विचार क्या हैं?**  
-उत्तर: बहुत बड़ी फ़ाइलों के लिए, दस्तावेज़ को स्ट्रीमिंग मोड में लोड करने या JVM हीप साइज बढ़ाने पर विचार करें।
+### बड़े HTML फ़ाइलों के लिए मेमोरी संबंधी विचार क्या हैं?
+बहुत बड़ी फ़ाइलों के लिए, दस्तावेज़ को स्ट्रीमिंग मोड में लोड करने या JVM हीप साइज बढ़ाने पर विचार करें।
 
 ---
 
 **अंतिम अपडेट:** 2026-05-04  
 **परीक्षण किया गया:** Aspose.HTML for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

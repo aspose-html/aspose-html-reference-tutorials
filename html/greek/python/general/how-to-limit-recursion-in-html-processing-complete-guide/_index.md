@@ -56,10 +56,6 @@ title: Πώς να περιορίσετε την αναδρομή στην επ�
 url: /el/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε την αναδρομή στην επεξεργασία HTML – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να περιορίσετε την αναδρομή** όταν αναλύετε ένα τεράστιο αρχείο HTML; Είναι πιθανό να έχετε αντιμετωπίσει σφάλμα υπερχείλισης στοίβας ή το script σας να κολλάει για πάντα επειδή ένας πόρος συνεχίζει να φέρνει περισσότερους πόρους. Συνοπτικά, ένα ανεξέλεγκτο βάθος αναδρομής μπορεί να μετατρέψει μια απλή μετατροπή σε εφιάλτη.  
@@ -89,7 +85,7 @@ url: /el/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | Ένα μεγάλο αρχείο HTML (`big_document.html`) που θέλετε να καθαρίσετε | Δείχνει το όριο αναδρομής σε δράση |
 | Δικαιώματα εγγραφής στον φάκελο εξόδου | Απαιτείται για `doc.save(...)` |
 
-Αν λείπει κάποιο από αυτά, εγκαταστήστε τη βιβλιοθήκη με `pip install aspose.html` (ή το αντίστοιχο πακέτο) και θα είστε έτοιμοι.
+Αν λείπει κάποιο από αυτά, εγκαταστήστε τη βιβλιοθήκη με `pip install aspose-html-net` (ή το αντίστοιχο πακέτο) και θα είστε έτοιμοι.
 
 ## Βήμα 1: Φόρτωση του HTML Εγγράφου
 
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 
 - [Πώς να συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Πώς να αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

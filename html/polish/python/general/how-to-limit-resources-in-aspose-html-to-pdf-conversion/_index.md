@@ -62,10 +62,6 @@ title: Jak ograniczyć zasoby w konwersji Aspose HTML do PDF
 url: /pl/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć zasoby w konwersji Aspose HTML do PDF
 
 Zastanawiałeś się kiedyś **jak ograniczyć zasoby** podczas konwersji HTML do PDF przy użyciu Aspose? Nie jesteś sam — wielu programistów napotyka problem, gdy złożona strona pobiera nieskończoną liczbę stylów, skryptów lub obrazów, a konwersja zawiesza się lub wyczerpuje pamięć. Dobra wiadomość? Możesz dokładnie określić, jak głęboko Aspose ma podążać za zewnętrznymi zasobami, co sprawia, że proces jest szybki i przewidywalny.
@@ -80,7 +76,7 @@ Zanim zaczniemy, upewnij się, że masz:
 
 - Python 3.8+ zainstalowany (kod korzysta z oficjalnej biblioteki Aspose.HTML dla Pythona).
 - Licencję Aspose.HTML dla Pythona lub ważny klucz ewaluacyjny.
-- Pakiet `aspose-html` zainstalowany (`pip install aspose-html`).
+- Pakiet `aspose-html` zainstalowany (`pip install aspose-html-net`).
 - Przykładowy plik HTML (`complex_page.html`) odwołujący się do zewnętrznych CSS/JS/obrazów — coś, co normalnie spowodowałoby głęboką rekurencję zasobów.
 
 To wszystko — bez ciężkich frameworków, bez magii Dockera. Po prostu czysty Python i Aspose.
@@ -90,7 +86,7 @@ To wszystko — bez ciężkich frameworków, bez magii Dockera. Po prostu czysty
 Na początek pobierz bibliotekę z PyPI. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv venv`), aby zależności projektu były uporządkowane.
@@ -234,8 +230,6 @@ Gotowy na kolejny krok? Spróbuj połączyć tę technikę z funkcjami **aspose 
 
 Masz trudną stronę HTML, która nadal zachowuje się nieprawidłowo? Zostaw komentarz poniżej, a pomożemy rozwiązać problem. Szczęśliwej konwersji! 
 
-![Diagram ilustrujący, jak ograniczyć zasoby podczas konwersji Aspose HTML do PDF](https://example.com/limit-resources-diagram.png "jak ograniczyć zasoby")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -243,8 +237,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

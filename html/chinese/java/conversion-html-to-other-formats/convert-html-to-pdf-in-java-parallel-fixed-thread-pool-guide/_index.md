@@ -48,10 +48,6 @@ title: 使用固定线程池将 HTML 转换为 PDF（Java）
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用固定线程池将 html 转换为 pdf java
 
 如果您需要 **convert html to pdf java** 并且您当前的单线程脚本在处理数十个文件时卡住了，您来对地方了。在许多以 Web 为中心的应用中，我们会生成一批必须归档、通过电子邮件发送或以 PDF 形式存储以满足合规要求的 HTML 报告。通过利用 **fixed thread pool java**，您可以 **process files in parallel**，显著缩短转换时间，同时保持内存使用可预测。
@@ -86,6 +82,7 @@ A **fixed thread pool java** 会创建固定数量的工作线程，并在每个
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## 固定线程池如何提升转换速度？
 固定线程池将活动线程数限制在已知的数量，使操作系统能够高效调度 CPU 时间。每个线程处理一次转换，因此多个文件可以并发运行而不会使 CPU 超负荷。在 8 核服务器上，将线程池大小设置为 8 可以将总处理时间相比单线程循环降低最多 80%。
@@ -162,7 +159,7 @@ if (!finished) {
 - **Dynamic discovery:** 将静态数组替换为 `Files.list(Paths.get("YOUR_DIRECTORY"))` 并过滤 `*.html`。
 
 ## 完整、可运行的示例
-下面是完整的程序，您可以直接粘贴到 IDE 中并立即运行。所有占位符（`CODE_BLOCK_PLACEHOLDER_X_END`）对应前面步骤中展示的代码片段。
+下面是完整的程序，您可以直接粘贴到 IDE 中并立即运行。
 
 ```java
 import com.aspose.html.*;
@@ -240,8 +237,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 这些扩展都基于您刚掌握的核心概念：**fixed thread pool java**、**process files in parallel** 和 **generate pdf from html**。
 
-![固定线程池处理多个 HTML 到 PDF 任务的并行示意图](image-placeholder.png "固定线程池 java 示意图")
-
 *Image alt text:* “固定线程池 java 示意图，展示并行 convert html to pdf 任务”
 
 ## 常见问答
@@ -270,10 +265,3 @@ A: 您可以在每个任务内部递增一个 `AtomicInteger`，并在每次成�
 - [为并行 Html 到 Pdf 转换创建固定线程池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java 线程池教程：将多个 Html 文件转换为 Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html 到 Pdf 的 Java 快速分步指南](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

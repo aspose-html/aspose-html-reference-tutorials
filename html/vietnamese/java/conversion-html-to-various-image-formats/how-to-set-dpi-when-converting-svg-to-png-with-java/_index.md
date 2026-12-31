@@ -24,10 +24,6 @@ title: Cách đặt DPI khi chuyển đổi SVG sang PNG bằng Java
 url: /vi/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt DPI Khi Chuyển Đổi SVG Sang PNG Bằng Java
 
 Bạn đã bao giờ tự hỏi **cách đặt DPI** cho quá trình chuyển đổi SVG‑to‑PNG để kết quả sắc nét trên một tờ poster sẵn sàng in chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như tờ rơi marketing, mô hình UI, hay sơ đồ kỹ thuật—việc có được PNG độ phân giải cao từ SVG là điều không thể thương lượng.  
@@ -147,11 +143,4 @@ Hãy thoải mái thử nghiệm—dùng 72 DPI cho thumbnail web, 600 DPI c
 
 ---
 
-![how to set dpi](placeholder-image.png "Illustration of DPI setting in Java conversion workflow")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

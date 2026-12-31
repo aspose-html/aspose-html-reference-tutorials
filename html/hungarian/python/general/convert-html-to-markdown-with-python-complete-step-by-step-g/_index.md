@@ -50,10 +50,6 @@ title: HTML konvertálása Markdownra Python segítségével – Teljes lépésr
 url: /hu/python/general/convert-html-to-markdown-with-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html konvertálása markdownra Python‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **convert html to markdown**‑ra, de nem tudtad, melyik könyvtár képes egy teljes oldalas URL‑t kezelni anélkül, hogy felrobbantaná a memóriádat? Nem vagy egyedül. A Python ökoszisztémában van néhány parser, de a legtöbbük elakad, ha a forrás beágyazott erőforrásokat vagy távoli képeket tartalmaz.  
@@ -84,7 +80,7 @@ Mielőtt belevágunk, győződj meg róla, hogy rendelkezel:
 Telepítsd a csomagot pip‑pel:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Ha proxy mögött vagy, állítsd be a `HTTPS_PROXY` környezeti változót a pip futtatása előtt.
@@ -214,7 +210,7 @@ Ha egy éles termelési pipeline‑t építesz – például egy tudásbázist, 
 
 3. **Open `output/converted.md` in any Markdown viewer (VS Code, Typora, GitHub preview). You should see clean headings, clickable links, and properly rendered images—exactly what you’d expect from a **convert html to markdown** operation.**
 
-   ```markdown
+```markdown
 # Example Page Title
 
 Welcome to our example page. This paragraph was extracted from the original HTML.
@@ -252,8 +248,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemut
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

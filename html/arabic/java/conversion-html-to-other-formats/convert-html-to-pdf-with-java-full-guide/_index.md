@@ -23,10 +23,6 @@ title: تحويل HTML إلى PDF باستخدام Java – دليل كامل
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF باستخدام Java – دليل كامل
 
 هل تحتاج إلى **تحويل HTML إلى PDF** باستخدام Java؟ أنت في المكان المناسب. في هذا الدرس سنستعرض خطوة بخطوة عملية تحويل HTML إلى PDF باستخدام مكتبة Aspose.HTML، وسنغطي أيضًا كيفية **تمكين JavaScript في PDF**، إنتاج **PDF عالي الدقة**، **ضبط DPI للـ PDF**، وتطبيق **هوامش صفحة موحدة**—كل ذلك في مثال واحد سهل التنفيذ.
@@ -162,8 +158,6 @@ public class ConvertHtmlToPdfWithOptions {
 - النص والصور تظهر بوضوح بفضل إعداد DPI بقيمة 300.  
 - الهوامش متساوية على جميع الجوانب، ما يمنح المستند مظهرًا نظيفًا واحترافيًا.
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *الصورة أعلاه تُظهر مثالًا لملف PDF تم إنشاؤه بالكود—لاحظ الهوامش الموحدة والنتيجة الحادة.*
 
 ## أسئلة شائعة وحالات خاصة
@@ -191,8 +185,3 @@ Aspose.HTML تحل عناوين URL النسبية بناءً على موقع م
 ما الخطوة التالية؟ جرّب تغيير DPI إلى 600 للحصول على جودة مطبعة احترافية، جرب الوضع الأفقي، أو اجمع عدة ملفات HTML في ملف PDF واحد باستخدام فئة `PdfDocument` من Aspose. المكتبة مرنة بما يكفي للمعالجة الدفعية، إضافة العلامات المائية، أو حتى التوقيع الرقمي.
 
 إذا واجهت أي مشكلة، تأكد من أن ملف JAR الخاص بـ Aspose.HTML يتوافق مع نسخة JDK لديك، وتأكد من أن ملف HTML وموارده يمكن الوصول إليها. برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تخيلتها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

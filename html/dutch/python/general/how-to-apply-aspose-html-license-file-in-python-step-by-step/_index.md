@@ -60,10 +60,6 @@ title: Hoe een Aspose.HTML‑licentiebestand toe te passen in Python – stapsge
 url: /nl/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Aspose.HTML licentiebestand toe te passen in Python – stapsgewijze handleiding
 
 Als je een **Aspose.HTML licentiebestand** moet toepassen in een Python‑project, laat deze gids je de exacte code zien die je nodig hebt. Of je nu een web‑scraping‑tool bouwt of HTML‑rapporten genereert, het correct laden van de licentie ontgrendelt de volledige functionaliteit zonder evaluatiewatermerken.
@@ -73,7 +69,7 @@ Het toepassen van de licentie is een één‑regelige bewerking zodra de benodig
 ## Vereisten
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het **Aspose.HTML for Python via .NET** pakket (`aspose-html`) geïnstalleerd via `pip install aspose-html`.
+* Het **Aspose.HTML for Python via .NET** pakket (`aspose-html`) geïnstalleerd via `pip install aspose-html-net`.
 * Een geldig licentiebestand (`Aspose.HTML.Python.via.NET.lic`) geplaatst op een locatie die je code kan lezen.
 * De .NET runtime die overeenkomt met de Aspose.HTML‑versie (de pakket‑installatie regelt dit meestal).
 
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Metered licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

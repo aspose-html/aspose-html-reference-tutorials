@@ -24,10 +24,6 @@ title: Cara mengatur DPI – Render HTML ke PNG dengan AsposeHTML
 url: /id/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengatur dpi – Render HTML ke PNG dengan AsposeHTML
 
 Pernah bertanya-tanya **cara mengatur dpi** untuk gambar mirip screenshot yang dihasilkan dari halaman web? Mungkin Anda membutuhkan PNG 300 DPI untuk cetak, atau thumbnail beresolusi rendah untuk aplikasi seluler. Dalam kedua kasus, triknya adalah memberi tahu mesin render DPI logis yang Anda inginkan, lalu biarkan ia melakukan pekerjaan berat.  
@@ -35,8 +31,6 @@ Pernah bertanya-tanya **cara mengatur dpi** untuk gambar mirip screenshot yang d
 Dalam tutorial ini kami akan mengambil URL langsung, merendernya ke file PNG, **mengatur ukuran viewport**, menyesuaikan DPI, dan akhirnya **menyimpan HTML sebagai PNG**—semua dengan Aspose.HTML untuk Java. Tanpa browser eksternal, tanpa alat baris perintah yang berantakan—hanya kode Java bersih yang dapat Anda masukkan ke proyek Maven atau Gradle apa pun.
 
 > **Pro tip:** Jika hanya menginginkan thumbnail cepat, Anda dapat mempertahankan DPI pada 96 DPI (default untuk kebanyakan layar). Untuk aset siap cetak, naikkan ke 300 DPI atau lebih tinggi.
-
-![contoh cara mengatur dpi](https://example.com/images/how-to-set-dpi.png "contoh cara mengatur dpi")
 
 ## Apa yang Anda Butuhkan
 
@@ -219,8 +213,3 @@ Kami telah membahas **cara mengatur dpi** ketika Anda **merender HTML ke PNG**, 
 Dari sini Anda dapat bereksperimen dengan nilai DPI yang berbeda, viewport yang lebih besar, atau bahkan memproses batch daftar URL. Ingin mengonversi seluruh situs web menjadi thumbnail PNG? Cukup loop melalui array URL dan gunakan kembali konfigurasi sandbox yang sama.
 
 Selamat merender, semoga screenshot Anda selalu pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

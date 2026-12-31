@@ -22,10 +22,6 @@ title: Cách Đặt Offset Khi Chuyển Đổi HTML Sang Markdown Trong Java
 url: /vi/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Offset Khi Chuyển Đổi HTML sang Markdown trong Java
 
 Bạn có bao giờ tự hỏi **cách đặt offset** để các tiêu đề của bạn căn chỉnh đúng sau khi *chuyển đổi HTML sang markdown* không? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi Markdown được tạo ra bắt đầu bằng `#` thay vì `##`, đặc biệt khi HTML nguồn đã sử dụng tiêu đề cấp cao nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình — tải tệp HTML, điều chỉnh offset mức tiêu đề, chuyển đổi, và cuối cùng **lưu tệp markdown**.
@@ -49,8 +45,6 @@ Nếu bạn đã có những thứ này, tuyệt vời — hãy tiếp tục. N�
 ```
 
 > **Mẹo:** Aspose cung cấp giấy phép dùng thử miễn phí; bạn có thể thay thế khóa thương mại sau này mà không cần thay đổi bất kỳ mã nào.
-
-![Cách đặt offset trong chuyển đổi HTML sang Markdown](https://example.com/placeholder-image.png "cách đặt offset")
 
 ## Cách Đặt Offset Trong Quá Trình Chuyển Đổi
 
@@ -176,8 +170,3 @@ Mỗi chủ đề này mở rộng tự nhiên quy trình *html to markdown java
 ### TL;DR
 
 Chúng tôi đã trình bày **cách đặt offset** bằng `MarkdownSaveOptions`, minh họa một ví dụ đầy đủ *convert html to markdown*, và chỉ ra cách **lưu tệp markdown** một cách an toàn. Với các bước này, bạn có thể chuyển đổi nội dung HTML thành Markdown sạch sẽ, có cấu trúc phân cấp một cách đáng tin cậy ngay từ Java. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

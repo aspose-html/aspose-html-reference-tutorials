@@ -31,10 +31,6 @@ title: الحصول على قيمة عرض العنصر في جافا – دلي
 url: /ar/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على قيمة عرض العنصر في Java – دليل رملية Aspose HTML
 
 هل تساءلت يوماً كيف **get element display value** من صفحة HTML حية بينما تتظاهر أنك على هاتف؟ لست وحدك. في العديد من سيناريوهات الاختبار أو الأتمتة تحتاج إلى معرفة ما إذا كان شريط التنقل مخفيًا، ظاهرًا، أو يتم تبديله بواسطة استعلامات وسائط CSS. يشرح هذا الدليل ذلك بالضبط—باستخدام ميزة sandbox في Aspose.HTML for Java لتحميل مستند HTML، ضبط وكيل مستخدم يشبه الهاتف المحمول، استعلام عنصر بواسطة محدد، وأخيرًا قراءة النمط المحسوب.
@@ -232,8 +228,3 @@ public class CustomSandboxDemo {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

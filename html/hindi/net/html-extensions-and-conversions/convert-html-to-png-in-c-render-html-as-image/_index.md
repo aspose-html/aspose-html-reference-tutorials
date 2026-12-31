@@ -24,10 +24,6 @@ title: C# में HTML को PNG में बदलें – HTML को �
 url: /hi/net/html-extensions-and-conversions/convert-html-to-png-in-c-render-html-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PNG में बदलें – HTML को इमेज के रूप में रेंडर करें
 
 क्या आपको कभी **HTML को PNG में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी आपको साफ‑सुथरा परिणाम देगी? आप अकेले नहीं हैं। चाहे आप एक डायनामिक चार्ट एक्सपोर्ट कर रहे हों, ई‑मेल टेम्प्लेट को थंबनेल में बदल रहे हों, या सिर्फ़ वेब पेज का एक स्थिर स्नैपशॉट चाहिए, **HTML को इमेज के रूप में रेंडर** करने की क्षमता हर डेवलपर के टूलबॉक्स में एक उपयोगी ट्रिक है।
@@ -209,8 +205,3 @@ namespace HtmlToPngDemo
 ## निष्कर्ष
 
 अब आपके पास एक ठोस,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

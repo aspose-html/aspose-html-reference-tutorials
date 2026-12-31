@@ -23,10 +23,6 @@ title: Hogyan használjuk az ExecutorService‑t párhuzamos HTML‑to‑PNG kö
 url: /hu/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az ExecutorService‑t párhuzamos HTML‑ról‑PNG kötegelt átalakításhoz
 
 Gondolkodtál már azon, **hogyan használjuk az ExecutorService‑t**, amikor egy mappában rengeteg HTML‑oldal van, amelyeket PNG képekké kell konvertálni? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor a web‑jelentéskészítő folyamatuk egyetlen szálas átalakítási ciklusnál akad el.  
@@ -221,10 +217,3 @@ V: Az Aspose.HTML lehetővé teszi a renderelő motor konfigurálását `HtmlLoa
 Készen állsz a következő kihívásra? Próbáld ki a `Converter.convert` helyett az Aspose PDF exportot, hogy **convert html to pdf**‑t valósíts meg, vagy integráld ezt a logikát egy Spring Boot mikro‑szolgáltatásba, amely feltöltés‑és‑konvertál kéréseket fogad. A lényeg – az `ExecutorService` használata **run parallel tasks**‑hez – változatlan, és számtalan kötegelt feldolgozási szituációban hasznos lesz.
 
 Boldog kódolást, és legyenek a szálaid mindig élőek! 
-
-![hogyan használjuk az executorservice diagram](placeholder.png "Diagram a szálmedence munkafolyamatáról párhuzamos HTML‑ról‑PNG konvertáláshoz")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

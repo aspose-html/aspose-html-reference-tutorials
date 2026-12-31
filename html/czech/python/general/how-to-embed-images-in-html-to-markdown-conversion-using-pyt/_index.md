@@ -57,10 +57,6 @@ title: Jak vložit obrázky při konverzi HTML na Markdown pomocí Pythonu
 url: /cs/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázky při konverzi HTML do Markdown pomocí Pythonu
 
 Pokud potřebujete **jak vložit obrázky** při převodu HTML souboru do Markdown, tento tutoriál vám poskytne kompletní, připravené řešení. Pomocí Aspose.HTML pro Python můžete převést HTML do Markdown, vložit každý obrázek jako řetězec Base64 a výsledek uložit jediným voláním.
@@ -69,12 +65,10 @@ Vkládání obrázků jako Base64 odstraňuje závislosti na externích souborec
 
 > **Požadavky**  
 > • Python 3.8+ nainstalovaný  
-> • balíček `aspose.html` (`pip install aspose-html`)  
+> • balíček `aspose.html` (`pip install aspose-html-net`)  
 > • Lokální HTML soubor (`sample.html`) obsahující alespoň jeden `<img>` tag  
 
 Na konci tohoto průvodce budete schopni spustit skript, který vytvoří `embedded_images.md`, Markdown soubor, ve kterém je každý obrázek již vložen jako Base64 data URI.
-
-![Jak vložit obrázky při konverzi HTML do Markdown pomocí Pythonu](https://example.com/placeholder-image.png){.align-center width=600 alt="Snímek obrazovky ukazující, jak vložit obrázky při konverzi HTML do Markdown pomocí Pythonu"}
 
 ## Jak vložit obrázky při konverzi HTML do Markdown
 
@@ -238,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

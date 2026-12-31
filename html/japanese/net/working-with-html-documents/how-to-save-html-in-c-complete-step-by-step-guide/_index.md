@@ -20,10 +20,6 @@ title: C#でHTMLを保存する方法 – 完全ステップバイステップ�
 url: /ja/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を保存する方法 – 完全ステップバイステップガイド
 
 ファイルシステムに触れずに `HTMLDocument` から **HTML を保存する方法** を考えたことはありますか？生成されたマークアップをレスポンスとして返す必要があるウェブサービスを構築しているかもしれませんし、テストのためにすべてをメモリ上に保持したいだけかもしれません。どちらにせよ、ここが正しい場所です。
@@ -235,8 +231,3 @@ C# でファイルシステムに触れずに **HTML を保存する方法** を
 他に気になるシナリオがありますか？コメントを残してください。ハッピーコーディング！
 
 ![How to save HTML example](/images/save-html.png "how to save html illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

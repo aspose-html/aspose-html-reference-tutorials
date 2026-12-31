@@ -22,10 +22,6 @@ title: Δημιουργία εγγράφου HTML C# – Πλήρης οδηγό
 url: /el/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML C# – Πλήρης Οδηγός με Προσαρμοσμένο Διαχειριστή Πόρων
 
 Έχετε αναρωτηθεί ποτέ πώς να **create HTML document C#** χωρίς να γράψετε ένα στατικό αρχείο στο δίσκο; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν HTML εν κινήσει—σκεφτείτε σώματα email, δυναμικές αναφορές ή απόδοση στο διακομιστή—αλλά δεν θέλουν να μολύνουν το σύστημα αρχείων.  
@@ -237,8 +233,3 @@ namespace HtmlGenerationDemo
 Επόμενα βήματα; Δοκιμάστε να προσθέσετε ένα φύλλο CSS μέσω του handler, ή να ρέξετε το HTML απευθείας σε μια απάντηση ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Μπορείτε επίσης να συνδέσετε το αποτέλεσμα με έναν μετατροπέα PDF ή μια βιβλιοθήκη HTML‑to‑image για πιο πλούσιες ροές εργασίας.
 
 Έχετε ερωτήσεις σχετικά με τη διαχείριση εικόνων, την ασύγχρονη αποθήκευση ή την ενσωμάτωση με άλλες βιβλιοθήκες; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

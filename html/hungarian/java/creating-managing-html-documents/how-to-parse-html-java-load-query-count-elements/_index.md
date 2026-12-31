@@ -23,10 +23,6 @@ title: HTML feldolgozása Java-val – Betöltés, lekérdezés és elemek szám
 url: /hu/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan dolgozzuk fel a HTML-t Java‑ban – Betöltés, lekérdezés és elemek számlálása
 
 Valaha is elgondolkodtál **hogyan dolgozzuk fel a HTML-t Java‑ban**, amikor termékadatokat kell lekaparni vagy egy weboldalt elemezni? Nem vagy egyedül – a fejlesztők gyakran ütköznek abba a falba, hogy egy statikus HTML‑fájlt kell beolvasniuk, és csak a számukra fontos részeket kinyerni.  
@@ -173,8 +169,3 @@ Készen állsz a következő lépésre? Próbáld meg módosítani az XPath kife
 Ha hasznosnak találtad ezt az útmutatót, nyomj egy lájkot, oszd meg egy kollégával, vagy írj egy megjegyzést alább a saját felhasználási esetedről. Boldog pars-olást!  
 
 ![How to parse HTML Java example](/images/how-to-parse-html-java.png)<!-- alt: how to parse html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

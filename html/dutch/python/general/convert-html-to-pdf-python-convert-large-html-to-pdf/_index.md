@@ -44,10 +44,6 @@ title: html naar pdf converteren python – grote html naar pdf converteren
 url: /nl/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html naar pdf python – volledige gids
 
 Als je **convert html to pdf python** moet omzetten voor een web‑rapport of een factuur, laat deze gids je zien hoe je dat doet met Aspose.HTML. Wanneer het brondocument veel geneste bronnen bevat, leer je ook hoe je **convert large html to pdf** kunt omzetten zonder geheugen uit te putten of recursielimieten te overschrijden.
@@ -58,7 +54,7 @@ In de volgende secties zie je het volledige, uitvoerbare script, begrijp je waar
 
 - Python 3.8 of nieuwer geïnstalleerd  
 - Een actieve Aspose.HTML for Python‑licentie (of een gratis proefversie)  
-- Het `aspose-html`‑pakket geïnstalleerd (`pip install aspose-html`)  
+- Het `aspose-html`‑pakket geïnstalleerd (`pip install aspose-html-net`)  
 - Een map die het HTML‑bestand bevat dat je wilt converteren (bijv. `big.html`)  
 
 Deze vereisten zorgen ervoor dat de code draait op Windows, macOS of Linux zonder extra configuratie.
@@ -69,7 +65,7 @@ Installeer eerst de bibliotheek en importeer de klassen die de conversie en reso
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -265,8 +261,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

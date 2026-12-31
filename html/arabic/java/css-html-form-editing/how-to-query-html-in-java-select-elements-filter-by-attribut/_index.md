@@ -25,10 +25,6 @@ title: كيفية استعلام HTML في جافا – اختيار العنا�
 url: /ar/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الاستعلام عن HTML في Java – دليل كامل
 
 هل تساءلت يومًا **كيف تستعلم عن HTML** عندما تحتاج إلى سحب البيانات من صفحة ثابتة؟ ربما تكون تبني أداة مراقبة أسعار أو تقوم بجمع قوائم المنتجات لكاتالوغ. في أي من الحالتين، ستكتشف قريبًا أن اختيار العقد الصحيحة واستخراج نصها هو جوهر المهمة.  
@@ -183,8 +179,3 @@ public class CssSelectorDemo {
 ![مثال على استعلام HTML](/images/query-html-example.png "مثال على استعلام HTML")
 
 *الصورة تُظهر مخرجات وحدة التحكم للبرنامج، موضحة عناوين المنتجات المستخرجة وأسعارها.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

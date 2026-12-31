@@ -37,10 +37,6 @@ title: Como carregar documento HTML a partir de um arquivo com Aspose.HTML em C#
 url: /pt/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como carregar documento HTML a partir de arquivo com Aspose.HTML em C#
 
 Se você precisa **carregar documento HTML a partir de arquivo** e controlar sua renderização, este tutorial mostra uma solução completa, pronta‑para‑executar. Você verá como configurar a renderização de imagens, habilitar o hinting de texto e fornecer um manipulador de recursos personalizado que retorna streams vazios para ativos externos. Ao final do guia, você pode salvar o HTML processado em um memory stream ou em qualquer outro destino que preferir.
@@ -230,8 +226,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Carregar HTML usando um servidor remoto em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Carregar HTML usando URL em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

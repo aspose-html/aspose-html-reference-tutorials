@@ -66,10 +66,6 @@ title: Cargar cadena HTML en C# – guía completa con manejador personalizado
 url: /es/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar cadena html en C# – guía completa con manejador personalizado
 
 Si necesitas **cargar cadena html** en una aplicación C#, este tutorial te muestra exactamente cómo hacerlo y cómo **crear un manejador personalizado** para la gestión de recursos. También aprenderás **cómo guardar htmldocument** usando **manejo de recursos personalizado** para que cada imagen, archivo CSS o script se escriba exactamente donde deseas.
@@ -325,8 +321,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

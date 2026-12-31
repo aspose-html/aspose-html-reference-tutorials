@@ -52,10 +52,6 @@ title: How to convert HTML to PNG with Aspose.HTML for Python
 url: /python/general/how-to-convert-html-to-png-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert HTML to PNG with Aspose.HTML for Python
 
 If you need to **convert HTML to PNG** in a Python project, this guide shows you the exact steps. You’ll learn how to save HTML as PNG, export HTML as PNG, and generate PNG from HTML using the Aspose.HTML library.
@@ -78,7 +74,7 @@ Before you start, make sure you have:
 Run the following command in your terminal or command prompt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package includes the `Converter`, `RasterImageSaveOptions`, and `ImageFormat` classes you’ll use to **convert HTML to PNG**.
@@ -233,17 +229,10 @@ Each of these variations builds on the same core concepts presented here, so you
 
 You’ve learned how to **convert HTML to PNG** using Aspose.HTML for Python. The tutorial covered installation, configuration of save options, handling of external resources, and advanced scenarios such as cropping to a specific element. By following the complete script, you can reliably **save HTML as PNG**, **export HTML as PNG**, and **generate PNG from HTML** in any Python application.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [Convert HTML to PNG – Batch Conversion Guide](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

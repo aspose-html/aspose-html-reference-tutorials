@@ -32,10 +32,6 @@ title: 如何將資料綁定至具有名與姓欄位的動態HTML表格
 url: /zh-hant/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將資料繫結至具有名字與姓氏欄位的動態 HTML 表格
 
 如果你需要 **how to bind data**（繫結資料）到會隨每筆記錄增長的表格，本指南提供完整解決方案。你將會看到如何產生動態 HTML 表格、填充表格列，並在不撰寫重複標記的情況下顯示每個人的名字與姓氏。
@@ -314,8 +310,3 @@ if (items.length === 0) {
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

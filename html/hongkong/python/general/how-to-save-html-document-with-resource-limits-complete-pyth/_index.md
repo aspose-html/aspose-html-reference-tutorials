@@ -63,10 +63,6 @@ title: 如何在資源限制下儲存 HTML 文件 – 完整 Python 指南
 url: /zh-hant/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 HTML 文件 – 完整 Python 指南
 
 有沒有想過 **how to save html document** 同時緊握其連結資源的大小？也許你已爬取了一個龐大的網站，但匯出的 HTML 因為每個 CSS 和 JavaScript 檔案都會再拉取更多檔案，而這些檔案又會再拉取更多。總之，你需要一種方式告訴儲存器，「在幾層之後停止抓取」。
@@ -84,7 +80,7 @@ url: /zh-hant/python/general/how-to-save-html-document-with-resource-limits-comp
 ### 前置條件
 
 - 已安裝 Python 3.8 或更新版本。  
-- Aspose.HTML for Python 套件（`pip install aspose-html`）。  
+- Aspose.HTML for Python 套件（`pip install aspose-html-net`）。  
 - 你想處理的 HTML 檔案本地副本（例如 `big_site.html`）。  
 - 具備基本的 Python 腳本知識（不需要進階知識）。
 
@@ -227,7 +223,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **循環匯入** | CSS A 匯入 B，B 又匯入 A，造成無限迴圈。 | Aspose.HTML 會偵測循環，但設定較低的 `max_handling_depth`（例如 2）可防止失控處理。 |
 | **巨大的嵌入式圖片** | 如果之後啟用 `opts.embed_images = True`，大型圖片會使檔案尺寸膨脹。 | 在嵌入前調整大小或壓縮圖片，或保留外部連結。 |
 | **路徑分隔符錯誤** | 使用 Windows 反斜線 (`\`) 而未使用原始字串會導致跳脫字元錯誤。 | 使用原始字串 (`r"C:\path\file.html"`) 或正斜線 (`/`)。 |
-| **版本不匹配** | 較舊的 Aspose.HTML 版本缺少 `max_handling_depth`。 | 透過 `pip install --upgrade aspose-html` 升級。 |
+| **版本不匹配** | 較舊的 Aspose.HTML 版本缺少 `max_handling_depth`。 | 透過 `pip install --upgrade aspose-html-net` 升級。 |
 
 ### 何時提升 `max_handling_depth`
 
@@ -264,8 +260,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

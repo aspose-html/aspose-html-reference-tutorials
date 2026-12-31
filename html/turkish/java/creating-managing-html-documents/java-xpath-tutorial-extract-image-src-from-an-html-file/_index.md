@@ -36,10 +36,6 @@ title: 'Java XPath öğreticisi: bir HTML dosyasından görüntü src''sini çı
 url: /tr/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath öğreticisi – bir HTML dosyasından görüntü src'sini çıkarma
 
 Eğer bir **java xpath tutorial**'a ihtiyacınız varsa, bu rehber bir HTML dosyasını nasıl okuyacağınızı, HTML belgesini nasıl yükleyeceğinizi ve XPath kullanarak her bir görüntünün `src` özniteliğini nasıl çıkaracağınızı gösterir. Derlenmeye hazır tam bir program görecek ve her adımın neden önemli olduğunu anlayacaksınız.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [HTML Belgesi Java ile Yükleme – XPath ve CSS ile Tam Kılavuz](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [NodeList Java Döngüsü – HTML Oku ve Görüntü src'sini Al](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Java'da XPath Kullanımı – HTML Oku ve Metni Çıkar](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

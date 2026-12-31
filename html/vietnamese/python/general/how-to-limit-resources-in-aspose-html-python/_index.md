@@ -55,10 +55,6 @@ title: Cách giới hạn tài nguyên trong Aspose.HTML Python
 url: /vi/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Giới Hạn Tài Nguyên trong Aspose.HTML Python
 
 Bạn đã bao giờ tự hỏi **cách giới hạn tài nguyên** khi tải một tệp HTML khổng lồ chưa? Bạn không phải là người duy nhất. Khi một trang chứa hàng chục hình ảnh, script và stylesheet, bộ tải mặc định có thể tiêu tốn bộ nhớ nhanh hơn cả một đứa trẻ ăn kẹo. Tin tốt là gì? Aspose.HTML cung cấp khả năng kiểm soát chi tiết, và hướng dẫn này sẽ chỉ **cách giới hạn tài nguyên** từng bước một.
@@ -74,7 +70,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 - Gói `aspose-html` đã được cài đặt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước—không có gì phức tạp.
@@ -204,14 +200,8 @@ Có câu hỏi nào khác hoặc trang nào vẫn làm tràn bộ nhớ? Hãy đ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Trích xuất văn bản từ HTML bằng Java – Hướng dẫn chi ti�
 url: /vi/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ HTML – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **trích xuất văn bản từ HTML** nhưng không chắc nên chọn API nào chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên Java nhìn chằm chằm vào một `<div>` khổng lồ và tự hỏi làm sao lấy được chỉ những từ có thể đọc được, đặc biệt khi tài liệu được phân trang.  
@@ -230,8 +226,3 @@ Bạn giờ đã có một cách tiếp cận vững chắc, sẵn sàng cho mô
 Hãy thử nghiệm, điều chỉnh các thiết lập, và để văn bản đã render chảy vào dự án lớn tiếp theo của bạn.  
 
 Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

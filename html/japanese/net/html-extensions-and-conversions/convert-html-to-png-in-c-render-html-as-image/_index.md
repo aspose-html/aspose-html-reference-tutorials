@@ -22,10 +22,6 @@ title: C#でHTMLをPNGに変換 – HTMLを画像としてレンダリング
 url: /ja/net/html-extensions-and-conversions/convert-html-to-png-in-c-render-html-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PNG に変換 – HTML を画像としてレンダリング
 
 **HTML を PNG に変換**したいが、どのライブラリが鮮明な結果を出すか分からないことはありませんか？同じ悩みを持つ人は多いです。動的なチャートをエクスポートしたり、メールテンプレートをサムネイルに変換したり、単にウェブページの静的なスナップショットが必要だったりする場合、**HTML を画像としてレンダリング**できることは、開発者のツールボックスにあると便利なテクニックです。
@@ -209,8 +205,3 @@ namespace HtmlToPngDemo
 ## まとめ
 
 以上で、確実に使える
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

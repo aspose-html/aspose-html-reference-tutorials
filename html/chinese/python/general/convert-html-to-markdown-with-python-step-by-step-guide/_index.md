@@ -53,10 +53,6 @@ title: 使用 Python 将 HTML 转换为 Markdown – 步骤指南
 url: /zh/python/general/convert-html-to-markdown-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 将 HTML 转换为 markdown – 步骤指南
 
 如果您需要**将 HTML 转换为 markdown**，本教程将向您展示如何在 Python 中完成此操作。您将看到一个简洁、可用于生产环境的示例，能够在不离开 IDE 的情况下回答**如何将 html 文件转换为 markdown**的问题。
@@ -78,7 +74,7 @@ url: /zh/python/general/convert-html-to-markdown-with-python-step-by-step-guide/
 Aspose.HTML 提供了示例中使用的 `Converter` 类和 `MarkdownSaveOptions`。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 该包已包含所有本机二进制文件，无需额外的系统库。
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [Markdown 转 HTML（Java） - 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur du aktiverar kantutjämning i C# – Mjuka kanter
 url: /sv/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så aktiverar du antialiasing i C# – Mjuka kanter
 
 Har du någonsin undrat **how to enable antialiasing** i en C#-ritningsrutin? Du är inte ensam—utvecklare kämpar ständigt mot hackiga linjer och suddig text, särskilt när de renderar UI‑rika grafik. Den goda nyheten är att några egenskapsjusteringar kan förvandla dessa grova kanter till silkeslena visuella element, och du får också en märkbar förbättring i **improve text rendering**‑kvalitet.
@@ -220,8 +216,3 @@ Klar för nästa steg? Prova att experimentera med olika pen‑bredder, anpassad
 Lycka till med kodningen, och njut av de smöriga mjuka visuella effekterna! 
 
 ![Skärmdump av antialias_demo.png som visar mjuka kanter och tydlig text – how to enable antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /ja/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を読み込みながら Java で JSON を解析 – フォーム自動入力
 
 モダンな Java バックエンドサービスでは、ウェブページとプログラムでやり取りした後に **parse JSON in Java** が必要になることがよくあります。Aspose.HTML for Java を使用すると、HTML ドキュメントをロードし、`<form>` 要素に入力し、リクエストを送信し、サーバーの JSON ペイロードを **json parsing java** できます—ヘッドレスブラウザは不要です。このチュートリアルでは、ページのロードから JSON 応答の抽出まで、すべての手順を順を追って解説し、Java アプリケーションに直接フォーム自動化を組み込めるようにします。
@@ -223,10 +219,3 @@ A: 技術サポートは Aspose.HTML のサポートフォーラム **[Aspose.HT
 - [Aspose.HTML for Java で URL から HTML ドキュメントをロードする](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [フォーム送信の確認 - Aspose.HTML for Java による HTML フォーム編集と送信](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose.HTML for Java でドキュメントロードイベントを処理する](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

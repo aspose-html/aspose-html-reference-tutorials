@@ -18,10 +18,6 @@ title: C#でHTMLをZIPとして保存 – カスタムリソースハンドラ�
 url: /ja/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を ZIP として保存 – カスタムリソースハンドラ付き 完全ガイド
 
 HTML ページと画像、CSS、JavaScript ファイルを一緒に出荷したいとき、**HTML を ZIP として保存**する方法で悩んだことはありませんか？ 同じ壁にぶつかる開発者は多いです。朗報です！ Aspose.HTML を使えば数ステップで実現でき、**カスタムリソースハンドラ**を使うことで手間なく処理できます。
@@ -229,8 +225,3 @@ ZIP 内の `index.html` を直接開く（多くの OS のファイルエクス�
 ### 最後に
 
 Aspose.HTML を活用すれば、C# で **HTML を ZIP として保存**する作業がいかに簡単かをご体感いただけたはずです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

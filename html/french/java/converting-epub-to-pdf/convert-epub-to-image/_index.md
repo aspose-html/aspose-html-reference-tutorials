@@ -57,10 +57,6 @@ url: /fr/java/converting-epub-to-pdf/convert-epub-to-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir EPUB en PNG avec Aspose HTML pour Java
 
 ## Introduction
@@ -166,15 +162,8 @@ Vous avez maintenant appris à **convertir EPUB en PNG** rapidement et de maniè
 **Testé avec :** Aspose.HTML for Java 24.12  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [epub to pdf java - Convertir EPUB en PDF avec Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [convertir l’image epub en TIFF avec Aspose.HTML pour Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
 - [Convertir EPUB en BMP et autres images – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

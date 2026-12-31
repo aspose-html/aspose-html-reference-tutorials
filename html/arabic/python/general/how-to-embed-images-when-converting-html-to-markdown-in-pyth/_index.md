@@ -60,10 +60,6 @@ title: كيفية تضمين الصور عند تحويل HTML إلى Markdown �
 url: /ar/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور عند تحويل HTML إلى Markdown في بايثون
 
 إذا كنت بحاجة إلى **كيفية تضمين الصور** أثناء تحويل HTML إلى Markdown، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. باستخدام Aspose.HTML for Python يمكنك تضمين الصور كسلاسل Base‑64 بحيث يحتوي ملف Markdown الناتج على الصور مدمجة داخل النص. هذا يزيل الروابط المعطلة ويجعل المستند قابلًا للنقل.
@@ -82,7 +78,7 @@ url: /ar/python/general/how-to-embed-images-when-converting-html-to-markdown-in-
 
 * Python 3.8 أو أحدث مثبتًا.  
 * ترخيص صالح لـ Aspose.HTML for Python (الإصدار التجريبي المجاني يعمل للتقييم).  
-* تنفيذ الأمر `pip install aspose-html` في بيئتك الافتراضية.  
+* تنفيذ الأمر `pip install aspose-html-net` في بيئتك الافتراضية.  
 * ملف HTML (`input.html`) يحتوي على مراجع لصور محلية أو عن بُعد.
 
 إذا كان أي من هذه العناصر مفقودًا، قم بتثبيتها الآن لتجنب أخطاء وقت التشغيل.
@@ -216,8 +212,3 @@ for filename in os.listdir(input_dir):
 - [كيفية تعيين الإزاحة عند تحويل HTML إلى Markdown في Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [تحويل markdown إلى html – دليل Java مع مخرجات PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

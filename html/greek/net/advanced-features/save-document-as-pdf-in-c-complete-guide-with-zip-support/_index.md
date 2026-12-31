@@ -24,10 +24,6 @@ title: Αποθήκευση εγγράφου ως PDF σε C# – Πλήρης �
 url: /el/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εγγράφου ως pdf σε C# – Πλήρης Οδηγός με Υποστήριξη ZIP
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε έγγραφο ως pdf** από μια εφαρμογή C# αλλά δεν ήσασταν σίγουροι ποια κλάση να συνδέσετε; Δεν είστε οι μόνοι—οι προγραμματιστές ρωτούν συνεχώς πώς να μετατρέψουν δεδομένα στη μνήμη σε ένα σωστό αρχείο PDF και, μερικές φορές, να το αποθηκεύσουν απευθείας σε ένα αρχείο ZIP.
@@ -286,8 +282,3 @@ namespace PdfZipDemo
 **Αναμενόμενο αποτέλεσμα:**  
 - `output.pdf` περιέχει μια σελίδα με το κείμενο χαιρετισμού.  
 - `output.zip` περιέχει το `Report.pdf`, το οποίο δείχνει τον ίδιο χαιρετισμό αλλά
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

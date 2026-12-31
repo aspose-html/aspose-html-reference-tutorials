@@ -68,10 +68,6 @@ title: Πώς να επαναλάβετε το NodeList στη Java χρησιμ
 url: /el/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επαναλάβετε το NodeList σε Java χρησιμοποιώντας το Aspose HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** για να εξάγετε δεδομένα από έναν HTML κατάλογο χωρίς να γράψετε έναν προσαρμοσμένο parser; Δεν είστε ο μόνος. Οι περισσότεροι προγραμματιστές Java συναντούν δυσκολίες όταν πρέπει να ερωτήσουν ένα αρχείο HTML με XPath 3.1, ειδικά όταν ο στόχος είναι να **λάβετε το κείμενο του στοιχείου java** για συγκεκριμένους κόμβους.  
@@ -135,7 +131,7 @@ Aspose.HTML υποστηρίζει **πάνω από 50 μορφές εισόδ�
 > **Συμβουλή επαγγελματία:** Διατηρήστε την κωδικοποίηση του αρχείου σε UTF‑8· το Aspose θα τη σέβεται αυτόματα.
 
 ## Πώς να χρησιμοποιήσετε το Aspose HTML για να φορτώσετε και να φιλτράρετε το έγγραφο
-Αυτή η επικεφαλίδα περιέχει τη **κύρια λέξη-κλειδί** ακριβώς όπου απαιτούν οι κανόνες SEO. Παρακάτω χωρίζουμε τη διαδικασία σε μικρά βήματα, το καθένα με τη δική του υποεπικεφαλίδα που ενσωματώνει φυσικά μια **δευτερεύουσα λέξη-κλειδί**.
+Παρακάτω χωρίζουμε τη διαδικασία σε μικρά βήματα, το καθένα με τη δική του υποεπικεφαλίδα που ενσωματώνει φυσικά μια **δευτερεύουσα λέξη-κλειδί**.
 
 ### Πώς να ρυθμίσετε το Aspose HTML για Java
 Προσθέστε την εξάρτηση Aspose στο `pom.xml` σας (αν χρησιμοποιείτε Maven). Αν προτιμάτε Gradle ή χειροκίνητα JARs, η ίδια έκδοση λειτουργεί.
@@ -274,8 +270,6 @@ A: Ναι. Μετά την επανάληψη της `NodeList`, μπορείτ�
 
 ---
 
-![Πώς να χρησιμοποιήσετε το Aspose HTML σε παράδειγμα Java](https://example.com/images/aspose-java-xpath.png "Πώς να χρησιμοποιήσετε το Aspose HTML σε Java – οπτική επισκόπηση")
-
 [Παράδειγμα χρήσης Aspose HTML σε Java](https://example.com/images/aspose-java-xpath.png "Πώς να χρησιμοποιήσετε το Aspose HTML σε Java – οπτική επισκόπηση")
 
 *Το παραπάνω διάγραμμα οπτικοποιεί τη ροή από τη φόρτωση του εγγράφου έως την εκτύπωση των φιλτραρισμένων τιμών.*
@@ -289,10 +283,3 @@ A: Ναι. Μετά την επανάληψη της `NodeList`, μπορείτ�
 - [Επανάληψη Nodelist Java Ανάγνωση Html Λήψη Πηγής Εικόνας](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Πώς να χρησιμοποιήσετε Xpath σε Java Ανάγνωση Html και Εξαγωγή Κειμένου](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Πώς να χρησιμοποιήσετε Aspose Html σε Java Οδηγός Πλήρους Φιλτραρίσματος Xpath](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

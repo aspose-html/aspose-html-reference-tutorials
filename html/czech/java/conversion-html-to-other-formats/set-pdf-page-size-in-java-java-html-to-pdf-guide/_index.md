@@ -25,10 +25,6 @@ title: Nastavte velikost stránky PDF v Javě – Průvodce Java HTML do PDF
 url: /cs/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení velikosti stránky PDF v Javě – Průvodce Java HTML do PDF
 
 Už jste někdy potřebovali **nastavit velikost stránky PDF** z Javy, ale nebyli jste si jisti, kterou API volání použít? Nejste v tom sami. V mnoha projektech vypadá finální PDF stlačené nebo roztažené, protože výchozí rozměry stránky neodpovídají původnímu rozvržení HTML.
@@ -217,10 +213,3 @@ Připraven na další krok? Zkuste vyměnit velikost **A4** za **letter**, exper
 - **Set A4 Page Size** – Ponořte se hlouběji do vlastních rozměrů stránek pro faktury nebo účtenky.  
 
 Pokud narazíte na problémy, zanechte komentář níže. Šťastné programování a užívejte si perfektně veliké PDF! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

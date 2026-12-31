@@ -54,10 +54,6 @@ title: Ανάλυση αρχείου HTML με Python και δημιουργί�
 url: /el/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση αρχείου HTML σε Python και δημιουργία εγγράφου από συμβολοσειρά
 
 Αν χρειάζεστε **parse html file in Python**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να διαβάσετε ένα τοπικό αρχείο HTML, να φορτώσετε ένα έγγραφο HTML από αρχείο και επίσης **create html document from string**. Είτε κάνετε scraping δεδομένων, δοκιμάζετε πρότυπα, είτε δημιουργείτε δυναμικό περιεχόμενο, τα παρακάτω βήματα σας παρέχουν μια πλήρη, εκτελέσιμη λύση.
@@ -267,7 +263,7 @@ def main():
     # Create from a raw string
     html_str = "<html><head><title>Hello</title></head><body><h1>Hello</h1></body></html>"
     string_doc = HTMLDocument(html
-
+```
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
@@ -276,8 +272,3 @@ def main():
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

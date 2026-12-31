@@ -30,10 +30,6 @@ title: JavaScript uitvoeren in Java met Aspose.HTML – Complete gids
 url: /nl/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript uitvoeren in Java – Volledige tutorial
 
 Heb je je ooit afgevraagd hoe je **JavaScript kunt uitvoeren in Java** zonder een browser te gebruiken? Je bent niet de enige. Veel Java‑ontwikkelaars lopen tegen een muur aan wanneer ze client‑side scripts moeten uitvoeren — bijvoorbeeld om een formulier dynamisch in te vullen of om waarden te lezen die alleen JavaScript kan berekenen.  
@@ -252,7 +248,6 @@ Heb je een lastig scenario of een licentie‑vraag? Laat een reactie achter hier
 
 ![JavaScript uitvoeren in Java diagram](execute-javascript-in-java.png "Diagram dat de stroom van het uitvoeren van JavaScript in Java met Aspose.HTML toont")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -260,8 +255,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML te queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hoe HTML te bewerken met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

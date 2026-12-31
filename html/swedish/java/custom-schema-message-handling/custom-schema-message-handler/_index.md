@@ -34,10 +34,6 @@ url: /sv/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en anpassad schema‑hanterare med Aspose.HTML för Java
 
 ## Introduktion
@@ -180,11 +176,3 @@ A: Du kan få support genom att besöka Aspose‑forumet för HTML [här](https:
 - [Anpassat schemafilter och meddelandehantering i Aspose.HTML för Java](/html/java/custom-schema-message-handling/)
 - [Hur man filtrerar HTML med anpassat schemafilter (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Meddelandehantering och nätverk i Aspose.HTML för Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

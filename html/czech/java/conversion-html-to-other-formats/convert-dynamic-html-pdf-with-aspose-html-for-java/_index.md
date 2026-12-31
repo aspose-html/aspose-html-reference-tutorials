@@ -81,10 +81,6 @@ title: Převod dynamického HTML do PDF v Javě s Aspose HTML
 url: /cs/java/conversion-html-to-other-formats/convert-dynamic-html-pdf-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod dynamického HTML do PDF v Javě s Aspose HTML
 
 Už jste někdy potřebovali **převést dynamické HTML do PDF**, ale stránka, se kterou pracujete, spoléhá na JavaScript pro vytvoření tabulek, grafů nebo menu? Nejste sami. V mnoha reálných projektech není HTML, které dostanete, statické – skripty se spustí, objeví se uzly DOM a až poté stránka vypadá tak, jak očekáváte.  
@@ -269,12 +265,9 @@ Pokud jste narazili na nějaké potíže nebo máte nápady na vylepšení, zane
 
 ![convert dynamic html pdf example](/images/convert-dynamic-html-pdf.png "Screenshot showing a PDF generated from dynamic HTML using Aspose HTML for Java")
 
-
-
-
-**Last Updated:** 2026-10-14  
-**Tested with:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-14  
+**Testováno s:** Aspose.HTML for Java 23.10  
+**Autor:** Aspose
 
 ```java
 import com.aspose.html.*;
@@ -326,11 +319,3 @@ mvn compile exec:java -Dexec.mainClass=RunJsBeforeConversion
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

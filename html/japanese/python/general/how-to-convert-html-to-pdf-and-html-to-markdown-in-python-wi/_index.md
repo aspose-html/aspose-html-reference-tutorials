@@ -55,10 +55,6 @@ title: PythonでAspose.HTMLを使用してHTMLをPDFおよびMarkdownに変換�
 url: /ja/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-python-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLを使用してHTMLをPDFおよびMarkdownに変換する方法
 
 HTMLを**PDFに変換**したい場合、このガイドではAspose.HTML for Pythonを使用したシンプルなシングルラインアプローチをご紹介します。同時に、**HTMLをMarkdownに変換**（html to markdown python）する方法も、透かしが残らない形で示します。チュートリアルの最後までに、リソースの深さを処理し、デフォルトのAspose透かしを除去し、数行のコードだけでPDFとMarkdownの出力を選択できる再利用可能なスクリプトが手に入ります。
@@ -87,7 +83,7 @@ HTMLを**PDFに変換**したい場合、このガイドではAspose.HTML for Py
 SDK は pip でインストールできます：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---
@@ -276,8 +272,3 @@ Happy coding, and enjoy the simplicity of converting HTML with Aspose.HTML in Py
 
 - [Convert HTML to PDF in Python – complete guide with Markdown export](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
 - [Convert HTML to PDF in Python using Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

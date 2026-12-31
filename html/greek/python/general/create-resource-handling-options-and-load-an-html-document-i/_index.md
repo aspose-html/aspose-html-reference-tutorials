@@ -52,10 +52,6 @@ title: Δημιουργία επιλογών διαχείρισης πόρων �
 url: /el/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία επιλογών διαχείρισης πόρων και φόρτωση εγγράφου HTML σε Python
 
 Αν χρειάζεστε **να δημιουργήσετε επιλογές διαχείρισης πόρων** για εισαγωγή HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Είτε εργάζεστε με μια μικρή σελίδα είτε με μια *μεγάλη σελίδα HTML* που αντλεί πολλά εξωτερικά στοιχεία, τα παρακάτω βήματα σας επιτρέπουν να ελέγχετε το βάθος, να αποφεύγετε κυκλικές αναφορές και να διατηρείτε τη χρήση μνήμης προβλέψιμη.
@@ -65,7 +61,7 @@ url: /el/python/general/create-resource-handling-options-and-load-an-html-docume
 ## Τι θα χρειαστείτε
 
 - Python 3.8 ή νεότερη εγκατεστημένη.  
-- Το πακέτο `aspose-html` (εγκατάσταση με `pip install aspose-html`).  
+- Το πακέτο `aspose-html` (εγκατάσταση με `pip install aspose-html-net`).  
 - Ένα τοπικό αρχείο HTML (π.χ., `big_page.html`) που θέλετε να δοκιμάσετε.  
 - Βασικές γνώσεις Python και φόρτωσης πόρων HTML.  
 
@@ -227,8 +223,3 @@ Fetched 8 external resources (max depth = 3).
 - [Πώς να αποδώσετε HTML – Πλήρης οδηγός με προσαρμοσμένο χειριστή πόρων](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Φόρτωση HTML χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Φόρτωση HTML χρησιμοποιώντας απομακρυσμένο διακομιστή σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

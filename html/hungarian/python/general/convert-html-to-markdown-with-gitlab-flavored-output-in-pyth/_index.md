@@ -56,10 +56,6 @@ title: HTML átalakítása Markdownra GitLab‑stílusú kimenettel Pythonban
 url: /hu/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown‑ra GitLab‑stílusú kimenettel Pythonban
 
 Ha **HTML‑t szeretnél gyorsan Markdown‑ra konvertálni**, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Legyen szó egy nagy statikus oldal dokumentálásáról vagy egyetlen cikk exportálásáról, az alábbi példa képes hatalmas oldalak kezelésére, alkalmazza a GitLab‑stílusú Markdown szintaxist, és egyetlen hívással elmenti az eredményt.
@@ -69,7 +65,7 @@ Megtanulod, **hogyan konvertálj HTML‑t** finomhangolt erőforrás‑kezeléss
 ## Amire szükséged lesz
 
 - Python 3.9 vagy újabb  
-- `aspose-html` csomag (`pip install aspose-html`)  
+- `aspose-html` csomag (`pip install aspose-html-net`)  
 - Egy helyi HTML fájl (pl. `large_page.html`), amelyet konvertálni szeretnél  
 
 További build eszközök vagy külső konvertálók nem szükségesek.
@@ -238,8 +234,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: تشغيل JavaScript في Java باستخدام Aspose.HTML دليل ك�
 url: /ar/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل جافاسكريبت في جافا مع دليل Aspose.HTML الكامل
 
 إذا كنت بحاجة إلى **run JavaScript in Java** أثناء معالجة HTML على الخادم، توفر لك Aspose.HTML محركًا خفيفًا ينفّذ السكريبتات دون تشغيل متصفح كامل. في هذا الدرس ستتعلم كيفية تحميل ملف HTML، تمكين محرك البرمجة النصية، ثم قراءة القيمة المحسوبة من عنصر باستخدام معرفه (ID). في النهاية ستكون قادرًا على **run JavaScript in Java**، **read element by ID**، و**retrieve element inner text** في بضع أسطر من الشيفرة.
@@ -233,10 +229,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [تمكين تنفيذ السكريبت في جافا دليل Aspose Html الكامل](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [كيفية تمكين جافاسكريبت في Aspose Html تحميل HTML الحصول على النص](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [كيفية عزل جافاسكريبت دليل Aspose Html الكامل](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

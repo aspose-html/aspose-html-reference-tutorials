@@ -62,10 +62,6 @@ title: वर्ड से JPEG बनाएं – पूर्ण C# गाइ
 url: /hi/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word से JPEG बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी **Word से JPEG बनाना** पड़ा है लेकिन सही API चुनने में दुविधा हुई? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब वे वेबसाइट पर दस्तावेज़ का प्रीव्यू एम्बेड करना चाहते हैं या ईमेल कैंपेन के लिए थंबनेल बनाना चाहते हैं।  
@@ -288,8 +284,3 @@ var document = new Document("protected.docx", loadOptions);
 - [docx को png में बदलें – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [DOCX को PNG/JPG में कन्वर्ट करते समय एंटी‑एलियासिंग कैसे एनेबल करें](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Aspose.HTML के साथ .NET में HTML को JPEG में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

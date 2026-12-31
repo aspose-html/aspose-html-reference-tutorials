@@ -46,10 +46,6 @@ title: Converter EPUB para PNG em Java – Guia Completo do Aspose HTML
 url: /pt/java/converting-between-epub-and-image-formats/convert-epub-to-png-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter EPUB para PNG em Java – Guia Completo do Aspose HTML
 
 Já precisou **converter EPUB para PNG** mas não sabia qual biblioteca ofereceria resultados pixel‑perfect? Você não está sozinho. Muitos desenvolvedores Java encontram essa barreira ao criar ferramentas de pré‑visualização de e‑books ou ao gerar miniaturas para bibliotecas digitais.  
@@ -191,8 +187,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Após executar o programa, você deverá ver um arquivo PNG que espelha a primeira página do EPUB. Abra‑o com qualquer visualizador de imagens—Windows Photos, macOS Preview ou até mesmo um navegador web. As dimensões corresponderão ao tamanho da viewport definido no CSS do EPUB, e o texto deverá ser selecionável se você executar posteriormente uma etapa de OCR.
 
-![convert epub to png example output](https://example.com/images/epub-page1.png "exemplo de saída convert epub to png")
-
 *Texto alternativo:* **exemplo de saída convert epub to png** mostrando uma página de e‑book renderizada.
 
 ---
@@ -223,8 +217,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB to XPS using Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

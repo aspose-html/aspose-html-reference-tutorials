@@ -16,10 +16,6 @@ url: /es/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear archivo HTML Java y configurar el servicio de red (Aspose.HTML)
 
 ## Introducción
@@ -158,10 +154,3 @@ R: Consulte la documentación de Aspose.HTML for Java y la página oficial de ej
 **Última actualización:** 2026-04-23  
 **Probado con:** Aspose.HTML for Java 24.12 (última versión)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

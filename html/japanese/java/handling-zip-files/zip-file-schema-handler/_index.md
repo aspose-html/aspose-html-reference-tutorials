@@ -60,10 +60,6 @@ url: /ja/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIPエントリの読み取り Java – Aspose.HTMLのZIPハンドラ
 
 ## はじめに
@@ -197,14 +193,8 @@ A: `Range` ヘッダーを確認し、部分ストリームを送信すること
 **Q: このハンドラはマルチスレッド環境で安全に使用できますか？**  
 A: はい、各リクエストが独自の `ZipFile` インスタンスを作成する（上記参照）限り安全です。スレッド間で可変状態を共有しないでください。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.HTML for Java の ZIP アーカイブメッセージハンドラ](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Aspose.HTML for Java でカスタムスキーマハンドラを作成する方法](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java のカスタムスキーマフィルタとメッセージハンドリング](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

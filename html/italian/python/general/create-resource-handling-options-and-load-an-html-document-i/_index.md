@@ -51,10 +51,6 @@ title: Crea opzioni di gestione delle risorse e carica un documento HTML in Pyth
 url: /it/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea opzioni di gestione delle risorse e carica un documento HTML in Python
 
 Se hai bisogno di **creare opzioni di gestione delle risorse** per un'importazione HTML, questa guida ti mostra esattamente come fare. Che tu stia gestendo una pagina modesta o una *pagina HTML grande* che carica molte risorse esterne, i passaggi seguenti ti consentono di controllare la profondità, evitare riferimenti circolari e mantenere prevedibile l'uso della memoria.
@@ -64,7 +60,7 @@ In questo tutorial imparerai **come caricare documenti HTML** con Aspose.HTML pe
 ## Cosa ti servirà
 
 - Python 3.8 o successivo installato.  
-- Il pacchetto `aspose-html` (installalo con `pip install aspose-html`).  
+- Il pacchetto `aspose-html` (installalo con `pip install aspose-html-net`).  
 - Un file HTML locale (ad es., `big_page.html`) che desideri testare.  
 - Conoscenze di base di Python e del caricamento delle risorse HTML.  
 
@@ -226,8 +222,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come renderizzare HTML – Guida completa con gestore di risorse personalizzato](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Carica HTML usando URL in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Carica HTML usando un server remoto in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

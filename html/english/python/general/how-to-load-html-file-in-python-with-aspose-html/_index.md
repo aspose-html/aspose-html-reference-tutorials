@@ -56,10 +56,6 @@ title: How to load HTML file in Python with Aspose.HTML
 url: /python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to load HTML file in Python with Aspose.HTML
 
 If you need to **load HTML file python** and work with its DOM, this tutorial shows you the complete workflow. You’ll see how to import the Aspose.HTML library, load an HTML file, manipulate the DOM by appending elements, and finally **convert HTML to PDF**—all with clear, runnable code.
@@ -76,7 +72,7 @@ Working with HTML in Python often stops at parsing strings. By using Aspose.HTML
 ## Step 1: Install Aspose.HTML for Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package includes the `aspose.html` namespace used throughout this guide. Installing it once makes the **load html file python** capability available in any project.
@@ -190,17 +186,10 @@ Next, explore advanced topics such as CSS styling during PDF conversion, JavaScr
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

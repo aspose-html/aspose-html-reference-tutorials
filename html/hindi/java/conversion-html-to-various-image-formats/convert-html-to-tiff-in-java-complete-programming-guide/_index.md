@@ -30,10 +30,6 @@ title: जावा में HTML को TIFF में बदलें – प
 url: /hi/java/conversion-html-to-various-image-formats/convert-html-to-tiff-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को TIFF में Java के साथ बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **HTML को TIFF में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपको प्रोफेशनल‑ग्रेड परिणाम दे सकती है? आप अकेले नहीं हैं। कई एंटरप्राइज़ पाइपलाइनों में—जैसे इनवॉइस जेनरेशन या वेब पेजों का अभिलेखन—एक साफ़, 300 DPI TIFF प्राप्त करना अनिवार्य है।  
@@ -180,8 +176,3 @@ The following tutorials cover closely related topics that build on the technique
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert EPUB to Image Using Aspose.HTML for Java – कस्टम पेज साइज सेट करें](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

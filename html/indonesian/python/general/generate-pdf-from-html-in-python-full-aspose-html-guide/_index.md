@@ -52,8 +52,7 @@ schemas:
     question: What if my HTML contains JavaScript?
   - answer: 'Absolutely. Replace the file path with the URL string: `Converter.convert_html_to_pdf("https://example.com/report.html",
       "report.pdf")`. Just be aware of network latency and possible authentication
-      requirements. ## Full Working Example Recap Below is the entire script—including
-      imports, conversion l'
+      requirements.'
     question: Can I convert a remote URL directly?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Menghasilkan PDF dari HTML di Python – Panduan Lengkap Aspose.HTML
 url: /id/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Menghasilkan PDF dari HTML di Python – Panduan Lengkap Aspose.HTML
 
@@ -98,7 +93,7 @@ Tidak ada dependensi lain yang diperlukan; Aspose.HTML menyertakan semua yang An
 Langkah pertama—mari instal library ke sistem Anda. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Perintah tunggal itu mengunduh wheel Aspose.HTML terbaru beserta binary aslinya. Jika Anda menggunakan lingkungan virtual (sangat disarankan), pastikan lingkungan tersebut diaktifkan sebelum menjalankan instalasi.
@@ -298,8 +293,3 @@ Silakan bereksperimen, dan jika Anda mengalami kendala, tinggalkan komentar di b
 - [Convert HTML to PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /pt/java/converting-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para BMP com Aspose.HTML para Java
 
 Neste guia abrangente, você aprenderá **como converter html para bmp** usando Aspose.HTML para Java, uma biblioteca que oferece renderização pixel‑perfeita de conteúdo web no lado do servidor. Seja para gerar miniaturas para relatórios, arquivar páginas da web como imagens sem perdas ou automatizar fluxos de trabalho de documentos, este tutorial orienta você em cada passo — desde a configuração do ambiente até as instruções Java exatas que produzem um arquivo BMP. Ao final, você terá um padrão reutilizável que funciona com qualquer fonte HTML e pode ser estendido para outros formatos de imagem, como PNG, JPEG ou GIF.
@@ -195,8 +191,6 @@ A: Aspose.HTML para Java suporta a maioria das propriedades CSS3 modernas, inclu
 **Q: Quais versões do Java são oficialmente suportadas?**  
 A: Java 8, 11, 17 e versões LTS mais recentes são totalmente suportadas, com garantias de compatibilidade retroativa para versões anteriores.
 
-## Perguntas Frequentes (FAQ)
-
 **Q: Preciso de conexão com a internet para a conversão?**  
 A: Não. Uma vez que o JAR do Aspose.HTML esteja no seu classpath, toda a renderização ocorre localmente. Recursos externos (por exemplo, imagens, CSS) devem ser acessíveis via URLs absolutas ou incorporados.
 
@@ -218,20 +212,12 @@ Agora você tem um método sólido e pronto para produção para **converter htm
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Última atualização:** 2026-05-30  
+**Testado com:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Convertendo HTML para Vários Formatos de Imagem](/html/java/converting-html-to-various-image-formats/)
 - [HTML para Imagem Java – Converter HTML para TIFF com Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Converter HTML para PNG com Manipuladores de Mensagens Aspose.HTML em Java](/html/java/configuring-environment/use-message-handlers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

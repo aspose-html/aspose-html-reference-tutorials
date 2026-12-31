@@ -60,10 +60,6 @@ title: Μετατροπή HTML σε PDF με έντονη‑πλάγια γρα�
 url: /el/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF με γραμματοσειρά έντονη‑πλάγια χρησιμοποιώντας το Aspose.HTML
 
 Αν χρειάζεστε **μετατροπή HTML σε PDF** και θέλετε το αποτέλεσμα να διατηρεί το έντονο και πλάγιο κείμενο, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.HTML. Θα μάθετε πώς να *αποθηκεύσετε HTML ως PDF* ενώ διαμορφώνετε τις επιλογές απόδοσης για ομαλές εικόνες και καθαρό κείμενο.
@@ -239,8 +235,3 @@ class Program
 - [Μετατροπή HTML σε PDF σε Java – Πλήρης Οδηγός με Ενσωμάτωση Γραμματοσειρών](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Μετατροπή HTML σε PDF σε Java – Ορισμός Μεγέθους Σελίδας PDF, Ανάλυσης και Αποθήκευση HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Πώς να χρησιμοποιήσετε το Aspose – Batch Μετατροπή HTML σε PDF σε Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

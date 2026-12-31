@@ -54,10 +54,6 @@ title: Créer un PDF à partir de HTML en C# – Guide complet de programmation
 url: /fr/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML en C# – Guide de programmation complet
 
 Vous êtes‑vous déjà demandé comment **créer un PDF à partir de HTML** sans vous battre avec une douzaine d'outils en ligne de commande ? Vous n'êtes pas seul. La plupart des développeurs rencontrent ce problème lorsqu'ils doivent transformer une page web dynamique en un rapport imprimable, une facture ou une brochure téléchargeable.
@@ -230,8 +226,6 @@ En C#, vous pouvez également diviser le HTML en sections et appeler `AddPdfPage
 
 Après avoir exécuté l’exemple, ouvrez `output.pdf` avec n’importe quel lecteur PDF. Vous devriez voir un rendu fidèle de `input.html` — titres, paragraphes et images (le cas échéant) disposés sur des pages A4. La taille du fichier varie généralement de 50 KB pour du texte simple à quelques centaines de kilooctets pour des pages riches en images.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *La capture d’écran ci‑dessus montre une page HTML simple transformée en un PDF propre.*
 
 ## Récapitulatif & suite
@@ -243,8 +237,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un PDF à partir de HTML – Guide étape par étape C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Convertir HTML en PDF dans .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

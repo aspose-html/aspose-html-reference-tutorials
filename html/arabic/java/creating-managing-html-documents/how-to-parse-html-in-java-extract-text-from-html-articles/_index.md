@@ -22,10 +22,6 @@ title: كيفية تحليل HTML في جافا – استخراج النص من
 url: /ar/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحليل HTML في جافا – استخراج النص من مقالات HTML
 
 هل تساءلت يومًا **كيف يتم تحليل HTML** عندما تحتاج إلى النص الخام للمقال لخط أنابيب البيانات أو لتدقيق محتوى سريع؟ لست وحدك—المطورون يواجهون باستمرار صعوبة في قراءة ملف HTML، استخراج المقال الرئيسي، وتحويله إلى نص عادي.  
@@ -232,8 +228,3 @@ java -cp ".:path/to/aspose-html.jar" TextExtractionTutorial
 هل لديك المزيد من الأسئلة حول **read html file java** أو تحتاج مساعدة في توسيع الحل؟ اترك تعليقًا أدناه، وتمنياتنا لك بتحليل سعيد! 
 
 ![لقطة شاشة لمخرجات وحدة التحكم تُظهر نص المقال المستخرج – كيفية تحليل html](/images/parse-html-console.png "كيفية تحليل html – مثال مخرجات وحدة التحكم")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

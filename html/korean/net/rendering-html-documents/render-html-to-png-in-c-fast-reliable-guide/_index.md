@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링 – 빠르고 신뢰할 수 있는 가�
 url: /ko/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링 – 완전한 C# 튜토리얼
 
 HTML을 **PNG로 렌더링**해야 할 때, 어느 라이브러리가 픽셀‑완벽한 결과를 제공할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 웹 페이지를 정적 이미지로 변환하는 데 어려움을 겪고 있습니다—특히 보고서, 썸네일, 이메일 미리보기용 출력이 필요할 때.  
@@ -229,8 +225,6 @@ namespace HtmlToPngDemo
 
 `dotnet run`을 실행하면 콘솔에 성공이 확인됩니다. `output.png`를 열면 `input.html`의 정확한 시각적 표현을 확인할 수 있습니다.
 
-![HTML을 PNG로 렌더링 예시](https://example.com/render-html-to-png.png "HTML을 PNG로 렌더링 출력 예시")
-
 *이미지 대체 텍스트:* **HTML을 PNG로 렌더링 예시** – HTML 파일에서 생성된 PNG를 보여줍니다.
 
 ## 자주 묻는 질문
@@ -253,8 +247,3 @@ A: 직접적으로는 불가능합니다. 각 페이지를 별도로 렌더링�
 다음 도전에 준비가 되셨나요? 사용자 정의 압축을 적용해 JPEG로 내보내거나, 인쇄용 그래픽을 위한 동적 DPI 설정을 실험해 보세요. 동일한 API가 이러한 시나리오에도 확장되므로 이미지 렌더링 툴킷을 한 단계 끌어올릴 준비가 되었습니다.
 
 코딩 즐겁게 하시고, PNG가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

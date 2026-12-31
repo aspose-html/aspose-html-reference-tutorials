@@ -29,10 +29,9 @@ schemas:
   - answer: Yes—just feed each URL into `requests.get(url, stream=True)` and write
       the content to a file. Remember to handle relative URLs with `urljoin`.
     question: Can I fetch the icons automatically?
-  - answer: 'Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
+  - answer: Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
       and pass the HTML string to BeautifulSoup. Just be mindful of robots.txt and
-      rate limits. --- ## Wrap‑Up We’ve covered **how to extract icons** from any
-      static HTML using Python, from reading the file to printing out each f'
+      rate limits.
     question: Does this work on remote pages?
   type: FAQPage
 tags:
@@ -43,10 +42,6 @@ tags:
 title: PythonでHTMLからアイコンを抽出する方法 – 完全ガイド
 url: /ja/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでHTMLからアイコンを抽出する方法 – 完全ガイド
 
@@ -63,8 +58,6 @@ url: /ja/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 - 取得したすべての **favicon URL** を収集して出力する  
 
 外部サービスは不要です—標準ライブラリと人気の **BeautifulSoup** パッケージだけで完結します。
-
-![Pythonスクリプトでアイコンを抽出する様子のスクリーンショット – アイコン抽出方法](https://example.com/images/extract-icons-python.png "アイコン抽出方法")
 
 *画像の代替テキスト: "Pythonスクリプトを使用したアイコン抽出方法"*
 
@@ -243,8 +236,3 @@ Pythonを使って任意の静的HTMLから **アイコンを抽出する方法*
 - [JavaでHTMLをクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for JavaでHTMLドキュメントをファイルに保存する方法](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

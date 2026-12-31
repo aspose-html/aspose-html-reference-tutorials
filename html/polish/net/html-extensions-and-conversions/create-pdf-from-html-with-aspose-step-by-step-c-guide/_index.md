@@ -23,10 +23,6 @@ title: Tworzenie PDF z HTML przy użyciu Aspose – Przewodnik krok po kroku w C
 url: /pl/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z HTML przy użyciu Aspose – Przewodnik krok po kroku w C#  
 
 Czy kiedykolwiek potrzebowałeś **create PDF from HTML**, ale nie byłeś pewien, która biblioteka zapewni wyniki piksel‑perfekcyjne? Nie jesteś sam. Wielu programistów napotyka problemy, gdy próbują przekształcić fragment strony internetowej w dokument do druku, kończąc z rozmytym tekstem lub zepsutymi układami.  
@@ -147,8 +143,6 @@ Po uruchomieniu programu znajdziesz `output.pdf` obok pliku wykonywalnego. Otwó
 
 ### Oczekiwany wynik
 
-![przykładowy wynik pdf z html](https://example.com/images/pdf-output.png "przykładowy wynik pdf z html")
-
 *Zrzut ekranu pokazuje wygenerowany PDF z nagłówkiem „Hello, Aspose!” wyświetlonym wyraźnie dzięki podpowiedziom tekstowym.*
 
 ---
@@ -216,8 +210,3 @@ Masz teraz kompletny, działający przykład, który pokazuje, jak **create PDF 
 Następnie spróbuj zamienić prosty znacznik na w pełni funkcjonalną stronę internetową, eksperymentuj z podziałami stron w CSS lub zbadaj opcje zabezpieczeń, aby zabezpieczyć swoje PDF‑y. Wszystkie te kroki należą do szerszej kategorii **convert HTML to PDF** i **how to use Aspose** efektywnie.  
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy, i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 在 Java 中按类选择 HTML 元素 – 完整指南
 url: /zh/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中按类选择 HTML 元素 – 完整指南
 
 是否曾经需要 **在 Java 中按类选择 HTML 元素**，却不知从何入手？你并不孤单——许多开发者在编写爬虫、测试 UI 组件或从静态页面生成报告时都会遇到这个难题。在本教程中，我们将加载一个 HTML 文件，解析文档，并 **提取目标元素的 CSS color 属性**，全部使用纯 Java 代码实现。
@@ -302,8 +298,3 @@ Computed color: rgb(34, 34, 34)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: hur man bäddar in bilder i HTML till PDF med Aspose – Java‑guide
 url: /sv/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man bäddar in bilder i HTML till PDF med Aspose – Java guide
 
 Har du någonsin funderat **hur man bäddar in bilder** när du konverterar HTML till PDF i Java? Du är inte ensam. Många utvecklare stöter på problem när deras HTML refererar till bilder som finns i JAR‑filen eller på en privat server, och konverteringen slutar med tomma platshållare. Den goda nyheten? Aspose HTML för Java låter dig ansluta en **custom resource handler** så att varje bild, CSS eller skript kan lösas exakt på det sätt du behöver.
@@ -270,10 +266,3 @@ Om du är bekväm med denna konfiguration är nästa logiska steg:
 Lycka till med kodningen, och må dina PDF‑filer alltid se exakt ut som du designade dem!  
 
 ---  
-
-![exempel på hur man bäddar in bilder](placeholder.png "hur man bäddar in bilder i PDF‑konvertering")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

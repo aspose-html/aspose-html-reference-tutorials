@@ -54,10 +54,6 @@ title: Bädda in teckensnitt i PDF – Komplett Java‑guide med Aspose HTML
 url: /sv/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # bädda in typsnitt i pdf – Komplett Java‑guide med Aspose HTML
 
 Behöver du **bädda in typsnitt i PDF** när du konverterar HTML med Java? Du har kommit rätt. Oavsett om du genererar fakturor, rapporter eller marknadsföringsflygblad, kan saknade typsnitt förvandla ett polerat dokument till en rörig röra på mottagarens maskin. I den här handledningen går vi igenom ett rent, end‑to‑end **aspose convert html to pdf**‑flöde som garanterar att typsnitten stannar där du placerar dem.
@@ -250,15 +246,10 @@ public class HtmlToPdfAExample {
 
         // ---- Step 3: Perform conversion ----
         Converter.convertDocument(sourceHtml, destination
-
+```
 
 ## Relaterade handledningar
 
 - [Hur du använder Aspose.HTML för att konfigurera typsnitt för HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Hur du konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hur du bäddar in typsnitt när du konverterar EPUB till PDF i Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

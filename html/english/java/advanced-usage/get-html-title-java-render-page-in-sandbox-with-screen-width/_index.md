@@ -20,10 +20,6 @@ title: Get HTML Title Java – Render Page in Sandbox with Screen Width
 url: /java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get HTML Title Java – Render Page in Sandbox with Screen Width
 
 Ever needed to **get HTML title java** but weren’t sure how to avoid network surprises or inconsistent rendering? You’re not alone. In many automation projects the page title is the first piece of data you reach for, yet pulling it reliably can be a headache—especially when the page depends on a specific viewport size.  
@@ -167,10 +163,3 @@ All of these build on the same sandbox concept, so you’ll find the code patter
 We’ve shown you how to **get HTML title java** reliably by creating a sandbox that **set screen width java**, loading a remote page, and then **extract page title java** with a single method call. The example is complete, runs out‑of‑the‑box, and demonstrates why controlling the viewport matters for deterministic results.  
 
 Give it a spin, tweak the screen dimensions, and see how titles change across breakpoints. When you’re comfortable, extend the pattern to scrape meta descriptions, Open Graph tags, or even full DOM fragments. Happy coding, and may your titles always be accurate! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

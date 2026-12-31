@@ -37,10 +37,6 @@ title: Jak włączyć funkcje podczas konwertowania HTML na Markdown
 url: /pl/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć funkcje podczas konwertowania HTML na Markdown
 
 Jeśli potrzebujesz **how to enable features** podczas konwersji, ten przewodnik zapewnia kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz dokładnie, jak konwertować HTML na Markdown, kontrolować, które funkcje Markdown są generowane, oraz zapisać HTML jako Markdown w jednym przebiegu.
@@ -213,8 +209,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML na Markdown w Aspose.HTML dla Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown do HTML Java – konwertuj przy użyciu Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Jak włączyć JavaScript w Aspose HTML – załaduj HTML i pobierz tekst](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

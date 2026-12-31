@@ -22,10 +22,6 @@ title: HTML naar PDF – Complete gids voor het opslaan van PDF in Azure Blob
 url: /nl/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren – Complete gids voor het opslaan van PDF naar Azure Blob
 
 Heb je ooit **HTML naar PDF moeten converteren** en vervolgens de PDF direct in Azure Blob storage moeten plaatsen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit exacte obstakel aan bij het bouwen van rapportage‑pijplijnen, factuurgeneratoren of static‑site exporters. Het goede nieuws? Met Aspose HTML Cloud kun je dit doen in een paar regels Java—geen lokale PDF‑bibliotheken nodig.
@@ -150,8 +146,6 @@ Als de grootte nul is, controleer dan de bron‑HTML‑pad en de `PdfSaveOptions
 * **Meerdere containers** – Je kunt van de ene container lezen en naar een andere schrijven door verschillende container‑namen door te geven aan `AzureBlobSource` en `AzureBlobTarget`.
 * **Serverless implementatie** – Deze code past goed in een Azure Function. Stel de container‑namen en verbindingstring bloot als omgevingsvariabelen, en laat de functie triggeren bij een nieuwe HTML‑blob.
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convert html to pdf using Aspose and Azure Blob")
-
 *Afbeeldings‑alt‑tekst:* **convert html to pdf using Aspose and Azure Blob**
 
 ## Conclusie
@@ -161,8 +155,3 @@ Je hebt nu een compleet, productie‑klaar patroon voor **convert html to pdf** 
 Wat is de volgende stap? Probeer `PdfSaveOptions` te vervangen door `ImageSaveOptions` om PNG's te genereren in plaats van PDF's, of koppel de functie aan een Azure Event Grid‑trigger zodat elk nieuw HTML‑bestand automatisch wordt geconverteerd. De mogelijkheden zijn eindeloos wanneer je cloudopslag combineert met on‑demand conversie.
 
 Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je ergens tegenaan loopt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

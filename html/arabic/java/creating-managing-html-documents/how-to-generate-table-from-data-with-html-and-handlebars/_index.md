@@ -51,10 +51,6 @@ title: كيفية إنشاء جدول من البيانات باستخدام HTM
 url: /ar/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء جدول من البيانات باستخدام HTML و Handlebars
 
 إذا كنت بحاجة إلى **إنشاء جدول من البيانات** في صفحة ويب، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. باستخدام حلقة Handlebars بسيطة يمكنك **ملء الجدول من JSON**، وإنشاء **تكرار صفوف الجدول**، والحصول على **جدول HTML ديناميكي** بالكامل يتحدث كلما تغير المصدر.
@@ -376,8 +372,3 @@ fetch('/api/persons')
 - [إنشاء مستند HTML باستخدام Java – جلب JSON وإنشاء محتوى](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [معالجة البيانات وإدارة التدفقات في Aspose.HTML للـ Java](/html/english/java/data-handling-stream-management/)
 - [كيفية تحميل HTML في Java – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

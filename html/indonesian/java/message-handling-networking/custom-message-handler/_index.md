@@ -58,10 +58,6 @@ url: /id/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan custom handler java dengan Aspose.HTML
 
 ## Pendahuluan
@@ -171,18 +167,12 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu **cara menambahkan custom 
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-29  
+**Diuji Dengan:** Aspose.HTML for Java 23.10 (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Muat HTML Menggunakan URL di .NET dengan Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Konfigurasi Lingkungan di .NET dengan Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Buat Stream Provider di .NET dengan Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

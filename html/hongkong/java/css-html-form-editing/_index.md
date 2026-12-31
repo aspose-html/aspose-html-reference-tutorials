@@ -7,10 +7,6 @@ weight: 21
 url: /zh-hant/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 進行 CSS 和 HTML 表單編輯
 
 ## 介紹
@@ -46,12 +42,6 @@ url: /zh-hant/java/css-html-form-editing/
 
 ### [取得計算樣式（Java） – 從 HTML 提取背景顏色](./get-computed-style-java-extract-background-color-from-html/)
 了解如何使用 Aspose.HTML for Java 取得計算樣式，並從 HTML 中提取背景顏色。
-
-
-
-
-
-
 
 ### [在 Java 中取得元素計算樣式 – 完整步驟指南](./get-element-computed-style-in-java-full-step-by-step-guide/)
 本指南逐步說明如何在 Java 中使用 Aspose.HTML 取得元素的計算樣式，涵蓋完整示例與最佳實踐。
@@ -131,10 +121,3 @@ url: /zh-hant/java/css-html-form-editing/
 
 ### [如何在 Java 中讀取 CSS 並從 HTML 檔案提取背景顏色](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 如何在 Java 中讀取 CSS 並從元素中提取背景顏色。學習解析 HTML 檔案、取得元素樣式以及讀取背景顏色。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

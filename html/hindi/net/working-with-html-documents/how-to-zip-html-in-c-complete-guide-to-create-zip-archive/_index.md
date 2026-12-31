@@ -24,10 +24,6 @@ title: C# में HTML को ज़िप कैसे करें – ज�
 url: /hi/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को Zip कैसे करें – ZIP आर्काइव बनाने की पूरी गाइड
 
 क्या आपने कभी सोचा है **HTML फ़ाइलों को सीधे अपने C# एप्लिकेशन से Zip कैसे करें** बिना पहले उन्हें बाहर निकाले? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उन्हें एक HTML पेज को उसकी इमेजेज, CSS और स्क्रिप्ट्स के साथ एक ही पोर्टेबल पैकेज में शिप करना होता है। अच्छी खबर? कुछ ही लाइनों के कोड से आप यह कर सकते हैं—**HTML को Zip करने का तरीका** अब आसान हो गया है।
@@ -242,8 +238,3 @@ if (info.Uri.AbsolutePath.EndsWith(".mp4"))
 अब आपके पास C# में **HTML को Zip करने** का एक पूर्ण, प्रोडक्शन‑रेडी समाधान है। कस्टम `ResourceHandler` का उपयोग करके आप **c# create zip archive**, **save html as zip**, और **ऑप्टिमल ज़िप कॉम्प्रेशन** बिना फ़ाइल सिस्टम को दो बार छुए हासिल कर सकते हैं। यह पैटर्न मल्टी‑पेज साइट्स, चयनात्मक एक्सक्लूज़न, और कस्टम नेमिंग स्कीम को भी सहजता से संभालता है—सिर्फ हैंडलर लॉजिक को थोड़ा बदलें।
 
 अगले कदम के लिए तैयार हैं
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

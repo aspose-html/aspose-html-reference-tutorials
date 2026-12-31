@@ -61,10 +61,6 @@ title: Πώς να χρησιμοποιήσετε το HtmlSaveOptions σε C# �
 url: /el/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το HtmlSaveOptions σε C# με το Aspose.HTML
 
 Εάν χρειάζεται να ελέγξετε πώς το Aspose.HTML αποθηκεύει ένα έγγραφο HTML, **η εκμάθηση της χρήσης του HtmlSaveOptions είναι ουσιώδης**. Αυτό το tutorial σας δείχνει βήμα‑βήμα πώς να χρησιμοποιήσετε το HtmlSaveOptions για να ενεργοποιήσετε τις έντονες και πλάγιες μορφές web‑font κατά την αποθήκευση ενός εγγράφου.
@@ -306,8 +302,3 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 - [Πώς να αποθηκεύσετε HTML με το Aspose.Html – Πλήρης οδηγός C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG σε C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

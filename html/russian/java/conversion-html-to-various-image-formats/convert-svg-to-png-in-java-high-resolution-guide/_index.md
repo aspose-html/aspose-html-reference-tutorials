@@ -23,10 +23,6 @@ title: Преобразование SVG в PNG в Java – Руководств
 url: /ru/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-high-resolution-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация SVG в PNG в Java – Руководство по высокому разрешению
 
 Когда‑нибудь нужно было **конвертировать SVG в PNG**, но не было уверенности, как сохранить чёткость изображения? Возможно, вы создаёте инструмент отчётности, генератор миниатюр или просто нуждаетесь в растровой копии векторного логотипа. Как бы то ни было, вы попали в нужное место. В этом руководстве мы пройдёмся по экспорту SVG в PNG с точным DPI, чтобы получить высоко‑разрешённый битмап, выглядящий именно так, как вы ожидаете.
@@ -222,8 +218,3 @@ for (File svgFile : folder.listFiles((dir, name) -> name.endsWith(".svg"))) {
 Что дальше? Попробуйте интегрировать эту процедуру в REST‑endpoint, чтобы ваш веб‑сервис принимал загрузки SVG и возвращал высоко‑разрешённые PNG «на лету». Или поэкспериментируйте с другими форматами Aspose.HTML — возможно, вам понадобится **save SVG as PNG**, а затем встроить его в PDF. В любом случае, фундамент, изложенный здесь, станет надёжной основой.
 
 Есть вопросы о граничных случаях, лицензировании или оптимизации производительности? Оставляйте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

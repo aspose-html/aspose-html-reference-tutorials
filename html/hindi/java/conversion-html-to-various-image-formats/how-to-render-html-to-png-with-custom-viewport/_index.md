@@ -25,19 +25,6 @@ title: कस्टम व्यूपोर्ट के साथ HTML को 
 url: /hi/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम व्यूपोर्ट के साथ HTML को PNG में रेंडर कैसे करें
 
 क्या आपने कभी सोचा है **HTML को कैसे रेंडर करें** और मोबाइल‑फ़र्स्ट डिज़ाइन के लिए पिक्सेल‑परफ़ेक्ट PNG प्राप्त करें? आप अकेले नहीं हैं। चाहे आप ऑटोमेटेड विज़ुअल रिग्रेशन टेस्ट बना रहे हों, CMS के लिए थंबनेल जेनरेट कर रहे हों, या सिर्फ़ रिस्पॉन्सिव पेज का एक त्वरित स्नैपशॉट चाहिए, **HTML को PNG में बदलने** की क्षमता वास्तविक उत्पादकता बढ़ाने वाला है।
@@ -162,8 +149,3 @@ public class SandboxExample {
 अगली चुनौती के लिए तैयार हैं? PNG के बजाय PDF रेंडर करने की कोशिश करें, या CSS मीडिया क्वेरीज़ के साथ पोर्ट्रेट और लैंडस्केप दोनों ओरिएंटेशन कैप्चर करें। वही सैंडबॉक्स मैकेनिज़्म लागू होते हैं, इसलिए आप पहले से ही इमेज‑जेनरेशन टास्क की पूरी सूट के लिए सेट हैं।
 
 यदि कोई समस्या आती है, तो सुनिश्चित करें कि आप नवीनतम Aspose.HTML JARs उपयोग कर रहे हैं और आपका Java रनटाइम लाइब्रेरी की आवश्यकताओं के अनुरूप है। हैप्पी रेंडरिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

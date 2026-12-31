@@ -24,10 +24,6 @@ title: Zapisz HTML jako ZIP w C# – Kompletny przewodnik
 url: /pl/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML jako ZIP w C# – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **zapisz HTML jako ZIP**, ale nie byłeś pewien, których klas .NET użyć? Nie jesteś jedyny — wielu programistów napotyka ten problem, gdy chcą spakować stronę internetową razem z jej zasobami do użytku offline lub dystrybucji. Dobra wiadomość? Dzięki wbudowanemu `System.IO.Compression.ZipArchive` możesz to zrobić w kilku linijkach i otrzymasz czysty sposób kontrolowania, jak każdy zasób jest zapisywany.
@@ -225,8 +221,3 @@ class Program
 2. **Parallelize large assets** – Jeśli masz dziesiątki megabajtów obrazów, rozważ kolejkowanie wywołań `HandleResource` w puli `Task` i zapisywanie do archiwum równocześnie (z zachowaniem jednowątkowej natury `ZipArchive`).  
 3. **Compress wisely** – `ZipArchive` używa domyślnie Deflate. Dla już skompresowanych plików (JPEG, PNG) możesz ustawić `entry.CompressionLevel = CompressionLevel.NoCompression`, aby przyspieszyć operację.  
 4. **Security** – If the ZIP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

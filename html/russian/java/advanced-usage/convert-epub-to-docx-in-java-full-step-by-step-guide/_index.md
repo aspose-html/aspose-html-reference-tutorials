@@ -47,10 +47,6 @@ title: Конвертировать EPUB в DOCX на Java – полное п�
 url: /ru/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация EPUB в DOCX на Java – Полное пошаговое руководство
 
 Когда‑то задавались вопросом, **как конвертировать EPUB**‑файлы в редактируемые документы Word без потери оригинального макета? Вы не одиноки. В этом руководстве мы пройдём весь процесс **конвертации EPUB в DOCX** с помощью Aspose.HTML for Java, а также покажем, как **добавить разрывы страниц в docx**, чтобы каждая глава начиналась на новой странице. К концу вы получите готовую к запуску Java‑программу, превращающую любую электронную книгу в отшлифованный файл Word — идеально для редактирования, публикации или архивирования.
@@ -65,8 +61,6 @@ url: /ru/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guid
 - IDE или текстовый редактор (IntelliJ IDEA, Eclipse, VS Code… любой подойдет).
 
 Вот и всё. Никаких тяжёлых PDF‑инструментов, никакой автоматизации Office и никаких проблем с лицензиями — Aspose.HTML for Java берёт на себя всю тяжёлую работу.
-
-![пример конвертации epub в docx](https://example.com/convert-epub-to-docx.png "Скриншот Java‑кода, конвертирующего EPUB в DOCX")
 
 *Alt text: пример конвертации epub в docx, показывающий Java‑код и полученный файл.*
 
@@ -217,7 +211,6 @@ mvn clean compile exec:java -Dexec.mainClass=EpubToDocx
 | **Разрывы страниц не вставляются** | Вы вызвали `Conversion.convert` без передачи `DocxSaveOptions`. | Не забудьте использовать перегрузку с тремя аргументами (`Conversion.convert(source, target, options)`). |
 | **Неправильный путь вывода** | Относительные пути могут |
 
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -225,8 +218,3 @@ mvn clean compile exec:java -Dexec.mainClass=EpubToDocx
 - [Как конвертировать EPUB в PDF с помощью Java – используя Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – Руководство по конвертации EPUB в XPS](/html/english/java/converting-epub-to-xps/)
 - [Конвертация EPUB в изображения с помощью Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

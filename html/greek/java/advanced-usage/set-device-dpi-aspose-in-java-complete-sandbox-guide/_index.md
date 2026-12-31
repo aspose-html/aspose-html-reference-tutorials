@@ -42,10 +42,6 @@ title: Ορισμός DPI συσκευής Aspose σε Java – Πλήρης Ο�
 url: /el/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ορισμός dpi συσκευής aspose – Java Sandbox Tutorial
 
 Έχετε αναρωτηθεί ποτέ πώς να **ορίσετε το dpi της συσκευής aspose** κατά την απόδοση μιας ιστοσελίδας σε Java; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζεται η αποδοθείσα σελίδα να φαίνεται ακριβώς όπως θα έδειχνε σε πραγματική οθόνη—ιδιαίτερα όταν το DPI επηρεάζει τους υπολογισμούς διάταξης.  
@@ -198,9 +194,6 @@ public class SandboxExample {
 
 Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση Aspose.HTML for Java—αν και όλα όσα χρειάζεστε είναι ήδη εδώ. Καλή κωδικοποίηση!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
-
 ## Τι Πρέπει να Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -208,8 +201,3 @@ public class SandboxExample {
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

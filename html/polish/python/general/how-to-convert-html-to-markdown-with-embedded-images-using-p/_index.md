@@ -37,10 +37,6 @@ title: Jak przekonwertować HTML na markdown z osadzonymi obrazami przy użyciu 
 url: /pl/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować HTML na markdown z osadzonymi obrazami przy użyciu Pythona
 
 Jeśli potrzebujesz **konwertować HTML na markdown** zachowując każdy obraz, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Konfigurując silnik konwersji do osadzania obrazów jako Base64, otrzymujesz pojedynczy, samodzielny plik `.md`, który działa wszędzie — od README‑ów na GitHubie po generatory stron statycznych.
@@ -206,8 +202,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML na Markdown w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konwertuj HTML na Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Utwórz PDF z Markdown przy użyciu Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

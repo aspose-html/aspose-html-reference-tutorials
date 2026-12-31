@@ -61,10 +61,6 @@ title: Fixed thread pool java – Làm sạch HTML song song với ExecutorServi
 url: /vi/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm luồng cố định java – Làm sạch HTML song song với ExecutorService
 
 Bạn đã bao giờ cần một **fixed thread pool java** để tăng tốc xử lý HTML hàng loạt? Bạn không phải là người duy nhất. Khi bạn có hàng chục—hoặc thậm chí hàng trăm—tệp HTML đầy các phần tử `<script>`, thực hiện công việc một cách tuần tự có thể cảm giác như đang xem sơn khô.  
@@ -310,23 +306,14 @@ Hãy thử nghiệm, điều chỉnh kích thước pool, hoặc thêm các quy 
 
 ---
 
-![Minh họa Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Minh họa Fixed thread pool java")
-
 [Minh họa Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Minh họa Fixed thread pool java")
 
-**Last Updated:** 2026-06-24  
+**Cập nhật lần cuối:** 2026-06-24  
 **Được kiểm tra với:** Aspose.HTML 24.12 for Java  
 **Tác giả:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Hướng dẫn liên quan
 
 - [Tạo tài liệu HTML bất đồng bộ trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cách truy vấn HTML trong Java – Hướng dẫn đầy đủ](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

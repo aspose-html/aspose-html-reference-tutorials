@@ -24,10 +24,6 @@ title: Λήψη στοιχείου με id java – Πλήρης οδηγός γ
 url: /el/java/css-html-form-editing/get-element-by-id-java-complete-guide-to-computed-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση στοιχείου με id java – Πλήρης Οδηγός για Υπολογισμένα Στυλ
 
 Έχετε αναρωτηθεί ποτέ **πώς να πάρετε στοιχείο με id java** όταν αναλύετε ένα στατικό αρχείο HTML; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα ενώ δημιουργούν αναλυτές email, εργαλεία SEO ή απλές δοκιμές UI. Τα καλά νέα; Με το Aspose.HTML μπορείτε να φορτώσετε ένα έγγραφο HTML, να εντοπίσετε έναν κόμβο με το ID του και να διαβάσετε τις υπολογισμένες τιμές CSS—όλα σε καθαρή Java.
@@ -176,8 +172,3 @@ Computed font-size: 18px
 Μη διστάσετε να πειραματιστείτε: αλλάξτε το CSS, δείξτε σε διαφορετικό αρχείο HTML, ή τυλίξτε τη λογική σε μια βοηθητική μέθοδο για επαναχρησιμοποίηση. Ο ουρανός είναι το όριο όταν συνδυάζετε τη στιβαρή διαχείριση DOM του Aspose.HTML με την ασφάλεια τύπων της Java.
 
 Έχετε ερωτήσεις ή θέλετε να μοιραστείτε μια ενδιαφέρουσα περίπτωση χρήσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

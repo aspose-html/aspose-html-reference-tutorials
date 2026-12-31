@@ -31,10 +31,6 @@ title: Tạo PDF từ HTML – Hướng dẫn Python đầy đủ với Aspose
 url: /vi/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Hướng Dẫn Python Đầy Đủ với Aspose
 
 Tạo PDF từ HTML là một nhu cầu phổ biến mỗi khi bạn có nội dung dạng web cần chuyển thành tài liệu có thể in được. Dù bạn đang làm việc với một tệp HTML cục bộ, một chuỗi HTML thô, hay thậm chí một trang từ xa, **Aspose.HTML for Python** cung cấp cho bạn cách đáng tin cậy để **lưu HTML dưới dạng PDF** mà không phải vật lộn với các trình duyệt không giao diện.
@@ -45,7 +41,7 @@ Trong tutorial này bạn sẽ thấy cách chuyển một tệp HTML thành PDF
 
 - Python 3.8+ (mã chạy được trên 3.10 và các phiên bản mới hơn)  
 - Giấy phép Aspose.HTML for Python hợp lệ hoặc khóa dùng thử miễn phí  
-- `pip install aspose-html` để tải thư viện từ PyPI  
+- `pip install aspose-html-net` để tải thư viện từ PyPI  
 - Một tệp HTML cục bộ, một chuỗi HTML, hoặc một URL bạn muốn chuyển đổi  
 
 Đó là tất cả—không cần trình duyệt nặng, không Selenium, chỉ Python thuần.
@@ -55,7 +51,7 @@ Trong tutorial này bạn sẽ thấy cách chuyển một tệp HTML thành PDF
 Trước khi chúng ta có thể **create pdf from html**, thư viện cần được cài đặt và import. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Nếu bạn có tệp giấy phép, đặt nó ở vị trí có thể truy cập được (ví dụ, thư mục gốc của dự án) và tải nó ngay từ đầu:
@@ -229,8 +225,3 @@ Có trường hợp cụ thể nào chưa được đề cập? Hãy để lại
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Bekezdés hozzáadása a HTML-hez fixed thread pool PDF konverzió során
 url: /hu/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdés hozzáadása a HTML-hez rögzített szálkészlettel PDF konverzió során
 
 Ha **bekezdés hozzáadása a HTML-hez**-t kell hozzáadnod, miközben nagy mennyiségű oldalt konvertálsz PDF‑be, egy **fixed thread pool** előre látható teljesítményt biztosít és megakadályozza a CPU túlterhelését. Ebben az útmutatóban láthatod, hogyan működik a Java `ExecutorService` együtt az Aspose.HTML‑lel, hogy betöltsön minden HTML‑fájlt, beillesszen egy `<p>` elemet, és elmentse az eredményt PDF‑ként – mindezt anélkül, hogy a stabilitást feláldoznád. A végére egy azonnal futtatható példát kapsz, amely a gép logikai magjainak számával skálázódik.
@@ -78,8 +74,6 @@ A `<p>` elem beillesztése minden generált PDF-nek egyértelmű „processed”
 * Stratégiák a **process multiple files concurrently** végrehajtására, miközben a memóriahasználat előre látható marad.  
 * Egy gyors trükk a **add paragraph HTML** minden dokumentumhoz, hogy lásd a transzformációt.  
 * A pontos lépések a **save HTML as PDF** elvégzéséhez és a szálkészlet takarításához.
-
-![Fixed thread pool diagram létrehozása](https://example.com/fixed-thread-pool.png "Fixed thread pool diagram létrehozása"){alt="Fixed thread pool diagram létrehozása"}
 
 [Fixed thread pool diagram létrehozása](https://example.com/fixed-thread-pool.png "Fixed thread pool diagram létrehozása")
 
@@ -148,14 +142,9 @@ Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot, oszd meg a csapat
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.HTML 24.11 for Java  
-**Author:** Aspose  
-
-
-
-
-
+**Utoljára frissítve:** 2026-11-05  
+**Tesztelve:** Aspose.HTML 24.11 for Java  
+**Szerző:** Aspose  
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -272,11 +261,3 @@ public class ParallelConversion {
 - [HTML PDF-re konvertálása Java párhuzamos fix szálkészlettel útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Java szálkészlet oktatóanyag: több HTML-fájl PDF-re konvertálása](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Fix szálkészlet létrehozása kötegelt HTML PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

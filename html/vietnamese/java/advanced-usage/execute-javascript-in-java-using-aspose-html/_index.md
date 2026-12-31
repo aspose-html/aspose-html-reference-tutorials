@@ -52,10 +52,6 @@ title: Thực thi JavaScript trong Java bằng Aspose.HTML
 url: /vi/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # thực thi javascript trong java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **thực thi javascript trong java** nhưng không chắc làm sao để chạy một đoạn script nằm trong chuỗi HTML? Bạn không đơn độc. Nhiều lập trình viên Java gặp khó khăn này khi muốn tự động hoá các trang web, thu thập nội dung động, hoặc kiểm thử logic phía client mà không cần trình duyệt.  
@@ -217,8 +213,3 @@ Hãy thử trong dự án Java tiếp theo của bạn—không cần Selenium, 
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

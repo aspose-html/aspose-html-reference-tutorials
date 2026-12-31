@@ -29,10 +29,6 @@ title: Editar SVG con Python – Guía completa para cambiar colores de relleno
 url: /es/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar SVG con Python – Guía completa para cambiar colores de relleno
 
 ¿Alguna vez necesitaste editar SVG con Python pero no sabías por dónde empezar? No estás solo. Ya sea que estés ajustando el color de un logotipo para una renovación de marca o generando íconos al vuelo, aprender a **load SVG document python** y manipular sus atributos es una habilidad útil. En este tutorial recorreremos un ejemplo corto y práctico que te muestra cómo **change SVG fill programmatically** y **set SVG fill attribute** sin salir de tu script.
@@ -228,8 +224,6 @@ Acabas de aprender cómo **edit SVG with Python** de principio a fin: cargar el 
 
 Siéntete libre de experimentar, compartir tus hallazgos, o hacer preguntas en los comentarios. ¡Feliz codificación, y disfruta del colorido mundo de la manipulación programática de SVG!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -237,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Guardar documento SVG en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Renderizar documento SVG como PNG en .NET con Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg a png java – Convertir SVG a imagen con Aspose.HTML for Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

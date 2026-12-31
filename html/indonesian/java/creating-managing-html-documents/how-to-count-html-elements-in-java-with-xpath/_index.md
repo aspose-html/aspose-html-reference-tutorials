@@ -55,10 +55,6 @@ title: Cara menghitung elemen HTML dalam Java dengan XPath
 url: /id/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghitung elemen HTML di Java dengan XPath
 
 Jika Anda perlu **menghitung elemen HTML** di sebuah halaman web dari aplikasi Java, panduan ini memberikan solusi lengkap yang siap dijalankan. Pada akhir dua kalimat pertama Anda akan tahu persis cara memuat dokumen HTML, memilih node dengan XPath, dan mengambil daftar node yang dapat Anda hitung.
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mem-parse HTML Java – Memuat, Query & Menghitung Elemen](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Cara query HTML di Java – Memilih elemen, filter berdasarkan atribut, dan mendapatkan teks](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Muat Dokumen HTML Java – Panduan Lengkap dengan XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

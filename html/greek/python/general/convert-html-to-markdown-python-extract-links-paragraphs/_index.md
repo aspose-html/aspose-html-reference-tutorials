@@ -51,10 +51,6 @@ title: Μετατροπή HTML σε Markdown Python – εξαγωγή συνδ�
 url: /el/python/general/convert-html-to-markdown-python-extract-links-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Markdown με Python – εξαγωγή συνδέσμων & παραγράφων
 
 Αν χρειάζεστε **μετατροπή HTML σε Markdown**, αυτό το tutorial σας δείχνει έναν πρακτικό τρόπο να το κάνετε σε Python, εξάγοντας επιλεκτικά **συνδέσμους από HTML** και **παραγράφους από HTML**. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που αποθηκεύει το φιλτραρισμένο περιεχόμενο ως ένα καθαρό αρχείο Markdown.
@@ -165,9 +161,6 @@ md_options.features = link_only_features
 
 Η εκτέλεση της μετατροπής με αυτή τη διαμόρφωση παράγει ένα αρχείο Markdown όπου κάθε σύνδεσμος εμφανίζεται σε ξεχωριστή γραμμή, π.χ.:
 
-```markdown
-
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική?
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -175,8 +168,3 @@ md_options.features = link_only_features
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

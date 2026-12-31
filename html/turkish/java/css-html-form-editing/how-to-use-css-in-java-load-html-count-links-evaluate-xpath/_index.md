@@ -51,10 +51,6 @@ title: Java'da CSS Kullanımı – HTML Yükleme, Bağlantıları Sayma ve XPath
 url: /tr/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da CSS Kullanımı – HTML Yükleme, Bağlantıları Sayma ve XPath Değerlendirme
 
 Java’da bir HTML dosyasını işlerken **CSS** seçicilerini nasıl kullanacağınızı hiç merak ettiniz mi? Belki bir web‑crawler, bir scraper oluşturuyorsunuz ya da sadece statik bir siteyi denetlemeniz gerekiyor. İyi haber? Baştan bir özel ayrıştırıcı yazmak zorunda değilsiniz—modern kütüphaneler, CSS4 seçicileri ile XPath 3.1 ifadelerini tek, düzenli bir iş akışında birleştirmenizi sağlıyor.
@@ -262,10 +258,7 @@ Denemeye hazır mısınız? CSS seçiciyi `section article[data-id]` olarak değ
 
 Bu rehberi faydalı bulduysanız, paylaşın, depoyu yıldızlayın veya kendi kullanım senaryolarınızı yorum olarak bırakın. İyi kodlamalar!
 
-![css örneği kullanım diyagramı](https://example.com/diagram.png "css örneği")
-
 ---
-
 
 ## What Should You Learn Next?
 
@@ -274,8 +267,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [CSS Ekleme – Aspose.HTML for Java’da HTML Belgelerine Satır İçi CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSS Düzenleme – Aspose.HTML for Java’da Gelişmiş Harici CSS Düzenleme](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [HTML Belge Ağacını Düzenleme – Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

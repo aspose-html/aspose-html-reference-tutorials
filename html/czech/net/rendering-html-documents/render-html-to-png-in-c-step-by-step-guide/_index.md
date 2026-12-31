@@ -22,10 +22,6 @@ title: Vykreslení HTML do PNG v C# – průvodce krok za krokem
 url: /cs/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení HTML do PNG v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **render HTML to PNG**, ale nebyli jste si jisti, která knihovna vám poskytne pixel‑dokonalé výsledky? Nejste sami. V mnoha pipelinech web‑na‑obrázek vývojáři narazí na chybějící fonty, rozmazaný text nebo na děsivou otázku „jak zachytit HTML, aniž bych ho nejprve zapisoval na disk?“
@@ -138,14 +134,6 @@ Console.WriteLine("Rendered image saved.");
 
 Pokud spustíte program, uvidíte soubor pojmenovaný `output.png` v pracovním adresáři. Obsahuje nadpis `<h1>` vykreslený s tučným kurzívním stylem.
 
-### Očekávaný výstup
-
-| Description | Screenshot |
-|-------------|------------|
-| Vygenerovaný PNG zobrazující „Aspose.HTML demo – render html to png“ tučným kurzívou | ![příklad výstupu render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Alt text obrázku:** *příklad výstupu render html to png* – to splňuje požadavek SEO na atribut alt.
-
 ---
 
 ## Krok 5: Kompletní funkční příklad  
@@ -257,8 +245,3 @@ V tomto průvodci jsme **renderovali HTML do PNG** pomocí Aspose.HTML, ukázali
 - **PDF konverze:** Vyměnit `ImageRenderer` za `PdfRenderer`, pokud budete potřebovat **convert html to pdf** místo PNG.  
 
 Klidně experimentujte s různými možnostmi vykreslování, změňte výstupní formát nebo zapojte kód do webového API, které vrací obrázky za běhu. Pokud narazíte na problém, zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

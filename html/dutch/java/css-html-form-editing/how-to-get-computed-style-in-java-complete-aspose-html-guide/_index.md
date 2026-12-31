@@ -25,10 +25,6 @@ title: Hoe de berekende stijl in Java op te halen – Complete Aspose.HTML-gids
 url: /nl/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Computed Style op te halen in Java – Complete Aspose.HTML Gids
 
 Heb je je ooit afgevraagd **hoe je computed style** kunt ophalen voor een DOM‑knooppunt wanneer je met Java werkt? Misschien bouw je een PDF‑generator, een web‑scraper, of moet je gewoon de uiteindelijke weergave van een pagina valideren – hoe dan ook, je hebt de exacte CSS‑waarden nodig nadat de cascade is uitgevoerd.  
@@ -226,8 +222,3 @@ Volgende stappen die je kunt verkennen:
 - Aspose.HTML combineren met PDF‑conversie om gestylede content direct in PDF’s in te sluiten.
 
 Probeer het, pas de selector aan, haal verschillende eigenschappen op, en zie hoe de berekende waarden zich aanpassen. Veel plezier met coderen, en voel je vrij om een commentaar achter te laten als je ergens tegenaan loopt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

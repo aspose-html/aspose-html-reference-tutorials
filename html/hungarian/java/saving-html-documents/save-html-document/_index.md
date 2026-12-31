@@ -83,10 +83,6 @@ url: /hu/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az HTML dokumentumot az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -221,15 +217,8 @@ Most már elsajátította, **how to save html** használatával az Aspose.HTML f
 **Tesztelt verzió:** Aspose.HTML for Java 23.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Üres HTML dokumentumok létrehozása az Aspose.HTML for Java‑ban](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [HTML dokumentumok létrehozása karakterláncból az Aspose.HTML for Java‑ban](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java‑ban](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ title: Zmiana tekstu elementu w HTML przy użyciu Pythona – przewodnik krok po
 url: /pl/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmieniaj tekst elementu w HTML przy użyciu Pythona – przewodnik krok po kroku
 
 Jeśli potrzebujesz **zmienić tekst elementu** w dokumencie HTML, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Pythonie. Niezależnie od tego, czy naprawiasz przestarzały znacznik `<title>`, czy aktualizujesz inny element, nauczysz się **wczytać plik HTML**, zmodyfikować tekst i **zaktualizować tytuł HTML** (lub dowolny element) w bezpieczny sposób.
@@ -222,8 +218,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

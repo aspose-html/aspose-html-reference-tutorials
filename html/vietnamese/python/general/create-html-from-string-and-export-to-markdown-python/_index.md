@@ -55,10 +55,6 @@ title: Tạo HTML từ chuỗi và xuất ra Markdown (Python)
 url: /vi/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML từ chuỗi và xuất ra Markdown (Python)
 
 Nếu bạn cần **tạo HTML từ chuỗi** và sau đó **chuyển đổi HTML sang Markdown**, hướng dẫn này sẽ dẫn bạn qua toàn bộ quá trình. Bạn sẽ học cách xuất HTML sang Markdown đồng thời kiểm soát các tính năng nào—như liên kết và đoạn văn—được bao gồm.
@@ -74,7 +70,7 @@ Làm việc với HTML một cách lập trình là phổ biến khi thu thập 
 Bạn có thể cài đặt gói Aspose.HTML bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Xác minh việc cài đặt bằng cách chạy `python -c "import aspose.html"`; không có lỗi nghĩa là gói đã sẵn sàng.
@@ -268,8 +264,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Tạo HTML từ Chuỗi trong C# – Hướng dẫn Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

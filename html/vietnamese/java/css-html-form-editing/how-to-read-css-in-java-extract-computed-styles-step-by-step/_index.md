@@ -23,10 +23,6 @@ title: Cách Đọc CSS trong Java – Trích xuất các kiểu đã tính toá
 url: /vi/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc CSS trong Java – Trích Xuất Các Kiểu Đã Tính Toán Bước‑đến‑Bước
 
 Bạn đã bao giờ tự hỏi **cách đọc CSS** từ một tệp HTML khi đang viết mã Java chưa? Có thể bạn cần lấy màu nền của một đoạn văn được đánh dấu hoặc bạn đang xây dựng một engine theme thích ứng với các kiểu do người dùng định nghĩa. Nói ngắn gọn, bạn muốn **select element by class**, lấy kiểu đã tính toán, và sau đó **extract CSS properties** để xử lý tiếp.  
@@ -224,8 +220,3 @@ Tiếp theo, bạn có thể khám phá **extract css properties java** cho các
 Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú vị? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
 
 ![Diagram showing how Java reads CSS, selects an element by class, and extracts computed style – how to read css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

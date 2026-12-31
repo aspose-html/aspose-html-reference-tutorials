@@ -21,10 +21,6 @@ title: JavaでHTMLからスクリプトを削除する方法 – 完全ガイド
 url: /ja/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLからスクリプトを削除する方法 – 完全ガイド
 
 取得したばかりのページから **how to remove scripts** を削除したことがありますか？ニュースアグリゲーター用にデータを取得しているか、オフライン分析のためにサイトのクリーンなコピーが必要かもしれません。良いニュースは、数行の Java と Aspose.HTML ライブラリを使えば、HTML から JavaScript を除去し、URL から HTML を読み込み、NodeList のすべてのノードを走査してもドキュメント構造を壊さないということです。
@@ -175,8 +171,3 @@ Java を使用して HTML ドキュメントから **how to remove scripts** を
 次のチャレンジに備えていますか？例を拡張してインラインイベントハンドラを除去したり、許可されたタグのホワイトリストと組み合わせて本格的な HTML サニタイズを実装してみてください。可能性は無限で、これでしっかりとした基盤が手に入りました。
 
 コーディングを楽しんで、あなたの HTML が常にスクリプトフリーでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 從 HTML 產生 PNG – C# 開發者逐步指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PNG – 完整 C# 呈現教學
 
 有沒有曾經需要 **從 HTML 建立 PNG**，卻不確定哪個函式庫能提供清晰、抗鋸齒的效果？你並不孤單。在許多 web‑to‑image 工作流程中，最大的痛點是讓文字與圖形看起來和瀏覽器中一樣銳利。  
@@ -229,8 +225,3 @@ A: 直接無法——每次呼叫 `ImageRenderer` 只會產生單一點陣圖。
 接下來，你可以嘗試更高 DPI、透明背景，或批次處理大量 HTML 片段。無論是建立縮圖服務、PDF 產生管線，或是靜態網站預覽工具，這套模式都適用。
 
 祝渲染順利，若有任何問題歡迎留言交流！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

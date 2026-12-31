@@ -43,10 +43,6 @@ title: Hur man ändrar storlek på SVG i Python – Steg‑för‑steg‑guide
 url: /sv/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar storlek på SVG i Python – Komplett handledning
 
 Har du någonsin undrat **how to resize SVG** utan att öppna ett grafikprogram? Kanske har du en logotyp som måste vara 200 px bred för en webbannons, eller så förbereder du dussintals ikoner för en mobilapp. Den goda nyheten? Du kan göra allt i Python—ingen Photoshop, ingen Inkscape‑UI, bara några rader kod.
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

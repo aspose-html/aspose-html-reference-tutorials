@@ -21,10 +21,6 @@ title: C# のカスタムリソースハンドラ – HTML を ZIP に変換す�
 url: /ja/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムリソースハンドラ – C# で HTML を ZIP に変換
 
 生の HTML から直接 ZIP ファイルへ **カスタムリソースハンドラ** で変換したいと思ったことはありませんか？同じ悩みを抱える開発者は多いです。HTML ページとそのアセットを一時ファイルをディスクに残さずにまとめたいとき、壁にぶつかります。良いニュースは、Aspose.HTML を使えばすべてメモリ上で完結でき、その鍵となるのがカスタムリソースハンドラです。
@@ -232,10 +228,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *カスタムリソースハンドラが HTML を ZIP ファイルに変換する流れを示す画像。*
-
-![カスタムリソースハンドラのワークフロー](https://example.com/placeholder-image.png "カスタムリソースハンドラのワークフロー")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

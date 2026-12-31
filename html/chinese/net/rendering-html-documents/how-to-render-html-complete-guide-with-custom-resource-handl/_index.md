@@ -22,10 +22,6 @@ title: 如何渲染HTML – 使用自定义资源处理程序的完整指南
 url: /zh/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何渲染 HTML – 使用自定义资源处理程序的完整指南
 
 有没有想过 **如何渲染 HTML** 成位图，而不必自己去操控浏览器引擎？你并不孤单。许多开发者在需要为电子邮件、报告或缩略图快速获取动态页面的截图时，常常碰壁。好消息是？使用 Aspose.HTML，你可以将任何 HTML 字符串转换为图像——无需 UI、无需无头 Chrome，只需纯 C# 代码。
@@ -144,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 你将得到一个名为 `demo.png` 的文件，大致如下所示：
 
-![如何渲染 html 输出示例](https://example.com/assets/render-html-output.png "如何渲染 html 输出示例")
-
 *Alt text:* **如何渲染 html 输出示例** – 一个展示渲染后 HTML 代码片段的微型位图。
 
 ---
@@ -221,8 +215,3 @@ pdf.Save("output.pdf");
 准备好下一步了吗？尝试将 PNG 输出改为 JPEG，实验不同的页面尺寸，或将处理程序接入缓存层，使重复渲染瞬间完成。当你自行掌控每个资源时，可能性无穷。
 
 有问题或想分享酷炫的使用案例？在下方留言吧，祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

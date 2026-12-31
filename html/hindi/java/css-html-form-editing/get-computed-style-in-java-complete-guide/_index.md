@@ -25,10 +25,6 @@ title: जावा में गणना किया गया शैली �
 url: /hi/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Computed Style प्राप्त करें – पूर्ण गाइड
 
 क्या आपको कभी किसी तत्व की **get computed style** प्राप्त करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सा API कॉल करना है? आप अकेले नहीं हैं—कई जावा डेवलपर्स को डायनामिक HTML के साथ काम करते समय यही समस्या आती है।  
@@ -209,8 +205,3 @@ Computed background-color: rgb(255, 102, 0)
 बिना झिझक प्रयोग करें—सेलेक्टर बदलें, CSS बदलें, या परिणाम को बड़े प्रोसेसिंग पाइपलाइन में जोड़ें। API तेज़ स्क्रिप्ट्स या पूर्ण‑स्तरीय एप्लिकेशन दोनों के लिए पर्याप्त लचीला है।
 
 कोडिंग का आनंद लें, और आपकी स्टाइल्स हमेशा सही ढंग से गणना हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

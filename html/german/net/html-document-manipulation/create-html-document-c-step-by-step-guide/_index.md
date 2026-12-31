@@ -24,10 +24,6 @@ title: HTML-Dokument mit C# erstellen – Schritt‑für‑Schritt‑Anleitung
 url: /de/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **HTML-Dokument in C#** von Grund auf erstellen und dann das Aussehen eines einzelnen Absatzes anpassen müssen? Sie sind nicht allein. In vielen Web‑Automatisierungsprojekten erzeugen Sie eine HTML‑Datei, suchen ein Tag anhand seiner ID und wenden dann etwas Styling an – oft fett + kursiv – ohne jemals einen Browser zu berühren.  
@@ -183,8 +179,3 @@ Wir haben gerade **ein HTML‑Dokument in C# erstellt**, **ein Element per ID ab
 Bereit für den nächsten Schritt? Versuchen Sie, `WebFontStyle` durch andere Aufzählungen wie `Underline` zu ersetzen oder mehrere Stile manuell zu kombinieren. Oder experimentieren Sie mit dem Laden einer externen HTML‑Datei und wenden die gleiche Technik auf Hunderte von Elementen an. Der Himmel ist die Grenze, und jetzt haben Sie ein solides Fundament zum Weiterbauen.
 
 Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

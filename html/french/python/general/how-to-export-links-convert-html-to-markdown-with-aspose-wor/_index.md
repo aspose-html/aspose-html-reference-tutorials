@@ -55,10 +55,6 @@ title: 'Comment exporter les liens : convertir le HTML en Markdown avec Aspose.
 url: /fr/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter des liens : convertir du HTML en Markdown avec Aspose.Words
 
 Vous vous êtes déjà demandé **comment exporter des liens** depuis une page HTML sans écrire un analyseur personnalisé ? Vous n'êtes pas seul. De nombreux développeurs doivent transformer le contenu web en Markdown propre, mais ils ne veulent que les hyperliens et le texte des paragraphes—rien d'autre. Dans ce tutoriel, nous vous montrerons exactement cela, en utilisant Aspose.Words pour Python. À la fin, vous connaîtrez la conversion **html to markdown**, comment **extract links from html**, et le flux complet **convert document to markdown**.
@@ -259,8 +255,6 @@ Maintenant que vous avez maîtrisé la conversion **html to markdown** et **how 
 
 Chacun de ces sujets suit un schéma similaire : charger, configurer les options, convertir. La documentation de l'API Aspose.Words (https://docs.aspose.com/words/python-net/) est un excellent compagnon pour aller plus loin.
 
-![Diagramme montrant comment le HTML est chargé, filtré pour les liens et les paragraphes, puis enregistré en Markdown – illustrant comment exporter des liens](https://example.com/diagram.png "Diagramme d'exportation de liens depuis HTML vers Markdown")
-
 *Texte alternatif de l'image :* **diagramme d'exportation de liens**
 
 ### TL;DR
@@ -276,8 +270,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Convertir le HTML en Markdown avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir le HTML en Markdown avec .NET et Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

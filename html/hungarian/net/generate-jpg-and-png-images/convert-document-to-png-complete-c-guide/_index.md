@@ -22,10 +22,6 @@ title: Dokumentum konvertálása PNG-re – Teljes C# útmutató
 url: /hu/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum konvertálása PNG-re – Teljes C# útmutató
 
 Valaha szükséged volt **convert document to PNG**-re, de nem tudtad, mely beállítások adnak éles, helyes méretű kimenetet? Nem vagy egyedül. Sok projektben—jelentések, bélyegképek vagy webes előnézetek—kritikus a megfelelő képméret és minőség, és az alábbi kód pontosan megmutatja, hogyan kell.
@@ -233,8 +229,3 @@ Egy sor PNG fájl, `output_page_1.png`, `output_page_2.png`, … néven, mindegy
 Most már tudod, hogyan **convert document to PNG** C#‑ban, miközben pontosan **set image dimensions**, **adjust image quality**, és **save rendered image**-t végzel hatékonyan. Akár egyetlen bélyegképet, akár egy teljes oldalas galériát generálsz, az itt bemutatott minta teljes irányítást ad a kimenet felett.
 
 Next steps? Try swapping `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

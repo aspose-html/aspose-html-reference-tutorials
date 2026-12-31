@@ -34,10 +34,10 @@ schemas:
   - answer: Yes, but it’s unnecessary. The first successful call registers the license
       globally; subsequent calls simply overwrite the existing registration.
     question: Can I use `set_license` multiple times in the same process?
-  - answer: 'Include the license file in the deployment package and reference it with
+  - answer: Include the license file in the deployment package and reference it with
       an absolute path derived from the function’s temporary directory (`/tmp` on
       Lambda). Ensure the runtime has write permissions if you extract the file at
-      startup. ## Next steps Now that you’ve mastered the **set_license method a'
+      startup.
     question: What if I’m deploying to Azure Functions or AWS Lambda?
   type: FAQPage
 tags:
@@ -47,10 +47,6 @@ tags:
 title: Méthode set_license d’Aspose HTML – comment activer Aspose.HTML en Python
 url: /fr/python/general/set-license-method-aspose-html-how-to-activate-aspose-html-i/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # méthode set_license aspose html – activer Aspose.HTML en Python
 
@@ -83,7 +79,7 @@ brew install --cask dotnet-sdk   # macOS
 sudo apt-get install dotnet-sdk-6.0   # Ubuntu
 
 # Install the Python wrapper
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Pourquoi cette étape ?* Le wrapper dépend du runtime .NET ; sans lui, la classe `License` ne peut pas être instanciée, et vous recevrez une `PlatformNotSupportedException`.
@@ -250,8 +246,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Appliquer une licence mesurée en .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Tutoriel et exemple complet Aspose.HTML pour .NET](/html/indonesian/net/)
 - [Tutoriel complet et exemples d’Aspose.HTML pour .NET](/html/italian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

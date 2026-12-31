@@ -55,10 +55,8 @@ schemas:
   - answer: Absolutely. Use the overload that accepts `PdfSaveOptions` and set properties
       like `author`, `title`, or `subject`.
     question: Can I set PDF metadata (author, title)?
-  - answer: 'The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
-      Combine them with the `convert` call for secure PDFs. --- ## ## Next Steps and
-      Related Topics Now that you’ve learned how to **generate pdf from html** with
-      Aspose.HTML, you might want to explore: * **Batch conversion** – loop'
+  - answer: The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
+      Combine them with the `convert` call for secure PDFs.
     question: What about password‑protecting the PDF?
   type: FAQPage
 tags:
@@ -68,10 +66,6 @@ tags:
 title: Tutorial de HTML para PDF – Converta arquivos HTML para PDF com Aspose.HTML
 url: /pt/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutorial HTML para PDF – Converta Arquivos HTML em PDF com Aspose.HTML
 
@@ -105,7 +99,7 @@ Antes de mergulharmos no código, certifique‑se de que você tem o seguinte:
 Você pode instalar a biblioteca com um único comando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Se você trabalha dentro de um ambiente virtual (altamente recomendado), ative‑o primeiro para manter as dependências organizadas.
@@ -285,8 +279,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Criar PDF a partir de HTML usando Aspose.HTML para Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

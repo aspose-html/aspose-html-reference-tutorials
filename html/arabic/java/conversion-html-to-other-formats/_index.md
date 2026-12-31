@@ -9,10 +9,6 @@ url: /ar/java/conversion-html-to-other-formats/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Java - التحويل - دروس تحويل HTML إلى صيغ أخرى
 
 في المشهد الرقمي سريع الحركة اليوم، القدرة على **convert HTML to PDF Java** وغيرها من الصيغ مباشرةً من تطبيقات Java الخاصة بك تُعدّ عامل تغيير كبير. سواء كنت بحاجة إلى تقارير قابلة للطباعة، أو أرشيفات دون اتصال، أو مستندات متعددة المنصات، فإن Aspose.HTML for Java يمنحك حلاً موثوقًا وعالي الجودة. يوجهك هذا الدليل عبر مجموعة كاملة من دروس التحويل، موضحًا بالضبط كيفية تحويل محتوى HTML وMarkdown وSVG إلى PDF وMHTML وXPS وصور، وأكثر.
@@ -341,10 +337,3 @@ XPS هو صيغة الطباعة الخاصة بمايكروسوفت. باستخ
 **آخر تحديث:** 2025-12-18  
 **تم الاختبار مع:** Aspose.HTML for Java 24.12  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

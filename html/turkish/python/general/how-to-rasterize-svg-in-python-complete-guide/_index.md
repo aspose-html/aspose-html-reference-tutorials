@@ -48,10 +48,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -61,10 +59,6 @@ tags:
 title: Python'da SVG'yi Rasterleştirme – Tam Kılavuz
 url: /tr/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da SVG'yi Rasterleştirme – Tam Kılavuz
 
@@ -77,12 +71,10 @@ Ayrıca **SVG boyutlarını değiştirme** konusuna değinecek, **vektörü rast
 Başlamadan önce, aşağıdakilere sahip olduğunuzdan emin olun:
 
 - Python 3.8 veya daha yeni (kütüphane 3.6+ destekler)
-- pip ile kurulabilir bir **Aspose.HTML for Python via .NET** kopyası (`pip install aspose-html`) – bu tek dış bağımlılıktır.
+- pip ile kurulabilir bir **Aspose.HTML for Python via .NET** kopyası (`pip install aspose-html-net`) – bu tek dış bağımlılıktır.
 - Rasterleştirmek istediğiniz bir SVG dosyası (herhangi bir vektör grafik yeterlidir).
 
 Hepsi bu. Ağır görüntü işleme paketleri, harici CLI araçları yok. Sadece Python ve tek bir paket.
-
-![How to rasterize SVG in Python – diagram of conversion process](https://example.com/placeholder-image.png "How to rasterize SVG in Python – diagram of conversion process")
 
 ## Adım 1: Aspose.HTML'i Kurun ve İçe Aktarın
 
@@ -90,7 +82,7 @@ Hepsi bu. Ağır görüntü işleme paketleri, harici CLI araçları yok. Sadece
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -271,8 +263,3 @@ Herhangi bir sorunla karşılaştıysanız veya ekleme fikirleriniz varsa, aşa�
 - [Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML ile .NET'te SVG Dokümanını PNG Olarak Render Etme](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML ile .NET'te SVG'yi PDF'e Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

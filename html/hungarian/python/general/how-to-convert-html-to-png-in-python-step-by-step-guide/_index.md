@@ -54,10 +54,6 @@ title: Hogyan konvertáljunk HTML-t PNG-re Pythonban – lépésről lépésre �
 url: /hu/python/general/how-to-convert-html-to-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PNG-re Pythonban – teljes programozási útmutató
 
 Ha **HTML-t PNG-re kell konvertálni**, ez az útmutató megbízható módot mutat be, hogyan teheted meg egyszerű Python segítségével. Akár statikus jelentést exportálsz, galéria számára bélyegképeket generálsz, vagy teszteléshez automatizálsz képernyőképeket, percek alatt egy teljes, futtatható megoldást kapsz.
@@ -299,8 +295,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML konvertálása PNG-re – Teljes Python útmutató](/html/english/python/general/convert-html-to-png-complete-python-guide/)
 - [HTML konvertálása PNG-re Pythonban – Teljes Streaming mentés útmutató](/html/english/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/)
 - [SVG konvertálása PNG-re Pythonban az Aspose.HTML használatával](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

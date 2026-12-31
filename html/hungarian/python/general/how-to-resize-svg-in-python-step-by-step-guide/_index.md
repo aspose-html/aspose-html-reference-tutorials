@@ -43,10 +43,6 @@ title: Hogyan méretezzük át az SVG-t Pythonban – Lépésről lépésre útm
 url: /hu/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzük át az SVG-t Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan méretezzük át az SVG-t** grafikus szerkesztő megnyitása nélkül? Talán van egy logód, amelynek 200 px szélesnek kell lennie egy webes bannerhez, vagy egy mobilalkalmazáshoz készítesz elő tucatnyi ikont. A jó hír? Mindezt Pythonban megteheted—nincs Photoshop, nincs Inkscape felhasználói felület, csak néhány sor kód.
@@ -244,8 +240,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [SVG képpé konvertálása .NET-ben az Aspose.HTML használatával](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [SVG PDF‑vé konvertálása .NET-ben az Aspose.HTML használatával](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [SVG dokumentum megjelenítése PNG‑ként .NET-ben az Aspose.HTML használatával](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

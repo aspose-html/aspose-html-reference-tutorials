@@ -61,10 +61,6 @@ title: Создание JPEG из Word – Полное руководство 
 url: /ru/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание JPEG из Word – Полное руководство C#
 
 Когда‑нибудь вам нужно было **создать JPEG из Word**, но вы не знали, какой API выбрать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда хотят встроить предварительный просмотр документа на веб‑сайт или создать миниатюры для email‑кампании.  
@@ -275,8 +271,3 @@ var document = new Document("protected.docx", loadOptions);
 - [convert docx to png – создание zip‑архива c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Как включить сглаживание при конвертации DOCX в PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Конвертация HTML в JPEG в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

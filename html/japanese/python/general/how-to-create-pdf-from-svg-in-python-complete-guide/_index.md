@@ -45,10 +45,6 @@ title: PythonでSVGからPDFを作成する方法 – 完全ガイド
 url: /ja/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGからPDFを作成する方法 – 完全ガイド
 
 If you need to **create PDF from SVG** quickly, this tutorial shows you exactly how. We'll walk through converting an SVG file to a PDF using a popular SVG‑to‑PDF converter, so you can embed vector graphics in reports, invoices, or e‑books without leaving your Python code.
@@ -60,14 +56,14 @@ You’ll learn how to **convert SVG to PDF**, manage scaling, preserve fonts, an
 | 要件 | 理由 |
 |------|------|
 | Python 3.8+ | ライブラリは最新のPythonランタイムを対象としています。 |
-| `aspose.svg` package | `SVGDocument`、`PdfSaveOptions`、`Converter` を提供します。`pip install aspose-svg` でインストールしてください。 |
+| `aspose.svg` package | `SVGDocument`、`PdfSaveOptions`、`Converter` を提供します。`pip install aspose-svg-net` でインストールしてください。 |
 | An SVG file (`vector.svg`) | 変換したい元のベクターグラフィックです。 |
 | Write permission to the output folder | **save SVG as PDF** に必要です。 |
 
 以下のコマンドでライブラリをインストールできます:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用して依存関係を分離しましょう。
@@ -262,8 +258,6 @@ if __name__ == "__main__":
 
 ### 期待されるコンソール出力
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -271,8 +265,3 @@ if __name__ == "__main__":
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Generate PDF from SVG with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Convierte SVG a PDF en .NET con Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

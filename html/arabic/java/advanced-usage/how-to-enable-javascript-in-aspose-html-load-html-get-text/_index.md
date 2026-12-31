@@ -50,10 +50,6 @@ title: كيفية استخراج النص من HTML في Java باستخدام �
 url: /ar/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على النص من HTML في جافا باستخدام مكتبة Aspose HTML
 
 في هذا الدرس ستتعلم **كيفية الحصول على النص من HTML في جافا** باستخدام مكتبة Aspose.HTML. سنستعرض تمكين JavaScript، تحميل ملف HTML يحتوي على سكريبتات، وأخيرًا استخراج نص العنصر من DOM المُعرض. في النهاية ستفهم أيضًا كيفية **load html javascript**، **extract element text java**، والحفاظ على أمان الصندوق الرمل.
@@ -300,10 +296,3 @@ public class JsSandbox {
 - [كيفية تمكين JavaScript في Aspose HTML تحميل HTML الحصول على النص](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

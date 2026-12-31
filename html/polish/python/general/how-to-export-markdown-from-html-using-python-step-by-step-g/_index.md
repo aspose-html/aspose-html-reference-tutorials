@@ -55,10 +55,6 @@ title: Jak wyeksportować markdown z HTML przy użyciu Pythona – przewodnik kr
 url: /pl/python/general/how-to-export-markdown-from-html-using-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować markdown z HTML przy użyciu Pythona – przewodnik krok po kroku
 
 Jeśli potrzebujesz **how to export markdown** z istniejącej strony HTML, ten przewodnik pokaże Ci gotowe rozwiązanie w Pythonie. Niezależnie od tego, czy dokumentujesz statyczną witrynę, migrujesz wpisy na blogu, czy budujesz pipeline treści, nauczysz się konwertować HTML na markdown, eksportować HTML jako markdown oraz zapisywać plik markdown w stylu python bez opuszczania IDE.
@@ -243,8 +239,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML na Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konwertuj HTML na Markdown w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konwertuj markdown na html – przewodnik Java z wyjściem PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

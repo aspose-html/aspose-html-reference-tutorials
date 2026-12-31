@@ -50,10 +50,6 @@ title: Cách Nén HTML và Chuyển Đổi Thành PNG – Hướng Dẫn C# Đ�
 url: /vi/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML và Render Thành PNG – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** trong khi vẫn có thể xem trước chúng dưới dạng hình ảnh chưa? Có thể bạn đang xây dựng một engine báo cáo cần đóng gói HTML có định dạng cùng với một thumbnail PNG nhanh. Trong hướng dẫn này, chúng ta sẽ đi qua từng bước—tạo một đoạn HTML có kiểu dáng, áp dụng định dạng **đậm gạch chân**, lưu toàn bộ thành một kho lưu trữ ZIP, và cuối cùng render HTML thành PNG để bạn có thể kiểm tra antialiasing và hinting.
@@ -175,8 +171,6 @@ Khi bạn mở `styled_output.png`, bạn sẽ thấy văn bản “Styled text�
 | `styled_output.zip` | Chứa `index.html` cùng bất kỳ tài nguyên nội tuyến nào (không có trong ví dụ đơn giản này). |
 | `styled_output.png` | PNG 800 × 600 hiển thị đoạn văn đậm‑gạch chân. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Văn bản thay thế hình ảnh*: **how to zip html example output**
 
 ## Bước 6: Kết thúc với thông báo Console thân thiện
@@ -238,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

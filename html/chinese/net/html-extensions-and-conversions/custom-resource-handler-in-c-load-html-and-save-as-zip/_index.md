@@ -21,10 +21,6 @@ title: C# 中的自定义资源处理程序 – 加载 HTML 并保存为 ZIP
 url: /zh/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义资源处理程序 – 从 URL 加载 HTML 并将 HTML 保存为 ZIP
 
 是否曾需要一个 **自定义资源处理程序** 来抓取实时页面，保存每个图片、脚本和样式表，然后将整个内容打包成整洁的 ZIP 文件？你并不孤单。在许多自动化项目中——比如离线阅读器、归档工具或测试套件——你会想要 **从 URL 加载 HTML**，捕获所有外部资源，然后 **将 HTML 保存为 ZIP**，且不在磁盘上留下临时文件。
@@ -209,8 +205,3 @@ class Program
 接下来可以尝试将 `MemoryStream` 换成基于文件的流，以处理更大的站点，或使用 `HtmlSaveOptions` 自定义输出布局。如果需要将 **下载带资源的 HTML** 转换为 PDF，也可以探索 Aspose.HTML 的 PDF 转换功能。
 
 祝编码愉快，愿你的归档始终整洁有序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

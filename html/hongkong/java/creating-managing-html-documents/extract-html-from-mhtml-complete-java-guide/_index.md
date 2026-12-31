@@ -21,10 +21,6 @@ title: 從 MHTML 中提取 HTML – 完整 Java 指南
 url: /zh-hant/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 MHTML 中提取 HTML – 完整 Java 指南
 
 是否曾需要**從 MHTML 提取 HTML**，卻不知從何開始？也許你收到了一封已封存的電郵（`.mht`），想要取得乾淨的正文以供網頁預覽，或是你正在編寫一個遷移腳本，將舊有的封存檔案轉換為現代的 HTML 頁面。無論哪種情況，問題都是相同的：你手上有一個單一檔案的網頁封存檔，需要將其中的原始 HTML 標記取出。
@@ -207,8 +203,3 @@ Files.writeString(
 - 結合 **Apache POI**，將清理後的 HTML 嵌入 Word 或 PDF 文件。
 
 對特定邊緣情況有疑問，或想分享你如何擴充此腳本？在下方留下評論吧——祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

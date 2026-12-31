@@ -47,10 +47,6 @@ title: Erstelle ein animiertes GIF aus SVG – Schritt‑für‑Schritt Java‑A
 url: /de/java/conversion-html-to-various-image-formats/create-animated-gif-from-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animiertes GIF aus SVG erstellen – Komplettes Java‑Tutorial
 
 Haben Sie sich jemals gefragt, wie man **animiertes GIF aus SVG** erstellt, ohne sich mit Dutzenden von Befehlszeilen‑Tools herumzuschlagen? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie eine leichte Animation für ein Web‑Banner oder eine E‑Mail‑Signatur benötigen, ihr Artwork jedoch als scharfes SVG‑Vektorformat vorliegt. Die gute Nachricht? Mit ein paar Zeilen Java und der Aspose.HTML‑Bibliothek können Sie **SVG in animiertes GIF** im Handumdrehen **konvertieren**.
@@ -257,17 +253,10 @@ Wenn Sie tiefer einsteigen möchten, schauen Sie sich die Aspose‑Dokumentation
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [svg to png java – SVG in Bild mit Aspose.HTML for Java konvertieren](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG‑Dokumente in Aspose.HTML for Java erstellen und verwalten](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Wie man GIF aus HTML mit Aspose.HTML for Java erstellt](/html/english/java/converting-html-to-various-image-formats/convert-html-to-gif/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

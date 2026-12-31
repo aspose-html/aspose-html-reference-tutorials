@@ -25,10 +25,6 @@ title: HTML'yi Bellekte PNG ve ZIP Olarak Render Et – Tam C# Rehberi
 url: /tr/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye ve ZIP'e Bellekte Render Et – Tam C# Kılavuzu
 
 Hiç **HTML'yi PNG'ye render** etmeniz gerekti ve kaynağı varlıklarıyla birlikte paketlemeniz gerekti mi? Belki bir küçük resim hizmeti, bir e-posta önizleme oluşturucu veya kendi içinde bir HTML paketi gönderen bir raporlama aracı oluşturuyorsunuzdur. Senaryon ne olursa olsun, sıkıntı genellikle aynı: bir işaretleme dizesine sahipsiniz, ona stil vermek istiyorsunuz, bir raster görüntüye ihtiyacınız var ve dosya sistemine dokunmadan her şeyi ziplemek istiyorsunuz.
@@ -226,8 +222,3 @@ class Program
 Tam bir **render html to png** iş akışını, aynı anda **bellekte zip oluştur**, **html'yi dizeden yükle**, **kalın stil html ekle** ve **html'yi zip olarak kaydet** adımlarıyla yürüttük. Kod kendi içinde bağımsızdır, sadece Aspose.HTML ve .NET temel sınıf kitaplığını kullanır ve hem raster hem de arşiv çıktısını gösterir.
 
 Sonraki adımlar? PNG'yi JPEG ile değiştirin, CSS dönüşümleriyle deney yapın veya ZIP'i doğrudan bir HTTP yanıtına akıtıp indirme uç noktası oluşturun. Aynı arşive birden fazla HTML sayfası da ekleyebilirsiniz—sadece ek `Document` nesneleri oluşturup aynı `resourceHandler
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

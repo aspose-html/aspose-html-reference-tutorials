@@ -26,10 +26,6 @@ title: HTML generálása JavaScriptből Java‑ban – Teljes lépésről‑lép
 url: /hu/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML generálása JavaScript‑ből – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **generate HTML from JavaScript**-re, miközben egy tiszta Java környezetben futtatsz? Lehet, hogy egy fej nélküli scraper‑t, PDF generátort építesz, vagy csak egy kódrészletet szeretnél tesztelni böngésző megnyitása nélkül. Ebben az útmutatóban pontosan ezt mutatjuk be – az Aspose.HTML for Java használatával, hogy aszinkron szkriptet futtassunk, JSON‑t lekérjünk, majd **save HTML document Java**‑stílusban mentsük el.
@@ -234,8 +230,3 @@ Innen tovább:
 - Ennek a folyamatnak a beépítése egy web‑szolgáltatásba, amely előre renderelt HTML pillanatképeket ad vissza.
 
 Próbáld ki, állítsd be a timeout‑ot, cseréld ki az API végpontot, vagy adj hozzá CSS‑t – a lehetőségeid csak a képzeleted által korlátozottak. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

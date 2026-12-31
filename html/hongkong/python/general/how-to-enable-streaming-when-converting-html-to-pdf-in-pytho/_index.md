@@ -48,10 +48,6 @@ title: 如何在 Python 中將 HTML 轉換為 PDF 時啟用串流
 url: /zh-hant/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中將 HTML 轉換為 PDF 時啟用串流
 
 如果您需要在大型 HTML‑to‑PDF 轉換過程中 **how to enable streaming**，本指南將向您展示具體步驟。啟用串流可避免將整個文件載入記憶體，這在將 HTML 轉換為 PDF 以處理大型檔案時至關重要。
@@ -217,8 +213,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.HTML for Java 於 Java 中將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [為平行 HTML 轉 PDF 建立固定執行緒池](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [如何在 Aspose HTML 中啟用 JavaScript – 載入 HTML 並取得文字](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

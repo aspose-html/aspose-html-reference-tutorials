@@ -60,10 +60,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων σε C# 
 url: /el/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένος Διαχειριστής Πόρων σε C# – Πώς να Δημιουργήσετε ZIP από HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να δημιουργήσετε έναν **προσαρμοσμένο διαχειριστή πόρων** που μετατρέπει ένα έγγραφο HTML σε ένα κομψό αρχείο ZIP; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να συσκευάσουν μια σελίδα HTML μαζί με το CSS, τις εικόνες και τα scripts της για χρήση εκτός σύνδεσης. Τα καλά νέα; Με το Aspose.HTML μπορείτε να το κάνετε με λίγες γραμμές κώδικα C#—και έχετε πλήρη έλεγχο πάνω στο πού θα τοποθετηθεί κάθε πόρος.
@@ -304,8 +300,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

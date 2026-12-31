@@ -21,10 +21,6 @@ title: 在 C# 中从 HTML 创建图像 – 完整分步指南
 url: /zh/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从 HTML 创建图像 – 完整分步指南
 
 是否曾经需要**从 HTML 创建图像**，但不确定该选哪个库？你并不孤单。许多开发者在想把网页样式的报告转换为用于电子邮件附件或缩略图的 PNG 时，都会遇到同样的难题。  
@@ -224,8 +220,3 @@ HTML rendered and saved to memory stream.
 现在你已经掌握了在 C# 中使用 Aspose.HTML **从 HTML 创建图像** 的方法，了解了如何 **将 HTML 渲染为图像**、**将 HTML 转换为 PNG**，以及在没有中间磁盘写入的情况下 **将流写入文件** 的正确做法。该方案简洁、完全托管，并且跨平台运行。
 
 试一试，调整尺寸，尝试 JPEG，或将代码接入 Web 服务——可能性无限。如果遇到任何问题，欢迎留言；祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

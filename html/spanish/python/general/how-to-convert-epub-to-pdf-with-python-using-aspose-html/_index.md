@@ -36,10 +36,6 @@ title: Cómo convertir EPUB a PDF con Python usando Aspose.HTML
 url: /es/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir EPUB a PDF con Python usando Aspose.HTML
 
 Si necesitas **convertir EPUB a PDF** rápidamente, este tutorial te muestra los pasos exactos. Aprenderás cómo generar PDF a partir de archivos EPUB, ejecutar una conversión única y escalar el proceso a un flujo de trabajo por lotes de EPUB a PDF.
@@ -54,7 +50,7 @@ Convertir libros electrónicos es una tarea frecuente para desarrolladores que c
 * El paquete `aspose.html`, que instalas con pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Usa un entorno virtual (`python -m venv venv`) para mantener las dependencias aisladas de otros proyectos.
@@ -205,8 +201,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir EPUB a PDF con Java – Usando Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Convertir EPUB a PDF en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convertir EPUB a PDF e Imágenes con Aspose.HTML para Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

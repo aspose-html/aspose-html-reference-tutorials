@@ -73,10 +73,6 @@ url: /ko/java/conversion-html-to-other-formats/convert-html-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 XPS로 변환하기 - Aspose.HTML for Java
 
 If you need to **HTML을 XPS로 변환** quickly and reliably, you’ve come to the right place. In this tutorial we’ll walk through the entire process—starting from loading an HTML file in Java, configuring Aspose.HTML save options, and finally producing a pixel‑perfect XPS document that prints exactly the same on every device. By the end you’ll have a reusable snippet that works in headless server environments and can be extended to batch‑process thousands of pages.
@@ -201,15 +197,8 @@ A: 예, 전체 Unicode 지원이 내장되어 있어 모든 언어의 문자를 
 **테스트 환경:** Aspose.HTML for Java 24.12 (latest release)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [HTML을 PDF로 변환하는 방법 (Java) – Aspose.HTML for Java 사용](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML을 XPS로 변환하고 Aspose.HTML for Java로 XPS 페이지 크기 조정](/html/java/advanced-usage/adjust-xps-page-size/)
 - [Aspose.HTML for Java에서 URL로부터 HTML 문서 로드](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

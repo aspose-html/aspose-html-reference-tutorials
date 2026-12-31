@@ -30,10 +30,6 @@ title: Comment activer le streaming dans Aspose HTML pour Python – Guide compl
 url: /fr/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer le streaming dans Aspose HTML pour Python – Guide complet
 
 Vous vous êtes déjà demandé **comment activer le streaming** lorsque vous travaillez avec de gros fichiers HTML en Python ? Dans de nombreux projets réels, vous atteindrez les limites de mémoire dès que vous essayerez de charger ou d’enregistrer une page volumineuse, et c’est là que le streaming intervient pour sauver la situation.  
@@ -43,19 +39,17 @@ Dans ce tutoriel, nous parcourrons les étapes exactes pour **charger un documen
 ## Prérequis
 
 - Python 3.8+ (la dernière série 3.x est préférée)  
-- paquet `aspose.html` installé (`pip install aspose-html`)  
+- paquet `aspose.html` installé (`pip install aspose-html-net`)  
 - Un espace disque modeste pour les fichiers d’entrée et de sortie  
 
 Si vous avez tout cela, plongeons‑y.
-
-![Diagramme montrant le flux de travail du streaming – comment activer le streaming dans l’exemple Aspose HTML Python](https://example.com/placeholder.png "comment activer le streaming dans l’exemple Aspose HTML Python")
 
 ## Étape 1 : Installer et importer Aspose.HTML
 
 Avant d’exécuter du code, vous avez besoin de la bibliothèque. Ouvrez un terminal et tapez :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ensuite, importez les classes que nous allons utiliser :
@@ -159,8 +153,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer un document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Enregistrer un document HTML dans un fichier dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Comment modifier l’arbre d’un document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

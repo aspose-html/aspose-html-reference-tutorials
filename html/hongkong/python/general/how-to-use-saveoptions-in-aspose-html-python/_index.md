@@ -47,10 +47,6 @@ title: 如何在 Aspose.HTML（Python）中使用 SaveOptions
 url: /zh-hant/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML (Python) 中使用 SaveOptions
 
 如何在 Aspose.HTML for Python 中使用 SaveOptions 是許多開發者在處理大型 HTML 檔案時常問的問題。如果你需要 **轉換大型 HTML 頁面** 同時緊密控制 **套用資源處理**，你來對地方了。  
@@ -64,7 +60,7 @@ url: /zh-hant/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ## 需要的環境
 
 - **Python 3.8+**（程式碼使用型別提示，但在任何近期版本皆可執行）  
-- **Aspose.HTML for Python via .NET** – 使用 `pip install aspose-html` 安裝  
+- **Aspose.HTML for Python via .NET** – 使用 `pip install aspose-html-net` 安裝  
 - 一個 **大型 HTML 檔案**（範例使用 `big_page.html`）  
 - 足夠的磁碟空間以存放輸出檔案  
 
@@ -235,8 +231,3 @@ Saved html to 'YOUR_DIRECTORY/big_page_processed.html'. Size reduced by 42.57%.
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 MHTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [如何使用 Aspose 渲染 HTML 為 PNG – 步驟說明](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

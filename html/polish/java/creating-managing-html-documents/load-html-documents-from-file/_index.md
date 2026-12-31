@@ -15,10 +15,6 @@ url: /pl/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować pliki HTML w Javie przy użyciu Aspose.HTML
 
 ## Wprowadzenie
@@ -103,29 +99,21 @@ Wsparcie znajdziesz na [forum Aspose](https://forum.aspose.com/c/html/29).
 ### Jak mogę kupić licencję na Aspose.HTML?  
 Licencję możesz zakupić na [stronie zakupu Aspose](https://purchase.aspose.com/buy).
 
-## Najczęściej zadawane pytania
-**Q: Czy mogę załadować ciąg HTML zamiast pliku?**  
-A: Tak, możesz zainicjować `HTMLDocument` przy użyciu `String` lub `InputStream` zawierającego kod HTML.
+### Czy mogę załadować ciąg HTML zamiast pliku?
+Tak, możesz zainicjować `HTMLDocument` przy użyciu `String` lub `InputStream` zawierającego kod HTML.
 
-**Q: Czy Aspose.HTML obsługuje wykonywanie CSS i JavaScript?**  
-A: Pełni analizuje CSS pod kątem obliczeń układu, ale nie wykonuje JavaScriptu. Jeśli wymagana jest egzekucja skryptów, użyj przeglądarki headless.
+### Czy Aspose.HTML obsługuje wykonywanie CSS i JavaScript?
+Pełni analizuje CSS pod kątem obliczeń układu, ale nie wykonuje JavaScriptu. Jeśli wymagana jest egzekucja skryptów, użyj przeglądarki headless.
 
-**Q: Jak mogę przekonwertować załadowany HTML na PDF?**  
-A: Po załadowaniu użyj `com.aspose.html.rendering.pdf.PdfSaveOptions` wraz z metodą `document.save()`, aby wygenerować plik PDF.
+### Jak mogę przekonwertować załadowany HTML na PDF?
+Po załadowaniu użyj `com.aspose.html.rendering.pdf.PdfSaveOptions` wraz z metodą `document.save()`, aby wygenerować plik PDF.
 
-**Q: Czy można modyfikować DOM po załadowaniu?**  
-A: Oczywiście. Możesz używać standardowych metod DOM, takich jak `getElementById`, `createElement` i `appendChild` na obiekcie `HTMLDocument`.
+### Czy można modyfikować DOM po załadowaniu?
+Oczywiście. Możesz używać standardowych metod DOM, takich jak `getElementById`, `createElement` i `appendChild` na obiekcie `HTMLDocument`.
 
-**Q: Jakie są kwestie pamięci przy dużych plikach HTML?**  
-A: Dla bardzo dużych plików rozważ ładowanie dokumentu w trybie strumieniowym lub zwiększenie rozmiaru sterty JVM.
+### Jakie są kwestie pamięci przy dużych plikach HTML?
+Dla bardzo dużych plików rozważ ładowanie dokumentu w trybie strumieniowym lub zwiększenie rozmiaru sterty JVM.
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-05-04  
+**Testowano z:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

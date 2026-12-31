@@ -46,10 +46,6 @@ title: converti html in pdf python – converti html di grandi dimensioni in pdf
 url: /it/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to pdf python – guida completa
 
 Se hai bisogno di **convert html to pdf python** per un report web o una fattura, questa guida ti mostra come farlo con Aspose.HTML. Quando il documento di origine contiene molte risorse nidificate, imparerai anche a **convert large html to pdf** senza esaurire la memoria o raggiungere i limiti di ricorsione.
@@ -60,7 +56,7 @@ Nelle sezioni seguenti vedrai lo script completo e eseguibile, comprenderai perc
 
 - Python 3.8 o versioni successive installate  
 - Una licenza attiva di Aspose.HTML per Python (o una prova gratuita)  
-- Il pacchetto `aspose-html` installato (`pip install aspose-html`)  
+- Il pacchetto `aspose-html` installato (`pip install aspose-html-net`)  
 - Una cartella che contiene il file HTML che desideri convertire (ad es., `big.html`)  
 
 Questi requisiti garantiscono che il codice venga eseguito su Windows, macOS o Linux senza configurazioni aggiuntive.
@@ -71,7 +67,7 @@ Per prima cosa, installa la libreria e importa le classi che eseguono la convers
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -267,8 +263,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
 - [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converti HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

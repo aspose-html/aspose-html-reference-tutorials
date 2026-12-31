@@ -22,10 +22,6 @@ title: 使用 Aspose 在 Java 中查询 XPath – 步骤指南
 url: /zh/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose 查询 xpath – 完整指南
 
 有没有想过在 Java 程序中 **如何查询 xpath** 而不引入笨重的 DOM 库？你并不孤单。许多开发者需要读取 HTML 文件 java，定位特定元素，然后计数链接或遍历 NodeList java——全部以干净、类型安全的方式进行。  
@@ -215,8 +211,3 @@ Aspose 会一次性解析整个文档并缓存 DOM。XPath 查询的时间复杂
 接下来可以尝试提取其他属性（如 `data-id`），将选择器改为定位 `<section>` 元素，或实验 `position()` 等 XPath 函数进行分页。相同的模式可以从小片段扩展到完整的网页抓取工具。
 
 有新思路想分享吗？留下评论，或在 GitHub 上 fork 代码并提交 Pull Request。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

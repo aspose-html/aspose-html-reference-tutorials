@@ -23,10 +23,6 @@ title: Gör text fet och kursiv i C# – Snabb guide till styling av HTML
 url: /sv/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gör text fet kursiv i C# – Snabbguide för att styla HTML
 
 Har du någonsin behövt **göra text fet kursiv** i en HTML‑fil från en C#‑applikation? Du är inte ensam; det är en vanlig begäran när man genererar rapporter, e‑post eller dynamiska webb‑snuttar. Den goda nyheten? Du kan åstadkomma det på bara några rader med Aspose.HTML.
@@ -227,8 +223,3 @@ Har du fler frågor om HTML‑manipulering i C#? Känn dig fri att utforska rela
 ---
 
 ![exempel på fet kursiv text](image.png "Skärmbild som visar ett stycke renderat i fet och kursiv stil efter att stilen har tillämpats")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

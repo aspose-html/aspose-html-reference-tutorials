@@ -48,10 +48,6 @@ title: Pythonでリンク付きHTMLをMarkdownに変換する方法
 url: /ja/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でリンク付き HTML を Markdown に変換する方法
 
 HTML を **Markdown に変換** したい場合、この記事ではハイパーリンクと段落構造を保持しながら迅速に変換する手順を示します。また、**リンクを含める方法** も紹介し、生成された Markdown が自然に読めるようにします。
@@ -67,7 +63,7 @@ HTML を **Markdown に変換** したい場合、この記事ではハイパー
 pip を使って Aspose.HTML パッケージをインストールできます。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用して依存関係を分離しましょう。
@@ -238,8 +234,3 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 - [Aspose の使用方法 – HTML を Markdown に変換しリンクを抽出する](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [リンクをエクスポートする方法: Aspose.Words で HTML を Markdown に変換](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Aspose で HTML を Markdown に変換 – 完全 Python ガイド](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

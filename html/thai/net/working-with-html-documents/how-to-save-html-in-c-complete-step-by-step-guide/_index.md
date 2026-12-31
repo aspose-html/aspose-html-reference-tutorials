@@ -22,10 +22,6 @@ title: วิธีบันทึก HTML ใน C# – คู่มือข�
 url: /th/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **how to save html** จาก `HTMLDocument` โดยไม่ต้องสัมผัสระบบไฟล์หรือไม่? บางทีคุณอาจกำลังสร้างเว็บ‑service ที่ต้องส่ง markup ที่สร้างขึ้นเป็น response, หรือคุณแค่ต้องการเก็บทุกอย่างในหน่วยความจำเพื่อการทดสอบ ไม่ว่ากรณีใด คุณมาถูกที่แล้ว
@@ -237,8 +233,3 @@ A: สำหรับเอกสารขนาดใหญ่มากอา�
 มีสถานการณ์อื่นที่คุณสนใจไหม? แสดงความคิดเห็นได้เลย และขอให้เขียนโค้ดสนุก! 
 
 ![ตัวอย่างการบันทึก HTML](/images/save-html.png "ภาพประกอบการบันทึก HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

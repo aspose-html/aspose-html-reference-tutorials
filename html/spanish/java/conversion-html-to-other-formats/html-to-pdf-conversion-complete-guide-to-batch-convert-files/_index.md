@@ -25,10 +25,6 @@ title: Conversión de HTML a PDF – Guía completa para convertir archivos por 
 url: /es/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – Tutorial de Conversión por Lotes con Todas las Funcionalidades
 
 ¿Alguna vez necesitaste **html to pdf conversion** para docenas de archivos y te preguntaste si tienes que ejecutar un proceso separado para cada uno? Ese es un punto de dolor común, especialmente cuando el mismo proyecto también requiere convertir gráficos SVG a imágenes PNG o convertir e‑books a documentos Word. En esta guía te mostraremos **cómo batch convert** un conjunto mixto de documentos con un solo programa Java limpio.  
@@ -223,8 +219,6 @@ Aspose.HTML escribe mensajes de diagnóstico en la consola por defecto. Puedes r
 
 ## Visión general visual
 
-![diagrama de conversión por lotes html to pdf conversion](https://example.com/batch-diagram.png "Diagrama que muestra cómo html to pdf conversion, svg to png conversion y epub to docx conversion se encolan y procesan juntos")
-
 *Texto alternativo de la imagen:* **html to pdf conversion** diagrama de lote que ilustra múltiples tipos de archivos procesados en una ejecución.
 
 ## Conclusión
@@ -234,8 +228,3 @@ Ahora tienes un ejemplo completo y listo para producción que demuestra **html t
 ¿Listo para el siguiente paso? Prueba agregar marcas de agua PDF, comprimir la salida PNG, o integrar este trabajo por lotes en un microservicio Spring Boot. El mismo patrón escala—solo sigue encolando trabajos y deja que el motor de lotes haga el trabajo pesado.
 
 Si encuentras algún problema o tienes ideas para mejoras adicionales, no dudes en dejar un comentario abajo. ¡Feliz codificación y disfruta de la simplicidad de la conversión por lotes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

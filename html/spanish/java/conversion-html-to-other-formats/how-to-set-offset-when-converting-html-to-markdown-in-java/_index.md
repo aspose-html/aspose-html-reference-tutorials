@@ -22,10 +22,6 @@ title: Cómo establecer el desplazamiento al convertir HTML a Markdown en Java
 url: /es/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el desplazamiento al convertir HTML a Markdown en Java
 
 ¿Alguna vez te has preguntado **cómo establecer el desplazamiento** para que tus encabezados queden alineados justo después de *convertir HTML a markdown*? No estás solo. Muchos desarrolladores se topan con un problema cuando el Markdown generado comienza con `#` en lugar de `##`, especialmente cuando el HTML de origen ya usa encabezados de nivel superior. En este tutorial recorreremos todo el proceso: cargar un archivo HTML, ajustar el desplazamiento del nivel de encabezado, convertirlo y, finalmente, **guardar el archivo markdown**.
@@ -49,8 +45,6 @@ Si ya los tienes, genial—continuemos. Si no, solo agrega la siguiente dependen
 ```
 
 > **Consejo profesional:** Aspose ofrece una licencia de prueba gratuita; puedes reemplazar la clave comercial más adelante sin cambiar ningún código.
-
-![Cómo establecer el desplazamiento en la conversión de HTML a Markdown](https://example.com/placeholder-image.png "cómo establecer el desplazamiento")
 
 ## Cómo establecer el desplazamiento en el proceso de conversión
 
@@ -178,8 +172,3 @@ Cada uno de estos temas amplía naturalmente el flujo *html to markdown java* y 
 ### TL;DR
 
 Cubimos **cómo establecer el desplazamiento** usando `MarkdownSaveOptions`, demostramos un ejemplo completo de *convert html to markdown* y mostramos cómo **guardar el archivo markdown** de forma segura. Con estos pasos puedes transformar de manera fiable contenido HTML en Markdown limpio y con jerarquía correcta directamente desde Java. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

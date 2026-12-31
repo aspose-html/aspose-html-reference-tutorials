@@ -7,10 +7,6 @@ weight: 13
 url: /fr/net/rendering-html-documents/render-mhtml-as-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre MHTML en XPS dans .NET avec Aspose.HTML
 
 ## Introduction
@@ -106,9 +102,3 @@ Vous pouvez demander de l'aide et de l'assistance à la communauté Aspose.HTML 
 
 ### Puis-je acheter une licence temporaire pour Aspose.HTML pour .NET ?
  Oui, vous pouvez obtenir une licence temporaire à partir de la page d'achat[ici](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

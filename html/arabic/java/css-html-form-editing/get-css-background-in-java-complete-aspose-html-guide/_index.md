@@ -32,10 +32,6 @@ title: الحصول على خلفية CSS في Java – دليل Aspose.HTML ا�
 url: /ar/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على خلفية CSS في Java – دليل Aspose.HTML الكامل
 
 هل احتجت يومًا إلى **الحصول على خلفية CSS** لعنصر أثناء معالجة HTML على جانب الخادم؟ ربما تقوم بإنشاء مولد PDF، أو أداة استخراج ويب، أو تريد فقط التحقق من الأنماط. في Java، تجعل مكتبة Aspose.HTML هذا الأمر سهلًا. في هذا الدرس سنقوم **بتحميل مستند HTML Java**، استخراج النمط المحسوب، و **استرجاع لون الخلفية** بالإضافة إلى **استرجاع حجم الخط** — كل ذلك في بضع أسطر.
@@ -272,8 +268,3 @@ Font size (computed): 18px
 - [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [إنشاء مستند HTML Java مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

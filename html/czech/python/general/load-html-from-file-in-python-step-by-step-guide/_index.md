@@ -36,10 +36,6 @@ title: Načtení HTML ze souboru v Pythonu – krok za krokem
 url: /cs/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení HTML ze souboru v Pythonu – krok za krokem
 
 Pokud potřebujete **načíst html ze souboru v Pythonu**, tento návod vám ukáže přesně jak. Také se naučíte, jak **číst html soubor pomocí pythonu**, načíst html z URL a **vytvořit htmldocument z řetězce**, abyste mohli pracovat s jakýmkoli zdrojem HTML obsahu.
@@ -204,8 +200,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

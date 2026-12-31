@@ -47,10 +47,6 @@ title: Cách phân tích HTML với giới hạn độ sâu bằng Python
 url: /vi/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phân tích HTML với giới hạn độ sâu bằng Python
 
 Nếu bạn cần **how to parse html** từ một báo cáo lớn, bước đầu tiên là tải tài liệu HTML với một lớp bảo vệ ngăn chặn việc lồng sâu quá mức. Hướng dẫn này sẽ chỉ cho bạn cách tải một tài liệu HTML, đặt độ sâu xử lý tối đa, và **prevent infinite recursion** khi các tài nguyên tham chiếu lẫn nhau.
@@ -215,8 +211,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

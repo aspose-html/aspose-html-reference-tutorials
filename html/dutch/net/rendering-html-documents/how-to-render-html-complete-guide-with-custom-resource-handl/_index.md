@@ -22,10 +22,6 @@ title: Hoe HTML te renderen – Complete gids met aangepaste resourcehandler
 url: /nl/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te Renderen – Complete Gids met Custom Resource Handler
 
 Heb je je ooit afgevraagd **hoe HTML te renderen** naar een bitmap zonder zelf een browserengine te jongleren? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een snelle screenshot van een dynamische pagina nodig hebben voor e‑mails, rapporten of miniatuurafbeeldingen. Het goede nieuws? Met Aspose.HTML kun je elke HTML‑string omzetten naar een afbeelding—geen UI, geen headless Chrome, alleen pure C#‑code.
@@ -140,8 +136,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 You’ll get a `demo.png` that looks roughly like:
 
-![voorbeeld van hoe html te renderen output](https://example.com/assets/render-html-output.png "voorbeeld van hoe html te renderen output")
-
 *Alt‑tekst:* **voorbeeld van hoe html te renderen output** – een klein bitmap‑beeld dat de gerenderde HTML‑snippet toont.
 
 ## HTML naar Afbeelding Conversie – Veelvoorkomende Valkuilen & Tips
@@ -211,8 +205,3 @@ We hebben **hoe HTML te renderen** naar een bitmap volledig in het geheugen beha
 Klaar voor de volgende stap? Probeer de PNG‑output te vervangen door een JPEG, experimenteer met verschillende paginagroottes, of koppel de handler aan een cache‑laag zodat herhaalde renders direct zijn. De mogelijkheden zijn eindeloos wanneer je elke resource zelf beheert.
 
 Heb je vragen of een cool use‑case die je wilt delen? Laat een reactie achter hieronder, en happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

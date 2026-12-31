@@ -23,10 +23,6 @@ title: 自定义资源处理程序 – 使用 C# 将网页转换为 ZIP
 url: /zh/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # custom resource handler – 将网页转换为 ZIP（C#）
 
 有没有需要过 **custom resource handler** 来抓取实时页面并将所有资源存入单个 ZIP 文件的情况？是的，这在我们想要归档营销登录页或提供帮助文章的离线副本时经常会遇到。好消息是？使用 Aspose.HTML，你可以仅用几行 C# **convert URL to zip**——无需外部工具，也无需手动压缩。
@@ -269,8 +265,3 @@ class Program
 ## 总结
 
 我们已经演示了 **custom resource handler** 如何将任意实时 URL 转换为整洁的 ZIP 包——本质上是一个仅用几行 C# 代码构建的 **download webpage zip** 实用工具。该方法是
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

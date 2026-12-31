@@ -51,10 +51,6 @@ title: วิธีเปิดใช้งานการแอนตี้เ�
 url: /th/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน antialiasing ขณะเรนเดอร์ HTML เป็น PNG
 
 หากคุณต้องการ **วิธีเปิดใช้งาน antialiasing** เมื่อแปลงหน้าเว็บเป็นไฟล์บิตแมพ คู่มือนี้จะแสดงขั้นตอนที่แน่นอน เมื่อจบการสอนคุณจะสามารถ **เรนเดอร์ HTML เป็น PNG** ใส่สไตล์ฟอนต์ตัวหนา‑และ‑เอียง และสร้างภาพคุณภาพสูงจากเอกสาร HTML ใด ๆ
@@ -236,8 +232,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

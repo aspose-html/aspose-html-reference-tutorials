@@ -40,7 +40,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -64,10 +64,6 @@ title: Μετατροπή HTML σε JPEG και αποθήκευση Memory Stre
 url: /el/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Μετατροπή HTML σε JPEG και αποθήκευση ροής μνήμης σε αρχείο χρησιμοποιώντας το Aspose.HTML για Java
 
@@ -145,8 +141,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Βήμα 5: Εγγραφή της Ροής σε Φυσικό Αρχείο
 Τέλος, χρησιμοποιήστε `FileOutputStream` μαζί με `Files.copy` για να αποθηκεύσετε τα bytes JPEG στο δίσκο ως `output.jpg`. Αυτό το βήμα είναι το μόνο σημείο όπου το σύστημα αρχείων εμπλέκεται.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Κοινά Προβλήματα και Λύσεις
 - **Σφάλματα Out‑Of‑Memory σε μεγάλα HTML** – Αυξήστε το heap της JVM (`-Xmx2g`) ή μεταβείτε σε άμεση έξοδο αρχείου χρησιμοποιώντας `FileStreamProvider`.  
 - **Λείπουν γραμματοσειρές ή CSS** – Βεβαιωθείτε ότι τα αρχεία γραμματοσειρών είναι προσβάσιμα στο classpath ή ορίστε έναν προσαρμοσμένο `ResourceResolver`.  
@@ -174,22 +168,15 @@ A: Κατεβάστε μια δοκιμαστική έκδοση από την [
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-06-19  
+**Δοκιμή με:** Aspose.HTML 23.12 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 
 - [Διαχείριση Δεδομένων και Ροών στην Aspose.HTML για Java](/html/java/data-handling-stream-management/)
 - [Μετατροπή HTML σε PNG με Aspose.HTML Message Handlers σε Java](/html/java/configuring-environment/use-message-handlers/)
 - [Αποθήκευση HTML Εγγράφου σε Αρχείο στην Aspose.HTML για Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

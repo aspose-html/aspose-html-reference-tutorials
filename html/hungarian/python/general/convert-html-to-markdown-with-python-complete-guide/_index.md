@@ -55,10 +55,8 @@ schemas:
     question: Can I convert multiple HTML files in one go?
   - answer: Swap `MarkdownSaveOptions.Formatter.GIT` with `MarkdownSaveOptions.Formatter.GITHUB`.
     question: What if I need GitHub flavored markdown instead?
-  - answer: 'Aspose offers a 30‑day evaluation license. For production you’ll need
-      a paid license, but the API itself is stable and well‑documented. --- ## Conclusion
-      We’ve just shown you how to **convert HTML to markdown** in Python, leveraging
-      a robust **python html markdown library** and configuring it for **'
+  - answer: Aspose offers a 30‑day evaluation license. For production you’ll need
+      a paid license, but the API itself is stable and well‑documented.
     question: Is there a free tier for Aspose.HTML?
   type: FAQPage
 tags:
@@ -68,10 +66,6 @@ tags:
 title: HTML átalakítása Markdown-re Python segítségével – Teljes útmutató
 url: /hu/python/general/convert-html-to-markdown-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML konvertálása Markdown-re Python‑ban – Teljes útmutató
 
@@ -104,7 +98,7 @@ Mielőtt a kódba merülnénk, tisztázzuk, miért érdemes a GitLab saját mark
 Először is szükséged van a **python html markdown library**‑ra, amely a konverziót hajtja végre. A csomag a `pip`‑en keresztül érhető el, és a robusztus Aspose.HTML .NET motorra épül.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Miért fontos ez a lépés:** A könyvtár nélkül saját HTML‑parsert kellene írnod, ami hibára hajlamos és időigényes. Az Aspose alapból kezeli a szélsőséges eseteket, mint a beágyazott táblázatok, beágyazott stílusok és hibás címkék.
@@ -311,8 +305,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Markdown to HTML Java – Átalakítás Aspose.HTML‑vel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML konvertálása Markdown-re Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown-re .NET‑ben Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

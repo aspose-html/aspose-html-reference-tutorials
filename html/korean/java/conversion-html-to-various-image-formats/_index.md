@@ -9,10 +9,6 @@ url: /ko/java/conversion-html-to-various-image-formats/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 다양한 이미지 형식으로 변환하는 튜토리얼
 
 HTML을 **convert HTML to GIF**하고 BMP, JPEG, PNG, TIFF와 같은 다른 이미지 형식으로 변환하려고 하시나요? **Aspose.HTML for Java**를 사용하면 몇 줄의 코드만으로 HTML 문서를 고품질 이미지로 변환할 수 있습니다. 이 튜토리얼에서는 전체 과정을 안내하고, 각 형식이 필요한 이유를 설명하며, 프로젝트에 복사해 사용할 수 있는 실용적인 예제를 보여드립니다.
@@ -180,7 +176,6 @@ Aspose.HTML for Java를 사용해 HTML을 TIFF로 쉽게 변환하는 방법을 
 Aspose.HTML for Java를 사용해 HTML을 WebP로 변환합니다. HTML 문서를 WebP 이미지로 손쉽게 변환하는 포괄적인 튜토리얼입니다.
 ### [Aspose HTML을 사용하여 웹 페이지 스크린샷 캡처 – Java 가이드](./how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/)
 
-
 ### [Java에서 SVG를 PNG로 변환 – 완전한 단계별 가이드](./create-png-from-svg-in-java-complete-step-by-step-guide/)
 ### [HTML을 PNG로 변환할 때 DPI 설정 방법 – 완전 가이드](./how-to-set-dpi-when-converting-html-to-png-complete-guide/)
 ### [Java에서 고 DPI 렌더링 – 사용자 에이전트 지정으로 웹페이지 스크린샷 캡처](./high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
@@ -232,10 +227,3 @@ A: Aspose는 영구 라이선스와 구독 라이선스를 모두 제공하며, 
 **마지막 업데이트:** 2025-12-19  
 **테스트 환경:** Aspose.HTML for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

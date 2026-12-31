@@ -22,10 +22,6 @@ title: كيفية تمكين جافا سكريبت عند تحويل HTML إلى
 url: /ar/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين جافاسكريبت عند تحويل HTML إلى PDF في جافا
 
 هل تساءلت يومًا **كيف يتم تمكين جافاسكريبت** أثناء تحويل HTML إلى PDF؟ ربما حاولت عرض لوحة تحكم، لكن المخططات ظلت فارغة لأن سكريبتات الصفحة لم تُنفّذ أبدًا. هذه مشكلة شائعة—جافاسكريبت يكون معطَّلًا بشكل افتراضي لأسباب أمنية، لذا يُفقد المحتوى الديناميكي.  
@@ -147,8 +143,3 @@ Aspose.HTML لا يقتصر على PDF فقط. يمكنك استبدال `new Pd
 ---
 
 ![كيفية تمكين جافاسكريبت في تحويل Aspose HTML إلى PDF](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

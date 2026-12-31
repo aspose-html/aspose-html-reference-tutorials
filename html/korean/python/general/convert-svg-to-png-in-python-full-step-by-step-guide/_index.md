@@ -62,10 +62,6 @@ title: Python에서 SVG를 PNG로 변환하기 – 전체 단계별 가이드
 url: /ko/python/general/convert-svg-to-png-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG를 PNG로 변환 – 전체 단계별 가이드
 
 Python을 사용해 **SVG를 PNG로 변환**해야 하는데 어떤 라이브러리를 선택해야 할지 고민했던 적 있나요? 혼자가 아닙니다. 웹 썸네일이나 PDF 보고서용 래스터 이미지가 필요할 때 많은 개발자들이 이 문제에 부딪히곤 합니다. 이 가이드에서는 SVG 파일을 로드하고, 적합한 *python svg converter*를 선택한 뒤, **SVG를 PNG로 저장**하는 과정을 몇 줄의 코드만으로 보여드립니다. 최종적으로 Windows, macOS, Linux에서 모두 동작하는 재사용 가능한 스크립트를 만들 수 있습니다.
@@ -200,8 +196,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 녹색 체크 표시가 보이고 `./output` 폴더에 PNG 파일이 생성됩니다.  
 
-![SVG를 PNG로 변환한 결과](https://example.com/images/convert-svg-to-png.png "SVG를 PNG로 변환한 결과")
-
 *위 이미지는 원래 SVG였던 작은 로고가 선명한 PNG로 래스터화된 모습입니다.*
 
 ---
@@ -269,8 +263,3 @@ Python에서 **SVG를 PNG로 변환**하는 데 필요한 모든 것을 다루�
 - [svg to png java – Aspose.HTML for Java으로 SVG를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [使用 Aspose.HTML 在 .NET 中将 SVG 文档渲染为 PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

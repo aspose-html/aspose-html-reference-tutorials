@@ -48,10 +48,6 @@ title: Как получить CSS из HTML‑элемента в Java — По
 url: /ru/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить CSS из HTML‑элемента в Java – Полное руководство
 
 Получить CSS из HTML‑элемента — вопрос, с которым сталкивается множество Java‑разработчиков, когда им нужно программно проанализировать стили. В этом руководстве мы пройдём конкретный пример, показывающий **как получить CSS** без открытия браузера, и вы увидите результат, выведенный непосредственно в консоль.
@@ -200,8 +196,6 @@ public class CssInspector {
 
 Объединив всё вместе, получаем полностью готовую к запуску программу. Скопируйте её в файл `CssInspector.java`, добавьте зависимость `jsoup` и убедитесь, что JavaFX находится в пути модулей (или используйте JDK, в котором он уже включён).
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -209,8 +203,3 @@ public class CssInspector {
 - [выбрать элемент по классу в Java – Полное руководство](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Как редактировать CSS – Продвинутое внешнее редактирование CSS с Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

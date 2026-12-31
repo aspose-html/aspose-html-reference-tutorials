@@ -25,10 +25,6 @@ title: Szkriptvégrehajtás engedélyezése Java-ban – Teljes Aspose.HTML útm
 url: /hu/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szkriptvégrehajtás engedélyezése Java‑ban – Teljes Aspose.HTML útmutató
 
 Gondolkodtál már azon, hogyan **engedélyezheted a szkriptvégrehajtást**, amikor egy HTML‑fájlt dolgozol fel Java‑ban? Lehet, hogy szerver‑oldali renderert építesz, vagy egyszerűen csak ki szeretnél nyerni olyan értékeket, amelyeket a JavaScript futásidőben generál. Ebben a bemutatóban pontosan megmutatjuk, hogyan kapcsolhatod be a szkriptvégrehajtást, **beállíthatod a szkript időkorlátot**, és hogyan nyerheted ki a számított háttérszínt egy dinamikus elemből – mindezt az Aspose.HTML‑lel.
@@ -211,8 +207,3 @@ Boldog kódolást, és ne feledd kísérletezni az időkorlátokkal és a szelek
 ---
 
 ![Screenshot showing enable script execution in Aspose.HTML](/images/enable-script-execution.png "Enable script execution in Aspose.HTML example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

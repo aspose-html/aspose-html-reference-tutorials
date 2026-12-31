@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -51,10 +51,6 @@ title: Hur man begränsar nästlade resurser i Aspose.HTML för Python
 url: /sv/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du begränsar nästlade resurser i Aspose.HTML för Python
 
 Om du behöver **begränsa nästlade resurser** när du laddar ett HTML‑dokument med Aspose.HTML visar den här guiden exakt hur du gör det. Att kontrollera djupet för resurs‑hantering **förhindrar också oändlig rekursion** när en sida refererar till sig själv via CSS, skript eller bilder.
@@ -71,7 +67,7 @@ I de följande avsnitten får du veta varför det är viktigt att begränsa näs
 ### Förutsättningar
 
 * Python 3.8 eller senare.
-* Aspose.HTML för Python installerat (`pip install aspose-html`).
+* Aspose.HTML för Python installerat (`pip install aspose-html-net`).
 * En lokal HTML‑fil som innehåller flera nivåer av länkade resurser (t.ex. CSS → @import → mer CSS).
 
 ---
@@ -234,8 +230,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger på tek
 - [Anpassad resurs‑hanterare i Aspose HTML – Spara till ström‑guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Hur du sandboxar JavaScript – Komplett Aspose.HTML‑guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Rendera HTML till PDF med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

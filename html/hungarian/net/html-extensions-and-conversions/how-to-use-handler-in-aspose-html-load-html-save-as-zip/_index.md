@@ -25,10 +25,6 @@ title: Hogyan használjuk a kezelőt az Aspose.HTML-ben – HTML betöltése, ZI
 url: /hu/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk kezelőt az Aspose.HTML‑ben – HTML betöltése, ZIP‑ként mentés
 
 Gondolkodtál már azon, **hogyan használjunk kezelőt**, amikor egy weboldalt húzol be a .NET alkalmazásodba? Lehet, hogy már kipróbáltad a `HtmlDocument.Open`‑t, és megkaptad a HTML‑t, de a képek, a CSS és a betűtípusok a levegőbe szálltak. Ez egy gyakori csapda – az erőforrások elvesznek, hacsak nem mondod meg az Aspose.HTML‑nek, mit tegyen velük.
@@ -180,8 +176,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **Fedezd fel az Aspose.HTML további funkcióit:** PDF konverzió, DOM manipuláció vagy headless renderelés.
 
 Van kérdésed egy konkrét felhasználási esettel kapcsolatban – talán meg kell őrizned a JavaScript‑et vagy kezelned kell a hitelesítéssel védett oldalakat? Írj egy megjegyzést alább; szívesen merülök el részletesebben. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

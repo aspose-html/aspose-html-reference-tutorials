@@ -23,10 +23,6 @@ title: วิธีรัน JavaScript และแปลง HTML เป็น 
 url: /th/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรัน javascript และแปลง html เป็น png ด้วย aspose
 
 เคยสงสัย **วิธีรัน javascript** ภายในสภาพแวดล้อม pure‑Java โดยไม่ต้องเปิดเบราว์เซอร์หรือไม่? บางทีคุณอาจต้องการสร้างกราฟิกแบบไดนามิกบนเซิร์ฟเวอร์, หรือคุณแค่ต้องการทดสอบโค้ดสแนปเปิลที่จัดการ DOM. ในบทแนะนำนี้เราจะสาธิตสิ่งนั้น, และเราจะเดินผ่าน **render html to png** ด้วย Aspose HTML for Java. เมื่อเสร็จคุณจะมีโปรแกรมทำงานที่แทรก `<div>` ผ่าน JavaScript, ดึงองค์ประกอบด้วย ID ของมัน, และบันทึกหน้าสุดท้ายเป็นไฟล์ PNG.
@@ -194,8 +190,3 @@ new java.io.File("output").mkdirs();
 | **`getElementById` returns null** | สคริปต์ไม่ทำงานหรือ ID ขององค์ประกอบพิมพ์ผิด | ตรวจสอบสตริง JavaScript ให้แน่ใจว่าตรงกับ `<div id=\"msg\">…</div>` |
 | **PNG is empty** | เอกสารยังไม่โหลดเต็มก่อนทำการแปลง | เรียก `htmlDoc.waitForLoad()` (หากใช้การโหลดแบบ async) หรือให้แน่ใจว่าทุกสคริปต์ทำงานเสร็จก่อนแปลง |
 | **FileNotFoundException for template** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

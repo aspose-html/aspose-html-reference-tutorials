@@ -29,10 +29,6 @@ title: Criar memória de documento HTML com Aspose.HTML – Guia completo
 url: /pt/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Memória de Documento HTML com Aspose.HTML – Guia Completo
 
 Já se perguntou como **criar memória de documento HTML** em C# sem tocar no sistema de arquivos? Você não está sozinho. Muitos desenvolvedores precisam gerar HTML em tempo real, ajustar recursos e, em seguida, enviar tudo como um stream — perfeito para APIs web, corpos de e‑mail ou pipelines de processamento em memória.  
@@ -197,8 +193,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Criar Provedor de Stream em .NET com Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Provedor de Memory Stream em .NET com Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Carregar Documentos HTML a partir de Stream com Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

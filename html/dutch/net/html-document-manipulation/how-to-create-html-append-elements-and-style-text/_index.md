@@ -24,10 +24,6 @@ title: Hoe HTML te maken – Elementen toevoegen en tekst opmaken
 url: /nl/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te maken – Elementen toevoegen en tekst stylen
 
 Heb je je ooit afgevraagd **how to create HTML** vanuit C# zonder naar een string builder te gaan? Je bent niet de enige. In veel web‑automatisering- of e‑mail‑generatiescenario's heb je een schone, DOM‑gebaseerde aanpak nodig die je toestaat een element aan de body toe te voegen, het te stylen, en alles type‑veilig te houden.  
@@ -220,8 +216,3 @@ Als je vertrouwd bent met dit patroon, kun je het uitbreiden om volledige pagina
 - **Export Options:** Stuur het `HTMLDocument` direct naar Aspose.PDF of Aspose.Words om PDF‑ of DOCX‑bestanden te produceren zonder een tussenliggende string.
 
 Voel je vrij om te experimenteren, dingen kapot te maken en ze daarna te repareren — dat is de snelste manier om DOM‑programmering in C# te internaliseren. Heb je vragen of een ander gebruiksgeval? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: C#'de HTML'yi PDF'ye Dönüştür – Yazı Tipi Stilini Programlı Olara
 url: /tr/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştürme C#'ta – Yazı Tipi Stilini Programlı Olarak Ayarlama
 
 Eğer bir .NET uygulamasında **HTML'yi PDF'ye dönüştürmeniz** gerekiyorsa, bu öğretici size eksiksiz, üretim‑hazır bir çözüm sunar. **Yazı tipi stilini programlı olarak nasıl ayarlayacağınızı**, görüntü işleme kalitesini nasıl artıracağınızı ve metin ipuçlamasını (hinting) nasıl etkinleştireceğinizi C# kodunuzdan çıkmadan göreceksiniz.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [HTML'yi .NET'te Aspose.HTML ile PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Stilize Metinli HTML Belgesi Oluşturma ve PDF'ye Dışa Aktarma – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [SVG'yi .NET'te Aspose.HTML ile PDF'ye Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: HTMLから画像を作成する – ステップバイステップ C# ガ
 url: /ja/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から画像を作成 – 完全 C# チュートリアル
 
 **HTML から画像を作成**したいけど、どの API 呼び出しを使えばいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。小さなフォントのスニペットをサムネイルや PDF の透かしとして PNG にしたいときなどです。Aspose.Html を使えば、数行のコードで実現でき、**画像サイズの設定**、**HTML を PNG にレンダリング**、**フォントヒンティングの有効化**でクリアな結果を得る方法も学べます。
@@ -236,8 +232,3 @@ Aspose.Html を使って **HTML から画像を作成**し、**画像サイズ�
 <img src="output/hinted.png" alt="create image from html example showing tiny text rendered with font hinting">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

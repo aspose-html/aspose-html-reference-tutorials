@@ -23,10 +23,6 @@ title: Πώς να αποδώσετε HTML σε PNG – Πλήρης Οδηγό�
 url: /el/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αποδώσετε html σε png – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε html** σε μια καθαρή εικόνα PNG χωρίς να παλεύετε με χαμηλού επιπέδου APIs γραφικών; Δεν είστε οι μόνοι. Είτε χρειάζεστε μια μικρογραφία για προεπισκόπηση email, ένα στιγμιότυπο για σύνολο δοκιμών, ή ένα στατικό στοιχείο για mock‑up UI, η μετατροπή HTML σε bitmap είναι ένα χρήσιμο κόλπο στο εργαλείο σας.  
@@ -213,8 +209,3 @@ class RenderTextWithNewOptions
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αποδώσετε πολυσελίδες αναφορών, πειραματιστείτε με διαφορετικές γραμματοσειρές, ή αλλάξτε τη μορφή εξόδου σε JPEG ή BMP. Το ίδιο μοτίβο ισχύει, οπότε θα βρείτε εύκολο να επεκτείνετε αυτή τη λύση.
 
 Καλό προγραμματισμό, και οι στιγμιότυπες οθόνης σας πάντα να είναι τέλειες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

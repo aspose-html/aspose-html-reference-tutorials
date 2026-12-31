@@ -24,10 +24,6 @@ title: Cómo obtener la propiedad CSS en Java – Leer el color de fondo del ele
 url: /es/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo obtener la propiedad CSS en Java – Leer el color de fondo del elemento
 
 ¿Alguna vez te has preguntado **cómo obtener la propiedad CSS** de un elemento específico cuando estás analizando un archivo HTML en Java? Tal vez estés construyendo un scraper web, un convertidor a PDF, o simplemente necesites verificar las reglas de estilo antes de publicar una página. La buena noticia es que no tienes que abrir un navegador ni escribir un parser personalizado—Aspose.HTML for Java hace el trabajo pesado por ti.
@@ -245,8 +241,3 @@ Siéntete libre de experimentar—cambia el selector `id` por un selector de cla
 Hemos cubierto **cómo obtener la propiedad CSS** para un elemento específico, demostrado **cargar documento html java**, mostrado cómo **leer el color de fondo del elemento**, e incluso **extraer background-color java** en formatos `rgb` y hexadecimal. Con este conocimiento, puedes inspeccionar estilos con confianza, validar implementaciones de diseño, o alimentar valores CSS en pipelines de procesamiento posteriores.
 
 ¿Tienes una variante de este ejemplo? Tal vez necesites obtener el `color` de un párrafo o el `border` de un botón. Deja un comentario y sigamos la conversación. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

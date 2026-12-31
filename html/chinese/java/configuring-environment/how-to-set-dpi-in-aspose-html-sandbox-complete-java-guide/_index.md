@@ -21,10 +21,6 @@ title: 如何在 Aspose.HTML 沙盒中设置 DPI – 完整的 Java 指南
 url: /zh/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML Sandbox 中设置 DPI – 完整 Java 指南
 
 是否曾经想过在使用 Aspose.HTML 渲染网页时**如何设置 DPI**？你并不是唯一有此疑问的人。在许多测试场景中，你需要布局匹配特定的屏幕密度——比如可打印的 PDF 或高分辨率截图。好消息是，Aspose.HTML sandbox 让你可以在一个整洁的包中控制 DPI、视口大小，甚至用户代理字符串。
@@ -217,8 +213,3 @@ webDoc.waitForLoad();
 - **User‑Agent Spoofing** – 探索部分站点如何根据 agent 字符串返回不同的标记。
 
 有疑问或遇到棘手的情况？欢迎留言，我们一起排查。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

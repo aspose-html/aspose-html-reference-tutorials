@@ -53,10 +53,6 @@ title: استخراج عنوان الصفحة باستخدام جافا – دل
 url: /ar/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج عنوان الصفحة باستخدام Java – دليل كامل باستخدام Aspose.HTML
 
 هل احتجت يومًا إلى **استخراج عنوان الصفحة** من موقع بعيد لكنك لا تريد لتطبيقك تنزيل كل ملف CSS أو سكريبت أو صورة غير ضرورية؟ لست وحدك. في العديد من سيناريوهات الأتمتة—مثل تدقيقات SEO أو مراقبة المحتوى—نحن نهتم فقط ببيانات التعريف للصفحة، وليس بعرضها البصري الكامل.  
@@ -233,7 +229,6 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 
 ![لقطة شاشة تُظهر مخرجات وحدة التحكم لاستخراج عنوان الصفحة باستخدام Aspose.HTML sandbox](extract-page-title.png "استخراج عنوان الصفحة باستخدام Aspose.HTML sandbox")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -241,8 +236,3 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 - [تحميل مستندات HTML من URL في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [إنشاء sandbox لـ HTML في Java – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

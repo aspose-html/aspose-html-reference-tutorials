@@ -22,10 +22,6 @@ title: 如何在 C# 中将 HTML 渲染为 PNG – 完整指南
 url: /zh/net/rendering-html-documents/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 HTML 渲染为 PNG – 完整指南
 
 Ever wondered **如何渲染 html** directly to an image file without juggling a browser engine yourself? You're not the only one. In many desktop or server‑side scenarios you need a quick snapshot of a web page—think email thumbnails, PDF cover previews, or automated UI testing. The good news? With Aspose.Html you can **convert html to png** in a handful of lines of C# code.
@@ -230,8 +226,3 @@ You now know **如何渲染 html** to a PNG file using Aspose.Html in C#. The gu
 Got questions about edge cases, licensing, or performance tuning? Drop a comment below or check the official Aspose.Html documentation for deeper dives. Happy coding, and enjoy turning HTML into beautiful images!  
 
 ![如何渲染 html 示例](/images/html-to-png-sample.png "如何渲染 html 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

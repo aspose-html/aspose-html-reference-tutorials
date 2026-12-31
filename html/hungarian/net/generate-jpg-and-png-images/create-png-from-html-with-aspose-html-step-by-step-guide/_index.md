@@ -24,10 +24,6 @@ title: PNG létrehozása HTML‑ből az Aspose.Html segítségével – Lépésr
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML-ből az Aspose.Html segítségével – Teljes útmutató
 
 Valaha szükséged volt már **PNG létrehozására HTML-ből**, de nem tudtad, melyik könyvtár képes kezelni a vektorgrafikát, az antialiasingot és az egyedi méreteket? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbál egy weboldalt bitmapképpé alakítani e‑mail bélyegképekhez, jelentésekhez vagy közösségi média előnézetekhez.  
@@ -202,8 +198,3 @@ Nyugodtan kísérletezz – például adj hozzá vízjelet, vagy kombinálj töb
 Boldog kódolást, és élvezd, ahogy a weboldalaid éles PNG‑kké válnak!  
 
 ![PNG létrehozása HTML példája](/images/create-png-from-html.png "png létrehozása html példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

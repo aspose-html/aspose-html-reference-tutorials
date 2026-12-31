@@ -24,10 +24,6 @@ title: जावा में एम्बेडेड फ़ॉन्ट्स 
 url: /hi/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में एम्बेडेड फ़ॉन्ट्स के साथ EPUB को PDF में बदलें
 
 क्या आपको कभी **EPUB को PDF में बदलने** की ज़रूरत पड़ी है लेकिन इस बात की चिंता रही कि परिणामी फ़ाइल अपनी सुंदर टाइपोग्राफी खो देगी? आप अकेले नहीं हैं। कई डेवलपर्स को यही समस्या आती है जब PDF सामान्य फ़ॉन्ट्स पर वापस आ जाता है, जिससे पढ़ने का अनुभव बिगड़ जाता है।  
@@ -44,8 +40,6 @@ url: /hi/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-
 - एक उपयुक्त IDE (IntelliJ IDEA, Eclipse, या यहाँ तक कि VS Code)।  
 
 बस इतना ही। यदि आपके पास पहले से Maven या Gradle प्रोजेक्ट है, तो बस Aspose.HTML डिपेंडेंसी जोड़ें और आप तैयार हैं।
-
-![एंबेडेड फ़ॉन्ट्स के साथ EPUB को PDF में बदलें](image-placeholder.png "EPUB फ़ाइल को एंबेडेड फ़ॉन्ट्स के साथ PDF में बदलने का चित्रण")
 
 ## चरण 1: अपना प्रोजेक्ट सेट अप करें और Aspose.HTML जोड़ें
 
@@ -200,8 +194,3 @@ pdfOptions.setImageCompressionQuality(80); // 0‑100, higher = better quality
 हमने एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से दिखाया है कि कैसे **epub को pdf में बदलें** जबकि **pdf में फ़ॉन्ट्स को एम्बेड** करें, **pdf में फ़ॉन्ट्स को एम्बेड करने का तरीका**, **pdf में फ़ॉन्ट सबसेट** और **pdf में फ़ॉन्ट एम्बेडिंग सक्षम** करें—सभी केवल कुछ ही Java कोड लाइनों से। मुख्य बात? टाइपोग्राफी को संरक्षित करने और फ़ाइल आकार को उचित रखने के लिए `setEmbedFonts` और `setSubsetFonts` को चालू करें।  
 
 इसे अपने EPUBs के साथ आज़माएँ, रूपांतरण विकल्पों को समायोजित करें, और आपके पास हर बार सुंदर रूप से रेंडर किए गए PDFs देने के लिए एक मजबूत पाइपलाइन होगी। कोई प्रश्न या कोई जटिल EPUB जो सहयोग नहीं कर रहा? नीचे टिप्पणी छोड़ें—कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

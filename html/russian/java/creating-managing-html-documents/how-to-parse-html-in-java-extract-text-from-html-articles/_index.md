@@ -23,10 +23,6 @@ title: Как парсить HTML в Java – извлекать текст из
 url: /ru/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как парсить HTML в Java – извлечение текста из HTML‑статей
 
 Когда‑нибудь задавались вопросом **how to parse HTML**, когда вам нужен сырой текст статьи для конвейера данных или быстрой проверки контента? Вы не одиноки — разработчики постоянно сталкиваются с проблемой чтения HTML‑файла, извлечения основной статьи и преобразования её в обычный текст.  
@@ -245,8 +241,3 @@ A: `getTextContent()` уже вставляет переносы строк дл
 Есть дополнительные вопросы о **read html file java** или нужна помощь в масштабировании решения? Оставьте комментарий ниже, и удачного парсинга! 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

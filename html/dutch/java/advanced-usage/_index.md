@@ -10,10 +10,6 @@ url: /nl/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginanummers toevoegen met Aspose.HTML Java – Geavanceerd gebruik
 
 In moderne webontwikkeling kan het fijn afstemmen van de weergave van je HTML‑output een enorm verschil maken in leesbaarheid en professionaliteit. **Met Aspose.HTML for Java kun je eenvoudig paginanummers toevoegen, marges instellen en de documentlay-out beheren**—alles zonder Java te verlaten. In deze gids lopen we verschillende geavanceerde scenario's door, van het aanpassen van paginamarges tot het monitoren van DOM‑wijzigingen, het manipuleren van HTML5 Canvas, het automatiseren van formulierinvulling en het aanpassen van PDF/XPS‑paginagroottes.
@@ -113,7 +109,6 @@ A: Nee. Eén Aspose.HTML for Java‑licentie dekt alle uitvoerformaten, inclusie
 
 ## Geavanceerd gebruik van Aspose.HTML Java‑tutorials
 
-
 ### [HTML‑paginamarges aanpassen met Aspose.HTML](./css-extensions-adding-title-page-number/)
 
 ### [DOM‑mutatie‑observer met Aspose.HTML for Java](./dom-mutation-observer-observing-node-additions/)
@@ -194,12 +189,6 @@ Leer hoe je JavaScript kunt embedden en uitvoeren binnen Java‑applicaties met 
 **Getest met:** Aspose.HTML for Java 24.11  
 **Auteur:** Aspose  
 
-
-
-
-
-
-
 ### [HTML extraheren uit MHTML – Complete Java-gids](./extract-html-from-mhtml-complete-java-guide/)
 Leer hoe je met Aspose.HTML for Java HTML uit een MHTML‑bestand kunt extraheren en verwerken.
 
@@ -209,12 +198,6 @@ Leer hoe je met Aspose.HTML for Java HTML uit een MHTML‑bestand kunt extrahere
 **Getest met:** Aspose.HTML for Java 24.11  
 **Auteur:** Aspose  
 
-
-
-
-
-
-
 ### [JavaScript uitvoeren in Java – Complete gids voor het uitvoeren van JS vanuit Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Leer hoe je JavaScript vanuit Java kunt aanroepen en uitvoeren met Aspose.HTML for Java, inclusief voorbeelden en best practices.
 
@@ -223,12 +206,6 @@ Leer hoe je JavaScript vanuit Java kunt aanroepen en uitvoeren met Aspose.HTML f
 **Laatst bijgewerkt:** 2025-11-29  
 **Getest met:** Aspose.HTML for Java 24.11  
 **Auteur:** Aspose  
-
-
-
-
-
-
 
 ### [Hoe de Sandbox te gebruiken voor HTML naar PDF Java – Stapsgewijze gids](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Leer hoe je de Aspose.HTML Sandbox gebruikt om HTML naar PDF te converteren in Java, met een gedetailleerde stap‑voor‑stap uitleg.
@@ -243,10 +220,3 @@ Leer hoe je JavaScript kunt embedden en uitvoeren binnen Java‑applicaties met 
 **Laatst bijgewerkt:** 2025-11-29  
 **Getest met:** Aspose.HTML for Java 24.11  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

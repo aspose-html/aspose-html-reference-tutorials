@@ -7,10 +7,6 @@ weight: 10
 url: /hi/net/licensing-and-initialization/apply-metered-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ .NET में मीटर्ड लाइसेंस लागू करें
 
 इस ट्यूटोरियल में, हम आपको Aspose.HTML का उपयोग करके अपने .NET एप्लिकेशन में मीटर्ड लाइसेंस लागू करने की प्रक्रिया के बारे में बताएंगे। मीटर्ड लाइसेंस आपकी HTML हेरफेर आवश्यकताओं के लिए लाइसेंसिंग को प्रबंधित करने का एक सुविधाजनक तरीका है। नीचे दिए गए चरणों का पालन करके, आप अपने Aspose.HTML for .NET प्रोजेक्ट में मीटर्ड लाइसेंस लागू कर पाएंगे।
@@ -94,9 +90,3 @@ using Aspose.Html;
 
 ### मैं Aspose.HTML for .NET के बारे में सहायता कहां से प्राप्त कर सकता हूं या प्रश्न कहां पूछ सकता हूं?
  आप समुदाय में शामिल हो सकते हैं और समर्थन मांग सकते हैं[Aspose फ़ोरम](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

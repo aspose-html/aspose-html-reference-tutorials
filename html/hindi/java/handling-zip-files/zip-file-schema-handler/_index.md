@@ -61,10 +61,6 @@ url: /hi/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP एंट्री जावा पढ़ें – Aspose.HTML में ZIP हैंडलर
 
 ## परिचय
@@ -198,14 +194,8 @@ A: `Range` हेडर की जाँच करके HTTP रेंज र�
 **Q: क्या यह हैंडलर मल्टी‑थ्रेडेड वातावरण में सुरक्षित रूप से उपयोग किया जा सकता है?**  
 A: हाँ, बशर्ते प्रत्येक रिक्वेस्ट अपना `ZipFile` इंस्टेंस बनाए (जैसा दिखाया गया है)। थ्रेड्स के बीच म्यूटेबल स्टेट को शेयर करने से बचें।
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.HTML for Java में ZIP आर्काइव संदेश हैंडलर](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Aspose.HTML for Java के साथ कस्टम स्कीमा हैंडलर कैसे बनाएं](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java में कस्टम स्कीमा फ़िल्टर और संदेश हैंडलिंग](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

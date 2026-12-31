@@ -7,10 +7,6 @@ weight: 22
 url: /nl/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensverwerking en streambeheer in Aspose.HTML voor Java
 
 ## Invoering
@@ -29,10 +25,3 @@ Converteer HTML naar JPEG met Aspose.HTML voor Java met behulp van geheugenstrom
 
 ### [Java Fixed Thread Pool: Tel Afbeeldingen in Parallelle Bestanden](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Gebruik een vaste thread‑pool om afbeeldingen in meerdere bestanden parallel te tellen met Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

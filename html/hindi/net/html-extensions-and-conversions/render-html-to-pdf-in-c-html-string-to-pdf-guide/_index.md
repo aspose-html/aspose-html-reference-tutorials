@@ -31,10 +31,6 @@ title: C# में HTML को PDF में रेंडर करें – H
 url: /hi/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PDF में रेंडर करना – पूर्ण मार्गदर्शिका
 
 क्या आपको कभी स्ट्रिंग से **HTML को PDF में रेंडर** करने की ज़रूरत पड़ी लेकिन फ़ाइल सिस्टम को छूना नहीं चाहते थे? आप अकेले नहीं हैं। कई माइक्रो‑सर्विस या सर्वर‑लेस परिदृश्यों में आपको **भौतिक फ़ाइल बनाए बिना** PDF बनाना पड़ता है, और ऐसे में **कस्टम रिसोर्स हैंडलर** एक जीवनरक्षक बन जाता है।
@@ -269,8 +265,3 @@ Debug PDF saved as debug_output.pdf
 - [C# में HTML को सेव कैसे करें – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose.HTML के साथ .NET में HTML को PDF में कनवर्ट करें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में कनवर्ट करें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

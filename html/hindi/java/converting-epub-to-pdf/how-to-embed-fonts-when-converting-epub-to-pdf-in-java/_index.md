@@ -22,10 +22,6 @@ title: जावा में EPUB से PDF के लिए PDF पेज आ
 url: /hi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में EPUB से PDF में फ़ॉन्ट एम्बेड करने और PDF पेज आकार सेट करने के लिए
 
 यदि आपको **PDF पेज आकार सेट** करना है जबकि आप **EPUB को PDF में बदल** रहे हैं और यह सुनिश्चित करना चाहते हैं कि परिणामी दस्तावेज़ स्रोत जैसा ही दिखे, तो आप सही जगह पर हैं। इस ट्यूटोरियल में हम एक पूर्ण, प्रोडक्शन‑रेडी Java उदाहरण के माध्यम से दिखाएंगे कि **फ़ॉन्ट एम्बेड करना**, **कस्टम PDF पेज आकार चुनना**, और Aspose.HTML के साथ रूपांतरण कैसे चलाया जाए। अंत तक आपके पास एक तैयार‑चलाने‑योग्य प्रोग्राम होगा जो हर बार एक सटीक PDF उत्पन्न करेगा।
@@ -212,17 +208,8 @@ public class EpubToPdfDemo {
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा वही दिखें जैसा आप चाहते हैं! 
 
-![PDF रूपांतरण में फ़ॉन्ट एम्बेड करने का तरीका](https://example.com/images/embed-fonts.png "PDF रूपांतरण में फ़ॉन्ट एम्बेड करने का तरीका")
-
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-04-12  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.10  
+**लेखक:** Aspose

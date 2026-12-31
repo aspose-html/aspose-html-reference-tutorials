@@ -23,10 +23,6 @@ title: C# में एंटीएलियासिंग कैसे सक�
 url: /hi/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में एंटीएलियासिंग कैसे सक्षम करें – स्मूद एजेज़
 
 क्या आपने कभी **how to enable antialiasing** को C# ड्रॉइंग रूटीन में लागू करने के बारे में सोचा है? आप अकेले नहीं हैं—डेवलपर्स लगातार खुरदुरे लाइनों और धुंधले टेक्स्ट से जूझते रहते हैं, खासकर जब UI‑समृद्ध ग्राफिक्स रेंडर किए जाते हैं। अच्छी खबर यह है कि प्रॉपर्टी ट्यूनिंग से उन खुरदुरे किनारों को रेशमी‑स्मूद विज़ुअल्स में बदला जा सकता है, और साथ ही **improve text rendering** की गुणवत्ता में भी स्पष्ट सुधार मिलेगा।
@@ -219,8 +215,3 @@ renderingOptions = renderingOptions.WithProgressiveRendering(true);
 हैप्पी कोडिंग, और उन बटर‑स्मूद विज़ुअल्स का आनंद लें! 
 
 ![Screenshot of antialias_demo.png showing smooth edges and clear text – how to enable antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

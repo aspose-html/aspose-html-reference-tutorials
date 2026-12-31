@@ -48,10 +48,6 @@ title: Genera PDF da HTML in Java – esempio di codice a una riga
 url: /it/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera PDF da HTML in Java – esempio di codice a una riga
 
 Hai mai avuto bisogno di **convertire HTML in PDF** ma hai trovato l'API troppo pesante? Non sei solo. In molti progetti—pensa a fatture, report o snapshot di siti statici—il modo più veloce per ottenere un PDF è passare l'HTML a una libreria e lasciarle fare il lavoro pesante.  
@@ -173,8 +169,6 @@ Ora hai la flessibilità di **creare documento PDF Java** con il layout esatto d
 
 ## Riepilogo visivo
 
-![diagramma del flusso di conversione da html a pdf](placeholder.png){alt="diagramma del flusso di conversione da html a pdf"}
-
 [diagramma del flusso di conversione da html a pdf](placeholder.png)
 
 Il diagramma sopra (il testo alternativo include la parola chiave principale) illustra il flusso semplice: **HTML source → Aspose HTML converter → PDF output + page count**.
@@ -206,9 +200,9 @@ Se hai incontrato problemi, lascia un commento qui sotto—buona programmazione!
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose HTML for Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-10-19  
+**Testato con:** Aspose HTML for Java 24.10  
+**Autore:** Aspose  
 
 ```xml
 <!-- pom.xml -->
@@ -281,11 +275,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [Converti HTML in PDF Java – Configurazione dell'ambiente in Aspose.HTML](/html/java/configuring-environment/)
 - [Imposta dimensione pagina PDF con guida completa Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Come convertire Html in Pdf con guida Aspose Html Async Java](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

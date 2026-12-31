@@ -62,10 +62,6 @@ title: SVG-dokumentum létrehozása – Kör hozzáadása és mentés SVG‑kén
 url: /hu/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG dokumentum létrehozása – Kör hozzáadása és mentés SVG-ként
 
 Valaha is szükséged volt **create SVG document** kód alapján, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő találkozik ezzel a problémával, amikor először próbálkozik vektorgrafikákkal. Ebben az útmutatóban egy kis, önálló példán keresztül mutatjuk be, hogyan **add circle to SVG**, majd **save SVG file**, hogy **export graphic as SVG**-t használhass a weben vagy tervezőeszközökben.
@@ -204,8 +200,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

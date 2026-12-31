@@ -23,10 +23,6 @@ title: วิธีบันทึก HTML และเขียน HTML ลง�
 url: /th/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก html และเขียน html ไปยังไฟล์ด้วย C#
 
 เคยสงสัย **วิธีบันทึก html** จากสตริงหรืออ็อบเจ็กต์ DOM โดยไม่ต้องบิดหัวผมไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการบนเดสก์ท็อปหรือเซิร์ฟเวอร์‑ไซด์ เราต้องการเก็บเอกสาร HTML ไว้, ปรับแต่งบางอย่าง, แล้วส่งต่อให้ระบบอื่น ข่าวดีคือ? โค้ดสั้นด้านล่างแสดงวิธีที่สะอาดและนำกลับใช้ใหม่ได้ในการ **เขียน html ไปยังไฟล์**, และยังอธิบายขั้นตอนการแปลง markup เดียวกันเป็น PDF อีกด้วย
@@ -241,8 +237,3 @@ htmlDoc.Save("YOUR_DIRECTORY/out.html", new HTMLSaveOptions());
 ลองทำตามดู, แล้วคุณจะมีพื้นฐานที่มั่นคงสำหรับ workflow การอัตโนมัติเอกสารใด ๆ มีคำถามหรือกรณีขอบที่ซับซ้อน? แสดงความคิดเห็น—ขอให้สนุกกับการโค้ด!  
 
 ![วิธีบันทึก html illustration](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

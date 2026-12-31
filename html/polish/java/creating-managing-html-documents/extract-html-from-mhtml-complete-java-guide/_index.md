@@ -23,10 +23,6 @@ title: Wyodrębnij HTML z MHTML – Kompletny przewodnik po Javie
 url: /pl/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie HTML z MHTML – Kompletny przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić HTML z MHTML**, ale nie wiedziałeś, od czego zacząć? Być może otrzymałeś zarchiwizowany e‑mail (`.mht`) i chcesz czyste ciało wiadomości do podglądu w przeglądarce, albo tworzysz skrypt migracyjny, który zamienia starsze archiwa na nowoczesne strony HTML. W obu przypadkach problem jest taki sam: masz jednoplikowy archiwum sieciowe i potrzebujesz surowego kodu HTML.
@@ -231,8 +227,3 @@ Właśnie przeszliśmy przez praktyczne, kompleksowe rozwiązanie do **wyodrębn
 - Połącz to z **Apache POI**, aby osadzić wyczyszczony HTML w dokumentach Word lub PDF.
 
 Masz pytania dotyczące konkretnego przypadku brzegowego lub chcesz podzielić się, jak rozbudowałeś skrypt? zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

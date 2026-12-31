@@ -54,10 +54,6 @@ title: Aspose.HTML Pythonで max_handling_depth を設定する方法 – 完全
 url: /ja/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Pythonで max_handling_depth を設定する方法 – 完全ガイド
 
 Aspose.HTML を Python で使用して巨大な HTML ファイルを読み込む際に **max_handling_depth の設定方法** を疑問に思ったことはありませんか？ あなただけではありません。大規模なページには、深く入れ子になったリソースが含まれることがあります—例えば無限に続く iframe、スタイルのインポート、またはスクリプト生成されたフラグメントなど—これらはパーサーを永遠に回転させたり、メモリを過剰に消費したりする原因となります。
@@ -76,7 +72,7 @@ Aspose.HTML の事前経験は不要です—基本的な Python 環境と、堅
 ## 前提条件
 
 1. Python 3.8 以上がマシンにインストールされていること。  
-2. .NET 経由の Aspose.HTML for Python パッケージ (`aspose-html`) がインストールされていること（`pip install aspose-html`）。  
+2. .NET 経由の Aspose.HTML for Python パッケージ (`aspose-html`) がインストールされていること（`pip install aspose-html-net`）。  
 3. 入れ子リソースを含むサンプル HTML ファイル（例: `big_page.html`）。
 
 これらが揃っていれば、素晴らしいです—さっそく始めましょう。
@@ -264,8 +260,3 @@ Depth limit applied: 3
 - [Java 用 Aspose.HTML のメッセージハンドリングとネットワーキング](/html/english/java/message-handling-networking/)
 - [Java 用 Aspose.HTML でハンドラを追加する方法](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Java 用 Aspose.HTML のデータハンドリングとストリーム管理](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

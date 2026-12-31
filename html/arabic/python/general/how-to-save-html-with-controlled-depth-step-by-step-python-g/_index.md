@@ -27,10 +27,6 @@ title: كيفية حفظ HTML بعمق مُتحكم فيه – دليل بايث
 url: /ar/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML بعمق مُتحكم فيه – دليل بايثون خطوة بخطوة
 
 قد يبدو حفظ HTML أمرًا صعبًا عندما تتعامل مع صفحات ضخمة تجلب العشرات من الصور والسكربتات وأوراق الأنماط. في هذا الدرس سنرشدك إلى تحميل مستند HTML، وتكوين معالجة الموارد، **وكيف نحد من العمق** حتى لا يتحول العملية إلى تكرار لا نهائي.
@@ -49,7 +45,7 @@ url: /ar/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ### المتطلبات المسبقة
 
 * Python 3.8 أو أحدث.  
-* حزمة `aspose.html` (تثبيت عبر `pip install aspose-html`).  
+* حزمة `aspose.html` (تثبيت عبر `pip install aspose-html-net`).  
 * ملف HTML تجريبي (`bigpage.html`) موجود في مجلد يمكنك الكتابة فيه.  
 
 إذا كان أي من هذه غير متوفر، قم بتثبيته الآن—وإلا لن تعمل مقتطفات الكود.
@@ -61,7 +57,7 @@ url: /ar/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 قبل أن نتمكن من **تحميل مستند html**، نحتاج إلى الأدوات المناسبة. مكتبة Aspose.HTML للبايثون توفر لنا API نظيفة للتحميل والحفظ على حد سواء.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -240,8 +236,3 @@ else:
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

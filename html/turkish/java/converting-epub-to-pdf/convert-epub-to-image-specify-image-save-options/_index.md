@@ -10,10 +10,6 @@ url: /tr/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB'tan Görüntü Dönüştürme için Görüntü Arka Plan Rengini Ayarlama
 
 Modern web ve belge iş akışlarında, **Aspose.HTML for Java** EPUB gibi e‑kitapları raster görüntülere dönüştürme gücünü size verir ve görsel çıktının tam kontrolünü sağlar. **set image background color** seçeneğini **custom page size** ile birlikte kullanarak, UI bileşenleri, baskı düzenleri veya herhangi bir sonraki işlem gereksinimiyle mükemmel eşleşen görüntüler üretebilirsiniz. Bu rehberde, ön koşullardan son dönüşüme kadar tüm süreci adım adım inceleyeceğiz— böylece **convert EPUB to image** işlemini güvenle yapabilirsiniz.
@@ -126,16 +122,14 @@ Evet, Aspose.HTML for Java HTML → PDF, HTML → image gibi çeşitli d
 ### 5. Aspose.HTML for Java hem yeni başlayanlar hem de deneyimli geliştiriciler için uygun mu?
 Kesinlikle! Yeni başlayanlar basit örneklerle başlayabilir, ileri düzey kullanıcılar ise karmaşık iş akışları için tam API’yı kullanabilir.
 
-**Additional Q&A**
+### 6. Birden fazla EPUB sayfasını ayrı görüntülere dönüştürebilir miyim?
+Evet. Sayfa indeksleri üzerinde bir döngü kullanın, her sayfa için `options.setPageSetup(pageSetup)`'ı ayarlayın ve `Converter.convertEPUB`'ı tekrarlayın.
 
-**Q:** Birden fazla EPUB sayfasını ayrı görüntülere dönüştürebilir miyim?  
-**A:** Evet. Sayfa indeksleri üzerinde bir döngü kullanın, her sayfa için `options.setPageSetup(pageSetup)`'ı ayarlayın ve `Converter.convertEPUB`'ı tekrarlayın.
+### 7. JPEG çıktısı için görüntü kalitesini nasıl değiştiririm?
+Dönüşümü çağırmadan önce `options.setQuality(90)` (değer 0‑100) ayarlayın.
 
-**Q:** JPEG çıktısı için görüntü kalitesini nasıl değiştiririm?  
-**A:** Dönüşümü çağırmadan önce `options.setQuality(90)` (değer 0‑100) ayarlayın.
-
-**Q:** Kütüphane şeffaf arka planları destekliyor mu?  
-**A:** PNG çıktısı için `options.setBackgroundColor(Color.getTransparent())` kullanabilirsiniz.
+### 8. Kütüphane şeffaf arka planları destekliyor mu?
+PNG çıktısı için `options.setBackgroundColor(Color.getTransparent())` kullanabilirsiniz.
 
 ## Keşfedebileceğiniz İlgili Konular
 - **How to convert EPUB to PNG** – `ImageFormat.Png`'e geçin ve isteğe bağlı olarak şeffaf bir arka plan ayarlayın.  
@@ -153,10 +147,3 @@ Sorularınız mı var ya da yardıma mı ihtiyacınız var? Destek için [Aspose
 **Son Güncelleme:** 2026-03-24  
 **Test Edilen:** Aspose.HTML for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

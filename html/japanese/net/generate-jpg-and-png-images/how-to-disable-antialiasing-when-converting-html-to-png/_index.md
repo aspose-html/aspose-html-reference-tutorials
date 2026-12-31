@@ -21,10 +21,6 @@ title: HTMLをPNGに変換するときにアンチエイリアシングを無効
 url: /ja/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG に変換する際のアンチエイリアシングの無効化方法
 
 HTML‑to‑PNG 変換で **アンチエイリアシングを無効にする方法** を知りたくありませんか？ UI コンポーネントのサムネイルジェネレータを作っていて、ぼやけたエッジがビジュアルの忠実度を損なっていると感じたことはありませんか。多くの開発者が **HTML を PNG に変換** してピクセルパーフェクトなスクリーンショットを取得しようとしたときに、この問題に直面しています。
@@ -230,8 +226,3 @@ namespace HtmlToPngDemo
 さらに踏み込むなら、JPEG や BMP といった他の画像フォーマットを試したり、ベクタからラスタへのスケーリングテクニックを探求したり、サムネイルをリアルタイムで生成する Web サービスにこのコードを組み込んでみてください。ドキュメントジェネレータ、ビジュアルリグレッションテストツール、動的チャートエクスポーターなど、さまざまなシナリオで同じ原則が活きます。
 
 レンダリングの細かい挙動や Aspose.HTML の機能について質問があれば、下のコメント欄でお気軽にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

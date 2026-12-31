@@ -54,10 +54,6 @@ title: Преобразование HTML в PNG на Java – Полный уч
 url: /ru/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение HTML в PNG в Java – Полное руководство по Aspose.HTML
 
 Задумывались ли вы когда‑нибудь, как **render HTML to PNG** напрямую из Java? Вы не одиноки — разработчикам постоянно нужно преобразовывать живые веб‑страницы в изображения для отчетов, миниатюр или предварительного просмотра в письмах. В этом руководстве мы пройдем процесс конвертации удалённой веб‑страницы в файл PNG с помощью Aspose.HTML for Java и рассмотрим всё: от установки размера viewport до настройки DPI для кристально‑чистых результатов.
@@ -273,8 +269,3 @@ A: Абсолютно. Sandbox работает полностью в памят
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

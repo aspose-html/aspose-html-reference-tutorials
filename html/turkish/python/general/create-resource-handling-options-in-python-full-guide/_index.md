@@ -53,10 +53,6 @@ title: Python'da Kaynak Yönetimi Seçenekleri Oluşturma – Tam Rehber
 url: /tr/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Kaynak İşleme Seçenekleri Oluşturma – Tam Kılavuz
 
 Devasa bir HTML sayfası için **kaynak işleme seçenekleri** oluşturmanın belleğinizi tüketmeden nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Devasa bir belgeyi bir ayrıştırıcıya verdiğinizde, çerçeveler, iframe'ler veya bağlanmış CSS gibi iç içe kaynaklar hızla kontrol dışına çıkabilir.  
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Java'da HTML için Sandbox Oluşturma – Adım Adım Kılavuz](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

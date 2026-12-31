@@ -24,10 +24,6 @@ title: Hogyan használjuk a sandboxot HTML‑PDF konvertáláshoz Java‑ban
 url: /hu/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a sandboxot HTML‑PDF konverzióhoz Java-ban
 
 Valaha is elgondolkodtál **how to use sandbox** használatán, amikor weboldalakat PDF fájlokká alakítasz? Nem vagy egyedül – sok Java fejlesztő akadályba ütközik, amikor a CSS @media szabályok figyelmen kívül hagyják a megadott méreteket, vagy amikor egy távoli oldal blokkolja az alapértelmezett user‑agentet. A jó hír? A sandbox egy irányított környezetet biztosít, ahol meghatározhatod a képernyőméretet, a DPI‑t és még az időzónát is, biztosítva, hogy a generált PDF pontosan úgy nézzen ki, ahogy elvárod.
@@ -190,8 +186,6 @@ public class SandboxTutorial {
 
 ## Vizuális áttekintés
 
-![Diagram, amely bemutatja a sandbox használatát HTML‑PDF konverzióhoz](https://example.com/placeholder.png "sandbox használata diagram")
-
 *A kép a folyamatot mutatja: Java kód → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---
@@ -202,8 +196,3 @@ public class SandboxTutorial {
 - **Convert HTML to PDF** biztonságosan, a gazdagéptől független mellékhatások nélkül.  
 - **Generate PDF from HTML** egy egyedi **set user agent** karakterlánccal azokhoz az oldalakhoz, amelyek tartalmat szűrik.  
 - Szélsőséges esetek kezelése, mint a hiányzó betűtípusok, Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

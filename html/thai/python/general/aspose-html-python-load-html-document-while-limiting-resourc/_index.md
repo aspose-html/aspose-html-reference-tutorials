@@ -35,10 +35,6 @@ title: 'Aspose HTML Python: โหลดเอกสาร HTML พร้อม�
 url: /th/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: โหลดเอกสาร HTML พร้อมจำกัดทรัพยากร
 
 หากคุณต้อง **โหลดเอกสาร HTML ด้วย Aspose HTML Python** คู่มือนี้จะแสดงวิธีแก้ปัญหาที่พร้อมใช้งานและทำงานได้ทันที คุณจะได้เห็นวิธีตั้งค่าห้องสมุดให้หยุดการโหลดทรัพยากรซ้อนกันหลังจากความลึกที่กำหนด ซึ่ง **ป้องกันการทำซ้ำแบบไม่มีที่สิ้นสุด** เมื่อหน้าเว็บอ้างอิงตัวเองหลายครั้ง
@@ -60,7 +56,7 @@ url: /th/python/general/aspose-html-python-load-html-document-while-limiting-res
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | วางไฟล์ `Aspose.Total.lic` ไว้ที่โฟลเดอร์รากของโปรเจกต์หรือกำหนดใบอนุญาตผ่านโค้ด |
 | An HTML file to test | สร้างไฟล์ `input.html` ง่าย ๆ ในโฟลเดอร์ที่อ้างอิงได้ เช่น `./samples/input.html` |
 | Basic Python knowledge | คู่มือนี้สมมติว่าคุณสามารถรันสคริปต์จากบรรทัดคำสั่งได้ |
@@ -176,8 +172,3 @@ Number of processed resources: 4
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Aspose.HTML for Java를 사용해 템플릿에서 HTML 생성
 url: /ko/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 템플릿에서 HTML 생성하기
 
 Java 애플리케이션에서 **템플릿으로부터 HTML을 생성**해야 할 경우, 이 가이드는 정확한 방법을 보여줍니다. XML 또는 JSON 데이터를 로드하고, 플레이스홀더를 채운 뒤 최종 파일을 저장하는 **템플릿을 HTML로 변환**하는 과정을 Aspose.HTML for Java와 함께 확인할 수 있습니다.
@@ -256,14 +252,8 @@ HTML generation complete. Check populated.html.
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [Generate New HTML Documents using Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

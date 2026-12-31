@@ -54,10 +54,6 @@ title: Hur man skapar PDF från HTML med Aspose HTML Converter
 url: /sv/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar PDF från HTML med Aspose HTML Converter
 
 Om du behöver **skapa PDF från HTML** i ett Python‑projekt, visar den här guiden hela processen. Du kommer att lära dig hur man konverterar HTML till PDF, sparar HTML som PDF och hanterar vanliga kantfall med Aspose HTML Converter‑biblioteket.
@@ -79,7 +75,7 @@ Den enda externa beroendet är **Aspose.HTML for Python via .NET**, som du insta
 Aspose HTML Converter distribueras som ett NuGet‑paket som fungerar via `pythonnet`‑bron. Installera både `aspose.html` och `pythonnet` i ett enda kommando:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 När du kör detta kommando hämtas biblioteket, .NET‑runtime registreras och `aspose.html`‑Python‑paketet blir tillgängligt. Om du får behörighetsfel, lägg till `--user` eller kör kommandot i en virtuell miljö.
@@ -195,7 +191,7 @@ Du kan injicera en sidfot genom att modifiera HTML‑koden före konvertering el
 * **Pro tip:** Använd alltid absoluta sökvägar när skriptet körs som ett schemalagt jobb. Relativa sökvägar kan gå sönder om arbetskatalogen ändras.  
 * **Pitfall:** Att försöka konvertera en HTML‑fil som refererar till externa resurser (typsnitt, bilder) som ligger på ett privat nätverk kommer att misslyckas om skriptet inte har nätverksåtkomst. För‑ladda dessa resurser eller bädda in dem som data‑URI:er.  
 * **Pro tip:** Sätt `pdf_options.optimize_output = True` för stora dokument för att minska filstorleken utan att kompromissa med kvaliteten.  
-* **Pitfall:** Att använda en föråldrad version av Aspose HTML kan orsaka renderingsskillnader. Håll biblioteket uppdaterat med `pip install -U aspose.html`.
+* **Pitfall:** Att använda en föråldrad version av Aspose HTML kan orsaka renderingsskillnader. Håll biblioteket uppdaterat med `pip install -U aspose-html-net`.
 
 ## Slutsats
 
@@ -210,8 +206,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar HTML till PDF Java – Använder Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hur man använder Aspose – Batch‑konvertera HTML till PDF i Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

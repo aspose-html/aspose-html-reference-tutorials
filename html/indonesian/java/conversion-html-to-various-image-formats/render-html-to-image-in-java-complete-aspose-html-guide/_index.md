@@ -55,10 +55,6 @@ title: Render HTML ke Gambar di Java – Panduan Lengkap Aspose.HTML
 url: /id/java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke Gambar di Java – Panduan Lengkap Aspose.HTML
 
 Pernah membutuhkan untuk **render HTML ke gambar** tetapi tidak yakin pustaka Java mana yang dapat melakukannya tanpa browser? Anda tidak sendirian. Dalam banyak proyek—pikirkan layanan screenshot otomatis, pembuat thumbnail email, atau alur kerja PDF‑first—mengubah halaman web live menjadi PNG adalah kebutuhan harian.  
@@ -217,8 +213,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Konversi HTML ke PNG dengan Aspose.HTML untuk Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Konversi HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML ke Gambar Java – Konversi HTML ke TIFF dengan Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

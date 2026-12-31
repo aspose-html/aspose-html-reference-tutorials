@@ -21,10 +21,6 @@ title: ZipArchive の使い方 – HTML とリソースを ZIP ファイルに�
 url: /ja/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZipArchive の使い方 – HTML とリソースを ZIP ファイルに保存する
 
 HTML ページとその画像、CSS、その他のアセットをまとめて ZIP にする方法を **ZipArchive の使い方** で考えたことがありますか？ あなただけではありません。ページが外部リソースを参照している場合、自己完結型の HTML パッケージを配布しようとして壁にぶつかる開発者は多いです。良いニュースは、C# と Aspose.HTML の数行で **HTML を ZIP に変換**、**HTML を ZIP に保存**、さらには **HTML 画像を圧縮** でき、IDE を離れる必要がないことです。
@@ -268,8 +264,3 @@ class Program
 - **Integrate with ASP.NET Core** to stream the zip directly to a client browser (`FileStreamResult`)。
 
 HTML の zip 化、フォントの取り扱い、画像サイズの最適化についてさらに質問があれば、コメントや Stack Overflow で ping してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

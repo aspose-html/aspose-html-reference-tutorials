@@ -52,10 +52,6 @@ title: HTML in Markdown mit Python konvertieren – Vollständige Schritt‑für
 url: /de/python/general/convert-html-to-markdown-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Markdown konvertieren mit Python – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man HTML** in sauberes, Git‑flavored Markdown umwandelt, ohne sich die Haare zu raufen? Sie sind nicht allein. In diesem Tutorial gehen wir den gesamten **convert html to markdown**‑Prozess mit einem kleinen Python‑Skript durch, sodass Sie von einer gespeicherten `.html`‑Datei zu einer sofort commit‑bereiten `.md` in Sekunden kommen.
@@ -77,7 +73,7 @@ Das war’s. Keine schweren Frameworks, kein Docker‑Jonglieren. Nur reines Pyt
 Falls Sie das noch nicht getan haben, installieren Sie die Bibliothek, die uns `HTMLDocument` und `MarkdownSaveOptions` liefert. Führen Sie das einmal in Ihrem Terminal aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Nutzen Sie eine virtuelle Umgebung (`python -m venv .venv`), damit das Paket von Ihren globalen Site‑Packages isoliert bleibt.
@@ -192,7 +188,7 @@ Absolut. Ersetzen Sie den dateibasierten Konstruktor durch `HTMLDocument.from_st
 
 ## Schritt‑für‑Schritt‑Zusammenfassung
 
-1. **Installieren** Sie `aspose-html` → `pip install aspose-html`.
+1. **Installieren** Sie `aspose-html` → `pip install aspose-html-net`.
 2. **Laden** Sie Ihre HTML‑Dokumentdatei mit `HTMLDocument`.
 3. **Konfigurieren** Sie `MarkdownSaveOptions` mit `git = True`.
 4. **Konvertieren** und **speichern** Sie mit `Converter.convert_html`.
@@ -210,19 +206,10 @@ Das ist der gesamte **convert html to markdown**‑Workflow, destilliert in vier
 
 *Bereit, Ihre Dokumentations‑Pipeline zu automatisieren? Schnappen Sie sich das Skript, zeigen Sie darauf Ihr HTML‑Quellmaterial und lassen Sie die Konvertierung die schwere Arbeit übernehmen. Wenn Sie auf ein Problem stoßen, hinterlassen Sie unten einen Kommentar – happy coding!*
 
-![Diagramm, das den Fluss von HTML‑Datei → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown‑Datei zeigt](image-placeholder.png "Diagramm des HTML‑zu‑Markdown‑Konvertierungsablaufs")
-
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Konvertera HTML till PDF – Komplett guide för att spara PDF till Azure
 url: /sv/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till PDF – Komplett guide för att spara PDF till Azure Blob
 
 Har du någonsin behövt **konvertera HTML till PDF** och sedan lägga PDF-filen direkt i Azure Blob-lagring? Du är inte ensam. Många utvecklare stöter på detta problem när de bygger rapporteringspipelines, fakturageneratorer eller exportörer för statiska webbplatser. Den goda nyheten? Med Aspose HTML Cloud kan du göra det med några rader Java—utan lokala PDF‑bibliotek.
@@ -150,8 +146,6 @@ Om storleken är noll, dubbelkolla käll‑HTML‑sökvägen och `PdfSaveOptions
 * **Flera behållare** – Du kan läsa från en behållare och skriva till en annan genom att skicka olika behållarnamn till `AzureBlobSource` och `AzureBlobTarget`.
 * **Serverlös distribution** – Denna kod passar bra i en Azure Function. Exponera bara behållarnamnen och anslutningssträngen som miljövariabler, och låt funktionen triggas av en ny HTML‑blob.
 
-![konvertera html till pdf med Aspose och Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "konvertera html till pdf med Aspose och Azure Blob")
-
 *Bild alt‑text:* **konvertera html till pdf med Aspose och Azure Blob**
 
 ## Slutsats
@@ -161,8 +155,3 @@ Du har nu ett komplett, produktionsklart mönster för **konvertera html till pd
 Vad blir nästa steg? Prova att byta `PdfSaveOptions` mot `ImageSaveOptions` för att generera PNG‑filer istället för PDF, eller koppla funktionen till en Azure Event Grid‑trigger så att varje ny HTML‑fil konverteras automatiskt. Himlen är gränsen när du kombinerar molnlagring med konvertering på begäran.
 
 Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter på några problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

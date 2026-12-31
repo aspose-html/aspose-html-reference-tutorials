@@ -23,10 +23,6 @@ title: วิธีโหลด HTML ใน Java – คู่มือเต็
 url: /th/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด HTML ใน Java – คู่มือเต็มพร้อมการสกัดสี CSS
 
 เคยสงสัย **วิธีโหลด html** ในแอปพลิเคชัน Java แล้วดึงสไตล์เช่นสีข้อความหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องอ่านไฟล์ HTML, เดินทางผ่าน DOM, และถามว่า “สีที่ฉันเห็นคืออะไร?” โดยไม่ต้องเปิดเบราว์เซอร์  
@@ -185,8 +181,3 @@ A: แน่นอน. หลังจากเปลี่ยน `firstParagrap
 ทดลองได้ตามสบาย – API มีความยืดหยุ่นพอสำหรับงานวิเคราะห์สถิติกับไฟล์สแตติกเกือบทุกประเภทที่คุณจินตนาการ
 
 **มีคำถามหรือกรณีการใช้งานที่น่าสนใจ?** ทิ้งคอมเมนต์ด้านล่างหรือเปิด issue ในรีโพ GitHub ที่คุณเก็บสแนปเพตของคุณไว้. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

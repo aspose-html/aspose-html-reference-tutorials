@@ -36,10 +36,6 @@ title: Tạo các tùy chọn xử lý tài nguyên để tải các trang HTML 
 url: /vi/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tùy chọn xử lý tài nguyên để tải các trang HTML lớn
 
 Nếu bạn cần **tạo tùy chọn xử lý tài nguyên** cho một tệp HTML khổng lồ, hướng dẫn này sẽ chỉ cho bạn cách thiết lập chúng một cách chính xác và sau đó **tải nội dung trang HTML lớn** một cách an toàn. Các trang lớn thường chứa các script, hình ảnh hoặc tài nguyên bên ngoài lồng nhau sâu có thể khiến trình phân tích cú pháp đệ quy vô hạn. Bằng cách giới hạn độ sâu tải tự động, bạn giữ việc sử dụng bộ nhớ dự đoán được và tránh thời gian chờ.
@@ -187,8 +183,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

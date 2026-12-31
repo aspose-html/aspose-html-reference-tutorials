@@ -35,10 +35,6 @@ title: HTML'yi Markdown'a dönüştürürken bağlantıları nasıl dışa aktar
 url: /tr/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'a Dönüştürürken Bağlantıları Dışa Aktarma
 
 Eğer bir HTML sayfasından **bağlantıları dışa aktarma** ve sonucu temiz bir **html to markdown dosyasına** dönüştürmeniz gerekiyorsa, bu kılavuz size tam adımları gösterir. Ayrıca **paragrafları çıkarmayı** keşfedecek ve markdown çıktısının sizin için önemli olan ana içeriği içermesini sağlayacaksınız. Öğreticinin sonunda “**html nasıl markdown'a dönüştürülür**” sorusuna hazır‑çalıştır bir script ile cevap verebileceksiniz.
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java'da HTML'yi Markdown'a Dönüştürürken Ofset Ayarlama](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown'tan HTML'ye Java - Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML'yi Markdown'a Dönüştür – Tam C# Kılavuzu](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

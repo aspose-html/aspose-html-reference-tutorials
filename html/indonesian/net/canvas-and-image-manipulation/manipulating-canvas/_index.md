@@ -7,10 +7,6 @@ weight: 10
 url: /id/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanipulasi Canvas di .NET dengan Aspose.HTML
 
 # Tutorial Mendalam tentang Penggunaan Aspose.HTML untuk .NET
@@ -137,10 +133,3 @@ A2: Ya, Aspose.HTML untuk .NET dapat digunakan di berbagai lingkungan, termasuk 
 ### Q5: Format file apa yang dapat saya ekspor dokumen HTML menggunakan Aspose.HTML untuk .NET?
 
 A5: Aspose.HTML untuk .NET mendukung ekspor ke berbagai format, termasuk XPS, PDF, dan lainnya. Jelajahi dokumentasi untuk informasi terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

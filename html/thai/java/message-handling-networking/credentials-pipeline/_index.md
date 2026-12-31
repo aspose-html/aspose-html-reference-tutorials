@@ -75,10 +75,6 @@ url: /th/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดการข้อมูลรับรองใน Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -196,11 +192,3 @@ A: เพิ่มตัวจัดการบันทึก (เช่น `n
 - [โหลดเอกสาร HTML ด้วยข้อมูลรับรองใน .NET ด้วย Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [โหลด HTML ด้วย URL ใน .NET ด้วย Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [โหลดเอกสาร HTML แบบอะซิงโครนัสใน .NET ด้วย Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

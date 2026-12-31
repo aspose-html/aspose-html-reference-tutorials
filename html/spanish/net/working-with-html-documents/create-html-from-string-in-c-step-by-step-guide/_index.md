@@ -24,10 +24,6 @@ title: Crear HTML a partir de una cadena en C# – Guía paso a paso
 url: /es/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear HTML a partir de una cadena en C# – Guía paso a paso
 
 ¿Alguna vez necesitaste **crear HTML a partir de una cadena** en una aplicación .NET y no sabías por dónde empezar? No estás solo. Muchos desarrolladores se topan con este obstáculo cuando quieren generar páginas dinámicas, cuerpos de correo electrónico o marcado listo para PDF al vuelo. ¿La buena noticia? Con Aspose.HTML puedes convertir una cadena cruda en un documento HTML completo, decidir exactamente cómo se guarda y, incluso, canalizar el resultado directamente a un `MemoryStream`. En este tutorial recorreremos todo el proceso: **cómo guardar HTML**, **convertir HTML a stream** y conectar un **manejador de recursos personalizado** usando `HtmlSaveOptions`.
@@ -42,8 +38,6 @@ url: /es/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 - Visual Studio, Rider o cualquier editor que prefieras.
 
 Eso es todo. Sin servicios extra, sin archivos externos, solo código.
-
-![Diagrama que ilustra cómo crear HTML a partir de una cadena, guardarlo y canalizarlo a un stream](placeholder-image.png "Diagrama del flujo para crear HTML a partir de una cadena")
 
 ## Paso 1 – Configurar el proyecto e instalar Aspose.HTML
 
@@ -217,8 +211,3 @@ Si te gustó este recorrido, prueba cambiar el constructor de `HTMLDocument` por
 ### TL;DR
 
 Ahora sabes cómo **crear HTML a partir de una cadena** en C#, controlar **cómo guardar HTML**, **convertir HTML a stream** y conectar un **manejador de recursos personalizado** mediante `Aspose.HtmlSaving.HtmlSaveOptions`. El código es totalmente ejecutable, las explicaciones cubren tanto el *qué* como el *por qué*, y tienes consejos para casos límite del mundo real.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

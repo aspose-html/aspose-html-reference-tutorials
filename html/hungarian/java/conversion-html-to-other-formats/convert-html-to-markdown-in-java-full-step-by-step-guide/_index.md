@@ -23,10 +23,6 @@ title: HTML konvertálása Markdown-re Java-ban – Teljes lépésről‑lépés
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown-re Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál, hogyan **konvertálj HTML‑t Markdown‑re Java‑ban** anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Sok fejlesztőnek kell weboldalakat egy tiszta, szöveges formátumba átalakítania, amely jól működik a Git‑el és a statikus weboldalkészítőkkel.  
@@ -231,8 +227,3 @@ Innen tovább felfedezheted:
 Próbáld ki, finomítsd a beállításokat, és engedd, hogy a Markdown áramoljon a dokumentációidba, blogjaidba vagy README fájljaidba. Boldog kódolást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

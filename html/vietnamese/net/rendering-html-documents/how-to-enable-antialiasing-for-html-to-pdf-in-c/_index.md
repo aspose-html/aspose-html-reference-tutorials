@@ -25,10 +25,6 @@ title: Cách bật khử răng cưa cho HTML‑to‑PDF trong C#
 url: /vi/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật khử răng cưa (Antialiasing) cho HTML‑to‑PDF trong C#
 
 Bạn đã bao giờ tự hỏi **cách bật khử răng cưa** khi chuyển một trang HTML thành PDF chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề tương tự khi kết quả trông răng cưa, đặc biệt trên các pipeline CI dựa trên Linux. Tin tốt là gì? Chỉ với vài dòng mã Aspose.Html, bạn có thể làm mịn các cạnh, áp dụng kiểu chữ đậm, và có được một PDF sạch sẽ mà không tốn công sức.
@@ -187,8 +183,3 @@ Nhưng khi bạn cần chỉnh sửa tài liệu ngay lập tức—ví dụ, d�
 Chúng tôi đã trình bày **cách bật antialiasing** khi bạn **render HTML PDF** trong C#, minh họa **cách áp dụng chữ đậm** và hướng dẫn **cách chuyển đổi HTML** bằng Aspose.Html. Đoạn mã hoàn chỉnh ở trên đã sẵn sàng để đưa vào bất kỳ dự án .NET nào, và các biến thể tùy chọn cung cấp nền tảng vững chắc cho các kịch bản phức tạp hơn như streaming hoặc build dựa trên Docker.
 
 Bước tiếp theo? Hãy thử thay `PdfSaveOptions` bằng `PngSaveOptions` để tạo ảnh chụp màn hình độ phân giải cao, hoặc thử nghiệm với CSS tùy chỉnh để tạo thương hiệu động. Nếu bạn tò mò về các đầu ra khác
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

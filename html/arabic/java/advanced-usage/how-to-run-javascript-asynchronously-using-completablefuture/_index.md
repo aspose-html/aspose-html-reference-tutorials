@@ -48,11 +48,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "كيفية تشغيل JavaScript في Java باستخدام CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تشغيل جافاسكريبت في جافا باستخدام CompletableFuture
 
@@ -152,7 +149,6 @@ public class JsAsyncDemo {
 > **لماذا نستدعي `get()`:** في تطبيق حقيقي ربما تتابع المعالجة في مكان آخر. هنا نحجز الخيط لتبقى العينة مكتملة ذاتيًا.
 
 ## نظرة بصرية
-![مخطط يوضح كيفية تشغيل JavaScript بشكل غير متزامن باستخدام CompletableFuture](https://example.com/diagram.png "كيفية تشغيل JavaScript – تدفق غير متزامن")
 
 [مخطط يوضح كيفية تشغيل JavaScript بشكل غير متزامن باستخدام CompletableFuture](https://example.com/diagram.png "كيفية تشغيل JavaScript – تدفق غير متزامن")
 
@@ -229,10 +225,3 @@ JS result: Hello from async JS!
 - [كيفية تشغيل جافاسكريبت بشكل غير متزامن باستخدام Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [تمكين تنفيذ السكريبت في جافا دليل Aspose HTML الكامل](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [تنفيذ جافاسكريبت في جافا دليل كامل لتشغيل JS من](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: วิธีดึงข้อความจาก HTML ใน Java ด�
 url: /th/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจาก HTML ใน Java ด้วยไลบรารี Aspose.HTML
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีดึงข้อความจาก HTML ใน Java** ด้วยไลบรารี Aspose.HTML เราจะอธิบายขั้นตอนการเปิดใช้งาน JavaScript, การโหลดไฟล์ HTML ที่มีสคริปต์, และสุดท้ายการดึงข้อความขององค์ประกอบจาก DOM ที่เรนเดอร์แล้ว เมื่อเสร็จคุณจะเข้าใจวิธี **โหลด html พร้อม js**, **ดึงข้อความขององค์ประกอบใน java**, และการรักษา sandbox ให้ปลอดภัย.
@@ -205,11 +201,6 @@ A: ใช้ `HtmlLoadOptions.setPageLoadMode(PageLoadMode.Streaming)` เพื
 **ทดสอบด้วย:** Aspose.HTML for Java 24.12 (latest)  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.scripting.*;
@@ -304,11 +295,3 @@ public class JsSandbox {
 - [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML Load HTML Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

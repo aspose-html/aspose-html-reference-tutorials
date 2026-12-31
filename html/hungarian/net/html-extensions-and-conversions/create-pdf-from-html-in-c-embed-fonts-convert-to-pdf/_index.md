@@ -24,10 +24,6 @@ title: PDF létrehozása HTML-ből C#-ban – Betűtípusok beágyazása és PDF
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből C#-ban – Betűkészletek beágyazása és PDF-re konvertálás
 
 Valaha szükséged volt **PDF létrehozására HTML-ből**, de nem tudtad, hogyan tartsd meg az egyedi betűkészletek élességét? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor a webes tartalmat nyomtatható formátumba kívánja átültetni. A jó hír, hogy az Aspose.HTML egyszerűvé teszi: beágyazhatsz egy web‑betűkészletet, konvertálhatod a HTML-t PDF-re, és még **HTML mentése PDF-ként** is megtehetsz néhány C# sorral.
@@ -239,8 +235,3 @@ Ha bármilyen problémába ütközöl, ellenőrizd újra a betűkészlet útvona
 <img src="assets/create-pdf-from-html-diagram.png" alt="HTML-ből PDF létrehozása példa beágyazott betűkészlettel">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

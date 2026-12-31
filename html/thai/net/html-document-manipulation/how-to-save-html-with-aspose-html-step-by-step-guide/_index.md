@@ -19,10 +19,6 @@ title: วิธีบันทึก HTML ด้วย Aspose.Html – คู�
 url: /th/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ด้วย Aspose.Html – คู่มือขั้นตอนต่อขั้นตอน
 
 เคยสงสัย **วิธีบันทึก html** จากแอปพลิเคชัน C# โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น นักพัฒนาหลายคนต้องการสร้างหน้าเว็บแบบทันที—อาจเป็นใบแจ้งหนี้ รายงาน หรือเทมเพลตอีเมลแบบไดนามิก—แล้วจึงเขียนหน้านั้นลงดิสก์ ข่าวดีคือ Aspose.Html ทำให้กระบวนการทั้งหมดง่ายดายอย่างน่าอัศจรรย์
@@ -216,10 +212,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 พร้อมทดลองหรือยัง? ลองเปลี่ยนมาร์กอัปให้รวมบล็อก CSS, หรือปรับ handler ให้เขียนทรัพยากรลงในโฟลเดอร์ย่อยชื่อ `assets` ความยืดหยุ่นของ Aspose.Html ทำให้คุณสามารถปรับใช้ตรรกะหลักเดียวกันกับทุกอย่าง ตั้งแต่เทมเพลตอีเมลจนถึงตัวสร้างรายงานเต็มรูปแบบ
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ โปรดกดไลค์, แชร์ให้เพื่อนร่วมทีม, หรือแสดงความคิดเห็นพร้อมแนวทางของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-![แผนภาพแสดงการไหลจากสตริง HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (วิธีบันทึก html)](image-placeholder.png "แผนภาพการไหลของวิธีบันทึก html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

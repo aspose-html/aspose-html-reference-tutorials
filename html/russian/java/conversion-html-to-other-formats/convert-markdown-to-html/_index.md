@@ -23,10 +23,6 @@ url: /ru/java/conversion-html-to-other-formats/convert-markdown-to-html/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Преобразование markdown в html java с помощью Aspose.HTML for Java  
 
 ## Введение  
@@ -154,9 +150,3 @@ Converter.convertMarkdown(inputMarkdownFile, outputHTMLFile);
 - [Как конвертировать HTML в PDF на Java — используя Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
 - [Конвертировать HTML в XPS с помощью Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)  
 - [Конвертировать HTML в Markdown в Aspose.HTML for Java](/html/java/saving-html-documents/convert-html-to-markdown/)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< blocks/products/products-backtop-button >}}  
-{{< /blocks/products/pf/main-wrap-class >}}

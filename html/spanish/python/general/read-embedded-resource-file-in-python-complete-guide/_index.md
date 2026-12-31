@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -60,10 +60,9 @@ schemas:
   - answer: Loading it as bytes is fine; just be mindful of memory constraints. For
       massive assets, consider streaming via `pkgutil.get_data` + `io.BytesIO`.
     question: What if the license file is large (several MBs)?
-  - answer: 'The Aspose documentation states that licensing is a one‑time global operation.
+  - answer: The Aspose documentation states that licensing is a one‑time global operation.
       Call it early in your program (e.g., in the `if __name__ == "__main__"` block)
-      before spawning worker threads. --- ## Conclusion We’ve covered everything you
-      need to **read embedded resource file** in Python, from packagi'
+      before spawning worker threads.
     question: Is `set_license` thread‑safe?
   type: FAQPage
 tags:
@@ -74,10 +73,6 @@ tags:
 title: Leer archivo de recurso incrustado en Python – Guía completa
 url: /es/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Leer archivo de recurso incrustado en Python – Guía completa
 
@@ -96,7 +91,7 @@ En este tutorial recorreremos un ejemplo concreto: cargar una licencia de Aspose
 ### Requisitos previos
 
 - Python 3.6+ (el código funciona en 3.8, 3.10 e incluso 3.11).
-- El paquete `aspose.html` instalado (`pip install aspose-html`).
+- El paquete `aspose.html` instalado (`pip install aspose-html-net`).
 - Un archivo `license.lic` válido colocado en `your_package/resources/`.
 - Familiaridad básica con el empaquetado de un módulo Python (p. ej., `setup.py` o `pyproject.toml`).
 
@@ -301,8 +296,3 @@ Hemos cubierto todo lo que necesitas para **leer un archivo de recurso incrustad
 - [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Crear HTML a partir de una cadena en C# – Guía del manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cargar documentos HTML desde archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

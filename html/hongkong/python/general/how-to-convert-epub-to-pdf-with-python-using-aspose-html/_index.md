@@ -34,10 +34,6 @@ title: 如何使用 Python 與 Aspose.HTML 將 EPUB 轉換為 PDF
 url: /zh-hant/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 於 Python 將 EPUB 轉換為 PDF
 
 如果您需要快速 **convert EPUB to PDF**，本教學將向您展示完整步驟。您將學習如何從 EPUB 檔案產生 PDF、執行單一轉換，以及將流程擴展為批次 EPUB 轉 PDF 工作流程。
@@ -52,7 +48,7 @@ url: /zh-hant/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose
 * `aspose.html` 套件，可透過 pip 安裝。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv venv`）以將相依套件與其他專案隔離。
@@ -203,8 +199,3 @@ Converted: book2.epub → book2.pdf
 - [如何使用 Aspose.HTML 於 Java 將 EPUB 轉換為 PDF](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [使用 Aspose.HTML 在 .NET 中將 EPUB 轉換為 PDF](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [使用 Aspose.HTML for Java 將 EPUB 轉換為 PDF 及影像](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

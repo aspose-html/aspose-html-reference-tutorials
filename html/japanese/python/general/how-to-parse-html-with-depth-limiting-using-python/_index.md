@@ -45,10 +45,6 @@ title: Pythonを使って深さ制限付きでHTMLを解析する方法
 url: /ja/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで深さ制限付きHTMLをパースする方法
 
 大きなレポートから **how to parse html** する必要がある場合、最初のステップは深いネストを止めるセーフティネットを設けてHTMLドキュメントを読み込むことです。このチュートリアルでは、HTMLドキュメントの読み込み、最大処理深さの設定、そしてリソース同士が相互参照したときの **無限再帰の防止** 方法を示します。
@@ -217,8 +213,3 @@ python parse_report.py
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

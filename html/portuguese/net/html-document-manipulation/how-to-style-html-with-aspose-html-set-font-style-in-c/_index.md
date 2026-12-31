@@ -24,10 +24,6 @@ title: Como estilizar HTML com Aspose.Html – Definir estilo de fonte em C#
 url: /pt/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como estilizar HTML com Aspose.Html – Definir estilo de fonte em C#
 
 Já se perguntou **como estilizar HTML** programaticamente sem tocar em um arquivo CSS? Talvez você esteja construindo um mecanismo de relatórios que gera HTML em tempo real, ou precise impor a identidade visual corporativa em dezenas de páginas geradas. De qualquer forma, você vai querer uma maneira confiável de **carregar documento HTML**, ajustar sua aparência e salvar o resultado — tudo a partir de C#.
@@ -150,10 +146,6 @@ htmlDoc.Save(outputPath);
 
 Abra `styled.html` em qualquer navegador. Você deverá ver todo o texto renderizado **negrito e itálico** (a menos que seja sobrescrito por CSS mais específico). Se você adicionou uma regra para `h1`, somente esses cabeçalhos mostrarão o estilo combinado.
 
-![how to style html example](https://example.com/placeholder.png "how to style html example")
-
-*Image alt text includes the primary keyword for SEO.*
-
 ---
 
 ## Exemplo completo em funcionamento
@@ -246,8 +238,3 @@ Cobremos **como estilizar HTML** usando Aspose.Html em C#. Desde o carregamento 
 Sinta-se à vontade para experimentar — talvez você adicione um logotipo corporativo, insira uma marca d'água ou troque para uma tipografia diferente. As possibilidades são infinitas, e a API torna tudo muito simples.
 
 Tem alguma dúvida ou caso de uso interessante? Deixe um comentário abaixo e vamos continuar a conversa. Boa estilização!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

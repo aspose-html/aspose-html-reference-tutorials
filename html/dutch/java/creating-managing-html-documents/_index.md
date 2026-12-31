@@ -7,12 +7,6 @@ weight: 27
 url: /nl/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-documenten maken en beheren in Aspose.HTML voor Java
 
 ## Invoering
@@ -127,12 +121,6 @@ Leer hoe u met querySelectorAll elementen op basis van class selecteert in Java 
 ### [NodeList itereren in Java – HTML lezen en afbeeldings‑src ophalen](./iterate-nodelist-java-read-html-get-image-src/)
 Leer hoe u met Aspose.HTML voor Java een NodeList doorloopt, HTML-inhoud leest en de src‑attributen van afbeeldingen extraheert.
 
-
-
-
-
-
-
 ### [Hoe gegevens binden aan een dynamische HTML-tabel met kolommen voor voor- en achternaam](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 Leer hoe u dynamisch een HTML-tabel vult met voor- en achternamen met Aspose.HTML voor Java.
 
@@ -204,9 +192,3 @@ Leer hoe u HTML kunt maken en opslaan in Java met Aspose.HTML, met uitleg over h
 
 ### [Java XPath‑tutorial: afbeelding‑src uit een HTML‑bestand extraheren](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath‑tutorial laat zien hoe je een HTML‑bestand in Java leest, een HTML‑document in Java laadt en de image‑src in Java met XPath extraheert. Een volledig, uitvoerbaar voorbeeld is inbegrepen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

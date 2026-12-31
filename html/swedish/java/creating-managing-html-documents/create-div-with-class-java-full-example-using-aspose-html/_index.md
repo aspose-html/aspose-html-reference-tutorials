@@ -47,10 +47,6 @@ title: Skapa div med klass java – Fullständigt exempel med Aspose.HTML
 url: /sv/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa div med klass java – Komplett Aspose.HTML-guide
 
 Har du någonsin undrat hur man **skapar div med klass java** utan att kämpa med strängkonkatenering? Du är inte ensam. Oavsett om du bygger ett dashboard‑kort, en återanvändbar widget eller bara experimenterar med HTML‑generering, gör Fluent‑API:n från Aspose.HTML jobbet lika enkelt som en promenad i parken.
@@ -268,8 +264,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa tomma HTML‑dokument i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Lägg till element i body med Aspose.HTML för Java med en DOM‑mutationsobservatör](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

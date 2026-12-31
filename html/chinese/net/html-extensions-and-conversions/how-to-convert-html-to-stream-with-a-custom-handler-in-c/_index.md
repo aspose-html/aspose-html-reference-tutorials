@@ -56,10 +56,6 @@ title: 如何在 C# 中使用自定义处理程序将 HTML 转换为流
 url: /zh/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自定义处理程序将 HTML 转换为流
 
 如果您需要在 .NET 应用程序中**将 HTML 转换为流**，本指南提供了一个完整、可直接运行的解决方案。您将了解为何*自定义资源处理程序*是捕获生成的 HTML 输出直接写入 `MemoryStream` 的推荐方式，并且您将获得可以直接粘贴到项目中的完整代码。
@@ -279,8 +275,3 @@ Response.ContentType = "text/html";
 - [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML 保存选项：在 C# 中将 HTML 保存到流](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [如何在 C# 中使用自定义资源处理程序保存 HTML](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

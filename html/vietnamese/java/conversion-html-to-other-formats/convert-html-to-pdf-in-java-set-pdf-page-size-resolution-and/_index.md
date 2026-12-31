@@ -52,10 +52,6 @@ title: Chuyển đổi HTML sang PDF trong Java – thiết lập kích thước
   phân giải
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Java – đặt kích thước trang pdf và độ phân giải
 
 Bạn đã bao giờ tự hỏi cách **convert HTML to PDF** trong Java đồng thời có thể **set pdf page size** và kiểm soát DPI? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần kích thước trang chính xác, lề, hoặc độ phân giải hình ảnh cho các PDF có thể in như hoá đơn, báo cáo, hoặc sách điện tử.  
@@ -266,9 +262,9 @@ A: Hoàn toàn – thư viện được biên dịch cho Java 11 nhưng chạy
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-09-03  
+**Kiểm tra với:** Aspose.HTML 23.10 for Java  
+**Tác giả:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;
@@ -304,11 +300,3 @@ public class ConvertWithOptions {
 - [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Điều chỉnh kích thước trang PDF với Aspose.HTML cho Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

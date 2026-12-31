@@ -25,10 +25,6 @@ title: Как конвертировать веб‑страницу в PDF на
 url: /ru/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать веб-страницу в PDF на Java – Полный учебник
 
 Когда‑нибудь задумывались **как конвертировать веб‑страницу в pdf** без борьбы с внешними сервисами или настройки безголовых браузеров? Вы не одиноки. Во многих проектах — будь то построение движка отчетов, генератора счетов или простая кнопка «скачать как PDF» — вам понадобится превратить HTML‑страницу в переносимый PDF‑файл.
@@ -60,8 +56,6 @@ url: /ru/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 ```
 
 ---
-
-![How to convert webpage to pdf example](https://example.com/images/convert-webpage-to-pdf.png "Illustration of converting a webpage to PDF using Aspose.HTML in Java")
 
 ## Шаг 1 – Настройка песочницы рендеринга (Основное ключевое слово в действии)
 
@@ -233,8 +227,3 @@ Verification passed – page count: 3
 Мы продемонстрировали полностью готовый к продакшну подход к **как конвертировать веб‑страницу в pdf** на Java с использованием песочницы рендеринга Aspose.HTML. Руководство охватило причины и детали каждого шага, предоставило полностью рабочий пример и выделило практические советы для **save pdf file java**, **generate pdf from url java**, **convert html to pdf java** и **convert html document to pdf**. Попробуйте, подстройте параметры песочницы под ваши целевые устройства, и у вас будет надёжный конвейер генерации PDF за считанные минуты.
 
 Если возникнут вопросы или есть идеи для дальнейших улучшений, оставляйте комментарий. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

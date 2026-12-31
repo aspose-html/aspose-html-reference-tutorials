@@ -48,10 +48,6 @@ title: Загрузка HTML из URL в Java — Полное руково�
 url: /ru/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML по URL в Java – Полное руководство с CSS и XPath
 
 Когда‑нибудь нужно было **загрузить HTML по URL** в Java‑приложении и вытащить определённые ссылки без написания полноценного веб‑краулера? Вы не одиноки. Будь то менеджер загрузок, агрегатор контента или просто интерес к страницам, которые вы посещаете — умение получить страницу, **поискать HTML с помощью CSS** и затем **подсчитать узлы XPath** очень полезно.  
@@ -298,8 +294,3 @@ XPath found 3 nodes.
 - [Загрузка HTML‑документов из потока с Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Загрузка HTML‑документов из файла в Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Обработка событий загрузки документа в Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

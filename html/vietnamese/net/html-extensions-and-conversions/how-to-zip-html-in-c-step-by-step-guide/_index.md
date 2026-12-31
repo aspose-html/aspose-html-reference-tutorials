@@ -23,10 +23,6 @@ title: Cách Nén HTML trong C# – Hướng Dẫn Từng Bước
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML thành ZIP trong C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** mà không cần dùng công cụ bên thứ ba nặng nề chưa? Có thể bạn đã xây dựng một trình thu thập web nhỏ, hoặc bạn cần đóng gói một trang tĩnh thành một bundle duy nhất để sử dụng offline. Trong cả hai trường hợp, giải pháp lại đơn giản hơn bạn nghĩ khi kết hợp Aspose.HTML với hỗ trợ ZIP có sẵn trong .NET.  
@@ -275,8 +271,3 @@ Chúng ta đã đi qua **cách nén HTML** bằng C# và Aspose.HTML, giải th�
 Tiếp theo bạn muốn làm gì? Hãy thử đóng gói một site tĩnh hoàn chỉnh, thử các mức nén khác nhau, hoặc tích hợp quy trình này vào pipeline CI để tự động bundle tài liệu cho việc phân phối offline. Không giới hạn gì, và đoạn code bạn vừa có là nền tảng vững chắc.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp khó khăn! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

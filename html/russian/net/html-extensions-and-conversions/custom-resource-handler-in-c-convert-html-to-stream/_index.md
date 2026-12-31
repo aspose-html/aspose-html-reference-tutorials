@@ -30,10 +30,6 @@ title: Пользовательский обработчик ресурсов в
 url: /ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский обработчик ресурсов в C# – Преобразование HTML в поток
 
 Вы когда‑нибудь задумывались, как с помощью **custom resource handler** пройти процесс конвертации HTML, удерживая всё в памяти? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно *convert HTML to stream* без обращения к файловой системе, особенно в облачно‑нативных или изолированных средах.
@@ -254,8 +250,3 @@ HTML saved to MemoryStream and written to output.html
 - [Как сохранить HTML в C# — Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Создание HTML из строки в C# — Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Преобразование HTML в PDF с помощью Aspose.HTML — Полное руководство по манипуляциям](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

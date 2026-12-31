@@ -7,12 +7,7 @@ weight: 18
 url: /sv/net/html-extensions-and-conversions/convert-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till Markdown i .NET med Aspose.HTML
-
 
 ## Introduktion
 
@@ -115,10 +110,3 @@ Ja, Aspose.HTML för .NET stöder olika utdataformat, inklusive PDF, XPS, EPUB o
 ### 5. Kan jag prova Aspose.HTML för .NET innan jag köper?
 
  Säkert! Du kan ladda ner en gratis testversion av Aspose.HTML för .NET från[här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

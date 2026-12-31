@@ -22,10 +22,6 @@ title: วิธีใช้ Sandbox – ตั้งค่า User Agent แล
 url: /th/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Sandbox – ตั้งค่า User Agent & รับขนาด Viewport
 
 เคยสงสัย **วิธีใช้ sandbox** เมื่อต้องเรนเดอร์ HTML ด้วย Aspose.HTML for Java หรือไม่? บางครั้งคุณอาจเจออุปสรรคเมื่อต้องจำลองขนาดหน้าจอเฉพาะหรือจำเป็นต้องปลอมแปลงสตริง user‑agent เพื่อให้หน้าเว็บทำงานเหมือนถูกเยี่ยมชมจากเบราว์เซอร์มือถือ  
@@ -201,8 +197,3 @@ Viewport: 1280×800
 มีผลอย่างแน่นอน DPI ที่สูงทำให้หนึ่ง CSS pixel แปลงเป็นหลาย device pixel ซึ่งทำให้ภาพความละเอียดสูงดูคมชัดยิ่งขึ้น หากคุณกำลังทดสอบ assets แบบ retina ให้ลอง `sandbox.setDeviceDpi(144)`
 
 ### จะจัดการกับใบรับรอง HTTPS ที่เป็น self‑signed อย่างไร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

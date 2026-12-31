@@ -47,10 +47,6 @@ title: Selecionar elemento HTML por classe em Java – Guia completo
 url: /pt/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selecionar Elemento HTML por Classe em Java – Guia Completo
 
 Já precisou **selecionar elemento HTML por classe em Java** mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores encontram esse obstáculo ao criar scrapers, testar componentes de UI ou gerar relatórios a partir de páginas estáticas. Neste tutorial vamos carregar um arquivo HTML, analisar o documento e **extrair a propriedade CSS color** de um elemento alvo, tudo usando código Java puro.
@@ -306,8 +302,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Carregar Documentos HTML a partir de Arquivo no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Como Editar a Árvore de Documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Como Adicionar CSS – CSS Inline a Documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

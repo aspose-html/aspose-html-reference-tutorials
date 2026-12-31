@@ -23,10 +23,6 @@ title: C# में PDF पेज आकार सेट करें – HTML �
 url: /hi/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF पेज आकार सेट करें – HTML को PDF में बदलें
 
 क्या आपको कभी **PDF पेज आकार सेट** करना पड़ा है जबकि आप *HTML को PDF में बदलते* हैं और आश्चर्य हुआ कि आउटपुट ऑफ‑सेंटर क्यों दिख रहा है? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम आपको दिखाएंगे कि **PDF पेज आकार सेट** कैसे किया जाता है Aspose.HTML का उपयोग करके, HTML को PDF के रूप में सहेजें, और यहाँ तक कि एक A4 PDF को क्रिस्प टेक्स्ट हिंटिंग के साथ जेनरेट करें।
@@ -189,8 +185,3 @@ ConvertHtmlToPdf(
 अब आगे क्या? A4 डाइमेंशन को कस्टम रसीद साइज से बदलें, विभिन्न `TextOptions` (जैसे `FontEmbeddingMode`) के साथ प्रयोग करें, या कई HTML फ्रैगमेंट्स को मल्टी‑पेज PDF में चेन करें। लाइब्रेरी लचीली है—तो बेझिझक सीमाओं को आगे बढ़ाएँ।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे GitHub पर स्टार दें, टीम के साथ शेयर करें, या अपने टिप्स के साथ कमेंट डालें। कोडिंग का आनंद लें, और उन परफेक्ट‑साइज़्ड PDFs का मज़ा लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

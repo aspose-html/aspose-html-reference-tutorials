@@ -81,10 +81,6 @@ url: /th/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -218,15 +214,8 @@ A: คุณสามารถซื้อใบอนุญาตได้ผ�
 **ทดสอบด้วย:** Aspose.HTML for Java 23.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างเอกสาร HTML ว่างใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [โหลดเอกสาร HTML จาก URL ใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

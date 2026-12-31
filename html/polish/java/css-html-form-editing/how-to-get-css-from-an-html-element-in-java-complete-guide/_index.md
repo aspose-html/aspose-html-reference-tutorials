@@ -48,10 +48,6 @@ title: Jak pobrać CSS z elementu HTML w Javie – Kompletny przewodnik
 url: /pl/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pobrać CSS z elementu HTML w Javie – Kompletny przewodnik
 
 Jak pobrać CSS z elementu HTML to pytanie, z którym spotyka się wielu programistów Javy, gdy muszą programowo sprawdzić style. W tym samouczku przeprowadzimy konkretny przykład, który pokazuje **jak pobrać CSS** bez otwierania przeglądarki, a wynik zostanie wydrukowany bezpośrednio w konsoli.
@@ -188,8 +184,6 @@ Krótki przegląd **retrieve computed style**:
 
 Łącząc wszystko razem, oto kompletny, gotowy do uruchomienia program. Wklej go do pliku o nazwie `CssInspector.java`, dodaj zależność `jsoup` i upewnij się, że JavaFX znajduje się na ścieżce modułów (lub użyj JDK, które go zawiera).
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -197,8 +191,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [wybierz element po klasie w Javie – Kompletny przewodnik How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak edytować CSS – Zaawansowana edycja zewnętrznego CSS z Aspose.HTML dla Javy](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

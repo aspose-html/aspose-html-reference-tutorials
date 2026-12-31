@@ -24,10 +24,6 @@ title: Создание PDF из HTML с помощью Java‑потоков �
 url: /ru/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML с помощью Java‑потоков – Полное руководство
 
 Когда‑то вам нужно **создать PDF из HTML**, но процесс конвертации ползёт в однопоточном режиме? Вы не одиноки. Во многих веб‑приложениях десятки HTML‑отчетов должны мгновенно превратиться в PDF, и один поток конвертации просто не справится.
@@ -290,8 +286,3 @@ public class ParallelPdfConverter {
 ## Заключение
 
 Мы только что продемонстрировали
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

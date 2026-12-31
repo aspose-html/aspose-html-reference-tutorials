@@ -24,10 +24,6 @@ title: Cách bật khử răng cưa trong C# – Làm mịn các cạnh
 url: /vi/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật Antialiasing trong C# – Đường viền mượt
 
 Bạn đã bao giờ tự hỏi **cách bật antialiasing** trong một quy trình vẽ C# chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đấu tranh với các đường răng cưa và văn bản mờ, đặc biệt khi render đồ họa UI phong phú. Tin tốt là chỉ cần một vài điều chỉnh thuộc tính, bạn có thể biến những cạnh thô ráp thành hình ảnh mượt mà như lụa, và bạn cũng sẽ thấy sự cải thiện đáng kể về **cải thiện chất lượng render văn bản**.
@@ -220,8 +216,3 @@ Sẵn sàng bước tiếp? Hãy thử thay đổi độ rộng bút, phông ch�
 Chúc bạn lập trình vui vẻ và tận hưởng những hình ảnh “bơm bơm” mượt mà! 
 
 ![Screenshot of antialias_demo.png showing smooth edges and clear text – how to enable antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

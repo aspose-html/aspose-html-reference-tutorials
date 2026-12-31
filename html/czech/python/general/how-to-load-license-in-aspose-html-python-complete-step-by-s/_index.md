@@ -43,10 +43,6 @@ title: Jak načíst licenci v Aspose.HTML Python – Kompletní krok‑za‑krok
 url: /cs/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst licenci v Aspose.HTML pro Python – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, **jak načíst licenci** v Aspose.HTML pro Python, aniž byste museli prohledávat nekonečné dokumentace? Nejste v tom sami. V mnoha projektech se licenční krok zdá jako černá skříňka, ale jakmile ho ovládnete, váš kód může plně využívat výkonné funkce Aspose pro převod HTML → PDF, konverzi obrázků a renderování.
@@ -59,7 +55,7 @@ V tomto tutoriálu vás provedeme **načtením licence** tím, že nasměrujeme 
 
 ## Co budete potřebovat
 
-- **Aspose.HTML for Python via .NET** nainstalovaný (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** nainstalovaný (`pip install aspose-html-net`).  
 - Platný **soubor licence Aspose.HTML** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (stejná verze, kterou používáte ve svém projektu).  
 - Přístup k nastavení proměnných prostředí ve vašem OS (Windows, macOS nebo Linux).  
@@ -235,14 +231,8 @@ Máte otázky nebo jste narazili na problém? Zanechte komentář níže a šťa
 
 ![jak načíst licenci v Aspose.HTML Python ilustrace](image.png "jak načíst licenci v Aspose.HTML Python příklad")
 
-
 ## Související tutoriály
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

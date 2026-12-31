@@ -78,10 +78,6 @@ url: /zh/java/configuring-environment/implement-sandboxing/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 创建 PDF 从 HTML – 沙箱
 
 ## 介绍
@@ -230,11 +226,3 @@ A: 当然可以——Aspose.HTML for Java 还支持通过相应的保存选项�
 - [将 HTML 转换为 PDF Java – 在 Aspose.HTML 中配置环境](/html/java/configuring-environment/)
 - [将 HTML 转换为 PDF – Aspose.HTML for Java 中的 Web 请求执行](/html/java/message-handling-networking/web-request-execution/)
 - [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

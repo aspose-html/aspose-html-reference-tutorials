@@ -50,10 +50,6 @@ title: 문자열에서 HTMLDocument 만들기 – 전체 파이썬 가이드
 url: /ko/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문자열에서 HTMLDocument 생성 – 완전한 Python 워크스루
 
 파일 시스템을 건드리지 않고 **문자열에서 HTMLDocument 생성**하는 방법이 궁금하셨나요? 많은 자동화 스크립트에서 원시 HTML을 받게 됩니다 – API나 템플릿 엔진에서 가져올 수 있으며 – 이를 실제 문서처럼 다뤄야 합니다. 좋은 소식은? 해당 문자열에서 바로 `HTMLDocument` 객체를 생성하고, **HTML 내 인라인 SVG**를 삽입한 뒤, 한 번의 호출로 모든 것을 저장할 수 있다는 것입니다.  
@@ -251,8 +247,3 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

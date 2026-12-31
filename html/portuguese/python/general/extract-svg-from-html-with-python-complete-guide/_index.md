@@ -29,10 +29,6 @@ title: Extrair SVG de HTML com Python – Guia Completo
 url: /pt/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair SVG de HTML com Python – Guia Completo
 
 Já se perguntou como **extrair SVG de HTML** sem copiar manualmente a marcação? Você não está sozinho—desenvolvedores frequentemente precisam retirar gráficos vetoriais de páginas web para reutilização, relatórios ou ajustes de design. A boa notícia é que, com algumas linhas de Python e a biblioteca Aspose.HTML, você pode automatizar todo o processo, **salvar SVG como arquivo**, e até tratar cada gráfico como um documento independente.
@@ -44,7 +40,7 @@ Neste tutorial vamos percorrer tudo o que você precisa: carregar uma página HT
 Antes de mergulharmos, certifique‑se de que você tem:
 
 - Python 3.8+ instalado (qualquer versão recente serve).
-- O pacote `aspose.html`. Instale‑o via `pip install aspose-html`.
+- O pacote `aspose.html`. Instale‑o via `pip install aspose-html-net`.
 - Uma cópia local do arquivo HTML que contém os gráficos SVG que você deseja extrair.
 - Familiaridade básica com Python—nada sofisticado, apenas a capacidade de executar um script.
 
@@ -204,8 +200,6 @@ Agora você pode abrir qualquer um dos arquivos `.svg` gerados no Inkscape, Illu
 
 Abaixo está um diagrama rápido do fluxo de dados—from o arquivo HTML fonte até os arquivos SVG individuais no disco.
 
-![Diagrama do processo de extração de SVG de HTML](https://example.com/diagram.png "Fluxo de trabalho de extração de SVG de HTML")
-
 *Texto alternativo: Diagrama mostrando como extrair SVG de HTML usando Python e Aspose.HTML.*
 
 ## Expandindo a Solução
@@ -231,8 +225,3 @@ Tem perguntas sobre **how to export SVG files** em um ambiente diferente, ou pre
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

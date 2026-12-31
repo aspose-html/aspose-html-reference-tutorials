@@ -56,10 +56,6 @@ title: C# में कस्टम रिसोर्स हैंडलर –
 url: /hi/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम रिसोर्स हैंडलर – वेबपेज को इमेज में रेंडर करें
 
 क्या आपने कभी सोचा है कि **custom resource handler** का उपयोग करके किसी भी साइट का परफेक्ट स्क्रीनशॉट कैसे प्राप्त किया जाए? आप अकेले नहीं हैं। प्रोग्रामेटिक रूप से वेबपेज का स्क्रीनशॉट कैप्चर करना अक्सर एक चलती हुई लक्ष्य को पकड़ने जैसा लगता है, ख़ासकर जब आपको इमेज और फ़ॉन्ट्स को ठीक उसी जगह सेव करना हो जहाँ आप चाहते हैं।
@@ -74,8 +70,6 @@ url: /hi/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 - एक आउटपुट फ़ोल्डर जहाँ रेंडरर फ़ाइलें ड्रॉप कर सके (आप इसे मैन्युअली बना सकते हैं या कोड को खुद बनाने दें)
 
 बस इतना ही। कोई अतिरिक्त सर्विस नहीं, कोई हेडलेस ब्राउज़र नहीं, सिर्फ शुद्ध .NET कोड।
-
-![कस्टम रिसोर्स हैंडलर द्वारा रेंडर किए गए संसाधनों को सहेजना](https://example.com/assets/custom-resource-handler.png "कस्टम रिसोर्स हैंडलर")
 
 ## Step 1: Build a **Custom Resource Handler**
 
@@ -243,8 +237,3 @@ class Program
 - [C# में HTML कैसे सहेजें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में स्ट्रिंग से HTML बनाना – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML को PNG के रूप में रेंडर करना – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

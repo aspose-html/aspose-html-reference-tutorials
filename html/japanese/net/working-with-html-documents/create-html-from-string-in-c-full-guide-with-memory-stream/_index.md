@@ -22,10 +22,6 @@ title: C#で文字列からHTMLを生成 – メモリストリームによる�
 url: /ja/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で文字列からHTMLを作成 – メモリストリームを使用した完全ガイド
 
 文字列からHTMLを**作成**し、ファイルシステムに触れずにすべてをメモリ上に保持したいことはありませんか？ あなただけではありません。多くの開発者が、メールテンプレートやPDF変換など、動的なマークアップをその場で生成したいときに、この問題に直面しますが、一時ファイルがディスクに残るのは避けたいと考えています。  
@@ -249,8 +245,3 @@ string html = new StreamReader(ms).ReadToEnd();
 このパターンは、メールテンプレート作成、PDF 生成、またはオンザフライで HTML マークアップが必要なあらゆるシナリオに柔軟に対応できます。次のステップとして、画像を Base64 埋め込みにしたり、`HtmlSaveOptions` でミニファイしたり、文字列を Aspose.PDF に渡して PDF 変換を試してみてください。
 
 リソースの取り扱い、エンコーディング、パフォーマンスに関する質問があれば、下のコメント欄にどうぞ — Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

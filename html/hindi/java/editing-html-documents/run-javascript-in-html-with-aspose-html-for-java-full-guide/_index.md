@@ -55,10 +55,6 @@ title: Aspose.HTML for Java के साथ HTML में JavaScript चला
 url: /hi/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में JavaScript चलाएँ Aspose.HTML for Java के साथ – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि शुद्ध Java एप्लिकेशन से **run JavaScript in HTML** कैसे संभव है? शायद आप एक सर्वर‑साइड HTML रेंडरर बना रहे हैं, या आपको स्क्रिप्ट द्वारा पेज बदलने के बाद डेटा निकालना है। इस ट्यूटोरियल में हम आपको यही दिखाएंगे—Aspose.HTML for Java का उपयोग करके स्क्रिप्ट चलाना, **query selector java**, और **get element text content** प्राप्त करना—बिना किसी ब्राउज़र के।
@@ -230,8 +226,3 @@ Paragraph text: Hello from JavaScript!
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

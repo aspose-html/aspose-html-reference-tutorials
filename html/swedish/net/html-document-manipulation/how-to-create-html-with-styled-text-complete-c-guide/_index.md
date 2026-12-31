@@ -24,10 +24,6 @@ title: Hur man skapar HTML med formaterad text – Komplett C#‑guide
 url: /sv/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du HTML med formaterad text – Komplett C#-guide
 
 Har du någonsin undrat **hur man skapar HTML** från C# utan att kämpa med strängkonkatenering? Du är inte ensam. I många projekt behöver du generera en liten kodsnutt—kanske ett e‑postmeddelande eller en dynamisk rapport—medan du håller stilen ren och underhållbar. De goda nyheterna? Med Aspose.HTML kan du göra det programatiskt, och du kommer att se exakt **hur man tillämpar teckensnitt**‑inställningar, **formaterar text fet kursiv**, och **lägger till ett styckelement** utan att lämna din IDE.
@@ -235,8 +231,3 @@ Ge det ett försök, justera teckensnittsfamiljen, lek med andra `WebFontStyle`�
 ![Skärmdump av genererad HTML som visar fet‑kursiv text – hur man skapar html](/images/generated-html.png){alt="skärmdump för hur man skapar html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

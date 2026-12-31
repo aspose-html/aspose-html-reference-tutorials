@@ -50,10 +50,8 @@ schemas:
   - answer: Absolutely. Wrap the conversion call in a loop, or use `multiprocessing`
       for parallelism. Just remember to respect licensing limits.
     question: Can I convert multiple files in a batch?
-  - answer: 'Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
-      into the PDF automatically, provided the font files are accessible. ## Conclusion
-      We’ve covered everything you need to know to **aspose html pdf** conversion
-      in Python—from installing the library, loading a license, and invokin'
+  - answer: Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
+      into the PDF automatically, provided the font files are accessible.
     question: What about fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -64,10 +62,6 @@ tags:
 title: Konversi HTML ke PDF Aspose di Python – Panduan Langkah demi Langkah
 url: /id/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Konversi Aspose HTML ke PDF di Python – Panduan Langkah‑demi‑Langkah
 
@@ -91,7 +85,7 @@ Tidak ada paket sistem tambahan yang diperlukan; Aspose.HTML sudah menyertakan s
 Hal pertama yang harus dilakukan adalah menginstal pustaka itu sendiri. Paket resmi tersedia di PyPI, jadi perintah `pip` sederhana sudah cukup:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jalankan perintah di dalam lingkungan virtual untuk menjaga ketergantungan tetap rapi. Jika Anda lupa, nanti akan muncul konflik versi.
@@ -297,8 +291,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML'yi PNG'ye Dönüştür – ZIP Dışa Aktarımlı Tam C# Rehberi
 url: /tr/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Dönüştür – ZIP Dışa Aktarımlı Tam C# Kılavuzu
 
 Hiç **HTML'yi PNG'ye dönüştürmek** istediğinizde, başsız bir tarayıcı kullanmadan bunu yapabilecek bir kütüphane bulamadınız mı? Yalnız değilsiniz. Birçok projede—e‑posta küçük resimleri, dokümantasyon ön izlemeleri veya hızlı‑bakış görselleri—bir web sayfasını statik bir resme dönüştürmek gerçek bir ihtiyaçtır.  
@@ -227,8 +223,3 @@ Bir sonraki adıma hazır mısınız? Render boyutunu değiştirin, `font-family
 Sorun yaşarsanız ya da ekleme fikirleriniz varsa aşağıya yorum bırakın. İyi kodlamalar! 
 
 ![convert html to png example](example.png "convert html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

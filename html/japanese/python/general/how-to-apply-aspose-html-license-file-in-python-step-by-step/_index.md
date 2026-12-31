@@ -59,10 +59,6 @@ title: PythonでAspose.HTMLのライセンスファイルを適用する方法 �
 url: /ja/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLライセンスファイルを適用する方法 – ステップバイステップガイド
 
 Pythonプロジェクトで **Aspose.HTML ライセンスファイルを適用** する必要がある場合、このガイドでは必要な正確なコードを示します。ウェブスクレイピングツールを作成する場合でも、HTMLレポートを生成する場合でも、ライセンスを正しくロードすることで評価用の透かしなしでフル機能セットが利用可能になります。
@@ -74,7 +70,7 @@ Pythonプロジェクトで **Aspose.HTML ライセンスファイルを適用**
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8 以上がインストールされていること。
-* **Aspose.HTML for Python via .NET** パッケージ（`aspose-html`）が `pip install aspose-html` でインストールされていること。
+* **Aspose.HTML for Python via .NET** パッケージ（`aspose-html`）が `pip install aspose-html-net` でインストールされていること。
 * 有効なライセンスファイル（`Aspose.HTML.Python.via.NET.lic`）がコードから読み取れる場所に配置されていること。
 * Aspose.HTML のバージョンに一致する .NET ランタイムがインストールされていること（パッケージインストーラが通常これを処理します）。
 
@@ -228,8 +224,3 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 - [Aspose.HTML を使用した .NET でのメータードライセンスの適用](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML を使用して .NET でメータードライセンスを適用する](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [.NET で Aspose.HTML を使用したメータードライセンスの適用](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

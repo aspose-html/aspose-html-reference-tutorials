@@ -22,10 +22,6 @@ title: 'java pevný pool vláken: Počítání obrázků v paralelních souborec
 url: /cs/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Paralelní počítání obrázků
 
 Už jste se někdy zamýšleli, jak **java fixed thread pool** projít desítky HTML souborů a rychle získat počet obrázků? Možná jste se dívali na adresář stránek, pomysleli si „Potřebuji vědět, kolik `<img>` značek má každý soubor“, a pak si uvědomili, že jednovláknová smyčka by trvala věčnost.  
@@ -249,8 +245,3 @@ We’ve just walked through a complete, self‑contained example that shows how 
 Give it a spin, tweak the thread count, and maybe add a CSV export of the results. The sky’s the limit when you combine a solid concurrency foundation with a handy library like Aspose.HTML. Happy coding!  
 
 ![diagram java fixed thread pool](image.png){alt="diagram java fixed thread pool"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

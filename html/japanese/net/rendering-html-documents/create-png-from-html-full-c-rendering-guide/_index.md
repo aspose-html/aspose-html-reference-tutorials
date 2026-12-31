@@ -20,10 +20,6 @@ title: HTMLからPNGを作成 – 完全なC#レンダリングガイド
 url: /ja/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからPNGを作成 – 完全なC#レンダリングガイド  
 
 ピクセル単位で正確なウェブページのスナップショットをレポートやメール、サムネイル用に取得したいが、どのライブラリを選べばよいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。  
@@ -240,8 +236,3 @@ Aspose.Html はドキュメントのベースパスに基づいて相対 URL を
 * レンダリング後に透かしやオーバーレイを追加。  
 
 ぜひ試してオプションを調整し、ライブラリに重い処理を任せてみてください。問題があればコメントで教えてください—快適なレンダリングを！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

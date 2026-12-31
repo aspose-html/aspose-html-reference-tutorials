@@ -22,10 +22,6 @@ title: HTML을 PNG로 렌더링하는 방법 – 단계별 가이드
 url: /ko/net/rendering-html-documents/how-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링하는 방법 – 완전한 C# 튜토리얼
 
 브라우저를 직접 열지 않고 **HTML을 렌더링**해서 이미지 파일로 만들고 싶었던 적 있나요? 이메일용 썸네일을 생성하거나, 규정 준수를 위해 페이지를 보관하거나, 동적인 보고서를 공유 가능한 이미지로 바꾸고 싶을 때도 있을 겁니다. 어떤 이유든, 좋은 소식은 몇 줄의 C# 코드만으로 프로그래밍 방식으로 이를 수행할 수 있다는 것입니다.
@@ -229,8 +225,3 @@ A: 네, SVG 요소는 네이티브로 렌더링됩니다. 최종 PNG에 다른 �
 다음 단계는? 파일 크기를 줄이기 위해 `ImageFormat.Jpeg`로 교체해 보거나, 고해상도 소셜 미리보드를 위해 `Width = 1200`을 실험해 보세요. 혹은 이 루틴을 ASP.NET 엔드포인트에 통합해 요청 시 스크린샷을 반환하도록 할 수도 있습니다. 기본을 마스터하면 가능성은 무한합니다.
 
 추가 질문이나 공유하고 싶은 멋진 사용 사례가 있나요? 아래에 댓글을 남겨 주세요—즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

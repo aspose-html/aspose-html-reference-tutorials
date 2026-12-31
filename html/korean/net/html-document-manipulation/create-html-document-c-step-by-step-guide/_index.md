@@ -22,10 +22,6 @@ title: C#로 HTML 문서 만들기 – 단계별 가이드
 url: /ko/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 C# 만들기 – 단계별 가이드
 
 처음부터 **HTML 문서 C# 만들기**를 하고 단일 문단의 모양을 조정해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 웹 자동화 프로젝트에서 HTML 파일을 생성하고, ID로 태그를 찾아낸 다음, 종종 굵게 + 기울임꼴로 스타일을 적용합니다—브라우저를 전혀 사용하지 않고도.  
@@ -181,8 +177,3 @@ System.IO.File.WriteAllText("output.html", result);
 다음 단계가 준비되셨나요? `WebFontStyle`을 `Underline` 같은 다른 열거형으로 교체하거나 여러 스타일을 수동으로 결합해 보세요. 또는 외부 HTML 파일을 로드하고 수백 개의 요소에 동일한 기술을 적용해 실험해 볼 수도 있습니다. 가능성은 무한하며, 이제 튼튼한 기반이 마련되었습니다.
 
 코딩 즐겁게 하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

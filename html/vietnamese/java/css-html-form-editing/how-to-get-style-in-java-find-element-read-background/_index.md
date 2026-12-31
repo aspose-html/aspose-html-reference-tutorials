@@ -23,10 +23,6 @@ title: Cách lấy style trong Java – Tìm phần tử và đọc nền
 url: /vi/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lấy Style trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách lấy style** của một phần tử DOM khi làm việc với Java chưa? Có thể bạn đang xây dựng một trình thu thập dữ liệu web, một trình tạo PDF, hoặc chỉ cần xác minh giao diện của một trang. Trong trường hợp đó, bạn đã đến đúng nơi. Bài hướng dẫn này sẽ chỉ cho bạn **cách lấy style** bằng Aspose.HTML, từ việc tải tệp HTML đến việc đọc màu nền của một `<div>` cụ thể.
@@ -190,8 +186,3 @@ Bạn sẽ thấy màu nền đã tính toán được in ra console, xác nhậ
 - **Nhiều tệp CSS** – Aspose.HTML tự động tải các stylesheet ngoại vi được tham chiếu qua thẻ `<link>`. Chỉ cần đảm bảo các đường dẫn `href` có thể truy cập được từ hệ thống tệp hoặc URL.
 - **Inline vs. External** – Thuộc tính `style` nội tuyến có độ ưu tiên cao hơn, nhưng computed style đã tính đến cascade, vì vậy bạn không cần logic bổ sung.
 - **Xử lý độ trong suốt** – Nếu ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

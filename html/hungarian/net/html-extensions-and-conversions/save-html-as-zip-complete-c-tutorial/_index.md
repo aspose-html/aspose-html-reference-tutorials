@@ -23,10 +23,6 @@ title: HTML mentése ZIP-be – Teljes C# oktatóanyag
 url: /hu/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **mentheted el a HTML-t ZIP‑ként** anélkül, hogy harmadik fél eszközeit kellene használni? Nem vagy egyedül. Sok fejlesztőnek kell egy teljes weboldalt archiválnia – képekkel, CSS‑sel és szkriptekkel – hogy később szállíthassa, tárolhassa vagy elemezhesse. A jó hír? Az Aspose.HTML‑del programozottan megteheted, és a trükk egy **egyedi erőforráskezelőben** rejlik, amely minden letöltött elemet közvetlenül egy ZIP‑bejegyzésbe ír.
@@ -216,8 +212,3 @@ Most már rendelkezel egy teljesen működő módszerrel a **HTML ZIP‑be ment�
 Mi a következő? Próbáld meg a `FileStream`‑et `MemoryStream`‑re cserélni, hogy a ZIP‑et közvetlenül egy ASP.NET Core API végpontról szolgáld ki. Vagy kísérletezz a kinyert CSS‑post‑processzálással – például futtass egy minifikátort, mielőtt tárolod az archívumot. A lehetőségek gyakorlatilag végtelenek, a lényeg ugyanaz marad: hagyd, hogy az Aspose.HTML letöltse, a saját kezelőd pedig írja.
 
 Ha elakadsz, nézd meg a konzol kimenetét a figyelmeztetésekért, és emlékezz a fenti tippekre. Boldog archiválást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

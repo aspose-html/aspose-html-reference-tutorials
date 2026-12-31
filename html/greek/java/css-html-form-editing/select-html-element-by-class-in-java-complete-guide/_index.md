@@ -46,10 +46,6 @@ title: Επιλογή στοιχείου HTML κατά κλάση σε Java – 
 url: /el/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογή στοιχείου HTML κατά κλάση σε Java – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **επιλέξετε στοιχείο HTML κατά κλάση σε Java** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν scrapers, δοκιμάζουν UI components ή παράγουν αναφορές από στατικές σελίδες. Σε αυτήν την επισκόπηση θα φορτώσουμε ένα αρχείο HTML, θα αναλύσουμε το έγγραφο και θα **εξάγουμε την ιδιότητα CSS color** ενός στοχευμένου στοιχείου, όλα με καθαρό κώδικα Java.
@@ -305,8 +301,3 @@ Computed color: rgb(34, 34, 34)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

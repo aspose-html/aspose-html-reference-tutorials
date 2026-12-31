@@ -25,10 +25,6 @@ title: ตั้งค่า Authorization Header ใน Java – คู่ม�
 url: /th/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า Authorization Header – โหลด HTML จาก URL ด้วย Aspose.HTML
 
 เคยต้อง **ตั้งค่า authorization header** เมื่อต้องดึงหน้าเว็บที่มีการป้องกันใน Java หรือไม่? บางทีคุณอาจกำลังดึงรายงานจาก API ภายใน, หรือสแครปแดชบอร์ดที่ต้องใช้ token ของบริการของคุณเท่านั้นที่สามารถเข้าถึงได้ ข่าวดีคือคุณไม่ต้องเขียนโค้ด `HttpURLConnection` ระดับล่างเอง ด้วย Aspose.HTML คุณสามารถแนบ HTTP header ที่กำหนดเอง—*รวมถึง* header `Authorization` ที่สำคัญ—โดยตรงไปยังตัวโหลดเอกสารได้
@@ -209,8 +205,3 @@ public class UrlWithHeaders {
 ต่อไปคุณอาจต้องการ **เพิ่ม HTTP headers Java** สำหรับคำขอ POST, วิเคราะห์ DOM ที่ดึงมา, หรือผสานสคริปต์นี้เข้าไปในเฟรมเวิร์กการสแครปเว็บที่ใหญ่ขึ้น ไม่ว่าคุณจะทำอะไร รูปแบบก็ยังคงเหมือนเดิม: สร้าง header map, แนบผ่าน `HTMLDocumentLoadOptions`, แล้วให้ Aspose.HTML จัดการส่วนที่เหลือ
 
 ขอให้เขียนโค้ดสนุกและ HTTP call ของคุณทำงานได้ตามที่ต้องการเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

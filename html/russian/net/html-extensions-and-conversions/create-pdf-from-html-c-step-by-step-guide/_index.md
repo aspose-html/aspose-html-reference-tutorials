@@ -24,10 +24,6 @@ title: Создание PDF из HTML – пошаговое руководст
 url: /ru/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML – Пошаговое руководство на C#  
 
 Когда‑то вам нужно было **создать PDF из HTML**, но вы не знали, какая библиотека обеспечит чёткую типографику и полный контроль над размерами страниц? Вы не одиноки. Во многих конвейерах web‑to‑document самая большая головная боль — заставить полученный PDF выглядеть точно так же, как в браузере, особенно в Linux, где хинтинг может решить вопрос читаемости текста.  
@@ -187,8 +183,3 @@ namespace HtmlToPdfDemo
 Есть идея, которую хотите попробовать? Поделитесь ею в комментариях или откройте pull‑request в GitHub‑gist, ссылка на который ниже. Приятного кодинга и наслаждайтесь чёткими PDF!  
 
 ![Пример создания PDF из HTML](image.png "Создание PDF из HTML – отрисованный результат")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

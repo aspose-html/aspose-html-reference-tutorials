@@ -24,10 +24,6 @@ title: Jak pogrubić nagłówek przy użyciu CSS i C# – Kompletny przewodnik k
 url: /pl/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pogrubić nagłówek – Pełny przewodnik po CSS i C#
 
 Zastanawiałeś się kiedyś **jak pogrubić nagłówek** na stronie internetowej, nie przeszukując niekończących się dokumentacji? Nie jesteś jedyny. Większość programistów napotyka ten problem, gdy potrzebują szybkiej zmiany wizualnej, szczególnie gdy łączą HTML, CSS i odrobinę C#, aby sterować interfejsem użytkownika.
@@ -291,8 +287,3 @@ Pogrubienie i kursywa są wskazówkami wizualnymi, a nie semantycznymi. Dla czyt
 ## Zakończenie
 
 Omówiliśmy wszystko, co musisz wiedzieć o **jak pogrubić nagłówek** i **jak zastosować kursywę**, plus trik, jak **zastosować pogrubienie i kursywę** razem oraz **ustawić wagę czcionki nagłówka** programowo z C#. Korzystając z małej strony HTML, hosta WinForms WebView2 i kilku wywołań `ExecuteScriptAsync`, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

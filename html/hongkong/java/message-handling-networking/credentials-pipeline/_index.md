@@ -74,10 +74,6 @@ url: /zh-hant/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Java 中處理憑證
 
 ## 介紹
@@ -186,20 +182,12 @@ A: 在憑證處理程式之後加入記錄處理程式（例如 `new LoggingHand
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**最後更新：** 2026-08-12  
+**測試環境：** Aspose.HTML for Java (latest release)  
+**作者：** Aspose
 
 ## 相關教學
 
 - [在 .NET 中使用 Aspose.HTML 載入具憑證的 HTML 文件](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [在 .NET 中使用 Aspose.HTML 透過 URL 載入 HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [在 .NET 中使用 Aspose.HTML 非同步載入 HTML 文件](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

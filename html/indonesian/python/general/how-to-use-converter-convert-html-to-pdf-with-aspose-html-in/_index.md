@@ -31,10 +31,6 @@ title: Cara Menggunakan Konverter – Mengonversi HTML ke PDF dengan Aspose.HTML
 url: /id/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-html-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Converter – Mengonversi HTML ke PDF dengan Aspose.HTML di Python
 
 Pernah bertanya-tanya **how to use converter** untuk mengubah halaman HTML yang besar menjadi file PDF yang ramping? Anda tidak sendirian. Banyak pengembang menemui kesulitan ketika mereka perlu **convert html to pdf** tetapi tidak yakin pengaturan API mana yang membuat proses cepat dan ramah memori. Dalam tutorial ini, saya akan menunjukkan secara tepat **how to use converter** dari Aspose.HTML untuk Python, menjelaskan cara memuat dokumen HTML, menyesuaikan penanganan sumber daya, dan akhirnya menyimpan PDF. Pada akhir Anda akan memiliki skrip siap‑jalankan dan pemahaman jelas mengapa setiap opsi penting.
@@ -54,13 +50,13 @@ Sebelum kita menyelam lebih dalam, pastikan Anda memiliki:
 
 * Python 3.8+ terpasang (kode menggunakan type hints tetapi dapat berjalan pada versi 3.x sebelumnya).  
 * Lisensi Aspose.HTML untuk Python yang aktif (Anda dapat memulai dengan percobaan gratis).  
-* Paket Aspose.HTML terpasang melalui `pip install aspose-html`.  
+* Paket Aspose.HTML terpasang melalui `pip install aspose-html-net`.  
 * File HTML lokal yang ingin Anda konversi (contoh menggunakan `huge_page.html`).  
 
 Jika Anda belum menginstal paketnya, jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Itu saja—tidak ada yang lain diperlukan.
@@ -179,8 +175,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Gambar: Diagram Cara Menggunakan Converter
 
-![contoh diagram cara menggunakan converter](https://example.com/images/how-to-use-converter.png "cara menggunakan converter")
-
 *Teks alternatif:* **how to use converter** – alur visual dari memuat HTML hingga menyimpan PDF.
 
 ## Pertanyaan Umum Terjawab
@@ -223,8 +217,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cara Menggunakan Aspose.HTML untuk Mengonfigurasi Font untuk HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Mengonversi HTML ke PDF di Java – Panduan Langkah‑demi‑Langkah dengan Pengaturan Ukuran Halaman](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: PythonでHTMLリソース処理を設定し、HTMLドキュメントを�
 url: /ja/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLリソース処理を設定し、HTMLドキュメントを読み込む方法
 
 PythonでHTMLファイルを扱う際に **configure HTML resource handling** が必要な場合、このガイドで具体的な手順を示します。また、Aspose.HTML for Python ライブラリを使用して **load HTML document python** の最適な方法も学べるので、入れ子になったリソースを安全かつ効率的に処理できます。
@@ -46,7 +42,7 @@ HTMLの処理は、画像、CSS、JavaScript ファイルなどの外部リソ�
 開始する前に、以下が揃っていることを確認してください。
 
 - Python 3.8 以上がインストールされていること。
-- `aspose.html` パッケージ（`pip install aspose-html` でインストール）。
+- `aspose.html` パッケージ（`pip install aspose-html-net` でインストール）。
 - 既知のディレクトリにある入力HTMLファイル（例: `YOUR_DIRECTORY/input.html`）。
 
 これらの前提条件により、追加設定なしでコードを実行できます。
@@ -169,7 +165,7 @@ python configure_html_resource_handling_example.py
 
 ## トラブルシューティングチェックリスト
 
-- **ImportError** – `aspose-html` がインストールされているか確認してください（`pip install aspose-html`）。
+- **ImportError** – `aspose-html` がインストールされているか確認してください（`pip install aspose-html-net`）。
 - **FileNotFoundError** – `input_path` が実在するファイルを指しているか再確認してください。
 - **Unexpected resource loss** – リソースが失われた場合は `max_handling_depth` を増やすか、特定の `handle_*` フラグを有効にしてください。
 - **Performance concerns** – 深さを下げるか不要なハンドラ（例: JavaScript）を無効にして、処理速度を向上させます。
@@ -189,8 +185,3 @@ python configure_html_resource_handling_example.py
 - [HTMLのレンダリング方法 – カスタムリソースハンドラ付き完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Aspose.HTMLでHTMLドキュメントを作成 – ステップバイステップガイド](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

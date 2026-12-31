@@ -22,10 +22,6 @@ title: How to Enable Antialiasing When Converting DOCX to PNG/JPG
 url: /net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable Antialiasing When Converting DOCX to PNG/JPG
 
 Ever wondered **how to enable antialiasing** so your converted DOCX images look crisp instead of jagged? You’re not alone. Many developers hit a wall when they need to turn a Word document into a PNG or JPG and end up with fuzzy edges on lines and text. The good news? With a few lines of C# you can turn that rough output into pixel‑perfect graphics—no third‑party image editors required.
@@ -115,7 +111,6 @@ sourceDoc.RenderTo(jpgDevice);
 
 After running the code, you’ll find a series of files like `page_0.png`, `page_1.png`, … and `page_0.jpg`, `page_1.jpg` inside the `output` folder. Each image will have antialiasing applied, so lines are smooth and text is crystal‑clear.
 
-
 ## Step 5: Verify the Result (expected output)
 
 Open any of the generated images. You should see:
@@ -125,7 +120,6 @@ Open any of the generated images. You should see:
 - **Consistent colors** between PNG and JPG (though JPG may show slight compression artifacts if you lower the quality).
 
 If you notice any fuzziness, double‑check that `UseAntialiasing` is set to `true` and that your source DOCX doesn’t contain low‑resolution raster images.
-
 
 ## Common Questions & Edge Cases
 
@@ -167,7 +161,6 @@ for (int i = 0; i < sourceDoc.PageCount; i++)
 ### Is it possible to convert to other formats like BMP or TIFF?
 
 Yes—just swap `SaveFormat.Png` or `SaveFormat.Jpeg` with `SaveFormat.Bmp` or `SaveFormat.Tiff`. The same antialiasing settings carry over.
-
 
 ## Full Working Example (Copy‑Paste Ready)
 
@@ -254,8 +247,3 @@ class Program
 ## Conclusion
 
 We’ve covered **how to enable antialiasing** when you **convert DOCX to PNG or JPG**, walked through the exact steps to **convert docx to png**, **convert docx to jpg**, and even touched on **how to render docx** for custom
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

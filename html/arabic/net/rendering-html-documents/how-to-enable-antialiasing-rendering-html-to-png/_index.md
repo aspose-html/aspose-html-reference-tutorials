@@ -61,10 +61,6 @@ title: كيفية تمكين التنعيم عند تحويل HTML إلى PNG
 url: /ar/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين مضاد التعرجات عند تحويل HTML إلى PNG
 
 هل تساءلت يومًا **كيف يتم تمكين مضاد التعرجات** أثناء تحويل صفحة ويب إلى صورة PNG واضحة؟ لست وحدك—العديد من المطورين يواجهون مشكلة عندما يكون الناتج متعرجًا أو ضبابيًا. الخبر السار هو أنه باستخدام Aspose.HTML يمكنك تنعيم تلك الحواف ببضع أسطر من الشيفرة فقط. في هذا الدرس سنستعرض الخطوات الدقيقة لتحويل HTML إلى PNG، وتحويل HTML إلى صورة، وأخيرًا **حفظ HTML كـ PNG** مع تمكين مضاد التعرجات.
@@ -200,8 +196,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 فيما يلي تطبيق Console مستقل يجمع كل شيء معًا. انسخه، عدّل العنصر النائب `YOUR_DIRECTORY`، وشغّله باستخدام .NET 6 أو أحدث.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -209,8 +203,3 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [تحويل HTML إلى PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

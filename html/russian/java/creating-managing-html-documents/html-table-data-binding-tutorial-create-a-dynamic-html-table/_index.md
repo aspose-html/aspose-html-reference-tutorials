@@ -58,10 +58,9 @@ schemas:
       function inside the promise’s `.then()` handler. The table updates once the
       data arrives.
     question: What if my data source is an API that returns data asynchronously?
-  - answer: 'Pagination is a separate concern. Render only the slice of the collection
+  - answer: Pagination is a separate concern. Render only the slice of the collection
       you want to show, then re‑render the table when the user navigates to another
-      page. ## Conclusion You now have a complete guide to **html table data binding**
-      that shows **how to merge data**, **loop through collection**, and '
+      page.
     question: Does this method support pagination?
   type: FAQPage
 tags:
@@ -71,10 +70,6 @@ tags:
 title: Учебник по привязке данных к HTML‑таблице – создание динамической HTML‑таблицы
 url: /ru/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # html table data binding – полное руководство по программированию
 
@@ -277,8 +272,3 @@ A: Пагинация — отдельная задача. Отрисовыва�
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Convertir HTML en PDF avec une police gras‑italique en utilisant Aspose
 url: /fr/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir du HTML en PDF avec une police gras‑italique à l’aide d’Aspose.HTML
 
 Si vous devez **convertir du HTML en PDF** et que vous voulez que la sortie conserve le texte en gras et en italique, ce guide vous montre exactement comment le faire avec Aspose.HTML. Vous apprendrez comment *enregistrer du HTML en PDF* tout en configurant les options de rendu pour des images fluides et un texte net.
@@ -238,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir du HTML en PDF en Java – Guide complet avec intégration de polices](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Convertir du HTML en PDF en Java – Définir la taille de page PDF, la résolution et enregistrer le HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Comment utiliser Aspose – Conversion par lot de HTML en PDF en Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

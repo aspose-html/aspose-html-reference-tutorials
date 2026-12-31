@@ -30,10 +30,6 @@ title: Skapa PDF från HTML – Fullständig Python‑guide med Aspose
 url: /sv/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML – Fullständig Python-guide med Aspose
 
 Att skapa PDF från HTML är ett vanligt behov när du har webbstilsat innehåll som måste bli ett utskrivbart dokument. Oavsett om du arbetar med en lokal HTML‑fil, en rå HTML‑sträng eller till och med en fjärrsida, **Aspose.HTML for Python** ger dig ett pålitligt sätt att **spara HTML som PDF** utan att kämpa med headless‑webbläsare.
@@ -44,7 +40,7 @@ I den här handledningen kommer du att se hur du omvandlar en HTML‑fil till en
 
 - Python 3.8+ (koden fungerar även på 3.10 och nyare)  
 - En aktiv Aspose.HTML for Python‑licens eller en gratis utvärderingsnyckel  
-- `pip install aspose-html` för att hämta biblioteket från PyPI  
+- `pip install aspose-html-net` för att hämta biblioteket från PyPI  
 - Antingen en lokal HTML‑fil, en HTML‑sträng eller en URL som du vill konvertera  
 
 Det är allt—inga tunga webbläsare, ingen Selenium, bara ren Python.
@@ -54,7 +50,7 @@ Det är allt—inga tunga webbläsare, ingen Selenium, bara ren Python.
 Innan vi kan **create pdf from html**, måste biblioteket installeras och importeras. Öppna en terminal och kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Om du har en licensfil, placera den någonstans som är åtkomlig (t.ex. projektroten) och ladda den tidigt:
@@ -228,8 +224,3 @@ Har du ett specifikt scenario som inte täcks? Lämna en kommentar, så löser v
 - [Konvertera HTML till PDF i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Hur man konverterar HTML till PDF Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

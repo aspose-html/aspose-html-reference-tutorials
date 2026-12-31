@@ -65,10 +65,6 @@ url: /ru/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение изображений из EPUB – указание пользовательского провайдера потоков для конвертации EPUB в изображения
 
 В этом руководстве вы узнаете **как извлекать изображения из EPUB** файлов с помощью **Aspose.HTML for Java** и пользовательского провайдера потоков. Независимо от того, создаёте ли вы облачный сервис предварительного просмотра электронных книг или вам нужно генерировать миниатюры для цифровой библиотеки, показанный подход даёт полный контроль над выводом изображений без обращения к файловой системе.
@@ -207,15 +203,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Конвертировать EPUB в изображение с помощью Aspose.HTML for Java – установить пользовательский размер страницы](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Как конвертировать EPUB в изображения с помощью Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB в PDF – указание пользовательского провайдера потоков](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

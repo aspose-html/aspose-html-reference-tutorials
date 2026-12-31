@@ -23,10 +23,6 @@ title: Criar HTML a partir de uma string em C# – Guia do manipulador de recurs
 url: /pt/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar HTML a partir de String em C# – Guia de Manipulador de Recurso Personalizado
 
 Já precisou **criar html a partir de string** em um aplicativo .NET, mas não sabia como capturar a saída sem gravar um arquivo temporário? Você não está sozinho. Em muitos cenários de automação você vai querer **converter html para string**, enviá‑lo diretamente para um buffer de memória e talvez **exibir html no console** para depuração.  
@@ -42,8 +38,6 @@ Neste guia vamos percorrer uma solução completa, de ponta a ponta, que usa Asp
 - Um jeito rápido de **exibir html no console** para verificação rápida.  
 
 Sem serviços externos, sem I/O de arquivos, apenas código C# puro que você pode inserir em qualquer projeto console ou ASP.NET.
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *Texto alternativo da imagem: Exemplo de criar HTML a partir de string mostrando trecho de código e saída no console.*
 
@@ -235,8 +229,3 @@ Cobrimos todo o ciclo de vida de transformar um trecho HTML bruto em uma string 
 Experimente em seu próximo micro‑serviço, teste unitário ou script rápido. O padrão escala, mantém alto desempenho e deixa seu código organizado.  
 
 Se encontrou algum obstáculo ou tem ideias para extensões, deixe um comentário abaixo. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

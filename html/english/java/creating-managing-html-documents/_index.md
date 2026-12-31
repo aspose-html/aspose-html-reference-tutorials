@@ -7,12 +7,6 @@ weight: 27
 url: /java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create and Manage HTML Documents with Aspose.HTML for Java API
 
 ## Introduction
@@ -30,18 +24,18 @@ doc.save("output.html");
 ## Creating HTML documents asynchronously
 
 Generate dynamic HTML content in the background without blocking your application.  
-[Read more about creating HTML documents asynchronously]({{< relref "create-html-documents-async" >}})
+[Read more about creating HTML documents asynchronously](create-html-documents-async/)
 
 ## Creating empty HTML documents
 
 Start from scratch and learn the basics of creating empty HTML documents.  
-[Read more about creating empty HTML documents]({{< relref "create-empty-html-documents" >}})
+[Read more about creating empty HTML documents](create-empty-html-documents/)
 
 ## Loading HTML from files and streams
 
 Load HTML documents from local files or streams for greater flexibility.  
-[Read more about loading HTML documents from a file]({{< relref "load-html-documents-from-file" >}})  
-[Read more about loading HTML documents from a stream]({{< relref "load-html-documents-from-stream" >}})
+[Read more about loading HTML documents from a file](load-html-documents-from-file/)
+[Read more about loading HTML documents from a stream](load-html-documents-from-stream/)
 
 ## Creating HTML documents from strings and URLs
 
@@ -54,7 +48,7 @@ Finally, for those looking to push their skills even further, there’s a wealth
 ## Managing SVG documents and handling events
 
 Explore advanced topics such as SVG document management and document load events.  
-[Read more about managing SVG documents]({{< relref "create-manage-svg-documents" >}})
+[Read more about managing SVG documents](create-manage-svg-documents/)
 
 ### [Create HTML Documents Asynchronously in Aspose.HTML for Java](./create-html-documents-async/)
 ### [Create Empty HTML Documents in Aspose.HTML for Java](./create-empty-html-documents/)
@@ -159,64 +153,64 @@ Learn how to extract text from HTML using Aspose.HTML for Java with this compreh
 ### [How to select elements by class in Java using querySelectorAll](./how-to-select-elements-by-class-in-java-using-queryselectora/)
 Learn how to select HTML elements by class in Java using Aspose.HTML's querySelectorAll method.
 
-### [Create HTML Documents Asynchronously]({{< relref "create-html-documents-async" >}})
+### [Create HTML Documents Asynchronously](create-html-documents-async/)
 Master asynchronous HTML document creation with step‑by‑step guidance.
 
-### [Create Empty HTML Documents]({{< relref "create-empty-html-documents" >}})
+### [Create Empty HTML Documents](create-empty-html-documents/)
 Learn to create empty HTML documents in Java.
 
-### [Load HTML Documents from File]({{< relref "load-html-documents-from-file" >}})
+### [Load HTML Documents from File](load-html-documents-from-file/)
 Load HTML documents from local files.
 
-### [Advanced File Loading for HTML Documents]({{< relref "advanced-file-loading-html-documents" >}})
+### [Advanced File Loading for HTML Documents](advanced-file-loading-html-documents/)
 Handle complex HTML files with advanced loading techniques.
 
-### [Load HTML Documents from Stream]({{< relref "load-html-documents-from-stream" >}})
+### [Load HTML Documents from Stream](load-html-documents-from-stream/)
 Stream HTML content directly into your application.
 
-### [Create HTML Documents from String]({{< relref "create-html-documents-from-string" >}})
+### [Create HTML Documents from String](create-html-documents-from-string/)
 Generate HTML from raw strings.
 
-### [How to Query HTML in Java]({{< relref "how-to-query-html-in-java-complete-tutorial" >}})
+### [How to Query HTML in Java](how-to-query-html-in-java-complete-tutorial/)
 Query and manipulate HTML elements.
 
-### [Bind Data to a Dynamic HTML Table]({{< relref "how-to-bind-data-to-a-dynamic-html-table-with-first-and-last" >}})
+### [Bind Data to a Dynamic HTML Table](how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
 Create dynamic tables with bound data.
 
-### [Create Sandbox for HTML in Java]({{< relref "create-sandbox-for-html-in-java-step-by-step-guide" >}})
+### [Create Sandbox for HTML in Java](create-sandbox-for-html-in-java-step-by-step-guide/)
 Set up a secure HTML sandbox.
 
-### [Load HTML Documents from URL]({{< relref "load-html-documents-from-url" >}})
+### [Load HTML Documents from URL](load-html-documents-from-url/)
 Load HTML directly from web URLs.
 
-### [Generate New HTML Documents]({{< relref "generate-new-html-documents" >}})
+### [Generate New HTML Documents](generate-new-html-documents/)
 Generate fresh HTML content programmatically.
 
-### [Generate HTML from JavaScript]({{< relref "generate-html-from-javascript-in-java-complete-step-by-step" >}})
+### [Generate HTML from JavaScript](generate-html-from-javascript-in-java-complete-step-by-step/)
 Integrate JavaScript‑generated HTML.
 
-### [Handle Document Load Events]({{< relref "handle-document-load-events" >}})
+### [Handle Document Load Events](handle-document-load-events/)
 Respond to document load events.
 
-### [Execute Async JavaScript in Java]({{< relref "execute-async-javascript-in-java-complete-step-by-step-guide" >}})
+### [Execute Async JavaScript in Java](execute-async-javascript-in-java-complete-step-by-step-guide/)
 Run asynchronous JavaScript within Java.
 
-### [Create and Manage SVG Documents]({{< relref "create-manage-svg-documents" >}})
+### [Create and Manage SVG Documents](create-manage-svg-documents/)
 Work with SVG creation and manipulation.
 
-### [Parse HTML, Query & Count Elements]({{< relref "how-to-parse-html-java-load-query-count-elements" >}})
+### [Parse HTML, Query & Count Elements](how-to-parse-html-java-load-query-count-elements/)
 Parse and analyze HTML structures.
 
-### [Convert Template to HTML with a Java Template Engine]({{< relref "how-to-convert-template-to-html-with-a-java-template-engine" >}})
+### [Convert Template to HTML with a Java Template Engine](how-to-convert-template-to-html-with-a-java-template-engine/)
 Transform templates into HTML using Java engines.
 
-### [Iterate NodeList Java – Read HTML & Get Image src]({{< relref "iterate-nodelist-java-read-html-get-image-src" >}})
+### [Iterate NodeList Java – Read HTML & Get Image src](iterate-nodelist-java-read-html-get-image-src/)
 Extract image sources while iterating a NodeList.
 
-### [Iterate over NodeList Java – Complete Guide]({{< relref "iterate-over-nodelist-java-complete-guide" >}})
+### [Iterate over NodeList Java – Complete Guide](iterate-over-nodelist-java-complete-guide/)
 Comprehensive guide to NodeList iteration.
 
-### [Extract Text from HTML with Java – Complete Guide]({{< relref "extract-text-from-html-with-java-complete-step-by-step-guide" >}})
+### [Extract Text from HTML with Java – Complete Guide](extract-text-from-html-with-java-complete-step-by-step-guide/)
 Extract textual content from HTML documents.
 
 ### [Iterate NodeList Java – Read HTML & Get Image src](./iterate-nodelist-java-read-html-get-image-src/)
@@ -265,10 +259,3 @@ Learn how to create and save HTML in Java with Aspose.HTML, covering how to add 
 
 ### [Java XPath tutorial: extract image src from an HTML file](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath tutorial shows how to read HTML file Java, load HTML document Java, and extract image src Java using XPath. Complete, runnable example included.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

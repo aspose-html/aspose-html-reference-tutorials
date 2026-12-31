@@ -53,10 +53,6 @@ title: สร้าง Markdown จาก HTML ด้วย Python – คู่
 url: /th/python/general/create-markdown-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Markdown จาก HTML ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to convert HTML** ให้เป็น Markdown ที่สะอาดและอ่านง่ายโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะย้ายบล็อก, สร้าง static‑site generator, หรือแค่ต้องการการแปลงครั้งเดียวที่รวดเร็ว ความสามารถในการ **create markdown from HTML** เป็นทักษะที่มีประโยชน์สำหรับนักพัฒนา Python ทุกคน
@@ -87,7 +83,7 @@ url: /th/python/general/create-markdown-from-html-in-python-complete-guide/
 วิธีที่ง่ายที่สุดในการ **create markdown from HTML** ด้วย Python คือการใช้แพ็กเกจ `aspose.html` ซึ่งมาพร้อมกับคลาส `MarkdownSaveOptions` ที่เชื่อถือได้ รันคำสั่งต่อไปนี้:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** หากคุณทำงานใน virtual environment (แนะนำอย่างยิ่ง) ให้เปิดใช้งานก่อน; มิฉะนั้นแพ็กเกจจะติดตั้งแบบ global และอาจขัดแย้งกับโครงการอื่น
@@ -225,7 +221,7 @@ options.decode_entities = False
 
 ## สรุปสั้น ๆ
 
-- ติดตั้ง `aspose-html` (`pip install aspose-html`).  
+- ติดตั้ง `aspose-html` (`pip install aspose-html-net`).  
 - โหลด HTML ของคุณด้วย `HTMLDocument`.  
 - ปรับแต่ง `MarkdownSaveOptions` ตามต้องการ.  
 - เรียก `Converter.convert_html` เพื่อรับไฟล์ `.md`.  
@@ -254,8 +250,3 @@ options.decode_entities = False
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

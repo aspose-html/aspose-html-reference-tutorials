@@ -20,10 +20,6 @@ title: JavaでSVGからマルチページTIFFを作成する – ステップバ
 url: /ja/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で SVG からマルチページ TIFF を作成する – ステップバイステップガイド
 
 SVG から **マルチページ TIFF を作成** したいけど、どこから始めればいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。印刷向けでロスレスな複数ページドキュメントが必要なときに役立ちます。このガイドでは、**SVG から TIFF への変換方法**、Java で SVG ドキュメントを読み込む方法、そして LZW 圧縮で **マルチページ TIFF** ファイルを作成するための出力設定を示す、実行可能な完全ソリューションを順を追って解説します。
@@ -158,8 +154,3 @@ Java と Aspose.HTML を使って SVG から **マルチページ TIFF を作成
 次のステップに挑戦してみませんか？フォルダ内の SVG をすべてまとめて単一のマルチページ TIFF に変換したり、圧縮方式を変えてみたり、`TiffConversionOptions` を `PdfConversionOptions` に差し替えて PDF 出力に挑戦したり。原理は同じなので、他フォーマットへの拡張もスムーズに行えるはずです。
 
 質問や奇妙な SVG のエッジケースに遭遇したら、ぜひコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

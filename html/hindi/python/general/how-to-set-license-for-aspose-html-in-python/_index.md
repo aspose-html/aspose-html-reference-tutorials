@@ -58,10 +58,6 @@ title: Python में Aspose.HTML के लिए लाइसेंस क�
 url: /hi/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML के लिए लाइसेंस कैसे सेट करें
 
 यदि आपको Python का उपयोग करते समय Aspose.HTML के लिए **how to set license** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान प्रदान करता है। चरणों का पालन करके आप हर उत्पन्न HTML या PDF आउटपुट पर दिखाई देने वाले **remove evaluation watermark** को भी हटा पाएँगे।
@@ -81,7 +77,7 @@ url: /hi/python/general/how-to-set-license-for-aspose-html-in-python/
 पहला कार्य Python के लिए आधिकारिक Aspose.HTML लाइब्रेरी स्थापित करना है। पैकेज एक .NET‑आधारित रैपर के रूप में वितरित किया जाता है, इसलिए इंस्टॉलेशन कमांड आवश्यक बाइनरीज़ को डाउनलोड करता है।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 इस कमांड को चलाने से `aspose.html` मॉड्यूल आपके वातावरण में जुड़ जाता है, जिससे लाइसेंसिंग क्लासेस को इम्पोर्ट किया जा सकता है।
@@ -183,7 +179,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

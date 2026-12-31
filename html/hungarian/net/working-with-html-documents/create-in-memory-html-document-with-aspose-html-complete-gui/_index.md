@@ -68,10 +68,6 @@ title: HTML dokumentum létrehozása memóriában az Aspose.HTML segítségével
 url: /hu/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memóriában lévő HTML dokumentum létrehozása az Aspose.HTML segítségével – Teljes útmutató
 
 Valaha szükséged volt **memóriában lévő HTML dokumentum** létrehozására, de nem akartad a lemezedet ideiglenes fájlokkal szennyezni? Nem vagy egyedül. Akár egy e‑mail sablonmotor, egy PDF konverter vagy egy fej nélküli böngésző építésén dolgozol, a HTML tisztán memóriában kezelése gyors és rendezett megoldás. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan **hozz létre memóriában lévő HTML dokumentumot** az Aspose.HTML for .NET használatával, majd hogyan **konvertáld a HTML-t stream‑re**, hogy közvetlenül egy másik API‑nak átadhasd – fájl‑I/O nélkül.
@@ -251,7 +247,7 @@ namespace InMemoryHtmlDemo
             doc.Save(handler, saveOptions);
 
             //
-
+```
 
 ## Mit érdemes még megtanulni?
 
@@ -260,8 +256,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Memory Stream Provider .NET‑ben az Aspose.HTML‑el](/html/english/net/advanced-features/memory-stream-provider/)
 - [Stream Provider létrehozása .NET‑ben az Aspose.HTML‑el](/html/english/net/advanced-features/create-stream-provider/)
 - [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

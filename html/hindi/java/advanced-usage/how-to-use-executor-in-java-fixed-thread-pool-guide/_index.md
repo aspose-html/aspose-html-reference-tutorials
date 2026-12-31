@@ -30,10 +30,6 @@ title: जावा में एक्सीक्यूटर का उपय
 url: /hi/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Executor का उपयोग कैसे करें – फिक्स्ड थ्रेड पूल गाइड
 
 क्या आपने कभी सोचा है कि **how to use executor** को कई कार्य एक साथ चलाने के लिए बिना मेमोरी को भरते हुए कैसे उपयोग किया जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स में आपको HTML फ़ाइलों के एक फ़ोल्डर को क्रॉल करना होगा, बॉडी टेक्स्ट निकालना होगा, और इसे तेज़ी से करना होगा—बिल्कुल वही स्थिति जिसे यह ट्यूटोरियल हल करता है।
@@ -262,8 +258,3 @@ YOUR_DIRECTORY/d.html → 1120 chars
 - [Fixed thread pool java – ExecutorService के साथ समानांतर HTML क्लीनिंग](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [जावा में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [जावा के लिए Aspose.HTML का उपयोग कैसे करें - HTML5 कैनवास रेंडरिंग में महारत](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

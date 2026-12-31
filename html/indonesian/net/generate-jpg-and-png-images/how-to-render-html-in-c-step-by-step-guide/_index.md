@@ -75,10 +75,6 @@ title: Cara merender HTML di C# – Panduan Langkah demi Langkah
 url: /id/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara merender html di C# – panduan langkah‑per‑langkah
 
 Pernah bertanya-tanya **bagaimana cara merender html** dalam aplikasi .NET tanpa harus memasukkan mesin peramban lengkap? Anda tidak sendirian. Baik Anda sedang membuat generator thumbnail, pratinjau email, atau hanya membutuhkan screenshot cepat dari sebuah halaman web, menguasai teknik ini dapat menghemat berjam‑jam kerja Anda.
@@ -276,8 +272,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cara Merender HTML sebagai PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

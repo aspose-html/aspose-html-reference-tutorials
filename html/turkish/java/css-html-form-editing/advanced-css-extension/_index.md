@@ -61,10 +61,6 @@ url: /tr/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose nasıl kullanılır: Aspose.HTML for Java ile Gelişmiş CSS Uzantı Teknikleri
 
 ## Giriş
@@ -95,10 +91,8 @@ Configuration render seçeneklerini saklar; UserAgent CSS enjeksiyonunu yönetir
 
 `Configuration` sınıfı, kaynak yükleme ve CSS enjeksiyonu gibi render ayarlarını depolayan Aspose.HTML'nin merkezi nesnesidir.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Adım 1: Yapılandırmayı Ayarlama
@@ -108,11 +102,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration, JavaScript ve CSS etkinleştirme gibi render seçeneklerini tutan merkezi nesnedir.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Adım 2: User Agent Servisine Erişme
@@ -122,11 +114,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent, kaynak yüklemeyi kontrol eden ve özel stil sayfası enjeksiyonunu etkinleştiren hizmettir.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Adım 3: Sayfa Kenar Boşlukları için Özel CSS Tanımlama
@@ -134,7 +124,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 CSS dizesi `setUserStyleSheet`'e geçirilir, böylece kurallar belge render edilmeden önce uygulanır.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +144,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Adım 4: HTML Belgesini Başlatma
 **Doğrudan cevap:** Basit bir HTML snippet'i ve hazırladığınız `Configuration` ile bir `HTMLDocument` örneği oluşturun; bu, özel CSS'nizi belge içeriğine bağlar.  
 
 `HTMLDocument`, bellekte tek bir HTML dosyasını temsil eder; işaretlemi ayrıştırır, enjekte edilen stil sayfasını uygular ve render için DOM'u hazırlar.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Adım 5: Çıktı Aygıtını Ayarlama
@@ -174,11 +160,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Aygıt, çıktı formatını soyutlayarak sayfalama, yazı tipi gömme ve görüntü rasterleştirmeyi otomatik olarak yönetir.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Adım 6: Belgeyi Render Etme
@@ -186,11 +170,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo`, render edilmiş sayfaları doğrudan aygıta akıtarak bellek kullanımını minimize eder ve büyük belgelerde bile hızlı üretim sağlar.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Yaygın Sorunlar ve Çözümler
@@ -223,20 +205,12 @@ Artık **Aspose.HTML for Java**'yi kullanarak gelişmiş CSS uzantılarını uyg
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-04  
+**Test Edilen Versiyon:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

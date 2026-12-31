@@ -25,10 +25,6 @@ title: Crear HTML a partir de una cadena en C# – Guía del manejador de recurs
 url: /es/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear HTML a partir de una cadena en C# – Guía del manejador de recursos personalizado
 
 ¿Alguna vez necesitaste **create html from string** en una aplicación .NET pero no estabas seguro de cómo capturar la salida sin escribir un archivo temporal? No estás solo. En muchos escenarios de automatización querrás **convert html to string**, canalizarlo directamente a un búfer de memoria y quizá **output html console** para depuración.  
@@ -44,8 +40,6 @@ En esta guía recorreremos una solución completa, de extremo a extremo, que uti
 - Una forma rápida de **output html console** para una verificación rápida.  
 
 Sin servicios externos, sin I/O de archivos, solo código puro de C# que puedes insertar en cualquier proyecto de consola o ASP.NET.
-
-![Ejemplo de crear HTML a partir de una cadena](https://example.com/create-html-from-string.png "Ejemplo de crear HTML a partir de una cadena")
 
 *Texto alternativo de la imagen: Ejemplo de crear HTML a partir de una cadena que muestra fragmento de código y salida de consola.*
 
@@ -237,8 +231,3 @@ Hemos cubierto todo el ciclo de vida para convertir un fragmento de HTML sin pro
 Pruébalo en tu próximo microservicio, prueba unitaria o script rápido y sucio. El patrón escala, se mantiene eficiente y mantiene tu base de código ordenada.  
 
 Si encontraste algún problema o tienes ideas para extensiones, deja un comentario abajo. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

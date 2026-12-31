@@ -10,10 +10,6 @@ url: /pl/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do PDF Java – Konfiguracja środowiska w Aspose.HTML
 
 ## Wprowadzenie
@@ -127,10 +123,3 @@ Dowiedz się, jak ustawić nagłówek User‑Agent w sandboxie i odczytać rozmi
 
 ### [Jak utworzyć środowisko piaskownicy do renderowania HTML w Javie](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Utwórz środowisko sandbox w Javie i ustaw rozmiar widoku, aby renderować HTML. Dowiedz się, jak bezpiecznie ładować pliki HTML, korzystając z kodu krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

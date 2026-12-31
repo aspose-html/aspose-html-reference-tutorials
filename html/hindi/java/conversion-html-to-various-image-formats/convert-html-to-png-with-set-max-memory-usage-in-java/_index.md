@@ -24,10 +24,6 @@ title: जावा में सेट अधिकतम मेमोरी �
 url: /hi/java/conversion-html-to-various-image-formats/convert-html-to-png-with-set-max-memory-usage-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में बदलें और Java में अधिकतम मेमोरी उपयोग सेट करें
 
 क्या आपको कभी **HTML को PNG में बदलने** की ज़रूरत पड़ी है लेकिन इस बात की चिंता रही है कि बड़ी पेज़ आपके सभी RAM को खा जाएगी? आप अकेले नहीं हैं। कई Java डेवलपर्स को बड़े HTML फ़ाइलों को रेंडर करने में समस्या आती है क्योंकि डिफ़ॉल्ट रूपांतरण बिना जांचे मेमोरी आवंटित करने की कोशिश करता है, जिससे अक्सर `OutOfMemoryError` मिलता है।  
@@ -220,8 +216,3 @@ my-html2png/
 - ऐसी स्थितियों के लिए Aspose.HTML के PDF एक्सपोर्ट को एक्सप्लोर करना जहाँ आपको एक ही पेज के PNG और PDF दोनों संस्करण चाहिए।  
 
 इसे आज़माएँ, मेमोरी लिमिट को समायोजित करें, और हमें बताएं कि यह आपके वातावरण में कैसे काम करता है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

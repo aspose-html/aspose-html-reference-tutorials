@@ -51,10 +51,6 @@ title: Cara mengonversi file HTML ke PDF di Python menggunakan Aspose
 url: /id/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi file HTML ke PDF di Python menggunakan Aspose
 
 Jika Anda perlu **cara mengonversi file HTML ke PDF** dengan cepat, tutorial ini memberikan solusi siap‑jalankan. Pada akhir panduan Anda akan dapat menghasilkan PDF dari HTML di Python, mengonversi HTML lokal ke PDF, dan memahami opsi utama yang disediakan Aspose.HTML.
@@ -70,14 +66,14 @@ Sebelum Anda memulai, pastikan Anda memiliki:
 - File HTML yang ingin Anda konversi (misalnya `input.html`).
 - Lisensi Aspose.HTML yang valid (opsional untuk produksi; evaluasi gratis dapat digunakan untuk pengujian).
 
-> **Pro tip:** Jika Anda berencana menjalankan ini pada pipeline CI/CD, tambahkan `pip install aspose-html` ke `requirements.txt` Anda sehingga dependensi tercatat secara otomatis.
+> **Pro tip:** Jika Anda berencana menjalankan ini pada pipeline CI/CD, tambahkan `pip install aspose-html-net` ke `requirements.txt` Anda sehingga dependensi tercatat secara otomatis.
 
 ## Langkah 1: Pasang paket Aspose.HTML untuk Python
 
 Aspose menyediakan paket murni‑Python yang menyertakan binary native untuk Windows, macOS, dan Linux. Pasang dengan pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Perintah ini mengunduh wheel `aspose-html` serta semua DLL/so native yang diperlukan. Setelah pemasangan Anda dapat mengimpor pustaka langsung di skrip Anda.
@@ -219,8 +215,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

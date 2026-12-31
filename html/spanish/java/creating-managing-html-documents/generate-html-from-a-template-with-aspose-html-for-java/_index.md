@@ -36,10 +36,6 @@ title: Generar HTML a partir de una plantilla con Aspose.HTML para Java
 url: /es/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar HTML a partir de una plantilla con Aspose.HTML para Java
 
 Si necesitas **generar HTML a partir de una plantilla** en una aplicación Java, esta guía te muestra exactamente cómo hacerlo. Verás cómo **convertir una plantilla a HTML** cargando datos XML o JSON, rellenando los marcadores de posición y guardando el archivo final, todo con Aspose.HTML para Java.
@@ -257,14 +253,8 @@ Si sustituyes `data.xml` por un archivo JSON que contenga las mismas claves, el 
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Generate New HTML Documents using Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

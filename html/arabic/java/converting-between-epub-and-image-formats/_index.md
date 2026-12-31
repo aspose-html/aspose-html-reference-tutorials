@@ -9,10 +9,6 @@ url: /ar/java/converting-between-epub-and-image-forms/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل EPUB إلى BMP وصور أخرى – دليل Aspose.HTML Java
 
 هل تبحث عن طريقة خالية من المتاعب **لتحويل EPUB إلى BMP** وغيرها من صيغ الصور الشائعة؟ أنت في المكان الصحيح. في هذا الدليل الشامل سنرشدك خطوة بخطوة عبر كل عملية تحويل باستخدام Aspose.HTML for Java. سواء كنت تحتاج إلى مخرجات BMP أو GIF أو JPG أو PNG أو TIFF، أو ترغب في ضبط موفري التدفق وخيارات حفظ الصورة، فسنغطي كل ذلك. **سنستكشف أيضًا لماذا هذه التحويلات مهمة في تطبيقات العالم الحقيقي مثل التعلم الإلكتروني، خطوط النشر، وتوليد الصور المصغرة تلقائيًا.**
@@ -128,10 +124,3 @@ JPG هو صيغة صورة مضغوطة شائعة الاستخدام. لـ **ت
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.HTML for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

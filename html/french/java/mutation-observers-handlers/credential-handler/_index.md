@@ -7,10 +7,6 @@ weight: 11
 url: /fr/java/mutation-observers-handlers/credential-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation du gestionnaire d'informations d'identification dans Aspose.HTML pour Java
 
 ## Introduction
@@ -98,9 +94,3 @@ Aspose.HTML pour Java est une bibliothèque conçue pour manipuler des fichiers 
  Absolument ! Vous pouvez trouver du soutien et vous engager auprès de la communauté sur[Forums Aspose](https://forum.aspose.com/c/html/29).
 ###  Quel est le but de la`setPreAuthenticate(true)` method?  
 Cette méthode garantit que les informations d’identification sont utilisées automatiquement dans l’en-tête de la demande pour l’authentification sans demander l’autorisation à l’utilisateur.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

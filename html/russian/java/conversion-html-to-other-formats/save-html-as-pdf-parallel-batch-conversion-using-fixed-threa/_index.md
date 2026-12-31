@@ -27,10 +27,6 @@ title: Сохранить HTML как PDF – Параллельное пак�
 url: /ru/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # сохранить html как pdf – Параллельная пакетная конверсия с использованием фиксированного пула потоков Java
 
 Когда‑нибудь вам нужно было **save html as pdf**, но вы обнаружили, что однопоточный подход ужасно медленный? Вы не одиноки — разработчики часто сталкиваются с проблемой при конвертации десятков страниц одну за другой. Хорошая новость в том, что вы можете **convert html to pdf** параллельно, позволяя процессору выполнять тяжёлую работу, пока вы потягиваете кофе.
@@ -223,8 +219,3 @@ public class ParallelConversionDemo {
 Следующие шаги? Попробуйте передать программе сканирование каталога (`Files.list(Paths.get("YOUR_DIRECTORY"))`), чтобы автоматизировать поиск, или поэкспериментировать с `PdfSaveOptions` для настройки сжатия и метаданных. Вы также можете интегрировать эту логику в REST‑эндпоинт Spring Boot, превратив ваш сервис в API HTML‑в‑PDF по запросу.
 
 Не стесняйтесь менять код, добавлять логирование или заменять Aspose.HTML другой библиотекой — основная идея остаётся той же: получать переиспользуемый документ, выполнять конвертации параллельно и всегда очищать ваш executor. Приятного кодинга и наслаждайтесь ускорением!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hur man extraherar SVG – Komplett guide för att spara SVG-filer från 
 url: /sv/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar SVG – Komplett guide för att spara SVG-filer från HTML
 
 Har du någonsin undrat **how to extract SVG** från en webbsida utan att manuellt kopiera markupen? Du är inte ensam. Utvecklare behöver ofta hämta vektorgrafik från HTML‑sidor — oavsett om det är för att skapa ett design‑tillgångsbibliotek eller för batch‑bearbetning av ikoner. I den här handledningen får du se ett snabbt, pålitligt sätt att **extract SVG from HTML**, spara varje grafik som en egen fil och till och med konvertera HTML‑SVG‑snuttar till fristående resurser.
@@ -272,8 +268,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Spara SVG-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

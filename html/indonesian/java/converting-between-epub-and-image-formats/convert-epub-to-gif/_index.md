@@ -58,10 +58,6 @@ url: /id/java/converting-between-epub-and-image-formats/convert-epub-to-gif/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi EPUB ke GIF menggunakan Aspose.HTML untuk Java
 
 Di dunia digital yang bergerak cepat saat ini, kemampuan untuk **convert EPUB to GIF** secara programatik memberi pengembang Java cara yang kuat untuk membuat pratinjau animasi, thumbnail, atau cuplikan e‑book yang dapat dibagikan. Aspose.HTML for Java menangani pekerjaan berat, menghasilkan gambar raster berkualitas tinggi dengan hanya beberapa baris kode. Dalam tutorial ini kami akan membahas semua yang Anda perlukan—dari menyiapkan lingkungan hingga menghasilkan GIF akhir—sehingga Anda dapat mengintegrasikan konversi ke dalam aplikasi Java apa pun.
@@ -157,19 +153,11 @@ Untuk eksplorasi lebih mendalam, kunjungi dokumentasi resmi di **[Aspose.HTML fo
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest at time of writing)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-17  
+**Diuji Dengan:** Aspose.HTML for Java (latest at time of writing)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Konversi EPUB ke Gambar Menggunakan Aspose.HTML untuk Java – Atur Ukuran Halaman Kustom](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Aspose HTML Mengonversi EPUB ke PNG di Java – Panduan Langkah demi Langkah](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

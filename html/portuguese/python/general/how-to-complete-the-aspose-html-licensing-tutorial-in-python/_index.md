@@ -50,10 +50,6 @@ title: Como concluir o tutorial de licenciamento do Aspose HTML em Python
 url: /pt/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como concluir o tutorial de licenciamento do Aspose.HTML em Python
 
 Se você está procurando um **tutorial de licenciamento do aspose html**, este guia o conduz por cada passo necessário para desbloquear todo o poder do Aspose.HTML em um ambiente Python. Você aprenderá como importar a classe correta, apontar para o seu **arquivo de licença Aspose.HTML .NET** e verificar se a biblioteca está devidamente licenciada.
@@ -74,7 +70,7 @@ O tutorial também aborda armadilhas comuns, como arquivos de licença ausentes,
 O primeiro passo é adicionar a biblioteca Aspose.HTML ao seu ambiente Python. Use `pip` para instalar o pacote que encapsula os assemblies .NET:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O pacote `aspose-html` contém as classes de **licença Aspose.HTML Python** e carrega automaticamente o runtime .NET necessário. Após a instalação, você pode importar a biblioteca sem nenhuma configuração adicional.
@@ -200,8 +196,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Aplicar Licença Medida em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Usar Modelos HTML em .NET com Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
 - [Carregar HTML Usando um Servidor Remoto em .NET com Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

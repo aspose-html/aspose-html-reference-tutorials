@@ -58,10 +58,6 @@ url: /es/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un controlador personalizado java con Aspose.HTML
 
 ## Introducción
@@ -180,9 +176,3 @@ Siguiendo estos pasos ahora sabes **cómo agregar un controlador personalizado j
 - [Cargar HTML usando URL en .NET con Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Configuración del entorno en .NET con Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Crear proveedor de flujo en .NET con Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -53,10 +53,6 @@ title: Java로 페이지 제목 추출 – Aspose.HTML를 활용한 완전 가�
 url: /ko/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용한 페이지 제목 추출 – Aspose.HTML 전체 가이드
 
 원격 사이트에서 **페이지 제목을 추출**해야 했지만 앱이 모든 CSS 파일, 스크립트 또는 이미지를 다운로드하지 않게 하고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 시나리오—예를 들어 SEO 감사나 콘텐츠 모니터링—에서는 페이지의 메타데이터만 필요하고 전체 시각적 렌더링은 필요하지 않습니다.  
@@ -240,8 +236,3 @@ Java와 Aspose.HTML을 사용해 **어떤 URL이든 페이지 제목을 추출**
 - [Aspose.HTML for Java에서 URL로 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for Java에서 문서 로드 이벤트 처리](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Java에서 HTML 샌드박스 만들기 – 단계별 가이드](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: HTML을 PNG로 변환 – 완전한 파이썬 가이드
 url: /ko/python/general/convert-html-to-png-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 변환 – 완전한 Python 가이드
 
 브라우저 없이 **HTML을 PNG로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 이메일용 썸네일을 만들든, 웹 페이지를 보관하든, 머신러닝 파이프라인에 이미지를 공급하든, HTML 파일을 선명한 PNG로 바꾸는 기술은 언제든 유용하게 쓰일 수 있습니다.  
@@ -45,7 +41,7 @@ url: /ko/python/general/convert-html-to-png-complete-python-guide/
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8+ 설치 (코드는 Windows, macOS, Linux 모두에서 동작합니다)
-- `aspose.html` 패키지 – `pip install aspose-html` 로 설치할 수 있습니다
+- `aspose.html` 패키지 – `pip install aspose-html-net` 로 설치할 수 있습니다
 - 변환하고 싶은 간단한 HTML 파일 (`input.html`이라고 부르겠습니다)
 
 추가 시스템 의존성이나 헤드리스 브라우저가 필요 없습니다. 순수 Python만 있으면 됩니다.
@@ -198,8 +194,3 @@ python convert_html_to_png.py
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

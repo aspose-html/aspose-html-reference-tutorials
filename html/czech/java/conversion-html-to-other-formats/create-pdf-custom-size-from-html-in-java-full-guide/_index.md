@@ -52,10 +52,6 @@ title: Jak nastavit velikost stránky PDF při převodu HTML na PDF v Javě
 url: /cs/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit velikost stránky PDF při převodu HTML na PDF v Javě
 
 Už jste někdy potřebovali **vytvořit PDF s vlastní velikostí** soubory z HTML zdroje, ale nebyli jste si jisti, jak ovládat rozměry nebo ostrost obrázků? Nejste sami — mnoho vývojářů narazí na tento problém, když výchozí výstup A4 vypadá špatně pro jejich šablony faktur nebo marketingové letáky.  
@@ -186,9 +182,7 @@ Zkompilujte třídu, spusťte ji a otevřete `output.pdf`. Měli byste vidět HT
 - **Unexpected DPI** – Zkontrolujte, že později v pipeline (např. pomocí PDF post‑processoru) nepřepisujete rozlišení.  
 
 ## Vizuální reference
-Níže je rychlý snímek vygenerovaného PDF (A5 portrét). Alt text úmyslně obsahuje hlavní klíčové slovo pro SEO účely.
-
-![Create PDF custom size example](https://example.com/images/create-pdf-custom-size.png "Create PDF custom size example")
+Níže je rychlý snímek vygenerovaného PDF (A5 portrét).
 
 ## Shrnutí: co jsme dosáhli
 **Vytvořili jsme Java program, který převádí HTML na PDF**, explicitně **nastavuje vlastní velikost stránky** a **zvyšuje DPI** pro ostřejší výstup. Řešení je samostatné, používá pouze Aspose.HTML a lze jej vložit do libovolného Maven‑based projektu.
@@ -230,10 +224,3 @@ A: Pro produkci je vyžadována komerční licence Aspose.HTML; pro vývoj a tes
 - [Převod HTML na PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
 - [Jak převést HTML na PDF v Javě – Nastavení okrajů stránky s Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Převod Canvasu na PDF s Aspose.HTML pro Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

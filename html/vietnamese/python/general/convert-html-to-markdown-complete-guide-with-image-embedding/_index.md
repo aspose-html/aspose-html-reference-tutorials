@@ -28,10 +28,6 @@ title: Chuyển đổi HTML sang Markdown – Hướng dẫn đầy đủ với 
 url: /vi/python/general/convert-html-to-markdown-complete-guide-with-image-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang Markdown – Hướng dẫn toàn diện với Nhúng Hình ảnh
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi HTML sang markdown** mà không mất bất kỳ hình ảnh nội tuyến quý giá nào chưa? Bạn không phải là người duy nhất. Dù bạn đang lấy nội dung từ một CMS cũ hoặc thu thập một blog để đọc ngoại tuyến, việc chuyển HTML thành markdown sạch sẽ là một nhiệm vụ phổ biến nhưng đôi khi có thể hơi rắc rối—đặc biệt khi có hình ảnh liên quan.
@@ -201,8 +197,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

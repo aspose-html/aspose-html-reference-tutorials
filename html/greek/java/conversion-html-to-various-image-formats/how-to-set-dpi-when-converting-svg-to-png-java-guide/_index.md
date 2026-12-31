@@ -24,10 +24,6 @@ title: Πώς να ορίσετε DPI κατά τη μετατροπή SVG σε 
 url: /el/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε DPI κατά τη μετατροπή SVG σε PNG – Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να ορίσετε DPI** για μια μετατροπή SVG‑σε‑PNG και να έχετε μια καθαρή, έτοιμη για εκτύπωση εικόνα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το εξαγόμενο PNG φαίνεται θολό επειδή το προεπιλεγμένο DPI (συνήθως 96) δεν είναι αρκετό για επαγγελματικό αποτέλεσμα.
@@ -102,8 +98,6 @@ public class SvgHighRes {
 > **Γιατί 300 dpi;** Είναι το de‑facto πρότυπο για επαγγελματική εκτύπωση. Αν χρειάζεστε εικόνα για web, 72 dpi αρκεί, αλλά για φυλλάδια ή μπροσούρες θα θέλετε τουλάχιστον 300 dpi.
 
 ### Προεπισκόπηση εικόνας
-
-![Πώς να ορίσετε DPI κατά τη μετατροπή SVG σε PNG](https://example.com/placeholder.png "Πώς να ορίσετε DPI κατά τη μετατροπή SVG σε PNG")
 
 *Η παραπάνω εικόνα δείχνει τη διαφορά μεταξύ ενός PNG χαμηλού DPI (αριστερά) και ενός εξόδου 300 dpi (δεξιά).*
 
@@ -208,8 +202,3 @@ ImageIO.write(raster, "png", new File("logo_whitebg.png"));
 Τι έπεται; Δοκιμάστε να αλλάξετε την τιμή 300 dpi σε 600 dpi, πειραματιστείτε με επεξεργασία παρτίδας, ή εξερευνήστε άλλες μορφές raster. Οι ίδιες αρχές ισχύουν — απλώς αλλάξτε τη μέθοδο εξόδου και είστε έτοιμοι.
 
 Έχετε ένα δύσκολο SVG ή ερώτηση απόδοσης; Αφήστε ένα σχόλιο, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

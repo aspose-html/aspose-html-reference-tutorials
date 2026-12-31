@@ -24,10 +24,6 @@ title: Создание HTML‑документа C# – рендеринг в P
 url: /ru/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑документа C# – рендеринг в PNG с Aspose.Html
 
 Когда‑то вам нужно **создать HTML‑документ C#** и превратить его в изображение для отчёта или миниатюры письма? Вы не одиноки. Во многих проектах .NET мы сталкиваемся с фрагментами HTML, которые должны стать PNG «на лету», а делать это вручную — настоящая головная боль.  
@@ -101,8 +97,6 @@ imageRenderer.Render();
 ```
 
 > **Что вы увидите:** После этого вызова `imageRenderer` содержит битмап‑представление HTML. Его можно просмотреть, изменить или сразу записать в поток.
-
-![пример создания html документа c#](https://example.com/assets/create-html-document-csharp.png "пример создания html документа c#")
 
 *Текст alt‑изображения включает основной ключевой запрос для SEO.*
 
@@ -187,8 +181,3 @@ public static void RenderHtmlToPng(string htmlContent, string outputPath)
 ---
 
 *Счастливого кодинга! Если столкнётесь с нюансами или у вас есть идеи по улучшению, оставляйте комментарий ниже. Мы продолжим обсуждение.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

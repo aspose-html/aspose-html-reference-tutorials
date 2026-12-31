@@ -23,10 +23,6 @@ title: Buat Gambar dari HTML – Panduan C# Langkah demi Langkah
 url: /id/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gambar dari HTML – Tutorial Lengkap C#
 
 Pernah perlu **create image from HTML** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mereka membutuhkan snapshot PNG dari potongan teks berukuran kecil untuk thumbnail atau watermark PDF. Kabar baiknya, dengan Aspose.Html Anda dapat melakukannya dalam beberapa baris kode, dan Anda juga akan belajar cara **set image size**, **render HTML to PNG**, dan **enable font hinting** untuk hasil yang sangat jelas.
@@ -239,8 +235,3 @@ Jika Anda menemukan tutorial ini bermanfaat, bagikan, tinggalkan komentar dengan
 <img src="output/hinted.png" alt="contoh membuat gambar dari html yang menunjukkan teks kecil dirender dengan font hinting">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

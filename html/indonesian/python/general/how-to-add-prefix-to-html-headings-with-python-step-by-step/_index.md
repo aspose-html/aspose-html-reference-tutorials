@@ -44,10 +44,6 @@ title: Cara Menambahkan Awalan pada Heading HTML dengan Python – Panduan Langk
 url: /id/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Prefix ke Heading HTML dengan Python – Tutorial Lengkap
 
 Menambahkan prefix ke heading HTML menggunakan Python adalah kebutuhan umum ketika Anda mengelola situs yang sering diperbarui. Dalam panduan ini kami akan membahas cara memilih banyak heading, mengubah judul HTML, dan menyimpan HTML yang telah dimodifikasi—semua tanpa meninggalkan editor Anda.  
@@ -263,17 +259,10 @@ Kami telah membahas **how to add prefix** ke heading HTML menggunakan Python, me
 
 Langkah selanjutnya? Coba tambahkan timestamp alih-alih tag statis, atau hasilkan file changelog yang mencantumkan setiap file yang Anda ubah. Anda juga dapat mengaitkan skrip ini ke pipeline CI sehingga setiap deployment otomatis
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

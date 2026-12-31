@@ -50,10 +50,6 @@ title: كيفية قراءة HTML واستخراج النص في Java – دلي
 url: /ar/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة HTML واستخراج النص في Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **كيفية قراءة html** من ملف محلي، يقدم هذا الدليل حلاً كاملاً. ستتعلم كيفية تحميل مستند HTML، استخراج النص العادي، وإمكانية تحويل HTML إلى نص مع تحكم دقيق. بنهاية الشرح يمكنك تشغيل مثال الشيفرة ورؤية النص المستخرج يُطبع على وحدة التحكم.
@@ -299,7 +295,6 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 
 تظهر وحدة التحكم كلًا من الاستخراج البسيط والاستخراج المفصل
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -307,8 +302,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [كيفية استخدام XPath في Java – قراءة HTML واستخراج النص](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [كيفية تحليل HTML في Java – استخراج النص من مقالات HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [استخراج النص من HTML باستخدام Java – دليل خطوة بخطوة كامل](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

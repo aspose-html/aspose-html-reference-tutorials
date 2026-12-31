@@ -51,10 +51,6 @@ title: วิธีอ่าน HTML และดึงข้อความใ�
 url: /th/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน HTML และดึงข้อความใน Java – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **how to read html** จากไฟล์ในเครื่อง คู่มือนี้จะให้วิธีแก้ไขที่ครบถ้วน คุณจะได้เรียนรู้วิธีโหลดเอกสาร HTML, ดึงข้อความธรรมดาออกมา, และอาจแปลง HTML เป็นข้อความด้วยการควบคุมที่ละเอียด เมื่อจบบทเรียนคุณสามารถรันโค้ดตัวอย่างและดูข้อความที่ดึงออกมาพิมพ์บนคอนโซลได้
@@ -307,8 +303,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

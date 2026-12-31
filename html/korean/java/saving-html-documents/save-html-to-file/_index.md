@@ -75,10 +75,6 @@ url: /ko/java/saving-html-documents/save-html-to-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 HTML 파일 만들기
 
 ## 소개
@@ -193,11 +189,3 @@ document.save("save-with-linked-file_out.html", options);
 - [Aspose.HTML for Java에서 빈 HTML 문서 만들기](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Java에서 문자열로 HTML 문서 만들기](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java에서 HTML 문서 저장](/html/java/saving-html-documents/save-html-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

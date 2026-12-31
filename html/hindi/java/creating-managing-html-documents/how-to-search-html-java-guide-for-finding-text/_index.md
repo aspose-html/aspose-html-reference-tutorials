@@ -25,10 +25,6 @@ title: HTML को कैसे खोजें – टेक्स्ट खो
 url: /hi/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML कैसे खोजें – जावा गाइड फॉर फाइंडिंग टेक्स्ट
 
 क्या आपने कभी सोचा है कि जावा एप्लिकेशन से **how to search html** फ़ाइलों को कैसे खोजा जाए? इस ट्यूटोरियल में हम आपको एक HTML दस्तावेज़ लोड करने, HTML में टेक्स्ट खोजने, और प्रत्येक मैच की स्थितियों को निकालने की प्रक्रिया दिखाएंगे—सभी Aspose HTML for Java के साथ। चाहे आपको एक शब्द खोजने की जरूरत हो या **search text case insensitive** क्वेरी चलानी हो, नीचे दिए गए कदम आपके लिए पर्याप्त हैं।
@@ -135,8 +131,3 @@ Found 3 occurrences:
 अब क्या करें? हार्ड‑कोडेड टर्म को यूज़र‑सप्लाइड स्ट्रिंग से बदलें, या परिणामों को हाइलाइट रूटीन के साथ मिलाएँ जो `<mark>` टैग को फिर से DOM में इंजेक्ट करता है। आप लाइब्रेरी के `replaceText` मेथड को भी एक्सप्लोर कर सकते हैं ताकि बुल्क अपडेट्स किए जा सकें—SEO ऑटोमेशन या कंटेंट माइग्रेशन टास्क्स के लिए उपयोगी।
 
 यदि आपको यह गाइड पसंद आया, तो हमारे अन्य ट्यूटोरियल देखें जो **load html document java**‑संबंधित विषयों पर हैं, जैसे HTML को PDF में रेंडर करना या पेज से इमेजेज निकालना। हैप्पी कोडिंग, और आपकी खोजें हमेशा वही परिणाम दें जिसकी आप उम्मीद करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

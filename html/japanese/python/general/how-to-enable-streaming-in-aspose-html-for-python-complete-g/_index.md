@@ -26,10 +26,6 @@ title: Aspose HTML for Pythonでストリーミングを有効にする方法 �
 url: /ja/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML for Pythonでストリーミングを有効にする方法 – 完全ガイド
 
 大きなHTMLファイルをPythonで扱うとき、**ストリーミングを有効にする方法**を考えたことはありませんか？実際のプロジェクトでは、巨大なページを読み込んだり保存したりしようとした瞬間にメモリ制限に直面することが多く、そこでストリーミングが救世主となります。  
@@ -39,19 +35,17 @@ url: /ja/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## 前提条件
 
 - Python 3.8以上（最新の3.x系が推奨）  
-- `aspose.html` パッケージがインストール済み（`pip install aspose-html`）  
+- `aspose.html` パッケージがインストール済み（`pip install aspose-html-net`）  
 - 入出力ファイル用に十分なディスク容量  
 
 これらが揃っていれば、さっそく始めましょう。
-
-![ストリーミングワークフローを示す図 – Aspose HTML Pythonのストリーミング有効化例](https://example.com/placeholder.png "Aspose HTML Pythonのストリーミング有効化例")
 
 ## Step 1: Install and Import Aspose.HTML
 
 コードを実行する前にライブラリが必要です。ターミナルを開いて次のコマンドを入力してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 次に、使用するクラスをインポートします。
@@ -157,8 +151,3 @@ save_opts.resource_handling_options = resource_opts
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

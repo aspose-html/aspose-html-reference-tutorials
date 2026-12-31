@@ -34,10 +34,6 @@ title: Comment configurer la gestion des ressources HTML en Python et charger un
 url: /fr/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment configurer la gestion des ressources HTML en Python et charger un document HTML
 
 Si vous devez **configurer la gestion des ressources HTML** lors de la manipulation de fichiers HTML en Python, ce guide vous montre exactement comment faire. Vous apprendrez également la meilleure façon de **load HTML document python** en utilisant la bibliothèque Aspose.HTML pour Python, afin de traiter les ressources imbriquées de manière sûre et efficace.
@@ -49,7 +45,7 @@ Le traitement du HTML implique souvent des ressources externes telles que des im
 Avant de commencer, assurez‑vous d’avoir :
 
 - Python 3.8 ou une version plus récente installé.
-- `aspose.html` package (install with `pip install aspose-html`).
+- `aspose.html` package (install with `pip install aspose-html-net`).
 - Un fichier HTML d'entrée situé dans un répertoire connu (par ex., `YOUR_DIRECTORY/input.html`).
 
 Ces prérequis garantissent que le code s'exécute sans configuration supplémentaire.
@@ -168,7 +164,7 @@ python configure_html_resource_handling_example.py
 
 ## Liste de vérification de dépannage
 
-- **ImportError** – Vérifiez que `aspose-html` est installé (`pip install aspose-html`).
+- **ImportError** – Vérifiez que `aspose-html` est installé (`pip install aspose-html-net`).
 - **FileNotFoundError** – Vérifiez que `input_path` pointe vers un fichier existant.
 - **Unexpected resource loss** – Si des ressources disparaissent, augmentez `max_handling_depth` ou activez les indicateurs `handle_*` spécifiques.
 - **Performance concerns** – Réduisez la profondeur ou désactivez les gestionnaires inutiles (par ex., JavaScript) pour accélérer le traitement.
@@ -188,8 +184,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

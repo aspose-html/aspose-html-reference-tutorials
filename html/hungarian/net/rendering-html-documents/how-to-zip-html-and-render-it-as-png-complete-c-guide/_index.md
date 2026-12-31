@@ -50,10 +50,6 @@ title: Hogyan zipeljük a HTML-t és alakítsuk PNG‑vé – Teljes C# útmutat
 url: /hu/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljunk HTML-t ZIP-be, és jelenítsük meg PNG‑ként – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan zip‑eljünk HTML** fájlokat, miközben mégis képként előnézetet tudunk róluk? Lehet, hogy egy jelentéskészítő motoron dolgozol, amelynek egy stílusos HTML‑t kell egy gyors PNG‑előnézettel együtt csomagolnia. Ebben az útmutatóban pontosan ezt mutatjuk be – egy stílusos HTML‑részlet létrehozása, **vastag aláhúzott** formázás alkalmazása, a teljes csomag ZIP‑archívumba mentése, majd a HTML PNG‑re renderelése, hogy ellenőrizhesd az antialiasingot és a hintinget.
@@ -175,8 +171,6 @@ Amikor megnyitod a `styled_output.png`‑t, a „Styled text” szöveget kell l
 | `styled_output.zip` | Tartalmazza az `index.html`‑t és minden beágyazott erőforrást (ebben az egyszerű példában nincs). |
 | `styled_output.png` | 800 × 600 PNG, amely a vastag‑aláhúzott bekezdést mutatja. |
 
-![how to zip html example output](https://example.com/images/styled_output.png "how to zip html example output")
-
 *Image alt text*: **how to zip html példakimenet**
 
 ## 6. lépés: Záró üzenet a konzolban
@@ -240,8 +234,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

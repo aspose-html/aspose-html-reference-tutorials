@@ -22,10 +22,6 @@ title: Como extrair HTML em Java – Extrair texto e destacar palavras
 url: /pt/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Extrair HTML em Java – Extrair Texto e Realçar Palavras
 
 Já se perguntou **como extrair html** de um arquivo enorme sem perder a cabeça? Você não está sozinho. Quando precisa obter texto puro de páginas específicas, marcar cada ocorrência de um termo e, em seguida, salvar uma versão realçada, o processo pode parecer um malabarismo com facas.  
@@ -44,8 +40,6 @@ Ao final deste tutorial você terá um programa executável que:
 Pré‑requisitos? Apenas um JDK recente (8 ou superior) e a biblioteca Aspose.HTML for Java no seu classpath. Se você nunca usou Aspose antes, pense nela como um canivete suíço para manipulação de HTML — rápido, confiável e totalmente documentado.
 
 ---
-
-![diagrama de como extrair html](https://example.com/placeholder.png "exemplo de como extrair html")
 
 *Texto alternativo da imagem: exemplo de como extrair html mostrando o fluxo de trabalho do carregamento ao salvamento.*
 
@@ -202,8 +196,3 @@ Estar ciente dessas nuances torna seu fluxo de **como extrair html** robusto o s
 Acabamos de cobrir **como extrair html** com Aspose.HTML for Java, mostramos como **extrair texto de html**, demonstramos uma forma limpa de **realçar palavra em html**, e explicamos **como pesquisar html** por qualquer termo de interesse. O exemplo completo une tudo, para que você possa copiar, colar e executar agora mesmo.
 
 Próximos passos? Experimente trocar a borda vermelha por outro estilo e explore ainda mais possibilidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية تصدير HTML إلى Markdown باستخدام بايثون
 url: /ar/python/general/how-to-export-html-to-markdown-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير HTML إلى Markdown باستخدام Python
 
 إذا كنت بحاجة إلى **how to export html** إلى ملف Markdown نظيف، يوضح لك هذا الدليل حلاً جاهزًا للتنفيذ. في نهاية البرنامج التعليمي ستتمكن من تحويل HTML إلى Markdown، تضمين روابط Markdown، وفهم تفاصيل تحويل markdown باستخدام python دون مغادرة محررك.
@@ -250,8 +246,3 @@ test_conversion()
 - [تحويل HTML إلى Markdown في Aspose.HTML للغة Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown – دليل C# الكامل](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

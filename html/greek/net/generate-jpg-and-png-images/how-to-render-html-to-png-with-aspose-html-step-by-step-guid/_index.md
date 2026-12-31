@@ -24,10 +24,6 @@ title: Πώς να αποδώσετε HTML σε PNG με το Aspose.Html – Ο
 url: /el/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αποδώσετε html σε PNG με Aspose.Html – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε html** σε ένα αρχείο bitmap; Σε αυτόν τον οδηγό θα σας δείξουμε **πώς να αποδώσετε html** σε PNG χρησιμοποιώντας το Aspose.Html για .NET. Είτε δημιουργείτε μια υπηρεσία αναφορών, παράγετε μικρογραφίες για email, είτε χρειάζεστε απλώς μια γρήγορη οπτική αναπαράσταση ενός αποσπάσματος, η μετατροπή του HTML σε εικόνα είναι ένα χρήσιμο κόλπο.
@@ -127,8 +123,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 Μετά την εκτέλεση του προγράμματος, θα πρέπει να βρείτε το `output.png` στην τοποθεσία που καθορίσατε. Ανοίγοντάς το θα δείτε έναν λευκό καμβά 800 × 600 με τη λέξη **Hello** αποδομένη σε έντονη γραφή, κεντραρισμένη (ή αριστερά ευθυγραμμισμένη ανάλογα με το HTML σας). Εδώ είναι ένας γρήγορος οπτικός placeholder:
 
-![how to render html example](https://example.com/placeholder.png "how to render html to PNG using Aspose.Html")
-
 *Image alt text*: **how to render html** – παράδειγμα εξόδου PNG που δημιουργήθηκε από το Aspose.Html.
 
 ## Περιπτώσεις Άκρων & Συχνές Ερωτήσεις
@@ -216,8 +210,3 @@ class Program
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε τη μορφή PNG με JPEG αν το μέγεθος αρχείου μετράει, πειραματιστείτε με υψηλότερες ρυθμίσεις DPI για εκτύπωση υψηλής ποιότητας, ή τροφοδοτήστε το παραγόμενο PNG σε έναν δημιουργό PDF για πλήρη ροή εργασίας εγγράφου. Το API είναι αρκετά ευέλικτο ώστε να υποστηρίξει όλα αυτά τα σενάρια.
 
 Αν αντιμετωπίσετε προβλήματα—ίσως μια ελλιπή γραμματοσειρά ή μια απρόσμενη διάταξη—αφήστε ένα σχόλιο παρακάτω. Καλή απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Как создать sandbox java – полное руководств�
 url: /ru/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать sandbox java – полное руководство
 
 Ever wondered **как создать sandbox java** for rendering untrusted web content in Java? You're not alone. Many developers need a safe pocket where HTML can be rendered without risking the host system, and the Aspose.HTML Sandbox makes that a piece of cake. In this tutorial we’ll walk through setting the screen size, disabling network access, loading an HTML document, and finally rendering it—all inside a sandboxed environment.
@@ -234,20 +230,12 @@ A: Yes—Aspose.HTML requires a valid license for production deployments; a free
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-09  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Как использовать sandbox для Html To Pdf Java пошаговое руководство](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Создать полное руководство по Aspose Html Sandbox на Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Как создать sandbox в Java: полное руководство](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

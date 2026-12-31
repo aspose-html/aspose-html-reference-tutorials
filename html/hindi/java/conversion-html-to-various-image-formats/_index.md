@@ -10,10 +10,6 @@ url: /hi/java/conversion-html-to-various-image-formats/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को विभिन्न इमेज फ़ॉर्मैट में बदलने के ट्यूटोरियल
 
 क्या आप **HTML को GIF में बदलना** और BMP, JPEG, PNG, तथा TIFF जैसे अन्य इमेज फ़ॉर्मैट में बदलना चाहते हैं? **Aspose.HTML for Java** के साथ, आप कुछ ही कोड लाइनों में HTML दस्तावेज़ों को उच्च‑गुणवत्ता वाली इमेज में बदल सकते हैं। इस ट्यूटोरियल में हम आपको पूरी प्रक्रिया के माध्यम से ले जाएंगे, यह बताएँगे कि प्रत्येक फ़ॉर्मैट की आवश्यकता क्यों पड़ सकती है, और व्यावहारिक उदाहरण दिखाएँगे जिन्हें आप अपने प्रोजेक्ट्स में कॉपी कर सकते हैं।
@@ -169,7 +165,6 @@ Aspose.HTML for Java का उपयोग करके HTML को TIFF मे
 ### [Java में SVG से मल्टीपेज TIFF बनाना – चरण‑दर‑चरण गाइड](./create-multipage-tiff-from-svg-in-java-step-by-step-guide/)
 Aspose.HTML for Java का उपयोग करके SVG फ़ाइलों से कई पृष्ठों वाला TIFF इमेज कैसे बनाएं, इस गाइड में सीखें।
 
-
 ### [Aspose का उपयोग करके SVG को WebP में बदलना – Java गाइड](./how-to-use-aspose-to-convert-svg-to-webp-java-guide/)
 Aspose.HTML for Java के साथ SVG को WebP इमेज में बदलने के चरण‑दर‑चरण निर्देश।
 
@@ -307,10 +302,3 @@ Aspose HTML के साथ जावा में SVG को PNG में ब
 **अंतिम अद्यतन:** 2025-12-19  
 **परीक्षित संस्करण:** Aspose.HTML for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

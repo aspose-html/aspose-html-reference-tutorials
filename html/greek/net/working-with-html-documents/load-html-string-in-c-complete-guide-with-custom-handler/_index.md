@@ -67,10 +67,6 @@ title: Φόρτωση συμβολοσειράς HTML σε C# – πλήρης �
 url: /el/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση συμβολοσειράς HTML σε C# – πλήρης οδηγός με προσαρμοσμένο χειριστή
 
 Αν χρειάζεστε **φόρτωση συμβολοσειράς HTML** σε μια εφαρμογή C#, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε και πώς να **δημιουργήσετε προσαρμοσμένο χειριστή** για τη διαχείριση πόρων. Θα μάθετε επίσης **πώς να αποθηκεύσετε το htmldocument** χρησιμοποιώντας **προσαρμοσμένη διαχείριση πόρων**, ώστε κάθε εικόνα, αρχείο CSS ή script να γράφεται ακριβώς όπου θέλετε.
@@ -326,8 +322,3 @@ Console.WriteLine(resultHtml);
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

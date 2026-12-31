@@ -24,10 +24,6 @@ title: Ενεργοποίηση Εκτέλεσης Σεναρίων σε Java �
 url: /el/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Εκτέλεσης Σεναρίων σε Java – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **ενεργοποιήσετε την εκτέλεση σεναρίων** όταν επεξεργάζεστε ένα αρχείο HTML σε Java; Ίσως χτίζετε έναν server‑side renderer, ή απλώς χρειάζεστε να εξάγετε τιμές που δημιουργούνται από JavaScript κατά το χρόνο εκτέλεσης. Σε αυτό το tutorial θα δείτε ακριβώς πώς να ενεργοποιήσετε την εκτέλεση σεναρίων, **να ορίσετε το χρονικό όριο σεναρίου**, και να αντλήσετε το υπολογισμένο χρώμα φόντου από ένα δυναμικό στοιχείο — όλα με το Aspose.HTML.
@@ -210,8 +206,3 @@ public class JsAndDomTutorial {
 ---
 
 ![Screenshot showing enable script execution in Aspose.HTML](/images/enable-script-execution.png "Enable script execution in Aspose.HTML example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

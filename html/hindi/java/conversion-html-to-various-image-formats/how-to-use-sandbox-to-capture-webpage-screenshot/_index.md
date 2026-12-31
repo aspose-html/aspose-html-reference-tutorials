@@ -24,10 +24,6 @@ title: सैंडबॉक्स का उपयोग करके वेब
 url: /hi/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सैंडबॉक्स का उपयोग करके वेबपेज स्क्रीनशॉट कैसे कैप्चर करें
 
 जब आपको एक रिस्पॉन्सिव पेज का पिक्सेल‑परफेक्ट प्रीव्यू चाहिए, तो सैंडबॉक्स का उपयोग करके वेबपेज स्क्रीनशॉट कैप्चर करना एक आम आवश्यकता है। इस गाइड में हम आपको Aspose.HTML for Java का उपयोग करके **HTML को PNG के रूप में सेव करना** भी दिखाएंगे, जिसमें *html to image conversion* से लेकर *html to png conversion* तक सब कुछ एक ही पुनरुत्पादनीय उदाहरण में शामिल है।
@@ -195,8 +191,3 @@ public class SandboxResponsiveExample {
 अब आगे क्या? PNG आउटपुट को PDF से बदलने की कोशिश करें, विभिन्न डिवाइस पिक्सेल रेशियो के साथ प्रयोग करें ताकि Retina डिस्प्ले की नकल हो सके, या दर्जनों URL की बैच प्रोसेसिंग को ऑटोमेट करें। वही सैंडबॉक्स तकनीक **html to png conversion** को CI पाइपलाइन, विज़ुअल रिग्रेशन टेस्टिंग, या कंटेंट मैनेजमेंट सिस्टम के लिए थंबनेल जनरेट करने में भी पुनः उपयोग की जा सकती है।
 
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

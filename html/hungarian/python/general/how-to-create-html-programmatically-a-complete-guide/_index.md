@@ -36,10 +36,6 @@ title: Hogyan hozhatunk létre HTML-t programozottan – egy teljes útmutató
 url: /hu/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML programozott létrehozása – egy teljes útmutató
 
 Ha **how to create html**-t szeretnél a semmiből, ez az útmutató pontosan ezt mutatja be. Emellett megtanulod, hogyan **how to add body**, **how to insert paragraph**, **how to set text**, és **how to append child** elemeket használva a Python szabványos könyvtárát. A útmutató végére egy teljes HTML dokumentumod lesz, amelyet elmenthetsz lemezre vagy beágyazhatsz egy webes válaszba.
@@ -198,8 +194,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML létrehozása és CSS stíluselem hozzáadása – Lépésről‑lépésre útmutató](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [CSS hozzáadása – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Gyermek elem hozzáadása Java DOM-ban – Teljes Aspose.HTML útmutató](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

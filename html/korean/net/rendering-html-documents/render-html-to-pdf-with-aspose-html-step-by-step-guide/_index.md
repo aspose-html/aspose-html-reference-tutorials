@@ -22,10 +22,6 @@ title: Aspose.HTML로 HTML을 PDF로 변환하기 – 단계별 가이드
 url: /ko/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML를 사용한 HTML → PDF 렌더링 – 완전 프로그래밍 튜토리얼
 
 헤드리스 브라우저나 불안정한 서드파티 서비스를 사용하지 않고 **render HTML to PDF**를 하는 방법이 궁금하셨나요? 혼자가 아닙니다. 스타일이 적용된 HTML을 정확히 웹 페이지와 동일하게 깔끔한 PDF로 변환해야 할 때 많은 개발자들이 난관에 봉착합니다.  
@@ -177,8 +173,6 @@ class FontStyleDemo
 
 프로그램을 실행하면 데스크톱에 `styled.pdf` 파일이 생성됩니다. 파일을 열면 24 px 이탤릭 Arial로 표시된 **Hello, Aspose.HTML!** 텍스트가 한 페이지에 나타나며, 이는 CSS가 지정한 그대로입니다.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## 자주 묻는 질문 및 엣지 케이스
 
 ### 외부 폰트를 사용할 수 있나요?
@@ -217,8 +211,3 @@ htmlDoc.Save(outputPath, options);
 자유롭게 실험하고, 문제를 일으키고, 다시 고쳐보세요—이것이 PDF 생성에 진정으로 능숙해지는 방법입니다. 문제가 발생하면 댓글을 남기거나 Aspose.HTML 문서를 확인해 더 자세한 API 정보를 찾아보세요.
 
 **코딩 즐겁게 하시고, HTML을 아름다운 PDF로 변환하는 재미를 느끼세요!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

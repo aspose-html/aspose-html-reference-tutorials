@@ -52,10 +52,6 @@ title: Maak een vet‑cursief lettertype in C# – stapsgewijze handleiding
 url: /nl/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vet cursief lettertype maken in C# – stapsgewijze gids
 
 Als je **vet cursief lettertype wilt maken** in C#, laat deze gids je precies zien hoe je dat doet. Je ziet een volledig, uitvoerbaar voorbeeld dat ook laat zien hoe je **lettertype maakt in C#** met de standaard .NET `Font`-klasse.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je lettertypen programmatically combineert in C# – stapsgewijze gids](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [HTML‑document maken met opgemaakte tekst en exporteren naar PDF – volledige gids](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [docx naar png converteren – zip‑archief maken c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

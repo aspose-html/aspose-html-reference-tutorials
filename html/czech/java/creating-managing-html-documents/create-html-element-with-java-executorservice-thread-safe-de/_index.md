@@ -22,10 +22,6 @@ title: Vytvoření HTML elementu pomocí Java ExecutorService – Vláknově bez
 url: /cs/java/creating-managing-html-documents/create-html-element-with-java-executorservice-thread-safe-de/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML elementu pomocí Java ExecutorService – Thread‑Safe ukázka
 
 Už jste někdy potřebovali **vytvořit HTML element** v Javě, zatímco více vláken pracuje na stejném dokumentu? Nejste jediní, kdo se trápí s thread‑safety při manipulaci s DOM. Dobrou zprávou je, že knihovna Aspose.HTML udělá těžkou práci za vás, takže se můžete soustředit na logiku místo obav o závodní podmínky.
@@ -197,8 +193,3 @@ Ukázali jsme, jak **create HTML element** v Javě pomocí **fixed thread pool j
 Jste připraveni na další krok? Zkuste nahradit odstavec složitější strukturou (např. `<div>` s vnořenými `<span>`), nebo experimentujte s větším poolem a sledujte, jak se mění výkon. Můžete také tento vzor integrovat do webové služby, která upravuje šablony za běhu – jen nezapomeňte kontrolovat velikost poolu.
 
 Pokud se vám tento tutoriál líbil, dejte mu palec nahoru, sdílejte ho s kolegy nebo zanechte komentář s vlastními variantami. Šťastné programování a užívejte si tvorbu thread‑safe HTML generátorů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

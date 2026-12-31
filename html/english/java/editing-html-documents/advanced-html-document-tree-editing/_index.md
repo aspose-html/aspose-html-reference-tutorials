@@ -69,10 +69,6 @@ schemas:
     answer: You can obtain a temporary license from the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Generate PDF from HTML Using Aspose.HTML for Java
 
 ## Introduction
@@ -239,11 +235,3 @@ You now have a complete, end‑to‑end workflow for **generating PDF from HTML*
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/java/editing-html-documents/edit-html-document-tree/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

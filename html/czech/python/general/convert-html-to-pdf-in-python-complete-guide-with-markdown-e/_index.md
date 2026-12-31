@@ -35,10 +35,6 @@ title: Převod HTML na PDF v Pythonu – kompletní průvodce s exportem do Mark
 url: /cs/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v Pythonu – kompletní průvodce s exportem do Markdownu
 
 Pokud potřebujete **převést HTML do PDF v Pythonu**, tento tutoriál vám ukáže připravené řešení. Také se dozvíte, jak **uložit HTML jako PDF** a **exportovat HTML do Markdownu** pomocí knihovny Aspose.HTML, takže můžete generovat jak PDF zprávy, tak dokumentaci podléhající verzování z jediného zdrojového souboru.
@@ -48,7 +44,7 @@ Provedeme vás všemi potřebnými kroky – od licencování knihovny po nastav
 ## Požadavky
 
 * Nainstalovaný Python 3.8 nebo novější.
-* Balíček `aspose.html` (`pip install aspose-html`) – oficiální Aspose.HTML SDK pro Python přes .NET.
+* Balíček `aspose.html` (`pip install aspose-html-net`) – oficiální Aspose.HTML SDK pro Python přes .NET.
 * Platný licenční soubor Aspose.HTML (volitelně pro evaluační režim).  
 * HTML soubor (`large_page.html`), který chcete převést.
 
@@ -60,7 +56,7 @@ Nejprve nainstalujte SDK a importujte požadované třídy. Importní příkaz n
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

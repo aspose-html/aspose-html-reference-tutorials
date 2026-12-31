@@ -46,10 +46,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -59,10 +57,6 @@ tags:
 title: 如何在 Python 中将 SVG 栅格化 – 完整指南
 url: /zh/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中光栅化 SVG – 完整指南
 
@@ -74,12 +68,10 @@ url: /zh/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 或更高版本（该库支持 3.6+）
 - 可通过 pip 安装的 **Aspose.HTML for Python via .NET** 副本  
-  (`pip install aspose-html`) —— 这是唯一的外部依赖。
+  (`pip install aspose-html-net`) —— 这是唯一的外部依赖。
 - 你想要光栅化的 SVG 文件（任何矢量图形均可）。
 
 就是这么简单。无需大型图像处理套件，也不需要外部 CLI 工具。只需 Python 和一个包。
-
-![如何在 Python 中光栅化 SVG – 转换过程示意图](https://example.com/placeholder-image.png "如何在 Python 中光栅化 SVG – 转换过程示意图")
 
 ## 步骤 1：安装并导入 Aspose.HTML
 
@@ -87,7 +79,7 @@ url: /zh/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -268,8 +260,3 @@ print(f"✅ Done! SVG edited at {OUTPUT_SVG} and rasterized PNG saved at {OUTPUT
 - [如何使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [在 .NET 中使用 Aspose.HTML 将 SVG 文档渲染为 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

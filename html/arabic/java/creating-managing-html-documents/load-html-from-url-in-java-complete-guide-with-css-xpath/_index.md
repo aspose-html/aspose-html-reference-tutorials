@@ -46,10 +46,6 @@ title: تحميل HTML من عنوان URL في Java – دليل شامل مع 
 url: /ar/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل HTML من عنوان URL في جافا – دليل شامل مع CSS و XPath
 
 هل احتجت يومًا إلى **تحميل HTML من عنوان URL** في تطبيق جافا واستخراج روابط معينة دون كتابة زاحف ويب كامل؟ لست وحدك. سواء كنت تبني مدير تنزيلات، أو جامع محتوى، أو مجرد فضولي حول الصفحات التي تزورها، فإن القدرة على جلب صفحة، **البحث في HTML باستخدام CSS**، ثم **عدّ عقد XPath** مهارة مفيدة.  
@@ -296,8 +292,3 @@ XPath found 3 nodes.
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

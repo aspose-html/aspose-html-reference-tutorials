@@ -25,10 +25,6 @@ title: HTML képre konvertálás útmutató – HTML renderelése PNG-be az Aspo
 url: /hu/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image tutorial – HTML renderelése PNG-be az Aspose.HTML segítségével
 
 Valaha is szükséged volt egy **html to image tutorial**-ra, ami tényleg vég‑től‑végig működik? Lehet, hogy építettél egy jelentés‑dashboardot, és most egy statikus pillanatképet szeretnél e‑mailhez, vagy előnézeti képeket generálsz egy CMS‑hez. Akárhogy is, a HTML PNG‑vé alakítása nem űrkutás, de a megfelelő lépésekre és egy kis kódra szükség van.
@@ -231,8 +227,6 @@ Igen, de ne felejtsd el a stream‑ek megfelelő lezárását (`using` blokkok) 
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *A fenti kép vázolja a tutorialban leírt vég‑től‑végig folyamatot.*
 
 ## Conclusion
@@ -242,8 +236,3 @@ Most már egy átfogó **html to image tutorial**-od van, amely lefedi a HTML‑
 **Next steps:** kísérletezz különböző `TextOptions`‑okkal (pl. egyedi web‑fontok), fedezd fel a `PdfRenderingOptions` osztályt, ha PDF‑kimenetre is szükséged van, vagy integráld ezt a logikát egy ASP.NET Core végpontra, hogy valós‑időben készíts képernyőképeket. Mindegyik téma természetes módon bővíti a **render html to png** munkafolyamatot, és mélyíti az Aspose.HTML használatában szerzett tudásodat.
 
 Boldog kódolást, és legyenek a képeid mindig tökéletesen renderelve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

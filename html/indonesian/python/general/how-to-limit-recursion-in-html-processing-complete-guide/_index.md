@@ -56,10 +56,6 @@ title: Cara Membatasi Rekursi dalam Pemrosesan HTML – Panduan Lengkap
 url: /id/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membatasi Rekursi dalam Pemrosesan HTML – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara membatasi rekursi** saat Anda mem‑parsing file HTML yang sangat besar? Kemungkinan Anda pernah mengalami error stack‑overflow atau skrip Anda berhenti selamanya karena sebuah sumber terus menarik sumber lain. Singkatnya, kedalaman rekursi yang tidak terkendali dapat mengubah transformasi sederhana menjadi mimpi buruk.  
@@ -93,7 +89,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 | File HTML besar (`big_document.html`) yang ingin Anda bersihkan | Menunjukkan batas rekursi dalam aksi |
 | Izin menulis ke folder output | Diperlukan untuk `doc.save(...)` |
 
-Jika ada yang belum ada, instal pustaka dengan `pip install aspose.html` (atau paket yang sesuai) dan Anda siap melanjutkan.
+Jika ada yang belum ada, instal pustaka dengan `pip install aspose-html-net` (atau paket yang sesuai) dan Anda siap melanjutkan.
 
 ---
 
@@ -254,8 +250,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

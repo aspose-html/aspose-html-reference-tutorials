@@ -34,10 +34,6 @@ title: كيفية إنشاء HTML برمجيًا – دليل كامل
 url: /ar/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء HTML برمجياً – دليل كامل
 
 إذا كنت بحاجة إلى **how to create html** من الصفر، فإن هذا الدرس يوضح لك ذلك بالضبط. ستكتشف أيضًا **how to add body**، **how to insert paragraph**، **how to set text**، و **how to append child** باستخدام مكتبة Python القياسية. في نهاية الدليل ستحصل على مستند HTML مكتمل يمكنك حفظه على القرص أو تضمينه في استجابة ويب.
@@ -189,7 +185,6 @@ if __name__ == '__main__':
 
 برمجة سعيدة!
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -197,8 +192,3 @@ if __name__ == '__main__':
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

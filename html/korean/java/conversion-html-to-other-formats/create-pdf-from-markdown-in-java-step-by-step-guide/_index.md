@@ -22,10 +22,6 @@ title: Java에서 Markdown을 PDF로 변환하기 – 단계별 가이드
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Markdown을 PDF로 만들기 – 완전 가이드
 
 Markdown에서 **PDF 생성**이 필요했지만 어떤 라이브러리를 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 문서나 README 파일에서 바로 깔끔하게 스타일링된 PDF를 만들고 싶어 할 때 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 Java 코드와 강력한 Aspose.HTML 라이브러리만 있으면 `.md` 파일을 정교한 PDF로 바꾸는 것이 아주 쉽습니다.
@@ -273,8 +269,3 @@ Java를 사용해 **markdown에서 PDF 생성**에 필요한 모든 것을 다 �
 이제 **markdown 변환**을 안정적으로 할 수 있게 되었으니, 웹 서비스에서 **markdown을 pdf로 저장**하거나 생성된 PDF를 이메일 워크플로에 삽입하는 등 관련 작업을 탐색해 볼 수 있습니다. 핵심 패턴은 동일합니다: markdown을 Aspose.HTML에 전달하고, 렌더링을 맡긴 뒤 PDF로 출력합니다.
 
 공유하고 싶은 팁이 있나요? 각 PDF에 워터마크를 넣거나 여러 PDF를 하나로 합쳐야 할 수도 있습니다. 댓글로 알려 주세요, 대화를 이어갑시다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

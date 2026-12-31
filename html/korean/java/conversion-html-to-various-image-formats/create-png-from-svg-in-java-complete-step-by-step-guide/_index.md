@@ -22,10 +22,6 @@ title: Java에서 SVG를 PNG로 만들기 – 완전한 단계별 가이드
 url: /ko/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 SVG를 PNG로 만들기 – 완전 단계별 가이드
 
 SVG에서 PNG를 **생성**해야 할 때, 벡터의 투명성을 유지해줄 라이브러리를 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑투‑데스크톱 파이프라인에서 SVG 로고는 레거시 브라우저, 이메일 뉴스레터, 혹은 PDF 보고서를 위해 래스터 PNG로 변환되어야 합니다.  
@@ -184,8 +180,3 @@ Aspose.HTML은 렌더링 파이프라인을 스트리밍하므로 메모리 사�
 다음으로는 **svg to png java** 일괄 처리, PNG를 PDF 보고서에 삽입, 혹은 Aspose.HTML을 사용해 다양한 해상도로 SVG를 래스터화해 반응형 웹 자산을 만드는 등 관련 주제를 탐구해볼 수 있습니다. 가능성은 무한합니다—실험하고, 성능을 측정하고, 코드를 자체 파이프라인에 통합하세요.
 
 이 워크플로우에 대한 새로운 아이디어가 있나요? 댓글을 남기고 경험을 공유하거나 특정 예외 상황에 대해 질문해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: DOCX에서 HTML을 압축하는 방법 – 완전한 C# 가이드
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX에서 HTML을 ZIP으로 압축하는 방법 – 완전한 C# 가이드
 
 Word 문서에서 생성한 **HTML을 ZIP으로 압축**하는 방법이 궁금하셨나요? 클라이언트에게 전달하거나 클라우드에 저장하기 위해 파일이 흩어져 있는 폴더 대신 하나의 아카이브가 필요할 때가 있습니다. 이 튜토리얼에서는 .docx 파일을 HTML로 변환하고, 결과물을 ZIP 파일로 묶은 뒤, 같은 문서를 사용자 지정 크기와 굵은 텍스트를 적용한 PNG 이미지로 렌더링하는 과정을 단계별로 살펴봅니다. 진행하면서 *convert docx to html*, *set image size*, *export word to png*, *how to set bold font* 등을 하나의 예제로 모두 다룰 것입니다.
@@ -287,8 +283,3 @@ htmlSaveOptions.ZipCompressionLevel = CompressionLevel.BestCompression;
 | `OutOfMemoryException` during PNG render | Very large document or huge image dimensions | Reduce `Width`/`Height` or render pages individually (`ImageRenderer.Render(pageIndex)`). |
 | ZIP contains empty `document_files` folder | `MyResourceHandler` returned a different file name or threw | Ensure `ResourceSaving` does not cancel the save (`args.Cancel = false`). |
 | Text not bold in PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

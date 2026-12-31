@@ -73,10 +73,6 @@ url: /hu/java/conversion-epub-to-xps/convert-epub-to-xps/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kötegelt EPUB átalakítása XPS-re az Aspose.HTML for Java segítségével
 
 Ebben az átfogó útmutatóban megtanulja, hogyan **kötelesen konvertálja az EPUB-ot XPS-re** az Aspose.HTML for Java segítségével. Lépésről lépésre végigvezetünk – az EPUB fájl Java-ban történő betöltésétől az XPS kimenet testreszabásáig – hogy ne csak a kód működjön, hanem megértse, miért fontos minden egyes részlet. A végére képes lesz ezt az átalakítást bármely Java‑alapú folyamatba integrálni, akár néhány könyvet, akár ezreket dolgoz fel.
@@ -177,9 +173,9 @@ Ha bármilyen problémába ütközik vagy további segítségre van szüksége, 
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-23  
+**Tesztelve:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose
 
 ```java
 import com.aspose.html.drawing.Color;
@@ -212,11 +208,3 @@ Converter.convertEPUB(fileInputStream, options, outputFile);
 - [Hogyan konvertáljunk EPUB-ot PDF-re Java-val – Aspose.HTML használatával](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Hogyan konvertáljunk EPUB oldalakat képekké az Aspose.HTML for Java segítségével](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [HTML konvertálása XPS-re és az XPS oldalméret beállítása az Aspose.HTML for Java segítségével](/html/java/advanced-usage/adjust-xps-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

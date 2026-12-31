@@ -63,10 +63,6 @@ title: Comment limiter les ressources imbriquées lors du traitement du HTML ave
 url: /fr/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources imbriquées lors du traitement du HTML avec Aspose.HTML pour Python
 
 Si vous devez **limiter les ressources imbriquées** lors du rendu ou de la conversion du HTML, ce guide vous montre les étapes exactes pour configurer Aspose.HTML pour Python. Contrôler la profondeur de la gestion des ressources empêche une récursion incontrôlée lorsqu’une page inclut de nombreuses couches de CSS, JavaScript ou de références d’images.
@@ -99,7 +95,7 @@ Voici un exemple complet et exécutable qui montre l’ensemble du flux de trava
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -239,8 +235,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Gestion des messages et du réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/)
 - [Filtre de schéma personnalisé et gestion des messages dans Aspose.HTML pour Java](/html/english/java/custom-schema-message-handling/)
 - [Gestion des données et gestion des flux dans Aspose.HTML pour Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man HTML durchsucht – Java-Leitfaden zum Finden von Text
 url: /de/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML durchsucht – Java‑Leitfaden zum Finden von Text
 
 Haben Sie sich jemals gefragt, **wie man HTML**‑Dateien aus einer Java‑Anwendung durchsucht? In diesem Tutorial führen wir Sie durch das Laden eines HTML‑Dokuments, das Suchen von Text in HTML und das Extrahieren der Positionen jedes Treffers – alles mit Aspose HTML für Java. Egal, ob Sie ein einzelnes Wort finden oder eine **search text case insensitive**‑Abfrage ausführen müssen, die nachfolgenden Schritte decken alles ab.
@@ -135,8 +131,3 @@ Sie wissen jetzt, **wie man HTML** mit Aspose HTML für Java durchsucht, vom L
 Was kommt als Nächstes? Versuchen Sie, den fest codierten Begriff durch einen vom Benutzer bereitgestellten String zu ersetzen, oder kombinieren Sie die Ergebnisse mit einer Hervorhebungs‑Routine, die `<mark>`‑Tags wieder in das DOM einfügt. Sie können auch die `replaceText`‑Methode der Bibliothek erkunden, um Massen‑Updates durchzuführen – praktisch für SEO‑Automatisierung oder Content‑Migrations‑Aufgaben.
 
 Wenn Ihnen dieser Leitfaden gefallen hat, sehen Sie sich unsere anderen Tutorials zu **load html document java**‑bezogenen Themen an, wie das Rendern von HTML zu PDF oder das Extrahieren von Bildern aus einer Seite. Viel Spaß beim Programmieren, und möge Ihre Suche stets die erwarteten Ergebnisse liefern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

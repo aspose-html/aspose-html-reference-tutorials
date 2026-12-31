@@ -65,10 +65,6 @@ title: Chuyển đổi SVG sang AVIF bằng Java – Hướng dẫn chi tiết t
 url: /vi/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi SVG sang AVIF bằng Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **chuyển đổi SVG sang AVIF** nhưng không chắc thư viện Java nào sẽ thực hiện công việc? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi muốn cung cấp các hình ảnh hiện đại, sắc nét trên web. Tin tốt là gì? Với Aspose.HTML for Java, bạn có thể biến một đồ họa vector SVG thành tệp AVIF siêu nhỏ chỉ trong vài dòng code.
@@ -233,8 +229,6 @@ public class SvgToAvif {
 
 > **Lưu ý:** Lớp này thực hiện cả hai chuyển đổi liên tiếp, ghi đè lên cùng một tệp `logo.avif`. Trong thực tế, bạn có thể ghi ra các tên tệp khác nhau (ví dụ: `logo_lossy.avif` và `logo_lossless.avif`).
 
-![biểu đồ quy trình chuyển đổi svg sang avif](https://example.com/convert-svg-to-avif.png "Biểu đồ mô tả quy trình chuyển đổi svg sang avif từ nguồn SVG đến đầu ra AVIF")
-
 *Alt text: “biểu đồ quy trình chuyển đổi svg sang avif minh họa SVG nguồn, các bước chuyển đổi bằng Aspose.HTML, và đầu ra AVIF.”*
 
 ## Câu hỏi thường gặp & Trường hợp đặc biệt
@@ -274,8 +268,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

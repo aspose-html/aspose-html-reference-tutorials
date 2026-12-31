@@ -29,10 +29,6 @@ title: Caricare HTML in Python – Guida completa per estrarre immagini SVG
 url: /it/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricare HTML in Python – Guida Completa per Estrarre Immagini SVG
 
 Hai mai dovuto **caricare HTML in Python** solo per estrarre tutte le grafiche SVG da una pagina? Non sei l’unico. Che tu stia costruendo uno scraper web, generando un report di asset, o semplicemente sia curioso di sapere quali icone usa un sito, sapere come **estrarre immagini SVG** ti fa risparmiare molto tempo di ricerca manuale.
@@ -234,17 +230,10 @@ Saved inline SVG #3 to inline_svg_3.svg
 
 Se decommenti il blocco di download, gli SVG esterni
 
-
 ## Cosa Dovresti Imparare Dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

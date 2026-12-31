@@ -52,10 +52,6 @@ title: วิธีแปลง HTML เป็นไบต์ใน C# ด้ว
 url: /th/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็นไบต์ใน C# ด้วย Aspose.Html
 
 หากคุณต้องการ **แปลง HTML เป็นไบต์** ในแอปพลิเคชัน .NET คำแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เห็นวิธี **บันทึก HTML เป็นสตรีม**, การเชื่อมต่อ **custom resource handler**, และสุดท้ายการดึงอาเรย์ไบต์ที่คุณสามารถจัดเก็บ, ส่งต่อ, หรือฝังในที่อื่นได้
@@ -247,8 +243,3 @@ Happy coding!
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

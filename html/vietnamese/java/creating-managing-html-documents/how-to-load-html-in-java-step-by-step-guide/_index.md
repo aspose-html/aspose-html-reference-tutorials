@@ -22,10 +22,6 @@ title: Cách tải HTML trong Java – Hướng dẫn từng bước
 url: /vi/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải HTML trong Java – Hướng dẫn lập trình toàn diện
 
 Bạn đã bao giờ tự hỏi **cách tải HTML** trong một ứng dụng Java mà không phải đau đầu chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp khó khăn khi cần đọc một trang tĩnh, lấy một vài liên kết, hoặc đếm số lượng hình ảnh có trên trang. Tin tốt là gì? Với Aspose.HTML, bạn có thể làm tất cả những việc đó—và hơn thế nữa—chỉ trong vài dòng code.
@@ -39,8 +35,6 @@ Trong tutorial này, chúng ta sẽ đi qua các bước tải một tệp HTML,
 - Một tệp HTML mẫu (`sample.html`) được đặt trong thư mục bạn có thể tham chiếu, ví dụ `C:/myproject/resources/`.
 
 Nếu bạn đã quen với một IDE cơ bản như IntelliJ IDEA hoặc Eclipse, bạn đã sẵn sàng. Nếu không, một dòng lệnh `javac`/`java` đơn giản cũng đủ.
-
-![cách tải html ví dụ](placeholder.png){alt="cách tải html"}
 
 ## Cách tải HTML và truy cập nội dung của nó
 
@@ -198,8 +192,3 @@ Chúng ta đã bao quát **cách tải HTML** với Aspose.HTML, trình bày **c
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm một routine để viết lại mọi thuộc tính `src` sao cho trỏ tới CDN, hoặc xây dựng một trình tạo sơ đồ site‑map nhỏ duyệt DOM theo chiều sâu. Khi đã nắm vững nền tảng, bạn có thể làm bất cứ điều gì.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận với trường hợp sử dụng của bạn, hoặc khám phá các tính năng khác của Aspose như chuyển đổi PDF hoặc tạo ảnh chụp màn hình. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

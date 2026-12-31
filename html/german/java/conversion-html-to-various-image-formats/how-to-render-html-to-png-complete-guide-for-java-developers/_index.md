@@ -24,10 +24,6 @@ title: Wie man HTML in PNG rendert – Vollständiger Leitfaden für Java‑Entw
 url: /de/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML zu PNG rendern – Vollständiger Leitfaden für Java‑Entwickler
 
 Haben Sie sich jemals gefragt, **wie man HTML rendert** und einen perfekten PNG‑Schnappschuss erhält, ohne einen Browser zu öffnen? Sie sind nicht allein. Viele Entwickler müssen **Webseiten‑Screenshots** für Berichte, E‑Mails oder automatisierte Tests erstellen, aber das Starten eines kompletten Browser‑Stacks ist übertrieben. In diesem Tutorial führen wir Sie durch eine kompakte, End‑to‑End‑Lösung, die **HTML zu PNG konvertiert**, **HTML als PNG speichert** und letztlich **ein Bild aus HTML erzeugt** – mit der Aspose.HTML‑Bibliothek.
@@ -154,8 +150,6 @@ public class JsExecution {
 
 Das Ausführen des Programms erzeugt ein PNG, das ungefähr so aussieht:
 
-![How to render html example screenshot](https://example.com/assets/render-html-example.png "how to render html screenshot")
-
 *Bild‑Alt‑Text: “how to render html example screenshot”* – beachten Sie, dass das Haupt‑Keyword im Alt‑Attribut erscheint, was SEO‑Anforderungen für Bilder erfüllt.
 
 ## Häufige Variationen & Randfälle
@@ -223,8 +217,3 @@ Wir haben gerade gezeigt, **wie man HTML** in ein PNG‑Bild mit Aspose.HTML fü
 Probieren Sie es aus, experimentieren Sie mit unterschiedlichem Markup und lassen Sie die Bibliothek die schwere Arbeit übernehmen. Wenn Sie auf ein Problem stoßen, schauen Sie in die FAQ oben oder tauchen Sie in die offiziellen Aspose‑Docs ein – es gibt eine ganze Welt von Rendering‑Optionen, die auf Sie warten.
 
 Viel Spaß beim Coden und genießen Sie die gestochen scharfen Screenshots!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

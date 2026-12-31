@@ -23,10 +23,6 @@ title: Chuyển đổi HTML sang PDF bằng Java – Hướng dẫn từng bư�
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF bằng Java – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang PDF** nhưng không chắc thư viện nào sẽ cho bạn kiểm soát đầy đủ đầu ra? Bạn không cô đơn. Trong nhiều dự án—như trình tạo hoá đơn, xuất báo cáo, hay nền tảng e‑learning—bạn sẽ cần một cách đáng tin cậy để biến các trang web thành PDF có thể in được.  
@@ -145,7 +141,7 @@ Sau khi chạy chương trình, bạn sẽ thấy `output.pdf` trong cùng thư 
 
 ## Minh hoạ hình ảnh  
 
-Dưới đây là một ảnh chụp nhanh của PDF đã tạo (hình placeholder). Thuộc tính **alt** sử dụng từ khóa chính, hỗ trợ SEO và khả năng truy cập.
+Dưới đây là một ảnh chụp nhanh của PDF đã tạo (hình placeholder).
 
 <img src="placeholder-convert-html-to-pdf.png" alt="ví dụ chuyển đổi html sang pdf hiển thị trang A4 với lề">
 
@@ -164,8 +160,3 @@ Nếu bạn muốn tiến xa hơn, hãy thử:
 Những mở rộng này dựa trên cùng các khái niệm cốt lõi mà chúng ta đã tìm hiểu, vì vậy bạn sẽ cảm thấy thoải mái khi điều chỉnh mã cho bất kỳ quy trình làm việc nào.
 
 **Chúc lập trình vui vẻ!** Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose để khám phá sâu hơn các tính năng nâng cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

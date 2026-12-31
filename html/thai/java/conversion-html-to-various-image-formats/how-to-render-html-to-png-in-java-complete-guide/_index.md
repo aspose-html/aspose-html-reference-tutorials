@@ -23,13 +23,6 @@ title: วิธีแปลง HTML เป็น PNG ใน Java – คู่�
 url: /th/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น PNG ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to render HTML** โดยตรงเป็นไฟล์รูปภาพโดยไม่ต้องเปิดเบราว์เซอร์? บางทีคุณอาจต้องการรูปย่อสำหรับอีเมล หรือภาพสแนปช็อตของรายงานแบบไดนามิก ไม่ว่าจะอย่างไรก็ตาม ปัญหาก็เหมือนกัน: คุณมีมาร์กอัปบางส่วน, อาจมี CSS Grid, และคุณต้องการ PNG ที่ดูเหมือนกับที่เบราว์เซอร์เรนเดอร์
@@ -147,8 +140,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 ## ขั้นตอนที่ 5: ตรวจสอบผลลัพธ์ (What to Expect)
 
 รันโปรแกรมจาก IDE หรือผ่าน `java -cp ...` แล้วเปิดดู `output/cssGrid.png`. คุณควรเห็นสี่เหลี่ยมขนาด 400 × 200 px ที่มีสองเซลล์สีต่างกันระบุ “A” และ “B”, ห่างกัน 10 px, ทั้งหมดล้อมด้วยเส้นสีเข้ม
-
-![ตัวอย่างการแปลง html เป็น PNG](https://example.com/assets/cssGrid.png "ผลลัพธ์ของการแปลง HTML เป็น PNG ด้วย Aspose.HTML")
 
 *ข้อความแทนภาพ:* **how to render html** ตัวอย่างแสดง CSS Grid ที่เรนเดอร์เป็น PNG.
 
@@ -270,8 +261,3 @@ public class CssGridExample {
 พร้อมสำหรับความท้าทายต่อไป? ลองเรนเดอร์เอกสาร HTML หลายหน้าเป็นชุด PNG, หรือทดลองเอาออกเป็น PDF โดยเปลี่ยน `SaveFormat.PNG` เป็น `SaveFormat.PDF`. API เดียวกันทำให้ทำได้ง่ายดาย
 
 หากคุณพบว่าคู่มือนี้มีประโยชน์, แชร์ให้คนอื่น, แสดงความคิดเห็นเกี่ยวกับกรณีการใช้งานของคุณ, หรือสำรวจฟีเจอร์การประมวลผล HTML ของ Aspose อื่น ๆ เช่น การแปลงเป็น PDF และการจัดการ DOM. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

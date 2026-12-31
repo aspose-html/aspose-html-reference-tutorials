@@ -62,10 +62,6 @@ title: Aspose HTML से PDF रूपांतरण में संसाध
 url: /hi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML से PDF रूपांतरण में संसाधनों को सीमित करने का तरीका
 
 क्या आपने कभी सोचा है **संसाधनों को कैसे सीमित किया जाए** जब आप Aspose के साथ HTML को PDF में बदलते हैं? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है कि जटिल पेज अनंत स्टाइल, स्क्रिप्ट या इमेजेज़ को खींचता है, और रूपांतरण या तो फँस जाता है या मेमोरी खत्म हो जाती है। अच्छी खबर? आप Aspose को ठीक‑ठीक बता सकते हैं कि बाहरी एसेट्स को कितनी गहराई तक फॉलो करना है, जिससे प्रक्रिया तेज़ और पूर्वानुमानित रहती है।
@@ -80,7 +76,7 @@ url: /hi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 
 - Python 3.8+ स्थापित (कोड आधिकारिक Aspose.HTML for Python लाइब्रेरी का उपयोग करता है)।
 - Aspose.HTML for Python लाइसेंस या वैध इवैल्यूएशन की।
-- `aspose-html` पैकेज स्थापित (`pip install aspose-html`)।
+- `aspose-html` पैकेज स्थापित (`pip install aspose-html-net`)।
 - एक सैंपल HTML फ़ाइल (`complex_page.html`) जिसमें बाहरी CSS/JS/इमेजेज़ का रेफ़रेंस हो—ऐसी चीज़ जो सामान्यतः गहरी संसाधन रीकर्शन का कारण बनती है।
 
 बस इतना ही—कोई भारी फ्रेमवर्क नहीं, कोई Docker जादू नहीं। सिर्फ़ साधारण Python और Aspose।
@@ -90,7 +86,7 @@ url: /hi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 सबसे पहले, लाइब्रेरी को PyPI से प्राप्त करें। टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) इस्तेमाल करें ताकि आपके प्रोजेक्ट की डिपेंडेंसीज़ साफ़ रहें।
@@ -231,9 +227,6 @@ else:
 
 कोई जटिल HTML पेज है जो अभी भी समस्याएँ दे रहा है? नीचे टिप्पणी करें, हम मिलकर ट्रबलशूट करेंगे। खुशहाल रूपांतरण!
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "how to limit resources")
-
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -241,8 +234,3 @@ else:
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

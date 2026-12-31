@@ -48,10 +48,6 @@ title: 固定スレッドプールを使用した Java の HTML から PDF へ�
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 固定スレッドプールで Java の HTML を PDF に変換する
 
 もし **convert html to pdf java** が必要で、現在のシングルスレッドスクリプトが数十ファイルで停止している場合、ここが適切な場所です。多くのウェブ中心のアプリケーションでは、アーカイブ、メール送信、またはコンプライアンスのために PDF として保存する必要がある HTML レポートのバッチを生成します。**fixed thread pool java** を活用することで、**process files in parallel** が可能になり、変換時間を大幅に短縮しつつメモリ使用量を予測可能に保ちます。
@@ -86,6 +82,7 @@ A **fixed thread pool java** は、一定数のワーカースレッドを作成
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## 固定スレッドプールは変換速度をどのように向上させますか？
 固定スレッドプールはアクティブなスレッド数を既知の上限に抑えることで、OS が CPU 時間を効率的にスケジュールできるようにします。各スレッドは 1 つの変換を処理するため、複数のファイルが同時に実行されても CPU が過負荷になることはありません。8 コアサーバーでは、プールサイズを 8 に設定することで、シングルスレッドループに比べて総処理時間を最大 80 % 短縮できます。
@@ -162,7 +159,7 @@ if (!finished) {
 - **Dynamic discovery:** 静的配列を `Files.list(Paths.get("YOUR_DIRECTORY"))` に置き換え、`*.html` でフィルタリングします。
 
 ## 完全な実行可能サンプル
-以下は、IDE に貼り付けてすぐに実行できる完全なプログラムです。すべてのプレースホルダー（`CODE_BLOCK_PLACEHOLDER_X_END`）は、前のステップで示したスニペットに対応しています。
+以下は、IDE に貼り付けてすぐに実行できる完全なプログラムです。
 
 ```java
 import com.aspose.html.*;
@@ -242,8 +239,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![複数の HTML から PDF へのタスクを並列に処理する固定スレッドプールの図](image-placeholder.png "fixed thread pool java 図")
-
 *画像の代替テキスト:* “並列 convert html to pdf タスクを示す fixed thread pool java 図”
 
 ## よくある質問
@@ -272,10 +267,3 @@ A: 各タスク内で `AtomicInteger` をインクリメントし、各変換が
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java Thread Pool Tutorial Convert Multiple Html Files To Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf In Java Quick Step By Step Guide](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

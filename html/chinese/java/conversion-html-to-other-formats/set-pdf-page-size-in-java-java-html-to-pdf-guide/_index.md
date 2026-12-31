@@ -22,10 +22,6 @@ title: 在 Java 中设置 PDF 页面大小 – Java HTML 转 PDF 指南
 url: /zh/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置 PDF 页面尺寸 – Java HTML 转 PDF 指南
 
 是否曾经需要在 Java 中 **设置 PDF 页面尺寸**，却不确定该使用哪个 API 调用？你并不孤单。在许多项目中，最终生成的 PDF 会因为默认页面尺寸与原始 HTML 布局不匹配而显得压缩或拉伸。
@@ -216,10 +212,3 @@ public class AdvancedConvert {
 - **Set A4 Page Size** – 深入研究发票或收据等自定义页面尺寸的实现细节。  
 
 如果遇到任何问题，欢迎在下方留言。祝编码愉快，尽情享受完美尺寸的 PDF 吧！
-
-![设置 PDF 页面尺寸示例](https://example.com/images/set-pdf-page-size.png "设置 PDF 页面尺寸")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

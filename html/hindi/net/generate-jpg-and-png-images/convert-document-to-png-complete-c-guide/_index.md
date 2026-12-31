@@ -22,10 +22,6 @@ title: दस्तावेज़ को PNG में बदलें – प�
 url: /hi/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डॉक्यूमेंट को PNG में बदलें – पूर्ण C# गाइड
 
 क्या आपको कभी **डॉक्यूमेंट को PNG में बदलने** की ज़रूरत पड़ी है लेकिन सही सेटिंग्स नहीं पता थीं जिससे आपको स्पष्ट, सही‑आकार का आउटपुट मिल सके? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—रिपोर्ट्स, थंबनेल्स, या वेब प्रीव्यूज़—में सही इमेज डाइमेंशन और क्वालिटी बहुत महत्वपूर्ण होती है, और नीचे दिया गया कोड ठीक वही दिखाता है।
@@ -240,7 +236,4 @@ class ConvertToPngDemo
 
 आप अब जानते हैं कि C# में **convert document to PNG** कैसे किया जाता है, साथ ही **set image dimensions**, **adjust image quality**, और **save rendered image** को प्रभावी ढंग से कैसे किया जाए। चाहे आप एकल थंबनेल बना रहे हों या पूरी‑पेज गैलरी, यहाँ दिखाया गया पैटर्न आपको आउटपुट पर पूरी कंट्रोल देता है।
 
-अगला कदम? `{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+अगला कदम? `

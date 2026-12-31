@@ -35,10 +35,6 @@ title: Πώς να μετατρέψετε HTML σε PDF με το Aspose.HTML σ
 url: /el/python/general/how-to-convert-html-to-pdf-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε HTML σε PDF με το Aspose.HTML σε Python
 
 Αν χρειάζεστε **μετατροπή HTML σε PDF** σε ένα έργο Python, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Χρησιμοποιώντας το Aspose.HTML μπορείτε να δημιουργήσετε PDF από HTML με μία μόνο κλήση μεθόδου, εξαλείφοντας την ανάγκη για εξωτερικά εργαλεία ή πολύπλοκες αλυσίδες.
@@ -61,7 +57,7 @@ url: /el/python/general/how-to-convert-html-to-pdf-with-aspose-html-in-python/
 Το πρώτο βήμα προετοιμάζει το περιβάλλον σας. Εκτελέστε την παρακάτω εντολή στο τερματικό σας:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το wheel `aspose-html` περιέχει την κλάση `Converter` που εκτελεί τη μετατροπή. Η εγκατάσταση είτε παγκοσμίως είτε μέσα σε εικονικό περιβάλλον λειτουργεί με τον ίδιο τρόπο.
@@ -201,8 +197,3 @@ print("PDF verification passed.")
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 将 HTML 渲染为 PNG – 完整 Java 指南
 url: /zh/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 渲染为 PNG – 完整 Java 指南
 
 是否曾需要 **将 HTML 渲染为 PNG**，却不确定该选哪个 API？你并不孤单。许多开发者在想要获取网页的像素级快照用于报告、缩略图或邮件预览时都会卡住。好消息是？使用 Aspose.HTML for Java，你只需几行代码就能 **将 HTML 保存为 PNG**——无需无头浏览器，也不依赖外部服务。
@@ -136,8 +132,3 @@ System.out.println("HTML rendered to PNG with sandbox.");
 我们已经完整演示了使用 Aspose.HTML for Java **将 HTML 渲染为 PNG** 的全流程：定义屏幕尺寸、设置自定义 User Agent、配置 PNG 保存选项，最后通过单一方法调用 **将 HTML 转换为 PNG**。完整、可运行的代码已在上文展示，现在你拥有了生成网页预览图、邮件缩略图或其他视觉表现的坚实基础。
 
 快用自己的 HTML 页面试一试，调节不同的视口尺寸，让沙盒为你完成繁重的渲染工作吧。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

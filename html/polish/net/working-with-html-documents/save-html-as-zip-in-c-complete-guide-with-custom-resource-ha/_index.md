@@ -22,10 +22,6 @@ title: Zapisz HTML jako ZIP w C# – Kompletny przewodnik z niestandardowym hand
 url: /pl/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML jako ZIP w C# – Kompletny przewodnik z własnym obsługą zasobów
 
 Zastanawiałeś się kiedyś, jak **zapisać HTML jako ZIP** w C# bez utraty włosów? Nie jesteś jedyny — wielu programistów napotyka problem, gdy muszą dostarczyć stronę HTML wraz z obrazami, CSS‑em lub plikami JavaScript. Dobra wiadomość? Dzięki Aspose.HTML możesz to zrobić w kilku prostych krokach, a **własny handler zasobów** sprawia, że proces jest bezbolesny.
@@ -233,8 +229,3 @@ Wszystko to opiera się na tym samym wzorcu **własnego handlera zasobów** i te
 ### Ostatnie przemyślenia
 
 Właśnie zobaczyłeś, jak proste jest **zapisanie HTML jako ZIP** w C#, gdy pozwolisz Aspose.HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

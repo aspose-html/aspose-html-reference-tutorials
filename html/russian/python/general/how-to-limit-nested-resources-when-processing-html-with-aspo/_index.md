@@ -62,10 +62,6 @@ title: Как ограничить вложенные ресурсы при об
 url: /ru/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить вложенные ресурсы при обработке HTML с помощью Aspose.HTML для Python
 
 Если вам необходимо **ограничить вложенные ресурсы** при рендеринге или конвертации HTML, это руководство покажет точные шаги по настройке Aspose.HTML для Python. Управление глубиной обработки ресурсов предотвращает неконтролируемую рекурсию, когда страница содержит множество уровней ссылок на CSS, JavaScript или изображения.
@@ -98,7 +94,7 @@ Aspose.HTML предоставляет класс `ResourceHandlingOptions`, к�
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -238,8 +234,3 @@ load_options.network_options = network_opts
 - [Обработка сообщений и сетевые операции в Aspose.HTML для Java](/html/english/java/message-handling-networking/)
 - [Пользовательский фильтр схем и обработка сообщений в Aspose.HTML для Java](/html/english/java/custom-schema-message-handling/)
 - [Обработка данных и управление потоками в Aspose.HTML для Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

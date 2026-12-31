@@ -17,10 +17,6 @@ title: 如何使用 Aspose.Html 保存 HTML – 步骤指南
 url: /zh/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Html 保存 HTML – 步骤指南
 
 有没有想过 **如何保存 html**（从 C# 应用程序）而不抓狂？你并不是唯一的。许多开发者需要即时生成页面——可能是发票、报告或动态邮件模板——然后将该页面写入磁盘。好消息是 Aspose.Html 让整个过程出奇地轻松。
@@ -222,10 +218,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 准备好动手实验了吗？尝试修改标记以包含 CSS 块，或调整处理程序将资源写入名为 `assets` 的子文件夹。Aspose.Html 的灵活性使得相同的核心逻辑可以用于从邮件模板到完整报表生成器的各种场景。
 
 如果你觉得本指南对你有帮助，请点赞、分享给同事，或在评论中留下你的实现方式。祝编码愉快！
-
-![显示从 HTML 字符串 → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html 的流程图（如何保存 html）](image-placeholder.png "如何保存 html 流程图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

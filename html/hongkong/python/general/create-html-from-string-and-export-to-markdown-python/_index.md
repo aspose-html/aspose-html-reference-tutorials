@@ -53,10 +53,6 @@ title: 從字串產生 HTML 並匯出為 Markdown（Python）
 url: /zh-hant/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從字串建立 HTML 並匯出為 Markdown (Python)
 
 如果你需要**從字串建立 HTML**，然後**將 HTML 轉換為 Markdown**，本指南會一步步帶你完成整個流程。你將學會如何匯出 HTML 為 Markdown，並控制哪些功能（例如連結與段落）會被包含。
@@ -72,7 +68,7 @@ url: /zh-hant/python/general/create-html-from-string-and-export-to-markdown-pyth
 你可以使用以下指令安裝 Aspose.HTML 套件：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 透過執行 `python -c "import aspose.html"` 來驗證安裝是否成功；若未出現錯誤，即表示套件已就緒。
@@ -266,8 +262,3 @@ test_markdown_file(output_path)
 - [在 C# 中從字串建立 HTML – 自訂資源處理器指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

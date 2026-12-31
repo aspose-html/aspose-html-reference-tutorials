@@ -24,10 +24,6 @@ title: Cách chuyển đổi HTML thành PNG – Hướng dẫn C# toàn diện
 url: /vi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML thành PNG – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách render HTML** trực tiếp thành một tệp hình ảnh mà không phải tự mình điều khiển engine trình duyệt chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **lưu HTML dưới dạng PNG** cho báo cáo, hình thu nhỏ hoặc bản xem trước email, và các thủ thuật chụp màn hình thông thường không đáp ứng được nhu cầu tự động hoá.  
@@ -209,8 +205,3 @@ Bây giờ bạn có thể **lưu HTML dưới dạng PNG**, **chuyển đổi H
 Bước tiếp theo? Hãy thử render các kích thước trang khác nhau, thử nghiệm đầu ra JPEG, hoặc tích hợp logic này vào một API ASP .NET để dịch vụ web của bạn có thể trả về bản xem trước hình ảnh ngay lập tức. Các khả năng là vô hạn, và mã bạn vừa học có thể mở rộng tốt.  
 
 Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

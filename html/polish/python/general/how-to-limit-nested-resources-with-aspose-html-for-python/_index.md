@@ -37,10 +37,6 @@ title: Jak ograniczyć zagnieżdżone zasoby przy użyciu Aspose.HTML dla Python
 url: /pl/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć zagnieżdżone zasoby przy użyciu Aspose.HTML dla Pythona
 
 Jeśli potrzebujesz **ograniczyć zagnieżdżone zasoby** podczas ładowania dużej strony HTML, ten przewodnik pokazuje niezawodny sposób zatrzymania głębokiej rekurencji przy użyciu Aspose.HTML dla Pythona. Konfigurując `ResourceHandlingOptions` możesz zapobiec temu, aby parser podążał za niekończącymi się ramkami, iframe'ami lub importami CSS, które w przeciwnym razie zwiększyłyby zużycie pamięci.
@@ -50,7 +46,7 @@ Ten tutorial obejmuje wszystko, co musisz wiedzieć: wymagane importy, tworzenie
 ## Wymagania wstępne
 
 * Python 3.8 lub nowszy zainstalowany.  
-* Pakiet **Aspose.HTML for Python via .NET** (`aspose.html`) zainstalowany (`pip install aspose-html`).  
+* Pakiet **Aspose.HTML for Python via .NET** (`aspose.html`) zainstalowany (`pip install aspose-html-net`).  
 * Lokalna kopia pliku HTML, który chcesz załadować (np. `large_page.html`).  
 * Podstawowa znajomość obsługi wyjątków w Pythonie.
 
@@ -59,7 +55,7 @@ Ten tutorial obejmuje wszystko, co musisz wiedzieć: wymagane importy, tworzenie
 Najpierw zainstaluj bibliotekę, jeśli jeszcze tego nie zrobiłeś:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Następnie zaimportuj klasy, które będziesz używać. Klasa `ResourceHandlingOptions` jest kluczem do **ograniczenia zagnieżdżonych zasobów**, natomiast `HTMLDocument` wykonuje rzeczywiste ładowanie.
@@ -198,8 +194,3 @@ Jeśli plik nie zostanie znaleziony lub wystąpi inny błąd, skrypt wypisze kom
 Teraz wiesz, jak **ograniczyć zagnieżdżone zasoby** przy ładowaniu HTML za pomocą Aspose.HTML dla Pythona. Tworząc obiekt `ResourceHandlingOptions`, ustawiając `max_handling_depth` i przekazując go do `HTMLDocument`, chronisz aplikację przed niekontrolowaną rekurencją, jednocześnie obsługując potrzebne zasoby. Dostosuj głębokość do wymagań wydajności i kompletności, a także połącz tę technikę z innymi funkcjami Aspose.HTML, aby uzyskać w pełni funkcjonalne potoki przetwarzania HTML.
 
 Gotowy na przetwarzanie większej liczby plików HTML? Wypróbuj eksperymenty z `ResourceLoadingMode`, aby kontrolować, jak obrazy i skrypty są pobierane, lub połącz załadowany dokument z API konwersji do PDF w celu automatycznego generowania raportów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

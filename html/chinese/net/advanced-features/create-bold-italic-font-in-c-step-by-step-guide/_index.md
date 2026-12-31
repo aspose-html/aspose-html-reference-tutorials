@@ -49,10 +49,6 @@ title: 在 C# 中创建粗斜体字体 – 步骤指南
 url: /zh/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建粗斜体字体 – 步骤指南
 
 如果你需要在 C# 中 **创建粗斜体字体**，本指南将手把手教你如何实现。你将看到一个完整、可运行的示例，同时演示如何使用标准 .NET `Font` 类 **在 C# 中创建字体**。
@@ -249,8 +245,3 @@ class Program
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

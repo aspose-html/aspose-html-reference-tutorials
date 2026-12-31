@@ -24,10 +24,6 @@ title: java 11 httpclient authenticator – Panduan Lengkap untuk Permintaan Ama
 url: /id/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – Panduan Lengkap untuk Permintaan Aman
 
 Pernah membutuhkan **java 11 httpclient authenticator** untuk mengambil data dari API yang dilindungi? Anda tidak sendirian. Banyak pengembang menemui kendala ketika permintaan GET sederhana berubah menjadi 401 karena server mengharapkan Basic Auth. Dalam tutorial ini kami akan menunjukkan **cara mengatur basic auth java** menggunakan `HttpClient` modern yang disertakan dengan Java 11, dan kami akan menghubungkannya dengan Aspose.HTML sehingga Anda dapat memuat dokumen HTML jarak jauh dengan mudah.
@@ -220,8 +216,3 @@ Selanjutnya Anda dapat:
 - Mengimplementasikan logika penyegaran token untuk endpoint yang dilindungi OAuth.
 
 Cobalah, sesuaikan kredensial, dan lihat betapa mudahnya kode Java 11 Anda berkomunikasi dengan layanan yang aman. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

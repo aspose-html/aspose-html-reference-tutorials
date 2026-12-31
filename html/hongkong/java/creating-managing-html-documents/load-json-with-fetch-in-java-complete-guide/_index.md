@@ -51,10 +51,6 @@ title: 在 Java 中使用 Fetch 載入 JSON – 完整指南
 url: /zh-hant/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Fetch 載入 JSON – 完整 Java 教程
 
 你有沒有想過如何在純 Java 應用程式內 **使用 fetch 載入 JSON**？你並不是唯一有此疑問的人。許多開發者在需要呼叫現代 REST 端點卻不想引入龐大的 HTTP 客戶端庫時，會卡住。好消息是，你可以利用類似瀏覽器的 `HTMLDocument` 類別，啟動 JavaScript 引擎，讓 `fetch` 完成繁重的工作——全部在 Java 中完成。
@@ -283,8 +279,3 @@ if (data && data.title) {
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

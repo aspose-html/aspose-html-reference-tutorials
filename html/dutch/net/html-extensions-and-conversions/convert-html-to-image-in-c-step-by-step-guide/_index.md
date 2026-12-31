@@ -50,10 +50,6 @@ title: HTML naar afbeelding converteren in C# – Stapsgewijze handleiding
 url: /nl/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar afbeelding converteren in C# – Complete gids
 
 Heb je ooit **HTML naar afbeelding** moeten converteren maar wist je niet welke bibliotheek pixel‑perfecte resultaten levert? Je bent niet de enige. Of je nu een thumbnail‑service bouwt, een webpagina archiveert, of previews voor sociale media genereert, een live site omzetten naar een PNG is een handige truc om in je gereedschapskist te hebben.
@@ -288,15 +284,8 @@ Klaar voor de volgende uitdaging? Probeer een full‑screen screenshot te render
 
 Als je tegen een probleem aanloopt of een cool use‑case wilt delen, laat dan een reactie achter. Veel plezier met coderen!  
 
-![voorbeeldoutput van html naar afbeelding](https://example.com/placeholder-output.png "voorbeeldoutput van html naar afbeelding")
-
 ## Gerelateerde tutorials
 
 - [HTML naar PNG Java - HTML naar PNG converteren met Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML naar PNG converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Hoe HTML naar PNG renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

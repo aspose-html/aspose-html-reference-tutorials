@@ -22,10 +22,6 @@ title: Jak uložit HTML v C# – kompletní průvodce krok za krokem
 url: /cs/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli **jak uložit html** z objektu `HTMLDocument` bez zásahu do souborového systému? Možná vytváříte webovou službu, která potřebuje vrátit vygenerovaný markup jako odpověď, nebo si prostě chcete vše držet v paměti pro testování. V každém případě jste na správném místě.
@@ -237,8 +233,3 @@ Nebojte se experimentovat: zaměňte HTML řetězec za Razor view, připojte str
 Máte další scénáře, o které byste se chtěli podělit? Zanechte komentář a šťastné kódování! 
 
 ![Jak uložit HTML příklad](/images/save-html.png "ilustrace jak uložit html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

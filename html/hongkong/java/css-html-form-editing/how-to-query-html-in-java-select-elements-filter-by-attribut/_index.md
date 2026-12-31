@@ -21,10 +21,6 @@ title: 如何在 Java 中查詢 HTML – 選取元素、依屬性篩選並取得
 url: /zh-hant/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中查詢 HTML – 完整指南
 
 有沒有想過在需要從靜態頁面提取資料時，**如何查詢 HTML**？也許你正在建立價格監控工具或為目錄抓取產品列表。無論哪種情況，你很快會發現選取正確的節點並提取其文字是工作的核心。
@@ -199,8 +195,3 @@ public class CssSelectorDemo {
 ![如何查詢 HTML 範例](/images/query-html-example.png "如何查詢 HTML 範例")
 
 *圖片顯示程式的主控台輸出，示範擷取到的產品標題與價格。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

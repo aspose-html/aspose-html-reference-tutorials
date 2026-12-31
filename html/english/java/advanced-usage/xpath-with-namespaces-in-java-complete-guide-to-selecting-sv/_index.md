@@ -30,10 +30,6 @@ title: XPath with Namespaces in Java – Complete Guide to Selecting SVG Element
 url: /java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath with Namespaces in Java – Complete Guide to Selecting SVG Elements
 
 Ever wondered how to use **xpath with namespaces** when your HTML contains inline SVG? You’re not the only one. In many real‑world projects—think dashboards that embed charts or web‑scrapers that need vector data—simply querying the DOM isn’t enough because the SVG elements live in a separate XML namespace. The good news? With a few lines of Java you can register the SVG namespace, run an XPath expression, and pull out every `<svg:path>` you need.
@@ -238,17 +234,10 @@ What’s next? Try converting those `d` strings into Java2D `Path2D` objects, or
 
 If you hit any snags, drop a comment below or check the Aspose.HTML Java documentation for deeper API details. Happy coding, and may your XPath always return exactly what you expect!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

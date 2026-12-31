@@ -22,10 +22,6 @@ title: Cara mengompres PDF dengan Aspose HTML ke PDF – Panduan Java
 url: /id/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengompres PDF dengan Aspose HTML to PDF – Panduan Java
 
 Pernah bertanya-tanya **cara mengompres pdf** secara langsung saat mengubah halaman HTML menjadi PDF? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika PDF mereka membengkak setelah konversi, terutama pada situs yang mengutamakan seluler di mana bandwidth sangat penting. Kabar baiknya? Dengan Aspose.HTML untuk Java Anda dapat memperkecil PDF — dan Anda juga dapat memberi tahu konverter untuk merender halaman seolah‑olah ditampilkan pada perangkat dengan ukuran khusus.
@@ -193,10 +189,6 @@ J: Gunakan `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` sebe
 
 ## Gambaran visual
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram showing the conversion pipeline from HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
-*Alt text mencakup kata kunci utama untuk memenuhi persyaratan SEO.*
-
 ## Kesimpulan
 
 Kami telah membahas **cara mengompres pdf** saat mengonversi HTML ke PDF di Java, mendemonstrasikan alur kerja **convert html to pdf** dengan Aspose.HTML, dan menunjukkan **cara mengatur layar khusus** untuk tata letak yang ramah seluler. Potongan kode lengkap di atas siap dijalankan, dan penjelasan memberikan “mengapa” di balik setiap baris—sehingga Anda dapat menyesuaikan solusi ini untuk proyek Anda sendiri.
@@ -204,8 +196,3 @@ Kami telah membahas **cara mengompres pdf** saat mengonversi HTML ke PDF di Java
 Langkah selanjutnya? Cobalah bereksperimen dengan ukuran layar yang berbeda, atur `setImageQuality` untuk kompresi yang lebih ketat, atau rangkaikan konversi dengan langkah penandatanganan PDF. Anda juga dapat menjelajahi format output lain dari Aspose (misalnya DOCX atau PNG) menggunakan teknik sandbox yang sama.
 
 Selamat coding, dan nikmati PDF yang lebih ringan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: जावा के साथ लिंक को नई टैब मे
 url: /hi/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ लिंक को नए टैब में कैसे खोलें
 
 यदि आपको स्थैतिक HTML फ़ाइल से **लिंक को नए टैब में खोलने** की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक बताता है कि कैसे करना है। आप सीखेंगे **Java में HTML पार्स करना**, **बाहरी लिंक ढूँढ़ना**, **target blank जोड़ना**, और **संशोधित HTML सहेजना** बिना अपने IDE को छोड़े।
@@ -224,8 +220,3 @@ public class LinkUpdater {
 - [Java में CSS का उपयोग कैसे करें – HTML लोड करें, लिंक गिनें और XPath मूल्यांकन करें](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Java में HTML पार्स कैसे करें – HTML लेखों से टेक्स्ट निकालें](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Java के साथ नया HTML एलिमेंट बनाएं – पूर्ण Aspose.HTML गाइड](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

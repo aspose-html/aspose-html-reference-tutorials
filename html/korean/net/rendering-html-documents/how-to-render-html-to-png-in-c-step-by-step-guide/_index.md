@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드
 url: /ko/net/rendering-html-documents/how-to-render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드
 
 브라우저를 직접 다루지 않고 **HTML을 이미지 파일**로 바로 렌더링하는 방법이 궁금하셨나요? 이메일용 썸네일, CMS 미리보기, 혹은 보고서 대시보드의 퀵뷰가 필요할 수도 있습니다. 어떤 경우든 혼자가 아닙니다—개발자들은 HTML을 비트맵으로 변환해 PNG로 저장하는 방법을 지속적으로 묻고 있습니다.
@@ -199,8 +195,3 @@ class Program
 우리는 Aspose.HTML for .NET을 사용해 **HTML을 PNG로 렌더링**하는 방법을 모두 다루었습니다. 라이브러리 설치, 텍스트 힌팅 활성화, 이미지 차원 설정, HTML 로드, 비트맵으로 렌더링, PNG로 저장이라는 여섯 단계를 따르면 어느 C# 프로젝트에서도 **HTML을 이미지로 변환**, **HTML을 PNG로 내보내기**, **비트맵을 PNG로 저장**을 안정적으로 수행할 수 있습니다.
 
 한 번 직접 시도해 보고, 차원을 조정하고, CSS를 실험해 보세요. 이 접근 방식이 얼마나 다재다능한지 금방 느낄 수 있을 것입니다. 더 고급 시나리오가 필요하신가요? PDF 렌더링, SVG 지원, 서버‑사이드 이미지 처리 등에 대한 Aspose 문서를 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

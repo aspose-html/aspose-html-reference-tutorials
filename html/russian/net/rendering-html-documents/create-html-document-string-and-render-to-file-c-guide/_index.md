@@ -23,10 +23,6 @@ title: Создание строки HTML‑документа и вывод в 
 url: /ru/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание строки HTML‑документа и рендеринг в файл – Руководство C#
 
 Когда‑нибудь вам нужно было **create html document string** на лету и вы задавались вопросом, как получить реальный файл из него? Вы не одиноки. Во многих сценариях веб‑автоматизации или генерации отчетов вы начинаете с небольшого фрагмента HTML, а затем вам нужно **render html to file**, чтобы браузеры, почтовые клиенты или downstream‑сервисы могли его использовать.  
@@ -275,8 +271,3 @@ Verification passed – heading is present.
 ## Заключение
 
 Теперь вы знаете **how to create html document string**, передать его в Aspose.HTML и **render html to file**, сохраняя CSS и изображения. Руководство охватило всё от
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

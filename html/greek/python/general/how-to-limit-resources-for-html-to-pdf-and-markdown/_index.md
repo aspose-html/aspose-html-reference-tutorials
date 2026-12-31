@@ -36,10 +36,6 @@ title: Πώς να περιορίσετε τους πόρους για HTML σε
 url: /el/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε τους πόρους για HTML σε PDF και Markdown
 
 Εάν χρειάζεστε **πώς να περιορίσετε τους πόρους** κατά τη διάρκεια μιας μεγάλης μετατροπής HTML, αυτός ο οδηγός σας δείχνει τη πλήρη λύση. Με τη διαμόρφωση των επιλογών διαχείρισης πόρων αποτρέπετε τα βαθιά εξωτερικά αιτήματα, διατηρείτε τη χρήση μνήμης χαμηλή και εξακολουθείτε να λαμβάνετε ακριβή έξοδο PDF και Markdown.
@@ -180,17 +176,10 @@ else:
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'javascript settimeout async: Chạy JavaScript trong Java và Cập nh�
 url: /vi/java/creating-managing-html-documents/javascript-settimeout-async-run-javascript-in-java-and-updat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript settimeout async – Chạy JavaScript trong Java & Cập nhật HTML
 
 Bạn có bao giờ tự hỏi cách **javascript settimeout async** hoạt động khi cần tạm dừng một script trong một trang được host bởi Java không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng *run javascript in java* đồng thời muốn **load html document java** và sau đó **update page content javascript** sau một độ trễ mô phỏng.  
@@ -213,8 +209,3 @@ Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử thay thế promise `s
 Nếu bạn thấy tutorial này hữu ích, hãy chia sẻ, để lại bình luận, hoặc khám phá tài liệu Aspose.HTML để tùy chỉnh sâu hơn. Chúc lập trình vui vẻ, và mong các script async của bạn luôn giải quyết đúng thời gian!  
 
 ![Minh hoạ luồng javascript settimeout async trong Java](/images/js-settimeout-async-java.png "sơ đồ javascript settimeout async")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

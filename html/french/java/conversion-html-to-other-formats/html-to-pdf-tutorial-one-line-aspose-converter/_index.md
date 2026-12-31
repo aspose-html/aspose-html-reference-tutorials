@@ -49,10 +49,6 @@ title: 'Tutoriel HTML vers PDF : Convertisseur Aspose en une ligne'
 url: /fr/java/conversion-html-to-other-formats/html-to-pdf-tutorial-one-line-aspose-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel HTML vers PDF : Convertisseur Aspose en une ligne
 
 Vous êtes‑vous déjà demandé comment transformer une page HTML statique en un PDF élégant sans écrire des centaines de lignes de code ? C’est exactement ce que résout ce **html to pdf tutorial**. En une seule ligne de Java, vous pouvez **generate pdf from html** et obtenir un document prêt à partager sur le disque.
@@ -225,10 +221,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Ouvrez le PDF et vous verrez le HTML rendu exactement comme vous l’avez conçu.
 
-![Diagramme illustrant le flux du fichier HTML vers la sortie PDF dans le tutoriel html to pdf](https://example.com/diagram.png "Diagramme du tutoriel HTML vers PDF")
-
-*Le texte alternatif de l’image inclut le mot‑clé principal, satisfaisant le SEO.*
-
 ## Conclusion
 
 Vous venez de terminer un **html to pdf tutorial** qui montre la façon la plus simple de **generate pdf from html** en utilisant le **Aspose HTML Converter**. En exploitant la méthode en une ligne `Converter.convert`, vous pouvez **convert html file pdf** en quelques secondes, et vous comprenez maintenant **how to convert html** avec des paramètres personnalisés optionnels.
@@ -244,8 +236,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convertir HTML en PDF Java – Configuration de l’environnement dans Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convertir HTML en PDF – Exécution de requêtes Web dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

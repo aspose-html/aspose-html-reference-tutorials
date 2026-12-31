@@ -52,10 +52,6 @@ title: Konversi HTML ke PDF dengan Fixed Thread Pool Java – Panduan Langkah‑
 url: /id/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML ke PDF dengan Fixed Thread Pool Java – Tutorial Lengkap
 
 Pernah perlu **mengonversi HTML ke PDF** tetapi merasa pendekatan satu‑thread Anda menjadi bottleneck? Anda tidak sendirian. Dalam banyak skenario pemrosesan batch—seperti buletin, faktur, atau pembuatan situs statis—kecepatan penting, dan fixed thread pool dapat memberi Anda dorongan yang dibutuhkan.  
@@ -260,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Ilustrasi Gambar
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
-
 [convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
 
 *Diagram (teks alt mencakup kata kunci utama) memvisualisasikan bagaimana setiap thread mengambil file HTML, menjalankan konversi, dan menulis output PDF.*
@@ -327,10 +321,3 @@ Silakan bereksperimen, bagikan temuan Anda, atau ajukan pertanyaan di komentar. 
 - [Buat Fixed Thread Pool untuk Konversi Paralel Html ke Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Simpan Html sebagai Pdf dengan Java Panduan Lengkap Menggunakan Thread Pool](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [Konversi Html ke Pdf di Java Atur Ukuran Halaman Pdf Resolusi Dan](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

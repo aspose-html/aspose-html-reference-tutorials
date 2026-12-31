@@ -22,10 +22,6 @@ title: วิธีใช้ ZipArchive ใน C# – บันทึก HTML �
 url: /th/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ ZipArchive ใน C# – บันทึก HTML เป็น ZIP
 
 เคยสงสัยไหมว่าจะใช้ ZipArchive ใน C# อย่างไรเมื่อคุณต้องการส่งหน้า HTML พร้อมกับรูปภาพ, CSS, และฟอนต์? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์จากเว็บสู่เดสก์ท็อป วิธีที่ง่ายที่สุดในการย้ายหน้าเต็มคือการบรรจุทุกอย่างลงในไฟล์ ZIP.  
@@ -247,8 +243,3 @@ class Program
 ตอนนี้คุณสามารถนำรูปแบบนี้ไปใช้ในตัวส่งออกจากเว็บสู่เดสก์ท็อป, ตัวสร้างเอกสารออฟไลน์, หรือสถานการณ์ใด ๆ ที่ต้องบรรจุหน้า HTML กับแอสเซ็ตของมันได้  
 
 อยากทำต่อ? ลองบีบอัดหลายหน้า HTML ลงในไฟล์ archive เดียว, หรือเพิ่มไฟล์ manifest ที่แสดงรายการทั้งหมด คุณอาจลองสำรวจการเข้ารหัส
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

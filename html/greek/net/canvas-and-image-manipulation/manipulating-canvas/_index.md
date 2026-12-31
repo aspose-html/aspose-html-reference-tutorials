@@ -7,10 +7,6 @@ weight: 10
 url: /el/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός καμβά σε .NET με Aspose.HTML
 
 # Ένα σε βάθος μάθημα σχετικά με τη χρήση του Aspose.HTML για .NET
@@ -137,10 +133,3 @@ A2: Ναι, το Aspose.HTML για .NET μπορεί να χρησιμοποι�
 ### Ε5: Σε ποιες μορφές αρχείων μπορώ να εξάγω έγγραφα HTML χρησιμοποιώντας το Aspose.HTML για .NET;
 
 A5: Το Aspose.HTML για .NET υποστηρίζει την εξαγωγή σε διάφορες μορφές, συμπεριλαμβανομένων των XPS, PDF και άλλων. Εξερευνήστε την τεκμηρίωση για λεπτομερείς πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

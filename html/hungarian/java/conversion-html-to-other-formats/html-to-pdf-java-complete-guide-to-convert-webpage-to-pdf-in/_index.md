@@ -47,10 +47,6 @@ title: 'html to pdf java: Teljes útmutató a weboldal egy sorban történő PDF
 url: /hu/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – Weboldal átalakítása PDF‑vé egy sorban
 
 Gondolkodtál már azon, hogyan lehet **html to pdf java** anélkül, hogy tucatnyi sor boilerplate‑kódot kellene írni? Nem vagy egyedül. Akár egy marketingoldalt szeretnél archiválni, számlakészítést automatizálni, vagy egyszerűen csak a felhasználóknak letölthető verziót biztosítani egy jelentésből, egy HTML fájl PDF‑vé alakítása gyakori igény.
@@ -65,8 +61,6 @@ Ebben az útmutatóban végigvezetünk egy **convert webpage to pdf** megoldáso
 - Az eredmény ellenőrzése és a gyakori edge case‑ek kezelése (betűtípusok, képek, relatív hivatkozások)  
 
 Nem szükséges előzetes Aspose tapasztalat – csak egy alap Java IDE és egy kis kíváncsiság.
-
-![Az html to pdf java konverziós folyamat diagramja](image-placeholder.png "html to pdf java konverziós folyamat")
 
 *Alt szöveg: diagram, amely bemutatja az html to pdf java konverziós folyamatot a forrás HTML fájltól a generált PDF dokumentumig.*
 
@@ -271,8 +265,3 @@ Próbáld ki, finomítsd a stílust, és hagyd, hogy a könyvtár kezelje a neh�
 - [HTML PDF konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
 - [Hogyan konvertáljunk HTML-t PDF-re Java - Oldalmargók beállítása az Aspose.HTML segítségével](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [HTML PDF konvertálás Java-ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

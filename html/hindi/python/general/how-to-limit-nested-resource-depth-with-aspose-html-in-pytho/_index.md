@@ -64,10 +64,6 @@ title: Python में Aspose.HTML के साथ नेस्टेड र�
 url: /hi/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML को Python में उपयोग करते हुए नेस्टेड रिसोर्स डेप्थ को कैसे लिमिट करें
 
 यदि आपको Aspose.HTML के साथ HTML को कन्वर्ट करते समय **नेस्टेड रिसोर्स डेप्थ को लिमिट** करने की आवश्यकता है, तो यह गाइड आपको Python में यह कैसे करना है, दिखाता है। `max_handling_depth` प्रॉपर्टी को नियंत्रित करने से फ़्रेम या लिंक्ड स्टाइलशीट्स जैसी गहराई से नेस्टेड रिसोर्सेज़ के कारण होने वाली अनियंत्रित रिकर्शन से बचा जा सकता है।
@@ -79,7 +75,7 @@ url: /hi/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-p
 शुरू करने से पहले सुनिश्चित करें कि आपके पास निम्नलिखित हैं:
 
 - Python 3.8 या उससे नया स्थापित हो  
-- `aspose.html` पैकेज (`pip install aspose-html`)  
+- `aspose.html` पैकेज (`pip install aspose-html-net`)  
 - Aspose.HTML के कन्वर्ज़न वर्कफ़्लो की बुनियादी समझ  
 
 इन वस्तुओं के अलावा नीचे दिए गए उदाहरणों के लिए कोई अतिरिक्त निर्भरता नहीं है।
@@ -200,7 +196,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![Python में नेस्टेड रिसोर्स डेप्थ सेटिंग को दिखाता स्क्रीनशॉट](placeholder.png "नेस्टेड रिसोर्स डेप्थ सेटिंग")
 
 ## What Should You Learn Next?
 
@@ -209,8 +204,3 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

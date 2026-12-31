@@ -34,10 +34,6 @@ title: Hoe HTML opslaan als zip met Aspose.HTML in C#
 url: /nl/net/html-extensions-and-conversions/how-to-save-html-as-zip-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML opslaan als zip met Aspose.HTML in C#
 
 Als je **HTML als zip wilt opslaan** voor offline distributie of archivering, laat deze gids een complete oplossing zien met Aspose.HTML voor .NET. Je leert hoe je **zip uit HTML kunt genereren** en **HTML naar een zip‑archief kunt exporteren** zonder tijdelijke bestanden naar schijf te schrijven.
@@ -241,7 +237,6 @@ Voel je vrij om te experimenteren met verschillende `HtmlSaveOptions`‑instelli
 
 ![Diagram dat de stroom toont van HTML‑string → Document → ResourceHandler → HtmlSaveOptions → ZIP‑archief](save-html-as-zip-workflow.png)
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -249,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [hoe handler te gebruiken in Aspose.HTML – HTML laden, opslaan als ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [Hoe HTML te zippen in C# – Webpagina exporteren naar ZIP met Aspose.HTML](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/)
 - [Hoe HTML op te slaan in C# – Aangepaste resource‑handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

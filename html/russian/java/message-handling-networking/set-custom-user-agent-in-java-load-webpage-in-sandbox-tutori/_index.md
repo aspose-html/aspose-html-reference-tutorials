@@ -25,10 +25,6 @@ title: Задать пользовательский User-Agent в Java – у�
 url: /ru/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить пользовательский агент в Java – Загрузка веб-страницы в песочнице
 
 Когда‑нибудь вам нужно было **set custom user agent in Java**, но вы не знали, как заставить целевой сайт думать, что вы мобильный браузер? Вы не одиноки. Многие сайты отдают разный HTML или даже блокируют запросы, если заголовок *User‑Agent* выглядит незнакомым. Хорошая новость? С Aspose.HTML вы можете **set custom user agent** внутри песочницы, загрузить страницу и работать с DOM так, как если бы её отрисовало реальное устройство.
@@ -43,8 +39,6 @@ url: /ru/java/message-handling-networking/set-custom-user-agent-in-java-load-web
 - Доступ в Интернет для примера URL (`https://example.com`)
 
 Это всё — без дополнительных серверов, без безголовых браузеров, всего несколько строк чистого Java.
-
-![Пример установки пользовательского агента](https://example.com/image.png "установка пользовательского агента в Java в песочнице")
 
 ## Шаг 1: Настройка песочницы – место, где вы **set custom user agent**
 
@@ -191,8 +185,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 Не стесняйтесь экспериментировать с разными строками устройств, размерами экранов или даже пользовательскими заголовками. Чем больше вы играете, тем лучше понимаете, как серверы реагируют на различные агенты — важный навык для веб‑автоматизации, тестирования и извлечения данных.
 
 Счастливого кодинга, и пусть ваши запросы всегда принимаются!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

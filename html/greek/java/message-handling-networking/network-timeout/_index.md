@@ -11,10 +11,6 @@ url: /el/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ορίσετε Χρονικό Όριο – Διαχείριση Χρονικού Ορίου Δικτύου στο Aspose.HTML for Java
 
 ## Εισαγωγή
@@ -129,10 +125,3 @@ A: Μπορείτε να ζητήσετε μια προσωρινή άδεια �
 **Τελευταία Ενημέρωση:** 2026-02-23  
 **Δοκιμάστηκε Με:** Aspose.HTML for Java 23.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

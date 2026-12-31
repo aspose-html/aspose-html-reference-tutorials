@@ -57,10 +57,6 @@ title: 如何在使用 Aspose.HTML for Python 處理 HTML 時限制嵌套資源
 url: /zh-hant/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Python 中限制 HTML 處理時的巢狀資源
 
 如果您在渲染或轉換 HTML 時需要 **限制巢狀資源**，本指南將示範如何正確設定 Aspose.HTML for Python。控制資源處理的深度可防止當頁面包含多層 CSS、JavaScript 或影像參考時產生無止盡的遞迴。
@@ -93,7 +89,7 @@ Aspose.HTML 提供 `ResourceHandlingOptions` 類別，其中包含 `max_handling
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -233,8 +229,3 @@ load_options.network_options = network_opts
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Tạo thể hiện ResourceHandlingOptions cho việc tải HTML
 url: /vi/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Instance ResourceHandlingOptions cho việc tải HTML
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo instance ResourceHandlingOptions** để có thể ngăn một trang HTML khổng lồ làm bùng nổ bộ phân tích của bạn? Bạn không phải là người duy nhất—các tài liệu lớn với các script, frame, hoặc include lồng nhau có thể nhanh chóng biến một việc thu thập dữ liệu đơn giản thành cơn ác mộng.  
@@ -171,8 +167,3 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy thoải mái chia sẻ, 
 - [Tạo HTML từ chuỗi trong C# – Hướng dẫn Trình xử lý tài nguyên tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Tạo Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

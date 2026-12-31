@@ -22,10 +22,6 @@ title: Skapa PNG från Word – Steg‑för‑steg C#‑guide
 url: /sv/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG från Word – Komplett C#-handledning
 
 Har du någonsin behövt **skapa PNG från Word** men varit osäker på vilket API du ska välja? Du är inte ensam—många utvecklare stöter på detta när de behöver en miniatyrbild för en dokumentförhandsgranskning eller en snabb‑blick bild för ett e‑postmeddelande.  
@@ -204,8 +200,3 @@ Redo för nästa utmaning? Prova att batch‑processa en mapp med `.docx`‑file
 Lycka till med kodningen, och må dina PNG‑filer alltid förbli skarpa! 
 
 ![exempel på skapa PNG från Word](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /id/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Dokumen SVG di Aspose.HTML untuk Java
 
 ## Perkenalan
@@ -73,9 +69,3 @@ Tentu saja! SVG mendukung bentuk dan jalur yang kompleks, sehingga Anda dapat be
  Anda dapat memeriksa[Dokumentasi HTML Aspose](https://reference.aspose.com/html/java/) untuk informasi terperinci tentang kelas dan metodenya.
 ### Apakah ada dukungan yang tersedia untuk produk Aspose?
  Ya, Anda dapat mengunjungi[Forum Aspose](https://forum.aspose.com/c/html/29) untuk dukungan dan diskusi komunitas.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

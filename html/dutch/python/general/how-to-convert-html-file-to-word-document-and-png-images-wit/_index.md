@@ -51,10 +51,6 @@ title: Hoe een HTML‑bestand te converteren naar een Word‑document en PNG‑a
 url: /nl/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML-bestand te converteren naar Word-document en PNG-afbeeldingen met Python
 
 Als je snel een **HTML-bestand naar Word-document** wilt converteren, laat deze gids je precies zien hoe. Je leert ook PNG‑momentopnamen te maken van dezelfde HTML‑bron, allemaal met een paar regels Python‑code.
@@ -72,7 +68,7 @@ Before you start, make sure you have:
 You can install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Installeer het pakket binnen een virtuele omgeving om afhankelijkheden geïsoleerd te houden.
@@ -275,8 +271,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

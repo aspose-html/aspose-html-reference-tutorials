@@ -20,10 +20,6 @@ title: C#でHTMLを画像としてレンダリング – 完全プログラミ�
 url: /ja/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を画像としてレンダリング – 完全プログラミングガイド
 
 HTML を画像として **render html as image** したいけど、どのライブラリを選べば良いか分からないことはありませんか？ 同じ壁にぶつかる開発者は多く、ウェブページのサムネイルや PDF のプレビュー、メールバナーの動的生成などで必要になることがあります。  
@@ -274,8 +270,3 @@ Aspose.HTML を使って **render html as image** する方法を、マークア
 - `ImageRenderingOptions.BackgroundColor` を活用し、カスタム背景色の画像を生成する  
 
 フォント欠損や外部リソースの問題が発生した場合は「よくある質問」セクションを再確認するか、コメントで質問してください。快適なレンダリングをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

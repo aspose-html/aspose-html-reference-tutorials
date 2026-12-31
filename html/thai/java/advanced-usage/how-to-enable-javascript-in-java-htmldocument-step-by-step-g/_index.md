@@ -23,10 +23,6 @@ title: วิธีเปิดใช้งาน JavaScript ใน Java HTMLDoc
 url: /th/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน JavaScript ใน Java HTMLDocument – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งาน JavaScript** เมื่อคุณโหลดไฟล์ HTML จาก Java หรือไม่? บางทีคุณอาจกำลังสร้างตัวสร้างรายงาน, ตัวดึงข้อมูลเว็บ, หรือเครื่องมือพรีวิวแบบ headless และต้องการให้ตรรกะฝั่งไคลเอนต์ของหน้าเว็บทำงาน ข่าวดีคือ? ด้วย Aspose.HTML คุณสามารถเปลี่ยน “อาจจะ” ให้เป็น “ใช่, ทำงานได้” อย่างแน่นอน
@@ -43,8 +39,6 @@ url: /th/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 - IDE ที่คุณชื่นชอบ (IntelliJ, Eclipse, VS Code…) – สิ่งใดที่สามารถคอมไพล์ Java ได้
 
 ไม่ต้องใช้เบราว์เซอร์ภายนอก, ไม่ต้อง Selenium, เพียงแค่ Java ธรรมดาและ Aspose.HTML.
-
-![วิธีเปิดใช้งาน JavaScript ใน Java HTMLDocument](placeholder.png)
 
 *ข้อความแทนภาพ: วิธีเปิดใช้งาน JavaScript ใน Java HTMLDocument*
 
@@ -240,8 +234,3 @@ public class JsExecutionDemo {
 ### ความคิดสุดท้าย
 
 คุณเพิ่งเรียนรู้ **วิธีเปิดใช้งาน JavaScript** ใน Java HTMLDocument, เรียกใช้สคริปต์บนหน้า, และดึงผลลัพธ์กลับเข้าสู่แอปพลิเคชันของคุณ นี่เป็นรูปแบบที่ตรงไปตรงมาซึ่งเปิดประโยชน์การทำงานที่ซ่อนอยู่ในไฟล์ HTML ที่โดยปกติเป็นแบบสแตติก อย่าลังเลที่จะแก้ไขตัวอย่าง, ทดลองสคริปต์ต่าง ๆ, และผสานวิธีนี้เข้ากับโครงการขนาดใหญ่ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

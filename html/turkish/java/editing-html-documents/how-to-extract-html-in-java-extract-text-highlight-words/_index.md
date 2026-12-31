@@ -21,10 +21,6 @@ title: Java'da HTML Nasıl Çıkarılır – Metni Çıkar ve Kelimeleri Vurgula
 url: /tr/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Nasıl Çıkarılır – Metni Çıkar ve Kelimeleri Vurgula
 
 Büyük bir dosyadan **how to extract html** yapmayı hiç merak ettiniz mi? Saçınızı çekmeden? Tek başınıza değilsiniz. Belirli sayfalardan düz metin çıkarmanız, bir terimin her oluşumunu işaretlemeniz ve ardından vurgulanmış bir sürüm kaydetmeniz gerektiğinde, süreç bıçak jonglörlüğü gibi hissettirebilir.  
@@ -43,8 +39,6 @@ Bu öğreticinin sonunda çalıştırılabilir bir programınız olacak:
 Önkoşullar? Sadece yeni bir JDK (8 veya daha yeni) ve sınıf yolunuzda Aspose.HTML for Java kütüphanesi. Daha önce Aspose kullanmadıysanız, onu HTML manipülasyonu için bir İsviçre çakısı gibi düşünün—hızlı, güvenilir ve tam belgelenmiş.
 
 ---
-
-![how to extract html diyagramı](https://example.com/placeholder.png "how to extract html örneği")
 
 *Görsel alt metni: yüklemeden kaydetmeye kadar iş akışını gösteren how to extract html örneği.*
 
@@ -201,8 +195,3 @@ Bu inceliklerin farkında olmak, **how to extract html** iş akışınızı üre
 Aspose.HTML for Java ile **how to extract html** konusunu yeni ele aldık, **extract text from html** nasıl yapılacağını gösterdik, **highlight word in html** için temiz bir yöntem sunduk ve ilgilendiğiniz herhangi bir terim için **how to search html**'i açıkladık. Tam örnek her şeyi birleştiriyor, böylece hemen kopyalayıp yapıştırıp çalıştırabilirsiniz.
 
 Next steps? Try swapping the red
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

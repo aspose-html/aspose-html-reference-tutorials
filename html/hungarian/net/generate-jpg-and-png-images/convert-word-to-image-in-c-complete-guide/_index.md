@@ -24,10 +24,6 @@ title: Word konvertálása képpé C#‑ban – Teljes útmutató
 url: /hu/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word konvertálása képpé C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **convert Word to image** funkcióra, de nem tudtad, melyik API‑hívásokat kell használni? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor dokumentum‑előnézetekhez szeretne bélyegképeket generálni. A jó hír? Néhány C#‑sorral megjelenítheted a DOCX oldalt egy tiszta PNG‑ben, engedélyezheted a glyph hinting‑et a élesebb szövegért, és alkalmazhatod az antialiasing‑et a szélek simításához. Ez a tutorial pontosan megmutatja, *hogyan rendereljük a docx* fájlokat, *hogyan használjuk a hinting‑et*, és *hogyan alkalmazzuk az antialiasing‑et a képre*, hogy *export word page png*-t készítsünk gond nélkül.
@@ -201,8 +197,3 @@ Most már megtanultad, hogyan **convert Word to image** C#‑ban egy komplett, t
 Próbáld ki a következő projektedben – legyen szó dokumentumkezelő rendszerről, előnézet szolgáltatásról vagy jelentés‑dashboardról, ez a minta rengeteg órát takarít meg a UI‑munka terén. Van kérdésed, vagy szeretnéd megosztani, hogyan testreszabtad a folyamatot? Írj egy megjegyzést alább; szívesen segítek.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

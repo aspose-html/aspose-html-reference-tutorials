@@ -41,10 +41,6 @@ title: Python으로 HTML 헤딩에 접두사 추가하는 방법 – 단계별 �
 url: /ko/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 HTML 헤딩에 접두사 추가하기 – 완전 튜토리얼
 
 Python을 사용하여 HTML 헤딩에 접두사를 추가하는 것은 자주 업데이트되는 사이트를 관리할 때 흔히 필요한 작업입니다. 이 가이드에서는 여러 헤딩을 선택하고, HTML 제목을 변경하며, 수정된 HTML을 저장하는 과정을 에디터를 떠나지 않고 단계별로 안내합니다.  
@@ -249,8 +245,3 @@ for html_path in source_dir.glob("*.html"):
 - [Aspose.HTML for Java를 사용한 HTML 편집 방법](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Aspose.HTML for Java에서 HTML 문서에 CSS – 인라인 CSS 추가 방법](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Java에서 HTML 쿼리하기 – 완전 튜토리얼](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

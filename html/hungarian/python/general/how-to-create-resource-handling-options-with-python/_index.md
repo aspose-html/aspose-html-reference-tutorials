@@ -34,10 +34,6 @@ title: Hogyan hozhatunk létre erőforrás-kezelési opciókat Pythonban
 url: /hu/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre resource handling options-t Pythonban
 
 Ha **create resource handling options**-ra van szükséged egy Markdown exporthoz, ez az útmutató teljes megoldást nyújt. Pontosan megmutatja, **how to set max handling depth**, hogy a beágyazott erőforrások a kívánt szint után leálljanak.
@@ -185,8 +181,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

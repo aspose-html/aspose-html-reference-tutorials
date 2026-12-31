@@ -64,10 +64,6 @@ title: Convert html to png – 배치 변환 가이드
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html을 png로 변환 – 배치 변환 가이드
 
 파일이 몇 개만 남아 있을 때 **html을 png로 변환**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 썸네일, 이메일 미리보기, 자동 보고서를 만들 때 종종 같은 딜레마에 직면합니다. 좋은 소식은 Java 몇 줄과 Aspose.HTML 라이브러리만 있으면 **html을 png로 저장**을 대량으로 할 수 있어 수동 클릭이 필요 없다는 것입니다.
@@ -75,8 +71,6 @@ url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 이 튜토리얼에서는 **배치 변환 방법**을 통해 수십 개의 페이지를 몇 초 만에 변환하는 완전한 실행 가능한 솔루션을 단계별로 살펴봅니다. 끝까지 읽으면 **여러 html 파일을 변환**하는 방법, PNG가 어디에 저장되는지, 외부 자산이 포함된 페이지를 어떻게 조정해야 하는지를 알게 됩니다. 불필요한 내용 없이 바로 프로젝트에 복사‑붙여넣기 할 수 있는 실용적인 단계만 제공합니다.
 
 ---
-
-![HTML 폴더 → Java 배치 변환기 → PNG 출력 폴더 흐름도](https://example.com/convert-html-to-png-flow.png "html을 png로 변환 흐름")
 
 *이미지 대체 텍스트: Java 배치 프로세스를 사용하여 HTML을 PNG로 변환하는 방법을 보여주는 다이어그램.*
 
@@ -297,11 +291,3 @@ A: 공식 Aspose.HTML for Java API 문서는 Aspose 웹사이트의 “Documenta
 - [HTML을 PNG로 변환 배치 변환 가이드](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Aspose Html을 사용한 HTML을 Webp로 변환 완전 Java 가이드](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Java에서 HTML을 PDF로 변환 병렬 고정 스레드 풀 가이드](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

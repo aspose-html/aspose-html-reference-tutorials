@@ -22,10 +22,6 @@ title: Java에서 디바이스 픽셀 비율 설정 – 완전 가이드
 url: /ko/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Device Pixel Ratio 설정 – 완전 가이드
 
 Java에서 웹 페이지를 렌더링할 때 **set device pixel ratio** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 고‑DPI 모바일 화면을 에뮬레이트하여 스크린샷을 선명하게 만들 필요가 있습니다, 특히 나중에 보고서나 마케팅 자료를 위해 **save html as image** 를 할 때 그렇습니다. 이 튜토리얼에서는 정확히 그 작업을 수행하는 실습 예제를 단계별로 살펴보면서 **set custom user agent**, **get page title java**, **convert html to png** 를 Aspose.HTML을 사용해 보여드립니다.
@@ -194,8 +190,3 @@ public class SandboxDemo {
 이 가이드가 도움이 되었다면 **PDF generation with Aspose.HTML**, **headless Chrome alternatives**, **batch rendering of multiple URLs** 와 같은 관련 주제를 살펴보세요. 즐거운 코딩 되시고, 스크린샷이 언제나 날카롭길 바랍니다! 
 
 ![Java sandbox에서 device pixel ratio 설정](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

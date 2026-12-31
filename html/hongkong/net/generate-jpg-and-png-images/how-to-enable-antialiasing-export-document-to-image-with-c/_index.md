@@ -20,10 +20,6 @@ title: 如何啟用抗鋸齒 – 使用 C# 將文件匯出為圖像
 url: /zh-hant/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何啟用抗鋸齒 – 在 C# 中將文件匯出為圖像
 
 有沒有想過 **如何啟用抗鋸齒**，在把文件轉成圖片時保持平滑？也許您曾經只呼叫一次 `Save`，結果在對角線上看起來鋸齒分明。好消息是，您不需要圖形大師——只要幾行 C# 程式碼加上正確的選項即可。
@@ -213,8 +209,3 @@ class Program
 祝開發順利，享受那清晰、抗鋸齒的圖像吧！
 
 ![已啟用抗鋸齒的 PNG 渲染圖](output.png "已啟用抗鋸齒的 PNG 渲染圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

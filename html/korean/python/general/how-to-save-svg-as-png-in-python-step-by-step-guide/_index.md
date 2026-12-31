@@ -52,10 +52,6 @@ title: Python에서 SVG를 PNG로 저장하는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG를 PNG로 저장하는 방법 – 단계별 가이드
 
 SVG를 PNG로 **빠르게 저장**해야 한다면, 이 가이드는 완전하고 실행 가능한 솔루션을 제공합니다. **SVG를 PNG로 변환**하는 방법, 선택적 내보내기 매개변수를 설정하는 방법, 그리고 Python을 지원하는 모든 플랫폼에서 스크립트를 실행하는 방법을 확인할 수 있습니다.  
@@ -80,7 +76,7 @@ SVG를 PNG로 **빠르게 저장**해야 한다면, 이 가이드는 완전하�
 시작하기 전에 pip으로 라이브러리를 설치하세요:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **프로 팁:** 더 가벼운 의존성을 원한다면 `cairosvg`도 `svg2png`를 제공합니다. 하지만 여기 보여지는 API는 원본 스니펫과 일치하며 단순 및 복잡한 SVG 모두에 작동합니다.
@@ -238,7 +234,6 @@ Image size: (800, 600) (pixels), mode: RGB
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색할 수 있도록 돕습니다.
@@ -246,8 +241,3 @@ Image size: (800, 600) (pixels), mode: RGB
 - [Python에서 SVG를 PNG로 변환 – 고해상도 내보내기 가이드](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Python에서 SVG를 PNG로 변환 – 완전한 단계별 가이드](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Aspose.HTML을 사용한 Python에서 SVG를 PNG로 변환](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

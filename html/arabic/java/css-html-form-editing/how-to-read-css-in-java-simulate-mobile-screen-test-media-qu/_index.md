@@ -24,10 +24,6 @@ title: كيفية قراءة CSS في Java – محاكاة شاشة الهات�
 url: /ar/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة CSS في Java – محاكاة شاشة هاتف محمول واختبار استعلامات الوسائط
 
 هل تساءلت يومًا **كيفية قراءة CSS** من مستند HTML حي بينما تتظاهر أنك على هاتف؟ ربما تقوم بتعديل بانر بطل استجابة وتحتاج إلى التحقق من لون الخلفية الذي ينتجه استعلام الوسائط. في هذا الدرس سنعرض لك حلًا كاملًا وقابلًا للتنفيذ يتيح لك **محاكاة شاشة هاتف محمول**، **تعيين نسبة بكسل الجهاز**، **الحصول على نمط العنصر**، و**اختبار استعلامات الوسائط** — كل ذلك باستخدام Aspose HTML for Java.
@@ -189,8 +185,6 @@ public class SandboxTutorial {
 
 ## مرجع بصري
 
-![كيفية قراءة CSS في محاكاة صندوق الرمل](https://example.com/images/css-read-sandbox.png "كيفية قراءة CSS في محاكاة صندوق الرمل")
-
 *تُظهر لقطة الشاشة إخراج وحدة التحكم بعد تشغيل كود الدرس.*
 
 ---
@@ -202,8 +196,3 @@ public class SandboxTutorial {
 هل أنت مستعد للخطوة التالية؟ جرّب استخراج خصائص محسوبة أخرى (حجم الخط، الهوامش، إلخ)، أو تكرار قائمة من المحددات، أو دمج هذه المنطق في مجموعة اختبارات JUnit. النمط نفسه يعمل مع أي مكوّن استجابة تحتاج إلى التحقق منه.
 
 برمجة سعيدة، ولتعمل استعلامات الوسائط دائمًا كما هو مقصود!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

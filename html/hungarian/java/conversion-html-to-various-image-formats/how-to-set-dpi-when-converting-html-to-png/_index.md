@@ -24,10 +24,6 @@ title: Hogyan állítsuk be a DPI-t HTML-ből PNG-be konvertáláskor
 url: /hu/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t HTML PNG-re konvertálásakor
 
 Valaha is elgondolkodtál **hogyan állítsuk be a DPI-t** egy raszteres képnél, amelyet egy weboldalról generálsz? Lehet, hogy jelentéskészítő eszközt, bélyegkép‑szolgáltatást vagy nyomtatásra kész anyagcsővezeték‑folyamatot építesz—bármelyik forgatókönyv általában egy HTML‑dokumentummal kezdődik, amelynek magas felbontású PNG‑vé kell válnia.  
@@ -60,8 +56,6 @@ A jó hír, hogy az Aspose.HTML for Java-val **HTML‑t PNG‑vé konvertálni**
 ---
 
 ## Hogyan állítsuk be a DPI-t HTML PNG konverzióhoz
-
-![Diagram showing DPI setting in code – how to set dpi when converting HTML to PNG](https://example.com/images/dpi-setting.png)
 
 Az **elsődleges lépés**, amely a kép élességét szabályozza, a `Resolution` tulajdonság az `ImageSaveOptions`‑ban. Az alábbiakban a folyamatot kisebb, könnyen emészthető lépésekre bontjuk.
 
@@ -205,8 +199,3 @@ for (Path htmlPath : Files.newDirectoryStream(Paths.get("batch_html"))) {
 Próbáld ki a PNG formátum helyett a JPEG‑et, hogy lásd, hogyan hat a tömörítés a DPI‑re, vagy kísérletezz kötegelt feldolgozással, hogy **HTML‑t PNG‑vé konvertálj** nagy mennyiségben. Érdekelhet a vízjelek vagy egyedi metaadatok hozzáadása is— mindkettő támogatott az Aspose.HTML gazdag API‑jában.
 
 Van egy nehéz eset, ami nem szerepelt? Hagyj kommentet, és együtt megoldjuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

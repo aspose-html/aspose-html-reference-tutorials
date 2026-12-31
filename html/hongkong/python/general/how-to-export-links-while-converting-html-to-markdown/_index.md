@@ -32,10 +32,6 @@ title: 將 HTML 轉換為 Markdown 時如何匯出連結
 url: /zh-hant/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 HTML 轉換為 Markdown 時匯出連結
 
 如果你需要 **匯出連結** 從 HTML 頁面並將結果轉成乾淨的 **html to markdown 檔案**，本指南會示範完整步驟。你也會學會 **抽取段落**，讓 Markdown 輸出只包含你關心的主要內容。完成教學後，你就能以即時可執行的腳本回答「**如何將 html 轉換為 markdown**」的問題。
@@ -246,8 +242,3 @@ Visit [our site](https://example.com) for more info.
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

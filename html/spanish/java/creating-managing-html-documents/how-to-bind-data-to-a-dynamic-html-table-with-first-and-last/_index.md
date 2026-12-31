@@ -35,10 +35,6 @@ title: Cómo enlazar datos a una tabla HTML dinámica con columnas de nombre y a
 url: /es/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enlazar datos a una tabla HTML dinámica con columnas de nombre y apellido
 
 Si necesitas **cómo enlazar datos** en una tabla que crece con cada registro, esta guía muestra una solución completa. Verás cómo generar una tabla HTML dinámica, rellenar filas de tabla y mostrar el nombre y apellido de cada persona sin escribir marcado repetitivo.
@@ -312,14 +308,8 @@ Ahora sabes **cómo enlazar datos** a una **tabla HTML dinámica**, generar fila
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

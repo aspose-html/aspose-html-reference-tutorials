@@ -59,10 +59,8 @@ schemas:
   - answer: Aspose.HTML abstracts that detail. The `UseAntialiasing` flag toggles
       the built‑in high‑quality renderer; you don’t need to pick a specific algorithm.
     question: Can I control the antialiasing algorithm?
-  - answer: 'PNG supports transparency by default. Just ensure your HTML has no background
-      color set, or set `BackgroundColor = Color.Transparent` in the options. ## Next
-      Steps & Related Topics Now that you know **how to enable antialiasing** and
-      **render HTML to PNG**, you might want to explore: - **Batch conve'
+  - answer: PNG supports transparency by default. Just ensure your HTML has no background
+      color set, or set `BackgroundColor = Color.Transparent` in the options.
     question: What if I need a transparent background?
   type: FAQPage
 tags:
@@ -72,10 +70,6 @@ tags:
 title: HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법 – 단계별 가이드
 url: /ko/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법 – 완전 가이드
 
@@ -278,7 +272,6 @@ A: PNG는 기본적으로 투명도를 지원합니다. HTML에 배경색이 설
 
 ![HTML 렌더링에서 안티앨리어싱된 PNG 출력 스크린샷 – 안티앨리어싱 활성화 방법](assets/antialiasing-demo.png "HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화하는 방법")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -286,8 +279,3 @@ A: PNG는 기본적으로 투명도를 지원합니다. HTML에 배경색이 설
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose로 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Aspose.HTML로 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: 'Πώς λειτουργεί η html to pdf java conversion: ορισμό
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF με Java – πλήρης οδηγός
 
 ## Γρήγορες απαντήσεις
@@ -256,7 +252,6 @@ pdfSaveOptions.setCustomPageSize(612, 792); // 8.5" x 11" (Letter)
 
 ## Οπτική σύνοψη
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Η εικόνα δείχνει μια παράπλευρη προβολή του αρχικού HTML και του παραγόμενου PDF.*
@@ -285,17 +280,12 @@ Happy coding, and may your PDFs always render exactly as you envision!
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-19  
+**Δοκιμή με:** Aspose.HTML for Java 23.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Set Pdf Page Size With Aspose Html Full Java Guide](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Add page numbers with Aspose.HTML Java – Advanced Usage](/html/java/advanced-usage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Jak załadować licencję w Aspose.HTML Python – Kompletny przewodnik k
 url: /pl/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak załadować licencję w Aspose.HTML Python – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak załadować licencję** w Aspose.HTML dla Pythona, nie przeszukując niekończącej się dokumentacji? Nie jesteś sam. W wielu projektach krok licencjonowania przypomina czarną skrzynkę, ale gdy już go opanujesz, Twój kod może w pełni wykorzystać potężne funkcje Aspose, takie jak konwersja HTML‑to‑PDF, konwersja obrazów i renderowanie.
@@ -60,7 +56,7 @@ W tym samouczku przeprowadzimy Cię przez **jak załadować licencję**, wskazuj
 
 ## Czego będziesz potrzebować
 
-- **Aspose.HTML for Python via .NET** zainstalowany (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** zainstalowany (`pip install aspose-html-net`).  
 - Poprawny **plik licencji Aspose.HTML** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (ta sama wersja, której używasz w swoim projekcie).  
 - Dostęp do ustawiania zmiennych środowiskowych w systemie operacyjnym (Windows, macOS lub Linux).  
@@ -218,14 +214,8 @@ Masz pytania lub napotkałeś problem? zostaw komentarz poniżej i szczęśliweg
 
 ![jak załadować licencję w Aspose.HTML Python ilustracja](image.png "jak załadować licencję w Aspose.HTML Python przykład")
 
-
 ## Powiązane samouczki
 
 - [Zastosuj licencję rozliczaną w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Wczytaj HTML przy użyciu URL w .NET z Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Jak renderować HTML do PNG z Aspose – Kompletny przewodnik](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

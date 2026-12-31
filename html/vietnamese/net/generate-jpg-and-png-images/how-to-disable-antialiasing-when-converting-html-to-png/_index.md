@@ -23,10 +23,6 @@ title: Cách vô hiệu hoá khử răng cưa khi chuyển HTML sang PNG
 url: /vi/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tắt Antialiasing Khi Chuyển Đổi HTML Sang PNG
 
 Bạn đã bao giờ tự hỏi **cách tắt antialiasing** để quá trình chuyển đổi HTML‑to‑PNG của bạn trông giống hệt nguồn markup chưa? Có thể bạn đang xây dựng một công cụ tạo thumbnail cho các thành phần UI và các cạnh mờ đang làm giảm độ chính xác hình ảnh. Bạn không phải là người duy nhất—nhiều lập trình viên gặp phải vấn đề này khi họ cố gắng **chuyển đổi HTML sang PNG** để có các ảnh chụp màn hình pixel‑perfect.
@@ -232,8 +228,3 @@ Chúng ta đã tìm hiểu **cách tắt antialiasing** khi **chuyển đổi HT
 Nếu muốn đi xa hơn, hãy thử nghiệm các định dạng ảnh khác (JPEG, BMP), khám phá các thủ thuật scaling vector‑to‑raster, hoặc tích hợp đoạn mã này vào một dịch vụ web tạo thumbnail động. Các nguyên tắc này áp dụng cho việc xây dựng công cụ tạo tài liệu, công cụ kiểm thử hồi quy hình ảnh, hoặc bộ xuất biểu đồ động.
 
 Có câu hỏi nào thêm về các vấn đề render hoặc tính năng của Aspose.HTML? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

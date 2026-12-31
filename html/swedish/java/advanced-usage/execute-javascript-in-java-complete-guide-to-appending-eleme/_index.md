@@ -24,10 +24,6 @@ title: Kör JavaScript i Java – Komplett guide för att lägga till element i 
 url: /sv/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör JavaScript i Java – Komplett guide för att lägga till element i body
 
 Har du någonsin behövt **execute JavaScript in Java** men varit osäker på hur du ska förena de två världarna? Du är inte ensam. Många Java‑utvecklare stöter på problem när de vill utföra **JavaScript DOM manipulation** utan att starta en fullständig webbläsare. Den goda nyheten? Med Aspose.HTML kan du köra ett skript, **append element to body**, och spara den ändrade markup‑en — allt från ren Java‑kod.
@@ -200,8 +196,3 @@ Om du är intresserad av **run JavaScript from Java** för testning eller server
 ---
 
 *Lycka till med kodandet! Känn dig fri att lämna en kommentar om du stöter på problem eller vill dela hur du utökade detta exempel.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

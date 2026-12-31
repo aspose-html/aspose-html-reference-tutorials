@@ -48,10 +48,6 @@ title: แปลง html เป็น pdf java ด้วย fixed thread pool
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง html เป็น pdf ด้วย Java พร้อม fixed thread pool
 
 If you need to **convert html to pdf java** and your current single‑threaded script stalls on dozens of files, you’re in the right place. In many web‑centric applications we generate a batch of HTML reports that must be archived, emailed, or stored as PDFs for compliance. By leveraging a **fixed thread pool java**, you can **process files in parallel**, cutting conversion time dramatically while keeping memory usage predictable.
@@ -86,6 +82,7 @@ A **fixed thread pool java** creates a set number of worker threads that are reu
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## fixed thread pool ช่วยเพิ่มความเร็วการแปลงอย่างไร?
 A fixed thread pool caps active threads to a known count, letting the OS schedule CPU time efficiently. Each thread processes one conversion, so several files run concurrently without overloading the CPU. On an 8‑core server, setting the pool size to eight can cut total processing time by up to 80 % versus a single‑threaded loop.
@@ -162,7 +159,7 @@ if (!finished) {
 - **การค้นหาแบบไดนามิก:** แทนที่อาเรย์คงที่ด้วย `Files.list(Paths.get("YOUR_DIRECTORY"))` และกรอง `*.html`.
 
 ## ตัวอย่างเต็มที่สามารถรันได้
-Below is the complete program you can paste into an IDE and run immediately. All placeholders (`CODE_BLOCK_PLACEHOLDER_X_END`) correspond to the snippets shown in the previous steps.
+Below is the complete program you can paste into an IDE and run immediately.
 
 ```java
 import com.aspose.html.*;
@@ -242,8 +239,6 @@ Each of these extensions builds on the core concepts you just mastered: **fixed 
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "แผนภาพ fixed thread pool java")
-
 *ข้อความแทนรูป:* “แผนภาพ fixed thread pool java แสดงการแปลง html เป็น pdf แบบขนาน”
 
 ## คำถามที่พบบ่อย
@@ -272,11 +267,3 @@ Each of these extensions builds on the core concepts you just mastered: **fixed 
 - [สร้าง Fixed Thread Pool สำหรับการแปลง Html เป็น Pdf แบบขนาน](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [บทแนะนำ Java Thread Pool แปลงหลายไฟล์ Html เป็น Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf ใน Java คู่มือขั้นตอนเร็ว](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Ange licenssökväg aspose.html i Python – komplett guide
 url: /sv/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in licenssökväg aspose.html i Python – komplett guide
 
 Om du behöver **set license path aspose.html** för ditt Python‑projekt, visar den här guiden exakt hur du laddar Aspose.HTML‑licensfilen. Du undviker begränsningar i utvärderingsläge och låser upp hela funktionsuppsättningen i **Aspose.HTML Python** SDK.
@@ -60,7 +56,7 @@ Du kan skaffa en prov- eller full licens från [Aspose HTML for Python produkt s
 SDK:n distribueras via PyPI. Kör följande kommando i din terminal eller kommandoprompt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kommandot hämtar den senaste **Aspose HTML SDK**‑versionen, som inkluderar `License`‑klassen som används senare i handledningen.
@@ -182,7 +178,6 @@ Känn dig fri att experimentera med olika licensplatser och integrera kodsnutten
 
 ![set license path aspose.html example diagram](license_path_diagram.png)
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -190,8 +185,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

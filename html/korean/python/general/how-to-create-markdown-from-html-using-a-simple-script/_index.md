@@ -33,10 +33,6 @@ title: 간단한 스크립트를 사용하여 HTML에서 마크다운을 만드�
 url: /ko/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 간단한 스크립트를 사용하여 HTML에서 Markdown 만들기
 
 HTML에서 **markdown을 만들** 필요가 있다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 정적 사이트를 문서화하거나, 블로그 게시물을 마이그레이션하거나, 콘텐츠 파이프라인을 자동화하든, 단 3줄의 코드로 html을 markdown으로 변환하는 방법을 정확히 확인할 수 있습니다.
@@ -48,7 +44,7 @@ HTML에서 **markdown을 만들** 필요가 있다면, 이 가이드는 완전�
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 * Python 3.8+이 설치되어 있음 (스크립트는 `aspose.html` 패키지를 사용하지만, 유사한 API를 가진 다른 라이브러리도 작동합니다).
-* `aspose.html` 패키지가 설치됨: `pip install aspose-html`.
+* `aspose.html` 패키지가 설치됨: `pip install aspose-html-net`.
 * 변환하려는 HTML 파일, 예: 참조 가능한 폴더에 있는 `article.html`.
 
 > **Pro tip:** 가상 환경을 선호한다면 `python -m venv venv` 로 환경을 만들고 패키지를 설치하기 전에 활성화하세요.
@@ -62,7 +58,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이렇게 하면 **html to markdown script**가 다른 프로젝트와 충돌하지 않도록 격리된 환경이 생성됩니다. 설치가 완료되면 변환 코드를 작성할 준비가 된 것입니다.
@@ -192,8 +188,3 @@ for filename in os.listdir(input_dir):
 - [Java용 Aspose.HTML에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET에서 Aspose.HTML을 사용하여 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown을 HTML로 변환 – PDF 출력이 포함된 Java 가이드](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

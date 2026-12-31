@@ -22,10 +22,6 @@ title: كيفية تمييز HTML – البحث عن النص واستبدال�
 url: /ar/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمييز HTML – البحث عن النص واستبداله بـ `<mark>`
 
 هل تساءلت يومًا **كيف تميّز HTML** عندما تظهر كلمة معينة عدة مرات؟ ربما تقوم ببناء موقع توثيق، أو محرك مدونة، أو فقط تحتاج إلى إبراز اسم علامة تجارية في صفحة ثابتة. الخبر السار؟ الأمر بسيط جدًا بمجرد أن تعرف كيفية البحث عن النص في HTML وتغليف النتائج بعنصر `<mark>`.
@@ -193,8 +189,3 @@ public class HighlightAspose {
 ستساعدك هذه التغييرات على تعميق فهمك لكل من Aspose.HTML API وأنماط معالجة النص العامة.
 
 إذا واجهت أي صعوبات أو كان لديك أفكار لتحسينات إضافية، اترك تعليقًا أدناه. تمييز سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

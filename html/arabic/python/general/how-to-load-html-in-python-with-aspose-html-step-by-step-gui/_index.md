@@ -50,10 +50,6 @@ title: كيفية تحميل HTML في بايثون باستخدام Aspose.HTML
 url: /ar/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML في بايثون باستخدام Aspose.HTML – دليل خطوة بخطوة
 
 إذا كنت تبحث عن **how to load html** في مشروع بايثون، فقد وجدت المكان المناسب. يوضح هذا الدرس كيفية قراءة ملف HTML python، إنشاء مستند HTML، وتحويل سلسلة HTML إلى كائن قابل للاستخدام باستخدام Aspose.HTML. في النهاية ستحصل على سكريبت كامل الوظائف يمكنه التعامل مع الملفات المحلية والـ markup الخام دون اعتماديات إضافية.
@@ -65,7 +61,7 @@ url: /ar/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 قبل أن تبدأ، تأكد من توفر ما يلي:
 
 * Python 3.8 أو أحدث مثبت.
-* حزمة `aspose.html` (تثبيت عبر `pip install aspose-html`).
+* حزمة `aspose.html` (تثبيت عبر `pip install aspose-html-net`).
 * ملف HTML تجريبي (مثل `index.html`) في دليل معروف.
 * إلمام أساسي بنظام الاستيراد في بايثون.
 
@@ -77,7 +73,7 @@ url: /ar/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument
@@ -270,8 +266,3 @@ Modified document saved to output/modified_index.html
 - [كيفية تحميل HTML في جافا – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
 - [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [إنشاء مستند html جافا مع CSS داخلي باستخدام Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

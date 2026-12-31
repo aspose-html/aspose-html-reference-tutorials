@@ -23,10 +23,6 @@ title: إنشاء PDF من HTML باستخدام خيوط Java – دليل كا
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML باستخدام خيوط Java – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PDF من HTML** لكنك شعرت بأن عملية التحويل ذات الخيط الواحد بطيئة جدًا؟ لست وحدك. في العديد من سيناريوهات تطبيقات الويب لديك العشرات من تقارير HTML التي يجب تحويلها إلى PDF بسرعة البرق، وخيط تحويل واحد ببساطة لا يكفي.
@@ -289,8 +285,3 @@ public class ParallelPdfConverter {
 ## الخلاصة
 
 لقد أظهرنا للتو
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

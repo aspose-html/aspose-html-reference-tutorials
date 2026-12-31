@@ -22,10 +22,6 @@ title: 'Aspose HTML-sparalternativ: Spara HTML till ström i C#'
 url: /sv/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: Spara HTML till Stream i C#
 
 Har du någonsin behövt **Aspose HTML Save Options** för att hämta ett genererat HTML‑dokument utan att röra filsystemet? Du är inte ensam. I många webb‑centrerade appar vill vi hålla allt i minnet—oavsett om det är för enhetstestning, skicka markup över ett nätverk, eller helt enkelt undvika temporära filer.  
@@ -225,8 +221,3 @@ Vi har gått igenom ett komplett **Aspose HTML Save Options**‑scenario: skapa 
 Vad blir nästa steg? Försök utöka handlern för att fånga CSS‑filer, eller skicka den resulterande strängen direkt till ett HTTP‑svar för ett webb‑API. Du kan också experimentera med `PdfSaveOptions` för att generera PDF‑filer från samma in‑memory‑dokument—Aspose gör den övergången trivial.
 
 Har du frågor eller ett udda användningsfall? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

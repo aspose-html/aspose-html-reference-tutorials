@@ -24,10 +24,6 @@ title: java html to pdf – PDF/A‑2b konverziós útmutató
 url: /hu/java/conversion-html-to-other-formats/java-html-to-pdf-pdf-a-2b-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – PDF/A‑2b konverziós útmutató
 
 Szükséged volt már **java html to pdf** megoldásra, de nem tudtad, hogyan kapj egy archiválási szintű PDF/A fájlt „out of the box”-ból? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor olyan PDF‑re van szüksége, amely évtizedeken át megőrzi a hűséges megjelenést.
@@ -186,8 +182,3 @@ Most már egy komplett, vég‑től‑végig megoldással rendelkezel a **java h
 Próbáld ki saját HTML‑eszközeiddel, finomítsd a CSS‑t, vagy illeszd be a kódot egy nagyobb dokumentum‑generálási pipeline‑ba. A lehetőségek végtelenek, és az Aspose.HTML‑el fel vagy vértezve, hogy bármilyen PDF/A kihívással megbirkózz.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

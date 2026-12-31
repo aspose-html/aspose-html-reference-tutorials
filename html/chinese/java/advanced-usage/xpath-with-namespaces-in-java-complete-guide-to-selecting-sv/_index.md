@@ -30,10 +30,6 @@ title: Java 中带命名空间的 XPath – 选择 SVG 元素的完整指南
 url: /zh/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath with Namespaces in Java – 完整指南：选择 SVG 元素
 
 有没有想过在 HTML 中包含内联 SVG 时如何使用 **xpath with namespaces**？你并不是唯一的遇到这个问题的人。在许多真实项目中——比如嵌入图表的仪表盘或需要矢量数据的网页爬虫——仅仅查询 DOM 并不足够，因为 SVG 元素位于独立的 XML 命名空间中。好消息是？只需几行 Java 代码，你就可以注册 SVG 命名空间、运行 XPath 表达式，并提取所有需要的 `<svg:path>`。
@@ -245,8 +241,3 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

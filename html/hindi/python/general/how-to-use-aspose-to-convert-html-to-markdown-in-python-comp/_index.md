@@ -30,10 +30,8 @@ schemas:
   - answer: Yes. The same `Converter` class can target `PdfSaveOptions`, `DocxSaveOptions`,
       and more—just swap the options object.
     question: Does Aspose support other output formats like PDF?
-  - answer: 'Markdown doesn’t have a native concept for CSS, but you can embed HTML
-      snippets inside the Markdown output using `md_opts.embed_css = True`. ## Conclusion
-      We’ve covered **how to use aspose** to perform a clean **convert html to markdown**
-      workflow in Python, demonstrated how to **save html as markdo'
+  - answer: Markdown doesn’t have a native concept for CSS, but you can embed HTML
+      snippets inside the Markdown output using `md_opts.embed_css = True`.
     question: What if I need to preserve CSS classes?
   type: FAQPage
 tags:
@@ -45,10 +43,6 @@ title: Python में Aspose का उपयोग करके HTML को M
 url: /hi/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-comp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग करके HTML को Markdown में परिवर्तित करने का तरीका – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to use Aspose** जब आपको वेब पेज को साफ़ Markdown में बदलना हो? आप अकेले नहीं हैं। Python में HTML को Markdown में बदलना कभी‑कभी चलती हुई लक्ष्य की तरह महसूस हो सकता है—विशेषकर जब आपको Git‑flavoured आउटपुट चाहिए या **save html as markdown** को एक static‑site जनरेटर के लिए चाहिए।  
@@ -58,7 +52,7 @@ url: /hi/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-
 ## What You’ll Need
 
 - Python 3.8 या नया (कोड 3.10+ के साथ भी काम करता है)  
-- `aspose.html` पैकेज – इसे `pip install aspose-html` के माध्यम से इंस्टॉल करें  
+- `aspose.html` पैकेज – इसे `pip install aspose-html-net` के माध्यम से इंस्टॉल करें  
 - एक साधारण HTML फ़ाइल जिसे आप बदलना चाहते हैं (हम इसे `sample.html` कहेंगे)  
 - एक IDE या टेक्स्ट एडिटर (VS Code, PyCharm, या यहाँ तक कि एक साधारण `.py` फ़ाइल)
 
@@ -214,8 +208,3 @@ A: Markdown में CSS के लिए मूलभूत अवधारण
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java में Markdown से HTML – Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

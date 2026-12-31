@@ -7,10 +7,6 @@ weight: 21
 url: /vi/net/html-document-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác tài liệu HTML
 
 Bạn đã sẵn sàng khai thác toàn bộ tiềm năng của thao tác tài liệu HTML trong khuôn khổ .NET chưa? Với Aspose.HTML cho .NET, bạn có khả năng chuyển đổi, nâng cao và thao tác các tài liệu HTML như chưa từng có trước đây. Bài viết này sẽ đưa bạn vào hành trình qua danh sách hướng dẫn toàn diện của chúng tôi, trang bị cho bạn kiến thức và công cụ cần thiết để thành thạo thao tác tài liệu HTML một cách dễ dàng.
@@ -107,11 +103,3 @@ Hướng dẫn chi tiết cách tạo phông chữ in đậm và nghiêng trong 
 Khám phá cách tạo tài liệu HTML trong bộ nhớ bằng Aspose.HTML, hướng dẫn chi tiết từng bước cho nhà phát triển.
 ### [Tạo tài liệu HTML trong C# – Hướng dẫn lập trình hoàn chỉnh](./create-html-document-in-c-complete-programming-guide/)
 Học cách tạo tài liệu HTML trong C# bằng Aspose.HTML với hướng dẫn chi tiết và ví dụ thực tế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
-

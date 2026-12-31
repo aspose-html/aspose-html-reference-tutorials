@@ -22,10 +22,6 @@ title: जावा में HTML को Markdown में बदलें –
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-preserve-original-formattin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में Java के साथ बदलें – मूल फ़ॉर्मेटिंग बनाए रखें
 
 क्या आपको कभी **HTML को markdown में बदलने** की ज़रूरत पड़ी है लेकिन आप स्पेसिंग, टेबल्स या इनलाइन टैग्स खोने को लेकर चिंतित थे? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे वेब पेज की सामग्री को एक साफ़, संस्करण‑नियंत्रण‑अनुकूल फ़ॉर्मेट में ले जाना चाहते हैं। अच्छी खबर? कुछ Java लाइनों और Aspose HTML के साथ, आप **markdown फ़ाइल जेनरेट** कर सकते हैं जो स्रोत जैसा ही दिखे, व्हाइटस्पेस सहित।
@@ -198,8 +194,3 @@ HTMLDocument doc = new HTMLDocument("<html>...</html>", "about:blank");
 - इस दृष्टिकोण को CI/CD स्टेप के साथ जोड़ना जो स्रोत HTML बदलने पर आपके डॉक्यूमेंट्स को स्वचालित रूप से अपडेट करता है।
 
 बिना झिझक प्रयोग करें, और यदि कोई समस्या आती है तो टिप्पणी छोड़ें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

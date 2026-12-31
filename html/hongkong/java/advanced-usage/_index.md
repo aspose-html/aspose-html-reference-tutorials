@@ -9,10 +9,6 @@ url: /zh-hant/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML Java 中加入頁碼 – 進階用法
 
 在現代的網站開發中，微調 HTML 輸出的外觀可以大幅提升可讀性與專業感。**使用 Aspose.HTML for Java，您可以輕鬆加入頁碼、設定邊距，並控制文件版面**——全部在 Java 內完成。本指南將帶您逐步探討多種進階情境，從自訂頁面邊距、監控 DOM 變化、操作 HTML5 Canvas、自動填寫表單，到調整 PDF/XPS 頁面尺寸。
@@ -223,12 +219,6 @@ A: 不需要。單一的 Aspose.HTML for Java 授權即涵蓋所有輸出格式�
 **測試環境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose  
 
-
-
-
-
-
-
 ### [從 MHTML 提取 HTML – 完整 Java 指南](./extract-html-from-mhtml-complete-java-guide/)
 學習如何使用 Aspose.HTML for Java 從 MHTML 檔案中提取原始 HTML 內容，完整步驟與範例代碼。
 
@@ -239,10 +229,3 @@ A: 不需要。單一的 Aspose.HTML for Java 授權即涵蓋所有輸出格式�
 **最後更新日期：** 2025-11-29  
 **測試環境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

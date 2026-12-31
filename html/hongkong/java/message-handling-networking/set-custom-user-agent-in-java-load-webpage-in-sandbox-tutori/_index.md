@@ -20,10 +20,6 @@ title: 在 Java 中設定自訂使用者代理 – 在沙盒中載入網頁教�
 url: /zh-hant/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中設定自訂使用者代理 – 在沙盒中載入網頁
 
 是否曾需要 **在 Java 中設定自訂使用者代理**，卻不確定如何讓目標網站以為你是行動瀏覽器？你並非唯一遇到此問題的人。許多網站會根據 *User‑Agent* 標頭提供不同的 HTML，甚至在標頭不熟悉時直接封鎖請求。好消息是？使用 Aspose.HTML，你可以在沙盒內 **設定自訂使用者代理**，載入頁面，並以彷彿真實裝置渲染般操作 DOM。
@@ -38,8 +34,6 @@ url: /zh-hant/java/message-handling-networking/set-custom-user-agent-in-java-loa
 - 需要能連上網路以存取範例 URL（`https://example.com`）
 
 就這樣——不需要額外的伺服器、也不需要無頭瀏覽器，僅需幾行簡潔的 Java 程式碼。
-
-![設定自訂使用者代理範例](https://example.com/image.png "在 Java 沙盒中設定自訂使用者代理")
 
 ## 步驟 1：設定沙盒 – 這裡是你 **set custom user agent** 的地方
 
@@ -186,8 +180,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 歡迎嘗試不同的裝置字串、螢幕尺寸，甚至自訂標頭。你越多實驗，就能更深入了解伺服器對各種代理的回應——這是網頁自動化、測試與資料擷取的關鍵技能。
 
 祝程式開發愉快，願你的請求永遠受到歡迎！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

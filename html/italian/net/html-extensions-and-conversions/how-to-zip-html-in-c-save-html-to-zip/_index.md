@@ -24,10 +24,6 @@ title: Come comprimere HTML in C# – Salvare HTML in un file zip
 url: /it/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come comprimere HTML in C# – Salvare HTML in zip
 
 Comprimere HTML in C# è una necessità comune quando vuoi impacchettare pagine web per l'uso offline. Che tu stia raggruppando una singola pagina con le sue immagini o esportando un intero sito, **salvare HTML in zip** mantiene tutto ordinato e portatile. In questo tutorial percorreremo una soluzione completa, pronta‑da‑eseguire, che non solo comprime il markup HTML ma trasmette anche ogni risorsa referenziata direttamente nell'archivio.
@@ -222,8 +218,3 @@ image.png
 Se decomprimi il file e apri `index.html` in un browser, l'immagine viene visualizzata correttamente perché il percorso relativo è preservato.
 
 ## Domande frequenti
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

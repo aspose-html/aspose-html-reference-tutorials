@@ -62,10 +62,6 @@ title: Buat JPEG dari Word – Panduan Lengkap C#
 url: /id/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat JPEG dari Word – Panduan Lengkap C#
 
 Pernah perlu **membuat JPEG dari Word** tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika ingin menampilkan preview dokumen di situs web atau menghasilkan thumbnail untuk kampanye email.  
@@ -288,8 +284,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Convert HTML to JPEG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

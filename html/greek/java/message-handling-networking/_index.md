@@ -7,10 +7,6 @@ weight: 25
 url: /el/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός και δικτύωση μηνυμάτων στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -62,10 +58,3 @@ url: /el/java/message-handling-networking/
 Μάθετε πώς να ορίσετε προσαρμοσμένο user agent σε Java για τη φόρτωση ιστοσελίδων σε sandbox περιβάλλον, βελτιώνοντας την ασφάλεια και τον έλεγχο.
 ### [Ανάκτηση δεδομένων API σε Java με Aspose.HTML - Πλήρης Οδηγός](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Μάθετε πώς να ανακτάτε δεδομένα από API χρησιμοποιώντας το Aspose.HTML σε Java, βήμα-βήμα, με παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

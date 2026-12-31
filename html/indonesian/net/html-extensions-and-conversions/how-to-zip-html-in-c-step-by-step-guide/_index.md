@@ -24,10 +24,6 @@ title: Cara Mengompres HTML di C# – Panduan Langkah demi Langkah
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres HTML menjadi ZIP di C# – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **cara mengompres HTML** tanpa harus menggunakan alat pihak ketiga yang berat? Mungkin Anda telah membuat web‑scraper kecil, atau Anda perlu mengirimkan situs statis sebagai satu paket tunggal untuk penggunaan offline. Dalam kedua kasus tersebut, solusinya ternyata sangat sederhana ketika Anda menggabungkan Aspose.HTML dengan dukungan ZIP bawaan .NET.  
@@ -276,8 +272,3 @@ Kami telah membahas **cara mengompres HTML** menggunakan C# dan Aspose.HTML, men
 Apa selanjutnya? Cobalah mengemas seluruh situs statis, bereksperimen dengan level kompresi yang berbeda, atau integrasikan rutinitas ini ke dalam pipeline CI yang secara otomatis membundel dokumentasi untuk distribusi offline. Langit adalah batasnya, dan kode yang kini Anda miliki adalah fondasi yang kuat.
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendala! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

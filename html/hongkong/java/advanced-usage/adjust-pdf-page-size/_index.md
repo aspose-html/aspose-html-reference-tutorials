@@ -55,10 +55,6 @@ url: /zh-hant/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 調整 PDF 頁面大小與 Aspose.HTML for Java
 
 從 HTML 產生 PDF 是發票、報告、電子書以及合規文件的常見需求。當您 **調整 PDF 頁面大小** 時，可確保最終的 PDF 與您在 HTML 中設計的版面相符，避免內容被裁切或出現不必要的空白。在本教學中，您將學習如何將 HTML 轉換為 PDF、設定自訂的 PDF 尺寸，並控制頁面是否自動擴展至最寬的元素。我們將透過完整的實作範例示範 Aspose.HTML for Java 的使用，讓您能自信地在自己的專案中變更 PDF 頁面尺寸。
@@ -233,11 +229,3 @@ A: 當然可以——可從 [Download Free Trial](https://releases.aspose.com/ht
 - [使用 Aspose Html 完整 Java 指南設定 PDF 頁面大小](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [在 Java 中將 HTML 轉換為 PDF 並設定 PDF 頁面大小與解析度](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [將 HTML 轉換為 XPS 並使用 Aspose.HTML for Java 調整 XPS 頁面大小](/html/java/advanced-usage/adjust-xps-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

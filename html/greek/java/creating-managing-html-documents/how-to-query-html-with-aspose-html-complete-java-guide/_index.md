@@ -24,10 +24,6 @@ title: Πώς να κάνετε ερωτήματα σε HTML με το Aspose.HT
 url: /el/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να ερωτήσετε html με Aspose.HTML – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να ερωτήσετε html** όταν χρειάζεται να εξάγετε συγκεκριμένα στοιχεία από μια σελίδα; Ίσως να δημιουργείτε έναν scraper, ένα test harness, ή απλώς χρειάζεται να επικυρώσετε ετικέτες εικόνας σε ένα εσωτερικό portal. Από την εμπειρία μου, ο πιο άνετος τρόπος είναι να αφήσετε μια ισχυρή βιβλιοθήκη να κάνει το σκληρό έργο, και το **Aspose.HTML for Java** ταιριάζει τέλεια.  
@@ -177,8 +173,3 @@ for (int i = 0; i < xpathImages.getLength(); i++) {
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, αφήστε ένα σχόλιο, ή εξερευνήστε άλλα θέματα Aspose.HTML όπως η τροποποίηση του DOM ή η απόδοση σε PDF. Καλή ερώτηση!  
 
 ![παράδειγμα ερωτήματος html](/images/aspose-html-query.png "παράδειγμα ερωτήματος html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

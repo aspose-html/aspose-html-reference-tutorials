@@ -51,10 +51,6 @@ title: Skapa fet kursiv teckensnitt i C# – steg‑för‑steg guide
 url: /sv/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa fet kursiv font i C# – steg‑för‑steg guide
 
 Om du behöver **skapa fet kursiv font** i C#, visar den här guiden exakt hur du gör det. Du får se ett komplett, körbart exempel som också demonstrerar hur du **skapar font i C#** med den standard .NET `Font`-klassen.
@@ -251,8 +247,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man kombinerar fonter programatiskt i C# – steg‑för‑steg‑guide](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Skapa HTML‑dokument med formaterad text och exportera till PDF – fullständig guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [konvertera docx till png – skapa zip‑arkiv c#‑handledning](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

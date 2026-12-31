@@ -23,10 +23,6 @@ title: Zipbestand maken C# – Stapsgewijze handleiding om HTML in het geheugen 
 url: /nl/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak zip‑bestand C# – Complete gids voor het zippen van HTML
 
 Heb je je ooit afgevraagd **how to zip HTML** rechtstreeks vanuit je C#‑applicatie zonder het bestandssysteem aan te raken? Je bent niet de enige. Veel ontwikkelaars hebben **create zip file C#**‑stijl nodig voor webrapporten, e‑mailbijlagen of tijdelijke opslag, en de gebruikelijke “save to disk → zip” dans voelt onhandig.  
@@ -326,8 +322,3 @@ Dat is alles — geen tijdelijke mappen, geen externe zip‑hulpmiddelen, en vol
 - **Extend the handler** om extra bestanden toe te voegen (bijv. JSON‑manifesten) naast de HTML.  
 
 Voel je vrij om te experimenteren: wijzig de HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

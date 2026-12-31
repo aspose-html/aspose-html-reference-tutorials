@@ -30,10 +30,6 @@ title: Ekstrak SVG dari HTML – Panduan Lengkap untuk Mengekspor File SVG
 url: /id/python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak SVG dari HTML – Panduan Lengkap untuk Mengekspor File SVG
 
 Pernah membutuhkan untuk **extract svg from html** tetapi tidak yakin panggilan API mana yang benar‑benar memberi Anda file bersih yang berdiri sendiri? Anda tidak sendirian. Dalam banyak proyek otomasi web SVG berada tersembunyi di dalam halaman, dan mengekstraknya sambil mempertahankan gaya asli agak membingungkan.  
@@ -158,8 +154,6 @@ Penyesuaian kecil ini memungkinkan Anda **export svg file** secara massal tanpa 
 
 Berikut adalah seluruh skrip, siap ditempatkan ke jendela ExtendScript Toolkit dan dijalankan. Ganti `YOUR_DIRECTORY` dengan folder yang berisi file HTML Anda.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -167,8 +161,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Cara Mengonversi SVG ke XPS dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Buat PDF dari SVG dengan Aspose.HTML untuk Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Tải tài liệu HTML bằng Java – Hướng dẫn toàn diện với 
 url: /vi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tài Liệu HTML Java – Hướng Dẫn Đầy Đủ với CSS & XPath Queries
 
 Bạn đã bao giờ cần **load HTML document java** nhưng không chắc API nào sẽ cung cấp cả sức mạnh của CSS‑selector và tính linh hoạt của XPath? Bạn không phải là người duy nhất. Trong nhiều dự án—trình thu thập dữ liệu, trình tạo báo cáo, hoặc trình kiểm tra nội dung đơn giản—việc có được một DOM có thể truy vấn giống như rào cản đầu tiên lớn.  
@@ -256,8 +252,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

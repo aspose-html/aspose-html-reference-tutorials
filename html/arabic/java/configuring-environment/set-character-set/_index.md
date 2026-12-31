@@ -13,10 +13,6 @@ url: /ar/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين مجموعة الأحرف في جافا باستخدام Aspose.HTML
 
 ## مقدمة
@@ -157,10 +153,3 @@ try {
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.HTML لجافا 24.12 (الأحدث وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

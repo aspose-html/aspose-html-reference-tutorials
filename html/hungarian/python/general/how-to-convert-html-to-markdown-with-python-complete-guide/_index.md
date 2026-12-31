@@ -56,10 +56,6 @@ title: Hogyan konvertáljunk HTML-t Markdown-re Python segítségével – telje
 url: /hu/python/general/how-to-convert-html-to-markdown-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t Markdown-ra Python‑ban – teljes útmutató
 
 Ha gyorsan **convert html markdown**-t kell végezni, ez a bemutató pontosan megmutatja, hogyan. Végigvezetünk egy HTML fájl betöltésén, a GitLab‑flavored Markdown kimenet beállításán, és az eredmény **html markdown file**‑ba írásán. A végére képes leszel automatizálni a konverziót bármely Python projektben.
@@ -74,7 +70,7 @@ Látni fogod, hogyan működik ugyanaz a megközelítés a **how to convert html
 * Egy bemeneti HTML fájl, amelyet konvertálni szeretnél (pl. `input.html`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Tartsd a HTML fájljaidat egy dedikált `resources/` mappában, hogy elkerüld az útvonal‑kapcsolatos meglepetéseket, amikor a szkript különböző munkakönyvtárakból fut.
@@ -276,8 +272,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [HTML konvertálása Markdown-ra Aspose.HTML Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown-ra .NET‑ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown konvertálása HTML‑re – Java útmutató PDF kimenettel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

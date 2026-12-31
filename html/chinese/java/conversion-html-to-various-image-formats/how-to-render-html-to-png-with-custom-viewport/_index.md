@@ -23,10 +23,6 @@ title: 如何使用自定义视口将 HTML 渲染为 PNG
 url: /zh/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-with-custom-viewport/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用自定义视口将 html 渲染为 PNG
 
 是否曾想过 **如何渲染 html** 并为移动优先的设计获得像素完美的 PNG？你并非唯一。无论是构建自动化视觉回归测试、为 CMS 生成缩略图，还是仅仅需要快速捕获响应式页面的快照，实时 **将 html 转换为 png** 的能力都是极大的生产力提升。
@@ -151,8 +147,3 @@ public class SandboxExample {
 准备好接受下一个挑战了吗？尝试将 PDF 而非 PNG 渲染出来，或使用 CSS 媒体查询捕获竖屏和横屏两种方向。相同的沙盒机制适用，这样你已经为一整套图像生成任务做好准备。
 
 如果遇到问题，请再次确认你使用的是最新的 Aspose.HTML JAR，并且你的 Java 运行时符合库的要求。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

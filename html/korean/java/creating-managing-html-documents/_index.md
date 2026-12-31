@@ -7,12 +7,6 @@ weight: 27
 url: /ko/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.HTML에서 HTML 문서 만들기 및 관리
 
 ## 소개
@@ -143,12 +137,6 @@ Aspose.HTML for Java를 사용하여 HTML 문자열의 문자 수를 정확히 �
 ### [Java에서 JavaScript로 HTML 생성 – 완전 단계별 가이드](./generate-html-from-javascript-in-java-complete-step-by-step/)
 Aspose.HTML for Java를 사용하여 Java에서 JavaScript를 실행하고 HTML을 생성하는 방법을 단계별로 안내합니다.
 
-
-
-
-
-
-
 ### [Java에서 XPath를 사용해 HTML 요소 개수 세기](./how-to-count-html-elements-in-java-with-xpath/)
 XPath를 활용하여 Java에서 HTML 문서의 요소 수를 정확히 계산하는 방법을 단계별로 안내합니다.
 ### [Java에서 NodeList 반복 – 완전 가이드](./iterate-over-nodelist-java-complete-guide/)
@@ -185,7 +173,6 @@ Aspose.HTML for Java를 사용하여 Computed Style을 가져오는 방법을 �
 ### [HTML 템플릿 변환 – Java 개발자를 위한 단계별 가이드](./convert-html-template-step-by-step-guide-for-java-developers/)
 Java 개발자를 위한 HTML 템플릿 변환 방법을 단계별로 안내합니다.
 
-
 ### [Java와 Aspose.HTML을 사용하여 HTML 템플릿을 최종 페이지로 변환하는 방법](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Java와 Aspose.HTML을 활용해 HTML 템플릿을 로드하고 데이터를 삽입해 최종 웹 페이지를 생성하는 단계별 가이드입니다.
 
@@ -197,9 +184,3 @@ Aspose.HTML를 사용하여 Java에서 HTML을 생성하고 저장하는 방법�
 
 ### [Java XPath 튜토리얼: HTML 파일에서 이미지 src 추출](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath 튜토리얼은 Java로 HTML 파일을 읽고, HTML 문서를 로드하며, XPath를 사용해 이미지 src를 추출하는 방법을 보여줍니다. 완전하고 실행 가능한 예제가 포함되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

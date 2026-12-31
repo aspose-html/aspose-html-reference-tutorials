@@ -69,10 +69,6 @@ title: วิธีรันสคริปต์ – execute JavaScript & extra
 url: /th/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรันสคริปต์ – เรียกใช้ JavaScript และดึงข้อมูล
 
 หากคุณต้องการ **วิธีรันสคริปต์** ที่ฝังอยู่ในหน้า HTML จากแอปพลิเคชัน Java ธรรมดา คุณมาถูกที่แล้ว หลายสถานการณ์การดึงข้อมูลหรืออัตโนมัติบนเว็บล้มเหลวเพราะข้อมูลปรากฏหลังจากที่ JavaScript ของหน้าได้ทำงานเสร็จ ในบทเรียนนี้คุณจะได้เรียนรู้วิธี **รันสคริปต์** อย่างครบถ้วนและพร้อมใช้งานในสภาพแวดล้อมการผลิต จากนั้น **ดึงองค์ประกอบด้วย id** และสุดท้าย **ดึงข้อความภายใน** โดยใช้ Aspose.HTML for Java เราจะพูดถึง **วิธีการเรียกใช้ javascript** ในสภาพแวดล้อมอื่น ๆ และทำไม **run javascript in java** จึงเป็นตัวเปลี่ยนเกมสำหรับการอัตโนมัติแบบไม่มี UI
@@ -346,11 +342,3 @@ Result after JS: Hello from JavaScript!
 - [เปิดใช้งานการรันสคริปต์ใน Java คู่มือ Aspose Html ฉบับสมบูรณ์](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [เรียกใช้ Javascript ใน Java คู่มือ Aspose Html ฉบับสมบูรณ์](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [รัน Javascript ใน Html ด้วย Aspose Html สำหรับ Java คู่มือเต็ม](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

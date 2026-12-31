@@ -26,10 +26,6 @@ title: Ορισμός Αναλογίας Pixel Συσκευής σε Java – Μ
 url: /el/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Αναλογίας Pixel Συσκευής σε Java – Μετατροπή HTML σε Κινητό
 
 Έχετε αναρωτηθεί ποτέ πώς να **ορίσετε την αναλογία pixel της συσκευής** σε Java ώστε το HTML σας να φαίνεται όπως θα ήταν σε ένα τηλέφωνο; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν προσπαθούν να **μετατρέψουν HTML σε κινητό** χωρίς πραγματική συσκευή, και καταλήγουν να μαντεύουν αν η διάταξή τους λειτουργεί πραγματικά.  
@@ -160,8 +156,3 @@ public class MobileSandbox {
 ## Συμπέρασμα
 
 Τώρα έχετε μια αξιόπιστη ροή εργασίας **ορισμού αναλογίας pixel συσκευής** που σας επιτρέπει να **μετατρέψετε HTML σε κινητό**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

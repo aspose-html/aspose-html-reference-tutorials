@@ -36,10 +36,6 @@ title: Hoe gegevens binden aan een dynamische HTML‑tabel met kolommen voor voo
 url: /nl/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe data te binden aan een dynamische HTML-tabel met kolommen voor voor- en achternaam
 
 Als je **hoe data te binden** in een tabel die groeit met elk record, laat deze gids een volledige oplossing zien. Je zult zien hoe je een dynamische HTML-tabel genereert, tabelrijen vult en de voor‑ en achternaam van elke persoon weergeeft zonder repetitieve markup te schrijven.
@@ -318,8 +314,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe CSS toe te voegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hoe de HTML‑documentboom te bewerken in Aspose.HTML voor Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hoe JavaScript in te schakelen in Aspose HTML – HTML laden & tekst ophalen](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

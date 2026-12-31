@@ -48,10 +48,8 @@ schemas:
       the generated ZIP with a library like `System.IO.Compression.ZipFile` and set
       a password.'
     question: Can I encrypt the ZIP archive?
-  - answer: 'Aspose.HTML 23.12 and later support .NET 6, .NET 7, and .NET Framework
-      4.6.2+. Check the NuGet package page for the exact matrix. --- ## Conclusion
-      You now have a complete, production‑ready method to **save HTML as ZIP** using
-      Aspose.HTML in C#. By creating a custom `ResourceHandler` you control exa'
+  - answer: Aspose.HTML 23.12 and later support .NET 6, .NET 7, and .NET Framework
+      4.6.2+. Check the NuGet package page for the exact matrix.
     question: What .NET versions are supported?
   type: FAQPage
 tags:
@@ -61,10 +59,6 @@ tags:
 title: Jak uložit HTML jako ZIP archiv pomocí Aspose.HTML v C#
 url: /cs/net/html-extensions-and-conversions/how-to-save-html-as-zip-archive-using-aspose-html-in-c/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak uložit HTML jako ZIP archiv pomocí Aspose.HTML v C#
 
@@ -321,8 +315,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vlastní manipulátor zdrojů v C# – Tutoriál převodu HTML do ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Jak uložit HTML v C# – Vlastní manipulátory zdrojů a ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Nastavit DPI zařízení Aspose v Javě – Kompletní průvodce sandboxe
 url: /cs/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Java Sandbox tutoriál
 
 Už jste se někdy zamýšleli, jak **set device dpi aspose** při renderování webové stránky v Javě? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují, aby renderovaná stránka vypadala přesně tak, jako by byla na skutečné obrazovce – zejména když DPI ovlivňuje výpočty rozvržení.  
@@ -197,8 +193,6 @@ Jste připraveni na další krok? Zkuste renderovat stránku využívající CSS
 
 Pokud narazíte na potíže, zanechte komentář níže nebo se podívejte do dokumentace Aspose.HTML for Java – všechno, co potřebujete, je už zde. Šťastné kódování!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -206,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 如何在 HTML 转 PDF 转换中使用沙箱 – 完整 Java 指南
 url: /zh/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用沙箱进行 HTML‑to‑PDF 转换 – 完整 Java 指南
 
 是否曾想过在需要将网页转换为 PDF 且不想让主应用程序暴露于风险脚本时 **如何使用沙箱**？你并不孤单。许多开发者在尝试 **将 HTML 转换为 PDF** 时会卡住，并担心恶意的 JavaScript 或意外的网络请求。
@@ -154,8 +150,6 @@ Conversion.convert(
 
 程序执行完毕后，你将在 `output` 文件夹中看到 `responsive.pdf`。使用任意 PDF 查看器打开，你应当看到 `responsive.html` 在 1280 × 800 虚拟屏幕、DPI 系数为 2.0 的环境下渲染出的完整布局。所有图片、字体和 CSS 媒体查询都会遵循我们之前 **设置的视口大小** 与 **自定义用户代理**。
 
-![如何使用沙箱 示例图](https://example.com/images/sandbox-diagram.png "如何使用沙箱")
-
 *图片说明：* 如何使用沙箱 – 沙箱工作流示意图
 
 ## 第 5 步 – 完整可运行示例
@@ -238,8 +232,3 @@ public class SandboxExample {
 - [如何使用 Aspose.HTML 为 HTML‑to‑PDF Java 配置字体](/html/english/java/configuring-environment/configure-fonts/)
 - [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

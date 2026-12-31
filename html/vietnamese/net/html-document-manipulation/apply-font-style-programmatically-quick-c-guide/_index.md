@@ -24,10 +24,6 @@ title: Áp dụng kiểu phông chữ bằng lập trình – Hướng dẫn nha
 url: /vi/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng kiểu phông chữ bằng mã – Hướng dẫn nhanh C#
 
 Bạn đã bao giờ cần **áp dụng kiểu phông chữ** cho một phần tử UI nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn này khi lần đầu làm việc với định dạng văn bản động. Tin tốt là gì? Chỉ trong vài phút, bạn sẽ biết chính xác cách thay đổi giao diện của một label, loại bỏ gạch chân khỏi văn bản, và đặt văn bản in đậm bằng mã mà không phải lục lọi tài liệu vô tận.
@@ -231,10 +227,3 @@ Tiếp theo bạn muốn làm gì? Hãy thử kết hợp cách tiếp cận nà
 Nếu bạn thấy **bài hướng dẫn định dạng văn bản** này hữu ích, hãy để lại bình luận hoặc chia sẻ các biến thể của bạn. Chúc lập trình vui vẻ, và mong UI của bạn luôn hiển thị đúng như mong muốn!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

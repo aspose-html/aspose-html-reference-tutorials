@@ -36,10 +36,6 @@ title: Cara membuat gambar dari HTML menggunakan Aspose.HTML di C#
 url: /id/net/generate-jpg-and-png-images/how-to-create-image-from-html-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar dari HTML menggunakan Aspose.HTML di C#
 
 Jika Anda perlu **membuat gambar dari HTML** dalam aplikasi .NET, panduan ini menunjukkan langkah‑langkah tepat dengan Aspose.HTML. Anda akan belajar cara **merender HTML ke gambar**, memilih PNG sebagai format output, dan mengontrol dimensi output sehingga gambar terlihat persis seperti yang Anda harapkan.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial HTML ke Gambar – Render HTML ke PNG di C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Buat PNG dari HTML dengan Aspose.Html – Panduan Langkah‑per‑Langkah](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

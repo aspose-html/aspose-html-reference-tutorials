@@ -68,10 +68,6 @@ title: C# में HTML को इमेज में रेंडर करे
 url: /hi/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को इमेज में रेंडर करें – Complete Aspose.HTML Guide
 
 क्या आपको कभी **render HTML to image** करने की ज़रूरत पड़ी लेकिन आप नहीं जानते थे कि कौन‑सी लाइब्रेरी आपको पिक्सेल‑परफेक्ट परिणाम देगी? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे लाइव वेब पेज को रिपोर्ट, थंबनेल या ई‑मेल प्रीव्यू के लिए PNG में बदलने की कोशिश करते हैं।
@@ -201,8 +197,6 @@ After running the program, you’ll find `rendered_page.png` inside the `output`
 
 ![Screenshot of the rendered PNG file showing the output of render html to image process](/images/rendered_page_example.png "render html to image example")
 
-*(Alt text uses the primary keyword for SEO.)*
-
 ## Common Questions & Edge Cases
 
 - **What if the page contains JavaScript?**  
@@ -233,7 +227,6 @@ Ready for the next step? Try swapping the output format to PDF, experiment with 
 
 Got questions, or spotted a tricky edge case? Drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -241,8 +234,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose का उपयोग करके HTML को PNG में रेंडर कैसे करें – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML के साथ .NET में HTML को PNG के रूप में रेंडर करें](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

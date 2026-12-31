@@ -44,10 +44,6 @@ title: Hoe Aspose te gebruiken – HTML naar Markdown converteren en links extra
 url: /nl/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose te gebruiken – HTML naar Markdown converteren en links extraheren
 
 Heb je je ooit afgevraagd **hoe je Aspose** kunt gebruiken om een rommelige HTML-pagina om te zetten in een net Markdown‑bestand? Je bent niet de enige. Veel ontwikkelaars moeten alleen de links en alinea's uit een HTML‑document halen — denk aan het scrapen van een blog voor een nieuwsbrief of het bouwen van een static site generator. Het goede nieuws? Aspose.HTML voor Python maakt het een fluitje van een cent.
@@ -59,7 +55,7 @@ In deze tutorial lopen we stap voor stap door het converteren van een HTML‑bes
 ## Vereisten
 
 - Python 3.8 of nieuwer  
-- `aspose.html`‑pakket (installeren via `pip install aspose-html`)  
+- `aspose.html`‑pakket (installeren via `pip install aspose-html-net`)  
 - Een invoer‑HTML‑bestand (`input.html`) dat je wilt verwerken  
 - Schrijfrechten voor de doelmap  
 
@@ -70,7 +66,7 @@ Laten we nu de handen uit de mouwen steken.
 Allereerst heb je de Aspose.HTML‑bibliotheek nodig. Het is een commercieel product, maar een gratis proefversie werkt prima voor leerdoeleinden.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Na installatie importeer je de klassen die we gaan gebruiken:
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

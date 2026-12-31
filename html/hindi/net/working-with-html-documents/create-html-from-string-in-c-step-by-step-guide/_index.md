@@ -24,10 +24,6 @@ title: C# में स्ट्रिंग से HTML बनाएं – च
 url: /hi/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में स्ट्रिंग से HTML बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी .NET एप्लिकेशन में **स्ट्रिंग से HTML बनाना** पड़ा है और आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे डायनामिक पेज, ईमेल बॉडी या PDF‑तैयार मार्कअप तुरंत जेनरेट करना चाहते हैं। अच्छी खबर? Aspose.HTML के साथ आप एक कच्ची स्ट्रिंग को पूर्ण HTML दस्तावेज़ में बदल सकते हैं, यह तय कर सकते हैं कि इसे कैसे सेव किया जाए, और यहाँ तक कि परिणाम को सीधे मेमोरी स्ट्रीम में पाइप कर सकते हैं। इस ट्यूटोरियल में हम पूरे प्रोसेस को देखेंगे—**HTML को कैसे सेव करें**, **HTML को स्ट्रीम में कैसे बदलें**, और `HtmlSaveOptions` का उपयोग करके **कस्टम रिसोर्स हैंडलर** को कैसे जोड़ें।
@@ -42,8 +38,6 @@ url: /hi/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 - Visual Studio, Rider, या कोई भी एडिटर जो आपको पसंद हो।
 
 बस इतना ही। कोई अतिरिक्त सर्विस नहीं, कोई बाहरी फ़ाइल नहीं, सिर्फ कोड।
-
-![स्ट्रिंग से HTML बनाने, उसे सेव करने और स्ट्रीम में पाइप करने की प्रक्रिया का चित्रण](placeholder-image.png "स्ट्रिंग से HTML बनाने की प्रवाह चित्र")
 
 ## चरण 1 – प्रोजेक्ट सेट अप करें और Aspose.HTML इंस्टॉल करें
 
@@ -217,8 +211,3 @@ A: हाँ। `saveOptions.EmbeddedResources = true;` सेट करें �
 ### TL;DR
 
 अब आप जानते हैं कि C# में **स्ट्रिंग से HTML कैसे बनाएं**, **HTML को कैसे सेव करें**, **HTML को स्ट्रीम में कैसे बदलें**, और `Aspose.HtmlSaving.HtmlSaveOptions` के माध्यम से **कस्टम रिसोर्स हैंडलर** को कैसे प्लग‑इन करें। कोड पूरी तरह चलाने योग्य है, व्याख्याएँ *क्या* और *क्यों* दोनों को कवर करती हैं, और आपके पास वास्तविक‑दुनिया के एज केसों के लिए टिप्स भी हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

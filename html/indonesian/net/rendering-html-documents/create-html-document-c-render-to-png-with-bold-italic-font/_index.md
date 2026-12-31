@@ -23,10 +23,6 @@ title: Buat dokumen HTML C# – Render ke PNG dengan font tebal miring
 url: /id/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen HTML C# – Render ke PNG dengan Font Tebal Miring
 
 Pernah bertanya-tanya bagaimana cara **create HTML document C#** dan langsung mendapatkan PNG darinya? Anda bukan satu-satunya. Banyak pengembang menemui kendala ketika mereka perlu **render HTML to PNG** untuk thumbnail email, dasbor pelaporan, atau sekadar pratinjau cepat.  
@@ -160,8 +156,3 @@ Kami baru saja mendemonstrasikan cara **create HTML document C#**, mengonfiguras
 Apa selanjutnya? Coba ganti `<div>` dengan halaman HTML lengkap, bereksperimen dengan nilai `DpiX/DpiY` yang berbeda untuk output resolusi tinggi, atau hubungkan kode ke endpoint ASP.NET yang mengembalikan PNG secara langsung. Kemungkinannya hampir tak terbatas.
 
 Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

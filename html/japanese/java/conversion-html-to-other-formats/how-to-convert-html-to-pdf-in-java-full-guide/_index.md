@@ -19,10 +19,6 @@ title: JavaでHTMLをPDFに変換する方法 – 完全ガイド
 url: /ja/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをPDFに変換する方法 – 完全ガイド
 
 無限に続くフォーラムスレッドを探さずに **how to convert html to pdf** を知りたくなったことはありませんか？ あなたは一人ではありません。多くの開発者は、ウェブページを印刷可能なPDFに変換する信頼できる方法が必要になると壁にぶつかります。特に、**add page numbers pdf** を追加し、レイアウトをそのまま保ちたい場合はなおさらです。
@@ -37,8 +33,6 @@ url: /ja/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-jav
 - 好きな IDE（IntelliJ、Eclipse、VS Code など、使いやすいものを選んでください）。
 
 それだけです。余計なビルドツールもサーバーも不要で、純粋な Java と Aspose ライブラリだけで完結します。
-
-![how to convert html to pdf example](placeholder-image.png){alt="how to convert html to pdf"}
 
 ## ステップ 1: HTML ドキュメントの読み込み – **how to convert html to pdf** のコア
 
@@ -170,8 +164,3 @@ HTMLDocument htmlDoc = new HTMLDocument(rawHtml);
 コードを実際に動かし、ヘッダー/フッターの HTML を調整し、さまざまなページサイズで実験してみてください。試せば試すほど、Java における PDF 生成に慣れ親しめます。
 
 実装中に問題が発生したり、さらなる機能拡張のアイデアがあれば、遠慮なく下のコメント欄に書き込んでください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

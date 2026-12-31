@@ -36,10 +36,6 @@ title: Πώς να αποθηκεύσετε HTML ως πακέτο ZIP χρησ�
 url: /el/net/html-extensions-and-conversions/how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε HTML ως πακέτο ZIP χρησιμοποιώντας το Aspose.HTML σε C#
 
 Αν χρειάζεστε **how to save html** μαζί με τις εικόνες, το CSS και το JavaScript του για χρήση εκτός σύνδεσης, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Στο τέλος του άρθρου θα μπορείτε να **convert html to zip**, **save html as zip**, και **export html** από τη μνήμη χωρίς να αγγίξετε το σύστημα αρχείων.
@@ -226,8 +222,3 @@ Happy coding!
 - [Πώς να συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Αποθήκευση HTML ως ZIP – Πλήρης C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα In‑Memory](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

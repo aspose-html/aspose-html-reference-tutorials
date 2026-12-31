@@ -31,10 +31,6 @@ title: ResourceHandlingOptions‑Instanz für das Laden von HTML erstellen
 url: /de/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ResourceHandlingOptions‑Instanz für HTML‑Laden erstellen
 
 Haben Sie sich schon einmal gefragt, wie man **eine ResourceHandlingOptions‑Instanz erstellt**, damit eine riesige HTML‑Seite Ihren Parser nicht zum Absturz bringt? Sie sind nicht allein – große Dokumente mit verschachtelten Skripten, Frames oder Includes können schnell aus einem einfachen Scrape einen Alptraum machen.  
@@ -166,14 +162,8 @@ Bereit für den nächsten Schritt? Ändern Sie das Tiefen‑Limit, schalten Sie 
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gern, geben dem Repository einen Stern oder hinterlassen Sie einen Kommentar mit Ihren eigenen Tipps. Viel Spaß beim Parsen!
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

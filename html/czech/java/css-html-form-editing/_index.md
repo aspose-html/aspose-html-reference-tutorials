@@ -7,10 +7,6 @@ weight: 21
 url: /cs/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS a HTML úpravy formulářů s Aspose.HTML pro Javu
 
 ## Zavedení
@@ -46,11 +42,6 @@ Naučte se načíst a analyzovat CSS přímo z HTML souborů pomocí Aspose.HTML
 
 ### [Získání vypočítaného stylu Java – Extrakce barvy pozadí z HTML](./get-computed-style-java-extract-background-color-from-html/)
 Naučte se pomocí Aspose.HTML pro Java získat vypočítané styly a extrahovat barvu pozadí z HTML dokumentu.
-
-
-
-
-
 
 ### [Získání vypočteného stylu prvku v Javě – Kompletní krok‑za‑krokem průvodce](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.HTML pro Javu získat vypočtené CSS styly konkrétního HTML elementu krok po kroku.
@@ -131,10 +122,3 @@ Kompletní průvodce získáním CSS stylů z HTML elementu v Javě pomocí Aspo
 
 ### [Jak načíst CSS a získat barvu pozadí z HTML souboru v Javě](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Jak číst CSS v Javě a získat barvu pozadí z elementu. Naučte se parsovat HTML soubor, získat styl elementu a přečíst barvu pozadí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

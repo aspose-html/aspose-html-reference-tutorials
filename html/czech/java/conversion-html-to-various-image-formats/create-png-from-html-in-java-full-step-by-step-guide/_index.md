@@ -23,10 +23,6 @@ title: Vytvoření PNG z HTML v Javě – Kompletní krok‑za‑krokem průvodc
 url: /cs/java/conversion-html-to-various-image-formats/create-png-from-html-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z HTML v Javě – Kompletní krok za krokem průvodce
 
 Už jste někdy potřebovali **vytvořit PNG z HTML** v Javě, ale nevedeli ste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na stejnou překážku, když se snaží převést dynamické webové úryvky na statické obrázky.  
@@ -161,8 +157,3 @@ S těmito kroky můžete také **render HTML to PNG** pro e‑maily, reporty neb
 Jste připraveni na další výzvu? Zkuste převést celý webový adresář, nebo experimentujte s PDF výstupem výměnou `ImageRenderDevice` za `PdfRenderDevice`. Principy jsou stejné a Aspose.HTML API to usnadňuje.
 
 Pokud narazíte na potíže, zanechte komentář níže – šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

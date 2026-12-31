@@ -50,10 +50,6 @@ title: HTML'yi ZIP'e Kaydet – Tam Aspose.Html Rehberi
 url: /tr/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP'e Kaydet – Tam Aspose.Html Kılavuzu
 
 HTML'yi **ZIP'e kaydetmeniz** gerektiğinde ama hangi API'yi seçeceğinizden emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok geliştirici, bir HTML sayfasını resimleri, CSS ve betikleriyle birlikte tek bir arşive paketlemeye çalışırken bir duvara çarpar. İyi haber? Aspose.Html bunu çocuk oyuncağı haline getiriyor ve küçük bir özel `ResourceHandler` ile **zip arşiv akışı oluşturabilirsiniz** anında.
@@ -71,8 +67,6 @@ Bu öğreticide, **HTML'yi ZIP'e kaydetmenin** tam ve çalıştırılabilir bir 
 **Önkoşullar** – .NET 6+ (veya .NET Framework 4.6+), Aspose.Html for .NET kütüphanesi ve temel C# bilgisine ihtiyacınız olacak. Başka bir üçüncü‑taraf aracı gerekmiyor.
 
 ---
-
-![Diagram showing the flow of saving HTML to zip](https://example.com/images/save-html-to-zip-diagram.png "save html to zip example diagram")
 
 ## HTML'yi ZIP'e Kaydet – Adım‑Adım Genel Bakış
 
@@ -281,8 +275,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

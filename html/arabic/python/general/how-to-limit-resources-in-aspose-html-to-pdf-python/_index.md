@@ -49,10 +49,6 @@ title: كيفية تقييد الموارد في Aspose HTML إلى PDF (Python)
 url: /ar/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقييد الموارد في Aspose HTML إلى PDF (Python)
 
 هل تساءلت يومًا **كيف تقيّد الموارد** عند تحويل صفحة ويب ضخمة إلى ملف PDF منظم؟ لست وحدك—العديد من المطورين يواجهون مشكلة عندما تتسلل ملفات CSS الخارجية أو الصور أو السكريبتات إلى مستويات أعمق مما هو متوقع، مما يسبب زيادة حجم الملف أو حتى فشل التحويل.  
@@ -76,7 +72,7 @@ url: /ar/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 أولًا، إذا لم تقم بذلك بعد، احصل على الحزمة من PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لعزل الاعتمادات. هذا يمنع تعارض الإصدارات، خاصةً إذا كنت تتعامل مع مكتبات PDF متعددة.
@@ -257,11 +253,6 @@ python convert.py
 
 هل لديك أسئلة أو موقع معقد يرفض التعاون؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة!  
 
-
-
-![مخطط يوضح كيفية تقييد الموارد في تحويل Aspose HTML إلى PDF](image-placeholder.png)
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -269,8 +260,3 @@ python convert.py
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

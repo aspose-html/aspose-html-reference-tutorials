@@ -19,10 +19,6 @@ title: 在 C# 中將 docx 轉換為 png – 完整逐步指南
 url: /zh-hant/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 docx 轉換為 png – 完整步驟指南
 
 有沒有想過如何在不使用龐大的 Office interop 的情況下 **convert docx to png**？你並不是唯一有此需求的人。在許多網路服務或微服務中，你需要一種輕量化的方式將 *render a Word document* 轉成影像，而使用純 C# 來完成可保持部署簡單。
@@ -224,8 +220,3 @@ All done! Check YOUR_DIRECTORY for the two PNG files.
   它們是獨立的旗標。你可以在同一個 `ImageRenderingOptions` 實例中，同時設定 `UseAntialiasing = true` **以及** 提供 `UseHinting = true` 的 `TextOptions` 以同時啟用兩者。
 
 ## 結論
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

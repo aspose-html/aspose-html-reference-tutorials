@@ -23,10 +23,6 @@ title: Benutzer‑Agent für headless HTML‑Rendering festlegen – Vollständi
 url: /de/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # User Agent für Headless HTML Rendering festlegen – Vollständige Anleitung
 
 Haben Sie jemals **User Agent setzen** müssen, während Sie eine Seite gescrapt haben, waren sich aber nicht sicher, wie sich das auf die gerenderte Seite auswirkt? Sie sind nicht allein. In vielen Headless‑Szenarien entscheidet der Server, welches HTML er basierend auf dem UA‑String sendet, sodass das richtige Setzen den Unterschied zwischen einer leeren Seite und dem tatsächlich benötigten Inhalt ausmachen kann.
@@ -193,8 +189,3 @@ Sie wissen jetzt, wie man **User Agent setzt** für zuverlässiges **Headless HT
 Versuchen Sie als Nächstes, die URL durch eine Seite zu ersetzen, die basierend auf dem UA‑String unterschiedliche Inhalte liefert, oder experimentieren Sie mit höheren DPI‑Werten, um zu sehen, wie sich CSS‑Layouts verschieben. Sie können auch die Überladungen von `HTMLDocument.save` der Bibliothek erkunden, um PDFs zu erzeugen – ein weiterer praktischer Weg, gerenderte Seiten zu archivieren.
 
 Viel Spaß beim Coden, und möge Ihr Scraper unentdeckt bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

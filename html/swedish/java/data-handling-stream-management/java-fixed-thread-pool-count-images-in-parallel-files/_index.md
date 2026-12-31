@@ -23,10 +23,6 @@ title: 'java fast trådpool: Räkna bilder i parallella filer'
 url: /sv/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Parallell bildräkningstutorial
 
 Har du någonsin funderat på hur du kan **java fixed thread pool** dig igenom dussintals HTML‑filer och snabbt få en bildräkning? Kanske har du stirrat på en katalog med sidor, tänkt ”Jag behöver veta hur många `<img>`‑taggar varje fil har”, och sedan insett att en enkeltrådad loop skulle ta evigheter.  
@@ -250,8 +246,3 @@ Vi har just gått igenom ett komplett, självständigt exempel som visar hur ett
 Kör det, justera trådräknaren, och kanske lägg till en CSV‑export av resultaten. Himlen är gränsen när du kombinerar en solid samtidighetsgrund med ett praktiskt bibliotek som Aspose.HTML. Happy coding!  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

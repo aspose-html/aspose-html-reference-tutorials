@@ -25,10 +25,6 @@ title: Imposta la dimensione della pagina PDF in Java – Guida Java HTML a PDF
 url: /it/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la dimensione della pagina PDF in Java – Guida Java HTML a PDF
 
 Ti è mai capitato di dover **impostare la dimensione della pagina PDF** da Java ma non eri sicuro di quale chiamata API utilizzare? Non sei il solo. In molti progetti il PDF finale appare schiacciato o allungato perché le dimensioni predefinite della pagina non corrispondono al layout HTML originale.
@@ -211,10 +207,3 @@ Pronto per il passo successivo? Prova a sostituire la dimensione **A4** con **le
 - **Set A4 Page Size** – Approfondisci le dimensioni di pagina personalizzate per fatture o ricevute.  
 
 Se incontri problemi, lascia un commento qui sotto. Buon coding e goditi i tuoi PDF perfettamente dimensionati! 
-
-![Esempio di impostazione della dimensione della pagina PDF](https://example.com/images/set-pdf-page-size.png "imposta dimensione pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

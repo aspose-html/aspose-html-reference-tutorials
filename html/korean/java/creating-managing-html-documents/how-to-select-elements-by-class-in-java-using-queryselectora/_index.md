@@ -34,10 +34,8 @@ schemas:
       Libraries such as **HTMLUnit** or **jodd-lagarto** provide similar methods.
       The pattern shown here—load, select with CSS, iterate—remains the same.
     question: Can I use `querySelectorAll` without jsoup?
-  - answer: 'After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
-      and then write the document back to disk with `Files.writeString`. ## Conclusion
-      You now know how to **select elements by class**, **read HTML from file**, **find
-      external links**, and **iterate a NodeList in Java** using `qu'
+  - answer: After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
+      and then write the document back to disk with `Files.writeString`.
     question: What if I need to modify the links instead of just printing them?
   type: FAQPage
 tags:
@@ -47,10 +45,6 @@ tags:
 title: Java에서 querySelectorAll을 사용하여 클래스별 요소 선택하는 방법
 url: /ko/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java에서 querySelectorAll을 사용하여 클래스별 요소 선택하기
 
@@ -244,8 +238,3 @@ A: 각 `Element`를 얻은 후 `link.attr("href", "newUrl")`를 호출하고, `F
 - [Java에서 HTML 쿼리하기 – 요소 선택, 속성으로 필터링 및 텍스트 가져오기](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [NodeList Java 반복 – HTML 읽기 및 이미지 src 가져오기](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Rendu d'image HTML en C# – Guide complet d'Aspose.Html
 url: /fr/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu d'image HTML en C# – Guide complet Aspose.Html
 
 Vous avez déjà eu besoin de **render HTML image** à partir d'un extrait de balisage mais vous ne saviez pas quelle API choisir ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient de transformer du HTML dynamique en PNG ou JPEG à la volée. La bonne nouvelle ? Aspose.Html rend cela très simple, et vous pouvez même brancher un gestionnaire personnalisé pour contrôler où les ressources sont placées.
@@ -257,10 +253,3 @@ Nous venons de vous montrer comment **render HTML image** en C# avec Aspose.Html
 Prêt pour le prochain défi ? Essayez de remplacer `ImageSaveOptions` par JPEG pour des fichiers plus petits, ou explorez `PdfRendererSettings` pour intégrer des polices afin de respecter la conformité PDF/A. Vous pouvez également brancher `MyHandler` dans un point de terminaison d'API Web pour renvoyer des images à la demande—parfait pour les services de miniatures ou les pipelines de rendu d'e‑mail.
 
 Si vous rencontrez un problème ou avez des idées d'amélioration, n'hésitez pas à laisser un commentaire. Bon codage, et profitez de la transformation du HTML en pixels !
-
-![Diagramme montrant le flux de rendu d'image HTML](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Java에서 CSS 속성 값 가져오기 – Aspose.HTML 완전 가이드
 url: /ko/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 CSS 속성 값 가져오기 – Aspose.HTML 완전 가이드
 
 Java에서 **CSS 속성 값을 가져와야** 하는데 어떤 API를 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 웹 스크래퍼, PDF 렌더러, UI 테스트 하네스를 만들 때 요소의 너비와 같은 계산된 스타일을 가져오면 많은 추측을 없앨 수 있습니다. 이번 튜토리얼에서는 **element width java**를 가져오는 방법, CSS 속성을 읽는 방법, 그리고 Aspose.HTML을 사용해 계산된 스타일 객체를 다루는 방법을 실습 예제로 보여드립니다.
@@ -117,7 +113,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Step‑by‑Step Implementation
 
-아래에서는 전체 과정을 다섯 단계로 나누어 설명합니다. 각 단계는 주요 키워드를 포함한 H2 제목으로 구성돼 SEO 요구사항을 만족합니다.
+아래에서는 전체 과정을 다섯 단계로 나누어 설명합니다.
 
 ### Step 1: Create an HTML Document to **Get CSS Property Value**
 
@@ -288,8 +284,3 @@ Background color: rgb(255, 255, 0)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

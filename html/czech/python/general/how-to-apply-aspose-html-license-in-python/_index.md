@@ -62,10 +62,6 @@ title: Jak použít licenci Aspose HTML v Pythonu
 url: /cs/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak aplikovat licenci Aspose HTML v Pythonu
 
 Pokud potřebujete **aplikovat licenci Aspose HTML** v projektu Python, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný skript, který aktivuje licenci Aspose.HTML pro .NET, a dozvíte se, proč je každý řádek důležitý.
@@ -77,7 +73,7 @@ Aplikace licence je prvním krokem, než můžete použít jakékoli funkce Aspo
 Než začnete, ujistěte se, že máte:
 
 - Python 3.8 nebo novější nainstalovaný.
-- Balíček **Aspose.HTML for .NET** nainstalovaný pomocí `pip install aspose-html`.
+- Balíček **Aspose.HTML for .NET** nainstalovaný pomocí `pip install aspose-html-net`.
 - Platný soubor licence Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).
 - Základní znalost import systému v Pythonu.
 
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [jak načíst licenci v Aspose.HTML Python – Kompletní krok‑za‑krokem průvodce](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [Jak nastavit licenci Aspose – Kompletní průvodce pro Python](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [Konfigurace licencování Aspose HTML v Pythonu – Kompletní průvodce](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java로 HTML에서 스크립트를 제거하는 방법 – 완전 가이�
 url: /ko/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 스크립트 제거하기 – 완전 가이드
 
 방금 가져온 페이지에서 **스크립트를 제거하는 방법**이 궁금했나요? 뉴스 애그리게이터를 위해 데이터를 수집하거나, 오프라인 분석을 위해 사이트의 깨끗한 복사본이 필요할 수도 있습니다. 좋은 소식은 몇 줄의 Java 코드와 Aspose.HTML 라이브러리만 있으면 HTML에서 JavaScript를 제거하고, URL에서 HTML을 로드하며, NodeList의 모든 노드를 문서 구조를 깨뜨리지 않고 순회할 수 있다는 것입니다.
@@ -176,8 +172,3 @@ NodeList iframes = document.querySelectorAll("iframe");
 다음 도전 과제가 준비되셨나요? 예제에 인라인 이벤트 핸들러 제거를 추가하거나 허용된 태그 화이트리스트와 결합해 완전한 HTML 정제 기능을 구현해 보세요. 가능성은 무한하며, 이제 탄탄한 기반을 갖추었습니다.
 
 행복한 코딩 되시고, 여러분의 HTML이 언제나 스크립트 없이 깨끗하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

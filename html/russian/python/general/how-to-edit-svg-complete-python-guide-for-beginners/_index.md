@@ -58,10 +58,6 @@ title: Как редактировать SVG — Полное руководст
 url: /ru/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать SVG – Полное руководство по Python для начинающих
 
 Когда‑нибудь задумывались **как редактировать SVG** без открытия графического редактора? Возможно, вам нужно быстро изменить цвет иконки или сгенерировать партию кастомных логотипов для маркетинговой кампании. Хорошая новость: всё это и даже больше можно сделать напрямую из Python. В этом руководстве мы пройдем процесс загрузки SVG, изменения его цвета заливки и рассмотрим несколько дополнительных приёмов для надёжного python‑SVG‑манипулирования.
@@ -279,8 +275,3 @@ if __name__ == "__main__":
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara merender HTML ke PNG di Java – Panduan Lengkap
 url: /id/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merender HTML ke PNG di Java – Panduan Lengkap
 
 Pernah bertanya-tanya **cara merender HTML** langsung ke file gambar tanpa membuka browser? Mungkin Anda membutuhkan thumbnail untuk email, atau snapshot cepat dari laporan dinamis. Bagaimanapun, masalahnya sama: Anda memiliki beberapa markup, mungkin dengan CSS Grid, dan Anda menginginkan PNG yang terlihat persis seperti yang dirender browser.
@@ -146,8 +142,6 @@ Di balik layar Aspose.HTML mem-parsing markup, membangun DOM, menerapkan CSS, da
 ## Langkah 5: Verifikasi Hasil (Apa yang Diharapkan)
 
 Jalankan program dari IDE Anda atau via `java -cp ...` dan lihat `output/cssGrid.png`. Anda harus melihat persegi panjang 400 × 200 px dengan dua sel berwarna berlabel “A” dan “B”, dipisahkan oleh celah 10 pixel, semua dibatasi oleh garis gelap.
-
-![contoh cara merender html ke PNG](https://example.com/assets/cssGrid.png "Hasil merender HTML ke PNG menggunakan Aspose.HTML")
 
 *Teks alternatif:* **cara merender html** contoh yang menunjukkan CSS Grid yang dirender sebagai PNG.
 
@@ -269,8 +263,3 @@ Kami telah membahas **cara merender HTML** menjadi gambar PNG di Java menggunaka
 Siap untuk tantangan berikutnya? Coba render dokumen HTML multi‑halaman menjadi serangkaian PNG, atau bereksperimen dengan output PDF dengan mengganti `SaveFormat.PNG` dengan `SaveFormat.PDF`. API yang sama membuatnya mudah.
 
 Jika Anda menemukan panduan ini bermanfaat, bagikan, tinggalkan komentar dengan kasus penggunaan Anda, atau jelajahi fitur pemrosesan HTML lain dari Aspose seperti konversi PDF dan manipulasi DOM. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

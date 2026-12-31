@@ -33,10 +33,6 @@ title: Python'da HTML yüklerken kaynak işleme yapılandırması
 url: /tr/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Python'da yüklerken kaynak işleme yapılandırması
 
 Eğer bir HTML dönüşüm hattı için **kaynak işleme yapılandırması** yapmanız gerekiyorsa, bu kılavuz Python'da Aspose.HTML kullanarak bunu tam olarak nasıl yapacağınızı gösterir. Ayrıca **Python'da bir HTML belgesi yüklemenin** en güvenilir yolunu öğreneceksiniz, böylece kaynak çok sayıda harici kaynak içerdiğinde bile kodunuz güvenli bir şekilde çalışır.
@@ -49,7 +45,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
 * Aktif bir Aspose.HTML for Python lisansı (veya ücretsiz deneme) – lisansı Aspose web sitesinden alabilirsiniz.
-* `pip install aspose-html` komutuyla kurulmuş `aspose-html` paketi.
+* `pip install aspose-html-net` komutuyla kurulmuş `aspose-html` paketi.
 * İşlemek istediğiniz `input.html` dosyasını içeren bir klasör.
 
 Bu gereksinimler minimum düzeydedir; kılavuz herhangi bir IDE veya editörde çalışır.
@@ -181,8 +177,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [How to use resource options with Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [How to Save HTML Document with Resource Limits – Complete Python Guide](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية الحصول على النمط في جافا – تحميل HT
 url: /ar/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على النمط في Java – تحميل HTML واستخدام query selector
 
 هل تساءلت يوماً **كيف تحصل على النمط** لعنصر عندما تقوم بتحليل HTML باستخدام Java؟ ربما تقوم بإنشاء أداة استخراج، أو أداة اختبار، أو تحتاج فقط إلى التحقق من الإشارات البصرية في صفحة مُولَّدة. الخبر السار هو أن Aspose.HTML يجعل ذلك سهلًا للغاية. في هذا الدرس سنستعرض تحميل مستند HTML، واستخدام **مثال على query selector**، وأخيرًا قراءة **خاصية background-color** لعنصر `<div>`. لا سحر، فقط كود Java واضح يمكنك نسخه‑ولصقه وتشغيله.
@@ -178,8 +174,3 @@ Computed background‑color: rgb(255, 87, 51)
 أنت الآن تعرف **كيفية الحصول على النمط** لأي عنصر عندما **load html document** باستخدام Aspose.HTML، وتشغيل **مثال query selector**، واستخراج **خاصية background-color**. الكود مستقل، يعمل على أي JDK حديث، ويتعامل بأناقة مع العناصر المفقودة أو الأنماط غير المعرفة. من هنا يمكنك توسيع النهج للحصول على أحجام الخطوط، الهوامش، أو حتى القيم المحسوبة بعد تنفيذ JavaScript (Aspose.HTML يدعم أيضًا تقييم السكريبتات).  
 
 جرّبه، عدّل المحدد، واكتشف ما هي الكنوز الأخرى في CSS. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

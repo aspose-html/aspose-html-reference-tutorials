@@ -15,10 +15,6 @@ url: /sv/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera teckensnitt för HTML‑to‑PDF Java med Aspose.HTML
 
 ## Introduktion
@@ -194,10 +190,3 @@ A: Den tillfälliga licensen tar bort 10‑sidorsgränsen och vattenstämpeln so
 **Senast uppdaterad:** 2026-04-05  
 **Testat med:** Aspose.HTML for Java 24.12 (senaste vid skrivtillfället)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

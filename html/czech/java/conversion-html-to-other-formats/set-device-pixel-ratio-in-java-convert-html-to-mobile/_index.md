@@ -24,10 +24,6 @@ title: Nastavte poměr pixelů zařízení v Javě – převod HTML na mobilní 
 url: /cs/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení device pixel ratio v Javě – Převod HTML na mobil
 
 Už jste se někdy zamýšleli, jak **nastavit device pixel ratio** v Javě, aby váš HTML kód vypadal tak, jako by byl na telefonu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží **převést HTML na mobil** bez skutečného zařízení, a končí tím, že hádají, zda jejich rozvržení skutečně funguje.  
@@ -168,8 +164,3 @@ A: Přidejte odkazy na webové fonty do HTML nebo vložte fonty pomocí `@font-f
 ## Závěr
 
 Nyní máte robustní workflow pro **nastavení device pixel ratio**, které vám umožní **převést HTML na mobil**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 在 Python 中將 HTML 轉換為 Markdown – 完整逐步指南
 url: /zh-hant/python/general/convert-html-to-markdown-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 HTML 轉換為 Markdown – 完整逐步指南
 
 有沒有想過 **如何將 HTML** 轉換成乾淨、符合 Git 風格的 markdown，而不至於抓狂？你並不孤單。在本教學中，我們會一步步示範 **convert html to markdown** 的完整流程，使用一段簡短的 Python 程式碼，讓你能在幾秒鐘內把已儲存的 `.html` 檔案轉成可直接提交的 `.md` 檔案。
@@ -76,7 +72,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-full-step-by-ste
 如果尚未安裝，請在終端機執行一次以下指令，以取得提供 `HTMLDocument` 與 `MarkdownSaveOptions` 的函式庫：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 使用虛擬環境 (`python -m venv .venv`) 可以讓套件與全域 site‑packages 隔離。
@@ -191,7 +187,7 @@ This is a paragraph extracted from the original HTML file.
 
 ## Step‑by‑Step Recap
 
-1. **安裝** `aspose-html` → `pip install aspose-html`。
+1. **安裝** `aspose-html` → `pip install aspose-html-net`。
 2. **載入** 你的 HTML 文件，使用 `HTMLDocument`。
 3. **設定** `MarkdownSaveOptions`，將 `git = True`。
 4. **轉換** 並 **儲存**，使用 `Converter.convert_html`。
@@ -209,8 +205,6 @@ This is a paragraph extracted from the original HTML file.
 
 *準備好自動化文件流程了嗎？取得腳本、指向你的 HTML 來源，讓轉換自行完成。如果遇到問題，歡迎在下方留言——祝編程愉快！*
 
-![Diagram showing the flow from HTML file → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown file](image-placeholder.png "HTML 轉 Markdown 轉換流程圖")
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術緊密相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。每篇資源皆提供完整可執行的程式碼範例與逐步說明。
@@ -218,8 +212,3 @@ This is a paragraph extracted from the original HTML file.
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

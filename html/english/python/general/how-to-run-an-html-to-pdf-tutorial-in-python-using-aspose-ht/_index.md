@@ -34,10 +34,6 @@ title: How to run an HTML to PDF tutorial in Python using Aspose.HTML
 url: /python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF tutorial in Python – quick guide with Aspose.HTML
 
 If you need an **html to pdf tutorial**, this article walks you through the complete process. You will learn how to **generate pdf from html** using Python and the Aspose HTML converter, without leaving your IDE.
@@ -61,7 +57,7 @@ The first step is installing the official Aspose.HTML package. It ships as a pur
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Running the command above adds the `aspose.html` module to your Python environment. After installation, you can import the `Converter` class, which is the core of the **aspose html converter**.
@@ -200,17 +196,10 @@ Feel free to experiment with styling, add headers/footers, or integrate the conv
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

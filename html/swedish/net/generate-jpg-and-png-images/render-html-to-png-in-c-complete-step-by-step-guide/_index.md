@@ -24,10 +24,6 @@ title: Rendera HTML till PNG i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML till PNG i C# – Komplett steg‑för‑steg guide
 
 Har du någonsin behövt **render HTML to PNG** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam—många utvecklare stöter på samma problem när de vill generera miniatyrbilder, e‑postförhandsgranskningar eller PDF‑filer från en live‑webbsida. Den goda nyheten? Med Aspose.HTML kan du konvertera en webbsida till en bild med bara några få rader, och du får också fin‑granulär kontroll över bakgrundsfärg, bilddimensioner och textrendering.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Efter att ha kört programmet, öppna `output/page.png`. Du bör se en trogen ögonblicksbild av `https://example.com` i 1024 × 768 pixlar, med en solid vit bakgrund. Om bilden ser suddig ut, öka dimensionerna eller aktivera högre DPI via `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt-text: render html to png output*
 
 ## Vanliga fallgropar & pro‑tips
@@ -181,8 +175,3 @@ Du har nu ett robust, produktionsklart recept för att **render HTML to PNG** me
 Ge det ett försök: justera dimensionerna, prova en annan URL, eller skriv ut en JPEG istället. Samma mönster fungerar för PDF‑filer, SVG‑filer eller till och med flersidiga TIFF‑filer—byt bara renderarklassen.  
 
 Om du stöter på problem eller vill utforska avancerade scenarier som headless JavaScript‑exekvering, kolla in Asposes officiella dokumentation eller lämna en kommentar nedan. Lycka till med rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Как конвертировать HTML в markdown в стиле GitLab
 url: /ru/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать HTML в markdown с поддержкой GitLab
 
 Если вам нужно **конвертировать HTML в markdown**, это руководство проведёт вас через полное решение на Python с использованием библиотеки Aspose.HTML. Мы также покажем **как извлекать ссылки из HTML** и генерировать **markdown‑файл в стиле GitLab** за один проход.
@@ -75,7 +71,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 | Требование | Причина |
 |-------------|--------|
 | Python ≥ 3.8 | Требуется для пакета Aspose.HTML для Python. |
-| `aspose.html` пакет | Предоставляет `HTMLDocument`, `MarkdownSaveOptions` и `Converter`. Установите с помощью `pip install aspose-html`. |
+| `aspose.html` пакет | Предоставляет `HTMLDocument`, `MarkdownSaveOptions` и `Converter`. Установите с помощью `pip install aspose-html-net`. |
 | HTML‑исходный файл (например, `article.html`) | Файл, который вы хотите конвертировать. |
 | Права записи в каталог вывода | Скрипт создаст `article.md`. |
 
@@ -84,7 +80,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ## Установите пакет Aspose.HTML для Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Пакет включает нативные бинарные файлы для Windows, macOS и Linux, поэтому дополнительные системные библиотеки не требуются.
@@ -244,8 +240,3 @@ print(md_file.read_text().splitlines()[:10])  # Show first 10 lines
 - [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Конвертировать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Конвертировать markdown в html — руководство Java с выводом PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

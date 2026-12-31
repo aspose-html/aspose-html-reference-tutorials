@@ -22,10 +22,6 @@ title: วิธีสร้างภาพย่อจาก HTML – คู่
 url: /th/java/conversion-html-to-various-image-formats/how-to-generate-thumbnail-from-html-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Thumbnail จาก HTML – คู่มือ Java
 
 เคยต้องการ **generate thumbnail** จากหน้า HTML ใน Java แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างบริการพรีวิวสำหรับ CMS หรือจำเป็นต้องได้ภาพสแนปช็อตอย่างรวดเร็วสำหรับการทดสอบอัตโนมัติ การแปลง HTML เป็น PNG thumbnail เป็นปัญหาที่พบบ่อย  
@@ -206,8 +202,3 @@ response.getOutputStream().write(imgBytes);
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองทดลองกับ `ImageSaveOptions` ต่าง ๆ (เช่น สีพื้นหลังหรือระดับการบีบอัด) หรือรวม pool เข้าไปใน REST endpoint ที่รับ HTML ดิบและส่งคืน thumbnail ทันที เมื่อคุณเชี่ยวชาญพื้นฐานแล้วไม่มีขีดจำกัด
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและ thumbnail ของคุณคมชัดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

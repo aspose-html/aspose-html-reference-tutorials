@@ -24,10 +24,6 @@ title: Jak zipovat HTML v C# – Kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak zkomprimovat html** soubory přímo z vaší .NET aplikace, aniž byste je nejprve ukládali na disk? Možná jste vytvořili nástroj pro webové reportování, který generuje spoustu HTML stránek, CSS a obrázků, a potřebujete úhledný balíček k odeslání klientovi. Dobrou zprávou je, že to můžete udělat v několika řádcích C# kódu a nemusíte se uchylovat k externím nástrojům příkazové řádky.
@@ -242,8 +238,3 @@ class Program
 2. **Poskytnutí ZIP přes HTTP:** Nahraďte `FileStream` za `MemoryStream` a poté zapište `memoryStream.ToArray()` do ASP.NET Core `FileResult` s typem obsahu `application/zip`.
 
 3. **Přidání souboru manifestu:** Před uzavřením archivu vytvořte
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Java 中如何启动线程——完整指南
 url: /zh/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中启动线程 – 完整指南
 
 有没有想过 **如何在 Java 中启动线程** 而不被大量样板代码淹没？你并不是唯一的。无论是构建网页爬虫、UI 更新器，还是仅仅需要把繁重的计算卸载出去，掌握线程创建都是每个 Java 开发者必备的技能。
@@ -236,8 +232,3 @@ Worker-2: 2567
 - [固定线程池 Java – 使用 ExecutorService 并行 HTML 清理](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [如何使用 Aspose.HTML for Java 编辑 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

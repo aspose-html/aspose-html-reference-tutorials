@@ -7,12 +7,7 @@ weight: 13
 url: /ru/net/html-document-manipulation/load-html-using-url/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML с использованием URL в .NET с Aspose.HTML
-
 
 Хотите ли вы использовать весь потенциал Aspose.HTML для .NET, универсальной библиотеки для обработки и рендеринга HTML? Если вы разработчик или владелец бизнеса, стремящийся улучшить свои веб-приложения с помощью расширенных возможностей HTML, вы попали по адресу. В этом пошаговом руководстве мы проведем вас через процесс использования Aspose.HTML для .NET, начиная с предварительных условий и углубляясь в пространство имен импорта и множество примеров. К концу этого руководства вы будете хорошо подготовлены к интеграции этого мощного инструмента в свои проекты и улучшению рабочего процесса веб-разработки.
 
@@ -117,9 +112,3 @@ A2: Да, Aspose.HTML для .NET универсален и может испо�
 ### В5: Как получить временную лицензию на Aspose.HTML для .NET?
    
 A5: Если вам нужна временная лицензия для вашего проекта, вы можете ее получить[здесь](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

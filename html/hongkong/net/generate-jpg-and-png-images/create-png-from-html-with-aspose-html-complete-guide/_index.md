@@ -20,10 +20,6 @@ title: 使用 Aspose.HTML 從 HTML 產生 PNG – 完整指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 從 HTML 建立 PNG – 完整指南
 
 是否曾需要 **create PNG from HTML**（從 HTML 建立 PNG），卻不確定哪個函式庫能輕鬆完成？你並不孤單。許多開發者在想把一小段標記轉換成適合電郵、報告或社交分享的清晰圖片時，常會卡在同一個問題上。  
@@ -194,8 +190,3 @@ static void RenderHtmlToPng(string html, string outputPath)
 接下來的步驟？試著將 HTML 字串換成 Razor 視圖、實驗不同的 `ImageFormat`，或提升 DPI 以取得列印品質的圖形。同樣的模式也適用於 PDF、SVG，甚至動畫 GIF——只要更換渲染器類別即可。
 
 祝開發順利，如有不清楚之處，歡迎留下評論。🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

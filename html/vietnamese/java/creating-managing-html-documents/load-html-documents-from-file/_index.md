@@ -15,10 +15,6 @@ url: /vi/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tệp HTML trong Java với Aspose.HTML
 
 ## Giới thiệu
@@ -103,31 +99,23 @@ Bạn có thể tìm hỗ trợ trên [diễn đàn Aspose](https://forum.aspose
 ### Làm sao tôi có thể mua giấy phép cho Aspose.HTML?
 Bạn có thể mua giấy phép từ [trang mua Aspose](https://purchase.aspose.com/buy).
 
-## Câu hỏi thường gặp
-**Q: Tôi có thể tải một chuỗi HTML thay vì tệp không?**  
-A: Có, bạn có thể khởi tạo `HTMLDocument` bằng một `String` hoặc một `InputStream` chứa mã HTML.
+### Tôi có thể tải một chuỗi HTML thay vì tệp không?
+Có, bạn có thể khởi tạo `HTMLDocument` bằng một `String` hoặc một `InputStream` chứa mã HTML.
 
-**Q: Aspose.HTML có hỗ trợ thực thi CSS và JavaScript không?**  
-A: Nó phân tích đầy đủ CSS để tính toán bố cục, nhưng không thực thi JavaScript. Sử dụng trình duyệt không giao diện (headless) nếu cần thực thi script.
+### Aspose.HTML có hỗ trợ thực thi CSS và JavaScript không?
+Nó phân tích đầy đủ CSS để tính toán bố cục, nhưng không thực thi JavaScript. Sử dụng trình duyệt không giao diện (headless) nếu cần thực thi script.
 
-**Q: Làm sao tôi có thể chuyển đổi HTML đã tải sang PDF?**  
-A: Sau khi tải, sử dụng `com.aspose.html.rendering.pdf.PdfSaveOptions` cùng với phương thức `document.save()` để tạo tệp PDF.
+### Làm sao tôi có thể chuyển đổi HTML đã tải sang PDF?
+Sau khi tải, sử dụng `com.aspose.html.rendering.pdf.PdfSaveOptions` cùng với phương thức `document.save()` để tạo tệp PDF.
 
-**Q: Có thể sửa đổi DOM sau khi tải không?**  
-A: Chắc chắn. Bạn có thể sử dụng các phương thức DOM tiêu chuẩn như `getElementById`, `createElement`, và `appendChild` trên đối tượng `HTMLDocument`.
+### Có thể sửa đổi DOM sau khi tải không?
+Chắc chắn. Bạn có thể sử dụng các phương thức DOM tiêu chuẩn như `getElementById`, `createElement`, và `appendChild` trên đối tượng `HTMLDocument`.
 
-**Q: Những lưu ý về bộ nhớ cho các tệp HTML lớn là gì?**  
-A: Đối với các tệp rất lớn, hãy cân nhắc tải tài liệu ở chế độ streaming hoặc tăng kích thước heap của JVM.
+### Những lưu ý về bộ nhớ cho các tệp HTML lớn là gì?
+Đối với các tệp rất lớn, hãy cân nhắc tải tài liệu ở chế độ streaming hoặc tăng kích thước heap của JVM.
 
 ---
 
 **Cập nhật lần cuối:** 2026-05-04  
 **Kiểm thử với:** Aspose.HTML cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

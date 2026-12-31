@@ -23,10 +23,6 @@ title: Как получить стиль в Java с Aspose.HTML – пошаг�
 url: /ru/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как получить стиль в Java с Aspose.HTML – Полный программный учебник
 
 Когда‑нибудь задумывались **как получить стиль** из DOM‑элемента при парсинге HTML на стороне сервера? Возможно, вам нужно прочитать цвет кнопки, чтобы соответствовать фирменному стилю, или вам требуется точный размер шрифта для конвейера рендеринга PDF. Короче, вам нужен надёжный способ **извлечь цвет фона** и **извлечь размер шрифта** со страницы, которая может подтягивать CSS из нескольких внешних файлов.  
@@ -177,8 +173,3 @@ Button font size: 14px
 Экспериментируйте с другими CSS‑свойствами, медиа‑запросами или даже динамическими HTML‑строками (`new HTMLDocument("<html>…</html>")`). Та же последовательность: load → wait → select → compute → extract.
 
 Есть вопросы о конкретном граничном случае или хотите увидеть, как работать с CSS‑переменными? Оставляйте комментарий ниже, и я с радостью разберу детали. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

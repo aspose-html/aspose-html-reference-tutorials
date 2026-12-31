@@ -70,10 +70,6 @@ url: /hu/java/converting-epub-to-pdf/convert-epub-to-tiff/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java képkonvertáló könyvtár – EPUB átalakítása magas minőségű TIFF-re az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -194,9 +190,9 @@ További segítségért és az Aspose.HTML for Java további funkcióinak felfed
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-04  
+**Tesztelve:** Aspose.HTML for Java 23.12  
+**Szerző:** Aspose
 
 ```java
 import java.io.FileInputStream;
@@ -220,15 +216,8 @@ Converter.convertEPUB(
 );
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [EPUB konvertálása PDF-re és képekre az Aspose.HTML for Java segítségével](/html/java/conversion-epub-to-image-and-pdf/)
 - [EPUB konvertálása BMP-re az Aspose.HTML for Java segítségével](/html/java/converting-between-epub-and-image-formats/convert-epub-to-bmp/)
 - [HTML képpé Java – HTML konvertálása TIFF-re az Aspose.HTML segítségével](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

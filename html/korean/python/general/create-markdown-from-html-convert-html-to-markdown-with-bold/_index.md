@@ -47,10 +47,6 @@ title: HTML에서 마크다운 만들기 – 굵은 글씨와 링크가 포함�
 url: /ko/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 Markdown 만들기 – HTML을 Markdown으로 변환하는 빠른 가이드
 
 빠르게 **HTML에서 Markdown을 만들** 필요하신가요? 이 튜토리얼에서는 **HTML을 Markdown으로 변환**하면서 굵은 텍스트, 링크, 리스트 구조를 보존하는 방법을 배웁니다. 정적 사이트 생성기를 구축하든 단일 변환이 필요하든, 아래 단계만 따라 하면 번거로움 없이 원하는 결과를 얻을 수 있습니다.
@@ -64,8 +60,6 @@ url: /ko/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 - HTML 태그에 대한 기본 이해 (리스트, `<strong>`, `<a>`)
 
 그게 전부입니다—추가 서비스도 없고 복잡한 명령줄 트릭도 없습니다. 준비되셨나요? 바로 시작해 보세요.
-
-![HTML에서 Markdown 만들기 워크플로](image-placeholder.png "HTML에서 Markdown 만들기 워크플로를 보여주는 다이어그램")
 
 ## 단계 1: 문자열에서 HTML 문서 만들기
 
@@ -252,8 +246,3 @@ print(f"✅ Markdown successfully created at: {output_path}")
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown을 HTML Java로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

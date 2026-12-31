@@ -31,10 +31,6 @@ title: HTML'yi ZIP olarak kaydet – Aspose.HTML için Tam Kılavuz
 url: /tr/net/html-extensions-and-conversions/save-html-as-zip-complete-guide-for-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP olarak kaydet – Aspose.HTML için Tam Kılavuz
 
 Ayrı bir arşivleme aracı kullanmadan **HTML'yi ZIP olarak kaydetmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, HTML sayfasını resimleri, CSS ve script'leriyle birlikte kolay dağıtım için paketlemeye ihtiyaç duyar ve bunu manuel olarak yapmak kısa sürede sorun haline gelir.  
@@ -222,8 +218,3 @@ Denemekten çekinmeyin: `MyResourceHandler`'ı resimleri küçülten bir sıkı�
 - [C#'ta HTML Nasıl Zip'lenir – HTML'yi Zip'e Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C#'ta HTML'yi ZIP'e Kaydet – Tam Bellek İçi Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cómo incrustar fuentes al convertir EPUB a PDF – Guía de Java
 url: /es/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes al convertir EPUB a PDF – Guía Java
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes** cuando necesitas convertir un archivo EPUB en un PDF pulido? No eres el único. Muchos desarrolladores se topan con el problema de que el PDF resultante muestra una tipografía predeterminada del sistema en lugar de la hermosa tipografía del libro electrónico original.  
@@ -185,8 +181,6 @@ Ejecutar el programa imprimirá una línea de confirmación y producirá `output
 
 ## Resumen visual
 
-![Diagrama que ilustra cómo incrustar fuentes durante la conversión de EPUB a PDF](https://example.com/diagram-embed-fonts.png "Cómo incrustar fuentes")
-
 *La imagen anterior muestra el flujo: EPUB → HTMLDocument → PdfSaveOptions (incrustar fuentes + márgenes) → Converter → PDF.*
 
 ---
@@ -202,8 +196,3 @@ A continuación, podrías explorar:
 - Experimentar con diferentes valores de margen para ajustarse a tamaños de página específicos (`set pdf margins` por impresora objetivo).  
 
 Siéntete libre de ajustar el código, probar distintas fuentes o combinar esto con otras funcionalidades de Aspose como la encriptación de PDF. ¡Feliz codificación, y que tus PDFs siempre mantengan la tipografía perfecta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

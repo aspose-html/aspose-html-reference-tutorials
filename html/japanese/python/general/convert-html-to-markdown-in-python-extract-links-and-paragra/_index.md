@@ -46,10 +46,8 @@ schemas:
       = MarkdownFeatures.LINKS | MarkdownFeatures.PARAGRAPHS | MarkdownFeatures.IMAGES
       ```'
     question: Can I keep images as Markdown image syntax?
-  - answer: 'Wrap `convert_html_to_markdown` in a loop that walks the directory with
-      `os.listdir` or `pathlib.Path.rglob("*.html")`. --- ## Conclusion You now know
-      how to **convert HTML to Markdown** in Python while selectively **extracting
-      links from HTML** and **extracting paragraphs from HTML**. The script de'
+  - answer: Wrap `convert_html_to_markdown` in a loop that walks the directory with
+      `os.listdir` or `pathlib.Path.rglob("*.html")`.
     question: How do I convert many files in a directory?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: PythonでHTMLをMarkdownに変換 – リンクと段落を簡単に抽出
 url: /ja/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでHTMLをMarkdownに変換 – リンクと段落を簡単に抽出
 
@@ -257,8 +251,3 @@ A: `convert_html_to_markdown` を `os.listdir` や `pathlib.Path.rglob("*.html")
 - [Aspose.HTML を使用した .NET での HTML から Markdown への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java での HTML から Markdown への変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Java で HTML を Markdown に変換する際のオフセット設定方法](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

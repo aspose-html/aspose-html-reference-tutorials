@@ -9,14 +9,6 @@ url: /th/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขโครงสร้างต้นไม้เอกสาร HTML ใน Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -156,31 +148,23 @@ Aspose.HTML สำหรับ Java เป็นไลบรารีที่�
 ### จะหาการสนับสนุนสำหรับ Aspose.HTML ได้จากที่ไหน?
 คุณสามารถรับการสนับสนุนจากฟอรั่มของ Aspose [ที่นี่](https://forum.aspose.com/c/html/29)
 
-## Frequently Asked Questions
-**Q: สามารถแก้ไขไฟล์ HTML ที่มีอยู่แล้วแทนการสร้างไฟล์ใหม่ได้หรือไม่?**  
-A: แน่นอน. โหลดไฟล์ด้วย `new HTMLDocument("input.html")` แล้วจัดการ DOM เช่นเดียวกับตัวอย่างด้านบน
+### สามารถแก้ไขไฟล์ HTML ที่มีอยู่แล้วแทนการสร้างไฟล์ใหม่ได้หรือไม่?
+แน่นอน. โหลดไฟล์ด้วย `new HTMLDocument("input.html")` แล้วจัดการ DOM เช่นเดียวกับตัวอย่างด้านบน
 
-**Q: จะเพิ่มแอตทริบิวต์แบบกำหนดเองหลายค่าให้กับองค์ประกอบได้อย่างไร?**  
-A: เรียก `setAttribute` ซ้ำหลายครั้งด้วยชื่อแอตทริบิวต์ที่ต่างกัน, เช่น `p.setAttribute("class", "myClass");`
+### จะเพิ่มแอตทริบิวต์แบบกำหนดเองหลายค่าให้กับองค์ประกอบได้อย่างไร?
+เรียก `setAttribute` ซ้ำหลายครั้งด้วยชื่อแอตทริบิวต์ที่ต่างกัน, เช่น `p.setAttribute("class", "myClass");`
 
-**Q: สามารถแทรกสไตล์ CSS ด้วยโปรแกรมได้หรือไม่?**  
-A: ได้. สร้างองค์ประกอบ `<style>` ผ่าน `document.createElement("style")`, ตั้งค่าเนื้อหาข้อความ, แล้วผนวกเข้ากับ `<head>`
+### สามารถแทรกสไตล์ CSS ด้วยโปรแกรมได้หรือไม่?
+ได้. สร้างองค์ประกอบ `<style>` ผ่าน `document.createElement("style")`, ตั้งค่าเนื้อหาข้อความ, แล้วผนวกเข้ากับ `<head>`
 
-**Q: Aspose.HTML รองรับองค์ประกอบ HTML5 หรือไม่?**  
-A: ไลบรารีรองรับแท็ก HTML5 สมัยใหม่อย่างเต็มที่ เช่น `<section>`, `<article>`, `<canvas>` เป็นต้น
+### Aspose.HTML รองรับองค์ประกอบ HTML5 หรือไม่?
+ไลบรารีรองรับแท็ก HTML5 สมัยใหม่อย่างเต็มที่ เช่น `<section>`, `<article>`, `<canvas>` เป็นต้น
 
-**Q: แนะนำให้ใช้เวอร์ชัน Java ใดสำหรับความเข้ากันได้ดีที่สุด?**  
-A: Java 11 หรือใหม่กว่าให้สภาพแวดล้อมที่เสถียรที่สุดสำหรับ Aspose.HTML สำหรับ Java
+### แนะนำให้ใช้เวอร์ชัน Java ใดสำหรับความเข้ากันได้ดีที่สุด?
+Java 11 หรือใหม่กว่าให้สภาพแวดล้อมที่เสถียรที่สุดสำหรับ Aspose.HTML สำหรับ Java
 
 ---
 
 **อัปเดตล่าสุด:** 2026-02-12  
 **ทดสอบกับ:** Aspose.HTML สำหรับ Java 24.11 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

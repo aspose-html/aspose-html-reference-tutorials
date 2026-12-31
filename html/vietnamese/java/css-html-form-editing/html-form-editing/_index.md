@@ -97,10 +97,6 @@ url: /vi/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gửi Form HTML Java – Chỉnh sửa, Gửi và Kiểm tra Kết quả Gửi Form với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -280,11 +276,3 @@ A: `result.isSuccess()` sẽ trả về `false`; bạn có thể lấy mã trạ
 - [Check Form Submission - HTML Form Editing and Submission with Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automate Aspose HTML Form Filling with Aspose.HTML for Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS and HTML Form Editing with Aspose.HTML for Java](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: MHTML‑bestand maken van HTML – Complete Java‑gids
 url: /nl/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak MHTML-bestand van HTML – Complete Java-gids
 
 Heb je ooit een **MHTML-bestand moeten maken** van een lokale webpagina, maar wist je niet welke API je moest aanroepen? Je bent niet de enige. In veel bedrijfsintranetten is het archiveren van een pagina als één enkel, zelf‑bevat bestand een must, en de gemakkelijkste manier is om **HTML naar MHTML te converteren** programmatically.
@@ -246,8 +242,3 @@ A: De bibliotheek verwerkt bestanden tot enkele honderden megabytes, maar het ge
 Je hebt nu een solide, productie‑klaar patroon om **MHTML-bestand te maken** van elke HTML‑bron met Java. De stappen—laden, configureren, opslaan en verifiëren—dekken de volledige levenscyclus, en de code werkt voor zowel `.mhtml` als `.mht` extensies, waardoor de **convert html to mhtml**, **save html as mhtml**, en **export html to mht** scenario's worden vervuld.
 
 Vervolgens kun je misschien
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

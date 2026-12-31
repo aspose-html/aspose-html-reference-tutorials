@@ -48,10 +48,6 @@ title: Jak povolit ClearType – povolit režim vyhlazování v .NET
 url: /cs/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit Clear Type – povolit režim vyhlazování v .NET
 
 Už jste se někdy zamysleli **jak povolit clear type** pro vaše .NET UI a získat text ostrý jako břitva? Nejste sami. Mnoho vývojářů narazí na problém, když štítky v aplikaci vypadají rozmazaně na obrazovkách s vysokým DPI, a oprava je překvapivě jednoduchá. V tomto tutoriálu projdeme přesné kroky, jak povolit clear type **a** povolit režim vyhlazování, aby vaše grafika získala vyleštěný vzhled.
@@ -205,15 +201,8 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Níže je samostatný úryvek projektu WinForms, který můžete vložit do nové třídy formuláře. Obsahuje všechny části, o kterých jsme mluvili, od using direktiv po metodu `OnPaint`.
 
-
-
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak povolit antialiasing v C# – Hladké hrany](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Jak povolit antialiasing při konverzi DOCX na PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

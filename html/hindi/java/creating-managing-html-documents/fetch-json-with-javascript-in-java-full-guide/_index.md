@@ -30,10 +30,6 @@ title: जावा में जावास्क्रिप्ट के स
 url: /hi/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json with javascript in Java – पूर्ण गाइड
 
 क्या आपको कभी Java एप्लिकेशन के भीतर **fetch json with javascript** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। कई इंटीग्रेशन परिदृश्यों में आप रिमोट डेटा खींचना चाहते हैं, स्क्रिप्ट को उसे प्रोसेस करने देना चाहते हैं, और फिर रेंडर किया गया HTML कैप्चर करना चाहते हैं—बिना ब्राउज़र खोले।  
@@ -221,8 +217,3 @@ public class JsAsyncExample {
 - [Aspose.HTML for Java में असिंक्रोनस रूप से HTML दस्तावेज़ बनाएं](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Aspose.HTML for Java में डॉक्यूमेंट लोड इवेंट्स को हैंडल करें](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Java में HTML के लिए सैंडबॉक्स बनाएं – चरण‑दर‑चरण गाइड](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

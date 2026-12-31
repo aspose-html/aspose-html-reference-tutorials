@@ -23,10 +23,6 @@ title: Java에서 HTML 로드하는 방법 – 완전한 Aspose.HTML 비동기 �
 url: /ko/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 로드하기 – 완전한 Aspose.HTML Async 예제
 
 전체 브라우저를 실행하지 않고 Java 프로그램에서 **HTML을 로드하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 헤드리스 환경에서 작은 스크립트—예를 들어 데이터를 가져오는 async 함수—를 평가해야 할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.HTML을 사용하면 `HTMLDocument`를 생성하고 문자열을 전달한 뒤, 포함된 JavaScript가 끝까지 실행되도록 할 수 있다는 것입니다.  
@@ -247,8 +243,3 @@ document.getWindow().setConsole(new Console() {
 이 아이디어들을 직접 시도해 보세요. 개발자 여러분이 어떻게 이 접근법을 확장하는지 댓글로 알려주시면 좋겠습니다.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

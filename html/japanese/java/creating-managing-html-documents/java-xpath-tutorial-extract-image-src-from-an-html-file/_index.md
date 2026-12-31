@@ -34,10 +34,6 @@ title: Java XPath チュートリアル：HTML ファイルから画像の src �
 url: /ja/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath チュートリアル – HTML ファイルから画像 src を抽出する
 
 **java xpath tutorial** が必要な方へ、このガイドでは HTML ファイルの読み込み、HTML ドキュメントのロード、そして XPath を使用して各画像の `src` 属性を抽出する方法を示します。完全なコンパイル可能なプログラムを確認し、各ステップの重要性を理解できます。
@@ -201,8 +197,3 @@ Java ファイルを `src/main/java/` 配下に配置し、`page.html` を `reso
 - [HTML ドキュメントのロード（Java） – XPath と CSS を使った完全ガイド](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [NodeList の反復（Java） – HTML を読み込み画像 src を取得](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Java で XPath を使用する方法 – HTML を読み込みテキストを抽出](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hogyan hozzunk létre sandbox java – teljes útmutató
 url: /hu/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre sandbox Java-t – teljes útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre sandbox Java-t** a nem megbízható webtartalom Java-ban történő megjelenítéséhez? Nem vagy egyedül. Sok fejlesztőnek szüksége van egy biztonságos környezetre, ahol a HTML megjeleníthető anélkül, hogy a gazda rendszert veszélyeztetné, és az Aspose.HTML Sandbox ezt gyerekjátékká teszi. Ebben az útmutatóban végigvezetünk a képernyőméret beállításán, a hálózati hozzáférés letiltásán, egy HTML dokumentum betöltésén, és végül a megjelenítésen – mindezt egy sandboxolt környezetben.
@@ -244,11 +240,3 @@ A: Igen – az Aspose.HTML-nek érvényes licencre van szüksége a termelési k
 - [How To Use Sandbox For Html To Pdf Java Step By Step Guide](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Create Aspose Html Sandbox Complete Java Guide](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How To Create Sandbox In Java Full Guide](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

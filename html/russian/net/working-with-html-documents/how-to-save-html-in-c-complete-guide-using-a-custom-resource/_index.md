@@ -26,10 +26,6 @@ title: Как сохранить HTML в C# – полное руководс�
 url: /ru/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов
 
 Когда‑нибудь задумывались **как сохранить HTML**, не трогая файловую систему? Возможно, вы создаёте облачный сервис, которому нужно «на лету» генерировать HTML‑страницу, упаковывать её в zip или сразу отправлять клиенту. В таком случае подход, основанный только на памяти, как раз то, что вам нужно.  
@@ -259,8 +255,3 @@ class Program
 - Прямую передачу результата в HTTP‑ответ в ASP.NET Core.
 
 Попробуйте, адаптируйте обработчик под свои нужды и позвольте магии памяти упростить ваш конвейер обработки HTML. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

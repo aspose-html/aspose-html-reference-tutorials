@@ -10,10 +10,6 @@ url: /fr/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des numéros de page avec Aspose.HTML Java – Utilisation avancée
 
 Dans le développement web moderne, affiner l’apparence de votre sortie HTML peut faire une énorme différence en termes de lisibilité et de professionnalisme. **Avec Aspose.HTML for Java, vous pouvez facilement ajouter des numéros de page, définir les marges et contrôler la mise en page du document** — le tout sans quitter Java. Dans ce guide, nous parcourrons plusieurs scénarios avancés, de la personnalisation des marges de page à la surveillance des changements du DOM, en passant par la manipulation du Canvas HTML5, l’automatisation du remplissage de formulaires et l’ajustement des tailles de page PDF/XPS.
@@ -113,7 +109,6 @@ R : Non. Une licence unique Aspose.HTML for Java couvre tous les formats de so
 
 ## Utilisation avancée des tutoriels Aspose.HTML Java
 
-
 ### [Personnaliser les marges de page HTML avec Aspose.HTML](./css-extensions-adding-title-page-number/)
 Apprenez à personnaliser les marges de page, ajouter des numéros de page et des titres aux documents HTML à l’aide d’Aspose.HTML for Java.  
 ### [Observateur de mutation du DOM avec Aspose.HTML for Java](./dom-mutation-observer-observing-node-additions/)
@@ -202,12 +197,6 @@ Apprenez à exécuter du code JavaScript depuis Java avec Aspose.HTML, incluant 
 **Testé avec :** Aspose.HTML for Java 24.11  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
 ### [Extraire le HTML à partir de MHTML – Guide complet Java](./extract-html-from-mhtml-complete-java-guide/)
 Apprenez à extraire le contenu HTML d’un fichier MHTML en Java avec Aspose.HTML, étape par étape.  
 
@@ -217,12 +206,6 @@ Apprenez à extraire le contenu HTML d’un fichier MHTML en Java avec Aspose.HT
 **Testé avec :** Aspose.HTML for Java 24.11  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
 ### [Exécuter du JavaScript en Java – Guide complet pour exécuter du JS depuis Java](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Apprenez à exécuter du JavaScript depuis Java en utilisant Aspose.HTML for Java, avec des exemples complets et des meilleures pratiques.  
 
@@ -231,12 +214,6 @@ Apprenez à exécuter du JavaScript depuis Java en utilisant Aspose.HTML for Jav
 **Dernière mise à jour :** 2025-11-29  
 **Testé avec :** Aspose.HTML for Java 24.11  
 **Auteur :** Aspose  
-
-
-
-
-
-
 
 ### [Comment utiliser le bac à sable pour HTML vers PDF Java – Guide étape par étape](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Apprenez à exploiter le bac à sable d’Aspose.HTML pour convertir du HTML en PDF avec Java, étape par étape.  
@@ -251,10 +228,3 @@ Découvrez comment lancer du code JavaScript depuis Java avec Aspose.HTML, inclu
 **Dernière mise à jour :** 2025-11-29  
 **Testé avec :** Aspose.HTML for Java 24.11  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

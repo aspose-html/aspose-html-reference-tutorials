@@ -50,10 +50,6 @@ title: Java에서 CSS 사용 방법 – HTML 로드, 링크 개수 세기 및 XP
 url: /ko/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 CSS 사용 방법 – HTML 로드, 링크 개수 세기 및 XPath 평가
 
 Java에서 HTML 파일을 처리하면서 **CSS** 선택자를 사용하는 방법이 궁금했나요? 웹 크롤러, 스크래퍼를 만들거나 정적 사이트를 감사해야 할 수도 있습니다. 좋은 소식은? 직접 파서를 처음부터 구현할 필요가 없습니다—현대 라이브러리를 사용하면 CSS4 선택자와 XPath 3.1 표현식을 하나의 깔끔한 워크플로우에서 결합할 수 있습니다.
@@ -259,8 +255,6 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 이 가이드가 도움이 되었다면 공유하고, 저장소에 ⭐️를 달거나, 여러분만의 활용 사례를 댓글로 남겨 주세요. Happy coding!
 
-![CSS 사용 예시 다이어그램](https://example.com/diagram.png "CSS 사용 예시")
-
 ---
 
 ## What Should You Learn Next?
@@ -270,8 +264,3 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 - [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 적용](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSS 편집 방법 - Aspose.HTML for Java를 사용한 고급 외부 CSS 편집](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [HTML 문서 트리 편집 방법 - Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

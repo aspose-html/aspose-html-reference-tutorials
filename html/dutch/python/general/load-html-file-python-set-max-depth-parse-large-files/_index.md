@@ -48,10 +48,6 @@ title: HTML-bestand laden met Python – Stel maximale diepte in & ontleed grote
 url: /nl/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML File Python – Set Max Depth & Parse Large Files
 
 Heb je je ooit afgevraagd hoe je **HTML-bestand laden met Python** kunt doen terwijl je het geheugenverbruik onder controle houdt? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer een gigantische HTML-pagina hun parser overbelast of het script laat crashen. Het goede nieuws is dat je door een *max handling depth* te configureren de parser kunt laten stoppen met te diep graven, zodat je **grote HTML-bestanden parseren** kunt uitvoeren zonder je machine te overbelasten.
@@ -218,7 +214,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
-
+```
 
 ## Wat moet je hierna leren?
 
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML‑documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Geavanceerd bestandsladen voor HTML‑documenten in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: SVG-Dokument erstellen – Vollständige Anleitung zum Einbetten, Speiche
 url: /de/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-Dokument erstellen – Vollständige Anleitung zum Einbetten, Speichern & Extrahieren von SVG
 
 Haben Sie sich schon einmal gefragt, wie man **create SVG document** programmgesteuert erstellt, ohne einen Grafikeditor zu öffnen? Sie sind nicht allein. Egal, ob Sie ein dynamisches Logo für eine Web‑App oder ein schnelles Diagramm für einen Bericht benötigen, das Generieren von SVG on the fly kann Ihnen Stunden manueller Arbeit ersparen. In diesem Tutorial führen wir Sie durch das Erstellen eines SVG‑Dokuments, das Einbetten dieses SVG in eine HTML‑Seite, das Speichern der SVG‑Datei und schließlich das Extrahieren des SVG – alles mit Aspose.HTML für Python.
@@ -63,7 +59,7 @@ Wir gehen auch auf das *why* hinter jedem Schritt ein, sodass Sie das Muster an 
 ## Voraussetzungen
 
 - Python 3.8+ installiert  
-- `aspose.html`‑Paket (`pip install aspose-html`)  
+- `aspose.html`‑Paket (`pip install aspose-html-net`)  
 - Grundlegende Kenntnisse in SVG‑Markup (ein Rechteck reicht zum Starten)  
 - Ein leerer Ordner, in dem die erzeugten Dateien abgelegt werden (ersetzen Sie `YOUR_DIRECTORY` im Code)
 
@@ -284,8 +280,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [SVG-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG-Dokumente in Aspose.HTML für Java erstellen und verwalten](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Wie man SVG zu XPS mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

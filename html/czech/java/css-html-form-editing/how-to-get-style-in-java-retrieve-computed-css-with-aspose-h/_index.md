@@ -23,10 +23,6 @@ title: Jak získat styl v Javě – Získání vypočteného CSS pomocí Aspose.
 url: /cs/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat styl v Javě – Získání vypočteného CSS pomocí Aspose.HTML
 
 Už jste se někdy zamýšleli **jak získat styl** konkrétního elementu při zpracování HTML v Javě? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují přesně vykreslené CSS — například barvu pozadí zvýrazněného divu — bez spouštění prohlížeče.  
@@ -209,8 +205,3 @@ Další kroky? Zkuste získat další vlastnosti jako `color`, `border-radius` n
 Šťastné kódování a ať je vaše extrakce CSS vždy přesná! 
 
 ![Screenshot jak získat styl v Javě](/images/how-to-get-style-java.png "příklad jak získat styl v Javě")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

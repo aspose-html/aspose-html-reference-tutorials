@@ -10,10 +10,6 @@ url: /sv/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar HTML till JPEG med Aspose.HTML för Java
 
 ## Introduktion
@@ -152,13 +148,6 @@ I den här guiden har vi gått igenom **hur man konverterar html till jpeg** med
 
 ---
 
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-03-07  
+**Testat med:** Aspose.HTML for Java 24.12 (latest)  
+**Författare:** Aspose  

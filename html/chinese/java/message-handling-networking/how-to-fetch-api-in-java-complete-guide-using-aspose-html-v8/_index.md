@@ -22,10 +22,6 @@ title: 如何在 Java 中使用 Fetch API – 使用 Aspose HTML V8 引擎的�
 url: /zh/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中获取 API – 使用 Aspose HTML V8 引擎的完整指南
 
 是否曾想过 **如何在 Java 中获取 API** 而不引入笨重的 HTTP 客户端？你并不是唯一的。许多开发者会选择 Apache HttpClient 或 OkHttp，然后盯着样板代码并想，‘一定有更简洁的办法。’
@@ -190,8 +186,3 @@ A: 每个 `HTMLDocument` 拥有自己的引擎实例。若要并行执行，请�
 欢迎随意尝试——将占位符 API 替换为自己的接口，调整 JSON 提取，甚至使用 Aspose HTML 的 DOM 操作功能将获取的数据渲染到 HTML 模板中。当你将 Java 的稳健性与 JavaScript 的灵活性相结合时，想象空间无限。
 
 祝编码愉快，尽情享受 **获取 API** 的简洁方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

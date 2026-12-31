@@ -66,10 +66,6 @@ title: Create In-Memory HTML Document with Aspose.HTML – Complete Guide
 url: /net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create In-Memory HTML Document with Aspose.HTML – Complete Guide
 
 Ever needed to **create in-memory HTML document** but didn’t want to litter your disk with temporary files? You’re not alone. Whether you’re building an email templating engine, a PDF converter, or a headless browser, handling HTML purely in memory keeps things fast and tidy. In this guide we’ll walk through the exact steps to **create in-memory HTML document** using Aspose.HTML for .NET and then **convert HTML to stream** so you can feed it directly into another API—no file I/O required.
@@ -249,18 +245,12 @@ namespace InMemoryHtmlDemo
             doc.Save(handler, saveOptions);
 
             //
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Cómo generar PDF a partir de HTML en Python usando Aspose.HTML
 url: /es/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar PDF a partir de HTML en Python usando Aspose.HTML
 
 Si necesitas **generar PDF a partir de HTML** en un proyecto Python, esta guía te muestra los pasos exactos con Aspose.HTML. Obtendrás una solución completa de una sola llamada que convierte un archivo HTML a PDF sin archivos intermedios, respondiendo a la pregunta común *cómo convertir HTML a PDF* de manera limpia y lista para producción.
@@ -94,7 +90,7 @@ Más allá de la conversión básica, cubriremos cómo **convertir archivo HTML 
 Primero, agrega el paquete oficial Aspose.HTML desde PyPI. La biblioteca incluye la clase `Converter` utilizada a lo largo de este tutorial.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **¿Por qué este paso?** Instalar el paquete garantiza que tengas la API más reciente y con todas las funciones, que soporta **python convert HTML to PDF** con renderizado de alta fidelidad de CSS, SVG y JavaScript.
@@ -198,7 +194,7 @@ A continuación se muestra el ejemplo completo y ejecutable que combina todos lo
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.
@@ -264,8 +260,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
 - [Cómo convertir HTML a PDF en Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convertir HTML a PDF en Java – Configuración del entorno en Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

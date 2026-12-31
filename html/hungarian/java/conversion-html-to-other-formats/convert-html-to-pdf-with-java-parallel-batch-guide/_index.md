@@ -45,10 +45,6 @@ title: HTML konvertálása PDF-be Java-val – Párhuzamos kötegelt útmutató
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re Java-val – Párhuzamos kötegelt útmutató
 
 Valaha szükséged volt **HTML PDF-re konvertálásra**, de elakadtál tucatnyi fájl kezelése közben? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával jelentésgenerátorok vagy számlakiexportálók készítésekor. A jó hír? Néhány Java sorral és egy okos szálkezelővel **kötegelt HTML PDF-re konvertálást** tudsz végrehajtani egy szempillantás alatt, **HTML dokumentumot PDF-ként menteni**, és még **az ExecutorService-t elegánsan leállítani**, amikor a munka kész.
@@ -200,8 +196,6 @@ Ha nagyon nagy PDF-ekre vagy lassú renderelő motorra számítasz, növeld az i
 
 Az alábbiakban a teljes program található, amelyet egy `HtmlToPdfBatch.java` fájlba másolhatsz. Csak add hozzá az OpenHTMLtoPDF függőséget (vagy a preferált könyvtáradat) a `pom.xml` vagy Gradle build-hez, és már indulhat a program.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -209,8 +203,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF-re konvertálás Java‑ban – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
 - [HTML PDF-re konvertálás Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

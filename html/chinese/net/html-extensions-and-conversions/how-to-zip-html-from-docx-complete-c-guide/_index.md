@@ -23,10 +23,6 @@ title: 如何从 DOCX 中压缩 HTML – 完整 C# 指南
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 DOCX 转换为 ZIP HTML – 完整 C# 指南
 
 是否曾想过 **如何压缩 html**，即从 Word 文档生成的 html？也许你需要一个单一的归档文件来交付给客户或存储在云端，而不想要一堆散落的文件夹。在本教程中，我们将演示如何将 .docx 文件转换为 HTML，将结果打包成 ZIP 文件，然后将同一文档渲染为具有自定义尺寸和粗体文本的 PNG 图像。过程中我们还会涉及 *convert docx to html*、*set image size*、*export word to png* 和 *how to set bold font*——全部在一个完整的示例中。
@@ -275,8 +271,3 @@ htmlSaveOptions.ZipCompressionLevel = CompressionLevel.BestCompression;
 | 在 PNG 渲染期间出现 `OutOfMemoryException` | 文档过大或图像尺寸过大 | 降低 `Width`/`Height`，或逐页渲染（`ImageRenderer.Render(pageIndex)`）。 |
 | ZIP 包含空的 `document_files` 文件夹 | `MyResourceHandler` 返回了不同的文件名或抛出了异常 | 确保 `ResourceSaving` 不会取消保存（`args.Cancel = false`）。 |
 | Text not bold in PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

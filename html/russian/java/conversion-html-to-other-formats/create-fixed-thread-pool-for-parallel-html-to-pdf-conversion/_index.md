@@ -52,10 +52,6 @@ title: Добавить абзац в HTML при конвертации PDF с 
 url: /ru/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить абзац в HTML при конвертации PDF с фиксированным пулом потоков
 
 Если вам нужно **добавить абзац в HTML** при конвертации большого пакета страниц в PDF, **фиксированный пул потоков** обеспечивает предсказуемую производительность и предотвращает перегрузку CPU. В этом руководстве вы увидите, как `ExecutorService` из Java работает совместно с Aspose.HTML для загрузки каждого HTML‑файла, вставки тега `<p>` и сохранения результата в PDF — всё без потери стабильности. К концу вы получите готовый к запуску пример, масштабируемый в зависимости от количества логических ядер на любой машине.
@@ -80,8 +76,6 @@ url: /ru/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * Стратегии **обработки нескольких файлов одновременно** при предсказуемом использовании памяти.  
 * Быстрый приём для **добавления абзаца HTML** в каждый документ, чтобы увидеть преобразование.  
 * Точные шаги для **сохранения HTML как PDF** и очистки пула потоков.
-
-![Создать схему фиксированного пула потоков](https://example.com/fixed-thread-pool.png "Создать схему фиксированного пула потоков"){alt="Создать схему фиксированного пула потоков"}
 
 [Создать схему фиксированного пула потоков](https://example.com/fixed-thread-pool.png "Создать схему фиксированного пула потоков")
 
@@ -153,11 +147,6 @@ executor.awaitTermination(1, TimeUnit.HOURS);
 **Последнее обновление:** 2026-11-05  
 **Тестировано с:** Aspose.HTML 24.11 for Java  
 **Автор:** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -274,11 +263,3 @@ public class ParallelConversion {
 - [Конвертировать HTML в PDF в Java с параллельным фиксированным пулом потоков](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Учебник по пулу потоков Java: конвертация нескольких HTML‑файлов в PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Создать фиксированный пул потоков для пакетной конвертации HTML в PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

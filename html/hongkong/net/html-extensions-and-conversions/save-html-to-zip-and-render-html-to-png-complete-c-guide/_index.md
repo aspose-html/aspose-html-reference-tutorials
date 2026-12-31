@@ -22,10 +22,6 @@ title: 將 HTML 儲存為 ZIP 並渲染為 PNG – 完整 C# 指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 儲存為 ZIP 並渲染為 PNG – 完整 C# 指南
 
 是否曾需要 **save HTML to ZIP**，卻不確定如何在完全記憶體內完成且仍能得到整齊的壓縮檔？你並不孤單。許多開發者在嘗試打包 web 資產而不需要寫入磁碟兩次時，都會碰到這個問題。
@@ -260,8 +256,3 @@ All operations completed. Verify the ZIP and PNG files.
 | **我可以將多個 HTML 檔案加入同一個 ZIP 嗎？** | 當然可以。只要再建立其他 `HTMLDocument` 實例，並對每個呼叫 `Save(zipHandler)`。每次呼叫都會以文件原始檔名建立新條目。 |
 | **如果我的 HTML 參考外部圖片該怎麼辦？** | 請確保這些圖片可透過相對路徑取得，並在渲染前將它們複製到 zip 中，或以 base‑64 data URI 內嵌。 |
 | **`Font` 類別是跨平台的嗎？** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

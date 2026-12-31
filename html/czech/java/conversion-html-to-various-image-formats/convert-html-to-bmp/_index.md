@@ -72,10 +72,6 @@ url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na BMP pomocí Aspose.HTML pro Java
 
 Pokud potřebujete **convert html to bmp** rychle a spolehlivě, jste na správném místě. V tomto tutoriálu vás provedeme vším, co potřebujete—od nastavení vývojového prostředí až po psaní Java kódu, který převádí soubor HTML na vysoce kvalitní BMP obrázek. Na konci pochopíte nejen *how to convert html*, ale také proč je tento přístup ideální pro scénáře server‑side renderování založené na Javě.
@@ -189,11 +185,3 @@ Neváhejte prozkoumat další funkce Aspose.HTML for Java, jako je převod do PD
 - [convert html gif – Převod HTML do různých formátů obrázků](/html/java/conversion-html-to-various-image-formats/)
 - [HTML na Image Java – Převod HTML na TIFF pomocí Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Převod Html na Webp Kompletní Java průvodce s Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

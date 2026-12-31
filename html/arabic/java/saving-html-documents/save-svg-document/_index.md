@@ -7,10 +7,6 @@ weight: 14
 url: /ar/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند SVG في Aspose.HTML لـ Java
 
 ## مقدمة
@@ -73,9 +69,3 @@ SVG تعني Scalable Vector Graphics (رسومات متجهية قابلة لل
  يمكنك التحقق من[توثيق Aspose HTML](https://reference.aspose.com/html/java/) للحصول على معلومات مفصلة حول فئاتها وطرقها.
 ### هل يتوفر الدعم لمنتجات Aspose؟
  نعم يمكنك الزيارة[منتدى اسبوس](https://forum.aspose.com/c/html/29) للحصول على الدعم والمناقشات المجتمعية.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

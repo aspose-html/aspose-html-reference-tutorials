@@ -60,10 +60,6 @@ title: Come utilizzare HtmlSaveOptions in C# con Aspose.HTML
 url: /it/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare HtmlSaveOptions in C# con Aspose.HTML
 
 Se hai bisogno di controllare come Aspose.HTML salva un documento HTML, **imparare a usare HtmlSaveOptions è fondamentale**. Questo tutorial ti mostra passo‑passo come utilizzare HtmlSaveOptions per abilitare gli stili di web‑font in grassetto e corsivo durante il salvataggio di un documento.
@@ -298,7 +294,6 @@ Da qui puoi esplorare altre proprietà di `HtmlSaveOptions` come `ImageSavingMod
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -306,8 +301,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come salvare HTML con Aspose.Html – Guida completa C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Come usare Aspose per renderizzare HTML in PNG in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

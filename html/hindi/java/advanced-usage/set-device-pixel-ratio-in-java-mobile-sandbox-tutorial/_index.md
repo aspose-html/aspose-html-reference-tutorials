@@ -52,10 +52,6 @@ title: Get page title java – Java sandbox ट्यूटोरियल म�
 url: /hi/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पृष्ठ शीर्षक जावा प्राप्त करें – जावा सैंडबॉक्स ट्यूटोरियल में डिवाइस पिक्सेल रेशियो सेट करें
 
 क्या आपको जावा में एक रिस्पॉन्सिव साइट का परीक्षण करते समय **set device pixel ratio** करने की आवश्यकता पड़ी है? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब पेज डेस्कटॉप पर बिल्कुल सही दिखता है लेकिन हाई‑DPI फ़ोन पर टूट जाता है। अच्छी खबर? Aspose.HTML के सैंडबॉक्स के साथ आप अपने जावा कोड से सीधे iPhone X (या कोई भी डिवाइस) का अनुकरण कर सकते हैं—ब्राउज़र की जरूरत नहीं।
@@ -213,7 +209,6 @@ A: `HTMLDocument` API `save` मेथड्स प्रदान करती 
 A: प्रत्येक `Sandbox` इंस्टेंस अलग है, लेकिन आपको सिंक्रोनाइज़ेशन के बिना कई थ्रेड्स में एक ही इंस्टेंस साझा करने से बचना चाहिए।
 
 ## दृश्य अवलोकन
-![मोबाइल सैंडबॉक्स में डिवाइस पिक्सेल रेशियो सेट करने का आरेख](https://example.com/images/sandbox-diagram.png "डिवाइस पिक्सेल रेशियो आरेख")
 
 [मोबाइल सैंडबॉक्स में डिवाइस पिक्सेल रेशियो सेट करने का आरेख](https://example.com/images/sandbox-diagram.png "डिवाइस पिक्सेल रेशियो आरेख")
 
@@ -236,10 +231,3 @@ A: प्रत्येक `Sandbox` इंस्टेंस अलग है,
 - [स्क्रीन चौड़ाई के साथ सैंडबॉक्स में HTML शीर्षक जावा रेंडर पेज](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Aspose HTML सैंडबॉक्स बनाने का पूर्ण जावा गाइड](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [जावा में डिवाइस पिक्सेल रेशियो सेट करने का पूर्ण गाइड](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

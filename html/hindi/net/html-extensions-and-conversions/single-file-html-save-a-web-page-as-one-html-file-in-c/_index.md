@@ -22,10 +22,6 @@ title: सिंगल फ़ाइल HTML – C# में वेब पेज
 url: /hi/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – C# में वेब पेज को एक HTML फ़ाइल के रूप में सहेजें
 
 क्या आपको कभी **single file html** चाहिए था जिसे आप ई‑मेल में डाल सकें या रिपोर्ट में एम्बेड कर सकें बिना बाहरी एसेट्स की तलाश किए? आप अकेले नहीं हैं। अधिकांश ब्राउज़र पेज को HTML, CSS, इमेजेज और फ़ॉन्ट्स में विभाजित कर देते हैं, जिससे शेयर करना झंझट बन जाता है। सौभाग्य से, Aspose.Html के साथ आप एक URL से पेज लोड कर सकते हैं, सभी CSS और इमेजेज को इनलाइन कर सकते हैं, और परिणाम को एक ही फ़ाइल में लिख सकते हैं—सिर्फ कुछ ही C# लाइनों में।
@@ -220,8 +216,3 @@ namespace SingleFileHtmlDemo
 - यदि आपको non‑HTML आर्काइव फॉर्मेट चाहिए तो Aspose.Html के PDF या इमेज रेंडरिंग विकल्पों को देखें।
 
 Happy coding, and enjoy the simplicity of a true **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

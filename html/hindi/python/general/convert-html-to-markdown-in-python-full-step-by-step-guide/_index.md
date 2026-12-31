@@ -53,10 +53,6 @@ title: Python में HTML को Markdown में बदलें – प�
 url: /hi/python/general/convert-html-to-markdown-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML को Markdown में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **HTML को कैसे बदलें** साफ़, Git‑flavored markdown में बिना सिर दर्द के? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम पूरी **HTML को Markdown में बदलें** प्रक्रिया को एक छोटे Python स्क्रिप्ट का उपयोग करके दिखाएंगे, ताकि आप एक सहेजी हुई `.html` फ़ाइल से सेकंडों में तैयार‑to‑commit `.md` फ़ाइल बना सकें।
@@ -76,7 +72,7 @@ url: /hi/python/general/convert-html-to-markdown-in-python-full-step-by-step-gui
 यदि आपने अभी तक नहीं किया है, तो वह लाइब्रेरी इंस्टॉल करें जो हमें `HTMLDocument` और `MarkdownSaveOptions` देती है। इसे अपने टर्मिनल में एक बार चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** एक वर्चुअल एनवायरनमेंट (`python -m venv .venv`) का उपयोग करें ताकि पैकेज आपके ग्लोबल site‑packages से अलग रहे।
@@ -191,7 +187,7 @@ This is a paragraph extracted from the original HTML file.
 
 ## चरण‑दर‑चरण सारांश
 
-1. **इंस्टॉल** `aspose-html` → `pip install aspose-html`।
+1. **इंस्टॉल** `aspose-html` → `pip install aspose-html-net`।
 2. **लोड** अपने HTML दस्तावेज़ फ़ाइल को `HTMLDocument` का उपयोग करके।
 3. **कॉन्फ़िगर** `MarkdownSaveOptions` को `git = True` के साथ।
 4. **कन्वर्ट** और **सेव** `Converter.convert_html` का उपयोग करके।
@@ -209,8 +205,6 @@ This is a paragraph extracted from the original HTML file.
 
 *क्या आप अपने डॉक्यूमेंटेशन पाइपलाइन को ऑटोमेट करने के लिए तैयार हैं? स्क्रिप्ट को पकड़ें, इसे अपने HTML स्रोत की ओर इंगित करें, और परिवर्तन को भारी काम करने दें। यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!*
 
-![HTML फ़ाइल → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown फ़ाइल के प्रवाह को दर्शाने वाला आरेख](image-placeholder.png "HTML से Markdown रूपांतरण प्रवाह का आरेख")
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -218,8 +212,3 @@ This is a paragraph extracted from the original HTML file.
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown को HTML में Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

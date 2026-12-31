@@ -50,10 +50,6 @@ title: เรียก java จาก javascript – เพิ่ม host object
 url: /th/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียก java จาก javascript – เพิ่ม host object และรัน javascript ใน java
 
 เคยต้องการ **call java from javascript** ภายในแอปพลิเคชัน Java หรือไม่? บางทีคุณอาจกำลังสร้างเครื่องมือรายงาน HTML แบบไดนามิก หรือคุณแค่ต้องการเปิดเผย Java logger ให้กับสคริปต์ที่คุณควบคุม ในบทแนะนำนี้คุณจะได้เห็นวิธีเพิ่ม host object, รัน JavaScript ใน Java, และแม้กระทั่ง **log from JavaScript** กลับไปยัง JVM — ทั้งหมดนี้ด้วย Aspose.HTML.
@@ -310,11 +306,6 @@ A: ถือว่าสคริปต์ภายนอกเป็นข้�
 **ทดสอบกับ:** Aspose.HTML for Java 23.10  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -328,11 +319,3 @@ javaLogger.log('Hello from JavaScript!');
 - [เปิดใช้งานการดำเนินสคริปต์ใน Java คู่มือ Aspose Html ฉบับสมบูรณ์](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [รัน Javascript ใน Java คู่มือฉบับสมบูรณ์สำหรับการรัน Js จาก](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [วิธีแซนด์บ็อกซ์ Javascript คู่มือ Aspose Html ฉบับสมบูรณ์](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

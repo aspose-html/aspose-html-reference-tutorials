@@ -48,10 +48,6 @@ title: Python에서 Aspose HTML 라이선스 튜토리얼을 완료하는 방법
 url: /ko/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose HTML 라이선스 튜토리얼을 완료하는 방법
 
 **aspose html licensing tutorial**을 찾고 있다면, 이 가이드는 Python 환경에서 Aspose.HTML의 전체 기능을 활성화하는 데 필요한 모든 단계를 안내합니다. 올바른 클래스를 가져오는 방법, **Aspose.HTML .NET 라이선스 파일**을 지정하는 방법, 그리고 라이브러리가 올바르게 라이선스가 적용되었는지 확인하는 방법을 배울 수 있습니다.
@@ -74,7 +70,7 @@ url: /ko/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-py
 첫 번째 단계는 Aspose.HTML 라이브러리를 Python 환경에 추가하는 것입니다. `pip`을 사용해 .NET 어셈블리를 래핑하는 패키지를 설치합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` 패키지는 **Aspose.HTML Python license** 클래스를 포함하고 필요 .NET 런타임을 자동으로 로드합니다. 설치 후 별도 설정 없이 라이브러리를 import 할 수 있습니다.
@@ -200,8 +196,3 @@ print("License active:", lic.is_license_set)  # Should output True
 - [Aspose.HTML을 사용한 .NET에서 Metered License 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용한 .NET에서 HTML 템플릿 활용](/html/english/net/advanced-features/using-html-templates/)
 - [Aspose.HTML을 사용한 .NET에서 원격 서버로부터 HTML 로드](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

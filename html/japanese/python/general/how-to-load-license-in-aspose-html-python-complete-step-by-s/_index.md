@@ -39,10 +39,6 @@ title: Aspose.HTML Pythonでライセンスをロードする方法 – 完全�
 url: /ja/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Pythonでライセンスをロードする方法 – 完全ステップバイステップガイド
 
 Aspose.HTML for Python で **ライセンスをロードする方法** を、膨大なドキュメントを探さずに知りたくありませんか？ 多くのプロジェクトでライセンス手順はブラックボックスのように感じられますが、これをマスターすれば Aspose の強力な HTML‑to‑PDF、画像変換、レンダリング機能をフルに活用できます。
@@ -55,7 +51,7 @@ Aspose.HTML for Python で **ライセンスをロードする方法** を、膨
 
 ## 必要なもの
 
-- **Aspose.HTML for Python via .NET** がインストール済み (`pip install aspose-html-python-via-net`)。  
+- **Aspose.HTML for Python via .NET** がインストール済み (`pip install aspose-html-net`)。  
 - 有効な **Aspose.HTML ライセンスファイル** (`Aspose.HTML.Python.via.NET.lic`)。  
 - Python 3.8+（プロジェクトで使用しているバージョン）。  
 - OS（Windows、macOS、Linux）で環境変数を設定できる権限。  
@@ -236,8 +232,3 @@ License validation error: System.IO.FileNotFoundException: Could not find file '
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

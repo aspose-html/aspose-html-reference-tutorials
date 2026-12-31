@@ -53,10 +53,6 @@ title: 如何使用 Aspose HTML Converter 從 HTML 產生 PDF
 url: /zh-hant/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose HTML Converter 從 HTML 建立 PDF
 
 如果您需要在 Python 專案中 **從 HTML 建立 PDF**，本指南將示範完整流程。您將學習如何將 HTML 轉換為 PDF、將 HTML 儲存為 PDF，並使用 Aspose HTML Converter 函式庫處理常見的邊緣情況。
@@ -78,7 +74,7 @@ url: /zh-hant/python/general/how-to-create-pdf-from-html-using-aspose-html-conve
 Aspose HTML Converter 以 NuGet 套件形式發布，透過 `pythonnet` 橋接執行。一次指令即可安裝 `aspose.html` 與 `pythonnet`：
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 執行此指令會下載函式庫、註冊 .NET 執行環境，並讓 `aspose.html` Python 套件可供使用。若遇到權限錯誤，請加上 `--user` 或在虛擬環境中執行指令。
@@ -200,7 +196,7 @@ for filename in os.listdir(folder):
 * **專業提示**：腳本若以排程方式執行，請務必使用絕對路徑。相對路徑在工作目錄變更時可能失效。  
 * **陷阱**：若 HTML 參照的外部資源（字型、圖片）位於私有網路，且腳本無法存取網路，轉換將失敗。請事先下載這些資源或以 data URI 方式嵌入。  
 * **專業提示**：對於大型文件，可設定 `pdf_options.optimize_output = True` 以在不犧牲品質的前提下減少檔案大小。  
-* **陷阱**：使用過舊的 Aspose HTML 版本可能導致渲染差異。請使用 `pip install -U aspose.html` 保持函式庫為最新版本。
+* **陷阱**：使用過舊的 Aspose HTML 版本可能導致渲染差異。請使用 `pip install -U aspose-html-net` 保持函式庫為最新版本。
 
 ## 結論
 
@@ -215,8 +211,3 @@ for filename in os.listdir(folder):
 - [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose – 在 Java 中批次將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 使用 Aspose.HTML 创建 HTML 文档内存——完整指南
 url: /zh/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 创建 HTML 文档内存 – 完整指南
 
 是否曾想过如何在 C# 中 **create HTML document memory** 而不触及文件系统？你并非唯一有此需求的开发者。许多开发者需要即时生成 HTML，调整资源，然后将所有内容以流的形式发送——这对于 Web API、电子邮件正文或内存中处理管道非常理想。  
@@ -192,8 +188,3 @@ Generated HTML:
 - [在 .NET 中使用 Aspose.HTML 创建流提供程序](/html/english/net/advanced-features/create-stream-provider/)
 - [在 .NET 中使用 Aspose.HTML 的内存流提供程序](/html/english/net/advanced-features/memory-stream-provider/)
 - [使用 Aspose.HTML for Java 从流加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

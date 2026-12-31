@@ -25,10 +25,6 @@ title: जावा में मार्कडाउन को पीडीए
 url: /hi/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Markdown को PDF में बदलें – पूर्ण गाइड
 
 क्या आपको **जावा में markdown को pdf में बदलना** है? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब वे स्रोत फ़ाइलों से सीधे सुंदर‑स्टाइल्ड डॉक्यूमेंटेशन या रिपोर्ट्स बनाना चाहते हैं।  
@@ -205,8 +201,6 @@ Converter.convertFromString(htmlWithStyle, pdfPath, new PdfConvertOptions());
 
 ## विज़ुअल ओवरव्यू  
 
-![Flow diagram showing convert markdown to pdf pipeline – markdown file → HTML string → PDF file](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** पाइपलाइन दिखाते हुए फ्लो डायग्राम – markdown फ़ाइल → HTML स्ट्रिंग → PDF फ़ाइल
 
 *(इमेज केवल उदाहरणात्मक है; प्रकाशित करने पर URL को वास्तविक डायग्राम से बदलें।)*
@@ -240,8 +234,3 @@ Converter.convertFromString(htmlWithStyle, pdfPath, new PdfConvertOptions());
 - **वैकल्पिक लाइब्रेरीज़ एक्सप्लोर करें** – यदि लाइसेंसिंग चिंता का विषय है, तो OpenPDF + flexmark‑java देखें (हालाँकि आपको दो अलग‑अलग चरणों की आवश्यकता होगी)।
 
 प्रयोग करने में संकोच न करें, और हमें बताएं कौन से बदलाव आपके लिए सबसे अधिक मददगार रहे। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Как сохранять HTML с контролируемой глуби
 url: /ru/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML с контролируемой глубиной – пошаговое руководство на Python
 
 Сохранить HTML может быть сложно, когда вы имеете дело с огромными страницами, которые подгружают десятки изображений, скриптов и таблиц стилей. В этом руководстве мы пройдем процесс загрузки HTML‑документа, настройки обработки ресурсов и **как ограничить глубину**, чтобы процесс не превратился в бесконечную рекурсию.
@@ -49,7 +45,7 @@ url: /ru/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ### Требования
 
 * Python 3.8 или новее.  
-* Пакет `aspose.html` (установите с помощью `pip install aspose-html`).  
+* Пакет `aspose.html` (установите с помощью `pip install aspose-html-net`).  
 * Пример HTML‑файла (`bigpage.html`) в папке, в которую у вас есть права записи.  
 
 Если чего‑то не хватает, установите сейчас — иначе фрагменты кода не будут работать.
@@ -61,7 +57,7 @@ url: /ru/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 Прежде чем мы сможем **загрузить HTML‑документ**, нам нужны правильные инструменты. Библиотека Aspose.HTML для Python предоставляет чистый API как для загрузки, так и для сохранения.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -240,8 +236,3 @@ else:
 - [Сохранить HTML‑документ в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Сохранить HTML‑документ в файл в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Как редактировать дерево HTML‑документа в Aspose.HTML для Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

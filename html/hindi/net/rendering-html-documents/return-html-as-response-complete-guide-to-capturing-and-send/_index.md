@@ -36,10 +36,8 @@ schemas:
       extra copy, which matters for very large HTML payloads.
     question: Can I stream the bytes directly without loading the whole array into
       memory?
-  - answer: 'Absolutely. The same classes exist in the full framework assembly; just
-      reference the appropriate NuGet version. ## Best Practices & Tips - **Dispose
-      wisely:** `MemoryStream` implements `IDisposable`. In a high‑throughput API
-      you may want to wrap the handler in a `using` block or pool streams to red'
+  - answer: Absolutely. The same classes exist in the full framework assembly; just
+      reference the appropriate NuGet version.
     question: Does this work in .NET Framework?
   type: FAQPage
 tags:
@@ -51,10 +49,6 @@ title: HTML को प्रतिक्रिया के रूप में 
   और भेजने की पूर्ण गाइड
 url: /hi/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML को रिस्पॉन्स के रूप में रिटर्न करना – Aspose.HTML के साथ HTML को कैप्चर और भेजने की पूरी गाइड
 
@@ -247,8 +241,3 @@ A: बिल्कुल। वही क्लासेज़ फुल फ़�
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने की स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर करने की पूरी गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम मैनेजमेंट](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

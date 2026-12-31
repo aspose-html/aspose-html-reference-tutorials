@@ -69,10 +69,6 @@ url: /es/java/conversion-html-to-other-formats/convert-html-to-mhtml/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir HTML a MHTML con Aspose.HTML para Java
 
 Convertir HTML a MHTML es un requisito común cuando necesitas un archivo único y portátil que contiene una página HTML junto con todos sus recursos (imágenes, CSS, scripts). En este tutorial aprenderás **cómo convertir HTML a MHTML** usando Aspose.HTML para Java, verás cómo **guardar HTML como MHTML**, y descubrirás la mejor manera de **cargar documentos HTML al estilo Java**. Ya sea que estés archivando páginas web, generando contenido listo para correo electrónico, o construyendo una canalización de informes, los pasos a continuación te llevarán allí rápidamente.
@@ -192,24 +188,22 @@ R1: MHTML (MIME HTML) es un formato de archivo que combina una página HTML y to
 R2: Sí, Aspose.HTML para Java permite personalizar las reglas de manejo de recursos, dándote control sobre cómo se gestionan los recursos durante la conversión.
 
 **P3: ¿Es Aspose.HTML para Java adecuado para conversiones por lotes?**  
-R4: Sí, Aspose.HTML para Java puede usarse para conversiones por lotes, lo que lo convierte en una herramienta versátil para manejar múltiples conversiones de HTML a MHTML.
+R3: Sí, Aspose.HTML para Java puede usarse para conversiones por lotes, lo que lo convierte en una herramienta versátil para manejar múltiples conversiones de HTML a MHTML.
 
 **P4: ¿Cuáles son las ventajas de usar Aspose.HTML para Java sobre otras herramientas de conversión?**  
-R5: Aspose.HTML para Java ofrece funciones avanzadas, manejo preciso de recursos y soporta la conversión a más de 12 formatos de salida, procesando archivos de hasta 500 MB con bajo consumo de memoria.
+R4: Aspose.HTML para Java ofrece funciones avanzadas, manejo preciso de recursos y soporta la conversión a más de 12 formatos de salida, procesando archivos de hasta 500 MB con bajo consumo de memoria.
 
 **P5: ¿Cómo puedo obtener una licencia temporal para Aspose.HTML para Java?**  
-R6: Puedes obtener una licencia temporal para Aspose.HTML para Java desde [here](https://purchase.aspose.com/temporary-license/).
+R5: Puedes obtener una licencia temporal para Aspose.HTML para Java desde [here](https://purchase.aspose.com/temporary-license/).
 
-## Preguntas frecuentes adicionales
+**P6: ¿Puedo convertir una URL remota directamente sin guardarla primero?**  
+R6: Sí – pasa la URL al constructor `HTMLDocument` (p. ej., `new HTMLDocument("https://example.com")`) y la biblioteca recuperará la página automáticamente.
 
-**P: ¿Puedo convertir una URL remota directamente sin guardarla primero?**  
-R: Sí – pasa la URL al constructor `HTMLDocument` (p. ej., `new HTMLDocument("https://example.com")`) y la biblioteca recuperará la página automáticamente.
+**P7: ¿El conversor conserva la ejecución de JavaScript?**  
+R7: No. La conversión captura el marcado estático y los recursos; el contenido dinámico generado por JavaScript en tiempo de ejecución no se ejecuta.
 
-**P: ¿El conversor conserva la ejecución de JavaScript?**  
-R: No. La conversión captura el marcado estático y los recursos; el contenido dinámico generado por JavaScript en tiempo de ejecución no se ejecuta.
-
-**P: ¿Qué versiones de Java son compatibles?**  
-R: Aspose.HTML para Java soporta Java 8 y versiones posteriores.
+**P8: ¿Qué versiones de Java son compatibles?**  
+R8: Aspose.HTML para Java soporta Java 8 y versiones posteriores.
 
 ## Conclusión
 
@@ -228,11 +222,3 @@ Ahora tienes una receta completa y lista para producción sobre **cómo converti
 - [Guardar documento HTML en Aspose.HTML para Java](/html/java/saving-html-documents/save-html-document/)
 - [Convertir Html a Pdf en Java Guía paso a paso con tamaño de página](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Cargar documentos HTML desde URL en Aspose.HTML para Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

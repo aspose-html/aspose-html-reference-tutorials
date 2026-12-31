@@ -56,10 +56,6 @@ url: /it/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare il timeout per la conversione da html a png in Aspose.HTML per Java Runtime Service
 
 ## Introduzione
@@ -188,15 +184,8 @@ R: Certamente – modifica l'argomento di `TimeSpan.fromSeconds()` con il limite
 **D: Dove posso trovare aiuto se incontro problemi?**  
 R: Visita il [forum di Aspose.HTML](https://forum.aspose.com/c/html/29) per assistenza da parte della community e del personale.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Creare file HTML Java e configurare il Network Service (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [Come impostare il timeout – Gestire il timeout di rete in Aspose.HTML per Java](/html/java/message-handling-networking/network-timeout/)
 - [Convertire HTML in PNG con Aspose.HTML per Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

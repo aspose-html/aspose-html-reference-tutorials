@@ -30,10 +30,6 @@ title: Computed Style Java 가져오기 – CSS 추출 완전 가이드
 url: /ko/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java 가져오기 – CSS 추출 완전 가이드
 
 요소에 대해 **get computed style java**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 Java를 사용해 실시간 HTML 페이지에서 최종 픽셀 값을 추출하려 할 때 종종 막히곤 합니다.  
@@ -216,17 +212,10 @@ public class CssComputedExample {
 
 ![Screenshot of console output showing get computed style java results](images/computed-style-output.png "get computed style java output")
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 자세한 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하도록 도와줍니다.
 
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

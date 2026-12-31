@@ -24,10 +24,6 @@ title: Chuyển đổi HTML sang PNG và ZIP trong bộ nhớ – Hướng dẫn
 url: /vi/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG and ZIP in Memory – Complete C# Guide
 
 Bạn đã bao giờ cần **render HTML to PNG** ngay lập tức và gói nguồn cùng các tài nguyên của nó lại chưa? Có thể bạn đang xây dựng một dịch vụ tạo thumbnail, một trình tạo preview email, hoặc một công cụ báo cáo gửi kèm gói HTML tự chứa. Dù là trường hợp nào, vấn đề thường gặp là: bạn có một chuỗi markup, muốn áp dụng style, cần một ảnh raster, và muốn mọi thứ được nén thành ZIP mà không chạm tới hệ thống tệp.
@@ -230,8 +226,3 @@ class Program
 Chúng ta đã đi qua một workflow **render html to png** hoàn chỉnh đồng thời **create zip in memory**, **load html from string**, **add bold style html**, và **save html as zip**. Mã nguồn tự chứa, chỉ dùng Aspose.HTML và .NET base class library, và minh họa cả đầu ra raster và lưu trữ.
 
 Bước tiếp theo? Thử đổi PNG sang JPEG, thử nghiệm các CSS transform, hoặc stream ZIP trực tiếp tới HTTP response để tạo endpoint tải về. Bạn cũng có thể nhúng nhiều trang HTML vào cùng một archive—chỉ cần tạo thêm các đối tượng `Document` và gọi `doc.Save` với cùng `resourceHandler`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

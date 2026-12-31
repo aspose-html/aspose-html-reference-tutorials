@@ -52,10 +52,6 @@ title: Převod HTML na PDF pomocí Fixed Thread Pool v Java – krok za krokem p
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PDF pomocí pevného thread poolu v Javě – Kompletní tutoriál
 
 Už jste někdy potřebovali **převést HTML na PDF**, ale měli jste pocit, že váš jednovláknový přístup je úzkým místem? Nejste v tom sami. V mnoha scénářích dávkového zpracování—například newslettery, faktury nebo statické generování stránek—je rychlost důležitá a pevný thread pool vám může poskytnout potřebné zrychlení.  
@@ -260,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Ilustrace obrázku
 
-![příklad převodu html na pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram ukazující paralelní převod HTML souborů na PDF pomocí pevného thread poolu")
-
 [příklad převodu html na pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram ukazující paralelní převod HTML souborů na PDF pomocí pevného thread poolu")
 
 *Diagram (alternativní text obsahuje hlavní klíčové slovo) vizualizuje, jak každé vlákno načte HTML soubor, provede převod a zapíše výstupní PDF.*
@@ -313,11 +307,6 @@ Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentá�
 **Testováno s:** Aspose.HTML 24.12 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- Maven -->
 <dependency>
@@ -332,11 +321,3 @@ Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentá�
 - [Vytvořit pevný thread pool pro paralelní převod HTML na PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Uložit HTML jako PDF s kompletním průvodcem v Javě pomocí thread poolu](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [Převod HTML na PDF v Javě – nastavení velikosti stránky PDF, rozlišení a](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

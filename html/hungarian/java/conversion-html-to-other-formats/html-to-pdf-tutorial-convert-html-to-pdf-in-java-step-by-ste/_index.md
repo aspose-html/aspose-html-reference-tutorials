@@ -45,10 +45,6 @@ title: HTML to PDF útmutató – HTML konvertálása PDF‑be Java‑ban lépé
 url: /hu/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – HTML konvertálása PDF-be Java-ban
 
 Gondolkodtál már azon, hogyan lehet html‑t pdf‑vé konvertálni anélkül, hogy parancssori eszközökkel vagy böngésző trükkökkel kellene küzdeni? Nem vagy egyedül. Ebben a **html to pdf tutorial**‑ban bemutatjuk, hogyan lehet tiszta, programozott módon bármely HTML fájlt szépen formázott PDF‑be alakítani az Aspose.HTML for Java segítségével.
@@ -74,8 +70,6 @@ A végére képes leszel megválaszolni a “how to convert html” kérdést b�
 * Egy egyszerű HTML fájl, amelyet konvertálni szeretnél (ezt `sample.html`‑nek hívjuk).  
 
 Ennyi. Nincs Docker, nincs headless Chrome, nincs PDF‑box akrobácia.
-
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
 
 ## 1. lépés – Aspose.HTML hozzáadása a projekthez
 
@@ -272,7 +266,7 @@ import com.aspose.html.saving.HtmlLoadOptions;
  *   • generate pdf from html
  *   • programmatically create pdf with custom options
  */
-
+```
 
 ## Mit érdemes még megtanulni?
 
@@ -281,8 +275,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [HTML konvertálása PDF-be Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
 - [HTML PDF-be konvertálása Java – Oldalmargók beállítása az Aspose.HTML segítségével](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [EPUB konvertálása PDF-be Java-val – Aspose.HTML használata](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

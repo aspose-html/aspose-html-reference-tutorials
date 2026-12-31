@@ -34,10 +34,6 @@ title: How to convert HTML to markdown with embedded images using Python
 url: /python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert HTML to markdown with embedded images using Python
 
 If you need to **convert HTML to markdown** while preserving every image, this guide shows you exactly how to do it. By configuring the conversion engine to embed images as Base64, you get a single, self‑contained `.md` file that works everywhere—from GitHub READMEs to static site generators.
@@ -196,17 +192,10 @@ By mastering **html to markdown conversion python**, you now have a repeatable, 
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Create PDF from Markdown using Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

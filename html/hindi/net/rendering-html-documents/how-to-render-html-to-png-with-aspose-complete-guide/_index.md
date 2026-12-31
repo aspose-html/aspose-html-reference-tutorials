@@ -23,10 +23,6 @@ title: Aspose के साथ HTML को PNG में रेंडर कर�
 url: /hi/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ HTML को PNG में रेंडर करना – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **HTML को कैसे रेंडर करें** सीधे एक साफ़ PNG फ़ाइल में? आप अकेले नहीं हैं। कई डेवलपर्स को ई‑मेल, रिपोर्ट या थंबनेल के लिए वेब पेज का पिक्सेल‑परफ़ेक्ट स्नैपशॉट चाहिए होता है और वे रुक जाते हैं। अच्छी खबर? Aspose.HTML के साथ आप **HTML को PNG में बदल सकते हैं**, **HTML को इमेज के रूप में रेंडर कर सकते हैं**, और यहाँ‑तक कि **PNG की गुणवत्ता कैसे बेहतर बनाएं** सेटिंग्स को समायोजित कर सकते हैं—सिर्फ कुछ ही C# लाइनों में।
@@ -201,8 +197,3 @@ Converter.ConvertHTML(stream, destinationPngPath, pngDevice);
 रेंडरिंग का आनंद लें, और आपके PNG हमेशा पिक्सेल‑परफ़ेक्ट रहें! 
 
 ![HTML को PNG के रूप में रेंडर करने का उदाहरण](/images/render-html-to-png.png "HTML को PNG के रूप में रेंडर करने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: HTML을 Markdown으로 변환 – CSS 및 이미지 포함 완전 가이�
 url: /ko/python/general/convert-html-to-markdown-complete-guide-with-css-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – CSS 및 이미지 포함 완전 가이드
 
 웹 페이지에서 가벼운 Markdown 파일(정적 사이트 생성기, 문서, 버전‑관리된 노트 등)로 내용을 옮기려 할 때 **HTML을 Markdown으로 변환**하면서 CSS 스타일링이나 포함된 이미지를 잃을까 걱정한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이 문제에 부딪히곤 합니다.
@@ -62,7 +58,7 @@ url: /ko/python/general/convert-html-to-markdown-complete-guide-with-css-images/
 - **Aspose.HTML for Python via .NET**(또는 `HTMLDocument`, `MarkdownSaveOptions` 등을 제공하는 유사 라이브러리). 다음 명령으로 설치:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 외부 CSS와 이미지 참조가 포함된 변환 대상 HTML 파일, 예: `sample_with_images.html`.  
@@ -173,8 +169,3 @@ Converter.convert_html(doc, options, "YOUR_DIRECTORY/with_resources.md")
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML for .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML로 Java에서 Markdown을 HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

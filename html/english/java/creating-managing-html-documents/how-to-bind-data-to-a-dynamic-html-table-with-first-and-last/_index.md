@@ -35,10 +35,6 @@ title: How to bind data to a dynamic HTML table with first and last name columns
 url: /java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to bind data to a dynamic HTML table with first and last name columns
 
 If you need to **how to bind data** into a table that grows with each record, this guide shows a complete solution. You’ll see how to generate a dynamic HTML table, populate table rows, and display each person’s first and last name without writing repetitive markup.
@@ -310,18 +306,10 @@ The page renders a table with two rows, each showing the full name and formatted
 
 You now know **how to bind data** to a **dynamic HTML table**, generate rows for each record, and display first and last name values alongside address
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Kör JavaScript i Java – Komplett guide för att köra JS från Java
 url: /sv/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör JavaScript i Java – komplett guide för att köra JS från Java
 
 Att köra klient‑side JavaScript i en Java‑applikation brukade kännas som att gå på lina: ett felaktigt skript kunde hänga JVM:n eller exponera säkerhetshål. Med Aspose.HTML:s sandbox får du en avgränsad miljö som begränsar körtid, minnesanvändning och filsystemåtkomst. I den här handledningen kommer du att lära dig hur du **laddar en HTML‑fil i Java**, säkert **anropar JavaScript från Java**, och hämtar resultatet — allt medan du håller din server stabil och säker.
@@ -252,11 +248,3 @@ function add(a, b) { return a + b; }
 - [Skapa Aspose HTML Sandbox Komplett Java‑guide](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Hur man aktiverar JavaScript i Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Aktivera skriptexekvering i Java Komplett Aspose Html‑guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

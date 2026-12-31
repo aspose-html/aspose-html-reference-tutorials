@@ -49,10 +49,8 @@ schemas:
   - answer: Absolutely. Wrap the conversion call in a loop, or use `multiprocessing`
       for parallelism. Just remember to respect licensing limits.
     question: Can I convert multiple files in a batch?
-  - answer: 'Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
-      into the PDF automatically, provided the font files are accessible. ## Conclusion
-      We’ve covered everything you need to know to **aspose html pdf** conversion
-      in Python—from installing the library, loading a license, and invokin'
+  - answer: Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
+      into the PDF automatically, provided the font files are accessible.
     question: What about fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -63,10 +61,6 @@ tags:
 title: تحويل Aspose من HTML إلى PDF في بايثون – دليل خطوة بخطوة
 url: /ar/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل Aspose HTML PDF في بايثون – دليل خطوة بخطوة
 
@@ -90,7 +84,7 @@ url: /ar/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 أولاً، تحتاج إلى المكتبة نفسها. الحزمة الرسمية موجودة على PyPI، لذا أمر `pip` بسيط يكفي:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة محترف:** شغّل الأمر داخل بيئة افتراضية للحفاظ على نظافة الاعتمادات. إذا نسيت ذلك، قد تواجه تعارضات إصدارات لاحقًا.
@@ -296,8 +290,3 @@ python convert_html_to_pdf.py
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

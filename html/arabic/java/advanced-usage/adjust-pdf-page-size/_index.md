@@ -56,10 +56,6 @@ url: /ar/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط حجم صفحة PDF باستخدام Aspose.HTML للـ Java
 
 إنشاء ملفات PDF من HTML هو حاجة متكررة للفواتير، والتقارير، والكتب الإلكترونية، ووثائق الامتثال. عند **ضبط حجم صفحة PDF** تضمن أن ملف PDF النهائي يطابق التصميم الذي أنشأته في HTML، متجنبًا المحتوى المقطوع أو الفراغ غير المرغوب فيه. في هذا الدرس ستتعلم كيفية تحويل HTML إلى PDF، وتعيين أبعاد PDF مخصصة، والتحكم فيما إذا كانت الصفحة تتوسع تلقائيًا لتلائم أوسع عنصر. سنستعرض مثالًا عمليًا كاملًا باستخدام Aspose.HTML للـ Java، حتى تتمكن من تغيير أبعاد صفحة PDF بثقة في مشاريعك الخاصة.
@@ -236,10 +232,3 @@ pdf_renderer.render(device, html_document);
 - [ضبط حجم صفحة PDF باستخدام دليل Aspose Html الكامل للـ Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [تحويل HTML إلى PDF في Java ضبط دقة حجم صفحة PDF و](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [تحويل HTML إلى XPS وضبط حجم صفحة XPS باستخدام Aspose.HTML للـ Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

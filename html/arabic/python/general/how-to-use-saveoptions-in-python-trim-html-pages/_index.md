@@ -29,10 +29,6 @@ title: كيفية استخدام SaveOptions في بايثون – تقليم ص
 url: /ar/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام SaveOptions في بايثون – تقليم صفحات HTML
 
 هل تساءلت يومًا **كيف تستخدم SaveOptions** لتقليص ملف HTML ضخم دون كسر أي شيء؟ لست وحدك. عندما تقوم بجلب صفحة تحتوي على عشرات الموارد المتداخلة — مثل CSS أو JS أو حتى مقتطفات HTML أخرى — قد ينتج عن ذلك ملف ضخم لا يمكن التحكم فيه.  
@@ -192,8 +188,6 @@ if __name__ == "__main__":
 
 فيما يلي مخطط سريع يوضح التدفق — من تحميل المستند، مرورًا بمعالجة الموارد، إلى حفظ النتيجة المقلمة.
 
-![مثال على كيفية استخدام SaveOptions](https://example.com/placeholder.png "مخطط يوضح كيفية استخدام SaveOptions لتقليص صفحات HTML")
-
 *النص البديل:* **مثال على كيفية استخدام SaveOptions** — يُظهر عملية من ثلاث خطوات: تحميل، تكوين، وحفظ مستند HTML.
 
 ---
@@ -232,8 +226,3 @@ if __name__ == "__main__":
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

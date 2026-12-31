@@ -40,10 +40,6 @@ title: แปลง HTML เป็น PNG – คู่มือฉบับส�
 url: /th/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG – Complete Guide with Custom Handlers & Options
 
 เคยต้อง **render HTML to PNG** แต่ไม่แน่ใจว่าจะเรียก API อย่างไรบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องสร้าง newsletter, thumbnail, หรือ preview แบบ PDF‑like ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **convert HTML to image** ได้แบบเรียลไทม์ และยังสามารถปรับ *image rendering options* เพื่อให้ได้ผลลัพธ์คมชัดเหมือนมีคมมีด
@@ -282,8 +278,3 @@ class Program
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

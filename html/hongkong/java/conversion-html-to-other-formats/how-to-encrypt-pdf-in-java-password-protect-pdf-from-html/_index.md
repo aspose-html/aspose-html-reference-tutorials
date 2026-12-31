@@ -20,10 +20,6 @@ title: 如何在 Java 中加密 PDF – 從 HTML 為 PDF 設置密碼保護
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中加密 PDF – 從 HTML 密碼保護 PDF
 
 有沒有想過直接在 Java 程式碼中 **加密 PDF** 檔案？也許你正在建立一個讓使用者下載報告的網上入口網站，但你需要確保這些文件不被窺視。好消息是？使用 Aspose.HTML for Java，你可以在將 HTML 頁面轉換為 PDF 時 **對 PDF 進行密碼保護**——無需額外工具，無需手動步驟。
@@ -160,8 +156,6 @@ Converter.convertDocument(
 
 ### 視覺概覽
 
-![加密 pdf 圖解](https://example.com/images/pdf-encryption.png "加密 pdf 圖解")
-
 *此圖示說明流程：HTML → Converter → PdfSaveOptions（含加密） → 加密 PDF。*
 
 ## 步驟 5：驗證加密 PDF（次要關鍵字 – 建立加密 pdf）
@@ -196,8 +190,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - **探索其他權限組合**：對極機密文件可關閉列印功能。
 - **批次處理多個 HTML 檔案**：將轉換包在迴圈中，最後產生加密 PDF 的 zip 壓縮檔。
 - **結合數位簽章**：加密後，使用 Aspose.PDF 為 PDF 加上加密簽章，以確保不可否認性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

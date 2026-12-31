@@ -47,10 +47,6 @@ title: Cómo leer CSS y extraer el color de fondo de un archivo HTML en Java
 url: /es/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo leer CSS y extraer el color de fondo de un archivo HTML en Java
 
 Si necesitas **cómo leer css** de un documento HTML estático, esta guía te ofrece una solución completa y ejecutable. Aprenderás a **analizar un archivo html**, localizar un elemento por su ID, obtener el estilo computado y **extraer el color de fondo** sin salir de tu código Java.
@@ -256,8 +252,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Paso 4: Juntándolo todo – ejemplo completo ejecutable
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -265,8 +259,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo obtener una propiedad CSS en Java – Leer el color de fondo del elemento](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [cómo usar getcomputedstyle en Java – Extraer color de fondo y otros CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [Cómo leer CSS en Java – Extraer estilos computados paso a paso](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

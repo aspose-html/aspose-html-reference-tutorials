@@ -52,10 +52,6 @@ title: Java में JavaScript निष्पादित करें – Ja
 url: /hi/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में JavaScript निष्पादित करना – Java से JS चलाने के लिए पूर्ण गाइड
 
 Running client‑side JavaScript inside a Java application used to feel like walking a tightrope: one mis‑behaving script could hang the JVM or expose security holes. With Aspose.HTML’s sandbox you get a contained environment that limits execution time, memory usage, and filesystem access. In this tutorial you’ll learn how to **load an HTML file in Java**, safely **call JavaScript from Java**, and retrieve the result—all while keeping your server stable and secure.
@@ -241,9 +237,9 @@ A: सैंडबॉक्स डिफ़ॉल्ट रूप से बा�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-22  
+**परीक्षित संस्करण:** Aspose.HTML 23.10 for Java  
+**लेखक:** Aspose  
 
 ```javascript
 function add(a, b) { return a + b; }
@@ -254,8 +250,3 @@ function add(a, b) { return a + b; }
 - [Aspose Html सैंडबॉक्स बनाना पूर्ण Java गाइड](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Aspose Html में JavaScript सक्षम करने का तरीका – Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Java में स्क्रिप्ट निष्पादन सक्षम करना – पूर्ण Aspose Html गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

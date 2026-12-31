@@ -30,10 +30,6 @@ title: Wykorzystaj wszystkie rdzenie CPU do równoległej konwersji wsadowej HTM
 url: /pl/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj wszystkich rdzeni CPU do równoległej konwersji wsadowej HTML‑do‑PDF
 
 Zastanawiałeś się kiedyś, jak konwertować HTML do PDF w błyskawicznym tempie bez pisania własnego puli wątków? Sztuczka polega na **użyciu wszystkich rdzeni CPU**, które oferuje Twój komputer. W tym samouczku przeprowadzimy Cię przez konwersję wielu plików HTML do PDF równolegle, używając Aspose.HTML for Java. Po zakończeniu będziesz mieć gotowy do uruchomienia program, który konwertuje pliki HTML wsadowo, w pełni wykorzystując Twój sprzęt.
@@ -185,8 +181,3 @@ Masz teraz kompaktowy program w Javie, który **wsadowo konwertuje HTML do PDF**
 Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej. Szczęśliwe konwertowanie!
 
 ![Diagram ilustrujący równoległą konwersję wsadową wykorzystującą wszystkie CPU cores](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

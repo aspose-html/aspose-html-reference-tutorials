@@ -47,10 +47,6 @@ title: Come modificare HTML – Cambiare l'intestazione della pagina e aggiornar
 url: /it/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come modificare HTML – Cambiare l'intestazione della pagina e aggiornare il titolo
 
 Ti sei mai chiesto **come modificare HTML** senza aprire un editor ingombrante? Forse hai bisogno di cambiare programmaticamente l'intestazione della pagina, aggiornare il titolo HTML, o semplicemente sostituire un pezzo di testo in decine di file. La buona notizia? Alcune righe di Python possono farlo per te, e vedrai esattamente **come modificare HTML** in modo affidabile e facile da mantenere.
@@ -290,7 +286,6 @@ Provalo, modifica i parametri e lascia che l'automazione faccia il lavoro pesant
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## What Should You Learn Next?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -298,8 +293,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

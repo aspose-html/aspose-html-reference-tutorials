@@ -60,10 +60,6 @@ title: สร้าง JPEG จาก Word – คู่มือ C# ฉบั�
 url: /th/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง JPEG จาก Word – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง JPEG จาก Word** แต่ไม่แน่ใจว่าจะเลือก API ไหนหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพวกเขาต้องการฝังตัวอย่างเอกสารบนเว็บไซต์หรือสร้างภาพย่อสำหรับแคมเปญอีเมล  
@@ -286,8 +282,3 @@ var document = new Document("protected.docx", loadOptions);
 - [แปลง docx เป็น png – สร้างไฟล์ zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [วิธีเปิดใช้งาน Antialiasing เมื่อแปลง DOCX เป็น PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [แปลง HTML เป็น JPEG ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

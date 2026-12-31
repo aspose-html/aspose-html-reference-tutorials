@@ -56,10 +56,6 @@ title: Manipulador de Recurso Personalizado em C# – Renderizar página da web 
 url: /pt/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulador de Recurso Personalizado em C# – Renderizar Página Web para Imagem
 
 Já se perguntou como **personalizar o manipulador de recurso** para obter a captura de tela perfeita de qualquer site? Você não está sozinho. Capturar a tela de uma página web programaticamente pode parecer uma caça ao alvo em movimento, especialmente quando você precisa que as imagens e fontes sejam salvas exatamente onde deseja.
@@ -74,8 +70,6 @@ Neste guia vamos percorrer a criação de um **manipulador de recurso personaliz
 - Uma pasta de saída onde o renderizador possa gravar arquivos (sinta‑se à vontade para criá‑la manualmente ou deixar o código fazer isso)
 
 É isso. Sem serviços extras, sem navegadores headless, apenas código puro .NET.
-
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
 
 ## Etapa 1: Construir um **Manipulador de Recurso Personalizado**
 
@@ -243,8 +237,3 @@ Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo o
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

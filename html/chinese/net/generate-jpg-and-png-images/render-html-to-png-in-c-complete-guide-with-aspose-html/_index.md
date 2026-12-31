@@ -31,10 +31,8 @@ schemas:
       required for layout. For heavy client‑side scripts you might need a full browser
       engine.
     question: Does Aspose.HTML support CSS3 and modern JavaScript?
-  - answer: 'Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
-      or use `FontSettings` to register fonts programmatically. ## Conclusion We’ve
-      covered everything you need to **render HTML to PNG** in C# using Aspose.HTML:
-      loading the document, configuring width and height, and finally saving'
+  - answer: Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
+      or use `FontSettings` to register fonts programmatically.
     question: How do I embed fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: 在 C# 中将 HTML 渲染为 PNG – 使用 Aspose.HTML 的完整指南
 url: /zh/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 C# 中将 HTML 渲染为 PNG – 使用 Aspose.HTML 的完整指南
 
@@ -260,7 +254,6 @@ class Program
 
 ![已渲染的 HTML 到 PNG 输出](rendered-html-to-png.png "渲染 html 为 png")
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -268,8 +261,3 @@ class Program
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

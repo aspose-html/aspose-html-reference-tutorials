@@ -51,10 +51,6 @@ title: converter html para docx em Python – Exportar HTML como PNG
 url: /pt/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # converter html para docx em Python – Exportar HTML como PNG
 
 Já precisou **converter html para docx** mas não sabia como fazer isso em Python? Você não está sozinho—muitos desenvolvedores também querem **exportar html como png** para miniaturas rápidas ou pré‑visualizações de e‑mail. Neste tutorial vamos percorrer a solução completa e executável usando Aspose.HTML, cobrindo tudo, desde a instalação da biblioteca até o tratamento de casos extremos como imagens ausentes ou arquivos grandes.
@@ -77,7 +73,7 @@ Se algum desses itens lhe for desconhecido, faça uma pausa aqui e configure‑o
 Primeiro de tudo—instale o pacote do PyPI. Abra seu terminal (ou prompt de comando) e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Use um ambiente virtual (`python -m venv venv`) para manter as dependências isoladas. Isso evita conflitos de versão com outros projetos.
@@ -191,8 +187,6 @@ Aspose.HTML oferece um conjunto rico de parâmetros que você pode ajustar:
 
 Você pode combinar qualquer uma dessas opções em uma única chamada:
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -200,8 +194,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Converter HTML para PNG em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Como Converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

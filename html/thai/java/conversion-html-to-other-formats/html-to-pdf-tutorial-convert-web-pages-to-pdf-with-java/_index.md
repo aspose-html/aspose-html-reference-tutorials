@@ -22,10 +22,6 @@ title: 'บทเรียน HTML ไปเป็น PDF: แปลงหน้
 url: /th/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Tutorial – Turn Any Web Page into a PDF with Java
 
 เคยต้องการ **HTML to PDF tutorial** เพราะต้องการส่งมอบเวอร์ชันที่พิมพ์ได้ของรายงาน ใบแจ้งหนี้ หรือหน้าเพจการตลาดบ้างไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการวิธีที่เร็วที่สุดในการแชร์เอกสารที่มีสไตล์คือการแปลงหน้าเว็บโดยตรงเป็น PDF โชคดีที่ Aspose HTML for Java ทำให้การแปลงนั้นเป็นเพียงบรรทัดเดียว
@@ -261,8 +257,3 @@ Got questions, or ran into a quirky edge case? Drop a comment below, and let’s
 ---
 
 ![HTML to PDF tutorial screenshot](image.png "HTML to PDF tutorial"){: alt="HTML to PDF tutorial"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

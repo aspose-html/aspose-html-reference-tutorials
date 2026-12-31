@@ -22,10 +22,6 @@ title: Crear documento PDF C# – Renderizar HTML a PDF con Aspose
 url: /es/net/rendering-html-documents/create-pdf-document-c-render-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento PDF C# – Renderizar HTML a PDF con Aspose
 
 ¿Alguna vez necesitaste **create PDF document C#** a partir de una cadena HTML dinámica y te preguntaste por qué el texto se ve borroso en Linux? No eres el único rascándote la cabeza. La buena noticia es que Aspose HTML lo hace muy fácil para **render HTML to PDF**, y con un par de opciones adicionales puedes obtener glifos ultra nítidos incluso en servidores sin interfaz gráfica.
@@ -223,8 +219,3 @@ Ahora tienes una base sólida para cualquier escenario que requiera **aspose htm
 - Combina esta conversión con una cola de trabajos en segundo plano (p. ej., Hangfire) para generar PDFs bajo demanda.
 
 ¡Feliz codificación, y que tus PDFs siempre sean nítidos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

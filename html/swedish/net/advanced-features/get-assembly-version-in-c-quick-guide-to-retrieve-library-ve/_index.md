@@ -22,10 +22,6 @@ title: Hämta Assembly-version i C# – Snabbguide för att hämta biblioteksver
 url: /sv/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta Assembly-version i C# – Snabbguide
 
 Har du någonsin behövt **get assembly version** av en tredjeparts‑DLL men inte varit säker på var du ska börja? Du är inte ensam; många utvecklare stöter på detta när de felsöker eller loggar biblioteksdetaljer. Den goda nyheten är att .NET levereras med ett snyggt reflektion‑API som låter dig **how to get version** utan att behöva lägga till extra paket.
@@ -238,8 +234,3 @@ Vi har gått igenom allt du behöver för att **get assembly version** i C#—fr
 Beväpnad med dessa kodsnuttar kan du nu självsäkert svara på “**how to get version**” för vilket .NET‑bibliotek som helst, vare sig det är Aspose.HTML, Newtonsoft.Json eller en egenutvecklad plugin. Nästa steg? Försök logga versionen vid applikationsstart, eller bygg en liten diagnostiksida som listar alla laddade assemblys och deras versioner—perfekt för supportärenden och efterlevnadskontroller.
 
 Lycka till med kodandet, och kom ihåg: ett snabbt reflektion‑anrop är ofta allt du behöver för att **retrieve library version** och hålla din mjukvara transparent. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

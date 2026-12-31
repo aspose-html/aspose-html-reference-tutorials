@@ -26,10 +26,6 @@ title: Αυτόματη απελευθέρωση κλειδώματος στη J
 url: /el/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη απελευθέρωση κλειδώματος σε Java – Εκμάθηση Επεξεργασίας HTML με Ασφάλεια Νημάτων
 
 Έχετε ποτέ χρειαστεί **automatic lock release** ενώ διαχειρίζεστε αρκετά νήματα που επεξεργάζονται το ίδιο αρχείο HTML; Είναι ένα κοινό πρόβλημα—ο κώδικάς σας μπορεί εύκολα να «σπάσει» τα πόδια του, παράγοντας κατεστραμμένο markup ή τυχαίες εξαιρέσεις. Σε αυτόν τον οδηγό θα σας δείξουμε ακριβώς πώς να φορτώσετε ένα HTML document Java, να δημιουργήσετε ένα HTML element Java, και να προσθέσετε μια παράγραφο στο HTML με ασφάλεια, όλα ενώ **run multiple threads java** χωρίς να ξεχάσετε να ξεκλειδώσετε κάτι.
@@ -177,8 +173,3 @@ new Thread(imageTask, "ImgThread").start();
 - Εξερευνήστε τα API διαχείρισης CSS του Aspose.HTML για να μορφοποιήσετε τις παραγράφους που προσθέσατε.
 
 Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε προβλήματα, ή να μοιραστείτε πώς προσαρμόσατε αυτό το pattern στα δικά σας έργα. Καλή προγραμματιστική ροή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come rendere grassetto l'intestazione con CSS e C# – Guida completa pas
 url: /it/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rendere grassetto un'intestazione – Guida completa per CSS e C#
 
 Ti sei mai chiesto **come rendere grassetto un'intestazione** in una pagina web senza scavare tra documenti infiniti? Non sei l'unico. La maggior parte degli sviluppatori si imbatte in questo problema quando ha bisogno di una rapida modifica visiva, soprattutto quando mescolano HTML, CSS e un po' di C# per gestire l'interfaccia.
@@ -287,8 +283,3 @@ Grassetto e corsivo sono indizi visivi, non semantici. Per i lettori di schermo,
 ## Conclusione
 
 Abbiamo coperto tutto ciò che devi sapere su **come rendere grassetto un'intestazione** e **come applicare il corsivo**, più il trucco per **applicare grassetto e corsivo** insieme e **impostare il peso del carattere dell'intestazione** programmaticamente da C#. Utilizzando una piccola pagina HTML, un host WinForms WebView2 e qualche chiamata `ExecuteScriptAsync`,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

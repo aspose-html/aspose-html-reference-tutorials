@@ -20,10 +20,6 @@ title: 如何在 C# 中以程式方式合併字型 – 逐步指南
 url: /zh-hant/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中以程式方式結合字型
 
 有沒有想過在單行 C# 程式碼中 **如何結合字型**？也許你正在打造網頁編輯器、PDF 產生器或遊戲 UI，需要同時呈現 **粗體** *以及* *斜體* 的文字。好消息是，你不需要寫十幾個獨立的呼叫——只要一個小小的位元運算技巧，就搞定了。
@@ -238,8 +234,3 @@ myLabel.Font = new Font(myLabel.Font, FontStyle.Bold | FontStyle.Italic);
 掌握這個小技巧後，盡情實驗——加入底線、刪除線，甚至自訂的陰影或浮雕旗標。此模式具備高度擴充性，讓你的 UI 程式碼保持簡潔且具表現力。
 
 如果本指南對你有幫助，歡迎與同事分享，或在你保存圖形工具的倉庫中給予星標。祝開發順利，願你的文字永遠呈現出理想的樣貌！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

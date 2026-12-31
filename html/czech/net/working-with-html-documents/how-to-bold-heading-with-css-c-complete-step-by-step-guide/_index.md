@@ -25,10 +25,6 @@ title: Jak zvýraznit nadpis tučným písmem pomocí CSS a C# – Kompletní kr
 url: /cs/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tučnit nadpis – Kompletní průvodce pro CSS & C#
 
 Už jste se někdy zamýšleli **jak tučnit nadpis** na webové stránce, aniž byste prohrabávali nekonečné dokumentace? Nejste v tom sami. Většina vývojářů narazí na tento problém, když potřebují rychlou vizuální úpravu, zejména když kombinují HTML, CSS a trochu C# pro ovládání UI.  
@@ -286,8 +282,3 @@ Tučné a kurzíva jsou vizuální nápovědy, ne sémantické. Pro čtečky obr
 ## Závěr
 
 Pokrývali jsme vše, co potřebujete vědět o **tom, jak tučnit nadpis** a **jak použít kurzívu**, plus trik, jak **použít tučné a kurzívu** dohromady a **nastavit tloušťku písma nadpisu** programově z C#. Použitím malé HTML stránky, hostitele WinForms WebView2 a několika volání `ExecuteScriptAsync`, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

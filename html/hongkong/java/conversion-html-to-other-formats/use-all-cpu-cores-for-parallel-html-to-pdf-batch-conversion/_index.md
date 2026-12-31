@@ -26,10 +26,6 @@ title: 使用全部 CPU 核心進行平行 HTML 轉 PDF 批次轉換
 url: /zh-hant/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用全部 CPU 核心進行平行 HTML‑to‑PDF 批次轉換
 
 有沒有想過如何在不自行編寫執行緒池的情況下，以閃電般的速度將 HTML 轉換為 PDF？祕訣就在於 **使用所有 CPU 核心**。在本教學中，我們將示範如何使用 Aspose.HTML for Java，平行地將多個 HTML 檔案轉換為 PDF。完成後，你將擁有一個可直接執行的程式，批次轉換 HTML 檔案，同時充分發揮硬體效能。
@@ -179,8 +175,3 @@ Batch conversion finished.
 如果在使用過程中遇到任何問題，請在下方留言。祝轉換順利！ 
 
 ![Diagram illustrating parallel batch conversion that uses all CPU cores](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

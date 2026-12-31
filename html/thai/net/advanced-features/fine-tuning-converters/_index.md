@@ -7,12 +7,7 @@ weight: 16
 url: /th/net/advanced-features/fine-tuning-converters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งตัวแปลงใน .NET ด้วย Aspose.HTML
-
 
 ## การแนะนำ
 
@@ -540,9 +535,3 @@ A4: คุณสามารถระบุสิทธิ์ PDF และก�
 ### คำถามที่ 5 ฉันสามารถแปลง HTML เป็นรูปแบบอื่นเช่น XPS หรือรูปภาพได้หรือไม่
 
 A5: ใช่ Aspose.HTML สำหรับ .NET รองรับการแปลง HTML เป็นรูปแบบต่างๆ รวมถึง PDF, XPS และรูปภาพ (เช่น JPEG) คุณสามารถปรับแต่งการตั้งค่าการแปลงเพื่อให้ตรงตามความต้องการเฉพาะของคุณได้
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

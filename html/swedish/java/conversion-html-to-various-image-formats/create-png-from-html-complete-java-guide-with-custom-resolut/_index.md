@@ -31,10 +31,8 @@ schemas:
   - answer: 'Set the background color to transparent in `ImageConversionOptions`:
       ```java conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT); ```'
     question: What if I need a transparent background for PNG?
-  - answer: 'Aspose offers a 30‑day free trial with full features. For production
-      use, a paid license removes the evaluation watermark. ## Conclusion We’ve covered
-      everything you need to **create PNG from HTML** using Java: adding the Aspose.HTML
-      dependency, configuring a **set custom resolution**, and invoking '
+  - answer: Aspose offers a 30‑day free trial with full features. For production use,
+      a paid license removes the evaluation watermark.
     question: Is there a license‑free version?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: Skapa PNG från HTML – Komplett Java-guide med anpassad upplösning
 url: /sv/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Skapa PNG från HTML – Komplett Java-guide med anpassad upplösning
 
@@ -240,9 +234,6 @@ Därefter kan du utforska **convert html to png** med ytterligare efterbehandlin
 
 Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter på problem! 
 
-![Diagram som visar HTML‑inmatning → Aspose rendering engine → PNG‑utdata (300 DPI)](image-placeholder.png "Skapa PNG från HTML‑arbetsflöde – högupplöst konvertering")
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -250,8 +241,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [HTML till PNG Java – Konvertera HTML till PNG med Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Konvertera HTML till PNG med Aspose.HTML Message Handlers i Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg till png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

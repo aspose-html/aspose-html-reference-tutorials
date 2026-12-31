@@ -61,10 +61,6 @@ title: Como aplicar o arquivo de licença Aspose.HTML no Python – guia passo a
 url: /pt/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como aplicar o arquivo de licença Aspose.HTML em Python – guia passo a passo
 
 Se você precisa **aplicar o arquivo de licença Aspose.HTML** em um projeto Python, este guia mostra o código exato que você precisa. Seja construindo uma ferramenta de web‑scraping ou gerando relatórios HTML, carregar a licença corretamente desbloqueia todo o conjunto de recursos sem marcas d'água de avaliação.
@@ -76,7 +72,7 @@ Aplicar a licença é uma operação de uma única linha depois que as classes n
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou mais recente instalado.  
-* O pacote **Aspose.HTML for Python via .NET** (`aspose-html`) instalado via `pip install aspose-html`.  
+* O pacote **Aspose.HTML for Python via .NET** (`aspose-html`) instalado via `pip install aspose-html-net`.  
 * Um arquivo de licença válido (`Aspose.HTML.Python.via.NET.lic`) colocado em algum local que seu código possa ler.  
 * O runtime .NET que corresponde à versão do Aspose.HTML (o instalador do pacote geralmente cuida disso).
 
@@ -220,17 +216,10 @@ A partir daqui, você pode explorar recursos mais avançados do Aspose.HTML, com
 
 *Pronto para aprofundar? Confira os próximos tutoriais sobre “Conversão de HTML para PDF com Aspose.HTML em Python” e “Manipulação de DOM com Aspose.HTML para Python”.*
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

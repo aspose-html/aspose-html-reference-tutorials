@@ -51,10 +51,6 @@ title: Hur man läser HTML och extraherar text i Java – en steg‑för‑steg�
 url: /sv/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så läser du HTML och extraherar text i Java – en steg‑för‑steg‑guide
 
 Om du behöver **hur man läser html** från en lokal fil, ger den här guiden en komplett lösning. Du kommer att lära dig att ladda ett HTML‑dokument, extrahera ren text och eventuellt konvertera HTML till text med fin‑granulär kontroll. I slutet av handledningen kan du köra exempel­koden och se den extraherade texten skrivas ut i konsolen.
@@ -307,8 +303,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man använder XPath i Java – Läs HTML och extrahera text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Hur man parsar HTML i Java – Extrahera text från HTML‑artiklar](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Extrahera text från HTML med Java – Komplett steg‑för‑steg‑guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

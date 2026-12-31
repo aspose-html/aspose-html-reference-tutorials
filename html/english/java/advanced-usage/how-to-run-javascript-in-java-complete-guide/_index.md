@@ -50,9 +50,6 @@ tags:
 - Aspose.HTML
 title: Run JavaScript in Java with Aspose.HTML – Complete Guide
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # How to run JavaScript in Java – complete guide
 
@@ -353,13 +350,6 @@ jsEngine.put("data", data);
 
 ## Related Tutorials
 
-- [Enable Script Execution In Java Complete Aspose Html Guide]({{< relref "html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/" >}})
-- [Execute Async Javascript In Java Complete Step By Step Guide]({{< relref "html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/" >}})
-- [Create Sandbox For Html In Java Step By Step Guide]({{< relref "html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Enable Script Execution In Java Complete Aspose Html Guide](../enable-script-execution-in-java-complete-aspose-html-guide/)
+- [Execute Async Javascript In Java Complete Step By Step Guide](../../creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
+- [Create Sandbox For Html In Java Step By Step Guide](../../creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)

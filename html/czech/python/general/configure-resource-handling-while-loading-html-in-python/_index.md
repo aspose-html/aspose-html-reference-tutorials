@@ -34,10 +34,6 @@ title: Nastavení zpracování zdrojů při načítání HTML v Pythonu
 url: /cs/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace zpracování zdrojů při načítání HTML v Pythonu
 
 Pokud potřebujete **konfigurovat zpracování zdrojů** pro pipeline převodu HTML, tento průvodce vám přesně ukáže, jak to provést v Pythonu pomocí Aspose.HTML. Také se naučíte nejspolehlivější způsob, jak **načíst HTML dokument v Pythonu**, aby váš kód běžel bezpečně i když zdroj obsahuje mnoho externích zdrojů.
@@ -50,7 +46,7 @@ Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.
 * Aktivní licence Aspose.HTML pro Python (nebo bezplatná zkušební verze) – můžete ji získat na webu Aspose.
-* Balíček `aspose-html` nainstalovaný pomocí `pip install aspose-html`.
+* Balíček `aspose-html` nainstalovaný pomocí `pip install aspose-html-net`.
 * Složku obsahující soubor `input.html`, který chcete zpracovat.
 
 Tyto požadavky jsou minimální; tutoriál funguje v libovolném IDE nebo editoru, který preferujete.
@@ -182,8 +178,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to use resource options with Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [How to Save HTML Document with Resource Limits – Complete Python Guide](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: HTML naar PDF converteren met vet‑cursief lettertype met Aspose.HTML
 url: /nl/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren met vet‑cursief lettertype met Aspose.HTML
 
 Als je **HTML naar PDF wilt converteren** en wilt dat de output vet en cursief tekst behoudt, laat deze gids je precies zien hoe je dit doet met Aspose.HTML. Je leert hoe je *HTML als PDF kunt opslaan* terwijl je renderopties configureert voor vloeiende afbeeldingen en duidelijke tekst.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PDF converteren in Java – Complete gids met lettertype‑insluiting](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [HTML naar PDF converteren in Java – PDF-pagina‑grootte, resolutie instellen en HTML opslaan](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Hoe Aspose te gebruiken – HTML batch‑converteren naar PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: जावा में HTML को PDF में बदलते सम�
 url: /hi/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में बदलते समय Java में JavaScript को कैसे सक्षम करें
 
 क्या आपने कभी **HTML‑to‑PDF रूपांतरण** के दौरान **JavaScript को सक्षम करने** के बारे में सोचा है? शायद आप एक डैशबोर्ड रेंडर करने की कोशिश कर रहे थे, लेकिन चार्ट खाली रह गए क्योंकि पेज की स्क्रिप्ट कभी नहीं चली। यह एक आम समस्या है—सुरक्षा कारणों से JavaScript डिफ़ॉल्ट रूप से बंद रहता है, इसलिए डायनेमिक कंटेंट खो जाता है।  
@@ -148,8 +144,3 @@ A: बिल्कुल। प्रत्येक रूपांतरण �
 ---
 
 ![how to enable javascript in Aspose HTML to PDF conversion](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

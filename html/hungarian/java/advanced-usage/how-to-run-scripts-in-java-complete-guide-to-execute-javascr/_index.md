@@ -70,10 +70,6 @@ title: Hogyan futtassunk scripts – execute JavaScript & extract data
 url: /hu/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk szkripteket – JavaScript végrehajtása és adatok kinyerése
 
 Ha **how to run scripts**-et szeretne futtatni, amely egy HTML oldalba van beágyazva egy egyszerű Java alkalmazásból, jó helyen jár. Sok web‑kaparási vagy automatizálási szcenárió kudarcot vall, mert az adatok csak a lap JavaScript‑ének végrehajtása után jelennek meg. Ebben az útmutatóban megtanul egy teljes, termelés‑kész módot a **run scripts** futtatására, majd a **get element by id** használatára, és végül a **extract inner text** kinyerésére az Aspose.HTML for Java segítségével. Emellett érintjük a **how to execute javascript** más környezetekben, és hogy miért lehet a **run javascript in java** áttörő a fej nélküli automatizálásban.
@@ -345,10 +341,3 @@ Most már egy szilárd, vég‑től‑végig útmutatója van a **how to run scr
 - [Java-ban a szkript végrehajtásának engedélyezése – Teljes Aspose HTML útmutató](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java-ban a JavaScript végrehajtása – Teljes Aspose HTML útmutató](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Java HTML-ben a JavaScript futtatása az Aspose HTML for Java-val – Teljes útmutató](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

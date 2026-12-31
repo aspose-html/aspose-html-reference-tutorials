@@ -45,10 +45,6 @@ title: Python ile HTML'den SVG Nasıl Çıkarılır – Tam Rehber
 url: /tr/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den SVG Nasıl Çıkarılır Python ile – Tam Kılavuz
 
 Hiç **SVG nasıl çıkarılır** diye karmaşık bir HTML sayfasından saçınızı yolmak zorunda kalmadan merak ettiniz mi? Yalnız değilsiniz. İster bir web‑scraper, bir tasarım‑boru hattı oluşturuyor olun, ister sadece ikonları toplu olarak dışa aktarmanız gerekiyor olsun, **SVG nasıl çıkarılır** bilmek zaman ve baş ağrısını tasarruf ettiren kullanışlı bir hiledir.
@@ -60,7 +56,7 @@ Bu öğreticide, Python için Aspose.HTML kütüphanesini kullanarak **SVG nası
 ## Gereksinimler
 
 * Python 3.8+ (kod f‑string kullanıyor, bu yüzden 3.6+ en düşük gereksinimdir)
-* `pip install aspose-html` – HTML ayrıştırmamızı sağlayan ticari kütüphane
+* `pip install aspose-html-net` – HTML ayrıştırmamızı sağlayan ticari kütüphane
 * `input.html` dosyasını içeren ve çıkarmak istediğiniz SVG'leri barındıran bir klasör
 * Çıktı dizinine yazma izni (biz ona `YOUR_DIRECTORY` diyeceğiz)
 
@@ -266,8 +262,3 @@ Bu konuların her biri ikincil anahtar kelimelerimize değinir—**read HTML doc
 - [Java için Aspose.HTML'de SVG Belgesi Kaydet](/html/english/java/saving-html-documents/save-svg-document/)
 - [Java için Aspose.HTML ile SVG'yi XPS'ye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML ile .NET'te SVG Belgesini PNG Formatına Render Et](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

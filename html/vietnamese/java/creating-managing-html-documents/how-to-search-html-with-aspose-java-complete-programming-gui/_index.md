@@ -30,10 +30,6 @@ title: Cách tìm kiếm HTML bằng Aspose Java – Hướng dẫn lập trình
 url: /vi/java/creating-managing-html-documents/how-to-search-html-with-aspose-java-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tìm kiếm HTML với Aspose Java – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tìm kiếm HTML** để tìm một từ cụ thể mà không cần viết parser tùy chỉnh chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn cần một cách đáng tin cậy để xác định vị trí văn bản trong các tệp HTML lớn, dù là để trích xuất dữ liệu, kiểm tra nội dung, hay tự động hoá kiểm thử. Tin tốt là Aspose.HTML cho Java làm cho nhiệm vụ này gần như trở nên đơn giản.
@@ -209,8 +205,3 @@ Nếu có thắc mắc, hãy để lại bình luận—chúc bạn lập trình
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,9 @@ schemas:
   - answer: Yes—just feed each URL into `requests.get(url, stream=True)` and write
       the content to a file. Remember to handle relative URLs with `urljoin`.
     question: Can I fetch the icons automatically?
-  - answer: 'Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
+  - answer: Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
       and pass the HTML string to BeautifulSoup. Just be mindful of robots.txt and
-      rate limits. --- ## Wrap‑Up We’ve covered **how to extract icons** from any
-      static HTML using Python, from reading the file to printing out each f'
+      rate limits.
     question: Does this work on remote pages?
   type: FAQPage
 tags:
@@ -42,10 +41,6 @@ tags:
 title: 如何使用 Python 從 HTML 中提取圖示 – 完整指南
 url: /zh-hant/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 Python 從 HTML 中提取圖示 – 完整指南
 
@@ -62,8 +57,6 @@ url: /zh-hant/python/general/how-to-extract-icons-from-html-with-python-complete
 - 收集並列印所有發現的 **favicon URLs**  
 
 不需要外部服務——只需標準函式庫以及流行的 **BeautifulSoup** 套件。
-
-![顯示 Python 腳本提取圖示 – 如何提取圖示](https://example.com/images/extract-icons-python.png "如何提取圖示")
 
 *圖片替代文字: "使用 Python 腳本提取圖示"*  
 
@@ -244,8 +237,3 @@ A: 完全可以。將讀取檔案的步驟改為 `requests.get(page_url).text`�
 - [如何在 Java 中查詢 HTML – 完整教學](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [在 Aspose.HTML for Java 中將 HTML 文件儲存為檔案](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

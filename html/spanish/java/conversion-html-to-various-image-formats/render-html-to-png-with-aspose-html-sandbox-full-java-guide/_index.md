@@ -24,10 +24,6 @@ title: Renderizar HTML a PNG con Aspose.HTML Sandbox – Guía completa de Java
 url: /es/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # render html a png con Aspose.HTML Sandbox – Guía completa en Java
 
 ¿Alguna vez necesitaste **render html to png** pero no estabas seguro de qué biblioteca te daría resultados pixel‑perfectos? No estás solo—muchos desarrolladores se topan con ese obstáculo cuando intentan convertir una página web en vivo en una imagen estática para miniaturas, vistas previas de correo electrónico o generación de PDF.  
@@ -199,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Confirmación visual  
 
-![ejemplo de salida render html to png](https://example.com/assets/rendered-example.png "ejemplo de salida render html to png")
-
 *La imagen anterior muestra el PNG generado por el fragmento de código, confirmando que la página se renderizó exactamente como se esperaba.*
 
 ---
@@ -212,8 +206,3 @@ Ahora tienes una solución sólida, de extremo a extremo, para **render html to 
 ¿Próximos pasos? Prueba cambiar la URL por un panel dinámico, experimenta con diferentes dimensiones de viewport para capturas móviles, o encadena este código en una canalización de generación de PDF. Las posibilidades son infinitas, y con el aislamiento del sandbox no tendrás que preocuparte por efectos secundarios en tu aplicación principal.
 
 ¿Tienes más preguntas? Deja un comentario, experimenta, ¡y feliz renderizado!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

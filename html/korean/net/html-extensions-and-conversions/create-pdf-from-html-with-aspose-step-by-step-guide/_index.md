@@ -22,10 +22,6 @@ title: Aspose를 사용하여 HTML에서 PDF 만들기 – 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 HTML에서 PDF 만들기 – 완전 가이드
 
 HTML에서 **PDF를 만들** 필요가 있지만, 실시간으로 콘텐츠 스타일을 지정하는 방법을 모른다면? 이 튜토리얼에서는 **문자열에서 HTML을 로드**, **style 속성을 추가**, 그리고 Aspose.HTML for .NET을 사용해 **HTML을 PDF로 변환**하는 방법을 보여드립니다. 청구서 생성기든 동적 보고서 엔진이든, 이 접근 방식은 동일하게 작동합니다—외부 서비스 없이 순수 코드만으로.
@@ -98,8 +94,6 @@ class Program
 `styled.pdf`를 열면 **Cross‑platform text** 문구가 **굵게**와 *기울임*으로 렌더링된 것을 볼 수 있습니다. 이 작은 시각적 표시를 통해 **aspose html to pdf** 변환 전에 HTML에 **style 속성을 추가**했음을 확인할 수 있습니다.
 
 ![HTML에서 PDF를 만든 후 스타일이 적용된 PDF 출력](/images/styled-pdf.png)
-
-> *이미지 alt 텍스트에 주요 키워드가 포함되어 SEO 요구 사항을 충족합니다.*
 
 ## 문자열에서 HTML 로드하기
 
@@ -197,8 +191,3 @@ class Program
 ---
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남기거나 Aspose.HTML 문서를 확인해 더 깊은 API 정보를 찾아보세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

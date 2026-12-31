@@ -57,10 +57,6 @@ url: /ar/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى سلسلة باستخدام Aspose.HTML للـ Java
 
 ## المقدمة
@@ -188,18 +184,11 @@ System.out.println(document.getDocumentElement().getOuterHTML());
 ## الخاتمة
 لقد تعلمت كيفية **تحويل HTML إلى سلسلة**، إدارة HTML الداخلي باستخدام `setInnerHTML`، واسترجاع HTML الخارجي باستخدام `getOuterHTML` في Aspose.HTML للـ Java. تتيح لك هذه الإمكانيات بناء محتوى ويب ديناميكي، إنشاء رسائل بريد إلكتروني، أو معالجة HTML مسبقًا قبل التخزين — كل ذلك برمجيًا وبكفاءة. بعد ذلك، استكشف ميزات التحويل في المكتبة لتحويل HTML إلى ملفات PDF أو صور أو حتى مستندات Word باستخدام استدعاء API واحد.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إنشاء مستندات HTML من سلسلة في Aspose.HTML للـ Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [تحرير مستندات HTML في Aspose.HTML للـ Java](/html/java/editing-html-documents/)
 - [تحويل HTML إلى PDF في Java دليل خطوة بخطوة مع حجم الصفحة](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 **آخر تحديث:** 2026-06-24  
 **تم الاختبار مع:** Aspose.HTML 23.10.0 for Java  

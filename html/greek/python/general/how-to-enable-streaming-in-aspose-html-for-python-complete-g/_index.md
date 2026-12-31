@@ -30,10 +30,6 @@ title: Πώς να ενεργοποιήσετε τη ροή στο Aspose HTML �
 url: /el/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε τη ροή (streaming) στο Aspose HTML για Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε τη ροή** όταν εργάζεστε με μεγάλα αρχεία HTML σε Python; Σε πολλά πραγματικά έργα θα συναντήσετε περιορισμούς μνήμης τη στιγμή που προσπαθείτε να φορτώσετε ή να αποθηκεύσετε μια βαριά σελίδα, και εκεί η ροή έρχεται να σώσει την κατάσταση.  
@@ -43,19 +39,17 @@ url: /el/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## Προαπαιτούμενα
 
 - Python 3.8+ (η τελευταία σειρά 3.x προτιμάται)  
-- `aspose.html` package installed (`pip install aspose-html`)  
+- `aspose.html` package installed (`pip install aspose-html-net`)  
 - Μια μέτρια ποσότητα χώρου στο δίσκο για τα αρχεία εισόδου και εξόδου  
 
 Αν τα έχετε, ας βουτήξουμε.
-
-![Διάγραμμα που δείχνει τη ροή εργασίας – πώς να ενεργοποιήσετε τη ροή στο Aspose HTML Python παράδειγμα](https://example.com/placeholder.png "πώς να ενεργοποιήσετε τη ροή στο Aspose HTML Python παράδειγμα")
 
 ## Βήμα 1: Εγκατάσταση και εισαγωγή του Aspose.HTML
 
 Πριν τρέξει οποιοσδήποτε κώδικας, χρειάζεστε τη βιβλιοθήκη. Ανοίξτε ένα τερματικό και πληκτρολογήστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Στη συνέχεια εισάγετε τις κλάσεις που θα χρησιμοποιήσουμε:
@@ -159,8 +153,3 @@ save_opts.resource_handling_options = resource_opts
 - [Αποθήκευση εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Αποθήκευση εγγράφου HTML σε αρχείο στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Πώς να επεξεργαστείτε το δέντρο εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

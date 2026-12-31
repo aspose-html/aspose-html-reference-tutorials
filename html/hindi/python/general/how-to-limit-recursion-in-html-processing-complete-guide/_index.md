@@ -56,10 +56,6 @@ title: HTML प्रोसेसिंग में पुनरावृत्
 url: /hi/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML प्रोसेसिंग में पुनरावृत्ति को कैसे सीमित करें – पूर्ण गाइड
 
 क्या आप कभी यह सोचते रहे हैं **पुनरावृत्ति को कैसे सीमित करें** जब आप एक बड़े HTML फ़ाइल को पार्स कर रहे हों? संभवतः आप स्टैक‑ओवरफ़्लो त्रुटि का सामना कर चुके हैं या आपका स्क्रिप्ट हमेशा के लिए रुक जाता है क्योंकि कोई संसाधन लगातार अधिक संसाधन खींचता रहता है। संक्षेप में, अनियंत्रित पुनरावृत्ति गहराई एक साधारण रूपांतरण को दुःस्वप्न बना सकती है।
@@ -89,7 +85,7 @@ url: /hi/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | एक बड़ी HTML फ़ाइल (`big_document.html`) जिसे आप साफ़ करना चाहते हैं | पुनरावृत्ति सीमा को कार्रवाई में दिखाता है |
 | आउटपुट फ़ोल्डर में लिखने की अनुमति | `doc.save(...)` के लिए आवश्यक |
 
-यदि इनमें से कोई भी अनुपलब्ध है, तो लाइब्रेरी को `pip install aspose.html` (या उपयुक्त पैकेज) से इंस्टॉल करें और आप तैयार हैं।
+यदि इनमें से कोई भी अनुपलब्ध है, तो लाइब्रेरी को `pip install aspose-html-net` (या उपयुक्त पैकेज) से इंस्टॉल करें और आप तैयार हैं।
 
 ## चरण 1: HTML दस्तावेज़ लोड करें
 
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 
 - [C# में HTML को ज़िप कैसे करें – HTML को ज़िप में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML को PNG के रूप में रेंडर कैसे करें – पूर्ण C# गाइड](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

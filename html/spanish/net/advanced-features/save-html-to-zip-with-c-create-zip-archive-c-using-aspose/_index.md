@@ -56,10 +56,6 @@ title: Guardar HTML en ZIP con C# – crear archivo ZIP en C# usando Aspose
 url: /es/net/advanced-features/save-html-to-zip-with-c-create-zip-archive-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # guardar html en zip con C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **guardar html en zip** directamente desde una aplicación .NET? Tal vez estés construyendo una herramienta de informes que necesita empaquetar una página HTML junto con sus imágenes, CSS y JavaScript en un único paquete descargable. ¿La buena noticia? No es tan críptico como suena, sobre todo cuando añades Aspose.HTML a la ecuación.
@@ -311,21 +307,12 @@ A partir de aquí, puedes:
 
 Pruébalo, ajusta la nomenclatura de las entradas o añade cifrado; tu próxima funcionalidad está a solo unas líneas. ¿Tienes preguntas o un caso de uso interesante? Deja un comentario y sigamos la conversación. ¡Feliz codificación!  
 
-
-
 ![Diagrama que muestra el flujo del documento HTML hacia un archivo ZIP usando un manejador de recursos personalizado – guardar html en zip](/images/save-html-to-zip-diagram.png)
 
-
 ## ¿Qué deberías aprender después?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye código completo y ejemplos funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

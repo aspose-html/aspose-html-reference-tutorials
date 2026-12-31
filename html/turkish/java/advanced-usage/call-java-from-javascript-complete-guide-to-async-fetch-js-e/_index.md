@@ -59,11 +59,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Java'yı JavaScript'ten async fetch ve JS engine kullanarak nasıl çağırılır"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # JavaScript async fetch ve JS motorundan Java'yı nasıl çağırılır
 
@@ -306,8 +303,3 @@ Kodlamanız keyifli olsun!
 - [Java'dan Javascript'e Çağrı: Host Nesnesi Ekle ve Javascript Çalıştır](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Java'da Javascript Çalıştırma Tam Kılavuzu](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Java'da Betik Çalıştırmayı Etkinleştirme: Tam Aspose HTML Kılavuzu](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

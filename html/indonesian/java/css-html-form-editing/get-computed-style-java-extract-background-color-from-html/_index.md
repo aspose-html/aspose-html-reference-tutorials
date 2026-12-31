@@ -26,10 +26,6 @@ title: Dapatkan Computed Style Java – Ekstrak Warna Latar Belakang dari HTML
 url: /id/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Gaya Terhitung Java – Ekstrak Warna Latar Belakang dari HTML
 
 Pernahkah Anda perlu **get computed style java** untuk elemen tertentu tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—para pengembang sering menemui kebuntuan saat mencoba membaca nilai CSS akhir yang akan diterapkan oleh browser. Dalam tutorial ini kami akan menjelaskan cara memuat dokumen HTML java, menemukan elemen target, dan menggunakan Aspose.HTML untuk mengambil gaya terhitungnya, termasuk warna latar belakang yang sulit didapat.
@@ -203,8 +199,6 @@ Anda dapat memisahkan string berdasarkan koma, memangkas tanda kurung, dan mengu
 
 ## Referensi Visual
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *Tangkapan layar di atas menggambarkan output konsol ketika warna latar belakang berhasil diekstrak.*
 
 ---
@@ -220,8 +214,3 @@ Sekarang dasar‑dasarnya sudah Anda kuasai, pertimbangkan untuk memperluas cont
 - Gabungkan dengan Selenium untuk pengujian UI end‑to‑end di mana Anda memverifikasi properti visual.
 
 Langit adalah batasnya, dan pola tetap sama: muat, temukan, hitung, ekstrak. Selamat coding, semoga CSS Anda selalu terurai persis seperti yang Anda harapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

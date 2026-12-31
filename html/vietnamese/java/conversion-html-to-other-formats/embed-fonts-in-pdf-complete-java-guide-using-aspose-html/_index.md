@@ -54,10 +54,6 @@ title: Nhúng phông chữ vào PDF – Hướng dẫn Java đầy đủ sử d�
 url: /vi/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhúng phông chữ vào pdf – Hướng dẫn Java đầy đủ sử dụng Aspose HTML
 
 Cần **embed fonts in PDF** khi chuyển đổi HTML sang PDF bằng Java? Bạn đã đến đúng nơi. Dù bạn đang tạo hoá đơn, báo cáo hay tờ rơi marketing, việc thiếu phông chữ có thể biến một tài liệu được chăm chút thành một mớ hỗn độn trên máy của người nhận. Trong hướng dẫn này, chúng tôi sẽ đi qua một quy trình **aspose convert html to pdf** sạch sẽ, từ đầu đến cuối, đảm bảo phông chữ được giữ nguyên vị trí.
@@ -218,15 +214,8 @@ Logic **aspose convert html to pdf** vẫn áp dụng; phông chữ vẫn đư�
 
 ## Ví dụ Hoạt động Đầy đủ (Tất cả Mã trong Một Vị trí)
 
-
-
 ## Các Hướng dẫn Liên quan
 
 - [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách nhúng phông chữ khi chuyển đổi EPUB sang PDF trong Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

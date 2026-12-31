@@ -69,10 +69,6 @@ url: /hu/java/converting-between-epub-and-image-formats/convert-epub-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t az EPUB BMP formátumba való hatékony konvertálásakor az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -201,20 +197,12 @@ A: Igen—állítsd be a `options.setResolution(dpi)` és `options.setQuality(qu
 
 A DPI beállítása **epub to bmp** konvertálás közben egyszerű az Aspose.HTML for Java segítségével. Ez az útmutató lefedte a környezet beállítását, a kód bemutatását, a DPI testreszabását és a hibaelhárítási tippeket. Tekintsd meg a teljes Aspose.HTML dokumentációt a [Aspose.HTML Java API referencia](https://reference.aspose.com/html/java/) oldalon, ahol fejlett forgatókönyveket találsz, például kötegelt feldolgozást, egyedi renderelési beállításokat és más e‑könyv formátumok konvertálását.
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-17  
+**Tesztelve:** Aspose.HTML for Java (latest version)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 
 - [EPUB képformátumba konvertálása Aspose.HTML for Java használatával – Egyéni oldalméret beállítása](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Aspose HTML EPUB PNG-re konvertálása Java-ban – Lépésről‑lépésre útmutató](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [Hogyan konvertáljunk EPUB-ot TIFF képpé az Aspose.HTML for Java segítségével](/html/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

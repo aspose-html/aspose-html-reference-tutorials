@@ -63,10 +63,6 @@ title: Créer un document HTML Java – Guide étape par étape avec Aspose.HTML
 url: /fr/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document HTML Java – Guide complet de programmation
 
 Vous avez déjà eu besoin de **créer un document HTML Java** à partir de zéro sans savoir par où commencer ? Vous n'êtes pas seul. Que vous génériez des modèles d'e‑mail, construisiez des pages web statiques à la volée, ou automatisiez la production de rapports, savoir comment assembler programmétiquement un fichier HTML en Java peut vous faire gagner des heures de copier‑coller manuel.
@@ -251,8 +247,3 @@ Vous avez une variante à partager ? Peut‑être avez‑vous besoin de géné
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

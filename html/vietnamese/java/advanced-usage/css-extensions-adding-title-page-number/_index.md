@@ -51,10 +51,6 @@ url: /vi/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi HTML Sang PDF Java: Đặt Lề Trang với Aspose.HTML
 
 Trong tutorial này bạn sẽ khám phá **cách chuyển đổi HTML sang PDF Java**‑style bằng cách sử dụng Aspose.HTML for Java đồng thời học cách đặt lề trang tùy chỉnh, chèn số trang và thêm tiêu đề tài liệu. Chúng tôi sẽ hướng dẫn chi tiết từng bước mà bạn có thể sao chép vào dự án của mình, để bạn có thể tạo ra các PDF chuyên nghiệp trực tiếp từ HTML chỉ trong vài phút.
@@ -208,15 +204,8 @@ Bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi trường 
 **Kiểm tra với:** Aspose.HTML for Java 23.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng Dẫn Liên Quan
 
 - [Thêm số trang với Aspose.HTML Java – Sử dụng nâng cao](/html/java/advanced-usage/)
 - [Điều chỉnh kích thước trang PDF với Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Cách Chuyển Đổi HTML Sang PDF Java – Sử dụng Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

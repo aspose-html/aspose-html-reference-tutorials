@@ -73,10 +73,6 @@ title: Ορισμός μεγέθους χαρτιού PDF και DPI για HTML
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορίστε το μέγεθος χαρτιού PDF και DPI για HTML‑to‑PDF σε Java
 
 Αν χρειάζεστε **μετατροπή HTML σε PDF** σε μια εφαρμογή Java και θέλετε ακριβή έλεγχο των διαστάσεων της σελίδας και της ευκρίνειας των εικόνων, βρίσκεστε στο σωστό μέρος. Είτε δημιουργείτε μια μηχανή τιμολόγησης, μια μικρο‑υπηρεσία αναφορών ή μια εκτυπώσιμη έκδοση ενός web πίνακα ελέγχου, η ρύθμιση του μεγέθους χαρτιού PDF και του DPI εγγυάται ότι το παραγόμενο έγγραφο φαίνεται ακριβώς όπως προορίζεται σε οποιονδήποτε εκτυπωτή.
@@ -245,8 +241,3 @@ public class ConvertWithOptions {
 - [Μετατροπή HTML σε PDF Java – Διαμόρφωση Περιβάλλοντος στο Aspose.HTML](/html/java/configuring-environment/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java - Ορισμός Περιθωρίων Σελίδας με Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρήση Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

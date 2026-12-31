@@ -20,10 +20,6 @@ title: 在 Java 中啟用腳本執行 – 完整 Aspose.HTML 指南
 url: /zh-hant/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中啟用腳本執行 – 完整 Aspose.HTML 指南
 
 有沒有想過在 Java 處理 HTML 檔案時 **啟用腳本執行**？也許你在建構伺服器端渲染器，或只是需要取得由 JavaScript 在執行時產生的值。本教學將會示範如何開啟腳本執行、**設定腳本逾時**，以及從動態元素中抓取計算後的背景顏色——全部使用 Aspose.HTML。
@@ -206,8 +202,3 @@ A: 當然可以。`ComputedStyle` 物件會公開所有 CSS 屬性——`getFont
 ---
 
 ![螢幕截圖顯示在 Aspose.HTML 中啟用腳本執行](/images/enable-script-execution.png "在 Aspose.HTML 中啟用腳本執行範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

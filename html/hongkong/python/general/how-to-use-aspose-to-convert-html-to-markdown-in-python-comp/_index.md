@@ -29,10 +29,8 @@ schemas:
   - answer: Yes. The same `Converter` class can target `PdfSaveOptions`, `DocxSaveOptions`,
       and more—just swap the options object.
     question: Does Aspose support other output formats like PDF?
-  - answer: 'Markdown doesn’t have a native concept for CSS, but you can embed HTML
-      snippets inside the Markdown output using `md_opts.embed_css = True`. ## Conclusion
-      We’ve covered **how to use aspose** to perform a clean **convert html to markdown**
-      workflow in Python, demonstrated how to **save html as markdo'
+  - answer: Markdown doesn’t have a native concept for CSS, but you can embed HTML
+      snippets inside the Markdown output using `md_opts.embed_css = True`.
     question: What if I need to preserve CSS classes?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ title: 如何在 Python 中使用 Aspose 將 HTML 轉換為 Markdown – 完整�
 url: /zh-hant/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-comp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose 將 HTML 轉換為 Markdown – 完整指南
 
 有沒有想過在需要將網頁轉換為乾淨的 Markdown 時 **how to use Aspose**？你並不是唯一有此疑問的人。使用 Python 將 HTML 轉換為 Markdown 可能感覺像在追逐一個不斷變動的目標——尤其是當你想要 Git‑flavoured 輸出或需要 **save html as markdown** 以供靜態網站生成器使用時。  
@@ -57,7 +51,7 @@ url: /zh-hant/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-py
 ## 需要的環境
 
 - Python 3.8 或更新版本（程式碼同樣支援 3.10+）  
-- `aspose.html` 套件 – 透過 `pip install aspose-html` 安裝  
+- `aspose.html` 套件 – 透過 `pip install aspose-html-net` 安裝  
 - 你想要轉換的簡易 HTML 檔案（我們稱之為 `sample.html`）  
 - IDE 或文字編輯器（VS Code、PyCharm，或甚至是純 `.py` 檔案）
 
@@ -215,8 +209,3 @@ A: Markdown 本身沒有 CSS 的概念，但你可以使用 `md_opts.embed_css =
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

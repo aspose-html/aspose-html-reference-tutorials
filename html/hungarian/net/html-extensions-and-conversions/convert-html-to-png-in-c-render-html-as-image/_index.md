@@ -24,10 +24,6 @@ title: HTML konvertálása PNG-re C#-ban – HTML képként történő megjelen�
 url: /hu/net/html-extensions-and-conversions/convert-html-to-png-in-c-render-html-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PNG‑re C#‑ban – HTML megjelenítése képként
 
 Szükséged volt már **HTML PNG‑re konvertálására** C#‑ban, de nem tudtad, melyik könyvtár adja a legélesebb eredményt? Nem vagy egyedül. Akár dinamikus diagramot exportálsz, egy e‑mail sablont szeretnél bélyegképpé alakítani, vagy egyszerűen csak egy statikus pillanatképet akarsz egy weboldalról, a **HTML megjelenítése képként** hasznos trükk minden fejlesztő eszköztárában.
@@ -211,8 +207,3 @@ Futtasd a programot, és egy megerősítő üzenetet látsz, majd a kép mérete
 ## Összegzés
 
 Most már egy stabil megoldással rendelkezel,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

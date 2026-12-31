@@ -7,10 +7,6 @@ weight: 28
 url: /vi/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa tài liệu HTML trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -91,9 +87,3 @@ Tìm hiểu cách thao tác DOM bằng Java và cách thực thi JavaScript tron
 
 ### [Cách mở liên kết trong tab mới bằng Java](./how-to-open-links-in-a-new-tab-with-java/)
 Học cách mở liên kết trong tab mới bằng cách phân tích HTML trong Java, tìm các liên kết ngoài và thêm thuộc tính target="_blank".
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

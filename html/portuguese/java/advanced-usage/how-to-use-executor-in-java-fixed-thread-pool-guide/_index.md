@@ -30,10 +30,6 @@ title: Como usar Executor em Java – Guia de Pool de Threads Fixas
 url: /pt/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Executor em Java – Guia de Pool de Threads Fixas
 
 Já se perguntou **como usar executor** para executar muitas tarefas ao mesmo tempo sem estourar sua memória? Você não está sozinho. Em muitos aplicativos do mundo real, você precisará percorrer uma pasta de arquivos HTML, extrair o texto do corpo e fazer isso rapidamente — exatamente o cenário que este tutorial resolve.
@@ -262,8 +258,3 @@ Feliz codificação, e que suas threads permaneçam sempre vivas (até que você
 - [Fixed thread pool java – Limpeza Paralela de HTML com ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Como Consultar HTML em Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Como Usar Aspose.HTML para Java - Dominando a Renderização de Canvas HTML5](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

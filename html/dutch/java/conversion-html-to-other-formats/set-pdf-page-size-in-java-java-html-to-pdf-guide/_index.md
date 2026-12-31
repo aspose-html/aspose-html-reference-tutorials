@@ -24,10 +24,6 @@ title: PDF-paginagrootte instellen in Java – Java HTML naar PDF-gids
 url: /nl/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-paginagrootte instellen in Java – Java HTML naar PDF-gids
 
 Heb je ooit **PDF-paginagrootte** moeten instellen vanuit Java, maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige. In veel projecten ziet de uiteindelijke PDF er samengedrukt of uitgerekt uit omdat de standaard paginadimensies niet overeenkomen met de oorspronkelijke HTML‑indeling.
@@ -216,10 +212,3 @@ Klaar voor de volgende stap? Probeer de **A4**‑grootte te vervangen door **let
 - **Set A4 Page Size** – Duik dieper in aangepaste paginadimensies voor facturen of bonnen.  
 
 Als je tegen problemen aanloopt, laat dan een reactie achter. Veel plezier met coderen, en geniet van je perfect formaat PDF's! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

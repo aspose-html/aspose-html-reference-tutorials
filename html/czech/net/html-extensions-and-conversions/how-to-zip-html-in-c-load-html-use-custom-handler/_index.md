@@ -23,10 +23,6 @@ title: Jak zipovat HTML v C# – Načíst HTML a použít vlastní handler
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zipovat HTML v C# – Kompletní průvodce od začátku do konce
 
 Už jste se někdy zamýšleli **jak zipovat HTML**, přičemž chcete stále mít možnost upravovat původní soubor a dokonce jej vykreslit jako obrázek? Možná vytváříte nástroj pro reportování, který potřebuje zabalit webovou stránku s jejími prostředky, nebo prostě chcete distribuovat statický web jako jeden archiv. V každém případě jste na správném místě.
@@ -223,10 +219,3 @@ Probrali jsme **jak zipovat HTML** v C# od začátku do konce: načtení HTML so
 Další kroky? Zkuste komprimovat více stránek do jednoho archivu, nebo generovat PDF místo PNG pomocí PDF renderovacích možností knihovny. Můžete také prozkoumat šifrování ZIP nebo přidání manifest souboru pro verzování.
 
 Šťastné programování a užijte si jednoduchost balení webového obsahu pomocí C#!
-
-![Diagram ukazující tok od načtení HTML, aplikace vlastního handleru, zipování a vykreslení do PNG](https://example.com/placeholder.png "příklad diagramu zipování html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

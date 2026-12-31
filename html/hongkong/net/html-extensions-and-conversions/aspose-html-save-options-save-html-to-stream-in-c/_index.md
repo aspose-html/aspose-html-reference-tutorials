@@ -20,10 +20,6 @@ title: Aspose HTML 儲存選項：在 C# 中將 HTML 儲存至串流
 url: /zh-hant/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options：在 C# 中將 HTML 儲存至串流
 
 有沒有需要 **Aspose HTML Save Options** 來取得產生的 HTML 文件而不觸及檔案系統？你並非唯一有此需求的人。在許多以 Web 為中心的應用程式中，我們希望將所有資料保留在記憶體中——無論是用於單元測試、將標記傳送至網路，或僅僅是避免產生暫存檔。  
@@ -223,8 +219,3 @@ class Program
 接下來可以嘗試擴充處理程式以捕獲 CSS 檔，或直接把產生的字串輸入 HTTP 回應，作為 Web API 使用。亦可嘗試 `PdfSaveOptions`，將同一份記憶體中的文件轉成 PDF——Aspose 讓這樣的切換變得非常簡單。
 
 有任何問題或特殊需求嗎？歡迎留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: 'जावा XPath ट्यूटोरियल: HTML फ़ाइल 
 url: /hi/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा XPath ट्यूटोरियल – HTML फ़ाइल से इमेज src निकालें
 
 यदि आपको एक **java xpath tutorial** चाहिए, तो यह गाइड आपको दिखाता है कि कैसे एक HTML फ़ाइल पढ़ें, HTML दस्तावेज़ लोड करें, और XPath का उपयोग करके प्रत्येक इमेज के `src` एट्रिब्यूट को निकालें। आप एक पूर्ण, कंपाइल‑तैयार प्रोग्राम देखेंगे और समझेंगे कि प्रत्येक चरण क्यों महत्वपूर्ण है।
@@ -203,8 +199,3 @@ public class XPathQuery {
 - [HTML दस्तावेज़ लोड करें जावा – XPath और CSS के साथ पूर्ण गाइड](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [NodeList इटरेट करें जावा – HTML पढ़ें और इमेज src प्राप्त करें](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [जावा में XPath का उपयोग कैसे करें – HTML पढ़ें और टेक्स्ट निकालें](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

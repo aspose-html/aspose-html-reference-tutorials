@@ -25,10 +25,6 @@ title: Απόδοση HTML σε PNG σε Java – Προσθήκη Bearer Token 
 url: /el/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG σε Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML σε PNG** σε Java ενώ αντιμετωπίζετε ένα ασφαλισμένο endpoint; Με το Aspose.HTML μπορείτε να φορτώσετε μια προστατευμένη σελίδα, **να προσθέσετε ένα bearer token**, και **να αποθηκεύσετε το HTML ως PNG**—όλα σε λίγες γραμμές.  
@@ -165,8 +161,3 @@ Converter.convertHtmlToPng(document, outputImagePath);
 Νιώστε ελεύθεροι να τροποποιήσετε το χάρτη headers, να αντικαταστήσετε τον πάροχο token, ή να ενσωματώσετε τον κώδικα σε μια μεγαλύτερη μικροϋπηρεσία. Οι δυνατότητες είναι πρακτικά ατελείωτες, και το βασικό μοτίβο—**χρησιμοποιήστε προσαρμοσμένα headers, φορτώστε το έγγραφο, μετατρέψτε σε PNG**—παραμένει το ίδιο.
 
 Καλή προγραμματιστική, και οι στιγμιότυπες οθόνης σας να είναι πάντα κρυστάλλινα καθαρές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

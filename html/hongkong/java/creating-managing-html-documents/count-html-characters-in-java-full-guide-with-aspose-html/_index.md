@@ -20,10 +20,6 @@ title: 在 Java 中統計 HTML 字元 – Aspose HTML 完整指南
 url: /zh-hant/java/creating-managing-html-documents/count-html-characters-in-java-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中統計 HTML 字元 – Aspose HTML 完整指南
 
 是否曾經需要在大型檔案中**統計 HTML 字元**，卻不知從何下手？你並不孤單——大多數開發者在首次分析網頁抓取內容時都會遇到這個障礙。好消息是，使用 Aspose HTML for Java 只需幾行程式碼即可完成，同時還能學會如何*extract text from html*、執行**case insensitive search java**風格的搜尋，以及**retrieve character index**任意關鍵字的位置。
@@ -154,8 +150,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## 視覺摘要
 
-![統計 HTML 字元範例](placeholder-image.png){alt="統計 HTML 字元範例"}
-
 此圖（佔位）說明了流程：**Load → Extract → Count → Search → Retrieve Index**。在向團隊說明此過程時，這是一個方便的心智模型。
 
 ## 結論
@@ -165,8 +159,3 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 接下來的步驟？試著將「Aspose」替換為使用者動態提供的關鍵字，或擴充迴圈以收集*全部*匹配項目。你也可以將字元統計輸入 SEO 儀表板，或利用索引在網頁 UI 中高亮顯示搜尋結果。
 
 如果你喜歡本指南，請參閱相關主題，例如 **getting plain html text without tags**、**streaming large HTML files**，或 **building a simple full‑text search engine with Java**。祝編程愉快，願你的字元統計永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

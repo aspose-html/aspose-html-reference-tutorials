@@ -33,10 +33,6 @@ title: Java XPath 教學：從 HTML 檔案提取圖片 src
 url: /zh-hant/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath 教程 – 從 HTML 檔案中提取圖像 src
 
 如果你需要 **java xpath tutorial**，本指南將示範如何讀取 HTML 檔案、載入 HTML 文件，並使用 XPath 提取每個圖像的 `src` 屬性。你將看到完整、可直接編譯的程式，並了解每一步的意義。
@@ -198,8 +194,3 @@ public class XPathQuery {
 - [載入 HTML 文件 Java – 完整指南，包含 XPath 與 CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [遍歷 NodeList Java – 讀取 HTML 並取得圖像 src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [如何在 Java 中使用 XPath – 讀取 HTML 並提取文字](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

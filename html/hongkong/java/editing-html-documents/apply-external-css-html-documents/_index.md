@@ -81,10 +81,6 @@ url: /zh-hant/java/editing-html-documents/apply-external-css-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 從 HTML 建立 PDF 並加入 CSS
 
 ## 介紹
@@ -252,9 +248,3 @@ A：您可透過 [Aspose 論壇](https://forum.aspose.com/c/html/29) 獲得社�
 - [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/java/configuring-environment/set-user-style-sheet/)
 - [如何加入 CSS – 在 Aspose.HTML for Java 中將 Inline CSS 加入 HTML 文件](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何編輯 CSS - 使用 Aspose.HTML for Java 進行進階外部 CSS 編輯](/html/java/editing-html-documents/advanced-external-css-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

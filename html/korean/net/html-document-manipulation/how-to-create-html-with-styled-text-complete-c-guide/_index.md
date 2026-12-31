@@ -22,10 +22,6 @@ title: 스타일이 적용된 텍스트로 HTML 만들기 – 완전한 C# 가�
 url: /ko/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스타일이 적용된 텍스트로 HTML 만들기 – 완전 C# 가이드
 
 C#에서 문자열 연결 없이 **HTML을 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 작은 마크업 조각—예를 들어 이메일 본문이나 동적 보고서—을 생성해야 할 때가 있습니다. 이때 스타일을 깔끔하고 유지 보수하기 쉽게 유지하고 싶죠. 좋은 소식은? Aspose.HTML을 사용하면 프로그래밍 방식으로 이를 수행할 수 있으며, **폰트 적용 방법**, **텍스트를 굵게 기울임꼴로 스타일링**, **단락 요소 추가**를 IDE를 떠나지 않고 정확히 확인할 수 있습니다.
@@ -233,8 +229,3 @@ A: `paragraph.ClassName = "myClass"`와 같이 설정하고, 문서 `<head>`에 
 ![생성된 HTML의 굵은‑기울임 텍스트 스크린샷 – HTML 생성 방법](/images/generated-html.png){alt="HTML 생성 방법 스크린샷"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

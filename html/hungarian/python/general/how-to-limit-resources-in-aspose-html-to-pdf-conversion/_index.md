@@ -62,10 +62,6 @@ title: Hogyan korlátozhatja az erőforrásokat az Aspose HTML‑PDF átalakít�
 url: /hu/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk az erőforrások felhasználását az Aspose HTML‑PDF konverzió során
 
 Gondolkodtál már azon, **hogyan korlátozzuk az erőforrásokat**, amikor HTML‑t PDF‑re konvertálsz az Aspose‑szal? Nem vagy egyedül — sok fejlesztő akad el, ha egy összetett oldal végtelen mennyiségű stílust, szkriptet vagy képet tölt be, és a konverzió vagy lefagy, vagy memóriát pazarol. A jó hír? Megmondhatod az Aspose‑nak, milyen mélységig kövesse az externális eszközöket, így a folyamat gyors és kiszámítható marad.
@@ -78,7 +74,7 @@ Ebben a tutorialban egy teljes, futtatható példán keresztül mutatjuk be, **h
 
 - Python 3.8+ telepítve (a kód a hivatalos Aspose.HTML for Python könyvtárat használja).
 - Aspose.HTML for Python licenc vagy érvényes értékelő kulcs.
-- Telepítve legyen az `aspose-html` csomag (`pip install aspose-html`).
+- Telepítve legyen az `aspose-html` csomag (`pip install aspose-html-net`).
 - Egy minta HTML‑fájl (`complex_page.html`), amely külső CSS/JS/képeket hivatkozik — valami, ami normál esetben mély erőforrás‑rekurziót okozna.
 
 Ennyi — nincs nehéz keretrendszer, nincs Docker varázslat. Csak tiszta Python és Aspose.
@@ -88,7 +84,7 @@ Ennyi — nincs nehéz keretrendszer, nincs Docker varázslat. Csak tiszta P
 Először is, szerezd be a könyvtárat a PyPI‑ról. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Használj virtuális környezetet (`python -m venv venv`), hogy a projekt függőségei rendezettek maradjanak.
@@ -230,8 +226,6 @@ Készen állsz a következő lépésre? Próbáld ki ezt a technikát **aspose h
 
 Van egy nehéz HTML‑oldalad, ami még mindig problémát okoz? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog konvertálást! 
 
-![Az Aspose HTML‑PDF konverzió során az erőforrások korlátozását ábrázoló diagram](https://example.com/limit-resources-diagram.png "erőforrások korlátozása")
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
@@ -239,8 +233,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemut
 - [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
 - [Hogyan konvertáljuk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML‑PDF konvertálás Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

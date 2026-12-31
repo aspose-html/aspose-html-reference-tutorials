@@ -77,10 +77,6 @@ url: /nl/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe referenties te verwerken in Aspose.HTML voor Java
 
 ## Inleiding
@@ -189,20 +185,12 @@ U weet nu **hoe om te gaan met referenties** in Aspose.HTML voor Java met behulp
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-12  
+**Getest met:** Aspose.HTML for Java (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [HTML‑documenten laden met referenties in .NET met Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [HTML laden via URL in .NET met Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [HTML‑documenten asynchroon laden in .NET met Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

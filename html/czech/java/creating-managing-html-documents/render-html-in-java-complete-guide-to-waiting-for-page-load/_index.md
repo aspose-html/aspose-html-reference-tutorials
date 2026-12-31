@@ -23,10 +23,6 @@ title: Renderování HTML v Javě – Kompletní průvodce čekáním na načten
 url: /cs/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **renderovat HTML v Javě**, ale stránka se načítala věčně kvůli asynchronním skriptům? Nejste v tom sami. Moderní stránky spoléhají na `async/await`, fetch volání a klientské šablonování, takže obyčejné `HttpURLConnection` vám poskytne jen kostru, nikoli finální DOM, na který vám záleží.
@@ -160,8 +156,3 @@ Co dál? Můžete:
 Klidně experimentujte s různými selektory, zachycujte screenshoty (`htmlDoc.save("page.png")`) nebo dokonce injektujte vlastní JavaScript před voláním `waitForLoad()`. Možnosti jsou nekonečné jako samotný web.
 
 Máte otázky nebo jste narazili na podivnou chybu? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

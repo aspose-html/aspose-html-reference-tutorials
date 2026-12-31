@@ -36,10 +36,6 @@ title: 'Aspose HTML Python: cargar documento HTML limitando recursos'
 url: /es/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: cargar documento HTML limitando recursos
 
 Si necesitas **cargar un documento HTML con Aspose HTML Python**, esta guía te muestra una solución completa y lista para ejecutar. Verás cómo configurar la biblioteca para que los recursos anidados se detengan después de una profundidad definida, lo que **evita la recursión infinita** cuando una página se referencia a sí misma repetidamente.
@@ -61,7 +57,7 @@ Al final del artículo podrás:
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | Place `Aspose.Total.lic` in your project root or set the license programmatically. |
 | An HTML file to test | Save a simple `input.html` in a folder you can reference, e.g., `./samples/input.html`. |
 | Basic Python knowledge | This tutorial assumes you can run a script from the command line. |
@@ -177,8 +173,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

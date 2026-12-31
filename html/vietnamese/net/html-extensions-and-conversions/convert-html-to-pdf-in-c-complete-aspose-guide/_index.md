@@ -42,10 +42,6 @@ title: Chuyển đổi HTML sang PDF trong C# – Hướng dẫn đầy đủ As
 url: /vi/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong C# – Hướng dẫn đầy đủ của Aspose
 
 Bạn đã bao giờ tự hỏi làm sao **chuyển đổi HTML sang PDF** mà không phải vật lộn với hàng tá công cụ bên thứ ba? Bạn không phải là người duy nhất. Dù bạn cần tạo hoá đơn từ mẫu web hay lưu trữ các trang web để tuân thủ quy định, việc nắm vững quy trình “chuyển đổi HTML sang PDF” trong C# có thể tiết kiệm cho bạn vô số giờ làm việc.
@@ -172,8 +168,6 @@ Nếu có gì không ổn, hãy kiểm tra lại các mục sau:
 2. **Khả dụng font:** Các web font tùy chỉnh cần được nhúng trong HTML qua `@font-face` hoặc cài đặt trên máy.  
 3. **Thực thi JavaScript:** Aspose.HTML hỗ trợ JavaScript hạn chế; các script phức tạp có thể cần tiền xử lý phía server.
 
-Dưới đây là một ảnh chụp nhanh của quá trình chuyển đổi thành công (văn bản thay thế bao gồm từ khóa chính cho SEO):
-
 ![Ví dụ đầu ra chuyển đổi HTML sang PDF](output-example.png "Xem trước đầu ra chuyển đổi HTML sang PDF")
 
 ---
@@ -287,7 +281,6 @@ Chúng ta vừa đi qua mọi thứ cần thiết để **chuyển đổi HTML s
 
 Hãy thoải mái thử nghiệm—swap
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -295,8 +288,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

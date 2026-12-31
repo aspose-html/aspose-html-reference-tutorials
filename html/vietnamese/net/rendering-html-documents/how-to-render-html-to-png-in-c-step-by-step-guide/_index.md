@@ -24,10 +24,6 @@ title: Cách chuyển đổi HTML sang PNG trong C# – Hướng dẫn từng b�
 url: /vi/net/rendering-html-documents/how-to-render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML thành PNG trong C# – Hướng Dẫn Từng Bước
 
 Bạn có bao giờ tự hỏi **cách render html** trực tiếp thành một tệp hình ảnh mà không cần thao tác với trình duyệt không? Có thể bạn cần một hình thu nhỏ cho email, một bản xem trước cho CMS, hoặc một cái nhìn nhanh cho bảng điều khiển báo cáo. Dù là gì, bạn không đơn độc—các nhà phát triển luôn hỏi cách render html thành bitmap có thể lưu dưới dạng PNG.
@@ -201,8 +197,3 @@ Bây giờ bạn đã biết **cách render html**, bạn có thể khám phá:
 Chúng tôi đã bao phủ mọi thứ bạn cần biết để **cách render html** thành PNG bằng Aspose.HTML cho .NET. Bằng cách làm theo sáu bước—cài đặt thư viện, bật text hinting, đặt kích thước hình ảnh, tải HTML, render thành bitmap, và lưu bitmap dưới dạng PNG—bạn có thể một cách đáng tin cậy **chuyển đổi html sang hình ảnh**, **xuất html dưới dạng png**, và **lưu bitmap dưới dạng png** trong bất kỳ dự án C# nào.
 
 Hãy thử ngay, điều chỉnh kích thước, thử nghiệm với CSS, và bạn sẽ nhanh chóng thấy cách tiếp cận này đa năng như thế nào. Cần các kịch bản nâng cao? Hãy xem tài liệu của Aspose về render PDF, hỗ trợ SVG, hoặc xử lý hình ảnh phía server. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come abilitare l'anti‑aliasing in C# – Bordi lisci
 url: /it/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare l'Antialiasing in C# – Bordi morbidi
 
 Ti sei mai chiesto **come abilitare l'antialiasing** in una routine di disegno C#? Non sei l'unico: gli sviluppatori combattono costantemente linee seghettate e testo sfocato, soprattutto quando si rendono grafiche ricche di UI. La buona notizia è che qualche piccolo aggiustamento di proprietà può trasformare quei bordi ruvidi in visuali setose, e otterrai anche un notevole miglioramento nella **qualità del rendering del testo**.
@@ -220,8 +216,3 @@ Pronto per il passo successivo? Prova a sperimentare con larghezze di penna dive
 Buon coding, e goditi quei visuali setosi! 
 
 ![Screenshot di antialias_demo.png che mostra bordi lisci e testo chiaro – come abilitare l'antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

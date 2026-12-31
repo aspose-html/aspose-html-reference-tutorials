@@ -24,10 +24,6 @@ title: HTML mentése Markdown formátumba Java-ban – Teljes lépésről‑lép
 url: /hu/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése Markdown formátumban Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **mentheted el a HTML‑t markdown‑ként** anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok Java fejlesztő akad el, amikor *html‑t markdown‑ba kell exportálni* statikus weboldalkészítőkhöz vagy dokumentációs folyamatokhoz.  
@@ -178,8 +174,3 @@ Mindezt lefedtük, ami ahhoz szükséges, hogy **HTML‑t markdown‑ként ments
 Készen állsz a továbblépésre? Próbáld meg egy könyvtár oldalainak konvertálását, kísérletezz a többi `MarkdownSaveOptions` kapcsolóval, vagy integráld a folyamatot egy CI/CD pipeline‑ba. Bármit is választasz, most már egy stabil, hivatkozásra méltó alapod van a HTML markdown‑ba exportálásához bármely Java projektben.
 
 Boldog kódolást, és legyen a Markdownod mindig tiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

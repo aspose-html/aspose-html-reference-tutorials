@@ -37,10 +37,6 @@ title: Charger un fichier SVG avec Python – Guide complet pour exporter, inté
 url: /fr/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un fichier SVG avec Python – Guide complet pour exporter, intégrer et convertir
 
 Vous vous êtes déjà demandé comment **load SVG file python** et ensuite faire quelque chose d'utile avec ? Vous n'êtes pas le seul—les développeurs ont constamment besoin d'importer un SVG dans un script, de le modifier, ou de le transformer en image raster. Dans ce tutoriel, nous allons passer en revue exactement cela, ainsi que comment **export SVG from HTML**, **embed SVG in HTML**, **convert HTML to SVG**, et même **convert SVG to PNG** en utilisant la bibliothèque Aspose .HTML.
@@ -59,7 +55,7 @@ Vous vous êtes déjà demandé comment **load SVG file python** et ensuite fair
 ### Prérequis
 
 - Python 3.8 ou plus récent.
-- Package `aspose.html` (installer via `pip install aspose-html`).
+- Package `aspose.html` (installer via `pip install aspose-html-net`).
 - Un dossier dans lequel vous pouvez écrire (remplacez `YOUR_DIRECTORY` dans le code par un chemin réel).
 
 Si vous avez ces bases, plongeons‑nous dedans.
@@ -243,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Convertir SVG en image en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Convertir SVG en XPS en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

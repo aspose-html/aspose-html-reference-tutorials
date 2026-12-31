@@ -23,10 +23,6 @@ title: PNG létrehozása Wordből – Lépésről lépésre C# útmutató
 url: /hu/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása Wordből – Teljes C# útmutató
 
 Valaha szükséged volt **PNG létrehozására Wordből**, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül – sok fejlesztő szembesül ezzel, amikor egy dokumentum előnézetéhez vagy egy e‑mail gyors‑nézet képhez kell bélyegkép.  
@@ -209,8 +205,3 @@ Készen állsz a következő kihívásra? Próbáld ki egy `.docx` fájlokból �
 Boldog kódolást, és legyenek a PNG‑eid mindig élesek! 
 
 ![create png from word example](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

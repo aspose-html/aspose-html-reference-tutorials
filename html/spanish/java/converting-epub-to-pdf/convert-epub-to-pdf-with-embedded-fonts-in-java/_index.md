@@ -24,10 +24,6 @@ title: Convertir EPUB a PDF con fuentes incrustadas en Java
 url: /es/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir EPUB a PDF con fuentes incrustadas en Java
 
 ¿Alguna vez necesitaste **convertir EPUB a PDF** pero te preocupaba que el archivo resultante perdiera su hermosa tipografía? No estás solo. Muchos desarrolladores se topan con ese problema cuando el PDF recurre a fuentes genéricas, arruinando la experiencia de lectura.  
@@ -44,8 +40,6 @@ Al final de esta guía tendrás un programa Java listo‑para‑ejecutar que tom
 - Un IDE decente (IntelliJ IDEA, Eclipse, o incluso VS Code).  
 
 Eso es todo. Si ya tienes un proyecto Maven o Gradle, solo agrega la dependencia de Aspose.HTML y estarás listo para comenzar.
-
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
 
 ## Paso 1: Configura tu proyecto y agrega Aspose.HTML
 
@@ -202,8 +196,3 @@ Experimenta con las opciones anteriores y pronto te sentirás cómodo manejando 
 Hemos recorrido un ejemplo completo y ejecutable que **convierte epub a pdf** mientras **incrusta fuentes en pdf**, **cómo incrustar fuentes pdf**, **subconjunto de fuentes en pdf**, y **habilita la incrustación de fuentes pdf**—todo con solo unas pocas líneas de código Java. ¿La lección clave? Activa `setEmbedFonts` y `setSubsetFonts` para preservar la tipografía y mantener los tamaños de archivo razonables.  
 
 Pruébalo con tus propios EPUBs, ajusta las opciones de conversión, y tendrás una canalización robusta para entregar PDFs bellamente renderizados cada vez. ¿Tienes preguntas o un EPUB problemático que se niega a cooperar? Deja un comentario abajo—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

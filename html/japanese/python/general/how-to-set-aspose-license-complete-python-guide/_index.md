@@ -52,10 +52,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -67,10 +66,6 @@ title: Aspose ライセンスの設定方法 – 完全 Python ガイド
 url: /ja/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ライセンスの設定方法 – 完全な Python ガイド
 
 評価制限に引っかからずに Python プロジェクトで **Aspose ライセンスを設定する方法** を知りたくありませんか？ あなただけではありません。最初の評価メッセージが表示されたときに壁にぶつかる開発者は多く、正しい手順さえ分かれば実はとても簡単です。
@@ -81,7 +76,7 @@ url: /ja/python/general/how-to-set-aspose-license-complete-python-guide/
 
 開始する前に、以下が揃っていることを確認してください。
 
-- **Aspose.HTML for Python via .NET** がインストールされていること（`pip install aspose-html`）。
+- **Aspose.HTML for Python via .NET** がインストールされていること（`pip install aspose-html-net`）。
 - 有効な **Aspose.HTML .NET ライセンス ファイル**（`Aspose.HTML.Python.via.NET.lic`）。
 - パッケージと互換性のある .NET ランタイム（通常は Windows、macOS、Linux 上の .NET 6 以上）。
 - 基本的な Python の知識と、お好みの IDE またはエディタ。
@@ -196,8 +191,3 @@ Happy coding, and may your PDFs stay watermark‑free!
 - [Aspose.HTML の .NET でメータード ライセンスを適用](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップ ガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML の Java Runtime Service でタイムアウトを設定する方法](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

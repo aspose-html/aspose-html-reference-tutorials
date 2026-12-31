@@ -22,10 +22,6 @@ title: Wie man HTML rendert – Vollständiger Leitfaden mit benutzerdefiniertem
 url: /de/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML rendert – Komplett‑Anleitung mit benutzerdefiniertem Resource‑Handler
 
 Haben Sie sich schon einmal gefragt, **wie man HTML** in ein Bitmap rendert, ohne selbst eine Browser‑Engine zu jonglieren? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie schnell einen Screenshot einer dynamischen Seite für E‑Mails, Berichte oder Thumbnails benötigen. Die gute Nachricht? Mit Aspose.HTML können Sie jede HTML‑Zeichenkette in ein Bild umwandeln – ohne UI, ohne headless Chrome, nur reiner C#‑Code.
@@ -144,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Erhalten Sie ein `demo.png`, das ungefähr so aussieht:
 
-![Beispiel für die HTML-Renderausgabe](https://example.com/assets/render-html-output.png "Beispiel für die HTML-Renderausgabe")
-
 *Alt‑Text:* **Beispiel für die HTML-Renderausgabe** – ein kleines Bitmap, das das gerenderte HTML‑Snippet zeigt.
 
 ---
@@ -221,8 +215,3 @@ Wir haben gezeigt, **wie man HTML** vollständig im Speicher in ein Bitmap rende
 Bereit für den nächsten Schritt? Tauschen Sie die PNG‑Ausgabe gegen ein JPEG aus, experimentieren Sie mit verschiedenen Seitengrößen oder binden Sie den Handler in eine Caching‑Schicht ein, sodass wiederholte Renderings sofort verfügbar sind. Der Himmel ist die Grenze, wenn Sie jede Ressource selbst steuern.
 
 Haben Sie Fragen oder ein cooles Anwendungsbeispiel, das Sie teilen möchten? Hinterlassen Sie einen Kommentar unten, und happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

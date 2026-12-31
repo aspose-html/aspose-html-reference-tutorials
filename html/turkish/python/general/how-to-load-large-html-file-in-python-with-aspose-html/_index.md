@@ -59,10 +59,6 @@ title: Python'da Aspose.HTML ile büyük bir HTML dosyasını nasıl yükleriz
 url: /tr/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose.HTML ile büyük HTML dosyasını nasıl yüklenir
 
 Python'da **load large HTML file** işlemini yapmanız gerektiğinde, Aspose.HTML belgeyi ayrıştırmak ve işlemek için hızlı ve bellek‑verimli bir yol sunar. Bu öğreticide, SDK'yı kurmaktan kaynak yönetimini yapılandırmaya kadar tam iş akışı gösterilir, böylece güvenli ayrıştırma için **how to set max depth** bilir​siniz.
@@ -90,7 +86,7 @@ Aşağıdaki adımlar, Windows, macOS veya Linux üzerinde Python 3.9+ ile ça
 Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, **load html document python** betiklerinde ihtiyaç duyulan `HTMLDocument` sınıfını ve `ResourceHandlingOptions` tipini içerir.
@@ -234,7 +230,7 @@ Konsolda başlık ve HTML kaynağının bir bölümü görüntülenir; bu da **l
 | **Bellek dışı hatalar** – HTML dosyası birkaç yüz megabaytı aştığında | Aspose.HTML tüm DOM'u belleğe yükler | Derin kaynak alımını durdurmak için `max_handling_depth` kullanın ve büyük varlıkları ayrı ayrı akış olarak işleyin |
 | **Dış görseller veya CSS eksik** | Derinlik sınırı çok düşük, kaynaklar yok sayılır | Görseller ve CSS'e ihtiyacınız varsa `max_handling_depth` değerini `2` veya `3` yapın |
 | **Yanlış dosya yolu** | Göreceli yollar mevcut çalışma dizinine göre çözülür | Mutlak yollar kullanın veya `os.path.abspath` ile normalleştirin |
-| **Desteklenmeyen HTML5 özellikleri** | Eski Aspose.HTML sürümleri en yeni spesifikasyonları tam desteklemeyebilir | En son SDK'yı yükseltin (`pip install --upgrade aspose-html`) |
+| **Desteklenmeyen HTML5 özellikleri** | Eski Aspose.HTML sürümleri en yeni spesifikasyonları tam desteklemeyebilir | En son SDK'yı yükseltin (`pip install --upgrade aspose-html-net`) |
 
 **Pro ipucu:** Çok sayıda büyük dosyayı toplu işleyince, tekrar tekrar tahsis edilmesini önlemek için tek bir `ResourceHandlingOptions` örneğini yeniden kullanın.
 
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

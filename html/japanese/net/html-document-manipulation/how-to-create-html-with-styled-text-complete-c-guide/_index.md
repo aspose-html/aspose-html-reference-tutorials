@@ -22,10 +22,6 @@ title: スタイル付きテキストでHTMLを作成する方法 – 完全C#�
 url: /ja/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタイル付きテキストでHTMLを作成する方法 – 完全なC#ガイド
 
 C#で文字列連結に苦労せずに **HTMLを作成する方法** を考えたことはありませんか？ あなただけではありません。多くのプロジェクトでは、メール本文や動的レポートなど、少量のマークアップを生成しつつ、スタイルをクリーンで保守しやすく保つ必要があります。良いニュースは、Aspose.HTML を使えばプログラムでこれが可能で、IDE を離れることなく **フォントの適用方法**、**テキストを太字斜体にスタイル設定する方法**、そして **段落要素を追加する方法** が正確に分かります。
@@ -205,8 +201,3 @@ A: `paragraph.ClassName = "myClass"` と設定し、ドキュメントの head �
 空のドキュメントの初期化、太字斜体フォントの定義、段落要素の作成、テキストの挿入、そして最終的に **スタイル付きHTMLを生成** して任意の場所で配信できるまで、全工程をカバーしました。この手法はクリーンで型安全、さらに複雑な構造を追加する際にもスムーズに拡張できます。ぜひ試してみて、フォントファミリーを調整したり、他の `WebFontStyle` フラグを試したりして、純粋な C# コードから洗練された HTML をどれだけ速く生成できるか体感してください。コーディングを楽しんで！
 
 ![生成された HTML が太字斜体テキストを表示しているスクリーンショット – HTML の作成方法](/images/generated-html.png){alt="HTML の作成方法 スクリーンショット"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

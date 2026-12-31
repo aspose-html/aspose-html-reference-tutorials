@@ -44,10 +44,6 @@ title: Rendu du HTML en image en C# – Guide complet de programmation
 url: /fr/net/rendering-html-documents/render-html-to-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu HTML en Image en C# – Guide de Programmation Complet
 
 Vous vous êtes déjà demandé comment **rendre du HTML en image** directement depuis une application C# ? Vous n'êtes pas seul. Que vous ayez besoin d'une vignette pour l'aperçu d'un e‑mail, d'une capture d'un rapport dynamique, ou simplement d'un PNG rapide d'un paragraphe stylisé, transformer du HTML en PNG est étonnamment simple avec Aspose.HTML. Dans ce guide, nous allons créer un document HTML en C#, appliquer un style de police gras‑italique de façon programmatique, puis **enregistrer le HTML en PNG**—le tout en quelques lignes de code.
@@ -237,8 +233,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment rendre du HTML en PNG – Guide complet C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Rendre du HTML en PNG avec .NET et Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Ορισμός μεγέθους σελίδας PDF με το Aspose HTML 
 url: /el/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μεγέθους σελίδας PDF με Aspose HTML – Πλήρης Οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **ορίσετε το μέγεθος σελίδας PDF** όταν μετατρέπετε μια ζωντανή ιστοσελίδα σε εκτυπώσιμο έγγραφο; Δεν είστε μόνοι—οι προγραμματιστές αντιμετωπίζουν συνεχώς προβλήματα με τα περιθώρια, το DPI και τις διαστάσεις της σελίδας όταν **μετατρέπουν ιστοσελίδα σε PDF** για αναφορές, τιμολόγια ή αρχειοθέτηση.  
@@ -205,8 +201,3 @@ public class ConvertWithOptions {
 Έχετε περισσότερες ερωτήσεις σχετικά με **aspose html to pdf** ή χρειάζεστε βοήθεια με κάποια συγκεκριμένη ακραία περίπτωση; Αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την επίσημη τεκμηρίωση του Aspose για πιο βαθιές πληροφορίες. Καλό coding, και τα PDF σας να αποδίδουν πάντα ακριβώς όπως το φαντάζεστε!  
 
 ![Εικονογράφηση ορισμού μεγέθους PDF](set-pdf-page-size.png "Παράδειγμα ορισμού μεγέθους PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 10
 url: /hu/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Canvas manipulálása .NET-ben az Aspose.HTML-lel
 
 # Részletes oktatóanyag az Aspose.HTML használatáról .NET-hez
@@ -137,10 +133,3 @@ Az Aspose.HTML for .NET értékes eszköz a HTML-dokumentumokat hatékonyan keze
 ### 5. kérdés: Milyen fájlformátumokba exportálhatok HTML dokumentumokat az Aspose.HTML for .NET használatával?
 
 5. válasz: Az Aspose.HTML for .NET támogatja az exportálást különféle formátumokba, többek között XPS-be, PDF-be stb. Részletes információkért tekintse meg a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

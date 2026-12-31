@@ -45,10 +45,6 @@ title: Cómo editar HTML – Cambiar el encabezado de la página y actualizar el
 url: /es/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo editar HTML – Cambiar el encabezado de la página y actualizar el título
 
 ¿Alguna vez te has preguntado **cómo editar HTML** sin abrir un editor voluminoso? Tal vez necesites cambiar programáticamente el encabezado de la página, actualizar el título HTML, o simplemente reemplazar un fragmento de texto en docenas de archivos. ¿La buena noticia? Unas pocas líneas de Python pueden hacerlo por ti, y verás exactamente **cómo editar HTML** de una forma fiable y fácil de mantener.
@@ -295,8 +291,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C#에서 HTML을 ZIP으로 저장하기 – 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 ZIP으로 저장하기 – 단계별 가이드
 
 .NET 애플리케이션에서 **HTML을 ZIP으로 저장**해야 할 경우, 이 가이드는 전체 워크플로를 보여줍니다. **HTML 문자열 로드**, **커스텀 리소스 핸들러** 구현, 그리고 중간 파일을 디스크에 쓰지 않고 ZIP 아카이브를 생성하는 방법을 배울 수 있습니다.
@@ -313,8 +309,3 @@ class Program
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

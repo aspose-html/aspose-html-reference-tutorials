@@ -42,10 +42,6 @@ title: Установить DPI устройства Aspose в Java – Пол�
 url: /ru/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Руководство по Java Sandbox
 
 Когда‑нибудь задавались вопросом, как **set device dpi aspose** при рендеринге веб‑страницы на Java? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда необходимо, чтобы отрисованная страница выглядела точно так же, как на реальном экране — особенно когда DPI важен для расчётов макета.  
@@ -198,19 +194,10 @@ public class SandboxExample {
 
 Если возникнут трудности, оставьте комментарий ниже или обратитесь к документации Aspose.HTML for Java — хотя всё необходимое уже изложено здесь. Приятного кодинга!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
-
 ## Что изучать дальше?
-
 
 В следующих учебниках рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

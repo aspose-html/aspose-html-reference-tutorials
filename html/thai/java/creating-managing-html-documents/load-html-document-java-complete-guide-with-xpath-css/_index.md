@@ -25,10 +25,6 @@ title: โหลดเอกสาร HTML ด้วย Java – คู่มื
 url: /th/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสาร HTML ด้วย Java – คู่มือฉบับเต็มด้วย XPath & CSS
 
 เคยต้องการ **load HTML document Java** แล้วดึงเอาองค์ประกอบเฉพาะโดยไม่ทำให้หัวของคุณบาดเจ็บหรือเปล่า? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสแครปหน้าเว็บสินค้า หรือสร้างตัวเก็บข้อมูลขนาดเล็ก การเชี่ยวชาญวิธี **parse html file java** เป็นทักษะที่ต้องมี  
@@ -220,8 +216,3 @@ java -cp ".;aspose-html.jar" QueryWithXPathAndCss
 ขั้นตอนต่อไป? ลองสลับ XPath expression เป็นอย่างเช่น `//div[@id='content']//p` หรือทดลองใช้ CSS combinator ที่ซับซ้อนมากขึ้น (`figure.photo img[data-large]`) คุณอาจอยากสำรวจเมธอด `HTMLDocument.save` ของ Aspose.HTML เพื่อบันทึกไฟล์ที่ทำความสะอาดแล้วกลับไปยังดิสก์  
 
 มี selector ที่ยุ่งยากและแก้ไม่ได้? ฝากคอมเมนต์มาได้ เราจะช่วยกันแก้ไข Happy parsing!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

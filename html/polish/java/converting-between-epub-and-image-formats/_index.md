@@ -10,10 +10,6 @@ url: /pl/java/converting-between-epub-and-image-forms/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja EPUB do BMP i innych obrazów – Samouczek Aspose.HTML Java
 
 Szukasz prostego sposobu na **konwersję EPUB do BMP** oraz innych popularnych formatów obrazu? Jesteś we właściwym miejscu. W tym obszernym przewodniku przeprowadzimy Cię krok po kroku przez każdy etap konwersji przy użyciu Aspose.HTML dla Javy. Niezależnie od tego, czy potrzebujesz wyjścia w formacie BMP, GIF, JPG, PNG czy TIFF, albo chcesz dopracować dostawców strumieni i opcje zapisu obrazu, mamy to, czego potrzebujesz. **Przyjrzymy się także, dlaczego te konwersje są istotne w rzeczywistych zastosowaniach, takich jak e‑learning, potoki publikacji i automatyczne generowanie miniatur.**  
@@ -128,10 +124,3 @@ O: Absolutnie – `new HtmlDocument("input.epub").save("output.bmp", new ImageSa
 **Ostatnia aktualizacja:** 2026-03-07  
 **Testowano z:** Aspose.HTML dla Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

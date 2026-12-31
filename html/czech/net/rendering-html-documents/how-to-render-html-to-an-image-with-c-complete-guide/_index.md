@@ -22,10 +22,6 @@ title: Jak renderovat HTML do obrázku pomocí C# – Kompletní průvodce
 url: /cs/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do obrázku v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak renderovat HTML** do bitmapy bez nasazení těžkopádného prohlížečového enginu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují rychlé PNG úryvku, celé stránky nebo dokonce ZIP‑zabalený HTML dokument. V tomto tutoriálu projdeme praktické řešení, které **povoluje antialiasing**, umožňuje **načíst soubor HTML**, podporuje **HTML ze stringu** a ukazuje, jak použít **tučný styl písma**—vše v čistém C#.
@@ -230,10 +226,3 @@ Probrali jsme **jak renderovat HTML** do obrázku pomocí C#, ukázali **povolen
 Další kroky? Zkuste vyměnit `WebFontStyle.Bold` za `Italic` nebo vlastní rodinu fontů, experimentujte s různými kombinacemi `Width`/`Height`, nebo integrujte tento pipeline do ASP.NET Core endpointu, který na požádání vrací PNG. Možnosti jsou neomezené.
 
 Máte další otázky ohledně renderování HTML, triků s antialiasingem nebo balení do ZIP? Zanechte komentář a šťastné kódování! 
-
-![Příklad renderování HTML](image-placeholder.png "Příklad renderování HTML – renderovaný PNG s antialiasingem a tučným textem")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

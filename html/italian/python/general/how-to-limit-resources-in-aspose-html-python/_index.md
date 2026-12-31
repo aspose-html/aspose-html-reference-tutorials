@@ -56,10 +56,6 @@ title: Come limitare le risorse in Aspose.HTML Python
 url: /it/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare le risorse in Aspose.HTML per Python
 
 Ti sei mai chiesto **come limitare le risorse** mentre carichi un file HTML gigantesco? Non sei l'unico. Quando una pagina contiene decine di immagini, script e fogli di stile, il loader predefinito può consumare memoria più velocemente di un bambino in una frenesia di caramelle. La buona notizia? Aspose.HTML ti offre un controllo fine‑grained, e questa guida mostra **come limitare le risorse** passo passo.
@@ -73,7 +69,7 @@ Tratteremo anche **come impostare la profondità** per la gestione delle risorse
 - Il pacchetto `aspose-html` installato:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Se stai usando un ambiente virtuale (altamente consigliato), attivalo prima—senza problemi.
@@ -208,8 +204,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come impostare il timeout – Gestire il timeout di rete in Aspose.HTML per Java](/html/english/java/message-handling-networking/network-timeout/)
 - [Come impostare il timeout in Aspose.HTML per Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Come impostare il set di caratteri in Aspose.HTML per Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,8 @@ schemas:
       required for layout. For heavy client‑side scripts you might need a full browser
       engine.
     question: Does Aspose.HTML support CSS3 and modern JavaScript?
-  - answer: 'Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
-      or use `FontSettings` to register fonts programmatically. ## Conclusion We’ve
-      covered everything you need to **render HTML to PNG** in C# using Aspose.HTML:
-      loading the document, configuring width and height, and finally saving'
+  - answer: Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
+      or use `FontSettings` to register fonts programmatically.
     question: How do I embed fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ tags:
 title: HTML zu PNG rendern in C# – Vollständige Anleitung mit Aspose.HTML
 url: /de/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML in PNG rendern in C# – Vollständiger Leitfaden mit Aspose.HTML
 
@@ -262,17 +256,10 @@ Viel Spaß beim Coden und hinterlassen Sie gern einen Kommentar, falls Sie auf P
 
 ![Rendered HTML to PNG output](rendered-html-to-png.png "render html to png")
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

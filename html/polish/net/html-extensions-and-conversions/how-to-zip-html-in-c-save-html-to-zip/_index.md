@@ -24,10 +24,6 @@ title: Jak spakować HTML w C# – Zapisz HTML do pliku ZIP
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML do ZIP w C# – Zapis HTML w ZIP
 
 Spakowanie HTML do ZIP w C# to częsta potrzeba, gdy chcesz udostępnić strony internetowe do użytku offline. Niezależnie od tego, czy pakujesz jedną stronę wraz z jej obrazkami, czy eksportujesz całą witrynę, **zapis HTML w zip** utrzymuje wszystko w porządku i przenośne. W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które nie tylko pakuje znacznik HTML, ale także strumieniuje wszystkie odwoływane zasoby bezpośrednio do archiwum.
@@ -222,8 +218,3 @@ image.png
 Jeśli rozpakujesz plik i otworzysz `index.html` w przeglądarce, obraz wyświetli się poprawnie, ponieważ względna ścieżka została zachowana.
 
 ## Frequently Asked
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

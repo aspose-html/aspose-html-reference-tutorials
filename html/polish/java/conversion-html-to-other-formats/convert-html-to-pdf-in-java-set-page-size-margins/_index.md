@@ -24,10 +24,6 @@ title: Konwertuj HTML na PDF w Javie – Ustaw rozmiar strony i marginesy
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do PDF w Javie – Ustaw rozmiar strony i marginesy
 
 Potrzebujesz **konwertować HTML do PDF w Javie**? Masz problem z **ustawieniem rozmiaru strony PDF** lub **dodaniem marginesów PDF**? Nie jesteś sam. W wielu projektach końcowy PDF musi odpowiadać identyfikacji wizualnej firmy, co oznacza precyzyjne wymiary strony i schludne marginesy.  
@@ -190,8 +186,3 @@ Aspose.HTML pozwala wstrzykiwać fragmenty HTML, które działają jako nagłów
 ## Wskazówki dla kodu gotowego do produkcji
 
 - **Z licencjonuj bibliotekę** – the free
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

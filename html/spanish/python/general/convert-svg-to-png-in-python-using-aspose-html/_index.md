@@ -35,10 +35,6 @@ title: Convertir SVG a PNG en Python usando Aspose.HTML
 url: /es/python/general/convert-svg-to-png-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir SVG a PNG en Python usando Aspose.HTML
 
 Si necesitas convertir SVG a PNG en Python, esta guía te muestra cómo hacerlo con Aspose.HTML. Convertir archivos SVG a imágenes PNG es un requisito frecuente para paneles web, herramientas de generación de informes y utilidades de escritorio.
@@ -61,7 +57,7 @@ Estos requisitos garantizan que el código se ejecute sin configuraciones adicio
 Ejecuta el siguiente comando en tu terminal o entorno virtual:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 El paquete contiene las clases `Converter` y `SVGDocument` utilizadas en el proceso de conversión. Después de la instalación, puedes importarlas directamente desde el espacio de nombres `aspose.html`.
@@ -224,8 +220,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

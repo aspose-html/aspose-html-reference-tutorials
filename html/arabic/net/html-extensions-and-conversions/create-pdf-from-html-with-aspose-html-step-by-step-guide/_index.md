@@ -22,10 +22,6 @@ title: إنشاء PDF من HTML باستخدام Aspose.HTML – دليل خطو
 url: /ar/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML – دليل Aspose.HTML الكامل
 
 هل احتجت يوماً إلى **إنشاء pdf من html** لكنك لم تكن متأكدًا أي مكتبة ستمنحك تحكمًا دقيقًا في الخطوط، حجم الصفحة، والتنسيق؟ لست وحدك. في هذا الدليل سنستعرض مثالًا واقعيًا **convert html to pdf** باستخدام مكتبة Aspose.HTML لـ .NET، مع توضيح كيفية **set pdf page size** و **append style to head** للخطوط المخصصة.
@@ -217,8 +213,3 @@ class Program
 برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تريد! 
 
 ![Create PDF from HTML example](/images/create-pdf-from-html.png "Screenshot showing the generated PDF – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

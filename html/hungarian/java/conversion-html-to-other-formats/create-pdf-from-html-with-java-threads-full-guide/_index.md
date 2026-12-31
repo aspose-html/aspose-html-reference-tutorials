@@ -23,10 +23,6 @@ title: PDF létrehozása HTML-ből Java szálakkal – Teljes útmutató
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből Java szálakkal – Teljes útmutató
 
 Valaha szükséged volt **PDF létrehozására HTML-ből**, de úgy érezted, hogy egy egy‑szálas átalakítás lassan halad? Nem vagy egyedül. Sok web‑alkalmazás esetén tucatnyi HTML jelentésed van, amelyet villámgyorsan PDF‑vé kell alakítani, és egyetlen konverziós szál egyszerűen nem elegendő.
@@ -269,8 +265,3 @@ public class ParallelPdfConverter {
 > **Tipp:** Cseréld le a `YOUR_DIRECTORY`-t a HTML fájljaid abszolút vagy relatív útvonalára. Ha valódi könyvtárat használsz, egyszerűen szerkeszd a `Converter.convertHtmlToPdf`‑t ennek megfelelően.
 
 ## Összegzés
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

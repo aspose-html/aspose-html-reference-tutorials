@@ -23,10 +23,6 @@ title: สร้าง HTML จากสตริงใน C# – คู่ม�
 url: /th/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTML จากสตริงใน C# – คู่มือเต็มด้วย Memory Stream
 
 เคยต้อง **สร้าง HTML จากสตริง** แล้วเก็บทั้งหมดในหน่วยความจำโดยไม่ต้องสัมผัสระบบไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่ออยากสร้างมาร์กอัปแบบไดนามิกแบบทันที—เช่นสำหรับเทมเพลตอีเมลหรือการแปลงเป็น PDF—แต่ไม่ต้องการไฟล์ชั่วคราวที่กระจายอยู่บนดิสก์  
@@ -270,8 +266,3 @@ string html = new StreamReader(ms).ReadToEnd();
 รูปแบบนี้ยืดหยุ่นพอสำหรับการทำเทมเพลตอีเมล, การแปลงเป็น PDF, หรือสถานการณ์ใด ๆ ที่ต้องการมาร์กอัป HTML แบบไดนามิก ต่อไปคุณอาจลองฝังรูปภาพเป็น Base64, ปรับ `HtmlSaveOptions` เพื่อทำให้ไฟล์เล็กลง, หรือส่งสตริงนี้ให้ Aspose.PDF เพื่อแปลงเป็น PDF
 
 มีคำถามเพิ่มเติมเกี่ยวกับการจัดการทรัพยากร, encoding, หรือประสิทธิภาพ? แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: แก้ไข SVG ด้วย Python – คู่มือครบ�
 url: /th/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไข SVG ด้วย Python – คู่มือเต็มสำหรับการเปลี่ยนสีเติม
 
 เคยต้องการแก้ไข SVG ด้วย Python แต่ไม่แน่ใจว่าจะเริ่มต้นจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะปรับสีโลโก้เพื่อรีแบรนด์หรือสร้างไอคอนแบบไดนามิก การเรียนรู้วิธี **load SVG document python** และจัดการคุณลักษณะต่าง ๆ เป็นทักษะที่มีประโยชน์ ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างสั้น ๆ ที่แสดงให้เห็นวิธี **change SVG fill programmatically** และ **set SVG fill attribute** โดยไม่ต้องออกจากสคริปต์ของคุณ
@@ -227,9 +223,6 @@ for svg_file in svg_folder.glob("*.svg"):
 
 ลองทดลอง, แบ่งปันผลลัพธ์, หรือถามคำถามในคอมเมนต์ได้เลย ขอให้สนุกกับการเขียนโค้ดและสนุกกับโลกสีสันของการจัดการ SVG แบบโปรแกรมมิ่ง!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -237,8 +230,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

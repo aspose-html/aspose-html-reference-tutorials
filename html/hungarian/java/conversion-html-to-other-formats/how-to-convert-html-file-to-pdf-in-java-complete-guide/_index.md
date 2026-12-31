@@ -50,10 +50,6 @@ title: Hogyan konvertáljunk HTML-fájlt PDF-re Java-ban – Teljes útmutató
 url: /hu/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML fájlt PDF-re Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan konvertáljunk HTML fájlt PDF-re** anélkül, hogy parancssori eszközökkel vagy zavaros megoldásokkal kellene küzdeni? Nem vagy egyedül. Sok web‑központú projektben – gondolj az automatizált jelentéskészítésre, számlagenerálásra vagy statikus weboldalak archiválására – egy HTML oldal éles PDF‑re alakítása mindennapi igény.
@@ -242,8 +238,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML PDF-re konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/english/java/configuring-environment/)
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java-ban](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [PDF oldalméret beállítása – HTML PDF-re konvertálás Java‑ban](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

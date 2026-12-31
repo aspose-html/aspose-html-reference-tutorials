@@ -27,10 +27,6 @@ title: HTML을 Markdown으로 변환 – 이미지 삽입을 포함한 완전 �
 url: /ko/python/general/convert-html-to-markdown-complete-guide-with-image-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – 이미지 삽입을 포함한 완전 가이드
 
 HTML을 markdown으로 변환하면서 소중한 인라인 이미지를 잃지 않을 수 있을까 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 레거시 CMS에서 콘텐츠를 가져오거나 블로그를 오프라인으로 읽기 위해 스크래핑하든, HTML을 깔끔한 markdown으로 변환하는 일은 흔한 작업이며, 특히 이미지가 포함될 때는 다소 까다롭게 느껴질 수 있습니다.
@@ -198,8 +194,3 @@ md_options.resource_saving_callback = SelectiveEmbedCallback()
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET에서 Aspose.HTML을 사용해 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML을 이용한 Java에서 Markdown을 HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

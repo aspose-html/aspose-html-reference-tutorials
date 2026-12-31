@@ -8,10 +8,6 @@ url: /zh-hant/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定逾時 – 在 Aspose.HTML for Java 中管理網路逾時
 
 ## 介紹
@@ -128,10 +124,3 @@ A: 可於 [here](https://purchase.aspose.com/temporary-license/) 申請測試用
 **最後更新：** 2026-02-23  
 **測試環境：** Aspose.HTML for Java 23.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

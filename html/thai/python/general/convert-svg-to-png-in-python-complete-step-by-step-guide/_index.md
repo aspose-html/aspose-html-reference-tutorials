@@ -71,10 +71,6 @@ title: แปลง SVG เป็น PNG ด้วย Python – คู่มื
 url: /th/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง SVG เป็น PNG ด้วย Python – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **แปลง SVG เป็น PNG** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อต้องฝังกราฟิกเวกเตอร์ลงในทรัพยากรเว็บหรือสร้างภาพย่อแบบเรียลไทม์ ข่าวดีคือ เพียงไม่กี่บรรทัดของ Python คุณก็สามารถ **บันทึก SVG เป็น PNG** และทำให้กระบวนการสร้างของคุณราบรื่น
@@ -302,8 +298,3 @@ def convert_svg_to_png_bytes(svg_path: str, dpi: int = 96) -> BytesIO:
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg a png java – Convertir SVG a imagen con Aspose.HTML para Java](/html/spanish/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

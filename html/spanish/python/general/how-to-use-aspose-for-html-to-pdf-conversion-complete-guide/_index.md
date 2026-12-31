@@ -59,17 +59,11 @@ title: Cómo usar Aspose para la conversión de HTML a PDF – Guía completa
 url: /es/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Aspose para la conversión de HTML a PDF – Guía completa
 
 ¿Alguna vez te has preguntado **cómo usar Aspose** cuando necesitas convertir un voluminoso informe HTML en un elegante PDF? No estás solo. Muchos desarrolladores se topan con un obstáculo al intentar **convertir HTML a PDF** sin agotar la memoria, especialmente cuando el archivo fuente tiene varios megabytes.  
 
 En este tutorial recorreremos un ejemplo práctico que te muestra exactamente **cómo usar Aspose** para **guardar HTML como PDF**, activar el streaming y verificar que la salida se vea correcta. Al final tendrás un fragmento reutilizable que podrás insertar en cualquier proyecto Python.
-
-![flujo de conversión usando aspose](placeholder-image.png)
 
 ## Qué cubre esta guía
 
@@ -86,7 +80,7 @@ No se requiere documentación externa—todo lo que necesitas está aquí.
 | Requisito | Por qué es importante |
 |-------------|----------------|
 | Python 3.8+ | Las ruedas de Aspose.HTML están dirigidas a 3.8 y versiones posteriores. |
-| `aspose.html` package (`pip install aspose-html`) | La biblioteca principal que realiza el trabajo pesado. |
+| `aspose.html` package (`pip install aspose-html-net`) | La biblioteca principal que realiza el trabajo pesado. |
 | A valid HTML file (`huge_report.html`) | El origen que convertirás. |
 | Write permission to the output folder | Necesario para **save HTML as PDF**. |
 
@@ -97,7 +91,7 @@ Si ya tienes estos requisitos marcados, genial—¡vamos a sumergirnos!
 Lo primero. Necesitas la biblioteca en tu entorno virtual. Abre una terminal y ejecuta:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Una vez instalada, importa las clases con las que trabajarás:
@@ -280,8 +274,3 @@ Siéntete libre de ajustar el código, añadir registro, o integrarlo en un serv
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cómo usar Aspose.HTML para configurar fuentes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convertir HTML a PDF – Ejecución de solicitud web en Aspose.HTML para Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

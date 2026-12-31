@@ -26,10 +26,6 @@ title: Créer un PDF à partir de HTML en Java – Guide complet de conversion p
 url: /fr/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML en Java – Guide complet de conversion par lots
 
 Vous avez déjà eu besoin de **create PDF from HTML** à la volée mais vous ne saviez pas comment le faire évoluer ? Vous n'êtes pas seul—les développeurs demandent constamment comment transformer un dossier de pages web en PDF soignés sans exploser l'utilisation du CPU.  
@@ -244,8 +240,3 @@ En bref :
 Prêt pour l’étape suivante ? Essayez d’ajouter un argument en ligne de commande pour la valeur de parallélisme, ou intégrez cela dans un point de terminaison REST Spring Boot afin que les utilisateurs puissent télécharger du HTML et recevoir instantanément un PDF. Vous pouvez également explorer l’ajout de filigranes ou de protection par mot de passe avec Aspose.PDF—à vous de choisir.
 
 Bon codage, et que vos PDF se rendent toujours exactement comme vous l’attendez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

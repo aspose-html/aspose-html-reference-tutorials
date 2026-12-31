@@ -24,10 +24,6 @@ title: C# ile HTML'den PNG Oluştur – HTML'yi PNG'ye Dönüştür
 url: /tr/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML'den PNG Oluştur – HTML'yi PNG'ye Render Et
 
 Hiç .NET uygulamasında **HTML'den PNG oluşturma** ihtiyacı duydunuz mu? Yalnız değilsiniz—HTML parçacıklarını net PNG görüntülerine dönüştürmek, raporlama, küçük resim oluşturma veya e-posta önizlemeleri için yaygın bir görevdir. Bu öğreticide, kütüphaneyi kurmaktan son görüntüyü render etmeye kadar tüm süreci adım adım göstereceğiz, böylece sadece birkaç satır kodla **HTML'yi PNG'ye render** edebileceksiniz.
@@ -213,10 +209,3 @@ Artık Aspose.Html kullanarak C#'ta **HTML'den PNG oluşturma** konusunda tam ol
 Sonraki adımda, özel yazı tipleri eklemeyi, aynı HTML'den çok sayfalı PDF'ler üretmeyi veya bu mantığı isteğe bağlı PNG sunan bir ASP.NET Core API'sine entegre etmeyi keşfedebilirsiniz. Olasılıklar sınırsızdır ve burada inşa ettiğiniz temel size iyi hizmet edecektir.
 
 Daha fazla sorunuz mu var? Bir yorum bırakın, seçeneklerle denemeler yapın ve kodlamanın tadını çıkarın! 
-
-![HTML'den PNG oluşturma örneği](placeholder-image.png "HTML'den PNG oluşturma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

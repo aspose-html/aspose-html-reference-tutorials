@@ -51,10 +51,6 @@ title: fixed thread pool PDF conversion में HTML में पैराग
 url: /hi/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्थिर थ्रेड पूल PDF रूपांतरण में HTML में पैराग्राफ जोड़ें
 
 यदि आपको बड़े बैच में पृष्ठों को PDF में बदलते समय **HTML में पैराग्राफ जोड़ना** है, तो **स्थिर थ्रेड पूल** आपको पूर्वानुमेय प्रदर्शन देता है और CPU को अधिक लोड होने से बचाता है। इस ट्यूटोरियल में आप देखेंगे कि Java के `ExecutorService` को Aspose.HTML के साथ कैसे उपयोग करके प्रत्येक HTML फ़ाइल लोड की जाती है, `<p>` टैग डाला जाता है, और परिणाम को PDF के रूप में सहेजा जाता है—बिना स्थिरता खोए। अंत तक आपके पास एक तैयार‑चलाने‑योग्य उदाहरण होगा जो किसी भी मशीन पर लॉजिकल कोर की संख्या के अनुसार स्केल करता है।
@@ -78,8 +74,6 @@ url: /hi/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * **एकाधिक फ़ाइलों को समानांतर रूप से प्रोसेस** करने की रणनीतियाँ, जबकि मेमोरी उपयोग पूर्वानुमेय रहे।  
 * एक त्वरित ट्रिक जिससे **HTML में पैराग्राफ जोड़ें** ताकि आप परिवर्तन देख सकें।  
 * **HTML को PDF के रूप में सहेजें** और थ्रेड पूल को साफ़ करें।
-
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
 
 [स्थिर थ्रेड पूल आरेख बनाएँ](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram")
 
@@ -148,14 +142,9 @@ executor.awaitTermination(1, TimeUnit.HOURS);
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.HTML 24.11 for Java  
-**Author:** Aspose  
-
-
-
-
-
+**अंतिम अपडेट:** 2026-11-05  
+**परीक्षित संस्करण:** Aspose.HTML 24.11 for Java  
+**लेखक:** Aspose  
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -272,11 +261,3 @@ public class ParallelConversion {
 - [जावा में समानांतर स्थिर थ्रेड पूल गाइड के साथ HTML को PDF में बदलें](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [जावा थ्रेड पूल ट्यूटोरियल: कई HTML फ़ाइलों को PDF में बदलें](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [बैच HTML से PDF रूपांतरण के लिए स्थिर थ्रेड पूल बनाएं](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

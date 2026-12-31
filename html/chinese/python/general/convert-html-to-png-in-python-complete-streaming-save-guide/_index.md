@@ -27,10 +27,6 @@ title: 在 Python 中将 HTML 转换为 PNG – 完整的流式保存指南
 url: /zh/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中将 HTML 转换为 PNG – 完整流式保存指南
 
 是否曾想过 **如何在 Python 中将 HTML 转换为 PNG**，而不在磁盘上创建临时文件？在本教程中，我们将逐步演示使用 **流式保存** 功能 **将 HTML 转换为 PNG** 的完整步骤，让你能够 **快速、干净地将 PNG 写入文件**。无论是将大型报告页面转换为图像，还是为网页预览生成缩略图，这种技术都适用于任何大小的 HTML 文档。
@@ -54,7 +50,7 @@ url: /zh/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 在我们能够 **将 HTML 转换为 PNG** 之前，需要一个能够理解 HTML 渲染并输出光栅图像的库。本例中我们使用 **Aspose.HTML for Python via .NET**，它提供了带有内置流式支持的 `Converter` 类。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 如果你在受限环境（例如 AWS Lambda）中运行，考虑使用已经包含本机依赖的精简 Docker 镜像。这样可以避免后期与运行时错误的纠缠。
@@ -218,8 +214,3 @@ file YOUR_DIRECTORY/huge-page.png
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

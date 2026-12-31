@@ -21,10 +21,6 @@ title: Ekstrak Elemen HTML di Java – Tutorial Lengkap
 url: /id/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Elemen HTML di Java – Tutorial Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengekstrak elemen html** dari program Java tanpa membuat rambut Anda rontok? Anda bukan satu-satunya. Banyak pengembang menemui kebuntuan ketika mereka perlu mengambil data dari katalog statis atau meng-scrape halaman sederhana, dan trik DOM biasanya terasa canggung.  
@@ -56,8 +52,6 @@ Aspose.HTML menawarkan **API tunggal yang terdokumentasi dengan baik** yang mend
 - Terapkan selector CSS, termasuk **memilih beberapa kelas css**.  
 - **Hitung elemen java** secara programatis.  
 - Tips, jebakan, dan variasi untuk skenario dunia nyata.
-
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
 
 ## Cara Menanyakan HTML – Memuat Dokumen
 
@@ -248,11 +242,6 @@ Memiliki selector rumit atau kasus tepi yang tidak dapat Anda pecahkan? Tinggalk
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2026-04-23  
+**Diuji Dengan:** Aspose.HTML for Java 24.11  
+**Penulis:** Aspose  

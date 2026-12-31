@@ -24,10 +24,6 @@ title: Δημιουργία PNG από HTML – Πλήρης Οδηγός C# μ�
 url: /el/net/generate-jpg-and-png-images/create-png-from-html-full-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από HTML – Πλήρης Εκπαίδευση C#
 
 Έχετε ποτέ χρειαστεί να **create PNG from HTML** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αποτελέσματα pixel‑perfect; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να μετατρέψουν μια δυναμική ιστοσελίδα σε μια στατική εικόνα για αναφορές, μικρογραφίες ή προεπισκοπήσεις email.  
@@ -248,10 +244,3 @@ namespace HtmlToPngDemo
 ### TL;DR
 
 Σας παρουσιάσαμε έναν απλό, έτοιμο για παραγωγή τρόπο να **create PNG from HTML** χρησιμοποιώντας το Aspose.HTML for .NET. Ο οδηγός σας οδηγεί στη εγκατάσταση του πακέτου, τη φόρτωση του HTML, τον καθορισμό μεγέθους και ποιότητας, τη μετατροπή σε PNG, και την επαλήθευση του αποτελέσματος. Με τον πλήρη κώδικα στη διάθεσή σας, μπορείτε να προσαρμόσετε το μοτίβο σε batch εργασίες, web services, ή οποιοδήποτε σενάριο όπου χρειάζεται να **convert HTML to PNG**, **render HTML as image**, **set image size HTML**, και **save HTML as PNG**. Καλή προγραμματιστική!
-
-![Διάγραμμα που δείχνει τη ροή από αρχείο HTML → Aspose.HTML → έξοδο PNG (create png from html)](placeholder-image.png "Διάγραμμα ροής δημιουργίας PNG από HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

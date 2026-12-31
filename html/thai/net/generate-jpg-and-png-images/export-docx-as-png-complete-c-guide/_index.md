@@ -22,10 +22,6 @@ title: ส่งออกไฟล์ docx เป็น png – คู่มื�
 url: /th/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก docx เป็น png – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **ส่งออก docx เป็น png** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการภาพสแนปช็อตของไฟล์ Word สำหรับรูปย่อ, ตัวอย่างอีเมล, หรือการเก็บถาวร  
@@ -233,8 +229,3 @@ class ExportDocxAsPng
 
 *ตัวอย่างภาพ (เพื่ออธิบายเท่านั้น):*  
 ![ตัวอย่างการส่งออก docx เป็น png](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

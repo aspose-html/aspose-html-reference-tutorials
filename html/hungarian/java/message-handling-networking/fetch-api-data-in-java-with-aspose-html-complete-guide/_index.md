@@ -47,10 +47,6 @@ title: API adatok lekérése Java-ban az Aspose.HTML segítségével – Teljes 
 url: /hu/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch api data Java-ban az Aspose.HTML segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **fetch api data**-t végezhetsz Java-ban anélkül, hogy elhagynád az IDE kényelmét? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy távoli szolgáltatást kell meghívni egy Aspose.HTML által renderelt HTML oldalról, majd az eredményt visszahozni Java-ba.  
@@ -106,8 +102,6 @@ Először hozz létre egy minimális HTML fájlt, amely az async függvényt tar
 ```
 
 Mentse el ezt a fájlt egy elérhető helyre, például `C:/temp/async-page.html`. Az útvonalat a Java kódban fogjuk használni.
-
-![fetch api data példája](https://example.com/fetch-api-data.png "fetch api data példája")
 
 *Kép alt szöveg: fetch api data példája, amely a GitHub csillagok konzol kimenetét mutatja.*
 
@@ -275,8 +269,3 @@ Mindegyik azonos alapötleteken épül: **execute async javascript**, **run asyn
 - [Hogyan futtass JavaScript-et Java-ban – Teljes útmutató](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Elem hozzáfűzése a body-hoz Aspose.HTML for Java-val DOM Mutation Observer használatával](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Hogyan állíts be timeout-ot – Hálózati timeout kezelése Aspose.HTML for Java-ban](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

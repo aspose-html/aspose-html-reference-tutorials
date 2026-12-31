@@ -42,10 +42,6 @@ title: Rendera HTML till PNG – Komplett guide med anpassade hanterare och alte
 url: /sv/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera HTML till PNG – Komplett guide med anpassade hanterare & alternativ
 
 Har du någonsin behövt **rendera HTML till PNG** men varit osäker på vilka API‑anrop du ska göra? Du är inte ensam—många utvecklare stöter på samma problem när de bygger nyhetsbrev, miniatyrbilder eller PDF‑liknande förhandsvisningar. Den goda nyheten? Med några få rader C# kan du **konvertera HTML till bild** i farten, och du får dessutom möjlighet att justera *bildrenderingsalternativ* för skarpa resultat.
@@ -279,14 +275,8 @@ Vi har gått igenom allt du behöver för att **rendera HTML till PNG** i C#: en
 
 Prova det, justera inställningarna, och låt de renderade bilderna tala för sig i ditt nästa e‑postkampanj, dashboard eller rapportverktyg. Got
 
-
 ## Relaterade handledningar
 
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

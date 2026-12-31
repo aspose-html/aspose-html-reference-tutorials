@@ -15,10 +15,6 @@ url: /zh-hant/java/converting-html-to-various-image-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PNG 並將 HTML 轉換為 BMP、GIF、JPG
 
 如果您需要 **create png from html** 或產生其他光柵圖像，例如 BMP、GIF 或 JPG，您來對地方了。本指南將帶您使用 Aspose.HTML for Java 將 HTML 文件轉換為高品質的圖像檔案，說明為什麼要這麼做、事前需要什麼，以及如何一步一步執行每個轉換步驟。
@@ -108,10 +104,3 @@ A: 永久授權加上可選的支援合約。亦提供免費的臨時授權供�
 **作者：** Aspose  
 ### [HTML 轉圖教學 – 使用 Java 將 HTML 檔案轉換為 PNG 與 JPEG](./html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/)
 了解如何使用 Aspose.HTML for Java 將 HTML 檔案轉換為 PNG 與 JPEG，提供完整步驟與範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

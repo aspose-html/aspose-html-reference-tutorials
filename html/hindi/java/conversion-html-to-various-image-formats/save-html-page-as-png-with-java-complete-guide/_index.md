@@ -57,10 +57,6 @@ title: जावा के साथ HTML पेज को PNG के रूप 
 url: /hi/java/conversion-html-to-various-image-formats/save-html-page-as-png-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ HTML पेज को PNG के रूप में सहेजें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Java के साथ **HTML पेज को PNG के रूप में सहेजें** बिना हेडलेस ब्राउज़रों से जूझे? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम Aspose.HTML का उपयोग करके वेबपेज को इमेज के रूप में रेंडर करना दिखाएंगे, और साथ ही **डिवाइस पिक्सेल रेशियो** को कॉन्फ़िगर करके स्पष्ट मोबाइल स्क्रीनशॉट्स कैसे बनाएं, यह भी दिखाएंगे। अंत तक आप बिल्कुल जान जाएंगे कि **HTML को इमेज Java** शैली में कैसे **कनवर्ट करें**, बिना किसी अनुमान के।
@@ -242,8 +238,3 @@ document.save("output/full-page.png", opts);
 - [HTML से PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose.HTML for Java का उपयोग करके HTML को JPEG में कैसे बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Aspose का उपयोग करके HTML को PNG में रेंडर कैसे करें – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

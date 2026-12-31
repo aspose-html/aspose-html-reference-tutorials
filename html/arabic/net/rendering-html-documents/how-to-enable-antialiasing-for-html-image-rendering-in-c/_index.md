@@ -34,10 +34,6 @@ title: كيفية تمكين التنعيم عند عرض صور HTML في C#
 url: /ar/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين التنعيم لتصوير صور HTML في C#
 
 إذا كنت بحاجة إلى **كيفية تمكين التنعيم** أثناء تحويل محتوى الويب إلى صورة bitmap، فإن هذا الدليل يقدم لك حلًا كاملًا وجاهزًا للتنفيذ. جودة تصوير الصور العالية مهمة عندما تقوم بإنشاء صور مصغرة أو ملفات PDF أو لقطات شاشة يجب أن تبدو واضحة على أي شاشة. في نهاية هذا الدليل ستكون قادرًا على تحويل HTML إلى صورة بحواف ناعمة دون أي تشوهات متعرجة.
@@ -169,8 +165,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 فيما يلي البرنامج الكامل الذي يمكنك نسخه إلى مشروع تطبيق وحدة تحكم جديد وتشغيله فورًا.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -178,8 +172,3 @@ Horizontal DPI: 300, Vertical DPI: 300
 - [كيفية تصيير html إلى صورة باستخدام C# – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [دروس HTML إلى صورة – تصيير HTML إلى PNG في C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [كيفية استخدام Aspose لتصiير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

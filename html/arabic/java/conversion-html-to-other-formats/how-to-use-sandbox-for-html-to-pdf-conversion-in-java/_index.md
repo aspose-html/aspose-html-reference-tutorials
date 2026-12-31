@@ -22,10 +22,6 @@ title: كيفية استخدام صندوق الرمل لتحويل HTML إلى 
 url: /ar/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Sandbox لتحويل HTML إلى PDF في Java
 
 هل تساءلت يومًا **how to use sandbox** عند تحويل صفحات الويب إلى ملفات PDF؟ لست وحدك—العديد من مطوري Java يواجهون مشكلة عندما تتجاهل قواعد CSS @media الأبعاد التي حددتها، أو عندما يحظر موقع بعيد وكيل المستخدم الافتراضي. الخبر السار؟ يوفّر الـ sandbox بيئةً مُتحكمًا فيها حيث يمكنك تحديد حجم الشاشة، DPI، وحتى المنطقة الزمنية، مما يضمن أن يظهر PDF المُولَّد تمامًا كما تتوقع.
@@ -176,8 +172,6 @@ public class SandboxTutorial {
 
 ## نظرة بصرية
 
-![مخطط يوضح كيفية استخدام sandbox لتحويل HTML إلى PDF](https://example.com/placeholder.png "مخطط كيفية استخدام sandbox")
-
 *تظهر الصورة التدفق: كود Java → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ## ملخص – ما تم تغطيته
@@ -186,8 +180,3 @@ public class SandboxTutorial {
 - **Convert HTML to PDF** بأمان، دون تأثيرات جانبية من نظام التشغيل المضيف.  
 - **Generate PDF from HTML** باستخدام سلسلة **set user agent** مخصصة للمواقع التي تقيد المحتوى.  
 - التعامل مع الحالات الخاصة مثل الخطوط المفقودة، Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cara Menyimpan HTML dengan Aspose – Panduan Lengkap C#
 url: /id/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML dengan Aspose – Panduan Lengkap C#
 
 **Cara menyimpan HTML** adalah tugas umum ketika Anda perlu mengarsipkan halaman web, mengirimkannya ke layanan lain, atau sekadar memeriksa sumber daya secara offline. Pernahkah Anda bertanya-tanya bagaimana cara memuat HTML dari URL, menggunakan Aspose, dan menulis HTML ke stream tanpa harus mengelola file sementara? Pada tutorial ini kami akan membahas solusi praktis end‑to‑end yang melakukan hal tersebut.
@@ -239,8 +235,6 @@ Jalankan, dan Anda akan melihat seluruh paket HTML tercetak ke konsol. Ganti URL
 
 ## Ilustrasi Gambar
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **contoh cara menyimpan html** – menggambarkan memory stream yang berisi HTML + sumber daya.
 
 ---
@@ -248,8 +242,3 @@ Jalankan, dan Anda akan melihat seluruh paket HTML tercetak ke konsol. Ganti URL
 ## Penutup
 
 Kami baru saja mendemonstrasikan **cara menyimpan HTML** menggunakan API kuat Aspose, membahas seluk‑beluk **memuat html dari url**, menjelaskan **cara menggunakan Aspose** untuk penanganan sumber daya, dan menunjukkan cara bersih **menulis HTML ke stream**. Pendekatan ini ringan, tidak memerlukan file sementara, dan dapat disesuaikan untuk fungsi cloud, pekerjaan latar belakang,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

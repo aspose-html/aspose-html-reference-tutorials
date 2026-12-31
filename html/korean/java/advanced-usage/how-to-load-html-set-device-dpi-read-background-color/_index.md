@@ -80,10 +80,6 @@ title: Java에서 HTML을 PDF로 변환하고 배경 색상을 읽는 방법
 url: /ko/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 변환하고 배경 색상 읽기
 
 If you need to **convert HTML to PDF in Java** while also programmatically inspecting CSS values, you’re in the right place. This tutorial shows you how to load an HTML file with Aspose.HTML, emulate a specific device DPI, define a virtual screen size, and finally read the computed background color of any element—perfect for PDF generation, screenshot automation, or UI testing. By the end you’ll have a ready‑to‑run Java snippet that prints the exact background color value.
@@ -119,8 +115,7 @@ Load your HTML with `HtmlLoadOptions`, configure DPI and screen size, then rende
 The `HtmlLoadOptions` class is Aspose.HTML’s configuration object that specifies virtual screen dimensions, device DPI, and other loading behaviors.  
 `Size` represents the width and height in CSS pixels for the virtual screen.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -135,7 +130,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **왜 중요한가:**  
 1280 × 720 px의 가상 화면 크기는 일반적인 노트북 디스플레이를 에뮬레이트하여 반응형 레이아웃이 올바르게 렌더링되도록 합니다. `deviceDpi`를 300 dpi로 설정하면 인쇄용 PDF에 적합한 고화질 출력이 제공됩니다.
@@ -143,11 +137,9 @@ public class SandboxDemo {
 ### 단계 2: 구성된 옵션으로 HTML 문서를 로드합니다
 `Document` 클래스는 메모리 내에서 단일 HTML 문서를 나타냅니다.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 파일을 찾을 수 없으면 Aspose가 `FileNotFoundException`을 발생시킵니다. 실제 코드에서는 이 예외를 잡고 필요에 따라 인라인 HTML 문자열로 대체하는 것이 좋습니다.
@@ -155,13 +147,11 @@ public class SandboxDemo {
 ### 단계 3: 초기 로드 후 DPI 또는 화면 크기 조정 (선택 사항)
 You can modify DPI or screen size before the first render, but any change after the `Document` is created requires re‑loading the document because the settings become immutable.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 초고해상도 PDF의 경우 DPI를 600 dpi로 높이고, 웹 미리보기 이미지의 경우 96 dpi면 충분합니다.
@@ -170,8 +160,7 @@ You can modify DPI or screen size before the first render, but any change after 
 `Element.getComputedStyle()`는 요소에 대한 최종 계산된 CSS 값을 포함하는 `ComputedStyle` 객체를 반환합니다.  
 `Element`는 DOM에서 HTML 요소를 나타내며, 해당 요소의 계산된 스타일에 접근하는 메서드를 제공합니다.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -181,21 +170,17 @@ You can modify DPI or screen size before the first render, but any change after 
     }
 }
 ```
-```
 
 `responsive.html`에 `body { background: #ff5722; }`가 정의되어 있으면 콘솔에 해당 색상의 RGBA 표현이 출력됩니다.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### 단계 5: 문서를 PDF로 렌더링
 마지막으로 `PdfSaveOptions` 클래스를 사용하여 메모리 내 HTML 문서를 PDF로 변환합니다.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -223,7 +208,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 출력된 PDF는 DPI 설정으로 정의된 정확한 배경 색상, 레이아웃 및 고해상도 그래픽을 그대로 유지합니다.
@@ -254,11 +238,6 @@ A: 예, 상업용 Aspose.HTML 라이선스를 사용하면 평가 제한이 해�
 **테스트 환경:** Aspose.HTML for Java 23.9  
 **작성자:** Aspose
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -268,11 +247,3 @@ Computed background color: rgba(255,255,255,1)
 - [HTML을 PDF로 변환 Java - Aspose.HTML로 페이지 여백 설정](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java에서 HTML을 PDF로 변환 - PDF 페이지 크기 및 해상도 설정](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML을 PDF로 변환 Java – Aspose.HTML 환경 구성](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

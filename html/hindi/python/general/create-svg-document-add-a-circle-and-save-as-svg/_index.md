@@ -61,10 +61,6 @@ title: SVG दस्तावेज़ बनाएं – एक वृत्�
 url: /hi/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG दस्तावेज़ बनाएं – एक सर्कल जोड़ें और SVG के रूप में सहेजें
 
 क्या आपको कभी कोड से **create SVG document** बनाने की ज़रूरत पड़ी लेकिन शुरू कहाँ से करें, यह नहीं पता चला? आप अकेले नहीं हैं; कई डेवलपर्स को वेक्टर ग्राफ़िक्स के साथ पहली बार प्रयोग करते समय यही समस्या आती है। इस ट्यूटोरियल में हम एक छोटा, स्व-समाहित उदाहरण लेकर दिखाएंगे कि कैसे **add circle to SVG** किया जाए, फिर **save SVG file** करके आप **export graphic as SVG** को वेब या डिज़ाइन टूल्स में उपयोग कर सकें।
@@ -207,8 +203,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

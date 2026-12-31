@@ -24,10 +24,6 @@ title: Converti docx in png in C# – Guida completa passo‑passo
 url: /it/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti docx in png – Un tutorial completo C# 
 
 Ti è mai capitato di dover **convertire docx in png** ma non eri sicuro di quale libreria o impostazione scegliere? Non sei l'unico—gli sviluppatori si imbattono continuamente in questo problema quando devono visualizzare contenuti Word in un'interfaccia web o incorporarli in un report.  
@@ -119,8 +115,6 @@ Di seguito è una schermata di esempio del PNG generato (l'immagine è solo a sc
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Testo alternativo: “convert docx to png example – a rendered Word page saved as PNG”* – questo attributo alt soddisfa il requisito SEO per la parola chiave primaria.  
-
 ---  
 
 ## Domande comuni e casi particolari
@@ -167,8 +161,3 @@ Hai ora una soluzione completa, pronta‑all'uso, che **convert docx to png** us
 Da qui potresti esplorare la conversione in altri formati (JPEG, BMP) o integrare i PNG in un'API ASP.NET Core che li serve al volo. Il cielo è il limite—sperimenta con diverse combinazioni di `Width`/`Height`, gioca con le `TextOptions` come `UseHinting`, e guarda i contenuti Word prendere vita come immagini nitide.  
 
 Hai altre domande sulla conversione da Word a immagine? Lascia un commento, e buona programmazione!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

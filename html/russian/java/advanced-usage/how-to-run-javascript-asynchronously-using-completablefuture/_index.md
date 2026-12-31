@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Как запускать JavaScript в Java с CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как выполнять JavaScript в Java с помощью CompletableFuture
 
@@ -153,7 +150,6 @@ public class JsAsyncDemo {
 > **Почему вызываем `get()`:** В реальном приложении вы, скорее всего, будете продолжать обработку где‑то ещё. Здесь мы блокируем поток, чтобы пример был самодостаточным.
 
 ## Визуальный обзор
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
@@ -232,11 +228,3 @@ JS result: Hello from async JS!
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

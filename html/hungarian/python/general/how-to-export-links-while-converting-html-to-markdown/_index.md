@@ -35,10 +35,6 @@ title: Hogyan exportáljunk linkeket HTML‑ról Markdownra konvertálás közbe
 url: /hu/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk linkeket HTML‑ről Markdown‑ra konvertálás közben
 
 Ha **hogyan exportáljunk linkeket** egy HTML‑oldalról, és az eredményt egy tiszta **html to markdown file**‑ba szeretnéd átalakítani, ez az útmutató pontos lépéseket mutat. Emellett megtudod, **hogyan vonjunk ki bekezdéseket**, hogy a Markdown‑kimenet csak a számodra fontos fő tartalmat tartalmazza. A tutorial végére már képes leszel megválaszolni a „**hogyan konvertáljunk html‑t** markdown‑ra” kérdést egy kész, futtatható szkripttel.
@@ -242,7 +238,6 @@ Láthatod, hogy csak a két bekezdés és a hiperhivatkozás maradt meg – pont
 - **How to convert html to markdown** with images: add `MarkdownFeature.IMAGES` to the mask.  
 - **How to extract paragraphs** and then post‑process
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
@@ -250,8 +245,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

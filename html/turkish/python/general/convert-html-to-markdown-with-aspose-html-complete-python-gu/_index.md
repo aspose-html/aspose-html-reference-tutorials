@@ -53,10 +53,6 @@ title: Aspose.HTML ile HTML'yi Markdown'a Dönüştürün – Tam Python Rehberi
 url: /tr/python/general/convert-html-to-markdown-with-aspose-html-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML ile HTML'yi Markdown'a Dönüştür – Tam Python Kılavuzu
 
 Hiç **convert HTML to Markdown** işlemini özel bir ayrıştırıcı yazmadan nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, zengin web içeriğini hafif bir Markdown'a dönüştürmek zorunda kaldığında bir engelle karşılaşıyor—özellikle hedef platform GitLab‑flavored sözdizimini beklediğinde. İyi haber? Aspose.HTML for Python ile bunu üç düzenli adımda yapabilirsiniz ve hatta **how to enable markdown** seçeneklerini GitLab'ın inceliklerine uygun şekilde öğrenebileceksiniz.
@@ -65,7 +61,7 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: bir HTML dosyasını y�
 
 > **Prerequisites**  
 > • Python 3.8+ yüklü  
-> • `aspose.html` paketi (`pip install aspose-html`)  
+> • `aspose.html` paketi (`pip install aspose-html-net`)  
 > • Dönüştürmek istediğiniz basit bir HTML dosyası (biz ona `input.html` diyeceğiz)  
 
 Bu temelleri karşıladıysanız, hemen başlayalım.
@@ -231,6 +227,7 @@ print("Hello, world!")
 Fenced code block ve kalın sözdizimini fark edin—tam da GitLab'ın beklediği şekilde.
 
 ---
+```
 
 ## Yaygın Tuzaklar ve Nasıl Önlenir
 
@@ -271,8 +268,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

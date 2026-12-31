@@ -22,10 +22,6 @@ title: Создание PDF из HTML в Java – однострочное ру
 url: /ru/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-one-line-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML в Java – Руководство Aspose в одну строку
 
 Нужно **создать PDF из HTML** в Java‑приложении? Вы попали по адресу. Независимо от того, создаёте ли вы движок отчётности, генератор счетов или просто хотите быстро превратить веб‑страницу в портативный документ, это руководство покажет, как **конвертировать HTML в PDF** с помощью Aspose.HTML for Java в одну строку кода.
@@ -168,8 +164,3 @@ try (HTMLDocument doc = new HTMLDocument(htmlFilePath, loadOptions)) {
 ---
 
 Не стесняйтесь оставить комментарий, если столкнётесь с трудностями, или поделиться тем, как вы используете однострочный конвертер в своих проектах. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

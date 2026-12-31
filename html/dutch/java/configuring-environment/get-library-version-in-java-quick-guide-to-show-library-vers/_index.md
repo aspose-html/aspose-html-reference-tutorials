@@ -51,10 +51,6 @@ title: Hoe java jar‑versie op te halen – snelle gids
 url: /nl/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bibliotheekversie ophalen in Java – snelle gids om bibliotheekversie weer te geven
 
 Ever needed to **get library version** while debugging a Java app and weren’t sure where to look? You’re not alone; many developers hit that wall when the build feels “mystery‑boxed”. The good news is that retrieving the version is a piece of cake—just a single call, and you can **show library version** right in your console. In this guide we’ll also cover how to **print library version java** for Aspose.HTML, so you’ll never wonder which jar you’re actually running.
@@ -202,15 +198,6 @@ Below is a screenshot of the console output after running the program. The alt t
 
 ## Veelgestelde vragen
 
-- **Does this work with Maven/Gradle?**  
-  Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
-- **Can I retrieve the version of my own library?**  
-  Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
-
-## Veelgestelde vragen
-
 **Q: Will this approach work on Java 8?**  
 A: Yes, the `Version` utility is compatible with Java 8 and newer runtimes.
 
@@ -225,6 +212,15 @@ A: The call reads a single manifest entry and is negligible (<1 ms) even for l
 
 **Q: How often should I check the version in production?**  
 A: Typically once at application startup or during a health‑check endpoint; repeated checks add no measurable overhead.
+
+**Q: Does this work with Maven/Gradle?**  
+A: Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
 
 ## Conclusie
 
@@ -255,11 +251,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Bibliotheekversie ophalen in Java – snelle gids om bibliotheekversie weer te geven](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [ZIP‑bestand lezen Java – Aspose.HTML Message Handler‑tutorial](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [ZIP‑entry lezen Java – ZIP‑handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: วิธีทำให้ SVG เป็นราสเตอร์ใ�
 url: /th/python/general/how-to-rasterize-svg-in-python-convert-svg-to-png-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง SVG เป็น Raster ใน Python – แปลง SVG เป็น PNG อย่างง่าย
 
 หากคุณต้องการ **วิธีแปลง svg เป็น raster** สำหรับเว็บ‑แอป รายงาน หรือการสร้างอัตโนมัติ คำแนะนำนี้จะให้วิธีแก้ที่พร้อมใช้งาน คุณจะได้เห็นวิธี **แปลง svg เป็น png** ด้วยเพียงไม่กี่บรรทัดของ Python และผลลัพธ์คือ PNG คมชัดที่คุณสามารถเก็บหรือให้บริการได้ทันที
@@ -222,7 +218,6 @@ if __name__ == "__main__":
 
 Running `python svg_to_png
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -230,8 +225,3 @@ Running `python svg_to_png
 - [วิธีแปลง SVG เป็น Raster ใน Python – คู่มือฉบับสมบูรณ์](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
 - [แปลง SVG เป็น PNG ใน Python – คู่มือส่งออกความละเอียดสูง](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [สร้างเอกสาร SVG ใน Python – คู่มือแปลง SVG เป็น PNG](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

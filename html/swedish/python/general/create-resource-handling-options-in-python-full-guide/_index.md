@@ -53,10 +53,6 @@ title: Skapa resurshanteringsalternativ i Python – Fullständig guide
 url: /sv/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa resurs‑hanteringsalternativ i Python – Fullständig guide
 
 Har du någonsin undrat hur man **skapar resurs‑hanteringsalternativ** för en massiv HTML‑sida utan att spränga minnet? Du är inte ensam. När du matar in ett gigantiskt dokument i en parser kan nästlade resurser som frames, iframes eller länkad CSS snabbt gå överstyr.  
@@ -241,8 +237,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Hur man sparar HTML i C# – Komplett guide med anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Skapa sandbox för HTML i Java – Steg‑för‑steg‑guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

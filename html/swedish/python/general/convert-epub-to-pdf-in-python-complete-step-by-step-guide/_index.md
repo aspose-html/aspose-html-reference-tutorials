@@ -49,10 +49,8 @@ schemas:
   - answer: Replace the `page_width` and `page_height` values with 612 × 792 points
       (8.5 × 11 in). The same `PDFSaveOptions` object works for any dimensions.
     question: What if I need a different page size, like Letter?
-  - answer: 'Yes. The library is pure Python and relies only on the underlying OS
-      for file I/O, so it’s cross‑platform. ## Conclusion We’ve just covered **how
-      to convert EPUB to PDF** using Python, demonstrated **how to set A4** dimensions,
-      and explored the nuances of **PDF page dimensions**. By following the fi'
+  - answer: Yes. The library is pure Python and relies only on the underlying OS for
+      file I/O, so it’s cross‑platform.
     question: Does this work on macOS and Linux?
   type: FAQPage
 tags:
@@ -62,10 +60,6 @@ tags:
 title: Konvertera EPUB till PDF i Python – Komplett steg‑för‑steg‑guide
 url: /sv/python/general/convert-epub-to-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Konvertera EPUB till PDF i Python – Komplett steg‑för‑steg‑guide
 
@@ -268,8 +262,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Anpassad PDF‑sidstorlek – Specificera PDF‑sparaalternativ för EPUB till PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
 - [Hur man bäddar in teckensnitt vid konvertering av EPUB till PDF i Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [Konvertera EPUB till PDF och bilder med Aspose.HTML för Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

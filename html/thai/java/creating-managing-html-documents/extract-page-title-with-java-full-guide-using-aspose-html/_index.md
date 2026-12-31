@@ -53,10 +53,6 @@ title: ดึงชื่อหน้าเว็บด้วย Java – คู
 url: /th/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดชื่อหน้าเว็บด้วย Java – คู่มือเต็มโดยใช้ Aspose.HTML
 
 เคยต้องการ **สกัดชื่อหน้าเว็บ** จากเว็บไซต์ระยะไกล แต่ไม่ต้องการให้แอปของคุณดาวน์โหลดไฟล์ CSS, สคริปต์ หรือรูปภาพทุกไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การทำอัตโนมัติ—เช่น การตรวจสอบ SEO หรือการเฝ้าติดตามเนื้อหา—เราต้องการเพียงข้อมูลเมตาของหน้า ไม่ใช่การแสดงผลภาพทั้งหมด  
@@ -219,7 +215,6 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 
 ![Screenshot showing console output of extracting page title using Aspose.HTML sandbox](extract-page-title.png "สกัดชื่อหน้าเว็บโดยใช้ sandbox ของ Aspose.HTML")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -227,8 +222,3 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 - [โหลดเอกสาร HTML จาก URL ด้วย Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนโดยขั้นตอน](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

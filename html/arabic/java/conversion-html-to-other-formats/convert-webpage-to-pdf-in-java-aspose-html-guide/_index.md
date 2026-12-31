@@ -71,10 +71,6 @@ title: تحويل صفحة الويب إلى PDF في جافا – دليل Aspo
 url: /ar/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صفحة ويب إلى PDF في جافا – دليل Aspose HTML
 
 هل احتجت يومًا إلى **تحويل صفحة ويب إلى PDF** لكن لم تكن متأكدًا أي مكتبة ستمنحك تحكمًا دقيقًا؟ لست وحدك. في بيئة جافا، تجعل Aspose.HTML المهمة سهلة، وتتيح لك تحديد حجم الصفحة، الاتجاه، الهوامش، وحتى دقة الرستر—كل ذلك ببضع أسطر من الشيفرة.
@@ -258,8 +254,3 @@ public class ConvertWithOptions {
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

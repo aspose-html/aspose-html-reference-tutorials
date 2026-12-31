@@ -53,10 +53,6 @@ title: '링크 내보내는 방법: Aspose.Words로 HTML을 Markdown으로 변�
 url: /ko/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Links: Convert HTML to Markdown with Aspose.Words
 
 HTML 페이지에서 **링크를 내보내는 방법**을 고민해 본 적 있나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 웹 콘텐츠를 깔끔한 Markdown으로 변환하고 싶어 하지만, 하이퍼링크와 문단 텍스트만 필요하고 그 외는 원하지 않습니다. 이 튜토리얼에서는 Aspose.Words for Python을 사용해 정확히 그 방법을 보여드립니다. 끝까지 읽으면 **html to markdown** 변환, **extract links from html** 방법, 그리고 전체 **convert document to markdown** 워크플로우를 알게 됩니다.
@@ -261,8 +257,6 @@ for hl in hyperlinks:
 
 ---
 
-![Diagram showing how HTML is loaded, filtered for links and paragraphs, and saved as Markdown – illustrating how to export links](https://example.com/diagram.png "How to export links from HTML to Markdown diagram")
-
 *이미지 대체 텍스트:* **how to export links diagram**
 
 ---
@@ -280,8 +274,3 @@ for hl in hyperlinks:
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: 如何在 Java 中使用 Aspose HTML 迭代 NodeList
 url: /zh-hant/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose HTML 遍歷 NodeList
 
 有沒有想過 **如何使用 Aspose** 從 HTML 目錄中提取資料，而不必自行編寫解析器？你並不是唯一有此需求的人。大多數 Java 開發者在需要使用 XPath 3.1 查詢 HTML 檔案時會卡住，尤其是當目標是 **取得特定節點的元素文字 java** 時。
@@ -135,7 +131,7 @@ Aspose.HTML 支援 **超過 50 種輸入與輸出格式**，包括 HTML、XML、
 
 ## 如何使用 Aspose HTML 載入並篩選文件
 
-此標題正好包含 **主要關鍵字**，符合 SEO 規則。以下我們將流程拆解為多個小步驟，每個子標題自然帶入 **次要關鍵字**。
+以下我們將流程拆解為多個小步驟，每個子標題自然帶入 **次要關鍵字**。
 
 ### 如何設定 Aspose HTML for Java
 
@@ -285,8 +281,6 @@ A: 可以。遍歷完 `NodeList` 後，你可以將每個價格寫入 `StringBui
 
 ---
 
-![如何在 Java 中使用 Aspose HTML 範例](https://example.com/images/aspose-java-xpath.png "如何在 Java 中使用 Aspose HTML – 視覺概覽")
-
 [如何在 Java 中使用 Aspose HTML 範例](https://example.com/images/aspose-java-xpath.png "如何在 Java 中使用 Aspose HTML – 視覺概覽")
 
 *上圖說明了從載入文件到列印篩選後價格的流程。*
@@ -300,10 +294,3 @@ A: 可以。遍歷完 `NodeList` 後，你可以將每個價格寫入 `StringBui
 - [遍歷 Nodelist Java 讀取 Html 獲取圖像來源](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [如何在 Java 中使用 Xpath 讀取 Html 並提取文字](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [如何在 Java 中使用 Aspose Html 完整 Xpath 篩選指南](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

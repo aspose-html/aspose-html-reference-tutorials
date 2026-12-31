@@ -25,10 +25,6 @@ title: Hur man bäddar in bilder vid konvertering av MHTML till PDF – Aspose�
 url: /sv/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder vid konvertering av MHTML till PDF – Aspose‑guide
 
 Har du någonsin funderat **hur man bäddar in bilder** under en MHTML‑till‑PDF‑konvertering och håller den resulterande filen lätt? Du är inte ensam. Många utvecklare stöter på problem när deras PDF‑filer sväller eftersom varje resurs—fonter, skript, till och med små ikoner—paketeras in. Den goda nyheten? Med Aspose.HTML för Java kan du instruera konverteraren att bädda in **endast bilderna**, och låta allt annat vara externa referenser. Den enda justeringen minskar ofta PDF‑storleken dramatiskt.
@@ -196,8 +192,3 @@ Från och med nu kan du:
 Oavsett om du bygger en rapporttjänst, en e‑post‑till‑PDF‑pipeline, eller bara rensar upp arkiverade webbsidor, är kontrollen över vad som bäddas in en nyckelfaktor för prestanda och kostnad. Prova det, justera alternativen, och låt dina PDF‑filer förbli så slanka som möjligt.
 
 *Lycka till med kodningen!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

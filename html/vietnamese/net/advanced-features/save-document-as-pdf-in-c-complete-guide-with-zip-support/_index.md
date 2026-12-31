@@ -23,10 +23,6 @@ title: Lưu tài liệu dưới dạng PDF trong C# – Hướng dẫn đầy đ
 url: /vi/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu tài liệu dưới dạng pdf trong C# – Hướng dẫn đầy đủ với hỗ trợ ZIP
 
 Bạn đã bao giờ cần **lưu tài liệu dưới dạng pdf** từ một ứng dụng C# nhưng không chắc lớp nào cần kết hợp? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi cách chuyển dữ liệu trong bộ nhớ thành một tệp PDF đúng chuẩn và, đôi khi, lưu tệp đó ngay vào một kho ZIP.
@@ -297,8 +293,3 @@ namespace PdfZipDemo
 **Kết quả mong đợi:**  
 - `output.pdf` chứa một trang duy nhất với văn bản chào hỏi.  
 - `output.zip` chứa `Report.pdf`, hiển thị cùng lời chào nhưng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: إنشاء مستند SVG – دليل خطوة بخطوة للمبتدئ
 url: /ar/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند SVG – دليل خطوة بخطوة للمبتدئين
 
 هل تساءلت يومًا كيف **تنشئ مستند SVG** دون فتح محرر رسومات؟ لست وحدك. سواء كنت تحتاج إلى أيقونة صغيرة لصفحة ويب أو مخطط ديناميكي يُولد في الوقت الفعلي، فإن القدرة على **إنشاء مستند SVG** برمجيًا توفر الوقت وتبقي كل شيء تحت التحكم بالإصدارات.
@@ -277,8 +273,3 @@ def pretty_save(svg_doc, path):
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

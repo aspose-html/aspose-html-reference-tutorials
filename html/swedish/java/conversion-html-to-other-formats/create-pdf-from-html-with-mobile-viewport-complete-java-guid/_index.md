@@ -25,10 +25,6 @@ title: Skapa PDF från HTML med mobilvy – Komplett Java‑guide
 url: /sv/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML med mobilvy – Komplett Java‑guide
 
 Har du någonsin behövt **create PDF from HTML** men resultatet såg ut som en skrivbordssida på en liten telefonskärm? Du är inte ensam. När du konverterar en responsiv webbplats till PDF ignorerar standard‑viewporten ofta mobil‑breakpoints, vilket lämnar dig med en trång röra.  
@@ -240,8 +236,3 @@ Redo för nästa utmaning? Prova att kombinera detta tillvägagångssätt med As
 Lycka till med kodandet, och må dina PDF‑filer alltid se lika skarpa ut på papper som på en telefonskärm! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

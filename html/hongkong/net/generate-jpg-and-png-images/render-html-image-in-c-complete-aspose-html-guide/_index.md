@@ -22,10 +22,6 @@ title: 在 C# 中渲染 HTML 圖片 – 完整 Aspose.Html 指南
 url: /zh-hant/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中渲染 HTML 圖像 – 完整 Aspose.Html 指南
 
 是否曾經需要從一段 HTML 片段 **render HTML image**，卻不確定該選擇哪個 API？你並不孤單。許多開發者在嘗試即時將動態 HTML 轉換為 PNG 或 JPEG 時會卡關。好消息是？Aspose.Html 讓這件事變得輕而易舉，甚至可以掛接自訂的 handler 來控制資源的去向。
@@ -255,10 +251,3 @@ class Program
 準備好接受下一個挑戰了嗎？試著將 `ImageSaveOptions` 換成 JPEG 以縮小檔案，或探索 `PdfRendererSettings` 以嵌入字型達成 PDF/A 相容。你也可以把 `MyHandler` 接到 Web API 端點，讓它即時回傳圖像——非常適合縮圖服務或郵件渲染管線。
 
 如果遇到問題或有進一步的改進想法，歡迎留言。祝編程愉快，玩得開心，讓 HTML 變成像素吧！
-
-![Diagram showing render html image workflow](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

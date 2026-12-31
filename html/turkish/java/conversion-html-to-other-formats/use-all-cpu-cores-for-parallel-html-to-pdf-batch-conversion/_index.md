@@ -30,10 +30,6 @@ title: Paralel HTML‑PDF Toplu Dönüştürme İçin Tüm CPU Çekirdeklerini K
 url: /tr/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tüm CPU Çekirdeklerini Kullanarak Paralel HTML‑to‑PDF Toplu Dönüştürme
 
 Hiç HTML'yi PDF'ye ışık hızıyla, özel bir iş parçacığı havuzu yazmadan dönüştürmeyi merak ettiniz mi? Sır, makinenizin sunduğu **tüm CPU çekirdeklerini** kullanmaktır. Bu öğreticide, Aspose.HTML for Java kullanarak birden fazla HTML dosyasını paralel olarak PDF'ye dönüştürmeyi adım adım göstereceğiz. Sonunda, donanımınızı tam olarak kullanarak HTML dosyalarını toplu olarak dönüştüren, çalıştırmaya hazır bir programınız olacak.
@@ -185,8 +181,3 @@ Artık **HTML'yi PDF'ye toplu olarak dönüştüren** ve otomatik olarak **tüm 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Mutlu dönüşümler!
 
 ![Diagram illustrating parallel batch conversion that uses all CPU cores](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

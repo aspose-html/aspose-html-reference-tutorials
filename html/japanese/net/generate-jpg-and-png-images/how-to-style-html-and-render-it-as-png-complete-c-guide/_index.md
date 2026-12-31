@@ -21,10 +21,6 @@ title: HTMLをスタイリングしてPNGにレンダリングする方法 – �
 url: /ja/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLのスタイル設定方法 – C#でHTMLをPNGにレンダリング
 
 Ever wondered **how to style html** and then turn that styled markup into a picture you can drop into a report or an email? You’re not alone. Many developers hit a wall when they need a quick PNG of a paragraph with a custom font, bold‑italic mix, and a precise size—without opening a browser.
@@ -138,8 +134,6 @@ class Program
 
 ![HTMLのスタイル設定例：太字‑斜体のArialテキストがPNGとしてレンダリングされた画像](styled-html-example.png "HTMLのスタイル設定例：太字‑斜体のArialテキストがPNGとしてレンダリングされた画像")
 
-*画像の alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ## よくある落とし穴とプロのコツ
 
 | Issue | What Happens | How to Fix |
@@ -175,8 +169,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - バッチ処理を検討し、HTML スニペットのコレクションを PNG ギャラリーにレンダリングしましょう。  
 
 このソリューションのスケーリングや ASP.NET Core API への統合について質問がありますか？ コメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

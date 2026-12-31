@@ -22,10 +22,6 @@ title: Java에서 스타일 가져오기 – 요소 찾기 및 배경 읽기
 url: /ko/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스타일 가져오기 – 완전 가이드
 
 Java로 작업할 때 DOM 요소의 **스타일을 가져오는 방법**이 궁금했던 적 있나요? 웹 스크래퍼, PDF 생성기 등을 만들고 있거나 페이지의 외관을 확인해야 할 수도 있습니다. 그렇다면 바로 여기 맞습니다. 이 튜토리얼에서는 Aspose.HTML을 사용하여 **스타일을 가져오는 방법**을 보여드리며, HTML 파일을 로드하고 특정 `<div>`의 배경색을 읽는 과정을 다룹니다.
@@ -189,8 +185,3 @@ java -cp ".:path/to/aspose-html.jar" ComputedStyleDemo
 - **Multiple CSS files** – Aspose.HTML은 `<link>` 태그로 참조된 외부 스타일시트를 자동으로 로드합니다. `href` 경로가 파일 시스템이나 URL에서 접근 가능하도록만 하면 됩니다.
 - **Inline vs. External** – 인라인 `style` 속성이 더 높은 우선순위를 가지지만, 계산된 스타일은 이미 계단식을 고려하므로 추가 로직이 필요 없습니다.
 - **Transparency handling** – If the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

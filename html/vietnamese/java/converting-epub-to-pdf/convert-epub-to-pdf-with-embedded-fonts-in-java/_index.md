@@ -24,10 +24,6 @@ title: Chuyển đổi EPUB sang PDF với phông chữ nhúng trong Java
 url: /vi/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi EPUB Sang PDF Với Phông Chữ Được Nhúng Trong Java
 
 Bạn đã bao giờ cần **chuyển đổi EPUB sang PDF** nhưng lo lắng file kết quả sẽ mất đi kiểu chữ đẹp mắt? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề khi PDF chuyển sang phông chữ chung, làm hỏng trải nghiệm đọc.  
@@ -44,8 +40,6 @@ Khi kết thúc hướng dẫn, bạn sẽ có một chương trình Java sẵn 
 - Một IDE tốt (IntelliJ IDEA, Eclipse, hoặc thậm chí VS Code).  
 
 Chỉ vậy thôi. Nếu bạn đã có dự án Maven hoặc Gradle, chỉ cần thêm phụ thuộc Aspose.HTML và bạn đã sẵn sàng.
-
-![chuyển đổi epub sang pdf với phông chữ được nhúng](image-placeholder.png "Minh họa quá trình chuyển đổi file EPUB sang PDF với phông chữ được nhúng")
 
 ## Bước 1: Thiết Lập Dự Án và Thêm Aspose.HTML
 
@@ -202,8 +196,3 @@ Thử nghiệm các tùy chọn trên, và bạn sẽ nhanh chóng quen thuộc 
 Chúng ta đã đi qua một ví dụ hoàn chỉnh, có thể chạy được, để **chuyển đổi epub sang pdf** đồng thời **nhúng phông chữ trong pdf**, **cách nhúng phông chữ pdf**, **phân đoạn phông chữ trong pdf**, và **bật nhúng phông chữ pdf**—tất cả chỉ với vài dòng code Java. Bài học quan trọng? Bật `setEmbedFonts` và `setSubsetFonts` để bảo toàn kiểu chữ và giữ kích thước file hợp lý.  
 
 Hãy thử với các EPUB của bạn, tùy chỉnh các tùy chọn chuyển đổi, và bạn sẽ có một quy trình mạnh mẽ để cung cấp các PDF được render đẹp mắt mỗi lần. Có câu hỏi hay EPUB khó chịu không chuyển đổi? Để lại bình luận bên dưới—chúc coding vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

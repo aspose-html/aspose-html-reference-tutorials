@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링할 때 안티앨리어싱을 활성화�
 url: /ko/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링할 때 안티앨리어싱 활성화 방법
 
 웹 페이지를 비트맵으로 변환할 때 **안티앨리어싱을 활성화하는 방법**이 궁금했나요? Linux나 Windows에서 HTML로 선명한 스크린샷을 생성하려는 사람들에게 자주 겪는 문제입니다. 이 가이드에서는 Aspose.HTML 라이브러리를 사용하여 부드러운 가장자리와 텍스트 힌팅을 적용한 HTML을 PNG로 렌더링하는 완전하고 바로 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -157,8 +153,6 @@ htmlDoc.Body.AppendChild(p);
 
 프로그램을 실행하면 프로젝트 폴더에 `hinted.png` 파일이 생성됩니다. 이미지 크기는 800 × 200 px이며, 문장 *“Hinted text looks sharper on Linux.”*이 깨끗하고 안티앨리어싱된 스타일로 렌더링됩니다. `UseAntialiasing = false`로 렌더링한 버전과 비교해 보세요; 특히 대각선 스트로크와 작은 폰트 크기에서 차이가 뚜렷하게 나타납니다.
 
-![안티앨리어싱 활성화 예시](placeholder.png)
-
 *위 스크린샷(placeholder)은 안티앨리어싱과 힌팅을 활성화했을 때 얻을 수 있는 부드러운 가장자리를 보여줍니다.*
 
 ## 결론
@@ -166,8 +160,3 @@ htmlDoc.Body.AppendChild(p);
 우리는 C#에서 HTML을 PNG로 렌더링할 때 **how to enable antialiasing**을 다루었고, **render html to png**를 시연했으며, **add paragraph to html** 방법을 보여주고, Aspose.HTML을 사용한 **create html document c#** 과정을 설명했습니다. 완전하고 실행 가능한 예제는 몇 줄의 코드만으로도 고품질 이미지를 생성할 수 있음을 증명하며, 추가 팁은 다양한 플랫폼에서 마주칠 수 있는 일반적인 함정을 해결합니다.
 
 다음 단계가 준비되셨나요? 단락을 복잡한 표로 교체하거나 SVG 그래픽을 실험해 보고, 인쇄용 출력을 위해 DPI를 높여 보세요. 동일한 패턴이 적용됩니다—문서를 만들고, 렌더링을 구성하고…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

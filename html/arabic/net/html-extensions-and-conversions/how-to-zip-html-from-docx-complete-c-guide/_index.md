@@ -24,10 +24,6 @@ title: كيفية ضغط HTML من DOCX – دليل C# الكامل
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML من DOCX – دليل C# الكامل
 
 هل تساءلت يومًا **how to zip html** الذي تولده من مستند Word؟ ربما تحتاج إلى أرشيف واحد لتسليمه للعميل أو لتخزينه في السحابة، ولا تريد مجلدًا مليئًا بالملفات المتفرقة. في هذا الدرس سنستعرض تحويل ملف .docx إلى HTML، تجميع النتيجة في ملف ZIP، ثم عرض نفس المستند كصورة PNG بحجم مخصص ونص غامق. على طول الطريق سنغطي أيضًا *convert docx to html*، *set image size*، *export word to png*، و*how to set bold font*—كل ذلك في مثال واحد متكامل.
@@ -287,8 +283,3 @@ htmlSaveOptions.ZipCompressionLevel = CompressionLevel.BestCompression;
 | `OutOfMemoryException` أثناء عرض PNG | مستند كبير جدًا أو أبعاد صورة هائلة | قلل `Width`/`Height` أو اعرض الصفحات بشكل فردي (`ImageRenderer.Render(pageIndex)`). |
 | ZIP يحتوي على مجلد `document_files` فارغ | `MyResourceHandler` أعاد اسم ملف مختلف أو ألقى استثناءً | تأكد من أن `ResourceSaving` لا يلغي الحفظ (`args.Cancel = false`). |
 | النص غير غامق في PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

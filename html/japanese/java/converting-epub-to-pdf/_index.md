@@ -8,10 +8,6 @@ url: /ja/java/converting-epub-to-pdf/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB を PDF に変換する
 
 EPUB ファイルを PDF 形式に手間なく変換する方法をお探しですか？ Aspose.HTML for Java は **epub to pdf aspose** 変換を簡単に実現する鍵を提供します。本記事では、Java の力を使って EPUB ファイルを PDF に変換する手順をご案内します。もうイライラすることはなく、シームレスなドキュメント変換が可能です。
@@ -123,13 +119,6 @@ Java と Aspose.HTML を使用して、EPUB を PDF に変換する完全な手�
 
 ---
 
-**Last Updated:** 2025-12-28  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2025-12-28  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  

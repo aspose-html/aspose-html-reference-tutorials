@@ -43,10 +43,6 @@ title: 'htmlsaveoptions handledning: Strömma HTML‑spara & export'
 url: /sv/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions handledning – Strömma HTML‑spara & exportera
 
 Har du någonsin funderat på hur du **htmlsaveoptions tutorial** dig igenom massiva HTML‑filer utan att spränga minnet? Du är inte ensam. När du behöver exportera HTML i strömnings‑stil kan det vanliga `save()`‑anropet hakna på gigabyte‑stora sidor.  
@@ -61,7 +57,7 @@ Innan vi dyker ner, se till att du har:
 - Paketet `aspose.html` (eller ett bibliotek som tillhandahåller `HTMLSaveOptions`, `HTMLDocument` och `ResourceHandlingOptions`). Installera det med:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - En stor HTML‑fil som du vill bearbeta (exemplet använder `input.html` i en mapp som heter `YOUR_DIRECTORY`).  
@@ -207,8 +203,6 @@ Du bör se ✅‑meddelandet när operationen är färdig.
 
 ## Visuell översikt
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt‑text:* **htmlsaveoptions handledning diagram** – illustrerar flödet från att ladda en stor HTML‑fil, applicera resurshantering och strömma sparoperationen.
 
 ---
@@ -241,17 +235,10 @@ Prova det på din nästa stora rapport, statiska webbplatsdump eller web‑scrap
 
 Happy coding! 🚀
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Spara HTML som ZIP – Komplett C#‑handledning](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Hur man sparar HTML i C# – Komplett guide med anpassad resurshanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

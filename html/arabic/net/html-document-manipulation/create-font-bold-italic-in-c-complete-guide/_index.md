@@ -27,10 +27,6 @@ title: إنشاء خط عريض مائل في C# – دليل كامل
 url: /ar/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خط عريض مائل في C# – دليل كامل
 
 هل احتجت يومًا إلى **create font bold italic** في مشروع ويب‑رندرينج بـ C# لكن لم تكن متأكدًا أي API تستدعي؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يبدأون العمل مع Aspose.Html. الخبر السار هو أنه يمكنك **create font bold italic** في سطرين فقط من الشيفرة، وستتعلم أيضًا كيفية **apply multiple font styles** و **set font size family** أثناء ذلك.
@@ -173,8 +169,6 @@ class Program
 
 لا تتردد في تعديل المثال، دمجه في خط أنابيب توليد ويب أكبر، أو مشاركة تحسيناتك في التعليقات. برمجة سعيدة!
 
-![لقطة شاشة تُظهر نص Arial عريض مائل تم إنشاؤه بواسطة الدرس – مثال create font bold italic](https://example.com/images/create-font-bold-italic.png "مثال create font bold italic")
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -182,8 +176,3 @@ class Program
 - [كيفية دمج الخطوط برمجيًا في C# – دليل خطوة بخطوة](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [إنشاء PDF من HTML – تعيين ورقة الأنماط للمستخدم في Aspose.HTML للـ Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [كيفية تضمين الخط عند تحويل EPUB إلى PDF في Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

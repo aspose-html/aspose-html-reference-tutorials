@@ -36,10 +36,6 @@ title: Aspose.HTML ile C#'ta dosyadan HTML belgesi nasıl yüklenir
 url: /tr/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya üzerinden HTML belgesini Aspose.HTML ile C#'ta nasıl yüklenir
 
 Eğer **dosyadan HTML belgesi yükleme** ve renderını kontrol etme ihtiyacınız varsa, bu öğretici size tamamen çalışır bir çözüm sunar. Görüntü render ayarlarını nasıl yapılandıracağınızı, metin ipuçlamasını (text hinting) nasıl etkinleştireceğinizi ve dış kaynaklar için boş akışlar döndüren özel bir kaynak işleyicisi (resource handler) nasıl sağlayacağınızı göreceksiniz. Kılavuzun sonunda işlenmiş HTML'i bir bellek akışına (memory stream) ya da tercih ettiğiniz başka bir hedefe kaydedebilirsiniz.
@@ -224,14 +220,8 @@ Sonraki adımda, `HtmlSaveOptions` yerine bir `ImageRenderer` kullanarak **HTML�
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler içerir. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri sunar; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: HTML'yi PNG'ye Dönüştür – Özel İşleyiciler ve Seçeneklerle Tam 
 url: /tr/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Dönüştür – Özel İşleyiciler ve Seçeneklerle Tam Kılavuz
 
 Hiç **HTML'yi PNG'ye dönüştürmek** gerektiğinde hangi API çağrılarını yapacağınızdan emin olmadınız mı? Tek başınıza değilsiniz—birçok geliştirici bültenler, küçük resimler veya PDF benzeri ön izlemeler oluştururken bu sorunla karşılaşıyor. İyi haber? Birkaç C# satırıyla **HTML'yi görüntüye dönüştürebilir** ve *görüntü işleme seçeneklerini* ince ayar yaparak keskin sonuçlar elde edebilirsiniz.
@@ -270,8 +266,3 @@ Deneyin, ayarları değiştirin ve işlenen görüntülerin bir sonraki e‑post
 - [HTML'yi PNG olarak İşlemek – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose Kullanarak HTML'yi PNG'ye İşlemek – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML'den PNG Oluştur – Tam C# İşleme Kılavuzu](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

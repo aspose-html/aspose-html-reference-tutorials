@@ -57,10 +57,6 @@ title: PDF maken van HTML met Aspose.HTML in Python – stapsgewijze handleiding
 url: /nl/python/general/create-pdf-from-html-with-aspose-html-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van HTML met Aspose.HTML in Python – stapsgewijze handleiding
 
 Als je **PDF van HTML moet maken** in een Python‑project, laat deze tutorial je precies zien hoe je dat doet met de Aspose.HTML‑bibliotheek. Je krijgt een kant‑klaar **html to pdf example** dat een HTML‑pagina opslaat als een PDF‑bestand in slechts drie regels code.
@@ -80,7 +76,7 @@ Er zijn geen extra third‑party tools nodig — de SDK verwerkt CSS, afbeelding
 Aspose.HTML wordt gedistribueerd via PyPI, dus de installatie is één `pip`‑opdracht.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Voer de opdracht uit binnen een virtuele omgeving om afhankelijkheden geïsoleerd te houden van andere projecten.
@@ -261,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF maken van HTML in Java – Complete stapsgewijze handleiding](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [PDF maken van HTML in C# – Complete stapsgewijze handleiding](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
 - [Hoe Aspose.HTML te gebruiken om lettertypen te configureren voor HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

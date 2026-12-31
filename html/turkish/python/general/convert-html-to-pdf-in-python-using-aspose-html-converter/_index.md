@@ -66,10 +66,6 @@ title: Aspose HTML Converter kullanarak Python'da HTML'yi PDF'ye dönüştür
 url: /tr/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Aspose HTML Converter ile HTML’yi PDF’e Dönüştürme
 
 HTML’yi **PDF’e hızlıca dönüştürmeniz** gerektiğinde, bu kılavuz Aspose.HTML Python kütüphanesiyle bunu nasıl yapacağınızı adım adım gösterir. Kullanıcıların gönderdiği sayfaları yazdırılabilir PDF’lere dönüştüren bir web‑servisi oluşturuyor ya da rapor üretimini otomatikleştiriyor olun, aşağıdaki adımlar tam, çalıştırılabilir bir çözüm sunar.
@@ -86,7 +82,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 * Dönüştürmek istediğiniz örnek HTML veya EPUB dosyaları.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **İpucu:** Bağımlılıkları izole tutmak için paketi bir sanal ortam içinde kurun.
@@ -152,8 +148,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 ### Beklenen çıktı
 
 Betik çalıştırıldıktan sonra `output.pdf`, `input.html` dosyasının sadık bir temsilini içerir. Fontların, görsellerin ve sayfa sonlarının orijinal web sayfasıyla eşleştiğini doğrulamak için herhangi bir PDF görüntüleyicide açın.
-
-![Conversion diagram](https://example.com/conversion-diagram.png "HTML ve EPUB dosyalarının Aspose HTML Converter kullanılarak PDF’e dönüştürülmesini gösteren diyagram")
 
 *(Görsel alt metni: HTML ve EPUB dosyalarının Aspose HTML Converter kullanılarak PDF’e dönüştürülmesini gösteren diyagram)*
 
@@ -338,8 +332,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 
 - [Aspose.HTML ile HTML’yi PDF’e Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
 - [.NET’te Aspose.HTML ile EPUB’u PDF’e Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

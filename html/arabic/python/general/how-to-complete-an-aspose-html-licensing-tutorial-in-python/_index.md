@@ -46,10 +46,6 @@ title: كيفية إكمال برنامج تعليمي لتراخيص Aspose HTM
 url: /ar/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل ترخيص Aspose HTML للبايثون – دليل كامل
 
 إذا كنت بحاجة إلى تشغيل **aspose html licensing tutorial** في بايثون، يوضح هذا الدليل بالضبط كيفية تطبيق ملف ترخيص Aspose.HTML الخاص بك. سترى لماذا الترخيص مهم، وكيفية تحميل الترخيص، وما يجب فعله إذا لم يتم العثور على الملف.
@@ -62,7 +58,7 @@ url: /ar/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-pyt
 
 - Python 3.8+ مثبت على جهاز التطوير الخاص بك.
 - .NET 6.0 (أو أحدث) runtime لأن Aspose.HTML للبايثون يعمل على جسر .NET Core.
-- حزمة **Aspose.HTML for Python via .NET** مثبتة (`pip install aspose-html`).
+- حزمة **Aspose.HTML for Python via .NET** مثبتة (`pip install aspose-html-net`).
 - ملف ترخيص صالح باسم `Aspose.HTML.Python.via.NET.lic` موجود في دليل معروف.
 - أذونات لقراءة ملف الترخيص من الدليل الذي تحدده.
 
@@ -127,7 +123,7 @@ print("PDF generated successfully – license is active.")
 |-------|-------|-----|
 | `FileNotFoundError` | سلسلة مسار غير صحيحة أو ملف مفقود | استخدم سلسلة خام (`r"path"`)، أو شرطات مائلة مزدوجة، أو `os.path.abspath` لبناء مسار مطلق. |
 | `InvalidLicenseException` | ملف ترخيص معطوب أو منتهي الصلاحية | تحقق من أن ملف الترخيص يطابق الملف الذي تم تنزيله من بوابة Aspose وأن تاريخ الانتهاء لا يزال صالحًا. |
-| `ImportError` | حزمة `aspose-html` غير مثبتة | نفّذ `pip install aspose-html` وتأكد من أن runtime .NET متاح من بيئة بايثون. |
+| `ImportError` | حزمة `aspose-html` غير مثبتة | نفّذ `pip install aspose-html-net` وتأكد من أن runtime .NET متاح من بيئة بايثون. |
 | الترخيص غير مطبق على الكائنات اللاحقة | تم تعيين الترخيص بعد إنشاء `HtmlDocument` | استدعِ `set_license` **قبل** إنشاء أي كائنات Aspose.HTML. |
 
 **نصيحة احترافية:** احفظ مسار الترخيص في ملف إعدادات أو متغير بيئي. هذا يحافظ على نظافة الكود ويسهل تبديل البيئات (التطوير، الاختبار، الإنتاج).
@@ -229,8 +225,3 @@ Aspose HTML licensing tutorial completed successfully.
 - [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [استخدام Aspose.HTML لتطبيق ترخيص مدفوع في .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [تطبيق ترخيص مدفوع في .NET مع Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

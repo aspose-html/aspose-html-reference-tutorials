@@ -61,10 +61,6 @@ title: SVG Belgesi Oluştur – Bir Daire Ekleyin ve SVG Olarak Kaydedin
 url: /tr/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG Belgesi Oluştur – Bir Daire Ekleyin ve SVG Olarak Kaydedin
 
 Koddan **create SVG document** oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz; birçok geliştirici vektör grafikleriyle ilk kez uğraştıklarında bu engelle karşılaşıyor. Bu öğreticide, **add circle to SVG** nasıl yapılır, ardından **save SVG file** nasıl yapılır gösteren küçük, bağımsız bir örnek üzerinden ilerleyeceğiz, böylece **export graphic as SVG**'yi webde veya tasarım araçlarında kullanabilirsiniz.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.HTML for Java'da SVG Belgesini Kaydet](/html/english/java/saving-html-documents/save-svg-document/)
 - [Aspose.HTML for Java'da SVG Belgeleri Oluştur ve Yönet](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

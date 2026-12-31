@@ -57,10 +57,6 @@ title: Niestandardowy obsługiwacz zasobów w C# – renderowanie strony interne
 url: /pl/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy Obsługujący Zasoby w C# – Renderowanie Strony WWW do Obrazu
 
 Zastanawiałeś się kiedyś, jak **custom resource handler** może pomóc w uzyskaniu idealnego zrzutu ekranu dowolnej witryny? Nie jesteś sam. Programowe tworzenie zrzutu ekranu strony internetowej może przypominać pogoń za ruchomym celem, zwłaszcza gdy potrzebujesz, aby obrazy i czcionki były zapisane dokładnie tam, gdzie chcesz.
@@ -75,8 +71,6 @@ W tym przewodniku przejdziemy krok po kroku przez budowę **custom resource hand
 - Folder wyjściowy, w którym renderer może zapisywać pliki (możesz go utworzyć ręcznie lub pozwolić, aby kod zrobił to za Ciebie)
 
 To wszystko. Bez dodatkowych usług, bez przeglądarek headless, po prostu czysty kod .NET.
-
-![Niestandardowy obsługujący zasoby zapisujący renderowane zasoby](https://example.com/assets/custom-resource-handler.png "niestandardowy obsługujący zasoby")
 
 ## Krok 1: Zbuduj **Custom Resource Handler**
 
@@ -244,8 +238,3 @@ Co dalej? Wypróbuj:
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: كيفية تطبيق ترخيص Aspose HTML في بايثون
 url: /ar/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق ترخيص Aspose HTML في بايثون
 
 إذا كنت بحاجة إلى **تطبيق ترخيص Aspose HTML** في مشروع بايثون، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى سكريبت كامل قابل للتنفيذ يُفعِّل ترخيص Aspose.HTML for .NET وتتعلم لماذا كل سطر مهم.
@@ -74,7 +70,7 @@ url: /ar/python/general/how-to-apply-aspose-html-license-in-python/
 ## المتطلبات المسبقة
 
 - تثبيت Python 3.8 أو أحدث.
-- تثبيت حزمة **Aspose.HTML for .NET** عبر `pip install aspose-html`.
+- تثبيت حزمة **Aspose.HTML for .NET** عبر `pip install aspose-html-net`.
 - ملف ترخيص Aspose.HTML صالح (`Aspose.HTML.Python.via.NET.lic`).
 - إلمام أساسي بنظام استيراد بايثون.
 
@@ -254,8 +250,3 @@ Aspose HTML license applied – ready for use.
 - [كيفية تحميل الترخيص في Aspose.HTML بايثون – دليل خطوة بخطوة كامل](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [كيفية تعيين ترخيص Aspose – دليل بايثون كامل](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [تكوين ترخيص Aspose HTML في بايثون – دليل كامل](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

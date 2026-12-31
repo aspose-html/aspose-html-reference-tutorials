@@ -52,10 +52,6 @@ title: แปลง HTML เป็น PDF ด้วย Aspose – คู่ม�
 url: /th/python/general/convert-html-to-pdf-with-aspose-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF with Aspose – Complete Programming Guide
 
 เคยสงสัยไหมว่า **แปลง HTML เป็น PDF** อย่างไรโดยไม่ทำให้รูปภาพที่ฝังอยู่ในหน้าเสียหาย? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงาน, ตัวสร้างใบแจ้งหนี้, หรือแค่ต้องการวิธีที่เชื่อถือได้ในการเก็บบันทึกเนื้อหาเว็บ ความสามารถในการเปลี่ยน HTML ให้เป็น PDF ที่คมชัดพร้อมดึงรูปภาพทุกภาพออกมานั้นเป็นปัญหาในโลกจริงที่นักพัฒนาหลายคนต้องเผชิญ
@@ -96,7 +92,7 @@ url: /th/python/general/convert-html-to-pdf-with-aspose-complete-programming-gui
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** เก็บ virtual environment แยกไว้; จะช่วยป้องกันการชนกันของเวอร์ชันเมื่อคุณเพิ่มไลบรารี PDF อื่นในภายหลัง
@@ -295,14 +291,8 @@ Happy coding, and may your PDFs always render perfectly!
 
 ![Convert HTML to PDF example](/images/convert-html-to-pdf.png "Convert HTML to PDF using Aspose")
 
-
 ## Related Tutorials
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

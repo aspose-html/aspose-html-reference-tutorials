@@ -75,10 +75,6 @@ title: Как конвертировать HTML в Markdown и работать 
 url: /ru/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать HTML в Markdown и обрабатывать большие HTML‑страницы
 
 Если вам нужно **конвертировать HTML в Markdown**, это руководство покажет надёжный способ сделать это с помощью Aspose.HTML для Python. Когда исходный файл представляет собой **большую HTML‑страницу**, такой же подход сохраняет низкое потребление памяти и избегает узких мест в производительности.
@@ -104,7 +100,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pa
 Install the library with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Convert HTML to Markdown with Aspose.HTML
@@ -252,8 +248,3 @@ if __name__ == "__main__":
 - [Конвертировать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Конвертировать Markdown в HTML на Java с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

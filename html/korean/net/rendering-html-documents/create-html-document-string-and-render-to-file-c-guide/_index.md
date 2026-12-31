@@ -21,10 +21,6 @@ title: HTML 문서 문자열 생성 및 파일로 렌더링 – C# 가이드
 url: /ko/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 문자열 생성 및 파일로 렌더링 – C# 가이드
 
 실시간으로 **create html document string**을 만들어야 할 때, 실제 파일을 얻는 방법이 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 웹 자동화 또는 보고서 생성 시나리오에서 작은 HTML 조각으로 시작한 뒤, 브라우저, 이메일 클라이언트 또는 하위 서비스가 사용할 수 있도록 **render html to file**이 필요합니다.  
@@ -273,8 +269,3 @@ Verification passed – heading is present.
 ## 결론
 
 이제 **how to create html document string**을 만들고 Aspose.HTML에 전달하여 CSS와 이미지를 보존하면서 **render html to file**하는 방법을 알게 되었습니다. 튜토리얼은 다음과 같은 내용을 모두 다루었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Преобразование HTML в изображение в C# – П
 url: /ru/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в изображение на C# – Полное руководство
 
 Когда‑нибудь нужно было **преобразовать HTML в изображение** для миниатюры дашборда, превью письма или PDF‑отчёта? Такая ситуация встречается гораздо чаще, чем кажется, особенно когда нужно встроить динамический веб‑контент в другое место.  
@@ -182,8 +178,3 @@ Aspose.HTML синхронно исполняет JavaScript во время п�
 От простых скриншотов до автоматической генерации отчётов — эта техника масштабируется без проблем. Далее попробуйте другие форматы вывода, такие как JPEG или BMP, или интегрируйте код в ASP.NET Core API, который будет возвращать PNG напрямую клиенту. Возможностей практически бесконечно.
 
 Удачной разработки, и пусть ваши отрендеренные изображения всегда выглядят пиксельно‑идеально!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

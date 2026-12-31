@@ -20,10 +20,6 @@ title: HTML konvertálása ZIP-re C#-ban – Teljes lépésről‑lépésre útm
 url: /hu/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása ZIP-re C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **HTML konvertálására ZIP‑re**, de nem tudtad, melyik API‑t kellene használnod? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor egy weboldalt képekkel, CSS‑sel és szkriptekkel egyetlen letölthető csomagként szeretne szállítani.  
@@ -279,8 +275,3 @@ Mindezt lefedtük, ami a **HTML‑t ZIP‑re konvertálásához** szükséges az
 Készen állsz a következő kihívásra? Próbáld meg cserélni a `ZipOutputStorage`‑t egy egyedi `Stream`‑re, amely közvetlenül egy HTTP válaszba ír, vagy kísérletezz a képek helyben történő tömörítésével a végső archívum csökkentése érdekében. Ezek a kiegészítések lehetővé teszik, hogy **HTML‑ből ZIP‑et hozz létre** még igényesebb helyzetekben is.
 
 Van kérdésed vagy szeretnéd megosztani, hogyan adaptáltad ezt a mintát? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Hogyan korlátozhatjuk az erőforrás mélységét az erőforrás-kezelé
 url: /hu/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk az erőforrás mélységét az erőforráskezelési beállításokkal
 
 Ha **korlátozni szeretnéd az erőforrás mélységét** egy hatalmas HTML-fájl feldolgozása során, ez az útmutató pontosan megmutatja, hogyan teheted ezt. A tutorial végére azt is tudni fogod, hogyan **alkalmazz erőforráskezelést**, hogy a mentési művelet tiszteletben tartsa a mélységkorlátot és elkerülje a szabadon futó feldolgozást.
@@ -189,8 +185,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állítsuk be a max_handling_depth értékét az Aspose.HTML Python‑ban – Teljes útmutató](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Erőforráskezelési beállítások létrehozása és HTML-dokumentum betöltése Python‑ban](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [HTML mentése szabályozott mélységgel – Lépésről‑lépésre Python‑útmutató](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου HTML και αποθήκευση ω
 url: /el/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου html και αποθήκευση ως zip – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε έγγραφο html** επί τόπου και να το συσκευάσετε σε ένα αρχείο ZIP για μεταφορά; Ίσως να δημιουργείτε μια υπηρεσία αναφορών που παράγει ένα αυτόνομο πακέτο HTML, ή απλώς θέλετε να αρχειοθετήσετε μια παραγόμενη σελίδα μαζί με τις εικόνες, τα CSS και τις γραμματοσειρές της. Σε κάθε περίπτωση, βρίσκεστε στο σωστό σημείο.
@@ -216,8 +212,3 @@ ZIP created successfully. Contents:
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το κενό `MemoryStream` με πραγματικές εικόνες, να αντλήσετε CSS από CDN, ή ακόμη και να ενσωματώσετε γραμματοσειρές. Το ίδιο μοτίβο λειτουργεί για μεγαλύτερες αναφορές, πρότυπα email, ή οποιοδήποτε σενάριο όπου ένα αυτο‑συνεπές HTML bundle είναι πολύτιμο.
 
 Καλό κώδικα, και εύχομαι τα ZIP σας να είναι πάντα τακτοποιημένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

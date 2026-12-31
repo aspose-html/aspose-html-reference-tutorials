@@ -22,10 +22,6 @@ title: إنشاء PNG من HTML في C# – تحويل HTML إلى PNG
 url: /ar/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG من HTML في C# – تحويل HTML إلى PNG
 
 هل احتجت يوماً إلى **إنشاء PNG من HTML** في تطبيق .NET؟ لست وحدك—تحويل مقتطفات HTML إلى صور PNG واضحة هو مهمة شائعة للتقارير، إنشاء الصور المصغرة، أو معاينات البريد الإلكتروني. في هذا الدرس سنستعرض العملية بالكامل، من تثبيت المكتبة إلى تصيير الصورة النهائية، حتى تتمكن من **تحويل HTML إلى PNG** ببضع أسطر من الشيفرة.
@@ -195,10 +191,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 بعد ذلك، قد تستكشف إضافة خطوط مخصصة، إنشاء ملفات PDF متعددة الصفحات من نفس HTML، أو دمج هذه المنطق في API ASP.NET Core يقدم PNG حسب الطلب. الاحتمالات لا حصر لها، والأساس الذي بنيته هنا سيفيدك كثيرًا.
 
 هل لديك المزيد من الأسئلة؟ اترك تعليقًا، جرب الخيارات، وتمنياتنا لك بالبرمجة السعيدة! 
-
-![مثال إنشاء png من html](placeholder-image.png "إنشاء png من html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

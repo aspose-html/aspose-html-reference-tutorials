@@ -46,10 +46,6 @@ title: Hogyan használjuk az Aspose-t párhuzamos HTML‑PDF konvertáláshoz Ja
 url: /hu/java/conversion-html-to-other-formats/how-to-use-aspose-for-parallel-html-to-pdf-conversion-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t párhuzamos HTML‑ről PDF‑re konvertáláshoz Java‑ban
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose-t**, hogy egy csomó HTML‑fájlt PDF‑vé alakítsunk anélkül, hogy bármilyen külső hívás átcsúszna? Nem vagy egyedül. Sok vállalati folyamatban garantálni kell, hogy a konverzió egy sandbox‑ban fusson — kimenő hálózati forgalom nélkül, meglepetések nélkül.  
@@ -251,8 +247,3 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig pontosan úgy megjelenítve,
 - [Hogyan használjuk az Aspose.HTML-t a betűtípusok konfigurálásához HTML‑ről PDF‑re Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
 - [Hogyan állítsunk be időkorlátot – Hálózati időkorlát kezelése az Aspose.HTML-ben Java‑hoz](/html/english/java/message-handling-networking/network-timeout/)
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

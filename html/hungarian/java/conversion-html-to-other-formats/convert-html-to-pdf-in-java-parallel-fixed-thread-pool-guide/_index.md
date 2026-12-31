@@ -51,10 +51,6 @@ title: HTML konvertálása PDF-re Java-val fix szálkészlettel
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-t PDF-re konvertálás Java-val fix szálkészlettel
 
 Ha **convert html to pdf java**‑ra van szükséged, és a jelenlegi egy‑szálas szkripted tucatnyi fájlnál elakad, jó helyen vagy. Sok web‑központú alkalmazásban generálunk egy csomó HTML‑jelentést, amelyet archiválni, e‑mailben küldeni vagy PDF‑ként tárolni kell a megfelelőség érdekében. Egy **fixed thread pool java** használatával **párhuzamosan dolgozhatsz a fájlokkal**, drámaian lerövidítve a konverziós időt, miközben a memóriahasználat előre látható marad.
@@ -89,6 +85,7 @@ Egy **fixed thread pool java** egy előre meghatározott számú munkás szálat
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Hogyan javítja a konverziós sebességet egy fix szálkészlet?
 Egy fix szálkészlet korlátozza az aktív szálak számát egy ismert értékre, lehetővé téve az operációs rendszer számára, hogy hatékonyan ütemezze a CPU‑időt. Minden szál egy konverziót dolgoz fel, így több fájl fut egyszerre anélkül, hogy a CPU túlterhelődne. Egy 8‑magos szerveren a pool méretének nyolcra állítása akár 80 %-kal is csökkentheti a teljes feldolgozási időt egy egy‑szálas ciklushoz képest.
@@ -165,7 +162,7 @@ if (!finished) {
 - **Dinamikus felfedezés:** Cseréld le a statikus tömböt `Files.list(Paths.get("YOUR_DIRECTORY"))`‑re, és szűrd a `*.html` fájlokra.
 
 ## Teljes, futtatható példa
-Az alábbi program a teljes kód, amelyet beilleszthetsz egy IDE‑be és azonnal futtathatsz. Az összes helyőrző (`CODE_BLOCK_PLACEHOLDER_X_END`) a korábban bemutatott kódrészletekre mutat.
+Az alábbi program a teljes kód, amelyet beilleszthetsz egy IDE‑be és azonnal futtathatsz.
 
 ```java
 import com.aspose.html.*;
@@ -243,8 +240,6 @@ Miután már **convert html to pdf java**‑t párhuzamosan tudsz végrehajtani,
 
 Ezek a kiterjesztések mind a már elsajátított alapokra épülnek: **fixed thread pool java**, **process files in parallel**, és **generate pdf from html**.
 
-![Fix szálkészlet diagram, amely párhuzamos HTML‑PDF konverziós feladatokat mutat](image-placeholder.png "fix szálkészlet Java diagram")
-
 *Image alt text:* “fix szálkészlet Java diagram, amely párhuzamos html‑pdf konverziós feladatokat mutat”
 
 ## Gyakran feltett kérdések
@@ -273,10 +268,3 @@ A: Egy `AtomicInteger`‑t növelhetsz minden sikeres feladat után, és kiírha
 - [Fix szálkészlet létrehozása párhuzamos HTML‑PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java szálkészlet oktatóanyag – több HTML fájl konvertálása PDF‑re](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose HTML‑PDF Java‑ban – gyors lépésről‑lépésre útmutató](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Set PDF Page Size in C# – Convert HTML to PDF
 url: /net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set PDF Page Size in C# – Convert HTML to PDF
 
 Ever needed to **set PDF page size** while you *convert HTML to PDF* and wondered why the output keeps looking off‑center? You’re not alone. In this tutorial we’ll show you exactly how to **set PDF page size** using Aspose.HTML, save HTML as PDF, and even generate an A4 PDF with crisp text hinting.
@@ -179,8 +175,6 @@ That’s a compact way to **c# html to pdf** without rewriting the boilerplate e
 
 ![Diagram showing how HTML content flows into Aspose.HTML, gets rendered with TextOptions, and finally saved as a PDF with the specified page size](/images/set-pdf-page-size-diagram.png)
 
-*Image alt text includes the primary keyword to help SEO.*
-
 ## Conclusion
 
 We’ve walked through the entire process to **set pdf page size** when you **convert html to pdf** using Aspose.HTML in C#. You learned how to **save html as pdf**, enable text hinting for sharper output, and **generate a4 pdf** with exact dimensions. The reusable helper method shows a clean way to perform **c# html to pdf** conversions across projects.
@@ -188,8 +182,3 @@ We’ve walked through the entire process to **set pdf page size** when you **co
 What’s next? Try swapping the A4 dimensions for a custom receipt size, experiment with different `TextOptions` (like `FontEmbeddingMode`), or chain multiple HTML fragments into a multi‑page PDF. The library is flexible—so feel free to push the boundaries.
 
 If you found this guide useful, give it a star on GitHub, share it with teammates, or drop a comment with your own tips. Happy coding, and enjoy those perfectly‑sized PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

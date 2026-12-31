@@ -25,10 +25,6 @@ title: Как включить антиалиасинг при преобраз�
 url: /ru/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание при преобразовании HTML‑в‑PDF в C#
 
 Когда‑нибудь задумывались **как включить сглаживание**, преобразуя HTML‑страницу в PDF? Вы не одиноки — многие разработчики сталкиваются с тем же, когда результат выглядит «зубчатым», особенно в CI‑конвейерах на базе Linux. Хорошая новость? С несколькими строками кода Aspose.Html можно сгладить эти края, применить полужирное начертание и получить чистый PDF без усилий.
@@ -187,8 +183,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 Мы рассмотрели **как включить сглаживание** при **render html pdf** в C#, продемонстрировали **как применить полужирный** стиль и прошли через **как конвертировать HTML** с помощью Aspose.Html. Полный фрагмент кода выше готов к вставке в любой проект .NET, а дополнительные варианты дают прочную основу для более сложных сценариев, таких как потоковая передача или сборки в Docker.
 
 Что дальше? Попробуйте заменить `PdfSaveOptions` на `PngSaveOptions`, чтобы генерировать скриншоты высокого разрешения, или поэкспериментируйте с пользовательским CSS для динамического брендинга. Если вам интересны другие форматы вывода…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Enregistrer du HTML en ZIP en C# – Guide complet étape par étape
 url: /fr/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer du HTML en ZIP avec C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **sauvegarder du HTML en ZIP** sans savoir quelles classes utiliser ? Vous n'êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu'ils souhaitent créer une archive unique contenant une page HTML ainsi que toutes les images, CSS ou scripts qu'elle référence.  
@@ -270,8 +266,3 @@ N’oubliez pas d’attribuer à chaque fichier HTML un nom distinct dans le zip
 ---
 
 ## Conclusion
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

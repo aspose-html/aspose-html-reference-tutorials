@@ -52,10 +52,6 @@ url: /it/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire HTML in PDF Java: impostare i margini della pagina con Aspose.HTML
 
 In questo tutorial scoprirai **come convertire HTML in PDF Java**‑style usando Aspose.HTML per Java, imparando anche come impostare margini di pagina personalizzati, inserire numeri di pagina e aggiungere un titolo al documento. Ti guideremo passo dopo passo con indicazioni chiare che potrai copiare nel tuo progetto, così potrai produrre PDF dall'aspetto professionale direttamente da HTML in pochi minuti.
@@ -201,15 +197,8 @@ Per una guida più approfondita, consulta la [documentazione Aspose.HTML per Jav
 **Testato con:** Aspose.HTML for Java 23.12  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Aggiungere numeri di pagina con Aspose.HTML Java – Uso avanzato](/html/java/advanced-usage/)
 - [Regolare la dimensione della pagina PDF con Aspose.HTML per Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Come convertire HTML in PDF Java – Utilizzando Aspose.HTML per Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

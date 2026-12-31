@@ -26,10 +26,6 @@ title: πώς να ενσωματώσετε γραμματοσειρές σε PD
 url: /el/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να ενσωματώσετε γραμματοσειρές σε PDF με Aspose HTML – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί **πώς να ενσωματώσετε γραμματοσειρές** σε ένα PDF χωρίς να διαταράσσετε τη διάταξη; Δεν είστε μόνοι—οι προγραμματιστές το ρωτούν συνεχώς όταν χρειάζονται ένα αξιόπιστο, έτοιμο για αρχειοθέτηση PDF. Τα καλά νέα είναι ότι το Aspose.HTML το κάνει απίστευτα εύκολο, και μπορείτε να το κάνετε ενώ **μετατρέπετε epub σε pdf** σε ένα μόνο βήμα.
@@ -193,8 +189,3 @@ public class EpubToPdfA3 {
 - Εφαρμόστε το ίδιο μοτίβο για άλλες εργασίες **aspose html conversion**.
 
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε μετατροπή παρτίδας EPUB, προσθέστε προσαρμοσμένο υδατογράφημα ή πειραματιστείτε με συμμόρφωση PDF/A‑2. Το API του Aspose.HTML είναι αρκετά ευέλικτο για όλα αυτά, και τώρα έχετε μια
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

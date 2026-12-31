@@ -66,10 +66,6 @@ title: Как использовать параметры ресурсов с As
 url: /ru/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать параметры ресурсов с Aspose.HTML for Python
 
 Если вам интересно, **как использовать параметры** обработки ресурсов с Aspose.HTML for Python, этот учебник предоставит готовое решение, готовое к запуску. Вы узнаете, как настроить `ResourceHandlingOptions`, ограничить максимальную глубину обработки и загрузить большую HTML‑страницу без исчерпания памяти.
@@ -86,7 +82,7 @@ url: /ru/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## Требования
 
 * Python 3.8 или новее.
-* Пакет Aspose.HTML for Python (`aspose-html`) установлен (`pip install aspose-html`).
+* Пакет Aspose.HTML for Python (`aspose-html`) установлен (`pip install aspose-html-net`).
 * Пример HTML‑файла (например, `bigpage.html`), содержащий вложенные ресурсы.
 * Базовое знакомство с синтаксисом Python и объектно‑ориентированным программированием.
 
@@ -235,17 +231,10 @@ Document title: Sample Big Page
 
 **
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

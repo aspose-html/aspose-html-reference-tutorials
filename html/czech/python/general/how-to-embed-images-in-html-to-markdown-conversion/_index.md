@@ -42,10 +42,6 @@ title: Jak vložit obrázky při konverzi HTML na Markdown
 url: /cs/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázky při konverzi HTML‑to‑Markdown
 
 Už jste se někdy zamýšleli **jak vložit obrázky**, když potřebujete převést webovou stránku na čistý Markdown? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když vygenerovaný Markdown obsahuje nefunkční odkazy na obrázky místo samotných obrázků.  
@@ -59,7 +55,7 @@ V tomto tutoriálu vás provedeme kompletním, spustitelným řešením, které 
 ## Požadavky
 
 - Python 3.8 nebo novější nainstalovaný.
-- Aktivní licence Aspose.HTML pro Python (nebo bezplatná zkušební verze). Balíček můžete nainstalovat pomocí `pip install aspose-html`.
+- Aktivní licence Aspose.HTML pro Python (nebo bezplatná zkušební verze). Balíček můžete nainstalovat pomocí `pip install aspose-html-net`.
 - Ukázkový HTML soubor, který obsahuje alespoň jeden `<img>` tag (nazveme jej `page-with-images.html`).
 - Základní znalost Python skriptů a virtuálních prostředí.
 
@@ -86,7 +82,7 @@ Každý krok je rozdělen do vlastní sekce, včetně kódu a vysvětlení.
 Nejprve nainstalujte knihovnu, pokud jste tak ještě neučinili:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv .venv`), aby byly vaše závislosti izolované. Zabrání to konfliktům verzí s jinými projekty.
@@ -182,14 +178,14 @@ Níže je kompletní, samostatný skript, který zahrnuje všechny diskutované 
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHandlingOptions
 
 def convert_html_to_markdown_with_images(html
-
+```
 
 ## Co byste se měli naučit dál?
 
@@ -198,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Jak převést HTML na PDF v Java – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

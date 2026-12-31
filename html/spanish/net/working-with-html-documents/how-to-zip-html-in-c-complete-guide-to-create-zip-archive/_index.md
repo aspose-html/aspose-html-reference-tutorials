@@ -24,10 +24,6 @@ title: Cómo comprimir HTML en C# – Guía completa para crear un archivo ZIP
 url: /es/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo comprimir HTML en C# – Guía completa para crear un archivo ZIP
 
 ¿Alguna vez te has preguntado **cómo comprimir HTML** directamente desde tu aplicación C# sin extraerlos primero? No eres el único. Muchos desarrolladores se encuentran con un obstáculo cuando necesitan enviar una página HTML junto con sus imágenes, CSS y scripts como un único paquete portátil. ¿La buena noticia? Con unas pocas líneas de código puedes hacer exactamente eso—**cómo comprimir HTML** se vuelve pan comido.
@@ -242,8 +238,3 @@ A: El `ZipArchive` incorporado no soporta encriptación. Para eso necesitarías 
 Ahora tienes una respuesta completa y lista para producción sobre **cómo comprimir HTML** en C#. Aprovechando un `ResourceHandler` personalizado, puedes **c# create zip archive**, **save html as zip**, y lograr **una compresión zip óptima** sin tocar el sistema de archivos más de una vez. El patrón es lo suficientemente flexible para manejar sitios de varias páginas, exclusiones selectivas y esquemas de nombres personalizados—solo ajusta la lógica del controlador.
 
 ¿Listo para el siguiente paso?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 C# 建立 HTML 文件 – 粗斜體文字與自訂字型
 url: /zh-hant/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML 文件 C# – 使用自訂字型的粗斜體文字
 
 是否曾需要 **create html document c#**，卻想不出如何在不與雜亂的字串串接糾纏的情況下，同時讓文字加粗 *且* 斜體？你並不孤單——大多數開發者在首次嘗試從程式碼為 HTML 加樣式時，都會遇到這個問題。好消息是，使用 Aspose.Html，你只需幾行程式碼即可產生完整功能的 HTML 檔案，然後透過套用自訂字型樣式 **make text bold italic**。
@@ -160,8 +156,3 @@ htmlDoc.Body.FirstChild.Attributes["class"] = "boldItalic";
 | 假設 `FirstChild` 總是 `<p>` | 使用以下驗證：`if (htmlDoc.Body.FirstChild is HTMLParagraphElement paragraph) { … }` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

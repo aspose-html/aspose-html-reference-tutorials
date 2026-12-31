@@ -32,10 +32,6 @@ title: Convertir le Markdown en PDF en Java – Guide complet étape par étape
 url: /fr/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir le Markdown en PDF en Java – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment convertir le markdown en pdf** sans quitter votre IDE ? Vous n'êtes pas seul. De nombreux développeurs doivent transformer des fichiers README, des brouillons de blog ou des spécifications techniques en PDF joliment formatés pour les partager, et le faire de façon programmatique évite de nombreuses copies‑collages manuels.
@@ -258,8 +254,6 @@ Ouvrez `readme.pdf` – vous devriez voir un document joliment formaté qui refl
 
 Si vous avez besoin de numéros de page ou d'un titre sur chaque page, injectez un peu de CSS et un bloc HTML `<header>`/`<footer>`.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -267,8 +261,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Markdown en HTML Java – Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convertir HTML en PDF Java – Configurer l’environnement dans Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

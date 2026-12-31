@@ -23,10 +23,6 @@ title: Java के साथ SVG से GIF बनाएं – पूर्ण 
 url: /hi/java/conversion-html-to-various-image-formats/create-gif-from-svg-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ SVG से GIF बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **create gif from svg** बनाने की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी एनीमेशन को बरकरार रखेगी? आप अकेले नहीं हैं—कई डेवलपर्स को वेक्टर एसेट्स को वेब‑फ़्रेंडली रास्टर फ़ॉर्मेट में बदलते समय यही समस्या आती है। अच्छी खबर यह है कि Aspose.HTML पूरी प्रक्रिया को बहुत आसान बना देता है, और आप इसे केवल कुछ लाइनों के Java कोड से कर सकते हैं। इस ट्यूटोरियल में हम एनीमेटेड SVG को GIF में बदलने की पूरी प्रक्रिया को कवर करेंगे, प्रोजेक्ट सेटअप से लेकर एज केस हैंडलिंग तक, ताकि आपके पास एक तैयार **svg to animated gif** फ़ाइल हो।
@@ -198,10 +194,3 @@ A: GIF रंग डेप्थ (मैक्स 256 कलर्स) के 
 अब आगे क्या? कई SVG आइकॉन को GIF थंबनेल में बदलें, विभिन्न `ConversionOptions` सेटिंग्स के साथ प्रयोग करें, या PNG या JPEG जैसे अन्य रास्टर फ़ॉर्मेट में एक्सपोर्ट करने की खोज करें। जो भी आप चुनें, आपके पास Java में वेक्टर‑से‑रास्टर ट्रांसफ़ॉर्मेशन को हैंडल करने के लिए एक ठोस बुनियाद है।
 
 यदि आपको कोई समस्या आती है या एक्सटेंशन के आइडिया हैं, तो नीचे कमेंट करें। Happy coding, और उन जीवंत SVG को शेयर‑रेडी GIF में बदलने का आनंद लें! 
-
-![create gif from svg example](https://example.com/images/create-gif-from-svg.png "SVG एनीमेशन को GIF में बदलते हुए चित्र")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

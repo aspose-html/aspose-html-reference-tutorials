@@ -51,10 +51,6 @@ title: Выполнение JavaScript в Java с использованием A
 url: /ru/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # выполнить javascript в java – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **execute javascript in java**, но вы не знали, как запустить скрипт, находящийся внутри HTML‑строки? Вы не одиноки. Многие разработчики Java сталкиваются с этой проблемой, когда пытаются автоматизировать веб‑страницы, собирать динамический контент или тестировать клиентскую логику без браузера.  
@@ -200,8 +196,3 @@ public class JsExecutionExample {
 - [Как выполнить JavaScript в Java – Полное руководство](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Загрузка HTML‑документов из файла в Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

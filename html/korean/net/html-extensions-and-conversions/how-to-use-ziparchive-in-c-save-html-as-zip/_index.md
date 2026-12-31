@@ -22,10 +22,6 @@ title: C#에서 ZipArchive 사용 방법 – HTML을 ZIP으로 저장
 url: /ko/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 ZipArchive 사용 방법 – HTML을 ZIP으로 저장
 
 HTML 페이지를 이미지, CSS, 폰트와 함께 배포해야 할 때 C#에서 ZipArchive를 어떻게 사용하는지 궁금했던 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 웹‑투‑데스크톱 시나리오에서 전체 페이지를 이동하는 가장 쉬운 방법은 모든 것을 ZIP 파일로 압축하는 것입니다.  
@@ -247,8 +243,3 @@ class Program
 이제 이 패턴을 웹‑투‑데스크톱 익스포터, 오프라인 문서 생성기, 혹은 HTML 페이지와 그 자산을 번들링해야 하는 모든 시나리오에 통합할 수 있습니다.  
 
 더 나아가고 싶나요? 여러 HTML 페이지를 하나의 아카이브로 압축하거나, 모든 엔트리를 나열한 매니페스트 파일을 추가해 보세요. 또한 암호화도 탐색해 볼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

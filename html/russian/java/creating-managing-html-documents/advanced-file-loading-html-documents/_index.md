@@ -15,10 +15,6 @@ url: /ru/java/creating-managing-html-documents/advanced-file-loading-html-docume
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – Расширенная загрузка файлов для HTML‑документов в Aspose.HTML for Java
 
 ## Введение
@@ -107,13 +103,6 @@ Aspose.HTML for Java — мощный API, позволяющий разрабо
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-04-12  
+**Тестировано с:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Автор:** Aspose  

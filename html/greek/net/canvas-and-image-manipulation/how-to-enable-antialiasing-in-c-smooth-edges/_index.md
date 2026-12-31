@@ -24,10 +24,6 @@ title: Πώς να ενεργοποιήσετε το antialiasing στη C# – 
 url: /el/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το Antialiasing σε C# – Ομαλές Άκρες
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** σε μια ρουτίνα σχεδίασης C#; Δεν είστε οι μόνοι—οι προγραμματιστές αντιμετωπίζουν συνεχώς σκαλιστές γραμμές και θολό κείμενο, ειδικά όταν αποδίδουν γραφικά πλούσια σε UI. Τα καλά νέα είναι ότι με μερικές ρυθμίσεις ιδιοτήτων μπορείτε να μετατρέψετε αυτές τις τραχιές άκρες σε μεταξένια‑ομαλές εικόνες, και θα αποκτήσετε επίσης μια αξιοσημείωτη βελτίωση στην **βελτιώσετε την απόδοση κειμένου**.
@@ -220,8 +216,3 @@ renderingOptions = renderingOptions.WithProgressiveRendering(true);
 Καλή προγραμματιστική, και απολαύστε αυτές τις buttery‑smooth οπτικές!
 
 ![Στιγμιότυπο του antialias_demo.png που δείχνει ομαλές άκρες και καθαρό κείμενο – πώς να ενεργοποιήσετε το antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

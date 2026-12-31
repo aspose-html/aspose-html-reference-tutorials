@@ -25,10 +25,6 @@ title: Java’da CSS Özelliğini Almak – Elemanın Arka Plan Rengini Okuma
 url: /tr/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da CSS Özelliğini Nasıl Alırsınız – Elementin Arka Plan Rengini Okuma
 
 Belirli bir elementin **CSS özelliğini** Java’da bir HTML dosyasını işlerken nasıl alacağınızı hiç merak ettiniz mi? Belki bir web‑scraper, PDF dönüştürücü geliştiriyorsunuz ya da bir sayfayı yayınlamadan önce stil kurallarını doğrulamanız gerekiyor. İyi haber şu ki, bir tarayıcı açmanıza ya da özel bir ayrıştırıcı yazmanıza gerek yok—Aspose.HTML for Java bu işi sizin için yapıyor.
@@ -250,8 +246,3 @@ Denemeler yapın—`id` seçicisini bir sınıf seçicisiyle değiştirin ya da 
 **Belirli bir elementin CSS özelliğini nasıl alacağınızı**, **HTML belgesini Java’da nasıl yükleyeceğinizi**, **elementin arka plan rengini nasıl okuyacağınızı** ve **rgb ile hex formatlarında nasıl çıkaracağınızı** ele aldık. Bu bilgiyle stilleri güvenle inceleyebilir, tasarım uygulamalarını doğrulayabilir ya da CSS değerlerini sonraki iş akışlarına besleyebilirsiniz.
 
 Bu örneğe bir farklılık eklemek ister misiniz? Belki bir paragrafın `color` değerini ya da bir düğmenin `border`ını çekmek istiyorsunuzdur. Yorum bırakın, sohbeti sürdürelim. Mutlu kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

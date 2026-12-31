@@ -58,10 +58,6 @@ title: Hoe SVG opslaan als PNG met Python – volledige gids
 url: /nl/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SVG op te slaan als PNG met Python – volledige gids
 
 Als je **hoe SVG op te slaan** als rasterafbeelding nodig hebt, laat deze tutorial je een kant‑klaar werkende oplossing zien. Je leert hoe je een vector‑SVG‑bestand laadt, optioneel de instellingen voor het opslaan van de afbeelding aanpast, en het resultaat exporteert naar PNG in slechts drie regels code.
@@ -74,7 +70,7 @@ Het opslaan van SVG‑bestanden als PNG is gebruikelijk wanneer je graphics in w
 * Het `aspose.svg`‑pakket (de officiële Aspose SVG voor Python via .NET). Installeer het met:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * Een geldig SVG‑bestand op schijf (bijv. `vector.svg`)
@@ -249,8 +245,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG-document in .NET weergeven als PNG met Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Hoe DPI in te stellen bij het converteren van SVG naar PNG met Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Så sparar du HTML med Aspose.Html – Steg‑för‑steg‑guide
 url: /sv/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar HTML med Aspose.Html – Steg‑för‑steg guide
 
 Har du någonsin undrat **hur man sparar html** från en C#‑applikation utan att rycka ur håret? Du är inte ensam. Många utvecklare behöver generera en sida i farten—kanske en faktura, en rapport eller en dynamisk e‑postmall—och sedan skriva den sidan till disk. Den goda nyheten är att Aspose.Html gör hela processen förvånansvärt smärtfri.
@@ -225,10 +221,3 @@ Vi har gått igenom **hur man sparar html** med Aspose.Html, från ett **skapa h
 Redo att experimentera? Prova att ändra markupen för att inkludera ett CSS‑block, eller justera hanteraren så att den skriver resurser till en undermapp som heter `assets`. Flexibiliteten i Aspose.Html innebär att du kan anpassa samma kärnlogik till allt från e‑postmallar till fullskaliga rapportgeneratorer.
 
 Om du fann den här guiden hjälpsam, ge den en tumme upp, dela den med en kollega, eller lämna en kommentar med dina egna varianter. Lycka till med kodandet!
-
-![Diagram som visar flödet från HTML-sträng → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (hur man sparar html flödesdiagram)](image-placeholder.png "hur man sparar html flödesdiagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

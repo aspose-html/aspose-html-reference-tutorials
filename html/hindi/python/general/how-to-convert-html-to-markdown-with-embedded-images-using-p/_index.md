@@ -38,10 +38,6 @@ title: Python का उपयोग करके एम्बेडेड छ�
 url: /hi/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को markdown में एम्बेडेड इमेजेज़ के साथ Python का उपयोग करके कैसे कनवर्ट करें
 
 यदि आपको **convert HTML to markdown** की आवश्यकता है जबकि हर इमेज को संरक्षित रखना है, तो यह गाइड आपको ठीक‑ठीक बताता है कि कैसे करना है। कन्वर्ज़न इंजन को इमेजेज़ को Base64 के रूप में एम्बेड करने के लिए कॉन्फ़िगर करके, आप एक सिंगल, सेल्फ‑कंटेन्ड `.md` फ़ाइल प्राप्त करते हैं जो हर जगह काम करती है—GitHub READMEs से लेकर स्टैटिक साइट जेनरेटर्स तक।
@@ -207,8 +203,3 @@ code YOUR_DIRECTORY/page.md   # VS Code preview
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Create PDF from Markdown using Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

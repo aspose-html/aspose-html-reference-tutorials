@@ -50,10 +50,6 @@ title: 将本地HTML文件转换为PDF – 完整Java指南
 url: /zh/java/conversion-html-to-other-formats/convert-local-html-file-to-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将本地 HTML 文件转换为 PDF – 完整 Java 指南
 
 是否曾经需要在 Java 应用程序中 **将本地 HTML 文件转换为 PDF**，但不知从何入手？你并不是唯一遇到这种情况的人。无论是构建报表工具、发票生成器，还是仅仅需要归档网页，将静态 HTML 转换为精美的 PDF 都是常见需求。  
@@ -220,8 +216,3 @@ Conversion completed: output.pdf
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [在 Aspose.HTML 中配置环境以进行 HTML 转 PDF](/html/english/java/configuring-environment/)
 - [设置 PDF 页面大小 - 在 Java 中将 HTML 转 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

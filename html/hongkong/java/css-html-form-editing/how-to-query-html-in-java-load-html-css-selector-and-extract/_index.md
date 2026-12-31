@@ -21,10 +21,6 @@ title: 如何在 Java 中查詢 HTML – 載入 HTML、CSS 選擇器，並提取
 url: /zh-hant/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中查詢 HTML – 完整功能教學
 
 有沒有想過 **how to query html** 從本機檔案使用純 Java？也許你正在建立價格監控器、內容爬蟲，或只是需要從電子書中抓取章節標題。依我的經驗，最大的障礙不是函式庫，而是要找出正確的載入、選取與擷取資料的組合，否則會讓人抓狂。  
@@ -164,10 +160,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## 加分：視覺概覽（圖片）
 
-![how to query html 圖解：載入 → CSS selector → XPath 抽取](https://example.com/images/query-html-diagram.png "how to query html 圖解")
-
-*Alt 文字包含主要關鍵字，符合圖片 SEO 要求。*
-
 ## 結論
 
 我們剛剛介紹了在 Java 中使用 Aspose.HTML **how to query html**——從 **load html java**、透過 **css selector java**、再到使用 XPath **how to extract headings**，最後 **select by data attribute**。完整範例在數秒內執行完畢，列印計數，甚至列出每個標題，讓你即時驗證結果。
@@ -181,8 +173,3 @@ Heading 2: Chapter 2 – Getting Started
 * **Combine with Selenium** 結合 Selenium 處理需要 JavaScript 執行的動態頁面。  
 
 祝程式開發愉快，願你的 HTML 查詢永遠返回所需資料！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

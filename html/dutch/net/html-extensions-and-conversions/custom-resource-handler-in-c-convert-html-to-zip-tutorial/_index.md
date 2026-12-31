@@ -24,10 +24,6 @@ title: 'Aangepaste resourcehandler in C# – Tutorial: HTML naar ZIP converteren
 url: /nl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – HTML naar ZIP converteren in C#
 
 Heb je je ooit afgevraagd hoe je met een **custom resource handler** van ruwe HTML rechtstreeks naar een ZIP‑bestand kunt gaan? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een HTML‑pagina met zijn assets moeten bundelen zonder de schijf te vervuilen met tijdelijke bestanden. Het goede nieuws? Met Aspose.HTML kun je alles in het geheugen doen, en de truc zit in een aangepaste resource handler.
@@ -223,10 +219,3 @@ Klaar voor de volgende stap? Probeer CSS en afbeeldingen in je HTML in te sluite
 --- 
 
 *Afbeelding die de stroom van een custom resource handler die HTML naar een ZIP‑bestand omzet illustreert.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

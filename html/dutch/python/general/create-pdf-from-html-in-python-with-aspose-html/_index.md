@@ -47,10 +47,6 @@ title: PDF genereren vanuit HTML in Python met Aspose.HTML
 url: /nl/python/general/create-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PDF van HTML in Python met Aspose.HTML
 
 Als je **PDF van HTML wilt maken** in een Python‑project, leidt deze gids je door het volledige proces. Of je nu facturen, rapporten of statische documentatie genereert, je ziet een complete, productie‑klare oplossing die een HTML‑bestand omzet in een PDF‑bestand in slechts een paar regels code.
@@ -83,7 +79,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 
 # Install the Aspose.HTML package
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het `aspose-html`‑pakket bundelt de native binaries die nodig zijn voor **html to pdf python** conversie, dus er zijn geen extra systeem‑bibliotheken nodig.
@@ -250,8 +246,6 @@ Converter.convert(html_doc, "output.pdf")
 
 Hieronder staat een compacte versie die je kunt kopiëren‑en‑plakken in één enkel bestand. Het bevat licentie‑afhandeling, basis‑URL‑configuratie en aangepaste PDF‑opties — alle ingrediënten die je nodig hebt voor een robuuste **html to pdf python** oplossing.
 
-
-
 ## Wat je hierna zou moeten leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -259,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF maken van HTML in Java – Complete stap‑voor‑stap gids](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [PDF maken van HTML – C# stap‑voor‑stap gids](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

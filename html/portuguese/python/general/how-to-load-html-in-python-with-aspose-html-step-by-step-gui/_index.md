@@ -51,10 +51,6 @@ title: Como carregar HTML em Python com Aspose.HTML – guia passo a passo
 url: /pt/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como carregar HTML em Python com Aspose.HTML – guia passo a passo
 
 Se você está procurando **como carregar html** em um projeto Python, chegou ao lugar certo. Este tutorial mostra como ler um arquivo HTML python, criar um documento HTML e converter uma string HTML em um objeto utilizável com Aspose.HTML. Ao final, você terá um script totalmente funcional que pode lidar com arquivos locais e marcação bruta sem dependências extras.
@@ -66,7 +62,7 @@ Trabalhar com HTML em Python costuma significar lidar com várias bibliotecas ou
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou mais recente instalado.
-* Pacote `aspose.html` (instale via `pip install aspose-html`).
+* Pacote `aspose.html` (instale via `pip install aspose-html-net`).
 * Um arquivo HTML de exemplo (por exemplo, `index.html`) em um diretório conhecido.
 * Familiaridade básica com o sistema de importação do Python.
 
@@ -78,7 +74,7 @@ A primeira coisa que você precisa fazer é tornar as classes do Aspose.HTML dis
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument
@@ -271,8 +267,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

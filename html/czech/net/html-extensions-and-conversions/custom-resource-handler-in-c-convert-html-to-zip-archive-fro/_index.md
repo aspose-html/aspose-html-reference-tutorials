@@ -24,12 +24,6 @@ title: Vlastní manipulátor zdrojů v C# – Převod HTML do ZIP archivu z pam�
 url: /cs/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní manipulátor zdrojů – Převod HTML do ZIP archivu z paměti
 
 Už jste někdy potřebovali **custom resource handler**, který zachytí každý obrázek, CSS soubor nebo skript, který HTML stránka načítá, a pak vše zabalí do ZIPu, aniž byste se dotkli disku? Nejste v tom sami. V mnoha scénářích web‑automatizace nebo šablonování e‑mailů chcete celou stránku zabalit do jediného přenosného balíčku a raději vše uchováte v RAM pro rychlost a bezpečnost.
@@ -266,8 +260,3 @@ Vyzkoušejte to – zaměňte `YOUR_DIRECTORY/input.html` za libovolnou stránku
 ---
 
 *Připravený posunout se dál?* Dále prozkoumejte, jak **convert HTML to PDF** pomocí Aspose.HTML, nebo experimentujte s šifrováním ZIP pro zvýšenou bezpečnost. Možnosti jsou neomezené, když ovládáte streaming v paměti v C#. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

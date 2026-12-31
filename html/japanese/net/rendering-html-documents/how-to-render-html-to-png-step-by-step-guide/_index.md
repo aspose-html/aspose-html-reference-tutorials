@@ -20,10 +20,6 @@ title: HTMLをPNGに変換する方法 – ステップバイステップガイ�
 url: /ja/net/rendering-html-documents/how-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG にレンダリングする方法 – 完全 C# チュートリアル
 
 ブラウザを手動で起動せずに **HTML をレンダリングする方法** を画像ファイルにしたいと思ったことはありませんか？メール用のサムネイルを生成したり、コンプライアンスのためにページをアーカイブしたり、動的レポートを共有可能な画像に変換したりする必要があるかもしれません。理由は何であれ、数行の C# コードでプログラム的に実現できるという朗報があります。
@@ -250,8 +246,3 @@ A: はい、SVG 要素はネイティブにレンダリングされ、最終的�
 次のステップは？`ImageFormat.Jpeg` に切り替えてファイルサイズを削減したり、`Width = 1200` で高解像度のソーシャルプレビューを作ったり、ASP.NET エンドポイントに組み込んでオンデマンドでスクリーンショットを返す API を作ったりしてみてください。基本をマスターすれば、可能性は無限です。
 
 質問や面白い活用例があればコメントで教えてください—快適なレンダリングを！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

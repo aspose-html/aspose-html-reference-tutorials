@@ -23,10 +23,6 @@ title: Comment définir le DPI dans le bac à sable Aspose.HTML – Guide comple
 url: /fr/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le DPI dans le bac à sable Aspose.HTML – Guide complet Java
 
 Vous vous êtes déjà demandé **comment définir le DPI** lors du rendu d’une page web avec Aspose.HTML ? Vous n’êtes pas le seul. Dans de nombreux scénarios de test, il faut que la mise en page corresponde à une densité d’écran précise — pensez aux PDF prêts à imprimer ou aux captures d’écran haute résolution. La bonne nouvelle, c’est que le bac à sable Aspose.HTML vous permet de contrôler le DPI, la taille du viewport et même la chaîne user‑agent, le tout dans un seul paquet pratique.
@@ -235,8 +231,3 @@ Expérimentez avec différentes valeurs de DPI, combinaisons de viewport et user
 - **Spoofing du User‑Agent** – découvrez comment certains sites livrent un balisage alternatif selon la chaîne d’agent.
 
 Des questions ou un cas difficile ? Laissez un commentaire, et résolvons-le ensemble. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

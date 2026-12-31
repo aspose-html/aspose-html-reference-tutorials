@@ -34,10 +34,6 @@ title: Python에서 HTML을 PDF로 변환할 때 리소스를 제한하는 방�
 url: /ko/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환할 때 리소스 제한하는 방법 (Python)
 
 HTML‑to‑PDF 변환 중에 **리소스를 제한하는 방법**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 리소스 처리를 구성하면 깊은 링크를 따라가거나 큰 이미지 다운로드, 무한 스크립트 실행을 방지할 수 있어 변환을 빠르고 예측 가능하게 유지합니다.
@@ -55,7 +51,7 @@ HTML‑to‑PDF 변환 중에 **리소스를 제한하는 방법**이 필요하�
 ## 단계 1: Aspose.HTML 패키지 설치
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` 패키지는 문서를 로드하고, 구성하며, 저장하는 데 사용되는 클래스를 제공합니다. 한 번 설치하면 이후 모든 import를 만족합니다.
@@ -138,7 +134,7 @@ PDF 뷰어에서 `big_page.pdf`를 열어 보세요. 원본 페이지 레이아�
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - [C#에서 HTML 저장 방법 – 사용자 정의 리소스 핸들러를 활용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [스타일 텍스트가 포함된 HTML 문서 생성 및 PDF 내보내기 – 전체 가이드](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

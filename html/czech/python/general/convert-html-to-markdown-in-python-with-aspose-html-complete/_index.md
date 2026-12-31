@@ -36,10 +36,6 @@ title: Převod HTML na Markdown v Pythonu s Aspose.HTML – kompletní průvodce
 url: /cs/python/general/convert-html-to-markdown-in-python-with-aspose-html-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown v Pythonu s Aspose.HTML – kompletní průvodce
 
 Pokud potřebujete **převést HTML na Markdown** v Pythonu, tento tutoriál poskytuje připravené řešení k okamžitému spuštění. Uvidíte, jak **exportovat HTML jako Markdown**, nakonfigurovat **max depth** pro zpracování zdrojů a **uložit markdown soubor** bez dalších nástrojů.
@@ -68,7 +64,7 @@ Kód funguje na Windows, macOS i Linuxu, pokud je k dispozici balíček Aspose.H
 Aspose.HTML poskytuje čisté Python API, které abstrahuje logiku převodu. Nainstalujte jej pomocí pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Spuštěním tohoto příkazu se do vašeho prostředí přidá balíček `aspose.html`, což zpřístupní třídy `HTMLDocument`, `MarkdownSaveOptions`, `ResourceHandlingOptions` a `Converter`.
@@ -177,8 +173,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

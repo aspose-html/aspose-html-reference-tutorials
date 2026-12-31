@@ -60,10 +60,8 @@ schemas:
   - answer: Aspose.HTML abstracts that detail. The `UseAntialiasing` flag toggles
       the built‑in high‑quality renderer; you don’t need to pick a specific algorithm.
     question: Can I control the antialiasing algorithm?
-  - answer: 'PNG supports transparency by default. Just ensure your HTML has no background
-      color set, or set `BackgroundColor = Color.Transparent` in the options. ## Next
-      Steps & Related Topics Now that you know **how to enable antialiasing** and
-      **render HTML to PNG**, you might want to explore: - **Batch conve'
+  - answer: PNG supports transparency by default. Just ensure your HTML has no background
+      color set, or set `BackgroundColor = Color.Transparent` in the options.
     question: What if I need a transparent background?
   type: FAQPage
 tags:
@@ -73,10 +71,6 @@ tags:
 title: Como habilitar antialiasing ao renderizar HTML para PNG – Guia passo a passo
 url: /pt/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-step-b/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como Habilitar Antialiasing ao Renderizar HTML para PNG – Guia Completo
 
@@ -281,7 +275,6 @@ Se encontrar algum obstáculo ou tiver ideias para extensões, sinta‑se à von
 
 ![Captura de tela mostrando saída PNG antialiasada a partir da renderização de HTML – como habilitar antialiasing](assets/antialiasing-demo.png "Como habilitar antialiasing ao renderizar HTML para PNG")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -289,8 +282,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

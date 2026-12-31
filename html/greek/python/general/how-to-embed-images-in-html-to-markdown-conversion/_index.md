@@ -43,10 +43,6 @@ title: Πώς να ενσωματώσετε εικόνες στη μετατρο
 url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες στη μετατροπή HTML‑σε‑Markdown
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε εικόνες** όταν χρειάζεται να μετατρέψετε μια ιστοσελίδα σε καθαρό Markdown; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το παραγόμενο Markdown περιέχει σπασμένους συνδέσμους εικόνων αντί για τις ίδιες τις εικόνες.  
@@ -62,7 +58,7 @@ url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 Πριν ξεκινήσουμε, βεβαιωθείτε ότι έχετε:
 
 - Python 3.8 ή νεότερη εγκατεστημένη.
-- Ένα ενεργό άδεια Aspose.HTML for Python (ή δωρεάν δοκιμή). Μπορείτε να εγκαταστήσετε το πακέτο μέσω `pip install aspose-html`.
+- Ένα ενεργό άδεια Aspose.HTML for Python (ή δωρεάν δοκιμή). Μπορείτε να εγκαταστήσετε το πακέτο μέσω `pip install aspose-html-net`.
 - Ένα δείγμα αρχείου HTML που περιέχει τουλάχιστον μία ετικέτα `<img>` (θα το ονομάσουμε `page-with-images.html`).
 - Βασική εξοικείωση με scripts Python και εικονικά περιβάλλοντα.
 
@@ -89,7 +85,7 @@ url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 Πρώτα, εγκαταστήστε τη βιβλιοθήκη αν δεν το έχετε κάνει ήδη:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv .venv`) για να διατηρήσετε τις εξαρτήσεις σας απομονωμένες. Αποτρέπει συγκρούσεις εκδόσεων με άλλα έργα.
@@ -185,14 +181,14 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHandlingOptions
 
 def convert_html_to_markdown_with_images(html
-
+```
 
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
@@ -201,8 +197,3 @@ def convert_html_to_markdown_with_images(html
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown σε Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Πώς να μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,17 +24,11 @@ title: Java에서 HTML을 쿼리하는 방법 – 이미지 URL 추출
 url: /ko/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 쿼리하기 – 이미지 URL 추출하기
 
 페이지에 있는 모든 사진을 가져오기 위해 **Java에서 HTML을 어떻게 쿼리하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자는 HTML 파일을 읽고, 이미지를 스크랩한 뒤 URL을 활용해야 할 때가 많습니다. 이 튜토리얼에서는 **HTML을 어떻게 쿼리하는지**를 보여주는 실용적인 예제를 통해 Java 방식으로 HTML 파일을 읽고 이미지 URL을 얻는 방법을 단계별로 안내합니다.
 
 우리는 Aspose.HTML for Java를 사용할 것이지만, XPath, CSS 선택자, `NodeList` 반복 등 개념은 어떤 DOM 라이브러리에도 적용됩니다. 이 가이드를 마치면 **이미지를 추출하는 방법**에 익숙해지고, **NodeList Java 반복** 방법을 알게 되며, 프로젝트에 바로 넣을 수 있는 실행 가능한 코드 스니펫을 얻게 됩니다.
-
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
 
 ---
 
@@ -185,8 +179,3 @@ Image src: images/pic2.png
 코드를 여러분의 스크래핑 요구에 맞게 자유롭게 변형해 보세요—다른 속성을 추출하거나 `<a>` 태그를 처리하거나 URL을 다운로더에 전달하는 등. 기본 패턴은 동일합니다: 로드 → 쿼리 → 반복 → 행동.
 
 질문이 있거나 멋진 활용 사례를 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

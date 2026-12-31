@@ -24,10 +24,6 @@ title: Alterar o texto h1 em MHTML com Java – Guia completo passo a passo
 url: /pt/java/editing-html-documents/change-h1-text-in-mhtml-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar o Texto h1 em MHTML com Java – Guia Completo Passo a Passo
 
 Já precisou **alterar o texto h1** dentro de um arquivo MHTML mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao tentar ajustar páginas da web arquivadas. Neste tutorial você verá exatamente como carregar um documento MHTML, modificar o elemento `<h1>` e salvar o resultado novamente, tudo com algumas linhas de Java usando Aspose.HTML. Enquanto isso, também daremos uma olhada em como **converter MHTML para HTML** e **modificar o DOM HTML** para outros casos de uso.
@@ -203,15 +199,8 @@ Aspose.HTML fornece um DOM completo semelhante ao dos navegadores, que é mais p
 
 ## Visão Geral Visual
 
-![change h1 text example](https://example.com/images/change-h1-text.png "Diagram showing before/after of h1 text in MHTML")
-
 *Texto alternativo da imagem: exemplo de alteração de texto h1* – esta imagem ilustra o cabeçalho antes e depois da execução do código Java.
 
 ## Conclusão
 
 Agora você sabe como **alterar o texto h1** dentro de um arquivo MHTML, como **converter MHTML para
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

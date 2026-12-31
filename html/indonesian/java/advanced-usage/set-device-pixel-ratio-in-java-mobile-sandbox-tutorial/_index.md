@@ -53,10 +53,6 @@ title: Dapatkan judul halaman java – tutorial mengatur device pixel ratio di s
 url: /id/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan judul halaman java – atur rasio piksel perangkat dalam tutorial sandbox Java
 
 Pernah perlu **set device pixel ratio** saat menguji situs responsif di Java? Anda bukan satu-satunya. Banyak pengembang mengalami kesulitan ketika halaman terlihat sempurna di desktop tetapi rusak di ponsel high‑DPI. Kabar baik? Dengan sandbox Aspose.HTML Anda dapat meniru iPhone X (atau perangkat apa pun) langsung dari kode Java Anda—tanpa browser.
@@ -222,8 +218,6 @@ J: Setiap instance `Sandbox` terisolasi, tetapi Anda sebaiknya menghindari berba
 
 ## Gambaran visual
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram yang menunjukkan set device pixel ratio dalam sandbox seluler](https://example.com/images/sandbox-diagram.png "diagram set device pixel ratio")
 
 *Ilustrasi di atas memetakan alur dari mengonfigurasi `SandboxOptions` (termasuk **set screen width height** dan **set device pixel ratio**) hingga memuat URL dan mengekstrak judul.*
@@ -247,10 +241,3 @@ Selamat coding, semoga tata letak seluler Anda selalu tampak tajam—tidak pedul
 - [Dapatkan Judul Html Java Render Halaman Dalam Sandbox Dengan Lebar Layar](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Buat Panduan Lengkap Sandbox Aspose Html Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Set Device Pixel Ratio Di Java Panduan Lengkap](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

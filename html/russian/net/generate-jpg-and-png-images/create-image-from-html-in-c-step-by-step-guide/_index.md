@@ -24,10 +24,6 @@ title: Создание изображения из HTML в C# – пошаго
 url: /ru/net/generate-jpg-and-png-images/create-image-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание изображения из HTML – Полный C#‑урок
 
 Когда‑то вам нужно **создать изображение из HTML**, но вы не знали, какая библиотека справится без лишних проблем? Вы не одиноки. Многие разработчики сталкиваются с тем, что при попытке отрисовать крошечный текст или точные макеты в PNG получают размытый результат. Хорошая новость: с Aspose.HTML вы можете **преобразовать HTML в изображение** одним чистым вызовом — без дополнительной настройки.
@@ -218,8 +214,3 @@ class Program
 Счастливого кодинга, и пусть ваши скриншоты всегда будут пиксельно‑идеальными! 
 
 ![Create image from HTML example](C:/Temp/tiny_text_hinting.png "Create image from HTML output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

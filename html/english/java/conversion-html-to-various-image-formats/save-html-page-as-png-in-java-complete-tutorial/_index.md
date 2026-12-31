@@ -22,10 +22,6 @@ title: Save HTML Page as PNG in Java – Complete Tutorial
 url: /java/conversion-html-to-various-image-formats/save-html-page-as-png-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML Page as PNG in Java – Complete Tutorial
 
 Ever needed to **save HTML page as PNG** but weren't sure where to start? You're not alone—many developers hit this snag when they need a quick screenshot of a web page for reports, thumbnails, or testing. In this guide we'll walk through **how to render HTML to PNG** using Aspose.HTML for Java, and we’ll also show you how to **set viewport size Java** so the output looks exactly like you expect.
@@ -223,10 +219,3 @@ In this tutorial we showed you **how to save HTML page as PNG** using Java, cove
 - Explore other export formats like JPEG or PDF by swapping `SaveFormat.PNG` with `SaveFormat.JPEG` or `SaveFormat.PDF`.
 
 Feel free to tweak the code, share your results, or ask questions in the comments. Happy rendering!  
-
-![Screenshot of rendered HTML saved as PNG](https://example.com/placeholder.png "save html page as png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

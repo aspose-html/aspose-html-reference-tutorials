@@ -21,10 +21,6 @@ title: 如何在 Java 中使用沙箱进行 HTML 转 PDF 转换
 url: /zh/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用沙盒进行 HTML‑to‑PDF 转换
 
 是否曾经好奇在将网页转换为 PDF 文件时 **how to use sandbox**？你并非唯一——许多 Java 开发者在 CSS @media 规则忽略他们设置的尺寸，或远程站点阻止默认 user‑agent 时会遇到障碍。好消息是，沙盒为你提供了一个受控环境，你可以自行决定屏幕尺寸、DPI，甚至时区，确保生成的 PDF 完全符合预期。
@@ -187,8 +183,6 @@ public class SandboxTutorial {
 
 ## 可视化概览
 
-![展示如何使用沙盒进行 HTML‑to‑PDF 转换的示意图](https://example.com/placeholder.png "how to use sandbox 示意图")
-
 *该图展示了流程：Java 代码 → SandboxOptions → DocumentSandbox → Converter → PDF。*
 
 ---
@@ -199,8 +193,3 @@ public class SandboxTutorial {
 - **Convert HTML to PDF** 安全地进行转换，不受宿主操作系统的副作用影响。  
 - **Generate PDF from HTML** 使用自定义 **set user agent** 字符串，以应对对内容进行访问控制的站点。  
 - 处理缺少字体等边缘情况，Java  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

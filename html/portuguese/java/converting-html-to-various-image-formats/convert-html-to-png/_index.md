@@ -39,10 +39,6 @@ url: /pt/java/converting-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTML para Imagem: Converter HTML para PNG com Aspose.HTML
 
 Nos serviços web modernos em Java, a conversão **java html to image** é uma necessidade frequente — seja para gerar miniaturas, arquivar páginas web ou criar gráficos prontos para e‑mail. O Aspose.HTML para Java oferece um motor puro‑Java, de alta fidelidade, que permite renderizar qualquer documento HTML e exportá‑lo diretamente como uma imagem PNG sem usar um navegador. Neste tutorial você verá exatamente como realizar a conversão, quais opções podem ser ajustadas e como evitar armadilhas comuns.
@@ -76,67 +72,55 @@ O processo de conversão consiste em três etapas principais: carregar o HTML em
 ### Importar Pacotes
 
 As classes `HTMLDocument`, `ImageSaveOptions` e `ImageFormat` são o núcleo da API de conversão. `HTMLDocument` é o objeto de nível superior do Aspose.HTML que representa um único arquivo HTML na memória. `ImageSaveOptions` define parâmetros para salvar a imagem renderizada, como formato e resolução. `ImageFormat` enumera os formatos de imagem suportados, como PNG e JPEG. `Converter` fornece métodos estáticos para executar a conversão real de HTML‑para‑imagem.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### Preparar o Conteúdo HTML
 
 Você pode fornecer HTML bruto, lê‑lo de um arquivo ou apontar para uma URL ativa. Neste exemplo escrevemos uma string HTML simples em `document.html` para clareza.  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### Salvar o HTML em um Arquivo (Opcional)
 
 `java.io.FileWriter` grava dados de caracteres em um arquivo usando um stream.  
 Persistir o HTML em um arquivo facilita a depuração de problemas de renderização.  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
-```
 ```
 
 ### Inicializar um Documento HTML
 
 `HTMLDocument` carrega e analisa um arquivo HTML para renderização.  
 Crie uma instância de `HTMLDocument` a partir do arquivo que você acabou de salvar. Esse objeto analisa a marcação, constrói o DOM e prepara os recursos para renderização.  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### Converter HTML para PNG
 
 `ImageSaveOptions` configura propriedades da imagem de saída, como formato e DPI. `Converter` realiza a conversão de um `HTMLDocument` para o arquivo de imagem especificado.  
 Configure `ImageSaveOptions` – você pode definir DPI, cor de fundo e formato de saída. Em seguida, chame `document.save` com a opção PNG.  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### Limpeza
 
 `dispose()` libera os recursos nativos mantidos pela instância `HTMLDocument`.  
 Descarte o `HTMLDocument` para liberar recursos nativos e fechar quaisquer streams abertos.  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 Parabéns! Você agora tem a conversão **java html to image** funcionando em sua aplicação Java. O PNG gerado pode ser armazenado, enviado via HTTP ou incorporado em relatórios.
@@ -172,19 +156,12 @@ Este guia demonstrou um fluxo completo de **java html to image** usando Aspose.H
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-06-04  
+**Testado com:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 
 - [HTML to Image Java – Converter HTML para TIFF com Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Converter Html Para Webp Guia Completo Java com Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Convertendo HTML para Vários Formatos de Imagem](/html/java/converting-html-to-various-image-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

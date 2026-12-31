@@ -72,10 +72,6 @@ title: जावा में वेबपेज को पीडीएफ म�
 url: /hi/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में वेबपेज को PDF में बदलें – Aspose HTML गाइड
 
 क्या आपको कभी **वेबपेज को PDF में बदलें** की जरूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी आपको सूक्ष्म नियंत्रण देगी? आप अकेले नहीं हैं। जावा इकोसिस्टम में, Aspose.HTML काम को आसान बनाता है, जिससे आप पेज साइज, ओरिएंटेशन, मार्जिन, और यहां तक कि रास्टर रिज़ॉल्यूशन को कुछ ही कोड लाइनों से निर्धारित कर सकते हैं।
@@ -96,8 +92,6 @@ url: /hi/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-as
 > **Pro tip:** यदि आप कॉरपोरेट प्रॉक्सी के पीछे हैं, तो `-Dhttp.proxyHost` और `-Dhttp.proxyPort` JVM विकल्प सेट करें ताकि Aspose पेज को फेच कर सके।
 
 ## चरण‑दर‑चरण कार्यान्वयन
-
-नीचे हम समाधान को तार्किक चरणों में विभाजित करेंगे। प्रत्येक चरण एक H2 हेडिंग में लिपटा है, और कम से कम एक H2 में **primary keyword** शामिल है ताकि SEO पूरा हो सके।
 
 ### 1. प्रोजेक्ट सेट अप करें और Aspose.HTML डिपेंडेंसी जोड़ें
 
@@ -261,8 +255,3 @@ public class ConvertWithOptions {
 - [HTML को PDF में बदलें जावा - Aspose.HTML के साथ पेज मार्जिन सेट करें](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [जावा में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [HTML को PDF में बदलें जावा – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

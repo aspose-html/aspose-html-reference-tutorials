@@ -36,10 +36,6 @@ title: 'Aspose HTML Python: ladda HTML-dokument med begränsade resurser'
 url: /sv/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: ladda HTML-dokument samtidigt som du begränsar resurser
 
 Om du behöver **ladda ett HTML-dokument med Aspose HTML Python**, visar den här guiden en komplett, färdig‑att‑köra lösning. Du får se hur du konfigurerar biblioteket så att nästlade resurser stoppar efter ett definierat djup, vilket **förhindrar oändlig rekursion** när en sida refererar till sig själv upprepade gånger.
@@ -61,7 +57,7 @@ I slutet av artikeln kommer du att:
 
 | Krav | Hur man uppfyller |
 |------|-------------------|
-| Aspose.HTML för Python‑paket | `pip install aspose-html` |
+| Aspose.HTML för Python‑paket | `pip install aspose-html-net` |
 | Giltig licensfil (valfritt för utvärdering) | Placera `Aspose.Total.lic` i projektets rot eller ställ in licensen programatiskt. |
 | En HTML‑fil att testa | Spara en enkel `input.html` i en mapp du kan referera till, t.ex. `./samples/input.html`. |
 | Grundläggande Python‑kunskaper | Denna tutorial förutsätter att du kan köra ett skript från kommandoraden. |
@@ -175,8 +171,3 @@ Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som
 - [Ladda HTML-dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Ladda HTML-dokument från URL i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Ladda HTML-dokument från ström med Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

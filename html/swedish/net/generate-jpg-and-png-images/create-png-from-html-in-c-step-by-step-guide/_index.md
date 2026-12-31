@@ -23,10 +23,6 @@ title: Skapa PNG från HTML i C# – Steg‑för‑steg guide
 url: /sv/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG från HTML i C# – Komplett programmeringshandledning
 
 Har du någonsin behövt **create PNG from HTML** i en .NET‑applikation men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på den muren när de försöker omvandla en webbsida till en bitmap för e‑post, rapporter eller miniatyrbilder. Den goda nyheten är att med Aspose.HTML kan du rendera HTML till PNG på bara några kodrader, och du får också möjlighet att **convert HTML to image** med högkvalitativ kantutjämning och texthintning.
@@ -49,8 +45,6 @@ dotnet add package Aspose.HTML
 ```
 
 Det är allt—inga extra inhemska binärer eller systemomfattande installationer krävs.
-
-![Resultat-PNG-bild som skapades från HTML – create png from html](placeholder.png "Resultat-PNG-bild som skapades från HTML – create png from html")
 
 *(alt‑text: “Resultat-PNG-bild som skapades från HTML – create png from html”)*
 
@@ -186,8 +180,3 @@ Vad blir nästa steg? Prova att experimentera med de sekundära nyckelorden vi i
 - **Save HTML as PNG** samtidigt som du bevarar transparens för överlagrade grafik.
 
 Varje variation bygger på samma kärnkod, så du kan snabbt anpassa dig. Om du stöter på problem—som att externa resurser inte laddas eller minnesökningar—referera tillbaka till tabellen med kantfall ovan. Lycka till med renderingen, och må dina PNG‑filer alltid vara pixelperfekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

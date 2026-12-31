@@ -24,10 +24,6 @@ title: Lấy Style Đã Tính Toán trong Java – Hướng Dẫn Toàn Diện
 url: /vi/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Computed Style trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **get computed style** của một phần tử nhưng không chắc nên gọi API nào không? Bạn không phải là người duy nhất—nhiều nhà phát triển Java gặp khó khăn này khi làm việc với HTML động.  
@@ -208,8 +204,3 @@ Tiếp theo, bạn có thể muốn:
 Hãy tự do thử nghiệm—đổi selector, thay đổi CSS, hoặc kết nối kết quả vào một pipeline xử lý lớn hơn. API đủ linh hoạt cho các script nhanh hoặc ứng dụng đầy đủ.
 
 Chúc lập trình vui vẻ, và hy vọng các kiểu của bạn luôn được tính toán chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: PDF létrehozása HTML‑ből – Teljes Aspose HTML‑PDF útmutató
 url: /hu/python/general/create-pdf-from-html-complete-aspose-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből – Teljes Aspose HTML‑ból PDF‑be útmutató
 
 Valaha is szükséged volt **PDF létrehozására HTML‑ből**, de nem tudtad, melyik könyvtár tudja megoldani a feladatot milliónyi függőség nélkül? Nem vagy egyedül. Sok web‑alkalmazás esetében—gondolj számlákra, jelentésekre vagy statikus weboldal pillanatképekre—szeretnéd **HTML‑t PDF‑ként menteni** menet közben, és az Aspose HTML konverterrel ez gyerekjáték.
@@ -67,7 +63,7 @@ Ebben a **HTML‑ból PDF‑be tutorialban** végigvezetünk minden szükséges 
 > Pro tipp: Ha Windows‑t használsz, először telepítsd a **pythonnet** csomagot; ez hidat képez a Python és az Aspose által használt .NET alaprendszer között.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Miután a követelmények rendezve vannak, vágjunk bele.
@@ -271,8 +267,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [PDF létrehozása HTML‑ből az Aspose.HTML for Java segítségével – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java-ban](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

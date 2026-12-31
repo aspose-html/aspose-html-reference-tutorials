@@ -22,10 +22,6 @@ title: JavaでHTMLを読み込む方法 – CSSカラー抽出を含む完全ガ
 url: /ja/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをロードする方法 – CSSカラー抽出の完全ガイド
 
 Ever wondered **how to load html** in a Java application and then pull out a style like the text color? You're not the only one. Many developers hit a wall when they need to read an HTML file, walk the DOM, and ask “what color am I really seeing?” without opening a browser.  
@@ -184,8 +180,3 @@ HTML のロードと CSS 値の取得をマスターしたので、コードを�
 自由に試してみてください – API はほぼすべての静的解析タスクに対応できる柔軟性があります。
 
 **質問やクールなユースケースがありますか？** 下にコメントを残すか、スニペットを保管している GitHub リポジトリで issue を開いてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Сохранение HTML в ZIP и рендеринг HTML в PNG – �
 url: /ru/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить HTML в ZIP и преобразовать HTML в PNG – Полное руководство на C#
 
 Когда‑нибудь вам нужно было **save HTML to ZIP**, но вы не были уверены, как полностью выполнить процесс в памяти и при этом получить аккуратный архив? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда пытаются упаковать веб‑активы, не записывая их на диск дважды.  
@@ -264,8 +260,3 @@ All operations completed. Verify the ZIP and PNG files.
 | **Can I add multiple HTML files to the same ZIP?** | Absolutely. Just create additional `HTMLDocument` instances and call `Save(zipHandler)` for each. Each call creates a new entry with the document’s original filename. |
 | **What if my HTML references external images?** | Ensure those images are reachable via relative paths and that you copy them into the zip before rendering, or embed them as base‑64 data URIs. |
 | **Is the `Font` class cross‑platform?** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

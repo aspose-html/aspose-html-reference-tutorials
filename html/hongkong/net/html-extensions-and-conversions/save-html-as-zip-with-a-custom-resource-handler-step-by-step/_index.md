@@ -22,10 +22,6 @@ title: 將 HTML 儲存為 ZIP 並使用自訂資源處理程式 – 逐步指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 儲存為 ZIP – 完整教學
 
 有沒有需要 **將 HTML 儲存為 ZIP**，以便一次性打包整個頁面及其圖片、CSS 與腳本的情況？也許你在開發一個爬蟲要歸檔文章，或只是想為使用者提供一個快速的「下載 HTML 為 ZIP」按鈕。無論哪種情況，你大概都在想如何在不寫上千行檔案 I/O 程式碼的前提下完成這件事。
@@ -231,8 +227,3 @@ class Program
 *圖片替代文字:* **保存 HTML 為 ZIP 工作流程圖**
 
 如果你覺得本教學有幫助，歡迎留言、分享給同事，或在你保存工具腳本的 repo 上加星。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

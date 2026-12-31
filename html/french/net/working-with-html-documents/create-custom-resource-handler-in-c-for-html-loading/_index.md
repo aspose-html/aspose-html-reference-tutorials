@@ -52,10 +52,6 @@ title: Créer un gestionnaire de ressources personnalisé en C# pour le chargeme
 url: /fr/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un gestionnaire de ressources personnalisé en C# pour le chargement HTML
 
 Si vous devez **créer un gestionnaire de ressources personnalisé** pour les fichiers HTML, ce guide vous montre exactement comment faire. Vous apprendrez à intercepter les images, les CSS et d’autres actifs lors du chargement d’un document HTML, en utilisant `HTMLLoadOptions` et un flux basé sur la mémoire.
@@ -294,8 +290,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer du HTML à partir d’une chaîne en C# – Guide du gestionnaire de ressources personnalisé](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Gestionnaire de ressources personnalisé en C# – Tutoriel de conversion HTML en ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Hogyan korlátozhatjuk a beágyazott erőforrásokat az Aspose.HTML for P
 url: /hu/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk a beágyazott erőforrások számát az Aspose.HTML for Python
 
 Ha **korlátozni szeretné a beágyazott erőforrásokat** egy nagy HTML oldal betöltése közben, ez az útmutató megbízható módot mutat be a mély rekurzió leállítására az Aspose.HTML for Python segítségével. A `ResourceHandlingOptions` beállításával megakadályozhatja, hogy a parser végtelen kereteket, iframe‑eket vagy CSS‑importokat kövessen, amelyek egyébként a memóriahasználatot felrobbantanák.
@@ -51,7 +47,7 @@ Ez a bemutató mindent lefed, amit tudnia kell: a szükséges importálásokat, 
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* A **Aspose.HTML for Python via .NET** csomag (`aspose.html`) telepítve (`pip install aspose-html`).
+* A **Aspose.HTML for Python via .NET** csomag (`aspose.html`) telepítve (`pip install aspose-html-net`).
 * A betölteni kívánt HTML fájl helyi másolata (pl. `large_page.html`).
 * Alapvető ismeretek a Python kivételkezelésről.
 
@@ -60,7 +56,7 @@ Ez a bemutató mindent lefed, amit tudnia kell: a szükséges importálásokat, 
 Először telepítse a könyvtárat, ha még nem tette meg:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ezután importálja a szükséges osztályokat. A `ResourceHandlingOptions` osztály a **beágyazott erőforrások korlátozásához** kulcsfontosságú, míg az `HTMLDocument` végzi a tényleges betöltést.
@@ -199,8 +195,3 @@ Ha a fájl nem található vagy más hiba lép fel, a szkript a kivétel üzenet
 Most már tudja, hogyan **korlátozhatja a beágyazott erőforrásokat** HTML betöltésekor az Aspose.HTML for Python használatával. A `ResourceHandlingOptions` objektum létrehozásával, a `max_handling_depth` beállításával és az `HTMLDocument`-nek átadásával megvédi alkalmazását a szabadon futó rekurziótól, miközben a szükséges erőforrásokat is kezeli. Igazítsa a mélységet a teljesítmény‑ és teljességi igényeihez, és kombinálja ezt a technikát az Aspose.HTML egyéb funkcióival a teljes körű HTML feldolgozási csővezetékekhez.
 
 Készen áll további HTML feldolgozására? Kísérletezzen a `ResourceLoadingMode` használatával, hogy szabályozza a képek és szkriptek letöltését, vagy kapcsolja a betöltött dokumentumot a PDF konverziós API-hoz az automatikus jelentéskészítéshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

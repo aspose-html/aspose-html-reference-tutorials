@@ -41,10 +41,6 @@ url: /ru/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать CSS: продвинутое внешнее редактирование CSS с Aspose.HTML для Java
 
 ## Введение
@@ -179,11 +175,3 @@ A: Конечно. Сформируйте строку CSS в Java на осно
 - [Добавить CSS в HTML‑документы с Aspose.HTML для Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Как добавить CSS — встроенный CSS в HTML‑документы в Aspose.HTML для Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Продвинутые техники расширения CSS с Aspose.HTML для Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 HTML을 압축하는 방법 – 완전 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 Zip하는 방법 – 완전 단계별 가이드
 
 C# 애플리케이션에서 외부 압축 도구를 사용하지 않고 **HTML을 zip하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 파일과 그 자산(CSS, 이미지, 스크립트)을 하나의 아카이브로 묶어 쉽게 전송해야 할 때 난관에 부딪히곤 합니다.  
@@ -236,8 +232,3 @@ HTML successfully saved as zip.
 이제 이 패턴을 웹 API, 데스크톱 유틸리티, 혹은 오프라인 사용을 위한 문서를 자동으로 패키징하는 빌드 파이프라인에 통합할 수 있습니다. 더 나아가고 싶다면 ZIP에 암호화를 추가하거나 여러 HTML 페이지를 하나의 아카이브로 결합해 전자책을 생성해 보세요.
 
 HTML 압축, 예외 상황 처리, 혹은 다른 .NET 라이브러리와의 통합에 대해 더 궁금한 점이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Как sandbox JavaScript – Полное руководство по As
 url: /ru/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изолировать JavaScript – полное руководство Aspose.HTML
 
 Когда‑то задавались вопросом **как изолировать JavaScript**, чтобы вредоносные скрипты не могли пробить дыры в вашей системе? Вы не одиноки. Во многих конвейерах веб‑автоматизации или обработки HTML необходимо позволить странице выполнять свои скрипты, но при этом удерживать их в рамках — без сетевых запросов, бесконечных циклов и неожиданного изменения размеров экрана. Это руководство показывает, как именно это сделать, и также отвечает на связанный вопрос **как выполнить JavaScript в песочнице** с использованием библиотеки Aspose.HTML для Java.
@@ -93,7 +89,6 @@ Aspose.HTML поддерживает **более 50** форматов ввод
 `HtmlLoadOptions` — класс, хранящий настройки, используемые при загрузке HTML‑документа.  
 Методы `setScreenWidth` и `setScreenHeight` задают размеры viewport для изолированной страницы.  
 Класс `Sandbox` — контейнер безопасности Aspose.HTML, который изолирует JavaScript, ограничивает таймеры и блокирует внешние ресурсы.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -115,19 +110,16 @@ public class SandboxJsDemo {
         // ③ Привязать песочницу к параметрам загрузки
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## Шаг 2: загрузить HTML‑документ внутри песочницы
 
 Теперь, когда песочница готова, можно загрузить ваш HTML‑файл. Aspose.HTML разберёт разметку, запустит лёгкий JavaScript‑движок и выполнит скрипты, соблюдая правила песочницы.
 
 `HTMLDocument` представляет HTML‑документ в памяти, которым можно манипулировать через DOM‑API.  
-```text
 ```java
         // ④ Загрузить HTML‑файл, используя параметры с песочницей
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## Шаг 3: взаимодействовать с обработанным DOM
@@ -135,20 +127,16 @@ public class SandboxJsDemo {
 После выполнения скриптов DOM отражает любые изменения, внесённые страницей — обновления заголовка, модификации элементов или даже сгенерированную разметку. Теперь вы можете запрашивать документ так же, как в браузере.
 
 Объект `document`, предоставляемый песочницей, следует стандартному W3C DOM API, позволяя использовать `getElementById`, `querySelectorAll` и другие знакомые методы.  
-```text
 ```java
         // ⑤ Доступ к DOM после выполнения скриптов (например, чтение заголовка страницы)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
 ```
-```
 
 Ожидаемый вывод:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Если ваша страница изменяет другие элементы, вы можете обходить их через `document.getElementById`, `document.querySelectorAll` и т.д., всё это безопасно ограничено песочницей.
@@ -158,7 +146,6 @@ Title after script execution: Welcome to My Dynamic Page
 Часто требуется сохранить преобразованную разметку для дальнейшей обработки — например, для конвертации в PDF или SEO‑анализа. Aspose.HTML делает это в одну строку.
 
 Метод `save` записывает DOM из памяти обратно в файл, сохраняя исходную кодировку и окончания строк.  
-```text
 ```java
         // ⑥ Сохранить обработанный DOM в новый файл
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -167,7 +154,6 @@ Title after script execution: Welcome to My Dynamic Page
     }
 }
 ```
-```
 
 Открыв `output.html`, вы увидите ту же структуру, что и в `input.html`, но с уже применёнными изменениями, внесёнными JavaScript. Живой браузер не нужен.
 
@@ -175,20 +161,16 @@ Title after script execution: Welcome to My Dynamic Page
 
 Скомпилируйте и выполните класс:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 Вы должны увидеть две строки в консоли:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Откройте `output.html` в любом текстовом редакторе; вы заметите обновлённый тег `<title>` и любые DOM‑модификации (например, вставленные `<div>`).
@@ -204,10 +186,8 @@ Processed HTML saved to: YOUR_DIRECTORY/output.html
 Длительные скрипты могут «зависнуть» ваш конвейер. В `Sandbox` также есть возможность задать тайм‑аут:
 
 `setExecutionTimeout` задаёт максимальное время (в миллисекундах), в течение которого скрипт может работать, прежде чем будет принудительно завершён.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // миллисекунды
-```
 ```
 
 По истечении тайм‑аута движок прерывает скрипт и бросает `TimeoutException`. Перехватите его, чтобы залогировать ошибку или выполнить откат.
@@ -263,9 +243,3 @@ sandbox.setExecutionTimeout(5000); // миллисекунды
 - [Создать песочницу для HTML в Java пошаговое руководство](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Включить выполнение скриптов в Java полное руководство Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Как выполнить JavaScript в Java полное руководство](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak převést HTML na markdown s vloženými obrázky pomocí Pythonu
 url: /cs/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na markdown s vloženými obrázky pomocí Pythonu
 
 Pokud potřebujete **převést HTML na markdown** a zachovat každý obrázek, tento návod vám ukáže přesně, jak na to. Nastavením konverzního enginu tak, aby vkládal obrázky jako Base64, získáte jediný, samostatný soubor `.md`, který funguje všude – od README na GitHubu po generátory statických stránek.
@@ -198,7 +194,6 @@ Díky zvládnutí **html to markdown conversion python** nyní máte opakovateln
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -206,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Create PDF from Markdown using Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

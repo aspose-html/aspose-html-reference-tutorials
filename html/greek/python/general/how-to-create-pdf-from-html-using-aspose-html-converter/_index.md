@@ -55,10 +55,6 @@ title: Πώς να δημιουργήσετε PDF από HTML χρησιμοπο
 url: /el/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF από HTML χρησιμοποιώντας το Aspose HTML Converter
 
 Αν χρειάζεστε **να δημιουργήσετε PDF από HTML** σε ένα έργο Python, αυτός ο οδηγός παρουσιάζει τη πλήρη διαδικασία. Θα μάθετε πώς να μετατρέψετε HTML σε PDF, να αποθηκεύσετε HTML ως PDF και να αντιμετωπίσετε κοινές ειδικές περιπτώσεις με τη βιβλιοθήκη Aspose HTML Converter.
@@ -78,7 +74,7 @@ url: /el/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 Ο Aspose HTML Converter διανέμεται ως πακέτο NuGet που λειτουργεί μέσω της γέφυρας `pythonnet`. Εγκαταστήστε τα `aspose.html` και `pythonnet` με μία εντολή:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Η εκτέλεση αυτής της εντολής κατεβάζει τη βιβλιοθήκη, καταχωρίζει το .NET runtime και καθιστά διαθέσιμο το πακέτο Python `aspose.html`. Εάν αντιμετωπίσετε σφάλματα δικαιωμάτων, προσθέστε `--user` ή εκτελέστε την εντολή σε εικονικό περιβάλλον.
@@ -200,7 +196,7 @@ for filename in os.listdir(folder):
 * **Pro tip:** Χρησιμοποιείτε πάντα απόλυτες διαδρομές όταν το script εκτελείται ως προγραμματισμένη εργασία. Οι σχετικές διαδρομές μπορούν να σπάσουν εάν αλλάξει ο τρέχων φάκελος.  
 * **Pitfall:** Η προσπάθεια μετατροπής ενός αρχείου HTML που αναφέρει εξωτερικούς πόρους (γραμματοσειρές, εικόνες) που φιλοξενούνται σε ιδιωτικό δίκτυο θα αποτύχει εκτός εάν το script έχει πρόσβαση στο δίκτυο. Προκατεβάστε αυτούς τους πόρους ή ενσωματώστε τους ως data URIs.  
 * **Pro tip:** Ορίστε `pdf_options.optimize_output = True` για μεγάλα έγγραφα ώστε να μειώσετε το μέγεθος του αρχείου χωρίς να θυσιάσετε την ποιότητα.  
-* **Pitfall:** Η χρήση παλιάς έκδοσης του Aspose HTML μπορεί να προκαλέσει διαφορές στην απόδοση. Κρατήστε τη βιβλιοθήκη ενημερωμένη με `pip install -U aspose.html`.
+* **Pitfall:** Η χρήση παλιάς έκδοσης του Aspose HTML μπορεί να προκαλέσει διαφορές στην απόδοση. Κρατήστε τη βιβλιοθήκη ενημερωμένη με `pip install -U aspose-html-net`.
 
 ## Συμπέρασμα
 
@@ -215,8 +211,3 @@ for filename in os.listdir(folder):
 - [Πώς να μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας το Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να χρησιμοποιήσετε το Aspose – Μαζική μετατροπή HTML σε PDF σε Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

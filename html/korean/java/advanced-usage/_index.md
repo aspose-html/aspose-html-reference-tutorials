@@ -9,10 +9,6 @@ url: /ko/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Java로 페이지 번호 추가 – 고급 사용법
 
 현대 웹 개발에서는 HTML 출력물의 모양을 미세하게 조정하는 것이 가독성과 전문성에 큰 차이를 만들 수 있습니다. **Aspose.HTML for Java를 사용하면 Java를 떠나지 않고도 페이지 번호를 쉽게 추가하고, 여백을 설정하며, 문서 레이아웃을 제어**할 수 있습니다. 이 가이드에서는 페이지 여백 맞춤부터 DOM 변화 감시, HTML5 Canvas 조작, 양식 자동 입력, PDF/XPS 페이지 크기 조정에 이르는 여러 고급 시나리오를 단계별로 살펴봅니다.
@@ -112,7 +108,6 @@ A: 필요 없습니다. 하나의 Aspose.HTML for Java 라이선스로 PDF와 XP
 
 ## Aspose.HTML Java 튜토리얼 고급 사용법
 
-
 ### [Aspose.HTML로 HTML 페이지 여백 맞춤하기](./css-extensions-adding-title-page-number/)
 ### [Aspose.HTML for Java와 함께하는 DOM Mutation Observer](./dom-mutation-observer-observing-node-additions/)
 Aspose.HTML for Java를 활용해 단계별로 DOM Mutation Observer를 구현하는 방법을 배웁니다. DOM 변화를 효과적으로 감시하고 대응하세요.
@@ -186,12 +181,6 @@ Aspose.HTML for Java를 활용해 Java 환경에서 JavaScript 코드를 실행�
 **테스트 환경:** Aspose.HTML for Java 24.11  
 **작성자:** Aspose  
 
-
-
-
-
-
-
 ### [MHTML에서 HTML 추출 – 완전한 Java 가이드](./extract-html-from-mhtml-complete-java-guide/)
 
 ---
@@ -199,12 +188,6 @@ Aspose.HTML for Java를 활용해 Java 환경에서 JavaScript 코드를 실행�
 **마지막 업데이트:** 2025-11-29  
 **테스트 환경:** Aspose.HTML for Java 24.11  
 **작성자:** Aspose  
-
-
-
-
-
-
 
 ### [Java에서 JavaScript 실행 – Java에서 JS 실행을 위한 완전 가이드](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Aspose.HTML for Java를 사용해 Java에서 JavaScript 코드를 실행하는 방법을 단계별로 배웁니다.
@@ -214,12 +197,6 @@ Aspose.HTML for Java를 사용해 Java에서 JavaScript 코드를 실행하는 �
 **마지막 업데이트:** 2025-11-29  
 **테스트 환경:** Aspose.HTML for Java 24.11  
 **작성자:** Aspose  
-
-
-
-
-
-
 
 ### [HTML을 PDF로 변환하기 위한 샌드박스 사용 방법 – 단계별 가이드](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 Aspose.HTML for Java의 샌드박스를 활용해 안전하게 HTML을 PDF로 변환하는 방법을 단계별로 안내합니다.
@@ -234,10 +211,3 @@ Java 애플리케이션에서 Aspose.HTML를 활용해 JavaScript 코드를 실�
 **마지막 업데이트:** 2025-11-29  
 **테스트 환경:** Aspose.HTML for Java 24.11  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

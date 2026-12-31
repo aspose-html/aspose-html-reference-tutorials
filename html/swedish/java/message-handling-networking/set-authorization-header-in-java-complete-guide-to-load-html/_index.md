@@ -26,10 +26,6 @@ title: Ställ in auktoriseringshuvud i Java – Komplett guide för att ladda HT
 url: /sv/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in auktoriseringshuvud – Ladda HTML från URL med Aspose.HTML
 
 Har du någonsin behövt **set authorization header** när du hämtar en skyddad webbsida i Java? Kanske hämtar du en rapport från ett internt API, eller skrapar en instrumentpanel som bara ditt servicetoken kan låsa upp. Den goda nyheten är att du inte behöver hacka ihop låg‑nivå `HttpURLConnection`‑kod. Med Aspose.HTML kan du bifoga anpassade HTTP‑huvuden—*inklusive* det viktiga `Authorization`‑huvudet—direkt till dokumentladdaren.
@@ -210,8 +206,3 @@ Du vet nu hur du **set authorization header**, **set accept header**, och **conf
 Nästa steg kan vara att **add HTTP headers Java** för POST‑begäranden, parsra den hämtade DOM‑en, eller integrera detta kodstycke i ett större web‑scraping‑ramverk. Oavsett vad du väljer förblir mönstret detsamma: bygg en header‑karta, bifoga den via `HTMLDocumentLoadOptions`, och låt Aspose.HTML sköta det tunga lyftet.
 
 Lycka till med kodandet, och må dina HTTP‑anrop alltid returnera den data du behöver!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

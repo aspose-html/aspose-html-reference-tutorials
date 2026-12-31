@@ -23,10 +23,6 @@ title: HTML opslaan in ZIP in C# – Complete gids
 url: /nl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan naar ZIP – Complete Gids
 
 Heb je ooit **HTML naar ZIP opslaan** moeten doen, maar wist je niet welke klassen je moest gebruiken? Je bent niet de enige. In veel web‑automatiseringsprojecten eindig je met een HTML‑bestand plus afbeeldingen, CSS en scripts die allemaal samen moeten reizen. Het goede nieuws is dat je met een paar regels C# elke bron rechtstreeks in een ZIP‑bestand kunt streamen — zonder tijdelijke mappen.
@@ -236,8 +232,3 @@ We hebben zojuist laten zien hoe je **HTML naar ZIP opslaat** in C# door de reso
 Vanaf hier kun je:
 
 - Verkennen van streaming voor grote
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

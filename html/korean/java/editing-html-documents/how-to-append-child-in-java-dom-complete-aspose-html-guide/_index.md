@@ -23,10 +23,6 @@ title: Java DOM에서 자식 요소 추가 방법 – 완전한 Aspose.HTML 가�
 url: /ko/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java DOM에서 자식 노드 추가하기 – 완전한 Aspose.HTML 가이드
 
 Ever wondered **how to append child** nodes to an HTML document using Java? Maybe you’ve stared at a static page and thought, “I need to inject a fresh `<div>` without rewriting the whole file.” Well, you’re not alone. In this tutorial we’ll walk through a real‑world scenario where we **add div element**, modify its content with **set inner html**, give it a **set element class**, and even **remove element by id** when it’s no longer needed.
@@ -166,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## 시각적 개요
 
-![자식 노드 추가 예시](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="자식 노드 추가 예시"}
-
 위의 일러스트는 각 코드 구문을 결과 DOM 트리와 매핑하여 노드가 삽입, 교체 또는 제거되는 위치를 쉽게 파악할 수 있게 해줍니다.
 
 ## 일반적인 질문 및 엣지 케이스
@@ -206,8 +200,3 @@ DOM을 더 깊게 다루는 트릭—예를 들어 부모 탐색, 이벤트 처�
 ---
 
 Happy coding! Feel free to drop a comment if you hit a snag, or share how you’ve customized the example for your own projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

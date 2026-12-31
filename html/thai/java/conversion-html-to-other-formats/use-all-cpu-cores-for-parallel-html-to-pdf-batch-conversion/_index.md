@@ -28,10 +28,6 @@ title: ใช้คอร์ CPU ทั้งหมดสำหรับกา�
 url: /th/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ทุกคอร์ของ CPU สำหรับการแปลง HTML‑to‑PDF แบบแบตช์แบบขนาน
 
 เคยสงสัยไหมว่าจะเปลี่ยน HTML เป็น PDF อย่างรวดเร็วโดยไม่ต้องเขียน thread pool ของคุณเอง? เคล็ดลับคือ **ใช้ทุกคอร์ของ CPU** ที่เครื่องของคุณมี ในบทแนะนำนี้เราจะอธิบายขั้นตอนการแปลงไฟล์ HTML หลายไฟล์เป็น PDF แบบขนานโดยใช้ Aspose.HTML for Java. เมื่อเสร็จคุณจะได้โปรแกรมพร้อมรันที่แปลงไฟล์ HTML เป็นแบตช์โดยใช้ประโยชน์จากฮาร์ดแวร์ของคุณเต็มที่.
@@ -181,8 +177,3 @@ Batch conversion finished.
 หากคุณเจอปัญหาใด ๆ โปรดแสดงความคิดเห็นด้านล่าง. ขอให้แปลงไฟล์อย่างสนุกสนาน!
 
 ![Diagram illustrating parallel batch conversion that uses all CPU cores](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

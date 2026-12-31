@@ -50,10 +50,6 @@ title: วิธีโหลด HTML และแยกวิเคราะห�
 url: /th/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด HTML และแยกวิเคราะห์หน้า HTML ขนาดใหญ่ใน Python
 
 หากคุณต้องการ **วิธีโหลด HTML** ในสคริปต์ Python ที่ประมวลผลเอกสารขนาดมหาศาล คู่มือนี้จะแสดงวิธีแก้ไขที่ครบถ้วน คุณจะได้เรียนรู้วิธีจำกัดทรัพยากรระหว่างการโหลด, ป้องกันการเรียกซ้ำเชิงลึก, และ **แยกวิเคราะห์หน้า HTML ขนาดใหญ่** อย่างมั่นคงโดยไม่ทำให้หน่วยความจำหมด
@@ -244,8 +240,3 @@ H2: Installation
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

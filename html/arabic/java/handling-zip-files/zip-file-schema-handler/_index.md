@@ -61,10 +61,6 @@ url: /ar/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة إدخال ZIP في Java – معالج ZIP في Aspose.HTML
 
 ## مقدمة
@@ -198,14 +194,8 @@ Stream GetFile(String path) {
 **Q:** هل يمكن استخدام هذا المعالج بأمان في بيئة متعددة الخيوط؟  
 **A:** نعم، بشرط أن ينشئ كل طلب مثيل `ZipFile` خاص به (كما هو موضح). تجنّب مشاركة الحالة القابلة للتغيير بين الخيوط.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [معالج رسائل أرشيف ZIP في Aspose.HTML for Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [كيفية إنشاء معالج مخطط مخصص مع Aspose.HTML for Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [مرشح مخطط مخصص ومعالجة الرسائل في Aspose.HTML for Java](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

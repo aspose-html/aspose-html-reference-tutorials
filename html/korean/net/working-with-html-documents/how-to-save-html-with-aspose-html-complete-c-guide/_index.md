@@ -22,10 +22,6 @@ title: Aspose.Html로 HTML 저장하기 – 완전 C# 가이드
 url: /ko/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html으로 HTML 저장하기 – 완전 C# 가이드
 
 웹에서 가져온 **HTML을 저장하는 방법**을 임시 파일 없이 구현하고 싶었던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 페이지를 가져와서 수정한 뒤, 클라이언트에 스트리밍하거나 메모리에 저장해야 합니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 살펴보겠습니다—Aspose.Html을 사용해 **URL에서 HTML 로드**, URL을 HTML로 변환, 결과를 **문자열로** 가져오기, 그리고 핵심적인 **핸들러 생성 방법**을 보여줍니다.
@@ -198,8 +194,3 @@ Aspose.Html은 페이지에 선언된 charset을 그대로 따릅니다. 특정 
 이 가이드가 도움이 되었다면 별점을 주시고, 팀원과 공유하거나 직접 구현한 변형을 댓글로 남겨 주세요. 즐거운 코딩 되시고, 메모리만으로 HTML을 자유롭게 다루는 경험을 만끽하시기 바랍니다!  
 
 ![How to Save HTML](/images/how-to-save-html.png "how to save html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

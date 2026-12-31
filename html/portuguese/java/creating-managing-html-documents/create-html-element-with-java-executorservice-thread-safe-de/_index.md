@@ -23,10 +23,6 @@ title: Criar elemento HTML com ExecutorService do Java – Demonstração thread
 url: /pt/java/creating-managing-html-documents/create-html-element-with-java-executorservice-thread-safe-de/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie Elemento HTML com Java ExecutorService – Demo Thread‑Safe
 
 Já precisou **criar elemento HTML** a partir de Java enquanto múltiplas threads trabalham no mesmo documento? Você não é o único que coça a cabeça sobre thread‑safety ao manipular o DOM. A boa notícia é que a biblioteca Aspose.HTML faz o trabalho pesado para você, permitindo que se concentre na lógica ao invés de se preocupar com condições de corrida.
@@ -198,8 +194,3 @@ Acabamos de mostrar como **create HTML element** em Java usando um **fixed threa
 Pronto para o próximo passo? Experimente trocar o parágrafo por uma estrutura mais complexa (por exemplo, um `<div>` com `<span>`s aninhados), ou teste um pool maior para ver como o desempenho escala. Você também pode integrar esse padrão a um serviço web que modifica templates em tempo real — apenas lembre‑se de manter o tamanho do pool sob controle.
 
 Se este tutorial foi útil, dê um joinha, compartilhe com a equipe, ou deixe um comentário com suas próprias variações. Boa codificação e aproveite a criação de geradores HTML thread‑safe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

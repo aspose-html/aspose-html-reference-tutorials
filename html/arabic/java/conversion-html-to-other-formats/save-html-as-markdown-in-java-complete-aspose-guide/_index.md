@@ -60,10 +60,8 @@ schemas:
   - answer: 'Yes—wrap the logic inside a `for (File htmlFile : folder.listFiles(...))`
       loop and change the output filename accordingly.'
     question: Can I convert multiple files in a batch?
-  - answer: 'Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
-      flavors out of the box. ## Wrap‑Up We’ve shown you **how to save HTML as markdown**
-      using Aspose.HTML for Java, covered the *GitHub flavor* specifics, and highlighted
-      the little gotchas that can trip up a first‑time conversi'
+  - answer: Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
+      flavors out of the box.
     question: What if I need a different Markdown flavor (e.g., CommonMark)?
   type: FAQPage
 tags:
@@ -73,10 +71,6 @@ tags:
 title: حفظ HTML كـ Markdown في Java – دليل Aspose الكامل
 url: /ar/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # حفظ HTML كـ Markdown في Java – دليل Aspose الكامل
 
@@ -263,9 +257,6 @@ public class HtmlToMdExample {
 
 هل لديك تعديل ترغب بمشاركته؟ اترك تعليقًا، أو قم بعمل fork للمثال على GitHub وافتح طلب سحب. Happy coding!
 
-![مخطط يوضح HTML → Aspose.HTML → Markdown بنكهة GitHub](https://example.com/diagram.png "سير عمل حفظ html كـ markdown")
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -273,8 +264,3 @@ public class HtmlToMdExample {
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

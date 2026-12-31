@@ -54,10 +54,6 @@ title: HTML fájl feldolgozása Pythonban és dokumentum létrehozása karakterl
 url: /hu/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML fájl elemzése Pythonban és dokumentum létrehozása karakterláncból
 
 Ha **parse HTML file in Python**-ra van szükséged, ez az útmutató pontosan megmutatja, hogyan olvass be egy helyi HTML fájlt, tölts be egy HTML dokumentumot fájlból, és **create HTML document from string**-et is készíts. Akár adatgyűjtésről, sablonok teszteléséről vagy dinamikus tartalom generálásáról van szó, az alábbi lépések egy teljes, futtatható megoldást nyújtanak.
@@ -267,7 +263,7 @@ def main():
     # Create from a raw string
     html_str = "<html><head><title>Hello</title></head><body><h1>Hello</h1></body></html>"
     string_doc = HTMLDocument(html
-
+```
 
 ## Mit érdemes következőként megtanulni?
 
@@ -276,8 +272,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [HTML dokumentum mentése fájlba Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-html-to-file/)
 - [HTML dokumentumok betöltése fájlból Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML dokumentum létrehozása Aspose.HTML – lépésről‑lépésre útmutató](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

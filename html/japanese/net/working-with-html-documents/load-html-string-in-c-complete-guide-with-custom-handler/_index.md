@@ -63,10 +63,6 @@ title: C#でHTML文字列を読み込む – カスタムハンドラ付き完�
 url: /ja/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTML文字列をロードする – カスタムハンドラを使用した完全ガイド
 
 C# アプリケーションで **HTML文字列をロード** する必要がある場合、このチュートリアルではその手順とリソース管理のための **カスタムハンドラの作成** 方法を正確に示します。また、**カスタムリソースハンドリング** を使用して **HTMLDocument を保存** する方法も学べます。これにより、画像、CSS ファイル、スクリプトがすべて希望の場所に書き込まれます。
@@ -322,8 +318,3 @@ Console.WriteLine(resultHtml);
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

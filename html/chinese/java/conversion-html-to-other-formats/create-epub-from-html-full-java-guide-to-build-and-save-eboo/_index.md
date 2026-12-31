@@ -23,10 +23,6 @@ title: 从HTML创建EPUB – 完整的Java指南，构建并保存电子书
 url: /zh/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 EPUB – 完整 Java 教程
 
 是否曾需要 **create EPUB from HTML**，但不确定该选哪个库？你并非唯一——许多开发者在将网页内容转换为电子书时都会遇到这个难题。好消息是，使用 Aspose.HTML for Java，你可以将 HTML 转换为 EPUB，加入封面图像 EPUB，最后只需几行代码就能 **save EPUB file**。
@@ -83,8 +79,6 @@ public class HtmlToEpub {
 封面图片会被大多数电子阅读器用作图书缩略图。请确保尺寸至少为 1400 × 2100 像素，以获得最佳显示效果。
 
 ![示例电子书封面 – 创建 EPUB 从 HTML](/images/epub-cover.png "创建 EPUB 从 HTML 教程的封面图片")
-
-*图片 alt 文本包含主要关键词，有助于 SEO。*
 
 ## 第四步 – 设置元数据（标题、作者、语言）
 
@@ -189,8 +183,3 @@ public class HtmlToEpub {
 - 将此流程与 CI/CD 管道结合，使每次发布自动生成更新的 EPUB。
 
 随意修改代码，替换为自己的资源，让创意自由飞翔。祝你构建电子书愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cách tạo và lưu HTML bằng Java sử dụng Aspose.HTML
 url: /vi/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo và lưu HTML bằng Java sử dụng Aspose.HTML
 
 Nếu bạn cần **tạo và lưu HTML** từ một ứng dụng Java, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách thêm văn bản vào HTML, tạo một tài liệu HTML đầy đủ và chèn một phần tử đoạn văn — tất cả đều bằng thư viện Aspose.HTML cho Java.
@@ -212,8 +208,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo HTML từ mã với Aspose.HTML cho Java và Lưu](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Cách Lưu Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Tạo phần tử HTML mới với Java – Hướng dẫn đầy đủ Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

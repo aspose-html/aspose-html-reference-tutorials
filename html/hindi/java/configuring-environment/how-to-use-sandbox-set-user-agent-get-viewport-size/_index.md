@@ -26,10 +26,6 @@ title: सैंडबॉक्स का उपयोग कैसे करे
 url: /hi/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Sandbox – Set User Agent & Get Viewport Size
 
 क्या आपने कभी सोचा है **sandbox का उपयोग कैसे करें** जब Aspose.HTML for Java के साथ HTML रेंडर किया जाता है? शायद आप एक विशिष्ट स्क्रीन आकार का सिमुलेशन करने या यूज़र‑एजेंट स्ट्रिंग को स्पूफ़ करने की कोशिश में फँसे हैं ताकि पेज मोबाइल ब्राउज़र से विज़िट किया गया जैसा व्यवहार करे।  
@@ -205,8 +201,3 @@ sandbox का वर्चुअल स्क्रीन आकार CSS ल�
 बिल्कुल। उच्च DPI एक CSS पिक्सेल को अधिक डिवाइस पिक्सेल से मैप करता है, जिससे हाई‑रिज़ॉल्यूशन इमेजेज़ अधिक शार्प दिखती हैं। यदि आप retina‑स्टाइल एसेट्स का परीक्षण कर रहे हैं, तो `sandbox.setDeviceDpi(144)` आज़माएँ।
 
 ### How do I handle HTTPS certificates that are self
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

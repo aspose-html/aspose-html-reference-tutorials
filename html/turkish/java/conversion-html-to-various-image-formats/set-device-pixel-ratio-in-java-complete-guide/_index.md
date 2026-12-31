@@ -24,10 +24,6 @@ title: Java'da Cihaz Piksel Oranını Ayarlama – Tam Kılavuz
 url: /tr/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Cihaz Piksel Oranını Ayarlama – Tam Kılavuz
 
 Java’dan bir web sayfası render ederken **set device pixel ratio** (cihaz piksel oranını) nasıl ayarlayacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle raporlar veya pazarlama materyalleri için **save html as image** (HTML’yi resim olarak kaydet) işlemi sonrasında ekran görüntülerinin net olmasını sağlamak amacıyla yüksek DPI’lı mobil ekranları taklit etmek zorunda kalıyor. Bu öğreticide, tam olarak bunu yapan bir uygulamalı örnek üzerinden ilerleyecek; aynı zamanda **set custom user agent**, **get page title java** ve Aspose.HTML kullanarak **convert html to png** işlemlerini nasıl yapacağınızı göstereceğiz.
@@ -210,8 +206,3 @@ Denemeler yapmaktan çekinmeyin—DPR’yi 3.0’a çıkarın, user‑agent’ı
 Bu kılavuzu faydalı bulduysanız, **Aspose.HTML ile PDF oluşturma**, **headless Chrome alternatifleri** veya **birden çok URL’nin toplu render edilmesi** gibi ilgili konuları keşfetmeyi düşünün. Mutlu kodlamalar, ve ekran görüntüleriniz her zaman keskin olsun!
 
 ![set device pixel ratio in Java sandbox](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

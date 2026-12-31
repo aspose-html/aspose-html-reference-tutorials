@@ -57,10 +57,9 @@ schemas:
       on Linux, macOS, and Windows. Just install the Python package and you’re good
       to go.
     question: Does this approach work on Linux servers without a GUI?
-  - answer: 'The GFM renderer automatically translates Word character styles into
-      `**bold**` and `_italic_` syntax. For custom styles, you might need to post‑process
-      the Markdown with a regex or a tool like `pandoc`. ## Wrap‑Up We’ve just covered
-      how to **convert docx to markdown** using Aspose.Words for Python,'
+  - answer: The GFM renderer automatically translates Word character styles into `**bold**`
+      and `_italic_` syntax. For custom styles, you might need to post‑process the
+      Markdown with a regex or a tool like `pandoc`.
     question: What if I need to keep Word styles (like bold or italic) in the Markdown?
   type: FAQPage
 tags:
@@ -70,10 +69,6 @@ tags:
 title: 使用 Aspose.Words 將 docx 轉換為 Markdown – 完整 Python 教程
 url: /zh-hant/python/general/convert-docx-to-markdown-with-aspose-words-complete-python-g/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 將 docx 轉換為 markdown 使用 Aspose.Words – 完整 Python 指南
 
@@ -268,8 +263,3 @@ A: GFM 渲染器會自動將 Word 文字樣式轉換為 `**bold**` 與 `_italic_
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [在 Java 中將 Markdown 轉換為 HTML – 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

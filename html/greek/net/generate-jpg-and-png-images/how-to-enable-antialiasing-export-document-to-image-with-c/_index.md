@@ -24,10 +24,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση – 
 url: /el/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το Antialiasing – Εξαγωγή εγγράφου σε εικόνα σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** ενώ μετατρέπετε ένα έγγραφο σε εικόνα; Ίσως δοκιμάσατε μια γρήγορη κλήση `Save` και το αποτέλεσμα φαινόταν σκαλισμένο, ειδικά στις διαγώνιες γραμμές. Τα καλά νέα είναι ότι δεν χρειάζεστε κάποιον μάγο των γραφικών—απλώς μερικές γραμμές C# και τις σωστές επιλογές.
@@ -217,8 +213,3 @@ class Program
 Καλή προγραμματιστική δουλειά και απολαύστε τις καθαρές, antialiased εικόνες!
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

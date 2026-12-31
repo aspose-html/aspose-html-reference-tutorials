@@ -31,10 +31,8 @@ schemas:
   - answer: Yes. The same `Converter` class can target `PdfSaveOptions`, `DocxSaveOptions`,
       and more—just swap the options object.
     question: Does Aspose support other output formats like PDF?
-  - answer: 'Markdown doesn’t have a native concept for CSS, but you can embed HTML
-      snippets inside the Markdown output using `md_opts.embed_css = True`. ## Conclusion
-      We’ve covered **how to use aspose** to perform a clean **convert html to markdown**
-      workflow in Python, demonstrated how to **save html as markdo'
+  - answer: Markdown doesn’t have a native concept for CSS, but you can embed HTML
+      snippets inside the Markdown output using `md_opts.embed_css = True`.
     question: What if I need to preserve CSS classes?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ title: Wie man Aspose verwendet, um HTML in Markdown in Python zu konvertieren �
 url: /de/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-comp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose verwendet, um HTML in Markdown in Python zu konvertieren – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt **wie man Aspose verwendet**, wenn Sie eine Webseite in sauberes Markdown umwandeln müssen? Sie sind nicht allein. HTML in Markdown in Python zu konvertieren kann sich anfühlen, als würde man einem sich ständig bewegenden Ziel hinterherjagen – besonders wenn Sie Git‑flavoured Ausgabe wollen oder **html als markdown speichern** für einen Static‑Site‑Generator benötigen.  
@@ -59,7 +53,7 @@ In diesem Tutorial gehen wir ein praktisches Beispiel durch, das genau zeigt **w
 ## Was Sie benötigen
 
 - Python 3.8 oder neuer (der Code funktioniert auch mit 3.10+)  
-- `aspose.html`‑Paket – installieren Sie es via `pip install aspose-html`  
+- `aspose.html`‑Paket – installieren Sie es via `pip install aspose-html-net`  
 - Eine einfache HTML‑Datei, die Sie umwandeln möchten (wir nennen sie `sample.html`)  
 - Eine IDE oder ein Texteditor (VS Code, PyCharm oder sogar eine einfache `.py`‑Datei)
 
@@ -217,8 +211,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML in Markdown mit Aspose.HTML für Java konvertieren](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML in Markdown in .NET mit Aspose.HTML konvertieren](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

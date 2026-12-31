@@ -23,10 +23,6 @@ title: Создание PDF из HTML в Java — Полное руководс�
 url: /ru/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML в Java – Полное руководство Aspose
 
 Нужно **создать PDF из HTML** в Java‑приложении? В этом руководстве мы пройдемся по тому, как **конвертировать HTML в PDF** с помощью Aspose HTML for Java, а также рассмотрим несколько сценариев «что если», которые часто ставят разработчиков в тупик.  
@@ -201,8 +197,3 @@ pdfOptions.setEnableJavaScript(true);
 Мы провели вас от пустого Java‑проекта к полностью рабочей программе, которая **создаёт PDF из HTML** с помощью Aspose HTML. Теперь вы знаете основной трёхшаговый процесс, как настраивать параметры конвертации и как устранять типичные проблемы, возникающие при **конвертации HTML в PDF** в реальных сценариях.  
 
 Запустите код, поэкспериментируйте с дополнительными настройками, и вскоре вы будете автоматически генерировать отчёты, счета и электронные книги без усилий. Есть дополнительные вопросы о трюках **html to pdf java** или нужна помощь с конкретным макетом? Оставьте комментарий, и мы продолжим обсуждение. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

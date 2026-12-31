@@ -23,10 +23,6 @@ title: كيفية ضغط ملفات HTML في C# – دليل كامل لإنش�
 url: /ar/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط ملفات HTML في C# – دليل كامل لإنشاء أرشيف ZIP
 
 هل تساءلت يومًا **كيفية ضغط ملفات HTML** مباشرةً من تطبيق C# الخاص بك دون استخراجها أولاً؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى شحن صفحة HTML مع صورها وملفات CSS والسكريبتات كحزمة واحدة محمولة. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك فعل ذلك تمامًا—**كيفية ضغط HTML** يصبح أمرًا سهلًا.
@@ -241,8 +237,3 @@ if (info.Uri.AbsolutePath.EndsWith(".mp4"))
 أصبح لديك الآن إجابة كاملة وجاهزة للإنتاج حول **كيفية ضغط HTML** في C#. من خلال الاستفادة من `ResourceHandler` مخصص، يمكنك **c# create zip archive**، **save html as zip**، وتحقيق **ضغط ZIP أمثل** دون الحاجة للوصول إلى نظام الملفات أكثر من مرة. النمط مرن بما يكفي للتعامل مع مواقع متعددة الصفحات، استثناءات انتقائية، ومخططات تسمية مخصصة—فقط عدل منطق المعالج حسب الحاجة.
 
 جاهز للخطوة التالية
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

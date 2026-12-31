@@ -73,10 +73,6 @@ title: Ställ in PDF-pappersstorlek och DPI för HTML‑till‑PDF i Java
 url: /sv/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in PDF-pappersstorlek och DPI för HTML‑till‑PDF i Java
 
 Om du behöver **konvertera HTML till PDF** i en Java‑applikation och vill ha exakt kontroll över sidans dimensioner och bildskärpa, har du kommit till rätt ställe. Oavsett om du bygger en faktureringsmotor, en rapporterings‑mikrotjänst eller en utskrivbar version av en webb‑dashboard, garanterar att ställa in PDF‑pappersstorlek och DPI att det genererade dokumentet ser exakt ut som avsett på vilken skrivare som helst.
@@ -244,8 +240,3 @@ Lycka till med kodandet, och må dina PDF‑filer alltid renderas exakt som du t
 - [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/java/configuring-environment/)
 - [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Hur man konverterar HTML till PDF Java – Använda Aspose.HTML för Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

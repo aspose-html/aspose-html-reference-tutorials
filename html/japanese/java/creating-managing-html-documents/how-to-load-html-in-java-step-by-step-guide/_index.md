@@ -20,10 +20,6 @@ title: JavaでHTMLを読み込む方法 – ステップバイステップガイ
 url: /ja/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをロードする方法 – 完全プログラミングガイド
 
 Javaアプリケーションで **how to load HTML** を、髪の毛を抜かずに実現したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、静的ページを読み込んでリンクを抽出したり、画像の数を数えたりする際に壁にぶつかります。朗報です。Aspose.HTML を使えば、数行のコードでそれらすべて、さらにはそれ以上のことが可能です。
@@ -37,8 +33,6 @@ Javaアプリケーションで **how to load HTML** を、髪の毛を抜かず
 - サンプル HTML ファイル（`sample.html`）を、例えば `C:/myproject/resources/` のように参照可能なフォルダーに配置しておくこと。
 
 IntelliJ IDEA や Eclipse といった基本的な IDE に慣れていれば問題ありません。そうでなければ、シンプルな `javac`/`java` コマンドラインでも動作します。
-
-![how to load html example](placeholder.png){alt="HTMLロード例"}
 
 ## HTML をロードしてコンテンツにアクセスする方法
 
@@ -196,8 +190,3 @@ Aspose.HTML を使った **how to load HTML** の方法、**select elements CSS*
 次のステップに進みませんか？ すべての `src` 属性を CDN に書き換えるルーチンを追加したり、DOM を深さ優先で走査してサイトマップを生成する小さなツールを作ってみたり。基本をマスターすれば、可能性は無限です。
 
 このガイドが役立ったら、シェアしたり、コメントでご自身のユースケースを共有したり、Aspose の他の HTML 操作機能（PDF 変換やスクリーンショット生成など）もぜひお試しください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

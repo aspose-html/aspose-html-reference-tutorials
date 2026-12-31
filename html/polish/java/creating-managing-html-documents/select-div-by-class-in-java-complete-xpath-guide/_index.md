@@ -22,10 +22,6 @@ title: Wybierz div po klasie w Javie – Kompletny przewodnik po XPath
 url: /pl/java/creating-managing-html-documents/select-div-by-class-in-java-complete-xpath-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wybieranie div po klasie w Javie – Kompletny przewodnik po XPath
 
 Kiedykolwiek potrzebowałeś **wybrać div po klasie** w projekcie Java, ale nie byłeś pewien, które API zapewni wiarygodny wynik? Nie jesteś sam. Większość programistów napotyka ten sam problem, gdy próbują sparsować plik HTML, poczekać, aż się załaduje, a następnie wykonać wyrażenie XPath zwracające `NodeSet`.
@@ -223,8 +219,3 @@ Pokazaliśmy właśnie, jak **wybrać div po klasie** w Javie przy użyciu Aspos
 Kolejne kroki? Spróbuj zamienić predykat na inne atrybuty, eksperymentuj z funkcjami XPath `map` lub `for-each`, lub włącz ten fragment kodu do większego potoku web‑scrapingu. Masz teraz podstawy, aby **ładować HTML w Javie**, **czekać na załadowanie HTML** i **oceniać XPath w Javie** jak profesjonalista.
 
 Miłego kodowania i śmiało zadawaj pytania w komentarzach — żaden problem nie jest zbyt mały, gdy chodzi o opanowanie XPath w Javie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

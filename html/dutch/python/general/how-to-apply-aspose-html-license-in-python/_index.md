@@ -61,10 +61,6 @@ title: Hoe de Aspose HTML-licentie toe te passen in Python
 url: /nl/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe je een Aspose HTML-licentie toepast in Python
 
 Als je een **Aspose HTML-licentie** moet toepassen in een Python‑project, laat deze gids je precies zien hoe je dat doet. Je ziet een compleet, uitvoerbaar script dat de Aspose.HTML for .NET‑licentie activeert en leert waarom elke regel belangrijk is.
@@ -76,7 +72,7 @@ Het toepassen van de licentie is de eerste stap voordat je een van de Aspose.HTM
 Voordat je begint, zorg dat je het volgende hebt:
 
 - Python 3.8 of nieuwer geïnstalleerd.
-- Het **Aspose.HTML for .NET**‑pakket geïnstalleerd via `pip install aspose-html`.
+- Het **Aspose.HTML for .NET**‑pakket geïnstalleerd via `pip install aspose-html-net`.
 - Een geldig Aspose.HTML‑licentiebestand (`Aspose.HTML.Python.via.NET.lic`).
 - Basiskennis van het importsysteem van Python.
 
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [hoe een licentie te laden in Aspose.HTML Python – Complete stap‑voor‑stap gids](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [Hoe een Aspose‑licentie in te stellen – Complete Python‑gids](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [Configureer Aspose HTML-licenties in Python – Complete gids](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

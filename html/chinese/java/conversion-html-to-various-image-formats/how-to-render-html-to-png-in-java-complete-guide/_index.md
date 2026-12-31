@@ -23,10 +23,6 @@ title: 如何在 Java 中将 HTML 渲染为 PNG – 完整指南
 url: /zh/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将 HTML 渲染为 PNG – 完整指南
 
 有没有想过 **how to render HTML** 直接渲染成图像文件而不打开浏览器？也许你需要一个用于电子邮件的缩略图，或是动态报告的快速快照。无论哪种情况，问题都是相同的：你有一些标记，可能使用了 CSS Grid，并且想要一个看起来完全像浏览器渲染的 PNG。
@@ -144,8 +140,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 ## 步骤 5：验证结果（What to Expect）
 
 在 IDE 中或通过 `java -cp ...` 运行程序，并查看 `output/cssGrid.png`。你应该会看到一个 400 × 200 px 的矩形，内部有两个标记为 “A” 与 “B” 的彩色单元格，之间有 10 像素的间隙，整体被深色线条边框包围。
-
-![如何将 HTML 渲染为 PNG 示例](https://example.com/assets/cssGrid.png "使用 Aspose.HTML 渲染 HTML 为 PNG 的结果")
 
 *Alt text:* **how to render html** 示例，展示了 CSS Grid 渲染为 PNG 的效果。
 
@@ -267,8 +261,3 @@ public class CssGridExample {
 准备好迎接下一个挑战了吗？尝试将多页 HTML 文档渲染为一系列 PNG，或通过将 `SaveFormat.PNG` 替换为 `SaveFormat.PDF` 来实验 PDF 输出。同一套 API 使用起来非常轻松。
 
 如果你觉得本指南有帮助，请分享它，留下你的使用案例评论，或探索 Aspose 的其他 HTML 处理功能，如 PDF 转换和 DOM 操作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

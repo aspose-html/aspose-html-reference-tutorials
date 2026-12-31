@@ -47,10 +47,6 @@ title: Πώς να φορτώσετε HTML με το Aspose.HTML σε Python
 url: /el/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε HTML με Aspose.HTML σε Python
 
 Αν χρειάζεστε **πώς να φορτώσετε html** γρήγορα και με ασφάλεια σε ένα έργο Python, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε πώς να ρυθμίσετε τη διαχείριση πόρων, να φορτώσετε το αρχείο και να κρατήσετε τη διαδικασία έτοιμη για περαιτέρω **HTML conversion** ή επεξεργασία.
@@ -192,7 +188,7 @@ How to load HTML with Aspose.HTML in Python – complete demo
 """
 
 # 1️⃣ Install Aspose.HTML for Python (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # 2️⃣ Import required classes
 from aspose.html import HTMLDocument, ResourceHandlingOptions, PDFSaveOptions, PageSetup
@@ -266,17 +262,10 @@ python load_html_demo.py
 * Πειραματιστείτε με διαφορετικές τιμές `max_handling_depth` για να βρείτε την ισορροπία μεταξύ πληρότητας και απόδοσης.  
 * Δοκιμάστε τη μετατροπή του εγγράφου σε
 
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

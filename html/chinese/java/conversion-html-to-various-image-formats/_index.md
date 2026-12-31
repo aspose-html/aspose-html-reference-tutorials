@@ -9,10 +9,6 @@ url: /zh/java/conversion-html-to-various-image-formats/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为各种图像格式教程
 
 您是否想要 **convert HTML to GIF** 并将 HTML 转换为 BMP、JPEG、PNG、TIFF 等其他图像格式？使用 **Aspose.HTML for Java**，只需几行代码即可将 HTML 文档转换为高质量图像。在本教程中，我们将完整演示整个过程，解释为何需要每种格式，并提供可直接复制到项目中的实用示例。
@@ -247,7 +243,6 @@ weight: 24
 ### [在 Java 中从 SVG 创建多页 TIFF – 步骤指南](./create-multipage-tiff-from-svg-in-java-step-by-step-guide/)
 使用 Aspose.HTML for Java 将 SVG 转换为多页 TIFF，提供完整的步骤示例。
 
-
 ### [将 SVG 转换为高分辨率 PNG – Java 指南](./convert-svg-to-png-with-high-resolution-java-guide/)
 使用 Aspose.HTML for Java 将 SVG 转换为高分辨率 PNG。完整的 Java 指南，提供详细步骤和最佳实践。
 
@@ -257,16 +252,9 @@ weight: 24
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
+**最后更新：** 2025-12-19  
+**测试环境：** Aspose.HTML for Java 24.12  
+**作者：** Aspose  
 
 ### [如何在 Java 中使用 Aspose 将 SVG 转换为 PNG](./how-to-convert-svg-to-png-in-java-using-aspose/)
 使用 Aspose HTML 在 Java 中将 SVG 转换为 PNG。学习如何将 SVG 导出为 PNG、将 SVG 保存为 PNG，并在几行代码中处理转换。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: 'Wie html to pdf java conversion works: set pdf page size'
 url: /de/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF in Java konvertieren – vollständige Anleitung
 
 Wenn Sie **html to pdf java** schnell benötigen und die volle Kontrolle über das resultierende Dokument haben möchten, sind Sie hier genau richtig. In diesem Tutorial sehen Sie, wie Aspose.HTML für Java es Ihnen ermöglicht, die PDF‑Seitengröße festzulegen, benutzerdefinierte Schriftarten einzubetten, die DPI auf 300 dpi zu erhöhen und sogar einen Passwortschutz hinzuzufügen – alles mit nur wenigen Code‑Zeilen. Am Ende haben Sie ein wiederverwendbares Snippet, das in jede Maven‑ oder Gradle‑Build passt, und Sie verstehen das „Warum“ hinter jeder Einstellung, sodass Sie es an reale Projekte anpassen können.
@@ -255,7 +251,6 @@ Verwenden Sie eine einzelne `PdfSaveOptions`‑Instanz wieder, um unnötige Obje
 
 ## Visuelle Zusammenfassung
 
-![Beispiel für HTML‑zu‑PDF-Konvertierung](https://example.com/images/convert-html-to-pdf.png "Beispiel für HTML‑zu‑PDF-Konvertierung")
 [Beispiel für HTML‑zu‑PDF-Konvertierung](https://example.com/images/convert-html-to-pdf.png "Beispiel für HTML‑zu‑PDF-Konvertierung")
 
 *Das Bild zeigt eine Nebeneinander‑Ansicht des ursprünglichen HTML und des erzeugten PDFs.*
@@ -284,18 +279,12 @@ Viel Spaß beim Programmieren, und möge Ihr PDF immer genau so rendern, wie Sie
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-19  
+**Getestet mit:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [HTML zu PDF Java konvertieren – Umgebung konfigurieren in Aspose.HTML](/html/java/configuring-environment/)
 - [PDF‑Seitengröße mit Aspose HTML Full Java Guide festlegen](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Seitenzahlen mit Aspose.HTML Java hinzufügen – Erweiterte Nutzung](/html/java/advanced-usage/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

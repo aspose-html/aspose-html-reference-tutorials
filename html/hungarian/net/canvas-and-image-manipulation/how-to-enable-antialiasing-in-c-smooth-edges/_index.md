@@ -24,10 +24,6 @@ title: Hogyan kapcsoljuk be az antialiasingot C#-ban – Simább élek
 url: /hu/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot C#‑ban – Simított élek
 
 Gondolkodtál már azon, **hogyan engedélyezzük az antialiasingot** egy C# rajzolási rutinban? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek a szaggatott vonalakkal és a homályos szöveggel, különösen UI‑gazdag grafikák renderelésekor. A jó hír, hogy néhány tulajdonság finomhangolásával a durva éleket selymes‑simított vizuálissá alakíthatod, és jelentős javulást érhetsz el a **szövegmegjelenítés javításában**.
@@ -208,8 +204,3 @@ Készen állsz a következő lépésre? Kísérletezz különböző tollszéless
 Boldog kódolást, és élvezd a vajszerűen sima vizuálokat! 
 
 ![Screenshot of antialias_demo.png showing smooth edges and clear text – how to enable antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

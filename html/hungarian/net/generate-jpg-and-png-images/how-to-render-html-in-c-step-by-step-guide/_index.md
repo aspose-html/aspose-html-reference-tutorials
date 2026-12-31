@@ -75,10 +75,6 @@ title: HTML renderelése C#‑ban – lépésről‑lépésre útmutató
 url: /hu/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan rendereljünk html-t C#‑ban – lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan rendereljünk html-t** egy .NET alkalmazásban anélkül, hogy teljes böngészőmotorra lenne szükség? Nem vagy egyedül. Akár egy bélyegkép‑generátort, egy e‑mail előnézetet vagy egyszerűen csak egy gyors képernyőképet szeretnél egy weboldalról, ennek a technikának a elsajátítása órákat takaríthat meg.
@@ -280,8 +276,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

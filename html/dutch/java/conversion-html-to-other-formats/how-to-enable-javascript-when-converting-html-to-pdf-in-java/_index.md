@@ -23,10 +23,6 @@ title: Hoe JavaScript in te schakelen bij het converteren van HTML naar PDF in J
 url: /nl/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JavaScript in te schakelen bij het converteren van HTML naar PDF in Java
 
 Heb je je ooit afgevraagd **hoe je JavaScript** kunt inschakelen tijdens een HTML‑naar‑PDF-conversie? Misschien probeerde je een dashboard te renderen, maar bleven de grafieken leeg omdat de scripts van de pagina nooit werden uitgevoerd. Dat is een veelvoorkomend probleem—JavaScript is standaard uitgeschakeld om veiligheidsredenen, waardoor dynamische inhoud verloren gaat.  
@@ -148,8 +144,3 @@ Klaar voor de volgende stap? Probeer te converteren naar andere formaten, experi
 ---
 
 ![hoe javascript in te schakelen bij Aspose HTML naar PDF conversie](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

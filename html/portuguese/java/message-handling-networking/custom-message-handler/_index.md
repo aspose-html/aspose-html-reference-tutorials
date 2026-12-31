@@ -58,10 +58,6 @@ url: /pt/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar manipulador personalizado java com Aspose.HTML
 
 ## Introdução
@@ -171,18 +167,12 @@ Seguindo estas etapas, você agora sabe **como adicionar manipulador personaliza
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.10 (latest at time of writing)  
-**Author:** Aspose
+**Última atualização:** 2026-06-29  
+**Testado com:** Aspose.HTML for Java 23.10 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Carregar HTML usando URL em .NET com Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Configuração de Ambiente em .NET com Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Criar Provedor de Stream em .NET com Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

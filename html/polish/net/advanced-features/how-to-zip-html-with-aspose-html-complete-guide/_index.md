@@ -24,10 +24,6 @@ title: Jak spakować HTML przy użyciu Aspose HTML – Kompletny przewodnik
 url: /pl/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML do ZIP przy użyciu Aspose HTML – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **spakować HTML** razem ze wszystkimi obrazami, plikami CSS i skryptami, do których się odwołuje? Być może tworzysz pakiet do pobrania dla systemu pomocy offline, albo po prostu chcesz udostępnić statyczną stronę jako pojedynczy plik. W każdym razie nauka **jak spakować HTML** to przydatna umiejętność w zestawie narzędzi programisty .NET.
@@ -226,8 +222,3 @@ Właśnie pokazaliśmy **jak spakować HTML** przy użyciu Aspose.HTML, **niesta
 Teraz możesz pewnie tworzyć pakiety ZIP dla statycznych stron, eksportować pakiety dokumentacji lub nawet automatyzować kopie zapasowe offline — wszystko przy użyciu kilku linii C#.
 
 Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

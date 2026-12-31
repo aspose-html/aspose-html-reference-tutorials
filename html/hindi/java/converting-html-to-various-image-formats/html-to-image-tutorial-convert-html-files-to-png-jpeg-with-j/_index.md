@@ -34,10 +34,6 @@ title: HTML को इमेज में बदलने का ट्यूट
 url: /hi/java/converting-html-to-various-image-formats/html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image tutorial – HTML पेजों को PNG या JPEG इमेज में बदलना Java में
 
 क्या आपने कभी *html to image tutorial* को देखा है और सोचा है कि उदाहरण आधे‑अधूरे क्यों लगते हैं? शायद आपको रिपोर्ट में वेबसाइट का स्नैपशॉट एम्बेड करना है, या गैलरी के लिए थंबनेल बनाना है, और आप एक स्पष्ट, अंत‑से‑अंत गाइड नहीं पा रहे हैं। **अच्छी खबर:** यह लेख आपको एक पूर्ण, तुरंत चलने वाला समाधान दिखाता है जो **HTML को PNG में बदलता है**, आपको **HTML को PNG के रूप में सहेजने** की अनुमति देता है कस्टम कम्प्रेशन के साथ, और यहाँ तक कि **HTML को JPEG में बदलना** दिखाता है जबकि आप **JPEG क्वालिटी सेट** करते हैं ताकि आकार और स्पष्टता के बीच सही संतुलन मिले।
@@ -241,8 +237,3 @@ JPEG saved: YOUR_DIRECTORY/sample.jpg (37,105 bytes)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

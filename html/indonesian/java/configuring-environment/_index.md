@@ -10,10 +10,6 @@ url: /id/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML
 
 ## Pendahuluan
@@ -141,10 +137,3 @@ Pelajari cara mengatur user agent khusus dan ukuran layar untuk konversi HTML ya
 
 ### [Cara membuat lingkungan sandbox untuk rendering HTML di Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Buat lingkungan sandbox di Java dan atur ukuran viewport untuk merender HTML. Pelajari cara memuat file HTML dengan aman menggunakan kode langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

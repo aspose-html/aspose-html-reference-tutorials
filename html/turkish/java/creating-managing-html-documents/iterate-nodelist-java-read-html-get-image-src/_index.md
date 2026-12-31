@@ -24,10 +24,6 @@ title: NodeList'i Java’da Döngüyle Gezin – HTML'i Oku ve Görsel src'sini 
 url: /tr/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate NodeList Java – Read HTML & Get Image src
 
 HTML sayfasından resim URL’lerini çekmek için **iterate nodelist java** yapmanız gerektiğinde hiç yalnız değilsiniz—birçok Java geliştiricisi bu sorunu web içeriği kazıma veya işleme sırasında yaşar. İyi haber? Birkaç satır Aspose.HTML kodu ile bir HTML belgesi yükleyebilir, ayrıştırabilir ve her `<img>` `src` özniteliğini anında çıkarabilirsiniz.
@@ -53,8 +49,6 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 - Bir IDE ya da metin editörü—IntelliJ IDEA, VS Code, Eclipse—istediğiniz gibi.
 
 Hepsi bu. Ek bir ayrıştırıcıya, Selenium’a gerek yok; sadece saf Java ve Aspose.HTML yeterli.
-
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
 
 *Image alt text: iterate nodelist java example*
 
@@ -221,8 +215,3 @@ Tüm bu konular aynı temel fikri taşır: al, ayrıştır, çıkar. `iterate no
 Deneyin—eğer linklere ihtiyacınız varsa XPath sorgusunu `//a/@href` olarak değiştirin, ya da dosya yolunu canlı bir web sayfasına yönlendirin (HTML’i önce indirmeniz gerektiğini unutmayın). Desen aynı kalır ve olasılıklar neredeyse sınırsızdır.
 
 Herhangi bir sorunla karşılaştıysanız ya da bu öğreticiyi genişletmek için fikirleriniz varsa, aşağıya yorum bırakın. İyi kodlamalar ve NodeList’leri iterasyon yapmanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

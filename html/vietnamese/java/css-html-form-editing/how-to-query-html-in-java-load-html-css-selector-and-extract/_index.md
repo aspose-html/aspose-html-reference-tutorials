@@ -24,10 +24,6 @@ title: cách truy vấn HTML trong Java – tải HTML, bộ chọn CSS và trí
 url: /vi/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách truy vấn html trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách truy vấn html** từ một tệp cục bộ bằng Java thuần? Có thể bạn đang xây dựng một công cụ theo dõi giá, một trình thu thập nội dung, hoặc chỉ cần lấy tiêu đề chương từ một e‑book. Theo kinh nghiệm của tôi, rào cản lớn nhất không phải là thư viện—mà là việc tìm ra sự kết hợp đúng giữa việc tải, chọn và trích xuất dữ liệu mà không làm rối mình.  
@@ -181,10 +177,6 @@ Nếu số lượng bằng 0, hãy kiểm tra lại cú pháp bộ chọn và n�
 
 ## Bonus: Tổng quan trực quan (Hình ảnh)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
-*Alt text includes the primary keyword, satisfying SEO for images.*
-
 ---
 
 ## Kết luận
@@ -200,8 +192,3 @@ Nếu bạn thích hướng dẫn này, hãy thử các bước tiếp theo:
 * **Kết hợp với Selenium** cho các trang động cần thực thi JavaScript.
 
 Chúc lập trình vui vẻ, và mong các truy vấn HTML của bạn luôn trả về dữ liệu cần thiết!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

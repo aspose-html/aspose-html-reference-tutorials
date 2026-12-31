@@ -24,10 +24,6 @@ title: Vlastní obsluha zdrojů v Aspose HTML – Průvodce ukládáním do pr
 url: /cs/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní obsluha zdrojů – Zachycení výstupu HTML pomocí Aspose HTML
 
 Už jste někdy potřebovali **custom resource handler**, který zachytí každý soubor, který Aspose HTML během konverze zapíše? Možná jste chtěli přenést HTML, obrázky nebo CSS přímo do paměti místo na disk. To je velmi častý scénář, když budujete webovou službu, která musí zůstat beze stavu, nebo když jednoduše chcete **save HTML to stream** pro pozdější zpracování.
@@ -262,8 +258,3 @@ Dále můžete zkusit:
 - **Streaming directly to an HTTP response** v ASP.NET Core pro okamžité stažení.
 
 Vyzkoušejte je a uvidíte, jak mocný může být přizpůsobený **custom resource handler** v reálných scénářích. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

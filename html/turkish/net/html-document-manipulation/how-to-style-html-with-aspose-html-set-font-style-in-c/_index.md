@@ -25,10 +25,6 @@ title: Aspose.Html ile HTML'yi Stilize Etme – C#'da Yazı Tipi Stilini Ayarlam
 url: /tr/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html ile HTML'i Stilize Et – C#'ta Yazı Tipi Stilini Ayarlama
 
 Hiç **HTML'i nasıl stilize edeceğinizi** bir CSS dosyasına dokunmadan programlı olarak merak ettiniz mi? Belki anlık olarak HTML üreten bir raporlama motoru oluşturuyorsunuzdur ya da onlarca oluşturulan sayfa üzerinde kurumsal bir görünüm ve his uygulamanız gerekiyor. Her iki durumda da **HTML belgesini yüklemek**, görünümünü ayarlamak ve sonucu kaydetmek için güvenilir bir yol isteyeceksiniz—hepsi C#'tan.
@@ -153,8 +149,6 @@ htmlDoc.Save(outputPath);
 
 `styled.html` dosyasını herhangi bir tarayıcıda açın. Daha spesifik bir CSS tarafından geçersiz kılınmadığı sürece, tüm metnin **kalın ve italik** olarak render edildiğini görmelisiniz. `h1` için bir kural eklediyseniz, sadece o başlıklar birleşik stili gösterecektir.
 
-![HTML'i stilize etme örneği](https://example.com/placeholder.png "HTML'i stilize etme örneği")
-
 *Görselin alt metni SEO için ana anahtar kelimeyi içerir.*
 
 ---
@@ -249,8 +243,3 @@ Aspose.Html kullanarak C#’ta **HTML'i stilize etme** konusunu ele aldık. Belg
 Denemeler yapın—belki kurumsal bir logo ekler, bir filigran yerleştirir ya da farklı bir yazı tipine geçersiniz. Olanaklar sınırsız ve API bunu bir dilim pasta gibi kolaylaştırıyor.
 
 Bir sorunuz ya da ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bırakın, sohbeti sürdürelim. Stil vermeye hoş geldiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

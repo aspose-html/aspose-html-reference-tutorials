@@ -68,10 +68,6 @@ title: Comment itérer sur NodeList en Java avec Aspose HTML
 url: /fr/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment itérer sur NodeList en Java avec Aspose HTML
 
 Ever wondered **how to use Aspose** to pull data out of an HTML catalog without writing a custom parser? You're not the only one. Most Java developers hit a wall when they need to query an HTML file with XPath 3.1, especially when the goal is to **get element text java** for specific nodes.  
@@ -137,7 +133,7 @@ Enregistrez l'extrait suivant sous le nom `catalog.html` dans un dossier appelé
 
 ## Comment utiliser Aspose HTML pour charger et filtrer le document
 
-Ce titre contient le **mot‑clé principal** exactement où les règles SEO l'exigent. Ci‑dessous, nous décomposons le processus en étapes faciles, chacune avec son sous‑titre qui intègre naturellement un **mot‑clé secondaire**.
+Ci‑dessous, nous décomposons le processus en étapes faciles, chacune avec son sous‑titre qui intègre naturellement un **mot‑clé secondaire**.
 
 ### Comment configurer Aspose HTML pour Java
 
@@ -285,8 +281,6 @@ Si vous êtes curieux de **how to filter xml** au‑delà des valeurs numérique
 
 ---
 
-![Exemple d'utilisation d'Aspose HTML en Java](https://example.com/images/aspose-java-xpath.png "Comment utiliser Aspose HTML en Java – aperçu visuel")
-
 [Exemple d'utilisation d'Aspose HTML en Java](https://example.com/images/aspose-java-xpath.png "Comment utiliser Aspose HTML en Java – aperçu visuel")
 
 *Le diagramme ci‑dessus visualise le flux depuis le chargement du document jusqu'à l'affichage des prix filtrés.*
@@ -302,10 +296,3 @@ Si vous êtes curieux de **how to filter xml** au‑delà des valeurs numérique
 - [Itérer Nodelist Java Lire Html Obtenir Src Image](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Comment utiliser XPath en Java Lire Html et extraire le texte](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Comment utiliser Aspose Html en Java Guide complet de filtrage XPath](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

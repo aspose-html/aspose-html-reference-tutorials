@@ -24,10 +24,6 @@ title: วิธีบีบอัด HTML จาก DOCX – คู่มือ
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML จาก DOCX – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบีบอัด html** ที่คุณสร้างจากเอกสาร Word ไหม? บางครั้งคุณอาจต้องการไฟล์อาร์ไคฟ์เดียวเพื่อส่งให้ลูกค้าหรือเก็บไว้บนคลาวด์ และไม่ต้องการโฟลเดอร์ที่เต็มไปด้วยไฟล์แยกกัน ในบทแนะนำนี้เราจะอธิบายขั้นตอนการแปลงไฟล์ .docx เป็น HTML, รวมผลลัพธ์ไว้ในไฟล์ ZIP, แล้วแสดงเอกสารเดียวกันเป็นภาพ PNG ด้วยขนาดที่กำหนดและข้อความหนา ระหว่างทางเราจะครอบคลุม *convert docx to html*, *set image size*, *export word to png*, และ *how to set bold font*—ทั้งหมดในตัวอย่างเดียวที่ต่อเนื่องกัน
@@ -287,8 +283,3 @@ htmlSaveOptions.ZipCompressionLevel = CompressionLevel.BestCompression;
 | `OutOfMemoryException` ระหว่างการเรนเดอร์ PNG | เอกสารใหญ่เกินไปหรือขนาดภาพใหญ่เกินไป | ลด `Width`/`Height` หรือเรนเดอร์หน้าแยก (`ImageRenderer.Render(pageIndex)`) |
 | ZIP มีโฟลเดอร์ `document_files` ว่างเปล่า | `MyResourceHandler` คืนชื่อไฟล์ที่ต่างกันหรือยกเลิกการบันทึก | ตรวจสอบให้ `ResourceSaving` ไม่ตั้ง `args.Cancel = true` |
 | Text not bold in PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: 從 HTML 產生高解析度 PNG – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/create-high-resolution-png-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立高解析度 PNG – 完整 Java 指南
 
 有沒有想過如何直接從 HTML 檔案 **create high resolution png** 圖片而不失去清晰度？你並不是唯一有此需求的人。無論是產生發票、相簿縮圖，或是可列印的資產，高品質的 PNG 都能帶來顯著差異。
@@ -273,8 +269,6 @@ File size: 842312 bytes
 * **整合為 Web 服務** – 將轉換功能以 REST 端點公開，讓客戶端上傳 HTML 後即時取得高解析度 PNG。  
 * **探索 PDF 產生** – Aspose.HTML 亦支援 **convert html to pdf**，可使用相同 DPI 控制，適合列印報告。  
 
-上述每個主題皆自然包含次要關鍵字—**convert html to png**、**export html as png** 與 **how to set png resolution**—讓您在擴充技能的同時維持 SEO 動能。
-
 ---
 
 ## 結論
@@ -286,8 +280,3 @@ File size: 842312 bytes
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

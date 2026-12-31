@@ -22,10 +22,6 @@ title: สร้างภาพจาก HTML ด้วย C# – คู่ม�
 url: /th/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพจาก HTML ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **สร้างภาพจาก HTML** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนก็เจออุปสรรคเดียวกันเมื่อต้องแปลงรายงานที่ออกแบบด้วยเว็บให้เป็นไฟล์ PNG เพื่อใช้เป็นไฟล์แนบอีเมลหรือรูปย่อ  
@@ -225,8 +221,3 @@ HTML rendered and saved to memory stream.
 คุณได้เรียนรู้ **วิธีสร้างภาพจาก HTML** ด้วย C# และ Aspose.HTML, **เรนเดอร์ HTML เป็นภาพ**, **แปลง HTML เป็น PNG**, และวิธี **เขียนสตรีมลงไฟล์** อย่างไม่มีการเขียนไฟล์ชั่วคราว โค้ดนี้สะอาด, จัดการทั้งหมดใน .NET, และทำงานข้ามแพลตฟอร์ม  
 
 ลองใช้งาน ปรับขนาด เปลี่ยนเป็น JPEG หรือเชื่อมต่อกับเว็บเซอร์วิส – ความเป็นไปได้ไม่มีที่สิ้นสุด หากเจอปัญหาใด ๆ แสดงความคิดเห็นได้เลย — ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สร้างข้อความบนแคนวาส – คู�
 url: /th/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างข้อความบนแคนวาส – คู่มือการเรนเดอร์แบบครบถ้วน
 
 เคยต้องการ **create canvas text** แต่ไม่แน่ใจว่าจะทำให้ glyph คมชัดบนทุกแพลตฟอร์มอย่างไร? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจอปัญหาข้อความดูเบลอบน Linux โดยเฉพาะเมื่อแปลง HTML เป็นภาพ  
@@ -227,8 +223,3 @@ class Program
 ---  
 
 *ภาพที่แสดง canvas พร้อมข้อความคมชัด (alt text: “ตัวอย่างการสร้างข้อความบน canvas ที่แสดงการเรนเดอร์ด้วย hinting บน Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

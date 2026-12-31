@@ -30,10 +30,6 @@ title: Cómo habilitar la transmisión en Aspose HTML para Python – Guía comp
 url: /es/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar streaming en Aspose HTML para Python – Guía completa
 
 ¿Alguna vez te has preguntado **cómo habilitar streaming** al trabajar con archivos HTML grandes en Python? En muchos proyectos del mundo real alcanzarás los límites de memoria en el momento en que intentes cargar o guardar una página pesada, y es ahí donde el streaming entra en acción para salvar el día.  
@@ -43,19 +39,17 @@ En este tutorial recorreremos paso a paso cómo **cargar documento HTML Python**
 ## Prerrequisitos
 
 - Python 3.8+ (se prefiere la última serie 3.x)  
-- Paquete `aspose.html` instalado (`pip install aspose-html`)  
+- Paquete `aspose.html` instalado (`pip install aspose-html-net`)  
 - Una cantidad modesta de espacio en disco para los archivos de entrada y salida  
 
 Si ya cuentas con eso, vamos a sumergirnos.
-
-![Diagram showing streaming workflow – how to enable streaming in Aspose HTML Python example](https://example.com/placeholder.png "how to enable streaming in Aspose HTML Python example")
 
 ## Paso 1: Instalar e importar Aspose.HTML
 
 Antes de que se ejecute cualquier código necesitas la biblioteca. Abre una terminal y escribe:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Luego importa las clases que utilizaremos:
@@ -161,8 +155,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

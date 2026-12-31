@@ -49,10 +49,6 @@ title: Преобразование HTML в PDF с помощью Aspose – П
 url: /ru/net/rendering-html-documents/render-html-to-pdf-with-aspose-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF с помощью Aspose – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **преобразовать HTML в PDF** без борьбы с громоздкими инструментами командной строки? Вы не одиноки. Будь то биллинговый портал, панель отчётов или просто нужна печатная версия веб‑страницы — превращение HTML в чёткий PDF часто становится препятствием для разработчиков.
@@ -231,8 +227,3 @@ class Program
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

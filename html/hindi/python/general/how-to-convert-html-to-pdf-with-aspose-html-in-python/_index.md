@@ -35,10 +35,6 @@ title: Python में Aspose.HTML का उपयोग करके HTML क
 url: /hi/python/general/how-to-convert-html-to-pdf-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ Python में HTML को PDF में कैसे बदलें
 
 यदि आपको Python प्रोजेक्ट में **HTML को PDF में बदलने** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। Aspose.HTML का उपयोग करके आप HTML से PDF एक ही मेथड कॉल से जेनरेट कर सकते हैं, जिससे बाहरी टूल्स या जटिल पाइपलाइन की जरूरत समाप्त हो जाती है।
@@ -61,7 +57,7 @@ HTML दस्तावेज़ों को PDF में बदलना र�
 पहला चरण आपके वातावरण को तैयार करता है। टर्मिनल में निम्न कमांड चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` व्हील में `Converter` क्लास होता है जो परिवर्तन करता है। इसे ग्लोबली या वर्चुअल एनवायरनमेंट के अंदर इंस्टॉल करना समान रूप से काम करता है।
@@ -194,17 +190,10 @@ print("PDF verification passed.")
 
 *अब आप जानते हैं कि Aspose.HTML के साथ Python में HTML को PDF में कैसे बदलें, एक‑लाइन कॉल से लेकर बैच प्रोसेसिंग और वैरिफिकेशन तक। इस पैटर्न को अपने प्रोजेक्ट्स में लागू करें, स्टाइलिंग के साथ प्रयोग करें, और कंवर्टर को वेब सर्विसेज़ में इंटीग्रेट करके सहज **html file to pdf** जेनरेशन प्राप्त करें।*
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

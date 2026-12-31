@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PNG σε Java – Πλήρης Οδηγός 
 url: /el/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PNG – Πλήρης Java Tutorial
 
 Ποτέ χρειάστηκε να **μετατρέψετε HTML σε PNG** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αποτελέσματα pixel‑perfect; Δεν είστε μόνοι. Πολλοί προγραμματιστές παλεύουν με το να αποδώσουν μια ιστοσελίδα σε εικόνα που να φαίνεται ακριβώς όπως σε έναν περιηγητή—ιδιαίτερα όταν εξωτερικοί πόροι όπως γραμματοσειρές ή διαφημίσεις μπορούν να αλλοιώσουν το αποτέλεσμα.  
@@ -211,10 +207,3 @@ pngOptions.setBackgroundColor(new java.awt.Color(0,0,0,0));
 Στη συνέχεια, μπορείτε να εξερευνήσετε **απόδοση ιστοσελίδας σε εικόνα** σε άλλες μορφές (JPEG, BMP) απλώς αλλάζοντας την ιδιότητα `setFormat` του `ImageConversionOptions`, ή να εμβαθύνετε στη δημιουργία PDF χρησιμοποιώντας την ίδια βιβλιοθήκη. Όπως και να έχει, έχετε τώρα μια σταθερή βάση για προγραμματιστική απόδοση εικόνας σε Java.
 
 Καλή προγραμματιστική δουλειά, και μη διστάσετε να πειραματιστείτε—μερικές φορές τα καλύτερα αποτελέσματα προέρχονται από μικρές προσαρμογές των διαστάσεων sandbox ή του DPI. Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω· θα χαρώ να βοηθήσω!
-
-![παράδειγμα μετατροπής html σε png](https://example.com/placeholder-image.png "αποτέλεσμα μετατροπής html σε png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

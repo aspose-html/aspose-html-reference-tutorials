@@ -24,10 +24,6 @@ title: Απόδοση HTML σε PNG με το Aspose.HTML – Πλήρης Οδ�
 url: /el/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG – Πλήρης Οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML σε PNG** αλλά δεν ήσασταν σίγουροι ποιο API να επιλέξετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν θέλουν ένα pixel‑perfect στιγμιότυπο μιας ιστοσελίδας για αναφορές, μικρογραφίες ή προεπισκοπήσεις email. Τα καλά νέα; Με το Aspose.HTML for Java μπορείτε να **αποθηκεύσετε HTML ως PNG** με λίγες μόνο γραμμές κώδικα—χωρίς headless browser, χωρίς εξωτερικές υπηρεσίες.
@@ -139,8 +135,3 @@ System.out.println("HTML rendered to PNG with sandbox.");
 Καλύψαμε ολόκληρη τη διαδικασία για **render HTML to PNG** χρησιμοποιώντας το Aspose.HTML for Java: ορισμός του μεγέθους της οθόνης, ορισμός προσαρμοσμένου user agent, διαμόρφωση PNG save options, και τελικά **convert HTML to PNG** με μία κλήση μεθόδου. Ο πλήρης, εκτελέσιμος κώδικας εμφανίζεται παραπάνω, και τώρα έχετε μια σταθερή βάση για τη δημιουργία προεπισκοπήσεων εικόνας, μικρογραφιών email ή οποιασδήποτε άλλης οπτικής αναπαράστασης του web περιεχομένου.
 
 Δοκιμάστε το με τις δικές σας HTML σελίδες, πειραματιστείτε με διαφορετικές διαστάσεις viewport, και αφήστε το sandbox να κάνει τη βαριά δουλειά. Καλή απόδοση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

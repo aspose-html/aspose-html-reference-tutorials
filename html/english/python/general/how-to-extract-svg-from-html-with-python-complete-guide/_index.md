@@ -43,10 +43,6 @@ title: How to extract SVG from HTML with Python – Complete Guide
 url: /python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract SVG from HTML with Python – Complete Guide
 
 Ever wondered **how to extract SVG** from a messy HTML page without pulling your hair out? You're not alone. Whether you're building a web‑scraper, a design‑pipeline, or just need to batch‑export icons, knowing **how to extract SVG** is a handy trick that saves time and headaches.
@@ -60,7 +56,7 @@ In this tutorial we’ll show you exactly **how to extract SVG** using the Aspos
 Before we dive in, make sure you have:
 
 * Python 3.8+ (the code uses f‑strings, so 3.6+ is the absolute minimum)
-* `pip install aspose-html` – the commercial library that powers our HTML parsing
+* `pip install aspose-html-net` – the commercial library that powers our HTML parsing
 * A folder with an `input.html` file that contains the SVGs you want to pull out
 * Write permission to the output directory (we’ll call it `YOUR_DIRECTORY`)
 
@@ -261,14 +257,8 @@ Each of those topics touches on our secondary keywords—**read HTML document**,
 
 *Happy hacking! If you hit any snags, drop a comment below or ping me on GitHub. The world of SVG is vast, but with the right tools, extracting them is a piece of cake.*
 
-
 ## What Should You Learn Next?
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

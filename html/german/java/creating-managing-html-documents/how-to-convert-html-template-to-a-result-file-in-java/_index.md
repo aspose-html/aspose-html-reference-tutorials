@@ -45,10 +45,6 @@ title: Wie man eine HTML‑Vorlage in eine Ergebnisdatei in Java konvertiert
 url: /de/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine HTML-Vorlage in eine Ergebnisdatei in Java konvertiert
 
 Wenn Sie eine **HTML-Vorlage** in eine endgültige HTML-Datei **konvertieren** müssen, zeigt Ihnen diese Anleitung, wie das geht. Wir gehen Schritt für Schritt durch das Laden einer JSON-Datenquelle, das Anhängen an die Vorlage und das **Generieren von HTML aus einer Vorlage** mit wenigen Zeilen Java-Code.
@@ -276,7 +272,6 @@ Sie haben nun eine solide Grundlage für **HTML‑Vorlagen konvertieren**‑Aufg
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -284,8 +279,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML-Dokument mit Java erstellen – JSON abrufen und Inhalt generieren](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Wie man HTML mit Java in PDF konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML mit Aspose.HTML für Java in String konvertieren](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

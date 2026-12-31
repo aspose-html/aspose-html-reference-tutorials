@@ -45,10 +45,6 @@ title: Jak edytować HTML – zmień nagłówek strony i zaktualizuj tytuł
 url: /pl/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak edytować HTML – zmiana nagłówka strony i aktualizacja tytułu
 
 Zastanawiałeś się kiedyś, **jak edytować HTML** bez otwierania ciężkiego edytora? Może potrzebujesz programowo zmienić nagłówek strony, zaktualizować tytuł HTML lub po prostu zamienić fragment tekstu w dziesiątkach plików. Dobre wieści? Kilka linijek Pythona zrobi to za Ciebie, a zobaczysz dokładnie **jak edytować HTML** w sposób niezawodny i łatwy w utrzymaniu.
@@ -288,17 +284,10 @@ Wypróbuj, dostosuj parametry i pozwól automatyzacji wykonać ciężką pracę.
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

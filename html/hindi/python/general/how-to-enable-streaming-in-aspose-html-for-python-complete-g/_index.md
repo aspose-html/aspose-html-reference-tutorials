@@ -30,10 +30,6 @@ title: Aspose HTML for Python में स्ट्रीमिंग कैस
 url: /hi/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML for Python में स्ट्रीमिंग कैसे सक्षम करें – पूर्ण गाइड
 
 क्या आपने कभी **स्ट्रीमिंग कैसे सक्षम करें** के बारे में सोचा है जब आप Python में बड़े HTML फ़ाइलों के साथ काम कर रहे हों? कई वास्तविक‑दुनिया प्रोजेक्ट्स में आप भारी पेज को लोड या सेव करने की कोशिश करते ही मेमोरी सीमा तक पहुँच जाते हैं, और वहीं स्ट्रीमिंग मदद के लिए आती है।  
@@ -43,19 +39,17 @@ url: /hi/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## पूर्वापेक्षाएँ
 
 - Python 3.8+ (नवीनतम 3.x श्रृंखला पसंदीदा है)  
-- `aspose.html` पैकेज स्थापित (`pip install aspose-html`)  
+- `aspose.html` पैकेज स्थापित (`pip install aspose-html-net`)  
 - इनपुट और आउटपुट फ़ाइलों के लिए पर्याप्त डिस्क स्पेस  
 
 यदि आपके पास ये हैं, तो चलिए शुरू करते हैं।
-
-![स्ट्रीमिंग वर्कफ़्लो दिखाने वाला आरेख – Aspose HTML Python उदाहरण में स्ट्रीमिंग कैसे सक्षम करें](https://example.com/placeholder.png "Aspose HTML Python उदाहरण में स्ट्रीमिंग कैसे सक्षम करें")
 
 ## चरण 1: Aspose.HTML स्थापित और आयात करें
 
 कोड चलाने से पहले आपको लाइब्रेरी की आवश्यकता है। टर्मिनल खोलें और टाइप करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 फिर उन क्लासेज़ को आयात करें जिनका हम उपयोग करेंगे:
@@ -161,8 +155,3 @@ save_opts.resource_handling_options = resource_opts
 - [Java के लिए Aspose.HTML में HTML दस्तावेज़ सहेजें](/html/english/java/saving-html-documents/save-html-document/)
 - [Java के लिए Aspose.HTML में HTML दस्तावेज़ फ़ाइल में सहेजें](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Java के लिए Aspose.HTML में HTML दस्तावेज़ ट्री को संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

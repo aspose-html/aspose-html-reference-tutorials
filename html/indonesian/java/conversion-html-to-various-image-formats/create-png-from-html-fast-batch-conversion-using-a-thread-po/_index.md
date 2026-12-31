@@ -22,10 +22,6 @@ title: Buat PNG dari HTML – Konversi Batch Cepat Menggunakan Thread Pool
 url: /id/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari HTML – Konversi Batch Cepat Menggunakan Thread Pool
 
 Pernah membutuhkan untuk **create PNG from HTML** tetapi merasa prosesnya sangat lambat? Anda bukan satu-satunya—para pengembang sering menemui kendala ketika harus meraster ratusan halaman. Kabar baiknya, dengan beberapa baris Java dan perpustakaan Aspose.HTML yang kuat, Anda dapat **convert HTML to PNG** secara paralel, secara dramatis **speed up conversion** dan **batch convert HTML files** tanpa menulis mesin pemrosesan gambar khusus.
@@ -227,8 +223,3 @@ Siap untuk langkah selanjutnya? Cobalah menambahkan antarmuka baris perintah seh
 Selamat coding, dan semoga konversi Anda selalu selesai sebelum kopi Anda menjadi dingin! 
 
 ![ilustrasi membuat png dari html](image.png "Diagram yang menunjukkan pipeline konversi paralel untuk membuat PNG dari HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

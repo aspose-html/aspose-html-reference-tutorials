@@ -46,10 +46,6 @@ title: Pilih Elemen HTML Berdasarkan Kelas di Java – Panduan Lengkap
 url: /id/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pilih Elemen HTML berdasarkan Kelas di Java – Panduan Lengkap
 
 Pernah perlu **select HTML element by class in Java** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kendala ini saat membuat scraper, menguji komponen UI, atau menghasilkan laporan dari halaman statis. Dalam panduan ini kami akan memuat file HTML, mengurai dokumen, dan **mengekstrak properti warna CSS** dari elemen target, semuanya menggunakan kode Java murni.
@@ -298,17 +294,10 @@ Computed color: rgb(34, 34, 34)
 
 - **URL Relatif:** `link.absUrl("href")` secara otomatis menyelesaikan jalur relatif berdasarkan lokasi dokumen—jangan lupakan ini, kalau tidak Anda akan mengambil file yang salah
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

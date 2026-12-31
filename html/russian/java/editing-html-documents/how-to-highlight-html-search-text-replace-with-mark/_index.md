@@ -22,10 +22,6 @@ title: Как подсветить HTML — поиск текста и зам�
 url: /ru/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выделить HTML – поиск текста и замена на `<mark>`
 
 Когда‑нибудь задавались вопросом **как выделить HTML**, когда определённое слово встречается несколько раз? Возможно, вы создаёте сайт документации, движок блога или просто хотите подчеркнуть название бренда на статической странице. Хорошая новость? Всё довольно просто, как только вы узнаете, как искать текст в HTML и оборачивать результаты элементом `<mark>`.
@@ -190,8 +186,3 @@ public class HighlightAspose {
 Эти варианты углубят ваше понимание как Aspose.HTML API, так и общих шаблонов обработки текста.
 
 Если вы столкнётесь с проблемами или у вас есть идеи для дальнейших улучшений, оставьте комментарий ниже. Счастливого выделения!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

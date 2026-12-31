@@ -37,10 +37,6 @@ url: /zh-hant/java/converting-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTML 轉圖像：使用 Aspose.HTML 將 HTML 轉換為 PNG
 
 在現代 Java 網路服務中，**java html to image** 轉換是常見需求——無論是建立縮圖產生器、網頁存檔，或是製作可直接用於電子郵件的圖形。Aspose.HTML for Java 提供純 Java、高保真度的引擎，讓您能渲染任何 HTML 文件並直接匯出為 PNG 圖片，無需瀏覽器。在本教學中，您將看到如何執行轉換、可以調整哪些選項，以及如何避免常見陷阱。
@@ -74,67 +70,55 @@ weight: 13
 ### 導入套件
 
 `HTMLDocument`、`ImageSaveOptions` 與 `ImageFormat` 類別是轉換 API 的核心。`HTMLDocument` 是 Aspose.HTML 表示單一 HTML 檔案的頂層物件。`ImageSaveOptions` 定義儲存渲染影像的參數，如格式與解析度。`ImageFormat` 列舉支援的影像格式（PNG、JPEG 等）。`Converter` 提供執行 HTML‑to‑image 轉換的靜態方法。  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### 準備 HTML 內容
 
 您可以直接提供原始 HTML、從檔案讀取，或指向線上 URL。以下範例為說明起見，將簡單的 HTML 字串寫入 `document.html`。  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### 將 HTML 保存至檔案（可選）
 
 `java.io.FileWriter` 透過串流將字元資料寫入檔案。  
 將 HTML 保存為檔案可方便除錯渲染問題。  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
-```
 ```
 
 ### 初始化 HTML 文件
 
 `HTMLDocument` 會載入並解析 HTML 檔案以供渲染。  
 從剛才保存的檔案建立 `HTMLDocument` 實例。此物件會解析標記、建構 DOM，並準備資源供渲染使用。  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### 將 HTML 轉換為 PNG
 
 `ImageSaveOptions` 設定輸出影像屬性，如格式與 DPI。`Converter` 執行從 `HTMLDocument` 到指定影像檔案的轉換。  
 設定 `ImageSaveOptions`──您可以設定 DPI、背景色與輸出格式。然後以 PNG 選項呼叫 `document.save`。  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### 清理
 
 `dispose()` 釋放 `HTMLDocument` 實例所持有的原生資源。  
 釋放 `HTMLDocument` 以釋放原生資源並關閉任何開啟的串流。  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 恭喜！您已在 Java 應用程式中完成 **java html to image** 轉換。產生的 PNG 可儲存、透過 HTTP 傳送，或嵌入報表中。
@@ -174,15 +158,8 @@ A: 可以──遍歷檔案清單，對每個檔案重複使用相同的 `ImageS
 **測試環境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert Html To Webp Complete Java Guide With Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Converting HTML to Various Image Formats](/html/java/converting-html-to-various-image-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

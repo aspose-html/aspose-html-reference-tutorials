@@ -47,10 +47,6 @@ title: كيفية تحويل HTML إلى PDF باستخدام بايثون – �
 url: /ar/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF باستخدام Python – دليل كامل
 
 هل تساءلت يومًا **كيفية تحويل HTML إلى PDF** مباشرةً من سكريبت Python؟ لست الوحيد. سواءً كنت تبني أداة تقارير، أو تقوم بأتمتة إنشاء الفواتير، أو تحتاج فقط إلى طريقة سريعة لأرشفة صفحات الويب، فإن تحويل HTML إلى ملف PDF هو حاجة شائعة. الخبر السار؟ مع Aspose.HTML for Python يمكنك القيام بذلك بسطر واحد من الكود.
@@ -60,7 +56,7 @@ url: /ar/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 ## المتطلبات المسبقة – ما ستحتاجه
 
 - **Python 3.8+** مثبت على جهازك (السكريبت يعمل على Windows و macOS و Linux).  
-- **Aspose.HTML for Python via .NET** – يمكنك تثبيته باستخدام `pip install aspose-html`.  
+- **Aspose.HTML for Python via .NET** – يمكنك تثبيته باستخدام `pip install aspose-html-net`.  
 - رخصة **Aspose.HTML صالحة** أو يمكنك العمل بالإصدار التجريبي (ستظهر العلامات المائية).  
 - ملف **HTML** تريد تحويله (سنسميه `input.html`).  
 - مجلد لديك صلاحية كتابة فيه للملف PDF الناتج (`output.pdf`).
@@ -72,7 +68,7 @@ url: /ar/python/general/how-to-convert-html-to-pdf-with-python-step-by-step-guid
 أولاً، افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 يجب أن ترى شيئًا مشابهًا لـ:
@@ -277,8 +273,3 @@ python convert_html_to_pdf.py
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل التلاعب الكامل](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

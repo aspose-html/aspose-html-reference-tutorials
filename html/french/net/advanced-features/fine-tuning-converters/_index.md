@@ -7,12 +7,7 @@ weight: 16
 url: /fr/net/advanced-features/fine-tuning-converters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustement précis des convertisseurs dans .NET avec Aspose.HTML
-
 
 ## Introduction
 
@@ -540,9 +535,3 @@ A4 : Vous pouvez spécifier les autorisations PDF et les paramètres de chiffre
 ### Q5. Puis-je convertir du HTML en d'autres formats comme XPS ou des images ?
 
 A5 : Oui, Aspose.HTML pour .NET prend en charge la conversion de HTML en différents formats, notamment PDF, XPS et images (par exemple, JPEG). Vous pouvez personnaliser les paramètres de conversion pour répondre à vos besoins spécifiques.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

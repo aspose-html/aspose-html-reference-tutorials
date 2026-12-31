@@ -49,10 +49,6 @@ title: Загрузка HTML‑файла в Python — установить м�
 url: /ru/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML‑файла в Python – Установка максимальной глубины и разбор больших файлов
 
 Когда‑то задавались вопросом, как **load html file python**, не перегружая память? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда огромная HTML‑страница «взрывает» их парсер или приводит к падению скрипта. Хорошая новость в том, что, настроив *max handling depth*, можно указать парсеру прекратить углубление, позволяя **parse large html file** без перегрузки машины.
@@ -221,7 +217,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
-
+```
 
 ## Что изучать дальше?
 
@@ -230,8 +226,3 @@ class HTMLDocument:
 - [Загрузить HTML‑документы из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Продвинутая загрузка файлов HTML‑документов в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Сохранить HTML‑документ в файл в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

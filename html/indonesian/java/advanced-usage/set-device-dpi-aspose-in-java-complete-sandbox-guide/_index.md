@@ -41,10 +41,6 @@ title: Mengatur DPI Perangkat Aspose di Java – Panduan Lengkap Sandbox
 url: /id/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Tutorial Sandbox Java
 
 Pernah bertanya-tanya bagaimana cara **set device dpi aspose** saat merender halaman web di Java? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan halaman yang dirender terlihat persis seperti di layar nyata—terutama ketika DPI penting untuk perhitungan tata letak.  
@@ -197,19 +193,10 @@ Siap untuk langkah selanjutnya? Cobalah merender halaman yang menggunakan layout
 
 Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.HTML untuk Java—meskipun semua yang Anda butuhkan sudah disajikan di sini. Selamat coding!  
 
-![set device dpi aspose sandbox diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram showing DPI and viewport configuration in Aspose.HTML sandbox")
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

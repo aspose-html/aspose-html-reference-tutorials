@@ -35,10 +35,6 @@ title: SVG 추출 방법 – HTML에서 SVG 파일을 저장하는 완전 가이
 url: /ko/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG 추출 방법 – HTML에서 SVG 파일 저장 완전 가이드
 
 웹 페이지에서 **SVG를 추출하는 방법**을 수동으로 마크업을 복사하지 않고도 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 개발자들은 디자인 에셋 라이브러리를 만들거나 아이콘을 일괄 처리하기 위해 HTML 페이지에서 벡터 그래픽을 꺼내야 할 때가 많습니다. 이 튜토리얼에서는 **HTML에서 SVG를 추출**하는 빠르고 신뢰할 수 있는 방법을 보여주고, 각 그래픽을 개별 파일로 저장하며, HTML SVG 스니펫을 독립형 에셋으로 변환하는 방법까지 다룹니다.
@@ -266,17 +262,10 @@ Saved YOUR_DIRECTORY/svg_output/svg_1.svg
 
 우리는 **HTML에서 SVG를 추출하는 방법**, **SVG 파일 저장**, 그리고 **HTML SVG를** 깔끔한 독립형 그래픽으로 **변환**하는 과정을 다루었습니다. 위 단계를 따라 하면 자동화된 워크플로우를 구축할 수 있습니다.
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 되는 완전한 코드 예제와 단계별 설명을 제공합니다.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /el/java/message-handling-networking/zip-to-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Πώς να χρησιμοποιήσετε το Aspose.HTML για Java – Μετατροπή ZIP σε PDF  
 
 ## Εισαγωγή  
@@ -160,9 +156,9 @@ document.render(pdfDevice);
 
 ---  
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-29  
+**Δοκιμή με:** Aspose.HTML for Java 23.12  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.html.Configuration;
@@ -209,11 +205,3 @@ document.renderTo(device);
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Δημιουργία κρυπτογραφημένου PDF με PdfDevice σε .NET με Aspose.HTML](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

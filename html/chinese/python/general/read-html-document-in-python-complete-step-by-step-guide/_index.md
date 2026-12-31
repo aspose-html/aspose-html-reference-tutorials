@@ -35,10 +35,6 @@ title: 在 Python 中读取 HTML 文档 – 完整的分步指南
 url: /zh/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中读取 HTML 文档 – 完整分步指南
 
 如果您需要 **在 Python 中读取 HTML 文档**，本教程将准确展示如何操作。无论您想要解析 HTML 文件（Python），从网站获取 HTML（Python），或仅仅在 Python 中加载 HTML 进行数据提取，下面的解决方案涵盖了所有常见场景。您将拥有一个可复用的 `HTMLDocument` 辅助类，它可以从本地文件、远程 URL 或原始字符串加载 HTML。无需外部文档——只需复制代码，运行即可开始爬取。
@@ -263,8 +259,3 @@ python example.py
 - [从文件加载 HTML 文档（Aspose.HTML for Java）](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [如何编辑 HTML 文档树（Aspose.HTML for Java）](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [将 HTML 文档保存到文件（Aspose.HTML for Java）](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

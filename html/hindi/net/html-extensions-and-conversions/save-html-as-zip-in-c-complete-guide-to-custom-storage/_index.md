@@ -53,10 +53,6 @@ title: C# में HTML को ZIP के रूप में सहेजे�
 url: /hi/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को ZIP के रूप में सहेजें C# में – कस्टम स्टोरेज की पूर्ण गाइड
 
 क्या आपको .NET एप्लिकेशन में **HTML को ZIP के रूप में सहेजना** है? आप अकेले नहीं हैं जो इस समस्या से जूझ रहे हैं। इस ट्यूटोरियल में हम बिल्कुल वही दिखाएंगे कि कैसे **HTML को ZIP के रूप में सहेजें** एक छोटे कस्टम स्टोरेज क्लास को लागू करके, उसे HTML‑to‑ZIP पाइपलाइन से जोड़कर, और `MemoryStream` का उपयोग करके इन‑मेमोरी हैंडलिंग करें।
@@ -283,8 +279,3 @@ class Program
 - [C# में HTML को ZIP में सहेजें – पूर्ण इन‑मेमोरी उदाहरण](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [C# में HTML को सहेजने का तरीका – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में HTML को ज़िप करें – HTML को ZIP में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -70,10 +69,6 @@ title: Hogyan állítsuk be az Aspose licencet – Teljes Python útmutató
 url: /hu/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az Aspose licencet – Teljes Python útmutató
 
 Gondolkodtál már azon, **hogyan állítsuk be az Aspose licencet** a Python projektedben anélkül, hogy az értékelési korlátokba ütköznél? Nem vagy egyedül. Sok fejlesztő elakad, amikor megjelenik az első értékelési üzenet, és a megoldás valójában elég egyszerű, ha ismered a megfelelő lépéseket.
@@ -82,7 +77,7 @@ Ebben az útmutatóban végigvezetünk minden szükséges lépésen, hogy a **As
 
 ## Előfeltételek
 
-- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html-net`).
 - Érvényes **Aspose.HTML .NET licencfájl** (`Aspose.HTML.Python.via.NET.lic`).
 - .NET futtatókörnyezet, amely kompatibilis a csomaggal (általában .NET 6+ Windows, macOS vagy Linux rendszereken).
 - Alapvető Python ismeretek és egy tetszőleges IDE vagy szerkesztő.
@@ -197,8 +192,3 @@ Boldog kódolást, és legyenek a PDF-jeid vízjel‑mentesek!
 - [Mérő licenc alkalmazása .NET-ben az Aspose.HTML használatával](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hogyan állítsuk be a timeout-ot az Aspose.HTML Java futtatási szolgáltatásban](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

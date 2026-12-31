@@ -49,10 +49,6 @@ title: Charger un modèle HTML Java – Guide complet d’Aspose.HTML
 url: /fr/java/editing-html-documents/load-html-template-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger le modèle HTML Java – Guide complet Aspose.HTML
 
 Vous vous êtes déjà demandé comment **load HTML template java** et le modifier à la volée ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent modifier programmatique un fichier HTML existant—surtout lorsque le fichier se trouve dans un dossier de ressources et que vous souhaitez conserver les modifications en mémoire avant de les persister.  
@@ -309,8 +305,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

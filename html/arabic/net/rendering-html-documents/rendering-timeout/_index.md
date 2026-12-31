@@ -7,12 +7,7 @@ weight: 12
 url: /ar/net/rendering-html-documents/rendering-timeout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مهلة عرض العرض في .NET باستخدام Aspose.HTML
-
 
 في عالم تطوير الويب، يعد عرض محتوى HTML مهمة أساسية. سواء كنت تقوم بإنشاء صفحات ويب أو إنشاء تقارير أو إجراء تحليل للبيانات، فغالبًا ما تحتاج إلى تحويل مستندات HTML إلى تنسيقات أخرى. تعد Aspose.HTML for .NET مكتبة قوية تبسط هذه العملية. في هذا البرنامج التعليمي، سنتعمق في مفهوم مهلة العرض ونستكشف كيف يمكنك الاستفادة من Aspose.HTML للتحكم في مدة العرض بشكل فعال.
 
@@ -161,13 +156,3 @@ using Aspose.Html.Rendering;
 
 ### أين يمكنني الحصول على المساعدة والدعم لـ Aspose.HTML لـ .NET؟
    إذا كانت لديك أي أسئلة أو تحتاج إلى مساعدة بشأن Aspose.HTML لـ .NET، يمكنك زيارة[منتدى Aspose.HTML](https://forum.aspose.com/) للحصول على المساعدة من المجتمع وموظفي دعم Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

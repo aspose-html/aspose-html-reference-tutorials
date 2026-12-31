@@ -52,10 +52,6 @@ title: 从HTML创建PNG – 完整的Aspose.HTML指南
 url: /zh/net/generate-jpg-and-png-images/create-png-from-html-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PNG – 完整 Aspose.HTML 指南
 
 是否曾想过 **从 HTML 创建 PNG**，而不必使用无头浏览器或调用外部服务？你并不是唯一有此困惑的人。许多开发者在需要快速获取一段标记的视觉快照时会卡住——可能是用于电子邮件缩略图、报表工具，或是 Web 应用中的动态预览。
@@ -242,8 +238,3 @@ Image size: 800×600 pixels
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

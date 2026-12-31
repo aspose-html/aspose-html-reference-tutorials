@@ -26,10 +26,6 @@ title: HTML PDF-be konvertálása és zipelése – Teljes C# útmutató
 url: /hu/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PDF‑be és archiválás – Teljes C# útmutató
 
 Szükséged volt már **HTML PDF‑be renderelésére** menet közben, majd a fájlt egyetlen archívumként elküldeni a kliensnek? Talán egy jelentési szolgáltatást építesz, amely egy élő weboldalt lekér, PDF‑vé alakítja, és a végeredményt egy zip‑ben tárolja a könnyű letöltés érdekében. Ebben az útmutatóban pontosan ezt mutatjuk be – egy távoli weboldal PDF‑re renderelése, majd **a PDF zip‑be tömörítése** anélkül, hogy a lemezre írnánk.
@@ -228,8 +224,3 @@ Ha a programot futtatod, és a zip üres, ellenőrizd, hogy az URL elérhető‑
 ## Összegzés
 
 Most megmutattuk, hogyan **renderelj HTML‑t PDF‑be**, **konvertálj URL‑t PDF‑re**, **generálj PDF‑t weboldalból**, és végül **PDF‑t zip‑elj**, mindezt egy tiszta, memóriában zajló munkafolyamatban.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

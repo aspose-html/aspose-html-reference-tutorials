@@ -22,10 +22,6 @@ title: Java로 EPUB을 PNG로 변환하기 – 완전 단계별 가이드
 url: /ko/java/converting-between-epub-and-image-formats/convert-epub-to-png-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB을 PNG로 변환 – 완전한 Java 튜토리얼
 
 한 줄로 할 수 있는 라이브러리를 몰라서 **convert EPUB to PNG**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 썸네일, 미리보기, 소셜 미디어 공유용 이미지로 전자책을 변환하려 할 때 같은 장벽에 부딪힙니다.  
@@ -243,8 +239,3 @@ java -cp ".:aspose-html-23.12.jar" EpubToPng
 DPI, 이미지 포맷, 배치 처리 등을 자유롭게 실험해 보세요—이러한 조정이 실제 프로젝트에서 가장 큰 차이를 만들곤 합니다.
 
 질문이나 까다로운 전자책 사례가 있나요? 댓글을 남겨 주세요, 기꺼이 도와드리겠습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

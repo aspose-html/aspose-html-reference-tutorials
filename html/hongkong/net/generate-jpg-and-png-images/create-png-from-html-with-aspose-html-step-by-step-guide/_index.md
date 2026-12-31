@@ -22,10 +22,6 @@ title: 使用 Aspose.Html 從 HTML 建立 PNG – 逐步指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML 轉 PNG – 完整指南
 
 曾經需要 **從 HTML 建立 PNG**，卻不確定哪個函式庫能同時處理向量圖形、抗鋸齒與自訂尺寸嗎？你並不孤單。許多開發者在嘗試將網頁轉成位圖（用於電郵縮圖、報告或社群媒體預覽）時，都會卡關。
@@ -200,8 +196,3 @@ class Program
 祝開發順利，玩得開心，將你的網頁轉成清晰的 PNG！  
 
 ![建立 HTML 轉 PNG 範例](/images/create-png-from-html.png "建立 HTML 轉 PNG 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

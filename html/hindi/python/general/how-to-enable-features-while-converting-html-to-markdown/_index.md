@@ -37,10 +37,6 @@ title: HTML को Markdown में परिवर्तित करते �
 url: /hi/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में बदलते समय फीचर्स को सक्षम कैसे करें
 
 यदि आपको रूपांतरण के दौरान **फीचर्स को सक्षम करने के तरीके** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान देता है। आप देखेंगे कि HTML को Markdown में कैसे बदलें, कौन‑से Markdown फीचर्स उत्पन्न हों यह कैसे नियंत्रित करें, और एक ही पास में HTML को Markdown के रूप में कैसे सहेजें।
@@ -213,8 +209,3 @@ Another paragraph follows without any images or tables.
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

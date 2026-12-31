@@ -81,10 +81,6 @@ title: Конвертировать динамический HTML в PDF на Ja
 url: /ru/java/conversion-html-to-other-formats/convert-dynamic-html-pdf-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать динамический HTML в PDF на Java с Aspose HTML
 
 Когда‑нибудь вам нужно было **конвертировать динамический HTML в PDF**, но страница, с которой вы работаете, полагается на JavaScript для построения таблиц, диаграмм или меню? Вы не одиноки. Во многих реальных проектах получаемый HTML не статичен — скрипты выполняются, появляются узлы DOM, и только тогда страница выглядит так, как вы ожидаете.  
@@ -267,9 +263,9 @@ A: Поместите файлы шрифтов в локальную дирек
 
 ![пример конвертации динамического html в pdf](/images/convert-dynamic-html-pdf.png "Скриншот, показывающий PDF, сгенерированный из динамического HTML с помощью Aspose HTML for Java")
 
-**Last Updated:** 2026-10-14  
-**Tested with:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-14  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose
 
 ```java
 import com.aspose.html.*;
@@ -321,11 +317,3 @@ mvn compile exec:java -Dexec.mainClass=RunJsBeforeConversion
 - [Конвертировать HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Как конвертировать HTML в PDF Java – Использование Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как конвертировать HTML в PDF Java – Установка полей страницы с Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

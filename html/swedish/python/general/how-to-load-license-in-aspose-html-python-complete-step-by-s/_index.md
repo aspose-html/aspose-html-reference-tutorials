@@ -42,10 +42,6 @@ title: hur man laddar licens i Aspose.HTML Python – Komplett steg‑för‑ste
 url: /sv/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man laddar licens i Aspose.HTML Python – Komplett steg‑för‑steg‑guide
 
 Har du någonsin funderat **hur man laddar licens** i Aspose.HTML för Python utan att rota igenom ändlösa dokument? Du är inte ensam. I många projekt känns licenssteget som en svart låda, men när du väl har bemästrat det kan din kod fullt utnyttja Asposes kraftfulla HTML‑till‑PDF, bildkonvertering och renderingsfunktioner.
@@ -58,7 +54,7 @@ I den här handledningen går vi igenom **hur man laddar licens** genom att peka
 
 ## Vad du behöver
 
-- **Aspose.HTML för Python via .NET** installerat (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML för Python via .NET** installerat (`pip install aspose-html-net`).  
 - En giltig **Aspose.HTML‑licensfil** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (samma version som du använder i ditt projekt).  
 - Tillgång till att sätta miljövariabler på ditt operativsystem (Windows, macOS eller Linux).  
@@ -234,14 +230,8 @@ Har du frågor eller stött på problem? Lägg en kommentar nedan, och lycka til
 
 ![how to load license in Aspose.HTML Python illustration](image.png "how to load license in Aspose.HTML Python example")
 
-
 ## Relaterade handledningar
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

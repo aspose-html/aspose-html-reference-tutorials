@@ -23,10 +23,6 @@ title: Cara Mendapatkan CSS di Java – Menggunakan querySelector dan Computed S
 url: /id/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan CSS di Java – Menggunakan querySelector dan Computed Style
 
 Pernah bertanya-tanya **cara mendapatkan CSS** dari sebuah node HTML saat menulis kode Java? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka membutuhkan gaya yang sebenarnya dirender—seperti `color` akhir dari sebuah `<p>` yang memiliki beberapa aturan cascading. Kabar baiknya? Dengan Aspose.HTML Anda dapat menanyakan DOM, meminta mesin untuk *computed* style, dan mengambil tepat apa yang Anda butuhkan.
@@ -203,8 +199,3 @@ Aspose.HTML berusaha menghasilkan rendering yang sesuai standar, namun perbedaan
 Kami telah membahas **cara mendapatkan CSS** di Java menggunakan Aspose.HTML, mendemonstrasikan alur kerja lengkap **query selector java**, serta menunjukkan cara **get computed style** dan membaca properti apa pun yang Anda inginkan. Dengan pola ini, mengekstrak CSS dari HTML menjadi sangat mudah—tidak lagi menebak aturan mana yang menang dalam cascade.
 
 Cobalah, ubah selector, ambil properti yang berbeda, dan Anda akan segera mengerti mengapa pendekatan ini menjadi pilihan utama untuk inspeksi gaya di sisi server. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية ضبط الإزاحة عند تحويل HTML إلى Markdown �
 url: /ar/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط الإزاحة عند تحويل HTML إلى Markdown في Java
 
 هل تساءلت يومًا **كيف تضبط الإزاحة** بحيث تتطابق العناوين تمامًا بعد *تحويل HTML إلى markdown*؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يبدأ الـ Markdown المُولد بـ `#` بدلاً من `##`، خاصةً عندما يستخدم HTML المصدر عناوين من المستوى الأعلى. في هذا الدرس سنستعرض العملية بالكامل — تحميل ملف HTML، تعديل إزاحة مستوى العنوان، تحويله، وأخيرًا **حفظ ملف markdown**.
@@ -49,8 +45,6 @@ url: /ar/java/conversion-html-to-other-formats/how-to-set-offset-when-converting
 ```
 
 > **نصيحة احترافية:** تقدم Aspose ترخيص تجريبي مجاني؛ يمكنك استبدال المفتاح التجاري لاحقًا دون تعديل أي كود.
-
-![How to set offset in HTML to Markdown conversion](https://example.com/placeholder-image.png "how to set offset")
 
 ## كيفية ضبط الإزاحة في عملية التحويل
 
@@ -178,8 +172,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 غطّينا **كيفية ضبط الإزاحة** باستخدام `MarkdownSaveOptions`، وعرضنا مثالًا كاملًا لـ *convert html to markdown*، وأظهرنا كيفية **حفظ ملف markdown** بأمان. باتباع هذه الخطوات يمكنك تحويل محتوى HTML إلى Markdown نظيف ومتوافق مع الهيكلية مباشرةً من Java. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

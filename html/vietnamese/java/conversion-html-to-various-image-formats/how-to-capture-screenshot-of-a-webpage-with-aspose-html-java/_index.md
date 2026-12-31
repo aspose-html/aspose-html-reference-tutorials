@@ -24,10 +24,6 @@ title: cách chụp ảnh màn hình của một trang web bằng Aspose HTML �
 url: /vi/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chụp ảnh màn hình của một trang web bằng Aspose HTML – Hướng dẫn Java
 
 Bạn đã bao giờ tự hỏi **cách chụp ảnh màn hình** của một trang web động mà không cần mở trình duyệt chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—kiểm thử, giám sát, hoặc lưu trữ nội dung—bạn cần một cách đáng tin cậy để chuyển HTML thành tệp bitmap. Tin tốt là gì? Aspose.HTML cho Java làm cho việc này trở nên đơn giản.
@@ -160,10 +156,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑cuối cho *
 Hãy thoải mái thử nghiệm: thay đổi DPI để có tài sản chất lượng in, đổi PNG sang JPEG nếu kích thước tệp quan trọng, hoặc tích hợp đoạn mã này vào pipeline CI để tự động kiểm thử UI regression.  
 
 Có câu hỏi về **cách chuyển đổi html** trong các môi trường khác, hoặc cần trợ giúp về các thủ thuật xác thực? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!  
-
-![cách chụp ảnh màn hình của một trang web bằng Aspose HTML Java](https://example.com/assets/screenshot-demo.png "cách chụp ảnh màn hình của một trang web bằng Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

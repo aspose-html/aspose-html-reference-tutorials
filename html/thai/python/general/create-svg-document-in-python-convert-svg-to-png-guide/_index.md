@@ -29,10 +29,6 @@ title: สร้างเอกสาร SVG ด้วย Python – คู่�
 url: /th/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร SVG ใน Python – คู่มือแปลง SVG เป็น PNG
 
 เคยต้องการ **create SVG document** ใน Python แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะเปลี่ยนภาพเวกเตอร์ให้เป็น PNG ได้อย่างไรโดยไม่ต้องใช้เครื่องมือภายนอก?” ข่าวดีคือด้วย Aspose.HTML for Python คุณสามารถสร้าง SVG, **save SVG file**, และ **export SVG as PNG** ได้ทั้งหมดในไม่กี่บรรทัดของโค้ด
@@ -55,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 จากนั้นติดตั้งแพคเกจ Aspose.HTML:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** wheel `aspose-html` จะดึงไบนารีเนทีฟทั้งหมดมาให้ ดังนั้นคุณจะไม่ต้องการไลบรารีระบบเพิ่มเติม
@@ -199,8 +195,6 @@ print("Custom rectangle PNG created.")
 
 มี SVG แปลก ๆ ที่คุณกำลังประสบปัญหาอยู่หรือไม่? แสดงความคิดเห็นได้เลย เราจะช่วยแก้ไขร่วมกัน ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการเปลี่ยนเวกเตอร์ให้เป็น PNG ที่คมชัด! 
 
-![แผนภาพแสดงกระบวนการสร้างเอกสาร SVG](https://example.com/images/svg-to-png-workflow.png "แผนภาพแสดงกระบวนการสร้างเอกสาร SVG")
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายแบบขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณเอง
@@ -208,8 +202,3 @@ print("Custom rectangle PNG created.")
 - [บันทึกเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [เรนเดอร์เอกสาร SVG เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

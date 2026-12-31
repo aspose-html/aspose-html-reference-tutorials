@@ -51,10 +51,6 @@ title: docx konvertálása zip-re – Teljes útmutató képek renderelésével
 url: /hu/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert docx to zip – Teljes útmutató PNG exporttal
 
 Valaha is elgondolkodtál, hogyan **convert docx to zip** miközben minden oldalt tiszta PNG képként is megkapod? Nem vagy egyedül. Sok fejlesztőnek kell egy Word fájlt csomagolnia, majd minden oldalt előnézet vagy bélyegkép generálásra renderelnie — különösen Linux szervereken, ahol az Office interop nem opció.
@@ -283,7 +279,6 @@ Van még ötleted? Hagyj kommentet, és folytassuk a beszélgetést. Boldog kód
 
 ![convert docx to zip example showing PNG output](/images/convert-docx-to-zip.png "convert docx to zip – rendered PNG pages")
 
-
 ## What Should You Learn Next?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy még jobban elsajátíthasd az API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -291,8 +286,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -62,10 +62,6 @@ title: Aspose.HTML for Java를 사용하여 HTML을 JPEG로 변환하고 메모�
 url: /ko/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.HTML for Java를 사용하여 HTML을 JPEG로 변환하고 메모리 스트림을 파일에 저장하기
 
@@ -143,8 +139,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### 단계 5: 스트림을 실제 파일에 쓰기
 마지막으로 `FileOutputStream`과 `Files.copy`를 함께 사용하여 JPEG 바이트를 `output.jpg`로 디스크에 저장합니다. 이 단계가 파일 시스템에 접근하는 유일한 지점입니다.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## 일반적인 문제 및 해결책
 - **대용량 HTML에서 Out‑Of‑Memory 오류** – JVM 힙(`-Xmx2g`)을 늘리거나 `FileStreamProvider`를 사용해 직접 파일 출력으로 전환하십시오.  
 - **폰트 또는 CSS 누락** – 폰트 파일이 클래스패스에 접근 가능하도록 하거나 사용자 정의 `ResourceResolver`를 지정하십시오.  
@@ -176,18 +170,11 @@ A: [website](https://releases.aspose.com/)에서 체험판을 다운로드하십
 **테스트 대상:** Aspose.HTML 23.12 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java의 데이터 처리 및 스트림 관리](/html/java/data-handling-stream-management/)
 - [Java에서 Aspose.HTML 메시지 핸들러를 사용하여 HTML을 PNG로 변환](/html/java/configuring-environment/use-message-handlers/)
 - [Aspose.HTML for Java에서 HTML 문서를 파일에 저장](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

@@ -23,10 +23,6 @@ title: Skapa PDF från HTML i Java – Guide för batchkonvertering
 url: /sv/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML i Java – Komplett batchguide
 
 Behöver du **create PDF from HTML in Java**? Du är inte ensam. Många utvecklare stöter på problem när de har dussintals HTML‑rapporter som måste bli PDF:er över natten. De goda nyheterna? Med några rader kod kan du automatisera hela processen, omvandla en mapp med sidor till PDF:er och hålla din CPU nöjd.
@@ -250,8 +246,3 @@ A: Det är ett separat arbetsflöde; Aspose.PDF för Java hanterar PDF‑till‑
 ## Slutsats
 
 Du har nu ett robust, produktionsklart mönster för hur du **create PDF from HTML in Java** med Aspose.HTML. Kodsnutten demonstrerar kärnstegen—lista filer, starta en `ConversionTaskManager`, skicka in konverteringsjobb och vänta på slutförande—samt att den täcker praktiska frågor som
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

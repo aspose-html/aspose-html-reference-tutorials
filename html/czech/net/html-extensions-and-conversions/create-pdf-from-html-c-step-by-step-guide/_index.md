@@ -24,10 +24,6 @@ title: Vytvořte PDF z HTML – průvodce krok za krokem v C#
 url: /cs/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML – C# krok za krokem průvodce
 
 Už jste někdy potřebovali **vytvořit PDF z HTML**, ale nebyli jste si jisti, která knihovna vám poskytne ostrou typografii a plnou kontrolu nad rozměry stránky? Nejste v tom sami. V mnoha pipelinech web‑na‑dokument je největší bolestí získat PDF, které vypadá přesně jako zobrazení v prohlížeči – zejména na Linuxu, kde hinting může rozhodnout o čitelnosti textu.  
@@ -187,8 +183,3 @@ Dále můžete zkoumat přidávání hlaviček/patiček pomocí CSS `@page`, vkl
 Máte nápad, který byste chtěli vyzkoušet? Podělte se o něj v komentářích nebo vytvořte pull request na GitHub gist uvedeném níže. Šťastné programování a užívejte si ty ostré PDF!  
 
 ![Příklad vytvoření PDF z HTML](image.png "Vytvoření PDF z HTML – vykreslený výstup")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Como Compactar HTML de DOCX – Guia Completo de C#
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML a partir de DOCX – Guia Completo em C#
 
 Já se perguntou **como compactar html** que você gera a partir de um documento Word? Talvez você precise de um único arquivo para enviar a um cliente ou armazenar na nuvem, e não queira uma pasta cheia de arquivos soltos. Neste tutorial vamos percorrer a conversão de um .docx para HTML, agrupar o resultado em um arquivo ZIP e, em seguida, renderizar o mesmo documento para uma imagem PNG com tamanho personalizado e texto em negrito. Ao longo do caminho também abordaremos *convert docx to html*, *set image size*, *export word to png* e *how to set bold font* — tudo em um exemplo coeso.
@@ -289,8 +285,3 @@ Com certeza. Aspose.Words é multiplataforma; basta garantir que você tenha o r
 | `OutOfMemoryException` during PNG render | Documento muito grande ou dimensões de imagem enormes | Reduza `Width`/`Height` ou renderize páginas individualmente (`ImageRenderer.Render(pageIndex)`). |
 | ZIP contains empty `document_files` folder | `MyResourceHandler` retornou um nome de arquivo diferente ou lançou uma exceção | Garanta que `ResourceSaving` não cancele o salvamento (`args.Cancel = false`). |
 | Text not bold in PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

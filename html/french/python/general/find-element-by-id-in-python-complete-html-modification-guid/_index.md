@@ -46,10 +46,6 @@ title: Trouver un élément par ID en Python – Guide complet de modification H
 url: /fr/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # find element by id en Python – Guide complet de modification HTML
 
 Vous avez déjà eu besoin de **find element by id** dans un fichier HTML et de mettre à jour instantanément le titre de la page ? Vous n'êtes pas le seul. Que vous automatisiez une migration de site statique ou que vous ajustiez un modèle avant le déploiement, pouvoir **change html title** de façon programmatique vous fait gagner des heures de copier‑coller manuel.
@@ -267,8 +263,6 @@ Prochaines étapes ? Essayez de remplacer l’élément `title` par une balise
 
 Vous avez une variante à partager ? Laissez un commentaire ci‑dessous, et bon codage !  
 
-![Script Python qui trouve un élément par id et modifie le titre HTML](https://example.com/images/find-element-by-id.png "Script Python trouvant un élément par id et changeant le titre HTML")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -276,8 +270,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Enregistrer un document HTML dans un fichier avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Chargement avancé de fichiers pour les documents HTML avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

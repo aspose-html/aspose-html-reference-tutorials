@@ -22,10 +22,6 @@ title: วิธีจำลอง iPhone – คู่มือฉบับส�
 url: /th/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำลอง iPhone – คู่มือฉบับสมบูรณ์ด้วย Aspose.HTML
 
 เคยสงสัย **how to emulate iPhone** ขณะทดสอบหน้าเว็บในเครื่องหรือไม่? บางทีคุณกำลังดีบักเลย์เอาต์ที่ตอบสนองและเบราว์เซอร์เดสก์ท็อปไม่พอใจ ข่าวดีคือคุณไม่จำเป็นต้องมีอุปกรณ์จริง—`DocumentSandbox` ของ Aspose.HTML ช่วยให้คุณจำลองหน้าจอ, user‑agent, และ device‑pixel‑ratio (DPR) ของ iPhone ด้วยไม่กี่บรรทัดของ Java.  
@@ -42,8 +38,6 @@ url: /th/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 ไม่จำเป็นต้องใช้ไลบรารีภายนอกนอกจาก Aspose.HTML และโค้ดสามารถทำงานได้บนสภาพแวดล้อม Java 17+ ใดก็ได้
 
 ---
-
-![ภาพหน้าจอการจำลอง iPhone](https://example.com/images/iphone-emulation.png "การจำลอง iPhone ด้วย sandbox ของ Aspose.HTML")
 
 ## วิธีจำลอง iPhone ด้วย Aspose.HTML Sandbox
 
@@ -161,8 +155,3 @@ Sandbox configured with DPR=2 and iPhone user-agent.
 ลองดู—สลับขนาดหน้าจอ, เล่นกับ user‑agent ต่าง ๆ, และสังเกตว่าหน้าเว็บของคุณตอบสนองอย่างไร เมื่อคุณเชี่ยวชาญการตั้งค่าเหล่านี้ การดีบักการออกแบบที่ตอบสนองจะง่ายดายและคุณจะประหยัดเวลานับไม่ถ้วนจากการไล่บั๊กบนอุปกรณ์จริง.  
 
 มีคำถามหรืออยากแชร์วิธีของคุณเอง? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการจำลอง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java ExecutorService로 HTML 요소 생성 – 스레드‑안전 데모
 url: /ko/java/creating-managing-html-documents/create-html-element-with-java-executorservice-thread-safe-de/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ExecutorService를 사용한 HTML 요소 생성 – 스레드‑안전 데모
 
 여러 스레드가 동일한 문서에서 작업하면서 Java로 **create HTML element**를 만들어야 했던 적이 있나요? DOM 조작 시 스레드‑안전에 대해 고민하는 것은 당신만이 아닙니다. 좋은 소식은 Aspose.HTML 라이브러리가 무거운 작업을 대신 처리해 주어, 레이스 컨디션을 걱정하지 않고 로직에 집중할 수 있다는 점입니다.
@@ -197,8 +193,3 @@ public class ThreadSafeDemo {
 다음 단계가 준비되셨나요? 단락 대신 더 복잡한 구조(예: 중첩 `<span>`을 가진 `<div>`)를 시도하거나, 풀 크기를 늘려 성능 변화를 실험해 보세요. 이 패턴을 템플릿을 실시간으로 수정하는 웹 서비스에 통합할 수도 있습니다—단, 풀 크기를 적절히 관리하는 것을 잊지 마세요.
 
 이 튜토리얼이 도움이 되었다면 좋아요를 눌러주시고, 팀원과 공유하거나 여러분만의 변형을 댓글로 남겨 주세요. 즐거운 코딩 되시고, 스레드‑안전 HTML 생성기를 마음껏 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

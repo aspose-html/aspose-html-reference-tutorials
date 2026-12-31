@@ -25,10 +25,6 @@ title: Come interrogare l'HTML in Java – Selezionare gli elementi, filtrare pe
 url: /it/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come interrogare HTML in Java – Guida completa
 
 Ti sei mai chiesto **come interrogare HTML** quando devi estrarre dati da una pagina statica? Forse stai creando uno strumento di monitoraggio dei prezzi o stai estraendo elenchi di prodotti per un catalogo. In entrambi i casi scoprirai presto che selezionare i nodi giusti ed estrarne il testo è il fulcro del lavoro.  
@@ -203,8 +199,3 @@ Prova il codice, modifica il selettore per adattarlo al tuo markup e osserva i d
 ![esempio di come interrogare html](/images/query-html-example.png "esempio di come interrogare html")
 
 *L'immagine mostra l'output della console del programma, illustrando i titoli dei prodotti e i relativi prezzi estratti.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

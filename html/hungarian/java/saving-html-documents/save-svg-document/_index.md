@@ -7,10 +7,6 @@ weight: 14
 url: /hu/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse az SVG-dokumentumot az Aspose.HTML for Java-ba
 
 ## Bevezetés
@@ -73,9 +69,3 @@ Teljesen! Az SVG támogatja az összetett formákat és útvonalakat, így olyan
  Megnézheti a[Aspose HTML dokumentáció](https://reference.aspose.com/html/java/) osztályaival és módszereivel kapcsolatos részletes információkért.
 ### Van-e támogatás az Aspose termékekhez?
  Igen, meglátogathatja a[Aspose fórum](https://forum.aspose.com/c/html/29) támogatásra és közösségi megbeszélésekre.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

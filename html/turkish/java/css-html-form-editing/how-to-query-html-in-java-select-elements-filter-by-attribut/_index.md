@@ -25,10 +25,6 @@ title: Java’da HTML Sorgulama – Elemanları Seç, Özelliğe Göre Filtrele 
 url: /tr/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Sorgulama – Tam Kılavuz
 
 Statik bir sayfadan veri çekmeniz gerektiğinde **HTML nasıl sorgulanır** diye hiç merak ettiniz mi? Belki fiyat‑takip aracı oluşturuyorsunuz ya da bir katalog için ürün listelerini kazıyorsunuz. Hangi durumda olursanız olun, doğru düğümleri seçmenin ve metinlerini çıkarmanın işin özü olduğunu yakında keşfedeceksiniz.  
@@ -203,8 +199,3 @@ Kodu çalıştırın, seçiciyi kendi işaretlemenize göre ayarlayın ve verile
 ![HTML sorgulama örneği](/images/query-html-example.png "HTML sorgulama örneği")
 
 *Görsel, programın konsol çıktısını gösterir ve çıkarılan ürün başlıkları ile fiyatları göstermektedir.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

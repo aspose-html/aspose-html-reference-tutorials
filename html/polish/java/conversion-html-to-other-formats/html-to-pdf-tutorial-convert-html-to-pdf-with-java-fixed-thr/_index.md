@@ -26,10 +26,6 @@ title: Samouczek HTML do PDF – konwertuj HTML na PDF przy użyciu stałej puli
 url: /pl/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Parallel Conversion with Java Fixed Thread Pool
 
 Zastanawiałeś się kiedyś, jak wsadowo konwertować dziesiątki stron HTML do PDF‑ów, nie obciążając przy tym procesora? W **html to pdf tutorial** szybko odkryjesz, że naiwny pętla może stać się koszmarem wydajnościowym, zwłaszcza gdy każda konwersja odczytuje i zapisuje na dysku oraz korzysta z silnika Aspose.
@@ -244,8 +240,3 @@ W tym **html to pdf tutorial** pokazaliśmy czysty, gotowy do produkcji sposób 
 Masz teraz wielokrotnego użytku fragment kodu, rozumienie **aspose pdf save options** i plan rozbudowy rozwiązania na większe partie. Spróbuj zmienić rozmiar puli, dopasować `PdfSaveOptions` lub zintegrować logikę z usługą webową – Twoje kolejne wyzwanie generowania PDF‑ów jest już na wyciągnięcie ręki.
 
 *Happy converting, and feel free to share your own tweaks in the comments!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

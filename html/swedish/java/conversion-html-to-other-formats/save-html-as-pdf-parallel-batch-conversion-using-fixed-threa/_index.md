@@ -25,10 +25,6 @@ title: spara HTML som PDF – Parallell batchkonvertering med fast trådpool i J
 url: /sv/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spara html som pdf – Parallell batchkonvertering med fast trådpott Java
 
 Har du någonsin behövt **save html as pdf** men upptäckt att den enkeltrådade metoden är smärtsamt långsam? Du är inte ensam—utvecklare stöter ofta på en vägg när de konverterar dussintals sidor en efter en. Den goda nyheten är att du kan **convert html to pdf** parallellt, låta din CPU göra det tunga arbetet medan du sip coffee.
@@ -203,8 +199,3 @@ Du har just lärt dig hur du **save html as pdf** effektivt genom att konvertera
 Nästa steg? Prova att låta programmet skanna en katalog (`Files.list(Paths.get("YOUR_DIRECTORY"))`) för att automatisera upptäckten, eller experimentera med `PdfSaveOptions` för att justera kompression och metadata. Du kan också integrera denna logik i en Spring Boot‑REST‑endpoint, och göra din tjänst till ett on‑demand HTML‑to‑PDF‑API.
 
 Känn dig fri att justera koden, lägga till loggning, eller byta ut Aspose.HTML mot ett annat bibliotek— kärnidén förblir densamma: hämta ett återanvändbart dokument, kör konverteringar parallellt, och rensa alltid upp din executor. Lycka till med kodandet, och njut av hastighetsökningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

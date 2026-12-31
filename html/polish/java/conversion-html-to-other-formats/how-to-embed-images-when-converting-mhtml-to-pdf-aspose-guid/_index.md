@@ -24,10 +24,6 @@ title: Jak osadzać obrazy przy konwertowaniu MHTML na PDF – przewodnik Aspose
 url: /pl/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić obrazy przy konwersji MHTML do PDF – przewodnik Aspose
 
 Zastanawiałeś się kiedyś **jak osadzić obrazy** podczas konwersji MHTML‑do‑PDF i jednocześnie zachować lekkość powstałego pliku? Nie jesteś sam. Wielu programistów napotyka problem, gdy ich PDF‑y rosną, ponieważ każdy zasób — czcionki, skrypty, nawet małe ikony — zostaje w nich umieszczony. Dobra wiadomość? Dzięki Aspose.HTML for Java możesz poinstruować konwerter, aby osadzał **tylko obrazy**, pozostawiając wszystko inne jako odwołania zewnętrzne. Ta jedyna zmiana często drastycznie zmniejsza rozmiar PDF‑a.
@@ -195,8 +191,3 @@ Od tego momentu możesz:
 Niezależnie od tego, czy budujesz usługę raportowania, pipeline e‑mail‑to‑PDF, czy po prostu porządkujesz zarchiwizowane strony internetowe, kontrola tego, co jest osadzane, to kluczowy dźwignia wydajności i kosztów. Wypróbuj, dostosuj opcje i pozwól swoim PDF‑om pozostać tak szczupłe, jak to tylko możliwe.
 
 *Miłego kodowania!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

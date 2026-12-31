@@ -37,10 +37,6 @@ title: Comment convertir un EPUB en PDF avec Python en utilisant Aspose.HTML
 url: /fr/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un EPUB en PDF avec Python en utilisant Aspose.HTML
 
 Si vous devez **convertir un EPUB en PDF** rapidement, ce tutoriel vous montre les étapes exactes. Vous apprendrez comment générer un PDF à partir de fichiers EPUB, exécuter une conversion unique et faire évoluer le processus vers un flux de travail de conversion par lots d’EPUB en PDF.
@@ -57,7 +53,7 @@ Avant de commencer, assurez‑vous d’avoir :
 * Le package `aspose.html`, que vous installez avec pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce :** Utilisez un environnement virtuel (`python -m venv venv`) pour garder les dépendances isolées des autres projets.
@@ -201,17 +197,10 @@ Vous disposez maintenant d’une solution complète, prête pour la production, 
 
 À partir d’ici, vous pouvez explorer des sujets avancés tels que la taille de page personnalisée, le chiffrement PDF ou l’ajout de filigranes — chacun s’appuyant sur la même base `Converter` démontrée dans ce tutoriel. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

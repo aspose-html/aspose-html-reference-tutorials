@@ -14,10 +14,6 @@ url: /vi/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình phông chữ cho HTML‑to‑PDF Java với Aspose.HTML
 
 ## Giới thiệu
@@ -189,10 +185,3 @@ A: Giấy phép tạm thời loại bỏ giới hạn 10 trang và watermark xu�
 **Cập nhật lần cuối:** 2026-04-05  
 **Kiểm tra với:** Aspose.HTML for Java 24.12 (phiên bản mới nhất tại thời điểm viết)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

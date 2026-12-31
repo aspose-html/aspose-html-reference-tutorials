@@ -31,10 +31,6 @@ title: Lấy Giá Trị Hiển Thị Của Phần Tử trong Java – Hướng D
 url: /vi/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Giá Trị Hiển Thị Của Phần Tử trong Java – Hướng Dẫn Sandbox Aspose HTML
 
 Bạn có bao giờ tự hỏi cách **get element display value** từ một trang HTML đang chạy trong khi giả vờ bạn đang dùng điện thoại không? Bạn không phải là người duy nhất. Trong nhiều kịch bản kiểm thử hoặc tự động hoá, bạn cần biết thanh điều hướng có bị ẩn, hiển thị, hay được chuyển đổi bởi các media query của CSS. Bài hướng dẫn này sẽ chỉ cho bạn cách thực hiện—sử dụng tính năng sandbox của Aspose.HTML cho Java để tải một tài liệu HTML, cấu hình một user‑agent giống điện thoại, truy vấn một phần tử bằng selector, và cuối cùng đọc style đã tính toán.
@@ -232,8 +228,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [Cách Truy Vấn HTML trong Java – Hướng Dẫn Đầy Đủ](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

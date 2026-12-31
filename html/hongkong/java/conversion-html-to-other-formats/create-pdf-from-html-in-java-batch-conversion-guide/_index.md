@@ -22,10 +22,6 @@ title: 在 Java 中從 HTML 建立 PDF – 批次轉換指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 HTML 建立 PDF – 完整批次指南
 
 需要 **從 HTML 建立 PDF** 嗎？你並不孤單。許多開發者在面對大量必須在一夜之間轉成 PDF 的 HTML 報表時，常會卡住。好消息是，只要幾行程式碼就能自動化整個流程，將資料夾中的頁面批次轉成 PDF，且不會讓 CPU 超負荷。
@@ -249,8 +245,3 @@ A: 那是另一套工作流程；Aspose.PDF for Java 處理 PDF 轉 HTML，但�
 ## 結論
 
 現在你已掌握使用 Aspose.HTML 在 Java 中 **從 HTML 建立 PDF** 的完整、可投入生產環境的模式。這段程式碼示範了核心步驟——列出檔案、啟動 `ConversionTaskManager`、提交轉換工作、等待完成——同時也涵蓋了實務上常見的考量，如
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

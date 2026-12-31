@@ -24,10 +24,6 @@ title: HTML zu PNG rendern in C# – Vollständige Schritt‑für‑Schritt‑An
 url: /de/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PNG rendern in C# – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **HTML in PNG rendern** müssen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollten? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie Miniaturansichten, E‑Mail‑Vorschauen oder PDFs von einer Live‑Webseite erzeugen wollen. Die gute Nachricht? Mit Aspose.HTML können Sie eine Webseite mit nur wenigen Zeilen in ein Bild konvertieren und erhalten dabei eine feinkörnige Kontrolle über Hintergrundfarbe, Bildabmessungen und Textdarstellung.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Nach dem Ausführen des Programms öffnen Sie `output/page.png`. Sie sollten einen getreuen Schnappschuss von `https://example.com` mit 1024 × 768 Pixel und einem durchgehend weißen Hintergrund sehen. Wenn das Bild unscharf wirkt, erhöhen Sie die Abmessungen oder aktivieren Sie eine höhere DPI über `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt-Text: render html to png output*
 
 ---
@@ -185,8 +179,3 @@ Sie haben nun ein solides, produktionsreifes Rezept, um **HTML in PNG zu rendern
 Probieren Sie es aus: Ändern Sie die Abmessungen, testen Sie eine andere URL oder geben Sie stattdessen ein JPEG aus. Das gleiche Muster funktioniert für PDFs, SVGs oder sogar mehrseitige TIFFs – einfach die Renderer‑Klasse austauschen.
 
 Wenn Sie auf Probleme stoßen oder erweiterte Szenarien wie headless JavaScript‑Ausführung erkunden möchten, schauen Sie in die offiziellen Aspose‑Dokumente oder hinterlassen Sie unten einen Kommentar. Viel Spaß beim Rendern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

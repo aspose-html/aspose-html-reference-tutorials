@@ -59,10 +59,6 @@ title: تحويل HTML إلى Markdown في بايثون – دليل كامل
 url: /ar/python/general/convert-html-to-markdown-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى Markdown في بايثون – دليل كامل
 
 هل تساءلت يومًا كيف **تحويل HTML إلى Markdown** دون فقدان الصور أو التنسيق؟ لست وحدك. سواء كنت تنقل مدونة، أو تُنشئ وثائق، أو تحتاج فقط إلى نسخة نظيفة من Markdown لصفحة ويب، فإن الحصول على التحويل الصحيح أمر مهم.  
@@ -92,7 +88,7 @@ url: /ar/python/general/convert-html-to-markdown-in-python-complete-guide/
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** احتفظ بالاعتمادات في ملف `requirements.txt` حتى تتمكن من إعادة إنشاء البيئة لاحقًا:
@@ -253,8 +249,3 @@ for html_path in input_dir.glob("*.html"):
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

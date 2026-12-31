@@ -48,10 +48,6 @@ title: Python’da SVG’den PDF Oluşturma – Tam Rehber
 url: /tr/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da SVG'den PDF Oluşturma – tam rehber
 
 Eğer **create PDF from SVG** işlemini hızlıca yapmak istiyorsanız, bu öğretici size tam olarak nasıl yapılacağını gösterir. Popüler bir SVG‑to‑PDF dönüştürücü kullanarak bir SVG dosyasını PDF'ye dönüştürmeyi adım adım anlatacağız, böylece raporlar, faturalar veya e‑kitaplar içinde vektör grafikleri Python kodunuzdan çıkmadan ekleyebilirsiniz.
@@ -63,14 +59,14 @@ Tek bir, tekrarlanabilir betik ile **convert SVG to PDF**, ölçeklendirmeyi yö
 | Gereksinim | Sebep |
 |-------------|--------|
 | Python 3.8+ | Kütüphane modern Python çalışma zamanlarını hedefler. |
-| `aspose.svg` paketi | `SVGDocument`, `PdfSaveOptions` ve `Converter` sağlar. `pip install aspose-svg` ile kurun. |
+| `aspose.svg` paketi | `SVGDocument`, `PdfSaveOptions` ve `Converter` sağlar. `pip install aspose-svg-net` ile kurun. |
 | Bir SVG dosyası (`vector.svg`) | Dönüştürmek istediğiniz kaynak vektör grafiği. |
 | Çıktı klasörüne yazma izni | **save SVG as PDF** için gerekir. |
 
 Kütüphaneyi şu komutla kurabilirsiniz:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın.
@@ -265,8 +261,6 @@ Betik çalıştırıldığında, daha büyük otomasyon boru hatlarına entegre 
 
 ### Beklenen konsol çıktısı
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -274,8 +268,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştürme](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Aspose.HTML for Java ile SVG'den PDF Oluşturma](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Aspose.HTML ile .NET'te SVG'yi PDF'ye Dönüştürme](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

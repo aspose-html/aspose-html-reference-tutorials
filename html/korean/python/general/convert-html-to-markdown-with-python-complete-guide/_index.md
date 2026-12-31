@@ -53,10 +53,8 @@ schemas:
     question: Can I convert multiple HTML files in one go?
   - answer: Swap `MarkdownSaveOptions.Formatter.GIT` with `MarkdownSaveOptions.Formatter.GITHUB`.
     question: What if I need GitHub flavored markdown instead?
-  - answer: 'Aspose offers a 30‑day evaluation license. For production you’ll need
-      a paid license, but the API itself is stable and well‑documented. --- ## Conclusion
-      We’ve just shown you how to **convert HTML to markdown** in Python, leveraging
-      a robust **python html markdown library** and configuring it for **'
+  - answer: Aspose offers a 30‑day evaluation license. For production you’ll need
+      a paid license, but the API itself is stable and well‑documented.
     question: Is there a free tier for Aspose.HTML?
   type: FAQPage
 tags:
@@ -66,10 +64,6 @@ tags:
 title: Python으로 HTML을 Markdown으로 변환하기 – 완전 가이드
 url: /ko/python/general/convert-html-to-markdown-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python으로 HTML을 Markdown으로 변환하기 – 완전 가이드
 
@@ -100,7 +94,7 @@ HTML을 markdown으로 변환해야 했지만 어떤 Python 라이브러리가 �
 먼저, 변환을 담당하는 **python html markdown library**가 필요합니다. 이 패키지는 `pip`을 통해 배포되며 강력한 Aspose.HTML .NET 엔진을 래핑합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this step matters:** 라이브러리가 없으면 직접 HTML 파서를 작성해야 하는데, 이는 오류가 발생하기 쉽고 시간도 많이 소요됩니다. Aspose는 중첩 테이블, 인라인 스타일, 잘못된 태그와 같은 엣지 케이스를 기본적으로 처리합니다.
@@ -293,8 +287,3 @@ A: Aspose offers a 30‑day evaluation license. For production you’ll need a p
 - [Markdown to HTML Java - Aspose.HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET에서 Aspose.HTML로 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,8 @@ schemas:
   - answer: Absolutely. As long as the .NET runtime is present and the **license file
       path** points to a readable location inside the container, the license is applied.
     question: Does the license work with Linux containers?
-  - answer: 'Just replace the `.lic` file and re‑run the `set_license` call. No code
-      changes required. ## Conclusion You’ve now mastered how to **configure Aspose
-      HTML licensing** in Python, from installing the package to verifying that the
-      **apply Aspose license** step succeeded. By handling the **license file '
+  - answer: Just replace the `.lic` file and re‑run the `set_license` call. No code
+      changes required.
     question: What if I need to switch between a trial and a full license?
   type: FAQPage
 tags:
@@ -58,10 +56,6 @@ tags:
 title: Konfiguracja licencjonowania Aspose HTML w Pythonie – Kompletny przewodnik
 url: /pl/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Skonfiguruj licencjonowanie Aspose HTML w Pythonie – Kompletny przewodnik
 
@@ -85,7 +79,7 @@ To wszystko — bez dodatkowych narzędzi, bez ciężkich wymagań IDE. Gotowy? 
 Pierwszą rzeczą, której potrzebujesz, jest oficjalny wrapper Aspose.HTML, który umożliwia Pythonowi komunikację z bazową biblioteką .NET. Uruchom następujące polecenie w swoim wirtualnym środowisku:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dlaczego to ważne:** Pakiet automatycznie pobiera natywne zestawy .NET, co oznacza, że możesz używać tego samego mechanizmu licencjonowania, co w projekcie C# — bezpośrednio z Pythona.
@@ -266,8 +260,3 @@ Masz więcej pytań dotyczących **licencjonowania Aspose.HTML** lub potrzebujes
 - [Zastosuj licencję metrowaną w .NET z Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Jak używać Aspose do renderowania HTML do PNG – przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Tutorial i pełny przykład Aspose.HTML dla .NET](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

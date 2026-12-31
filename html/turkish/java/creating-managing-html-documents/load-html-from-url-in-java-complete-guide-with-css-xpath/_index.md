@@ -48,10 +48,6 @@ title: Java'da URL'den HTML Yükleme – CSS ve XPath ile Tam Rehber
 url: /tr/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL'den HTML Yükleme – Java’da CSS & XPath ile Tam Kılavuz
 
 Hiç **URL'den HTML yükleme** ihtiyacı duydunuz mu ve tam bir web‑crawler yazmadan belirli bağlantıları çekmek istediniz mi? Yalnız değilsiniz. İster bir indirme yöneticisi, ister bir içerik toplayıcı ya da sadece ziyaret ettiğiniz sayfalarla ilgili meraklı olun, bir sayfayı alıp **CSS ile HTML arama** yapabilmek ve ardından **XPath düğümlerini saymak** oldukça faydalı bir beceridir.  
@@ -291,17 +287,10 @@ Java’da **URL'den HTML yükleme**, ardından **CSS ile HTML arama** yaparak **
 
 Seçicileri istediğiniz gibi özelleştirmekten çekinmeyin.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve benzer konuları kapsayan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

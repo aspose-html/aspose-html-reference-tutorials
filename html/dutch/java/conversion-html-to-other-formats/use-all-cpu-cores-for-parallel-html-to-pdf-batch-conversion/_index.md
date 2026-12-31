@@ -29,10 +29,6 @@ title: Gebruik alle CPU‑kernen voor parallelle HTML‑naar‑PDF batchconversi
 url: /nl/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik alle CPU‑kernen voor parallelle HTML‑naar‑PDF batchconversie
 
 Heb je je ooit afgevraagd hoe je HTML naar PDF kunt converteren met bliksemsnelle snelheid zonder een aangepaste thread‑pool te schrijven? Het trucje is om **alle CPU‑kernen** te gebruiken die je machine biedt. In deze tutorial lopen we stap voor stap door het parallel converteren van meerdere HTML‑bestanden naar PDF, met behulp van Aspose.HTML voor Java. Aan het einde heb je een kant‑klaar programma dat HTML‑bestanden batch‑converteert terwijl je hardware volledig wordt benut.
@@ -180,8 +176,3 @@ Je hebt nu een compact Java‑programma dat **HTML batch‑converteert naar PDF*
 Als je tegen problemen aanloopt, laat dan een reactie achter. Veel plezier met converteren! 
 
 ![Diagram dat parallelle batchconversie illustreert die alle CPU‑kernen gebruikt](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

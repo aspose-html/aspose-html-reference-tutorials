@@ -55,10 +55,6 @@ title: Ekstrak Judul Halaman dengan Java – Panduan Lengkap Menggunakan Aspose.
 url: /id/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Judul Halaman dengan Java – Panduan Lengkap Menggunakan Aspose.HTML
 
 Pernahkah Anda perlu **mengekstrak judul halaman** dari situs remote tetapi tidak ingin aplikasi Anda mengunduh setiap file CSS, skrip, atau gambar yang tidak diperlukan? Anda tidak sendirian. Dalam banyak skenario otomasi—misalnya audit SEO atau pemantauan konten—kami hanya peduli pada metadata halaman, bukan rendering visual lengkapnya.  
@@ -235,17 +231,10 @@ Siap memasukkan ini ke dalam crawler yang lebih besar? Tambahkan thread pool, be
 
 ![Screenshot showing console output of extracting page title using Aspose.HTML sandbox](extract-page-title.png "ekstrak judul halaman menggunakan Aspose.HTML sandbox")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

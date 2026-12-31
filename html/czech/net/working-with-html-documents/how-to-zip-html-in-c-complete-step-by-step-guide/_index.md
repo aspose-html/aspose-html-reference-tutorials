@@ -24,10 +24,6 @@ title: Jak zipovat HTML v C# – Kompletní průvodce krok za krokem
 url: /cs/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zabalit html do zipu v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **how to zip html** soubory, abyste mohli odeslat stránku se svým CSS, obrázky a skripty jako jeden balíček? Nejste v tom sami. V mnoha scénářích nasazení webu chcete přenosný balík, který kolega může jednoduše vložit do složky a okamžitě otevřít. Dobrou zprávou je, že s několika řádky C# a knihovnou Aspose.HTML můžete **save html with css**, vložit obrázky a **create zip archive c#** bez jakýchkoli dočasných složek.
@@ -263,8 +259,3 @@ Připraveni na další výzvu? Zkuste zabalit více HTML stránek do jednoho ZIP
 Pokud vám tento průvodce přišel užitečný, sdílejte ho, zanechte komentář s vlastními úpravami, nebo prozkoumejte dokumentaci Aspose.HTML pro pokročilejší scénáře jako konverze PDF nebo renderování HTML do obrázku. Šťastné kódování! 
 
 ![how to zip html](/images/how-to-zip-html.png){: .center-image alt="ilustrace jak zabalit html do zipu"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

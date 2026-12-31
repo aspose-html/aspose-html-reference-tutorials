@@ -46,10 +46,6 @@ title: C# 사용자 정의 리소스 핸들러 – Word를 PNG로 효율적으�
 url: /ko/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – 굵은 글꼴 및 폰트 힌팅을 사용하여 Word를 PNG로 변환
 
 Ever wondered how to **custom resource handler** your way from a .docx file straight to a crisp PNG image? You’re not alone. Many developers hit a wall when they need fine‑grained control over how Word documents are streamed and rendered, especially when they want to **set bold font** or enable **font hinting** for sharper text.
@@ -294,8 +290,3 @@ class MemoryDocumentHandler : ResourceHandler
 - [C#에서 HTML 저장하기 – Custom Resource Handler를 활용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C#에서 문자열로 HTML 만들기 – Custom Resource Handler 가이드](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

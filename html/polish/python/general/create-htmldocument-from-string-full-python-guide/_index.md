@@ -50,10 +50,6 @@ title: Utwórz HTMLDocument z ciągu znaków – Pełny przewodnik Pythona
 url: /pl/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz HTMLDocument z ciągu znaków – Kompletny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś, jak **utworzyć HTMLDocument z ciągu znaków** bez wcześniejszego dotykania systemu plików? W wielu skryptach automatyzacji otrzymujesz surowy HTML – być może z API lub silnika szablonów – i musisz traktować go jak prawdziwy dokument. Dobra wiadomość? Możesz utworzyć obiekt `HTMLDocument` bezpośrednio z tego ciągu, osadzić **inline SVG w HTML**, a następnie zapisać wszystko jednym wywołaniem.  
@@ -251,8 +247,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Zapisz dokument HTML do pliku w Aspose.HTML dla Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Tworzenie i zarządzanie dokumentami SVG w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Tworzenie dokumentów HTML z ciągu znaków w Aspose.HTML dla Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

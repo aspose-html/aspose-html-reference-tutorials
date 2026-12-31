@@ -22,10 +22,6 @@ title: 맞춤 리소스 핸들러를 사용하여 C#에서 HTML 저장하는 방
 url: /ko/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 리소스 핸들러로 HTML 저장하는 방법
 
 문자열에서 바로 **how to save html**을 디스크에 저장하지 않고 바로 저장하는 방법이 궁금하셨나요? 혼자가 아닙니다—보고서를 실시간으로 생성하거나 브라우저에 스트리밍해야 할 때 많은 개발자들이 이 문제에 직면합니다. 좋은 소식은 Aspose.HTML을 사용하면 전체 과정이 아주 쉬워지고, 사용자 정의 리소스 핸들러를 통해 자체 저장 로직을 연결할 수도 있다는 점입니다.
@@ -233,8 +229,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **Can I change the encoding?**  
   네—`saveOptions.Encoding = Encoding.UTF8` (또는 원하는 다른 인코딩)으로 설정하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

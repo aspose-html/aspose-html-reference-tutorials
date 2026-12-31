@@ -24,10 +24,6 @@ title: Haz texto en negrita y cursiva en C# – Guía rápida para estilizar HTM
 url: /es/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Haz texto en negrita y cursiva en C# – Guía rápida para estilizar HTML
 
 ¿Alguna vez necesitaste **hacer texto en negrita y cursiva** en un archivo HTML desde una aplicación C#? No estás solo; es una solicitud frecuente al generar informes, correos electrónicos o fragmentos web dinámicos. ¿La buena noticia? Puedes lograrlo en solo unas pocas líneas usando Aspose.HTML.
@@ -228,8 +224,3 @@ Desde aquí puedes experimentar con otras opciones de estilo, procesar múltiple
 ---
 
 ![ejemplo de texto en negrita y cursiva](image.png "Captura de pantalla que muestra un párrafo renderizado en negrita y cursiva después de aplicar el estilo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

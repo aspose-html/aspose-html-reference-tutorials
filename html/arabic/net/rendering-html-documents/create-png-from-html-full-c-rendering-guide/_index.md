@@ -22,10 +22,6 @@ title: إنشاء PNG من HTML – دليل كامل لتصوير C#
 url: /ar/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG من HTML – دليل كامل للتصيير بـ C#
 
 هل احتجت يومًا إلى **إنشاء PNG من HTML** ولكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يرغبون في الحصول على لقطة دقيقة لصفحة ويب للتقارير أو الرسائل الإلكترونية أو الصور المصغرة.
@@ -242,8 +238,3 @@ Aspose.Html يحل عناوين URL النسبية بناءً على مسار ق
 * إضافة علامات مائية أو طبقات بعد التصيير.
 
 جرّبه، عدّل الإعدادات، ودع المكتبة تتولى العبء الثقيل. إذا واجهت أي مشاكل، اترك تعليقًا—تصيير سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

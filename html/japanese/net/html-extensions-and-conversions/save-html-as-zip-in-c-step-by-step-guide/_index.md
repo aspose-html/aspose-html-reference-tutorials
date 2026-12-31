@@ -31,10 +31,6 @@ title: C#でHTMLをZIP形式で保存する – ステップバイステップ�
 url: /ja/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を ZIP として保存する – ステップバイステップ ガイド
 
 .NET アプリケーションで **HTML を ZIP として保存** する必要がある場合、このガイドでは完全なワークフローを示します。**HTML 文字列のロード** 方法、**カスタム リソース ハンドラ** の実装、そして中間ファイルをディスクに書き込まずに ZIP アーカイブを生成する方法を学びます。
@@ -313,8 +309,3 @@ class Program
 - [HTML を ZIP として保存 – 完全な C# チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C# で HTML を保存する方法 – カスタム リソース ハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# で文字列から HTML を作成 – カスタム リソース ハンドラ ガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

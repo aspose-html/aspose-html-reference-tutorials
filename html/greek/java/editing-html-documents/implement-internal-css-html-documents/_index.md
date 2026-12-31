@@ -66,10 +66,6 @@ url: /el/java/editing-html-documents/implement-internal-css-html-documents/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείου style σε έγγραφο HTML σε Java με Aspose.HTML
 
 ## Εισαγωγή
@@ -194,20 +190,12 @@ document.renderTo(device);
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-19  
+**Δοκιμή με:** Aspose.HTML for Java 23.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 
 - [Πώς να Προσθέσετε CSS – Inline CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Προσθήκη CSS σε Έγγραφα HTML με Aspose.HTML για Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

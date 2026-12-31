@@ -43,10 +43,6 @@ title: Hur man redigerar HTML – Ändra sidhuvud och uppdatera titel
 url: /sv/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar HTML – Ändra sidhuvud och uppdatera titel
 
 Har du någonsin funderat på **how to edit HTML** utan att öppna en klumpig editor? Kanske behöver du programatiskt ändra sidhuvud, uppdatera HTML-titel, eller bara ersätta en textbit i dussintals filer. Den goda nyheten? Några rader Python kan göra det åt dig, och du kommer att se exakt **how to edit HTML** på ett sätt som är både pålitligt och lätt att underhålla.
@@ -293,8 +289,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hur man redigerar HTML med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Hur man lägger till CSS – Inline CSS till HTML-dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

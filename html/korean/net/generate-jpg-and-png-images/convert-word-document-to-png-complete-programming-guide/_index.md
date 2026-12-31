@@ -36,10 +36,6 @@ title: 워드 문서를 PNG로 변환 – 완전한 프로그래밍 가이드
 url: /ko/net/generate-jpg-and-png-images/convert-word-document-to-png-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word 문서를 PNG로 변환 – 완전 프로그래밍 가이드
 
 Word 문서를 PNG로 **변환**해야 할 때, 어떤 라이브러리나 설정을 선택해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 사무 자동화 프로젝트에서 `.docx` 파일의 래스터 이미지가 필요하게 됩니다—예를 들어 썸네일 미리보기, 이메일 삽입, 혹은 빠른 시각적 확인을 위해서죠. 좋은 소식은, 몇 줄의 C# 코드만으로도 **Word 문서를 PNG로 저장**할 수 있다는 것입니다.
@@ -222,8 +218,3 @@ YOUR_DIRECTORY/page_3_antialiased.png
 - [docx를 png로 변환 – zip 아카이브 생성 C# 튜토리얼](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [DOCX를 PNG/JPG로 변환할 때 안티앨리어싱 활성화 방법](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تحويل HTML إلى PNG في C# – دليل كامل خطوة بخط�
 url: /ar/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PNG في C# – دليل خطوة بخطوة كامل
 
 هل احتجت يوماً إلى **render HTML to PNG** لكن لم تكن متأكدًا من المكتبة التي تختارها؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يرغبون في إنشاء صور مصغرة، معاينات بريد إلكتروني، أو ملفات PDF من صفحة ويب حية. الخبر السار؟ باستخدام Aspose.HTML يمكنك تحويل صفحة ويب إلى صورة ببضع أسطر فقط، كما تحصل على تحكم دقيق في لون الخلفية، أبعاد الصورة، وعرض النص.
@@ -149,8 +145,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 بعد تشغيل البرنامج، افتح `output/page.png`. يجب أن ترى لقطة دقيقة لـ `https://example.com` بأبعاد 1024 × 768 بكسل، مع خلفية بيضاء صلبة. إذا ظهرت الصورة غير واضحة، زد الأبعاد أو فعّل DPI أعلى عبر `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *نص بديل: مخرجات render html to png*
 
 ## المشكلات الشائعة & نصائح احترافية
@@ -179,8 +173,3 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 جرّبه: عدّل الأبعاد، جرّب عنوان URL مختلف، أو احفظ كـ JPEG بدلاً من ذلك. النمط نفسه يعمل مع PDFs، SVGs، أو حتى TIFFs متعددة الصفحات—فقط استبدل فئة الـ renderer.  
 
 إذا واجهت أي صعوبات أو رغبت في استكشاف سيناريوهات متقدمة مثل تنفيذ JavaScript بدون رأس، راجع الوثائق الرسمية لـ Aspose أو اترك تعليقًا أدناه. تصيير سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

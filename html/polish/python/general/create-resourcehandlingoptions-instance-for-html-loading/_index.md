@@ -31,10 +31,6 @@ title: Utwórz instancję ResourceHandlingOptions do ładowania HTML
 url: /pl/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz instancję ResourceHandlingOptions dla ładowania HTML
 
 Zastanawiałeś się kiedyś, jak **utworzyć instancję ResourceHandlingOptions**, aby zapobiec wybuchowi parsera przy przetwarzaniu gigantycznej strony HTML? Nie jesteś jedyny — duże dokumenty z zagnieżdżonymi skryptami, ramkami lub włączonymi plikami mogą szybko zamienić prostą ekstrakcję w koszmar.  
@@ -171,8 +167,3 @@ Jeśli ten przewodnik był dla Ciebie przydatny, śmiało podziel się nim, daj 
 - [Utwórz HTML z łańcucha w C# – Przewodnik po własnym obsługiwaniu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Utwórz dostawcę strumieni w .NET z Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

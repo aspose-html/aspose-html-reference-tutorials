@@ -52,10 +52,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -65,10 +63,6 @@ tags:
 title: Aspose HTML ライセンスチュートリアル – PythonでAspose.HTMLを有効化
 url: /ja/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose HTML ライセンスチュートリアル – Python で Aspose.HTML を有効化
 
@@ -94,7 +88,7 @@ Aspose の Python API の経験は不要です—基本的な Python 環境と�
 2. **Aspose.HTML for Python via .NET** パッケージがインストール済み。以下で取得できます：
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. 有効な **Aspose.HTML ライセンスファイル**（`license.lic`）。まだ持っていない場合は Aspose ポータルから取得してください。
@@ -258,8 +252,3 @@ License loaded successfully – Aspose.HTML is ready.
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

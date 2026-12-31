@@ -46,10 +46,6 @@ title: HTML in PDF konvertieren in C# – HTML‑Seite als PDF speichern
 url: /de/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-save-html-page-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF konvertieren in C# – HTML‑Seite als PDF speichern
 
 Haben Sie sich jemals gefragt, wie man **HTML in PDF** direkt aus einer C#‑Anwendung konvertiert, ohne auf Drittanbieterdienste zurückzugreifen? Sie sind nicht der Einzige. Egal, ob Sie ein Reporting‑Tool erstellen, Web‑Inhalte archivieren oder einfach eine praktische Möglichkeit benötigen, eine Webseite in ein druckbares Dokument zu verwandeln – das Beherrschen dieser Konvertierung ist eine wertvolle Fähigkeit.
@@ -267,16 +263,8 @@ Jeder dieser Punkte baut auf dem gleichen Kernprinzip auf, das wir untersucht ha
 
 Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie einen Kommentar, und viel Spaß beim Programmieren! 
 
-![Diagramm, das den convert html to pdf‑Workflow mit Aspose.HTML](https://example.com/convert-html-to-pdf-diagram.png "convert html to pdf Arbeitsablauf")
-
-
 ## Verwandte Tutorials
 
 - [HTML in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [EPUB in PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [HTML in PDF konvertieren mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

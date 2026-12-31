@@ -24,10 +24,6 @@ title: Cara Menonaktifkan Antialiasing Saat Mengonversi HTML ke PNG
 url: /id/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menonaktifkan Antialiasing Saat Mengonversi HTML ke PNG
 
 Pernah bertanya-tanya **cara menonaktifkan antialiasing** sehingga konversi HTML‑to‑PNG Anda terlihat persis seperti markup sumber? Mungkin Anda sedang membuat generator thumbnail untuk komponen UI dan tepi yang blur mengurangi fidelitas visual. Anda tidak sendirian—banyak pengembang mengalami masalah ini ketika mencoba **mengonversi HTML ke PNG** untuk screenshot yang pixel‑perfect.
@@ -233,8 +229,3 @@ Kami telah membahas **cara menonaktifkan antialiasing** saat **mengonversi HTML 
 Jika Anda ingin melangkah lebih jauh, coba bereksperimen dengan format gambar lain (JPEG, BMP), jelajahi trik skala vektor‑ke‑raster, atau integrasikan potongan kode ini ke layanan web yang menghasilkan thumbnail secara dinamis. Prinsip yang sama berlaku apakah Anda membangun generator dokumentasi, alat pengujian regresi visual, atau pengekspor grafik dinamis.
 
 Punya pertanyaan lebih lanjut tentang keanehan rendering atau fitur Aspose.HTML? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

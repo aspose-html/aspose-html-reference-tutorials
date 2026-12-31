@@ -24,10 +24,6 @@ title: Render HTML ke PNG di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PNG di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **render HTML ke PNG** tetapi tidak yakin harus mulai dari mana dalam proyek .NET? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka menginginkan snapshot pixel‑perfect dari sebuah halaman web tanpa harus meluncurkan browser penuh.  
@@ -268,8 +264,3 @@ Siap melangkah ke tahap berikutnya? Coba render beberapa halaman menjadi satu PD
 Selamat coding, semoga screenshot Anda selalu jernih!  
 
 ![Pratinjau PNG yang dirender menampilkan heading bold‑italic](/images/rendered-preview.png "contoh render html ke png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

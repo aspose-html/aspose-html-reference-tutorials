@@ -25,10 +25,6 @@ title: HTML mentése ZIP-fájlba C#-ban – Teljes útmutató egyedi tárolássa
 url: /hu/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-with-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-ként C#-ban – Teljes útmutató egyedi tárolóval
 
 Volt már szükséged arra, hogy **HTML-t ZIP-ként ments** miközben minden képet, scriptet és stíluslapot együtt csomagolsz? Tapasztalatom szerint a legegyszerűbb mód .NET-en az Aspose.HTML beépített ZIP támogatásának használata.  
@@ -268,8 +264,3 @@ Most már tudod, **hogyan ments HTML‑t ZIP‑ként** C#‑ban egy **egyedi tá
 Készen állsz a következő lépésre? Próbálj meg egy teljes weboldalt betölteni képekkel és stílusokkal, vagy csatlakoztasd a tárolót az Azure Blob Storage‑hoz, hogy teljesen elkerüld a helyi fájlrendszert. A lehetőségek határtalanok, ha az Aspose.HTML ZIP képességeit saját tárolási logikáddal kombinálod.
 
 Jó kódolást, és legyenek mindig rendezettek az archívumaid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

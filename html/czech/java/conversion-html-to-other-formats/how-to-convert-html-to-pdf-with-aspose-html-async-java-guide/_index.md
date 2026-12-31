@@ -22,10 +22,6 @@ title: Jak převést HTML na PDF pomocí Aspose HTML – Asynchronní průvodce 
 url: /cs/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF pomocí Aspose HTML – Asynchronní průvodce pro Javu
 
 Už jste se někdy zamýšleli **jak převést HTML** na PDF, aniž byste blokovali svou aplikaci? Nejste v tom sami. Mnoho vývojářů Javy narazí na problém, když potřebují generovat PDF za běhu, zejména když konverze může trvat několik sekund a nechcete zamrznout UI nebo webový požadavek.  
@@ -282,8 +278,3 @@ Vyzkoušejte to — nahraďte šablonu složitou fakturou, dolaďte `PdfSave
 - **Integrujte se se Spring Boot**: vraťte `ResponseEntity<Resource>` po dokončení `conversionFuture`.
 
 Máte další otázky ohledně “jak převést HTML” v různých prostředích? Napište
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

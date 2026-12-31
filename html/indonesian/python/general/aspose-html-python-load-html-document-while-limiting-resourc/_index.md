@@ -37,10 +37,6 @@ title: 'Aspose HTML Python: memuat dokumen HTML sambil membatasi sumber daya'
 url: /id/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: memuat dokumen HTML sambil membatasi sumber daya
 
 Jika Anda perlu **memuat dokumen HTML dengan Aspose HTML Python**, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara mengkonfigurasi library sehingga sumber daya bersarang berhenti setelah kedalaman yang ditentukan, yang **mencegah rekursi tak terbatas** ketika sebuah halaman merujuk dirinya sendiri berulang kali.
@@ -62,7 +58,7 @@ Pada akhir artikel Anda akan:
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Paket Aspose.HTML untuk Python | `pip install aspose-html` |
+| Paket Aspose.HTML untuk Python | `pip install aspose-html-net` |
 | File lisensi yang valid (opsional untuk evaluasi) | Tempatkan `Aspose.Total.lic` di root proyek Anda atau atur lisensi secara programatis. |
 | File HTML untuk diuji | Simpan `input.html` sederhana di folder yang dapat Anda referensikan, misalnya `./samples/input.html`. |
 | Pengetahuan dasar Python | Tutorial ini mengasumsikan Anda dapat menjalankan skrip dari baris perintah. |
@@ -176,8 +172,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Muat Dokumen HTML dari URL di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak zapisać HTML przy użyciu Aspose – Kompletny przewodnik C#
 url: /pl/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML przy użyciu Aspose – Kompletny przewodnik C#
 
 **How to save HTML** jest powszechnym zadaniem, gdy trzeba zarchiwizować stronę internetową, przekazać ją do innej usługi lub po prostu przeanalizować jej zasoby offline. Zastanawiałeś się kiedyś, jak załadować HTML z URL, użyć Aspose i zapisać HTML do strumienia bez używania plików tymczasowych? W tym samouczku przeprowadzimy Cię przez praktyczne, kompleksowe rozwiązanie, które robi dokładnie to.
@@ -235,8 +231,6 @@ Uruchom go, a zobaczysz cały pakiet HTML wypisany w konsoli. Zamień URL na dow
 
 ## Ilustracja obrazkowa
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html example** – wizualizuje strumień pamięci zawierający HTML + zasoby.
 
 ---
@@ -244,8 +238,3 @@ Uruchom go, a zobaczysz cały pakiet HTML wypisany w konsoli. Zamień URL na dow
 ## Podsumowanie
 
 Właśnie pokazaliśmy **how to save HTML** przy użyciu potężnego API Aspose, omówiliśmy niuanse **loading html from url**, wyjaśniliśmy **how to use Aspose** do obsługi zasobów i przedstawiliśmy czysty sposób na **write HTML to stream**. Podejście jest lekkie, nie wymaga plików tymczasowych i może być dostosowane do funkcji w chmurze, zadań w tle,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

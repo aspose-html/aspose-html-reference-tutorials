@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 만들기 – HTML을 PNG로 렌더링
 url: /ko/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 만들기 – HTML을 PNG로 렌더링
 
 .NET 애플리케이션에서 **HTML을 PNG로 만들기**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—HTML 스니펫을 선명한 PNG 이미지로 변환하는 작업은 보고서, 썸네일 생성, 이메일 미리보기 등에서 흔히 요구됩니다. 이 튜토리얼에서는 라이브러리 설치부터 최종 이미지 렌더링까지 전체 과정을 단계별로 안내하므로 **HTML을 PNG로 렌더링**을 몇 줄의 코드만으로 구현할 수 있습니다.
@@ -211,10 +207,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 다음 단계로는 커스텀 폰트 추가, 동일 HTML로 다중 페이지 PDF 생성, 혹은 ASP.NET Core API에 통합해 요청 시 PNG를 실시간으로 제공하는 작업을 시도해 볼 수 있습니다. 가능성은 무한하며, 여기서 만든 기반이 큰 도움이 될 것입니다.
 
 추가 질문이 있나요? 댓글로 남겨주시고, 옵션을 실험해 보며 즐거운 코딩 되세요! 
-
-![HTML에서 PNG 만들기 예시](placeholder-image.png "HTML에서 PNG 만들기")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

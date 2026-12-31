@@ -13,10 +13,6 @@ keywords:
 - fonts not showing pdf
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure Fonts for HTML‑to‑PDF Java with Aspose.HTML
 
 ## Introduction
@@ -192,10 +188,3 @@ A: The temporary license lifts the 10‑page limit and watermark that appear in 
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

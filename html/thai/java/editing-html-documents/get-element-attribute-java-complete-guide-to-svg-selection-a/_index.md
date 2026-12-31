@@ -45,10 +45,6 @@ title: การดึงแอตทริบิวต์ขององค์�
 url: /th/java/editing-html-documents/get-element-attribute-java-complete-guide-to-svg-selection-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับแอตทริบิวต์ขององค์ประกอบใน Java – คู่มือฉบับสมบูรณ์สำหรับการเลือก SVG และ XPath
 
 เคยต้องการ **get element attribute java** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—การทำงานกับ SVG ใน Java อาจรู้สึกเหมือนเดินในเขาวงกตโดยไม่มีแผนที่ ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันแบบครบวงจรที่ทำให้คุณ **get element attribute java** ด้วย Aspose.HTML พร้อมแสดงวิธี **xpath select element id** และ **select svg elements java** ในตัวอย่างเดียวที่สอดคล้องกัน
@@ -256,8 +252,3 @@ Second rect width: 200
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

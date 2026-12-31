@@ -24,10 +24,6 @@ title: Créer du HTML à partir d'une chaîne en C# – Guide complet avec Memor
 url: /fr/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer du HTML à partir d'une chaîne en C# – Guide complet avec Memory Stream
 
 Vous avez déjà eu besoin de **create HTML from string** et de tout garder en mémoire sans toucher le système de fichiers ? Vous n'êtes pas le seul. De nombreux développeurs rencontrent cet obstacle lorsqu'ils souhaitent générer du balisage dynamique à la volée—par exemple pour un modèle d'e‑mail ou une conversion PDF—mais ils ne veulent pas d'un fichier temporaire qui encombre le disque.  
@@ -271,8 +267,3 @@ Nous avons montré comment **create HTML from string** en C#, capturer le résul
 Ce modèle est suffisamment flexible pour le templating d'e‑mail, la génération de PDF, ou tout scénario où vous avez besoin du balisage HTML à la volée. Ensuite, vous pourriez explorer l'intégration d'images en Base64, ajuster `HtmlSaveOptions` pour la minification, ou transmettre la chaîne à Aspose.PDF pour la conversion en PDF.
 
 Vous avez d'autres questions sur la gestion des ressources, l'encodage ou les performances ? Laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

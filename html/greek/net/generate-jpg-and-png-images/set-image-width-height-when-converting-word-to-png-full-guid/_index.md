@@ -52,10 +52,6 @@ title: Ορισμός Πλάτους και Ύψους Εικόνας κατά �
 url: /el/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Πλάτους και Ύψους Εικόνας Κατά τη Μετατροπή Word σε PNG – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **ορίσετε πλάτος ύψος εικόνας** ενώ **μετατρέπετε Word σε PNG**; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η προεπιλεγμένη εξαγωγή δίνει θολή εικόνα ή λάθος διαστάσεις, και στη συνέχεια ξοδεύουν ώρες ψάχνοντας για μια λύση που λειτουργεί πραγματικά.
@@ -268,8 +264,3 @@ namespace WordToPngDemo
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

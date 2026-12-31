@@ -49,10 +49,6 @@ title: Python에서 마크다운 파일 읽기 – Aspose.HTML을 활용한 완�
 url: /ko/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 markdown 파일 읽기 – Aspose.HTML 전체 가이드
 
 스크립트에서 **markdown 파일을 읽고** 자동으로 제목을 추출해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 정적 사이트 생성기, 문서 린터, 혹은 간단한 유틸리티를 만들든, 첫 번째 `<h1>`을 추출하면 수작업을 크게 줄일 수 있습니다.
@@ -84,7 +80,7 @@ url: /ko/python/general/read-markdown-file-in-python-full-guide-with-aspose-html
 우선 Aspose.HTML 패키지가 필요합니다. PyPI에 배포되어 있으니 `pip` 한 줄 명령으로 설치하면 됩니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경을 사용하고 있다면(강력히 권장) 설치 명령을 실행하기 전에 환경을 활성화하세요. 이렇게 하면 전역 Python 환경을 깔끔하게 유지할 수 있습니다.
@@ -266,8 +262,3 @@ First heading: My Awesome Project
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

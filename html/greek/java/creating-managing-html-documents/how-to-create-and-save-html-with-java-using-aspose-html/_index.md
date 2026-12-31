@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε και να αποθηκεύσετ
 url: /el/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε και να αποθηκεύσετε HTML με Java χρησιμοποιώντας το Aspose.HTML
 
 Αν χρειάζεστε να **δημιουργήσετε και να αποθηκεύσετε HTML** από μια εφαρμογή Java, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να προσθέσετε κείμενο στο HTML, να δημιουργήσετε ένα πλήρες έγγραφο HTML και να εισάγετε ένα στοιχείο παραγράφου—όλα με τη βιβλιοθήκη Aspose.HTML for Java.
@@ -217,8 +213,3 @@ public class DomManipulation {
 - [Δημιουργία HTML από κώδικα με Aspose.HTML για Java και αποθήκευση](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Πώς να αποθηκεύσετε έγγραφο HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Δημιουργία νέου στοιχείου html με Java – Πλήρης οδηγός Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

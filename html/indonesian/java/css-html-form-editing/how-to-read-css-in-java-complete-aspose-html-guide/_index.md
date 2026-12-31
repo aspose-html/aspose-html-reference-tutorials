@@ -68,10 +68,6 @@ title: Cara Membaca CSS di Java – Panduan Lengkap Aspose.HTML
 url: /id/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca CSS di Java – Panduan Lengkap Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara membaca CSS** dari file HTML saat Anda menulis kode Java? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka perlu memeriksa gaya secara programatis, terutama jika mereka bekerja dengan halaman warisan atau menghasilkan PDF dinamis.  
@@ -87,8 +83,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 - Sebuah file HTML sederhana (kami akan menyebutnya `sample.html`) yang berisi setidaknya satu elemen dengan class atau id yang ingin Anda inspeksi.  
 
 Itu saja—tanpa browser berat, tanpa Selenium, hanya Java murni.
-
-![Screenshot showing a Java IDE loading an HTML file – how to read css](https://example.com/images/java-read-css.png "how to read css in Java example")
 
 ## Cara Membaca CSS di Java – Langkah‑per‑Langkah
 
@@ -235,8 +229,3 @@ Setiap ekstensi ini dibangun di atas konsep inti yang sama yang kami bahas: memu
 - [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Mengedit CSS - Penyuntingan CSS Eksternal Tingkat Lanjut dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

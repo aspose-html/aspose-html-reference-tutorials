@@ -75,10 +75,6 @@ url: /hi/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java के साथ EPUB को इमेज में कैसे बदलें
 
 ## त्वरित उत्तर
@@ -191,10 +187,3 @@ A: नहीं। Aspose.HTML for Java एक शुद्ध‑Java लाइ�
 - [Java के साथ EPUB को PDF में कैसे बदलें – Aspose.HTML का उपयोग करके](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose.HTML for Java के साथ EPUB को उच्च गुणवत्ता वाले TIFF में बदलें](/html/java/converting-epub-to-pdf/convert-epub-to-tiff/)
 - [Aspose.HTML for Java के साथ EPUB को XPS में बैच रूपांतरण कैसे करें](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

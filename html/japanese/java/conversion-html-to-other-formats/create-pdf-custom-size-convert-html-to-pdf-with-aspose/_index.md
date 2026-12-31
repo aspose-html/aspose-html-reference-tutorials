@@ -22,10 +22,6 @@ title: PDF カスタムサイズを作成 – AsposeでHTMLをPDFに変換
 url: /ja/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF カスタムサイズの作成 – Aspose を使用した HTML から PDF への変換
 
 HTML ファイルから **PDF カスタムサイズを作成** したことはありますか？このチュートリアルでは、**HTML を PDF に変換**し、Aspose.HTML for Java を使用して PDF のページサイズを設定する方法を紹介します。
@@ -185,8 +181,3 @@ pdfOptions.setUseMemoryCache(true);
 自由に試してみてください。`PageSize.LETTER` を Legal サイズに変更したり、余白を調整したり、独自のフォントを埋め込んだりできます。次のステップとしては、**透かしの追加**、**PDF の暗号化**、または **複数 HTML ファイルのバッチ処理** などに挑戦できるでしょう。これらのトピックはすべて、今回学んだ基本概念に基づいています。
 
 特定のエッジケースについて質問がありますか？下にコメントを残してください。問題解決をお手伝いします。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

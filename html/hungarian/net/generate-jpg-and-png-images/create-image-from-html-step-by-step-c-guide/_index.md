@@ -22,10 +22,6 @@ title: Kép létrehozása HTML‑ből – Lépésről lépésre C# útmutató
 url: /hu/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép létrehozása HTML-ből – Teljes C# oktatóanyag
 
 Valaha szükséged volt **create image from HTML**-re, de nem tudtad, melyik API hívást kell használni? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a falba, amikor egy kis betűméretű részlet PNG pillanatképre van szüksége egy bélyegképhez vagy egy PDF vízjelhez. A jó hír, hogy az Aspose.Html segítségével néhány sorban megoldható, és megtanulod, hogyan **set image size**, **render HTML to PNG**, és **enable font hinting** kristálytiszta eredményekért.
@@ -238,8 +234,3 @@ Ha hasznosnak találtad ezt az oktatóanyagot, oszd meg, hagyj megjegyzést a sa
 <img src="output/hinted.png" alt="kép létrehozása HTML-ből példa, amely a kis szöveget mutatja font hintinggel renderelve">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Extrahera ljud från HTML – Hur man extraherar media och video
 url: /sv/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera ljud från HTML – Full‑Stack Media Extraction Tutorial
 
 Har du någonsin behövt **extrahera ljud från HTML** men varit osäker på vilket bibliotek som skulle göra det tunga jobbet? Du är inte ensam. Många utvecklare stöter på problem när en webbsida bäddar in videor eller podcaster och de behöver de råa filerna för offline‑behandling.  
@@ -195,8 +191,3 @@ Vi har gått igenom allt du behöver för att **extrahera ljud från HTML** och,
 Nästa steg? Prova att loopa igenom alla medielement, experimentera med olika utdataformat, eller integrera extraktorn i en större web‑crawling‑pipeline. Möjligheterna är lika oändliga som webben själv.
 
 Har du frågor eller stöter på ett märkligt edge‑case? Lämna en kommentar nedanför, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 在 Java 中将 EPUB 转换为 DOCX – 完整的逐步指南
 url: /zh/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 EPUB 转换为 DOCX（Java） – 完整分步指南
 
 是否曾想过 **how to convert EPUB** 文件如何转换为可编辑的 Word 文档且不失去原始布局？您并不孤单。在本教程中，我们将逐步演示使用 Aspose.HTML for Java **convert EPUB to DOCX** 的完整过程，并展示如何 **add page breaks docx**，使每章在新页面开始。完成后，您将拥有一个可直接运行的 Java 程序，将任何电子书转换为精美的 Word 文件——非常适合编辑、出版或归档。
@@ -63,8 +59,6 @@ url: /zh/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guid
 - 任意 IDE 或文本编辑器（IntelliJ IDEA、Eclipse、VS Code… 都可以）。
 
 就是这样。无需笨重的 PDF 工具、无需 Office 自动化，也无需许可证烦恼——Aspose.HTML for Java 为您处理繁重的工作。
-
-![convert epub to docx example](https://example.com/convert-epub-to-docx.png "Java 代码将 EPUB 转换为 DOCX 的截图")
 
 *Alt text: convert epub to docx 示例，显示 Java 代码和输出文件。*
 
@@ -223,8 +217,3 @@ mvn clean compile exec:java -Dexec.mainClass=EpubToDocx
 - [如何使用 Aspose.HTML 将 EPUB 转换为 PDF（Java）](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – 将 EPUB 转换为 XPS 教程](/html/english/java/converting-epub-to-xps/)
 - [使用 Aspose HTML for Java 将 EPUB 转换为图像](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Bộ chọn CSS không vô hiệu hoá nút – Hướng dẫn phân tíc
 url: /vi/java/css-html-form-editing/css-selector-not-disabled-button-java-html-parsing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # css selector not disabled button – Hướng Dẫn Toàn Diện Phân Tích HTML bằng Java
 
 Bạn đã bao giờ tự hỏi cách **css selector not disabled button** khi đang phân tích một tệp HTML trong Java chưa? Bạn không phải là người duy nhất bối rối về vấn đề này. Dù bạn đang xây dựng một công cụ web‑scraper, kiểm thử các thành phần UI, hay chỉ cần trích xuất dữ liệu từ một trang tĩnh, việc thành thạo cả XPath và CSS selectors trong Java sẽ mang lại lợi thế năng suất đáng kể.
@@ -183,14 +179,8 @@ Có cấu trúc HTML khó khăn mà bạn chưa giải quyết được? Hãy đ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Cara membuat opsi penanganan sumber daya untuk memuat dokumen HTML besar 
 url: /id/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat opsi penanganan sumber daya untuk memuat dokumen HTML besar di Python
 
 Jika Anda perlu **membuat opsi penanganan sumber daya** untuk file HTML yang sangat besar, tutorial ini menunjukkan secara tepat cara melakukannya. Memuat dokumen HTML besar dapat dengan cepat mengonsumsi memori atau mencapai batas rekursi, tetapi dengan mengonfigurasi opsi yang tepat Anda dapat menjaga proses tetap stabil dan berperforma baik.
@@ -82,7 +78,7 @@ Dalam panduan ini Anda juga akan belajar cara **memuat dokumen html besar** deng
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.
-* Perpustakaan Aspose.HTML untuk Python (`aspose-html`) terpasang melalui `pip install aspose-html`.
+* Perpustakaan Aspose.HTML untuk Python (`aspose-html`) terpasang melalui `pip install aspose-html-net`.
 * File HTML berukuran besar (misalnya `bigpage.html`) yang berisi sumber daya bersarang seperti gambar, CSS, atau iframe.
 
 Jika ada yang belum ada, instal dulu; langkah-langkah di bawah mengasumsikan lingkungan sudah siap.
@@ -263,8 +259,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditu
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Buat Dokumen HTML dengan Aspose.HTML – Panduan Langkah‑per‑Langkah](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

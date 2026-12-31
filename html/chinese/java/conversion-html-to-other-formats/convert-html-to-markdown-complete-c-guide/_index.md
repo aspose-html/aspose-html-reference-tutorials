@@ -64,10 +64,6 @@ title: Html to markdown c# – 逐步转换指南
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html 转 markdown c# – 步骤式转换指南
 
 是否曾经需要**将 HTML 转换为 markdown**但不知从何入手？你并不孤单。无论是迁移博客、为静态站点生成器提供内容，还是仅仅清理文案，将 HTML 转换为整洁的 markdown 是许多开发者常见的痛点。
@@ -330,10 +326,3 @@ class Program
 - [从文件加载 HTML 文档（Aspose.HTML for Java）](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Markdown 转 HTML（Java） - 使用 Aspose.HTML 转换](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [完整的 C 语言指南：将 Html 转换为 Markdown](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

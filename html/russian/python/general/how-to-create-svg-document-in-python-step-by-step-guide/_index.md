@@ -34,10 +34,6 @@ title: Как создать SVG‑документ в Python — пошагов
 url: /ru/python/general/how-to-create-svg-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать SVG‑документ в Python – пошаговое руководство
 
 Если вам нужно **создать SVG‑документ** программно, это руководство покажет, как это сделать. Вы получите полностью готовый, исполняемый пример, который создаёт простую векторную графику, экспортирует SVG‑изображение и сохраняет SVG‑файл на диск.
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG – Complete Guide Using Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Πώς να ενσωματώσετε εικόνες στη μετατρο
 url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες στη μετατροπή HTML σε Markdown χρησιμοποιώντας Python
 
 Αν χρειάζεστε **πώς να ενσωματώσετε εικόνες** κατά τη μετατροπή ενός αρχείου HTML σε Markdown, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Χρησιμοποιώντας το Aspose.HTML για Python μπορείτε να μετατρέψετε HTML σε Markdown, να ενσωματώσετε κάθε εικόνα ως συμβολοσειρά Base64 και να αποθηκεύσετε το αποτέλεσμα με μία μόνο κλήση.
@@ -72,12 +68,10 @@ url: /el/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 > **Προαπαιτούμενα**  
 > • Python 3.8+ εγκατεστημένο  
-> • Πακέτο `aspose.html` (`pip install aspose-html`)  
+> • Πακέτο `aspose.html` (`pip install aspose-html-net`)  
 > • Τοπικό αρχείο HTML (`sample.html`) που περιέχει τουλάχιστον μία ετικέτα `<img>`  
 
 Στο τέλος αυτού του οδηγού θα μπορείτε να εκτελέσετε ένα script που παράγει το `embedded_images.md`, ένα αρχείο Markdown με κάθε εικόνα ήδη ενσωματωμένη ως Base64 data URI.
-
-![How to embed images in HTML to Markdown conversion using Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Στιγμιότυπο που δείχνει πώς να ενσωματώσετε εικόνες στη μετατροπή HTML σε Markdown χρησιμοποιώντας Python"}
 
 ## Πώς να ενσωματώσετε εικόνες στη μετατροπή HTML σε Markdown
 
@@ -241,8 +235,3 @@ python embed_html_to_markdown.py
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

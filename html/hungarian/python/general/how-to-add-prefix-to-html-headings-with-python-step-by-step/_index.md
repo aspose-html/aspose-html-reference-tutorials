@@ -43,10 +43,6 @@ title: Hogyan adjunk előtagot az HTML címsorokhoz Python‑ban – Lépésről
 url: /hu/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk előtagot a HTML címsorokhoz Pythonban – Teljes útmutató
 
 A HTML címsorok előtaggal való ellátása Python segítségével gyakori igény, ha olyan weboldalt üzemeltetsz, amelyet gyakran frissítenek. Ebben az útmutatóban végigvezetünk a több címsor kiválasztásán, a HTML címek módosításán és a módosított HTML mentésén – mindezt anélkül, hogy elhagynád a szerkesztődet.  
@@ -269,8 +265,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

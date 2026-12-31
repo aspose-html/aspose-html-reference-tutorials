@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 Aspose.HTML 从文件加载 HTML 文档
 url: /zh/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.HTML 从文件加载 HTML 文档
 
 如果您需要 **从文件加载 HTML 文档** 并控制其渲染方式，本教程提供了一个完整、可直接运行的解决方案。您将看到如何配置图像渲染、启用文字提示，以及提供一个自定义资源处理程序来为外部资源返回空流。完成本指南后，您可以将处理后的 HTML 保存到内存流或其他任意目标。
@@ -218,7 +214,6 @@ class MemoryResourceHandler : ResourceHandler
 
 祝编码愉快！
 
-
 ## 接下来您可以学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试不同实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -226,8 +221,3 @@ class MemoryResourceHandler : ResourceHandler
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: تحويل HTML إلى PDF باستخدام ExecutorService في جافا
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-executorservice-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF باستخدام Java ExecutorService – دليل كامل
 
 هل احتجت يومًا إلى **تحويل HTML إلى PDF** لكنك كنت قلقًا بشأن السرعة عندما يكون لديك العشرات من الملفات؟ لست وحدك. في العديد من خطوط معالجة الدُفعات يصبح النهج أحادي الخيط عنق زجاجة، خاصةً عندما تكون مكتبة التحويل نفسها معتمدة على I/O.
@@ -318,8 +314,3 @@ try {
 - دمج المحول في **REST API** بحيث يمكن للخدمات الأخرى تحفيز إنشاء PDF عند الطلب.
 
 جرّبه، عدّل حجم المجمع، وشاهد مدى تسريع تحويلات الدُفعات الخاصة بك. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

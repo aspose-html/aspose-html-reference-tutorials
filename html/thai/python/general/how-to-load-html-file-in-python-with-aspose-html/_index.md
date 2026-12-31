@@ -56,10 +56,6 @@ title: วิธีโหลดไฟล์ HTML ใน Python ด้วย Aspo
 url: /th/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดไฟล์ HTML ใน Python ด้วย Aspose.HTML
 
 หากคุณต้องการ **load HTML file python** และทำงานกับ DOM ของมัน คู่มือนี้จะแสดงขั้นตอนการทำงานทั้งหมด คุณจะได้เห็นวิธีนำเข้าไลบรารี Aspose.HTML, โหลดไฟล์ HTML, ปรับแต่ง DOM ด้วยการเพิ่มองค์ประกอบ, และสุดท้าย **convert HTML to PDF**—ทั้งหมดด้วยโค้ดที่ชัดเจนและสามารถรันได้
@@ -76,7 +72,7 @@ url: /th/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.HTML สำหรับ Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 แพ็กเกจนี้รวมเนมสเปซ `aspose.html` ที่ใช้ตลอดคู่มือนี้ การติดตั้งครั้งเดียวทำให้ความสามารถ **load html file python** พร้อมใช้งานในทุกโปรเจกต์
@@ -197,8 +193,3 @@ Happy coding!
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

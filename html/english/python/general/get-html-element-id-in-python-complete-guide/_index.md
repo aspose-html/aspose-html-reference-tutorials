@@ -56,10 +56,6 @@ title: Get HTML Element ID in Python – Complete Guide
 url: /python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get HTML Element ID in Python – Complete Guide
 
 Ever needed to **get HTML element ID in Python** but weren't sure how to load raw bytes as a document? In this tutorial we'll show you how to **convert bytes to HTML**, **retrieve element by ID**, and **display HTML element** using the Aspose.HTML library.  
@@ -74,7 +70,7 @@ If you’ve ever copied a snippet of HTML from an API response or a file and won
 
 **Prerequisites**  
 - Python 3.8+ installed on your machine.  
-- The `aspose-html` package (install via `pip install aspose-html`).  
+- The `aspose-html` package (install via `pip install aspose-html-net`).  
 - A basic understanding of HTML structure—nothing fancy, just tags and IDs.
 
 If you’re comfortable with a terminal and can run `pip`, you’re good to go. Let’s dive in.
@@ -247,14 +243,8 @@ Next steps? Try **retrieving multiple elements**, experiment with **CSS selector
 
 Got a tricky HTML snippet you can’t parse? Drop a comment below, and we’ll troubleshoot together. Happy coding!
 
-
 ## Related Tutorials
 
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

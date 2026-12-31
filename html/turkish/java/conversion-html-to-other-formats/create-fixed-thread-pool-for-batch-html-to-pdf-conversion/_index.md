@@ -24,10 +24,6 @@ title: Toplu HTML'den PDF'ye Dönüşüm İçin Sabit İş Parçacığı Havuzu 
 url: /tr/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sabit İş Parçacığı Havuzu Oluşturma: Toplu HTML'den PDF'ye Dönüştürme
 
 Hiç **sabit iş parçacığı havuzu oluşturmanın** bir yığın HTML dosyasını CPU'nuzu zorlamadan PDF'ye dönüştürdüğünü merak ettiniz mi? Tek başınıza değilsiniz. İşlenecek onlarca—hatta yüzlerce—sayfanız olduğunda, bunları tek tek çalıştırmak zahmetli olur, ancak sınırsız bir iş parçacığı havuzunu çalıştırmak hafızayı hızla tüketebilir.  
@@ -155,8 +151,3 @@ try {
 - `shutdownNow()` çalışan görevleri iptal etmeye çalışır—zorunlu durdurma için faydalıdır.
 
 Herhangi bir dönüşüm başarısız olursa, fırlattığımız `RuntimeException` executor'a yayılır ve varsayılan olarak konsola kaydedilir. Üretimde, `afterExecute` yöntemi geçersiz kılınmış özel bir `ThreadPoolExecutor` ekleyerek hataları bir dosyaya ya da izleme sistemine kaydedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

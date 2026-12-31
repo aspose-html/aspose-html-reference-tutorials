@@ -23,10 +23,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση κα
 url: /el/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενεργοποιήσετε το Antialiasing Κατά τη Μετατροπή DOCX σε PNG/JPG
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** ώστε οι μετατρεπόμενες εικόνες DOCX να φαίνονται καθαρές αντί για τριγωνικές; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να μετατρέψουν ένα έγγραφο Word σε PNG ή JPG και καταλήγουν με θολές άκρες σε γραμμές και κείμενο. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να μετατρέψετε αυτό το ακατάστατο αποτέλεσμα σε γραφικά pixel‑perfect—χωρίς να χρειάζεστε εξωτερικούς επεξεργαστές εικόνας.
@@ -252,8 +248,3 @@ class Program
 ## Συμπέρασμα
 
 Καλύψαμε **πώς να ενεργοποιήσετε το antialiasing** όταν **μετατρέπετε DOCX σε PNG ή JPG**, περάσαμε από τα ακριβή βήματα για **convert docx to png**, **convert docx to jpg**, και ακόμη αγγίξαμε το **how to render docx** για προσαρμοσμένες
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

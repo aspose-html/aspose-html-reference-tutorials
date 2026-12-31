@@ -32,10 +32,6 @@ title: Λήψη Υπολογιζόμενου Στυλ Java – Πλήρης Οδ
 url: /el/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση Υπολογιζόμενου Στυλ Java – Πλήρης Οδηγός Εξαγωγής CSS
 
 Ποτέ χρειάστηκε να **get computed style java** για ένα στοιχείο αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος—οι προγραμματιστές συχνά αντιμετωπίζουν δυσκολίες όταν προσπαθούν να εξάγουν τις τελικές τιμές pixel από μια ζωντανή σελίδα HTML χρησιμοποιώντας Java.  
@@ -225,8 +221,3 @@ public class CssComputedExample {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

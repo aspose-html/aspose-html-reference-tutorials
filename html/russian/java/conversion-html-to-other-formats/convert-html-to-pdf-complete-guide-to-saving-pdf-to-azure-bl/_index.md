@@ -23,10 +23,6 @@ title: Конвертация HTML в PDF – Полное руководств
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF – Полное руководство по сохранению PDF в Azure Blob
 
 Когда‑нибудь нужно было **преобразовать HTML в PDF**, а затем сразу поместить PDF в хранилище Azure Blob? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой при построении конвейеров отчетности, генераторов счетов или экспортеров статических сайтов. Хорошая новость? С Aspose HTML Cloud это можно сделать в несколько строк Java — без локальных PDF‑библиотек.
@@ -163,8 +159,6 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 
 ---
 
-![конвертировать html в pdf с помощью Aspose и Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "конвертировать html в pdf с помощью Aspose и Azure Blob")
-
 *Image alt text:* **конвертировать html в pdf с помощью Aspose и Azure Blob**
 
 ---
@@ -176,8 +170,3 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 Что дальше? Попробуйте заменить `PdfSaveOptions` на `ImageSaveOptions`, чтобы генерировать PNG вместо PDF, или привяжите функцию к триггеру Azure Event Grid, чтобы каждый новый HTML‑файл автоматически конвертировался. Возможности безграничны, когда объединяете облачное хранилище с конвертацией по запросу.
 
 Счастливого кодинга, и оставляйте комментарии, если столкнётесь с трудностями!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 啟用 JavaScript 執行 Aspose – 完整 Java 指南
 url: /zh-hant/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 啟用 JavaScript 執行 Aspose – 完整 Java 指南
 
 Enable JavaScript execution aspose is often the missing piece when you need to render dynamic HTML in a Java environment. Struggling to get client‑side scripts to run inside **Aspose HTML for Java**? You’re not alone—many developers hit this roadblock when they migrate web‑centric workflows to backend services. In this tutorial we’ll set up a **JavaScript sandbox**, load a dynamic page, and pull the final markup out of the `HTMLDocument`. By the end you’ll have a solid, runnable example that you can drop into any Maven or Gradle project.
@@ -222,8 +218,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

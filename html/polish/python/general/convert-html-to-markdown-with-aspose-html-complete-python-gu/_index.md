@@ -53,10 +53,6 @@ title: Konwertuj HTML na Markdown przy użyciu Aspose.HTML – Kompletny przewod
 url: /pl/python/general/convert-html-to-markdown-with-aspose-html-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj HTML na Markdown przy użyciu Aspose.HTML – Kompletny przewodnik w Pythonie
 
 Zastanawiałeś się kiedyś, jak **przekształcić HTML na Markdown** bez pisania własnego parsera? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą zamienić bogatą treść internetową na lekki Markdown — szczególnie gdy docelowa platforma oczekuje składni GitLab‑flavored. Dobra wiadomość? Dzięki Aspose.HTML dla Pythona możesz to zrobić w trzech prostych krokach i dodatkowo dowiesz się, **jak włączyć opcje markdown** dopasowane do specyfiki GitLab.
@@ -65,7 +61,7 @@ W tym samouczku przeprowadzimy Cię przez cały proces: wczytanie pliku HTML, sk
 
 > **Wymagania wstępne**  
 > • Python 3.8+ zainstalowany  
-> • pakiet `aspose.html` (`pip install aspose-html`)  
+> • pakiet `aspose.html` (`pip install aspose-html-net`)  
 > • Prosty plik HTML, który chcesz przekonwertować (nazwijmy go `input.html`)  
 
 Jeśli masz już te podstawy, zanurzmy się w temat.
@@ -233,6 +229,7 @@ print("Hello, world!")
 Zauważ blok kodu otoczony potrójnymi backticks oraz składnię pogrubienia — dokładnie to, czego oczekuje GitLab.
 
 ---
+```
 
 ## Typowe pułapki i jak ich unikać
 
@@ -273,8 +270,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

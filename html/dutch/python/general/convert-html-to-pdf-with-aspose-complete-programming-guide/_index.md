@@ -54,10 +54,6 @@ title: HTML naar PDF converteren met Aspose – Complete programmeergids
 url: /nl/python/general/convert-html-to-pdf-with-aspose-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren met Aspose – Complete programmeergids
 
 Heb je je ooit afgevraagd hoe je **HTML naar PDF kunt converteren** zonder de afbeeldingen die in de pagina zijn ingebed te verliezen? Je bent niet de enige. Of je nu een rapportagetool, een factuurgenerator bouwt, of gewoon een betrouwbare manier nodig hebt om webinhoud te archiveren, de mogelijkheid om HTML om te zetten in een scherpe PDF terwijl je elke afbeelding eruit haalt, is een praktisch probleem waar veel ontwikkelaars mee te maken hebben.
@@ -98,7 +94,7 @@ Open een terminal (of PowerShell) en voer uit:
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Houd de virtuele omgeving geïsoleerd; dit voorkomt versieconflicten wanneer je later andere PDF‑bibliotheken toevoegt.
@@ -304,8 +300,3 @@ Veel plezier met coderen, en moge je PDF’s altijd perfect renderen!
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hoe HTML naar JPEG converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: How to extract and read CSS from HTML using Aspose.HTML for Java
 url: /java/css-html-form-editing/how-to-read-css-from-html-with-aspose-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to read CSS from HTML with Aspose.HTML in Java
 
 If you need to **how to read css** from an HTML file in a Java application, this guide shows you exactly how. By the end of the first two sentences you’ll know how to select element by id, get computed style, and display background color—all with Aspose.HTML.
@@ -267,11 +263,6 @@ Happy coding, and feel free to experiment with different selectors and style pro
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML]({{< relref "how-to-get-css-in-java-retrieve-computed-style-with-aspose-h" >}}) – Retrieve Computed Style with Aspose.HTML
-- [how to read css in Java – Complete Guide with Aspose.HTML]({{< relref "how-to-read-css-in-java-complete-guide-with-aspose-html" >}}) – Complete Guide with Aspose.HTML
-- [Get Computed Style Java – Extract Background Color from HTML]({{< relref "get-computed-style-java-extract-background-color-from-html" >}}) – Extract Background Color from HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to Get CSS in Java – Retrieve Computed Style with Aspose.HTML](../how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/) – Retrieve Computed Style with Aspose.HTML
+- [how to read css in Java – Complete Guide with Aspose.HTML](../how-to-read-css-in-java-complete-guide-with-aspose-html/) – Complete Guide with Aspose.HTML
+- [Get Computed Style Java – Extract Background Color from HTML](../get-computed-style-java-extract-background-color-from-html/) – Extract Background Color from HTML

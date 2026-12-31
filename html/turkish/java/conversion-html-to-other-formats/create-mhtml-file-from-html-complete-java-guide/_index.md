@@ -25,10 +25,6 @@ title: HTML'den MHTML Dosyası Oluşturma – Tam Java Rehberi
 url: /tr/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den MHTML Dosyası Oluşturma – Tam Java Rehberi
 
 Yerel bir web sayfasından **MHTML dosyası oluşturma** ihtiyacı hiç duydunuz mu ama hangi API'yi çağıracağınızı bilemediniz mi? Yalnız değilsiniz. Birçok kurumsal intranette, bir sayfayı tek, bağımsız bir dosya olarak arşivlemek bir zorunluluktur ve en kolay yol, **HTML'yi programlı olarak MHTML'ye dönüştürmek**tir.
@@ -246,8 +242,3 @@ C: Kütüphane, birkaç yüz megabayta kadar dosyaları işleyebilir, ancak göm
 Artık Java kullanarak herhangi bir HTML kaynağından **MHTML dosyası oluşturma** için sağlam, üretim‑hazır bir deseniniz var. Adımlar—yükleme, yapılandırma, kaydetme ve doğrulama—tüm yaşam döngüsünü kapsar ve kod hem `.mhtml` hem de `.mht` uzantıları için çalışır, **convert html to mhtml**, **save html as mhtml** ve **export html to mht** senaryolarını karşılar.
 
 Sonraki adımda, şunları yapabilirsiniz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

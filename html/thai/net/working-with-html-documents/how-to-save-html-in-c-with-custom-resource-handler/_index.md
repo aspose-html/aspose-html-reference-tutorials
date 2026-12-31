@@ -22,10 +22,6 @@ title: วิธีบันทึก HTML ใน C# ด้วยตัวจั
 url: /th/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ใน C# ด้วย Custom Resource Handler
 
 เคยสงสัย **how to save html** โดยตรงจากสตริงโดยไม่ต้องเขียนลงดิสก์บ้างไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องสร้างรายงานแบบเรียลไทม์หรือสตรีมเนื้อหาไปยังเบราว์เซอร์ ข่าวดีคือ Aspose.HTML ทำให้กระบวนการทั้งหมดเป็นเรื่องง่าย และคุณยังสามารถเชื่อมต่อโลจิกการจัดเก็บของคุณเองด้วย custom resource handler ได้อีกด้วย
@@ -233,8 +229,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **Can I change the encoding?**  
   ได้—ตั้งค่า `saveOptions.Encoding = Encoding.UTF8` (หรือค่าอื่นที่ต้องการ)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

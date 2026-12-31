@@ -56,10 +56,6 @@ title: Cách lưu tệp SVG từ trang HTML – hướng dẫn từng bước
 url: /vi/python/general/how-to-save-svg-files-from-an-html-page-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tệp SVG từ một trang HTML – hướng dẫn từng bước
 
 Nếu bạn cần **how to save svg** từ một trang web, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ học cách chuyển đổi HTML sang SVG, trích xuất SVG từ HTML và xuất SVG từ một trang web bằng một chương trình Python nhỏ.
@@ -253,8 +249,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

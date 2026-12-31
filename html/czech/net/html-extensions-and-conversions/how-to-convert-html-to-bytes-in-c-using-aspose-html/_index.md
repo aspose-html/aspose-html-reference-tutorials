@@ -53,10 +53,6 @@ title: Jak převést HTML na bajty v C# pomocí Aspose.Html
 url: /cs/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na bajty v C# pomocí Aspose.Html
 
 Pokud potřebujete **převést HTML na bajty** v .NET aplikaci, tento návod vás provede celým procesem. Ukážeme si, jak **uložit HTML jako stream**, zapojit **vlastní resource handler** a nakonec získat pole bajtů, které můžete uložit, přenést nebo vložit jinde.
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

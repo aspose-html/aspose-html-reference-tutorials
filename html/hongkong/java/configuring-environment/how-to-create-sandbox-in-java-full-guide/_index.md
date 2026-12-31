@@ -45,10 +45,6 @@ title: 如何建立 sandbox java – 完整指南
 url: /zh-hant/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立 Java 沙盒 – 完整指南
 
 有沒有想過 **如何建立 sandbox java** 以在 Java 中渲染不受信任的網頁內容？你並不孤單。許多開發者需要一個安全的空間來渲染 HTML，而不會危及主機系統，而 Aspose.HTML Sandbox 讓這變得輕而易舉。在本教學中，我們將逐步說明設定螢幕尺寸、停用網路存取、載入 HTML 文件，最後進行渲染——全部在沙盒環境中完成。
@@ -240,10 +236,3 @@ A: 需要——Aspose.HTML 在正式部署時必須擁有有效授權；可使�
 - [如何使用沙盒將 HTML 轉為 PDF（Java）逐步指南](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [完整 Java 教學：建立 Aspose HTML 沙盒](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Java 完整指南：如何建立沙盒](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Создание PDF из HTML в Java – Руководство по �
 url: /ru/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML – Параллельное пакетное преобразование с Java
 
 Когда‑нибудь вам нужно было **создать PDF из HTML**, но вы застряли, перебирая десятки файлов по одному? Вы не одиноки. Во многих проектах — генераторы счетов, архиваторы статических сайтов или автоматизированные конвейеры отчетов — преобразование кучи HTML‑страниц в PDF является ежедневной рутиной.  
@@ -220,8 +216,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## Визуальный обзор
 
-![Диаграмма, показывающая HTML‑файлы → ThreadPool → Aspose Conversion → PDF‑файлы](https://example.com/diagram.png "workflow создания pdf из html")
-
 *Текст alt изображения:* **workflow создания pdf из html**
 
 ## Заключение
@@ -233,8 +227,3 @@ Conversion.convert(htmlPath, pdfPath, options);
 Готовы к следующему шагу? Попробуйте добавить пользовательские `PdfSaveOptions`, поэкспериментировать с динамическим сканированием каталогов или интегрировать этот фрагмент в микросервис Spring Boot, принимающий загрузку HTML через REST. Возможности безграничны, и теперь у вас есть прочная основа для дальнейшего развития.
 
 Удачной разработки, и пусть ваши PDF всегда отображаются безупречно!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

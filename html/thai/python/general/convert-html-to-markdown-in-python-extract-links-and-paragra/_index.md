@@ -48,10 +48,8 @@ schemas:
       = MarkdownFeatures.LINKS | MarkdownFeatures.PARAGRAPHS | MarkdownFeatures.IMAGES
       ```'
     question: Can I keep images as Markdown image syntax?
-  - answer: 'Wrap `convert_html_to_markdown` in a loop that walks the directory with
-      `os.listdir` or `pathlib.Path.rglob("*.html")`. --- ## Conclusion You now know
-      how to **convert HTML to Markdown** in Python while selectively **extracting
-      links from HTML** and **extracting paragraphs from HTML**. The script de'
+  - answer: Wrap `convert_html_to_markdown` in a loop that walks the directory with
+      `os.listdir` or `pathlib.Path.rglob("*.html")`.
     question: How do I convert many files in a directory?
   type: FAQPage
 tags:
@@ -62,10 +60,6 @@ tags:
 title: แปลง HTML เป็น Markdown ด้วย Python – ดึงลิงก์และย่อหน้าได้ง่าย
 url: /th/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # แปลง HTML เป็น Markdown ใน Python – ดึงลิงก์และย่อหน้าง่ายๆ
 
@@ -261,8 +255,3 @@ A: ห่อ `convert_html_to_markdown` ไว้ในลูปที่เด�
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [วิธีตั้งค่า Offset เมื่อแปลง HTML เป็น Markdown ใน Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

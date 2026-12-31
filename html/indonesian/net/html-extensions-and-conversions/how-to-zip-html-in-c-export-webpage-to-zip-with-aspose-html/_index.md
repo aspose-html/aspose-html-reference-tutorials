@@ -25,10 +25,6 @@ title: Cara Meng-zip HTML di C# – Ekspor Halaman Web ke ZIP dengan Aspose.HTML
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meng-zip HTML di C# – Ekspor Halaman Web ke ZIP dengan Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara meng-zip HTML** langsung dari aplikasi C# Anda? Anda tidak sendirian. Dalam banyak proyek kami perlu **mengekspor halaman web** kontennya, mengambil setiap gambar, CSS, dan skrip, lalu menggabungkannya ke dalam satu arsip untuk penggunaan offline atau distribusi.  
@@ -240,8 +236,3 @@ Buka `output.zip` dan Anda akan melihat salinan offline yang sepenuhnya berfungs
 ## Kesimpulan
 
 Kami baru saja membahas **bagaimana cara meng-zip HTML** di C# dari awal hingga akhir, menunjukkan cara **mengekspor halaman web** sumber daya, **mengunduh sumber daya halaman web**, dan **menyimpan HTML sebagai zip** menggunakan `ResourceHandler` khusus. Pendekatan ini cukup fleksibel untuk menangani file besar, autentikasi 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

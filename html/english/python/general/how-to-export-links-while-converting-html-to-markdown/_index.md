@@ -34,10 +34,6 @@ title: How to export links while converting HTML to Markdown
 url: /python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to export links while converting HTML to Markdown
 
 If you need to **how to export links** from an HTML page and turn the result into a clean **html to markdown file**, this guide shows you the exact steps. You’ll also discover **how to extract paragraphs** so the markdown output contains the main content you care about. By the end of the tutorial you can answer the question “**how to convert html** to markdown” with a ready‑to‑run script.
@@ -241,17 +237,10 @@ You can see that only the two paragraphs and the hyperlink are present—exactly
 - **How to convert html to markdown** with images: add `MarkdownFeature.IMAGES` to the mask.  
 - **How to extract paragraphs** and then post‑process
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

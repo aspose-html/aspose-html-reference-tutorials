@@ -25,10 +25,6 @@ title: Renderowanie HTML do PNG w Javie – Dodaj token Bearer i niestandardowe 
 url: /pl/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie HTML do PNG w Javie – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **renderować HTML do PNG** w Javie, mając do czynienia z zabezpieczonym punktem końcowym? Dzięki Aspose.HTML możesz załadować chronioną stronę, **dodać token typu bearer**, i **zapisać HTML jako PNG** — wszystko w kilku linijkach.  
@@ -163,8 +159,3 @@ Omówiliśmy cały przepływ pracy, aby **renderować HTML do PNG** w Javie, od 
 Śmiało modyfikuj mapę nagłówków, wymień dostawcę tokenu lub zintegrować kod z większym mikrousługą. Możliwości są praktycznie nieograniczone, a podstawowy wzorzec — **użyj własnych nagłówków, załaduj dokument, konwertuj do PNG** — pozostaje taki sam.
 
 Szczęśliwego kodowania i niech Twoje zrzuty ekranu zawsze będą krystalicznie czyste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

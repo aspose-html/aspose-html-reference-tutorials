@@ -72,10 +72,6 @@ title: Hogyan generáljunk PDF-et HTML-ből Java-val az Aspose.HTML segítségé
 url: /hu/java/conversion-html-to-other-formats/how-to-generate-pdf-from-html-in-java-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF-et HTML-ből Java-val az Aspose.HTML segítségével
 
 Ha **hogyan generáljunk pdf-et** egy HTML oldalból Java alkalmazásban, ez az útmutató egy gyakorlati, vég‑től‑végig megoldást mutat be. Megtanulja, hogyan **konvertálja a HTML-t PDF-re** az Aspose.HTML for Java könyvtár segítségével, amely megbízható választás a termelési szintű dokumentumokhoz.
@@ -280,8 +276,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hogyan konvertáljunk HTML-t PDF-re az Aspose HTML‑el – Aszinkron Java útmutató](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
 - [Hogyan használjuk az Aspose‑t – Kötegelt HTML‑PDF konvertálás Java‑ban](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

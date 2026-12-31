@@ -31,10 +31,6 @@ title: HTML'yi PNG'ye Dönüştür – Tam Python Rehberi
 url: /tr/python/general/convert-html-to-png-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Dönüştür – Tam Python Rehberi
 
 Bir tarayıcıyla uğraşmadan **HTML'yi PNG'ye dönüştürmek** istediğiniz oldu mu? Tek başınıza değilsiniz. İster e-postalar için küçük resimler oluşturmanız, ister web sayfalarını arşivlemeniz, ister görüntüleri bir makine‑öğrenimi boru hattına beslemeniz gerekse, bir HTML dosyasını net bir PNG'ye dönüştürmek elinizin altında bulundurmanız gereken kullanışlı bir hiledir.  
@@ -44,7 +40,7 @@ Bu öğreticide, Aspose.HTML kütüphanesini kullanarak **HTML'yi PNG olarak kay
 ## Önkoşullar
 
 - Python 3.8+ yüklü (kod Windows, macOS ve Linux'ta çalışır)
-- `aspose.html` paketi – `pip install aspose-html` ile kurabilirsiniz
+- `aspose.html` paketi – `pip install aspose-html-net` ile kurabilirsiniz
 - Dönüştürmek istediğiniz basit bir HTML dosyası (ona `input.html` diyeceğiz)
 
 Ek sistem bağımlılıkları yok, headless tarayıcı yok. Sadece saf Python.
@@ -195,8 +191,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [.NET'te Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Java için Aspose.HTML Kullanarak HTML'yi JPEG'ye Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

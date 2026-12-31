@@ -23,10 +23,6 @@ title: Jak získat styl v Javě s Aspose.HTML – krok za krokem průvodce
 url: /cs/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak získat styl v Javě s Aspose.HTML – Kompletní programovací tutoriál
 
 Už jste se někdy zamýšleli, **jak získat styl** z DOM elementu při parsování HTML na straně serveru? Možná se snažíte přečíst barvu tlačítka, aby odpovídala firemnímu stylu, nebo potřebujete přesnou velikost písma pro PDF renderovací pipeline. Stručně řečeno, potřebujete spolehlivý způsob, jak **extrahovat barvu pozadí** a **extrahovat velikost písma** ze stránky, která může načítat CSS z několika externích souborů.  
@@ -177,8 +173,3 @@ Začali jsme otázkou **jak získat styl** v server‑side prostředí Javy, pak
 Nebojte se experimentovat s dalšími CSS vlastnostmi, media queries nebo dokonce dynamickými HTML řetězci (`new HTMLDocument("<html>…</html>")`). Stejný vzor platí: načíst → čekat → vybrat → vypočítat → extrahovat.
 
 Máte otázky ohledně konkrétního okrajového případu nebo chcete vidět, jak zacházet s CSS proměnnými? Zanechte komentář níže a rád se ponořím hlouběji. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

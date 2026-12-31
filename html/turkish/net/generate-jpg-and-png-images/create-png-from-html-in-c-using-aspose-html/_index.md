@@ -62,10 +62,6 @@ title: C#'ta Aspose.HTML kullanarak HTML'den PNG oluşturma
 url: /tr/net/generate-jpg-and-png-images/create-png-from-html-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.HTML kullanarak HTML'den PNG Oluşturma
 
 Bir .NET uygulamasında **HTML'den PNG oluşturmanız** gerektiğinde, bu kılavuz size sürecin tamamını adım adım gösterir. Aspose.HTML’in güçlü render motoru sayesinde sadece birkaç satır C# kodu ile **HTML'yi PNG'ye dönüştürmeyi** öğreneceksiniz.
@@ -279,14 +275,8 @@ DPI, arka plan renkleri ve çok‑sayfalı render gibi ayarlarla proje ihtiyaçl
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

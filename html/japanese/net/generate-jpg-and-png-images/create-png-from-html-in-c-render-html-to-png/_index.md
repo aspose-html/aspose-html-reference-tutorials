@@ -21,10 +21,6 @@ title: C#でHTMLからPNGを作成 – HTMLをPNGにレンダリング
 url: /ja/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML から PNG を作成 – HTML を PNG にレンダリング
 
 .NET アプリケーションで **HTML から PNG を作成** したことがありますか？ あなただけではありません—HTML のスニペットを鮮明な PNG 画像に変換することは、レポート作成、サムネイル生成、メールプレビューなどで一般的な作業です。このチュートリアルでは、ライブラリのインストールから最終画像のレンダリングまでの全工程を解説し、数行のコードで **HTML を PNG にレンダリング** できるようにします。
@@ -208,10 +204,3 @@ var doc = new HTMLDocument(htmlContent, new Uri("file:///C:/MyProject/"));
 次のステップとして、カスタムフォントの追加、同一 HTML からのマルチページ PDF 生成、またはこのロジックを ASP.NET Core API に統合してオンデマンドで PNG を提供することなどに挑戦できるでしょう。可能性は無限で、ここで築いた基盤が今後も役立ちます。
 
 質問があればコメントを残してください。オプションを試してみて、コーディングを楽しんでください！
-
-![create png from html example](placeholder-image.png "create png from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

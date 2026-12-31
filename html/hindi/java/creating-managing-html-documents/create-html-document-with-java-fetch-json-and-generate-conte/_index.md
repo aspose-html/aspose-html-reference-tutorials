@@ -24,10 +24,6 @@ title: जावा के साथ HTML दस्तावेज़ बना�
 url: /hi/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ बनाएं – पूर्ण Java ट्यूटोरियल
 
 क्या आपको कभी **HTML दस्तावेज़ बनाना** तुरंत आवश्यक हुआ है लेकिन यह नहीं पता था कि रिमोट डेटा को उसमें कैसे लाया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में आप JavaScript के साथ JSON फ़ेच करना, परिणाम को पेज में डालना, और फिर अंतिम मार्कअप को एक स्थैतिक फ़ाइल के रूप में सहेजना चाहेंगे। यह गाइड आपको Aspose.HTML for Java का उपयोग करके यह ठीक‑ठीक कैसे करना है, दिखाता है।
@@ -220,8 +216,3 @@ public class JsFetchExample {
 अब, स्क्रिप्ट को एक ऑब्जेक्ट्स की एरे पर लूप करने, CSS स्टाइलिंग जोड़ने, या उसी तकनीक से कई पेज लिखने के लिए विस्तारित करने की कोशिश करें। आप `fetch` URL को अपने स्वयं के API से भी बदल सकते हैं ताकि डायनामिक डेटा को स्थैतिक स्नैपशॉट में बदला जा सके—SEO‑फ्रेंडली प्री‑रेंडरिंग के लिए एकदम उपयुक्त।
 
 कोडिंग का आनंद लें, और अपने प्रयोगों को कमेंट्स में साझा करने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

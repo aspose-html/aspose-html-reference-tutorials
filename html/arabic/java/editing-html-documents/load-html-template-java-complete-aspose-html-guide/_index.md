@@ -48,10 +48,6 @@ title: تحميل قالب HTML في Java – دليل Aspose.HTML الكامل
 url: /ar/java/editing-html-documents/load-html-template-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل قالب HTML Java – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا كيف **load HTML template java** وتبدأ في تعديلها مباشرةً؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تعديل ملف HTML موجود برمجيًا — خاصةً عندما يكون الملف موجودًا في مجلد الموارد وتريد الاحتفاظ بالتغييرات في الذاكرة قبل حفظها.
@@ -294,8 +290,3 @@ try (InputStream is = Files.newInputStream(Paths.get("template.html"))) {
 - [كيفية تحرير شجرة مستند HTML في Aspose.HTML لـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [إلحاق عنصر إلى الـ Body باستخدام Aspose.HTML لـ Java مع مراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [تحميل مستندات HTML من ملف في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

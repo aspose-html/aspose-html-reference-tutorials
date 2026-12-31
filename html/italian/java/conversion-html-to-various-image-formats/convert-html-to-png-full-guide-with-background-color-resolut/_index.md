@@ -25,10 +25,6 @@ title: Converti HTML in PNG – Guida completa con colore di sfondo e risoluzion
 url: /it/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire HTML in PNG – Tutorial di programmazione completo
 
 Hai bisogno di **convertire HTML in PNG** ma mantenere l'output nitido e con lo sfondo corretto? Convertire HTML in PNG con Aspose.HTML per Java è semplice, e puoi anche **cambiare il colore di sfondo dell'immagine**, **sostituire lo sfondo trasparente** e **impostare la risoluzione di output** in poche righe di codice.  
@@ -213,8 +209,3 @@ Sentiti libero di sperimentare, rompere le cose e poi tornare a questa guida per
 ![Esempio di output Convert HTML to PNG](/images/convert-html-to-png.png "Screenshot che mostra un PNG generato da HTML – convert html to png")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

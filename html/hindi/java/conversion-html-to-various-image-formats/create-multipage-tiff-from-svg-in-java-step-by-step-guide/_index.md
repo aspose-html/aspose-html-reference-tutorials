@@ -23,10 +23,6 @@ title: जावा में SVG से मल्टीपेज TIFF बना
 url: /hi/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में SVG से मल्टीपेज TIFF बनाएं – चरण‑दर‑चरण गाइड
 
 क्या आपको **SVG से मल्टीपेज TIFF** बनाना था लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब उन्हें कई पृष्ठों वाला प्रिंटेबल, लॉस‑लेस दस्तावेज़ चाहिए होता है। इस गाइड में हम एक पूर्ण, तैयार‑चलाने‑योग्य समाधान दिखाएंगे जो **SVG को TIFF में कैसे बदलें**, जावा में SVG दस्तावेज़ को लोड करें, और आउटपुट को इस तरह कॉन्फ़िगर करें कि आप **मल्टीपेज TIFF** फ़ाइलें LZW कम्प्रेशन के साथ बना सकें।
@@ -161,8 +157,3 @@ public class SvgToMultipageTiff {
 अगली चुनौती के लिए तैयार हैं? एक फ़ोल्डर के सभी SVG को एक ही मल्टीपेज TIFF में बदलें, विभिन्न कम्प्रेशन स्कीम्स के साथ प्रयोग करें, या `TiffConversionOptions` को `PdfConversionOptions` से बदलकर PDF आउटपुट देखें। वही सिद्धांत लागू होते हैं, इसलिए आप इस पैटर्न को अन्य फॉर्मैट्स में भी आसानी से एक्सटेंड कर पाएँगे।
 
 कोई सवाल या अजीब SVG एज़ केस मिला? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

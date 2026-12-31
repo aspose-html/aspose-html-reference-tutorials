@@ -49,10 +49,6 @@ title: Hur man använder Aspose för att strömma HTML till en fil i Python
 url: /sv/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du Aspose för att strömma HTML till en fil i Python
 
 Om du behöver **how to use aspose** för att hantera stora HTML‑filer är strömning av utskriften det mest minnes‑effektiva tillvägagångssättet. I den här handledningen kommer du att se hur du strömmar HTML till en fil, konverterar HTML‑strömning till ett sparat dokument och undviker att ladda hela markupen i RAM.
@@ -87,7 +83,7 @@ Varje steg förklaras i detalj i följande avsnitt.
 Kör följande kommando i din terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketen innehåller klasserna `HTMLDocument` och `SaveOptions` som du kommer att behöva. Efter installationen kan du verifiera versionen med:
@@ -194,8 +190,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Enable Streaming in Aspose HTML for Python – Complete Guide](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [How to Use SaveOptions in Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

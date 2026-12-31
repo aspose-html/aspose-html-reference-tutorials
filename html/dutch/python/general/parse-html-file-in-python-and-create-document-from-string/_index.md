@@ -54,10 +54,6 @@ title: HTML-bestand parseren in Python en document maken vanuit een string
 url: /nl/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse HTML file in Python and create document from string
 
 Als je **HTML‑bestand in Python moet parseren**, laat deze gids je precies zien hoe je een lokaal HTML‑bestand leest, een HTML‑document uit een bestand laadt, en ook **een HTML‑document vanuit een string maakt**. Of je nu data scraped, templates test of dynamische content genereert, de onderstaande stappen geven je een volledige, uitvoerbare oplossing.
@@ -267,7 +263,7 @@ def main():
     # Create from a raw string
     html_str = "<html><head><title>Hello</title></head><body><h1>Hello</h1></body></html>"
     string_doc = HTMLDocument(html
-
+```
 
 ## What Should You Learn Next?
 
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML-document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [HTML-documenten laden vanaf bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML-document maken met Aspose.HTML – Stapsgewijze handleiding](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

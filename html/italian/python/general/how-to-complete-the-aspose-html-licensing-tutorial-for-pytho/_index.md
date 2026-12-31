@@ -52,10 +52,6 @@ title: Come completare il tutorial di licenza Aspose HTML per Python
 url: /it/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial di licenza Aspose HTML – attiva la tua licenza in Python
 
 Se stai cercando un **tutorial di licenza Aspose HTML**, sei nel posto giusto. Questa guida ti accompagna passo passo nel caricare e attivare una licenza Aspose.HTML quando lavori con Python sul runtime .NET. Alla fine dell’articolo avrai un ambiente completamente licenziato e un modo rapido per verificare che la licenza sia stata applicata correttamente.
@@ -68,7 +64,7 @@ Prima di iniziare il **tutorial di licenza Aspose HTML**, assicurati di avere:
 
 * Un file di licenza Aspose.HTML valido (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 o successivo installato su una macchina che dispone del runtime .NET (il tutorial presuppone .NET 6+).  
-* Il pacchetto `aspose.html` installato tramite `pip install aspose-html`.  
+* Il pacchetto `aspose.html` installato tramite `pip install aspose-html-net`.  
 * Familiarità di base con le importazioni Python e la gestione delle eccezioni.
 
 > **Suggerimento professionale:** Tieni il file di licenza al di fuori della directory di controllo versione per evitare l’esposizione accidentale della chiave.
@@ -228,8 +224,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

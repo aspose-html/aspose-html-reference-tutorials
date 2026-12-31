@@ -35,10 +35,6 @@ title: GitLab मार्कडाउन के साथ HTML को मार
 url: /hi/python/general/convert-html-to-markdown-with-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में बदलें – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **HTML को markdown में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी GitLab‑flavored सिंटैक्स को संभालती है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में markdown आउटपुट को GitLab की विशिष्टताओं से मेल खाना चाहिए—टेबल्स, टास्क लिस्ट्स, और fenced कोड ब्लॉक्स मानक CommonMark से थोड़े अलग व्यवहार करते हैं।  
@@ -59,7 +55,7 @@ url: /hi/python/general/convert-html-to-markdown-with-gitlab-markdown/
 सबसे पहले, PyPI से पैकेज प्राप्त करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** निर्भरताओं को अलग रखने के लिए एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) का उपयोग करें। यह बाद में आपके बहुत सारे सिरदर्द से बचाता है।
@@ -129,7 +125,7 @@ options.bullet_list_marker = "*"      # use * instead of -
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys
@@ -199,8 +195,3 @@ open preview.html   # macOS; use your OS’s default browser command
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown को HTML में Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Cómo incrustar imágenes al convertir HTML a Markdown en Python
 url: /es/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar imágenes al convertir HTML a Markdown en Python
 
 Si necesitas **cómo incrustar imágenes** durante una conversión de HTML‑a‑Markdown, esta guía te ofrece una solución completa y lista para ejecutar. Usando Aspose.HTML for Python puedes incrustar imágenes como cadenas Base‑64, de modo que el archivo Markdown resultante contenga las imágenes en línea. Esto elimina los enlaces rotos y hace que el documento sea portátil.
@@ -84,7 +80,7 @@ Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.  
 * Una licencia válida de Aspose.HTML for Python (la prueba gratuita funciona para evaluación).  
-* `pip install aspose-html` ejecutado en tu entorno virtual.  
+* `pip install aspose-html-net` ejecutado en tu entorno virtual.  
 * Un archivo HTML (`input.html`) que haga referencia a imágenes locales o remotas.
 
 Si falta alguno de estos elementos, instálalo ahora para evitar errores en tiempo de ejecución.
@@ -218,8 +214,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo establecer desplazamiento al convertir HTML a Markdown en Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convertir markdown a html – Guía Java con salida PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown a HTML Java - Convertir con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

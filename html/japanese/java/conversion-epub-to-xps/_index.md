@@ -77,10 +77,6 @@ url: /ja/java/conversion-epub-to-xps/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java を使用した EPUB から XPS への変換方法
 
 信頼性が高くシンプルな **how to convert EPUB** を **Aspose.HTML for Java** で行う方法を探していますか？ もう探す必要はありません。このチュートリアルがプロセスをご案内します。本記事では、**convert epub to xps** ワークフローを深く掘り下げ、Java 用 Aspose.HTML の強力な機能を活用します。経験豊富な開発者でも、これから始める方でも、このステップバイステップガイドで EPUB ファイルを XPS に簡単に変換する技術を習得できます。
@@ -172,19 +168,12 @@ Aspose.HTML for Java を使用すれば、**epub to xps** の変換はシンプ�
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-08-02  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 
 - [Java で EPUB を PDF に変換する方法 – Aspose.HTML を使用](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML で EPUB を PNG に変換する Java ガイド – ステップバイステップ](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [Aspose.HTML for Java を使用した EPUB の XPS へのバッチ変換方法](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

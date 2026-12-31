@@ -24,10 +24,6 @@ title: Hoe HTML te stylen en te renderen als PNG – Complete C#‑gids
 url: /nl/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe html te stylen – Render HTML naar PNG met C#
 
 Heb je je ooit afgevraagd **hoe html te stylen** en die gestylede markup om te zetten in een afbeelding die je in een rapport of e‑mail kunt plaatsen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze snel een PNG van een alinea met een aangepast lettertype, een combinatie van vet‑cursief en een precieze grootte nodig hebben—zonder een browser te openen.
@@ -178,8 +174,3 @@ Dezelfde styling‑code werkt ongewijzigd, wat bewijst hoe flexibel de **hoe htm
 - Verken batch‑verwerking: render een verzameling HTML‑fragmenten naar een galerij van PNG‑s.
 
 Heb je vragen over het schalen van deze oplossing of het integreren in een ASP.NET Core API? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

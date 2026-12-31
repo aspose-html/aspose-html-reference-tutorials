@@ -55,10 +55,6 @@ title: Cách sử dụng ZipHandler – Lưu trữ trang web dưới dạng ZIP 
 url: /vi/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng ZipHandler – Lưu Trang Web dưới Dạng ZIP trong C#
 
 Bạn đã bao giờ tự hỏi **cách sử dụng ZipHandler** để lưu trữ toàn bộ một trang web vào một file ZIP gọn gàng chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ sao lưu, một dịch vụ cache nội dung, hay chỉ cần một cách nhanh chóng để tải một trang về để đọc offline, việc nắm vững mẫu này có thể tiết kiệm cho bạn hàng giờ làm việc thủ công.
@@ -75,8 +71,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 - Một IDE hoặc trình soạn thảo mà bạn thích (Visual Studio, VS Code, Rider—chọn bất cứ cái nào cảm thấy thoải mái).
 
 Đó là tất cả. Sẵn sàng chưa? Hãy bắt đầu.
-
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
 
 ## How to Use ZipHandler: Setting Up the ZIP Archive
 
@@ -245,8 +239,3 @@ Happy coding, and may your ZIP archives always be clean and complete!
 - [Cách Nén HTML trong C# – Lưu HTML vào ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cách Render HTML thành PNG – Hướng Dẫn C# Toàn Diện](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

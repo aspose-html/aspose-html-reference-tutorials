@@ -51,10 +51,6 @@ title: HTML을 Markdown으로 변환 – 자산 제한을 포함한 완전 가�
 url: /ko/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – 에셋 제한이 포함된 완전 가이드
 
 이미지, 스크립트, 혹은 깊게 중첩된 에셋 때문에 **HTML을 Markdown으로 변환**해야 할 때 어려움을 겪은 적 있나요? 당신만 그런 것이 아닙니다. 정적 사이트 생성기, 문서 파이프라인, 혹은 빠른 콘텐츠 마이그레이션 등 많은 프로젝트에서 풍부한 HTML을 깔끔한 Markdown으로 만드는 일은 일상적인 고충입니다.  
@@ -75,7 +71,7 @@ url: /ko/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 
 필수 사항부터 엣지 케이스 처리까지 모든 것을 다룹니다:
 
-- **Prerequisites** – Python 3.9+, `pip install aspose-html` (또는 유사 변환기).  
+- **Prerequisites** – Python 3.9+, `pip install aspose-html-net` (또는 유사 변환기).  
 - **Step‑by‑step code** – `html_to_md.py` 파일에 넣을 수 있는 코드.  
 - **각 설정이 중요한 이유** – 특히 **에셋을 제한하는 방법**을 답하는 `max_handling_depth` 옵션.  
 - **일반적인 함정** – 파일 누락, 지원되지 않는 태그, 과도한 에셋 복사 등.  
@@ -90,7 +86,7 @@ url: /ko/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 먼저 **HTML 문서를 로드**하기 위해 HTML과 Markdown을 모두 이해할 수 있는 라이브러리가 필요합니다. 예제에서는 **Aspose.HTML for Python via .NET**을 사용하지만, `html2text`, `pandoc` 등 유사 API를 제공하는 라이브러리라면 어느 것이든 동작합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 순수 Python 솔루션을 선호한다면 다음 섹션의 import 문을 `import html2text` 로 교체하면 됩니다. 핵심 개념은 동일합니다.
@@ -295,8 +291,3 @@ Python의 `os.path` 모듈이 이를 추상화합니다. 하드코딩된 문자�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách sử dụng ExecutorService để chuyển đổi HTML sang PNG hà
 url: /vi/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng ExecutorService để Chuyển Đổi Hàng Loạt HTML‑to‑PNG Song Song
 
 Bạn đã bao giờ tự hỏi **cách sử dụng ExecutorService** khi có một thư mục đầy các trang HTML cần chuyển thành ảnh PNG chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi quy trình báo cáo web của họ bị kẹt ở vòng lặp chuyển đổi đơn luồng.  
@@ -222,10 +218,3 @@ Chúng ta đã đi qua **cách sử dụng ExecutorService** để **batch conve
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay `Converter.convert` bằng tính năng xuất PDF của Aspose để **convert html to pdf**, hoặc tích hợp logic này vào một microservice Spring Boot nhận yêu cầu tải lên và chuyển đổi. Ý tưởng cốt lõi—sử dụng `ExecutorService` để **run parallel tasks**—vẫn giữ nguyên, và bạn sẽ thấy nó hữu ích trong vô số kịch bản xử lý batch.
 
 Chúc lập trình vui vẻ, và hy vọng các luồng của bạn luôn sống động! 
-
-![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

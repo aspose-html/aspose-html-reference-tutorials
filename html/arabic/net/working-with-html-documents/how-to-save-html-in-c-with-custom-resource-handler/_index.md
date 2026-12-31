@@ -23,10 +23,6 @@ title: كيفية حفظ HTML في C# باستخدام معالج موارد م�
 url: /ar/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML في C# باستخدام معالج موارد مخصص
 
 هل تساءلت يومًا **كيف تحفظ html** مباشرةً من سلسلة نصية دون الحاجة إلى كتابة الملف على القرص أولاً؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى إنشاء تقارير في الوقت الفعلي أو بث محتوى إلى المتصفح. الخبر السار هو أن Aspose.HTML يجعل العملية بأكملها سهلة للغاية، ويمكنك حتى توصيل منطق التخزين الخاص بك باستخدام معالج موارد مخصص.
@@ -234,8 +230,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **هل يمكنني تغيير الترميز؟**  
   نعم—عيّن `saveOptions.Encoding = Encoding.UTF8` (أو أي ترميز آخر)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

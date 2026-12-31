@@ -60,10 +60,8 @@ schemas:
   - answer: 'Yes—wrap the logic inside a `for (File htmlFile : folder.listFiles(...))`
       loop and change the output filename accordingly.'
     question: Can I convert multiple files in a batch?
-  - answer: 'Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
-      flavors out of the box. ## Wrap‑Up We’ve shown you **how to save HTML as markdown**
-      using Aspose.HTML for Java, covered the *GitHub flavor* specifics, and highlighted
-      the little gotchas that can trip up a first‑time conversi'
+  - answer: Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
+      flavors out of the box.
     question: What if I need a different Markdown flavor (e.g., CommonMark)?
   type: FAQPage
 tags:
@@ -73,10 +71,6 @@ tags:
 title: Spara HTML som Markdown i Java – Komplett Aspose‑guide
 url: /sv/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Spara HTML som Markdown i Java – Komplett Aspose-guide
 
@@ -263,8 +257,6 @@ Vi har visat dig **hur man sparar HTML som markdown** med Aspose.HTML för Java,
 
 Har du ett eget knep du vill dela? Lämna en kommentar, eller forka exemplet på GitHub och öppna en pull‑request. Lycka till med kodningen!
 
-![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -272,8 +264,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

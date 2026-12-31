@@ -26,11 +26,6 @@ title: Niestandardowy obsługiwacz zasobów w C# – konwersja HTML do archiwum 
 url: /pl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa zasobów niestandardowych – Konwersja HTML do archiwum ZIP z pamięci
 
 Czy kiedykolwiek potrzebowałeś **custom resource handler**, aby pobrać każdy obraz, plik CSS lub skrypt, który strona HTML pobiera, a następnie spakować wszystko do ZIP bez zapisywania na dysku? Nie jesteś jedyny. W wielu scenariuszach automatyzacji sieciowej lub szablonów e‑mail chcesz mieć całą stronę spakowaną jako pojedynczy, przenośny pakiet i wolisz trzymać wszystko w RAM-ie dla szybkości i bezpieczeństwa.
@@ -267,8 +262,3 @@ Spróbuj — zamień `YOUR_DIRECTORY/input.html` na dowolną stronę, dostosuj o
 ---
 
 *Gotowy na kolejny poziom?* Następnie odkryj, jak **convert HTML to PDF** przy użyciu Aspose.HTML, lub poeksperymentuj z szyfrowaniem ZIP‑a dla dodatkowego bezpieczeństwa. Nie ma granic, gdy opanujesz strumieniowanie w pamięci w C#. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

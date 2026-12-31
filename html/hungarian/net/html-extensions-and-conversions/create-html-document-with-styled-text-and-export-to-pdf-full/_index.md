@@ -25,10 +25,6 @@ title: HTML-dokumentum létrehozása stílusos szöveggel és exportálása PDF-
 url: /hu/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása formázott szöveggel és exportálása PDF-be
 
 Ever needed to **create HTML document** on the fly and turn it into a PDF without leaving your C# code? Maybe you’re building a reporting engine, an invoice generator, or just a quick‑look preview for users. The good news is you can do it in a few lines using Aspose.HTML, and you’ll get full control over font family, font size, and even bold‑italic styling.
@@ -185,8 +181,3 @@ class Program
 - Fedezd fel a PDF/A megfelelőséget, ha archiválási szintű dokumentumokra van szükséged.  
 
 Nyugodtan módosítsd a betűtípust, méretet vagy színeket – nincs korlát arra, hogy mit generálhatsz programozottan. Boldog kódolást, és legyenek a PDF‑eid mindig pontosan úgy megjelenítve, ahogy elképzeled!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

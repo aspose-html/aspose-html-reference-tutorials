@@ -22,10 +22,6 @@ title: 'جافا HTML إلى PDF: تحويل HTML إلى PDF/A باستخدام 
 url: /ar/java/conversion-html-to-other-formats/java-html-to-pdf-convert-html-to-pdf-a-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html إلى pdf – دليل شامل لتحويل HTML إلى PDF/A
 
 هل تساءلت يومًا كيف تقوم بـ **java html to pdf** دون البحث في سلاسل لا نهائية من المنتديات؟ لست وحدك. يواجه معظم المطورين عقبة عندما يحتاجون إلى مستند PDF/A‑2u يكون قابلًا للأرشفة ومطابقًا بصريًا للصفحة الأصلية.  
@@ -191,8 +187,6 @@ Is PDF/A‑2u compliant? true
 
 ## نظرة بصرية
 
-![مخطط تدفق تحويل java html إلى pdf](https://example.com/java-html-to-pdf-flow.png "مخطط تحويل java html إلى pdf")
-
 الرسمة أعلاه تلخص سير العمل: **java html to pdf** → تكوين `PdfSaveOptions` → تشغيل `Converter` → التحقق الاختياري.
 
 ## الخلاصة
@@ -202,8 +196,3 @@ Is PDF/A‑2u compliant? true
 ما الخطوة التالية؟ جرّب استبدال `PDF_A_2U` بـ `PDF_A_3B` إذا كنت تحتاج إلى ميزات PDF/A‑3 المدمجة، أو جرب الخطوط المخصصة عبر استدعاء `saveOptions.getFontEmbeddingMode().setEmbedAllFonts(true);`. نفس النمط يعمل لمعالجة الدُفعات، خطوط CI، أو الخدمات المصغرة التي تُظهر نقطة نهاية “HTML → PDF/A”.
 
 هل لديك أسئلة إضافية حول PDF/A أو Aspose أو معالجة ملفات Java؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

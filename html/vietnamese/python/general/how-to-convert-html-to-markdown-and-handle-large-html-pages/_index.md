@@ -73,10 +73,6 @@ title: Cách chuyển đổi HTML sang Markdown và xử lý các trang HTML l�
 url: /vi/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang Markdown và xử lý các trang HTML lớn
 
 Nếu bạn cần **chuyển đổi HTML sang Markdown**, hướng dẫn này sẽ cho bạn một cách đáng tin cậy để thực hiện với Aspose.HTML cho Python. Khi tệp nguồn là một **trang HTML lớn**, cách tiếp cận tương tự giúp giảm mức sử dụng bộ nhớ và tránh các nút thắt hiệu năng.
@@ -102,7 +98,7 @@ Hướng dẫn giả định bạn đã cài đặt Python 3.8+ và có kiến
 Cài đặt thư viện bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Chuyển đổi HTML sang Markdown với Aspose.HTML
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

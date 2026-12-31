@@ -62,10 +62,6 @@ title: Zmiana stylu akapitu w C# – Kompletny przewodnik Aspose.HTML
 url: /pl/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana stylu akapitu w C# – Kompletny przewodnik Aspose.HTML
 
 Kiedykolwiek potrzebowałeś **zmienić styl akapitu** w aplikacji C#, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy pracuje z Aspose.HTML. Dobrą wiadomością jest to, że kilkoma liniami kodu możesz wczytać HTML ze stringa, pobrać element po id i **zmodyfikować atrybuty elementu HTML** w mgnieniu oka.
@@ -263,19 +259,10 @@ Wypróbuj te pomysły i szybko zobaczysz, jak elastyczne może być Aspose.HTML 
 
 Miłego kodowania! 🚀
 
-![Styled paragraph example – change paragraph style](https://example.com/images/change-paragraph-style.png "change paragraph style example")
-
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

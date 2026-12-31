@@ -55,10 +55,6 @@ title: Aspose.HTML के साथ HTML को PNG के रूप में �
 url: /hi/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG के रूप में रेंडर करने का तरीका Aspose.HTML
 
 क्या आप कभी सोचते थे **HTML को कैसे रेंडर करें** सीधे एक इमेज फ़ाइल में बिना ब्राउज़र स्क्रीनशॉट के झंझट के? आप अकेले नहीं हैं। चाहे आप न्यूज़लेटर के लिए थंबनेल जेनरेटर बना रहे हों या यूज़र‑जनरेटेड मार्कअप का त्वरित प्रीव्यू चाहिए, HTML को इमेज में बदलना एक उपयोगी ट्रिक है। इस ट्यूटोरियल में हम पूरी प्रक्रिया को देखेंगे—**HTML को इमेज में बदलें**, **इमेज साइज कॉन्फ़िगर करें**, और **टेक्स्ट ऑप्शन्स सेट करें**—ताकि आप कुछ ही लाइनों के C# कोड से **HTML को PNG के रूप में सेव** कर सकें।
@@ -261,8 +257,3 @@ namespace HtmlToPngDemo
 - [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने का चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [C# में HTML को सहेजने का पूर्ण गाइड – कस्टम रिसोर्स हैंडलर के साथ](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

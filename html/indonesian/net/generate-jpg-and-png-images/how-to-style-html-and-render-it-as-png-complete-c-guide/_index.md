@@ -24,10 +24,6 @@ title: Cara menata HTML dan merendernya sebagai PNG – Panduan Lengkap C#
 url: /id/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menata html – Render HTML ke PNG dengan C#
 
 Pernah bertanya-tanya **bagaimana cara menata html** dan kemudian mengubah markup yang sudah ditata itu menjadi gambar yang dapat Anda sisipkan ke dalam laporan atau email? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan PNG cepat dari sebuah paragraf dengan font khusus, kombinasi tebal‑miring, dan ukuran yang tepat—tanpa membuka browser.
@@ -141,8 +137,6 @@ Saat Anda membuka `styled.png` Anda akan melihat **“Sample text”** dirender 
 
 ![contoh cara menata html menampilkan teks Arial tebal‑miring yang dirender sebagai PNG](styled-html-example.png "cara menata html")
 
-*Teks alt gambar mencakup kata kunci utama untuk SEO.*
-
 ## Kesalahan Umum & Tips Pro
 
 | Masalah | Apa yang Terjadi | Cara Memperbaiki |
@@ -178,8 +172,3 @@ Kode penataan yang sama tetap berfungsi tanpa perubahan, membuktikan betapa flek
 - Jelajahi pemrosesan batch: render kumpulan potongan HTML menjadi galeri PNG.  
 
 Ada pertanyaan tentang memperluas solusi ini atau mengintegrasikannya ke dalam API ASP.NET Core? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Menyimpan HTML ke ZIP di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan HTML ke ZIP di C# – Panduan Lengkap Langkah‑ demi‑Langkah
 
 Pernah membutuhkan untuk **menyimpan HTML ke ZIP** tetapi tidak yakin kelas mana yang harus dipakai? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mereka menginginkan satu arsip yang berisi halaman HTML beserta semua gambar, CSS, atau skrip yang direferensikannya.  
@@ -270,8 +266,3 @@ Ingat untuk memberi setiap file HTML nama yang berbeda di dalam zip (`info.FileN
 ---
 
 ## Kesimpulan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

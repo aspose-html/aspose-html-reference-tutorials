@@ -65,10 +65,6 @@ title: Converter SVG para AVIF com Java – Guia Completo Passo a Passo
 url: /pt/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter SVG para AVIF com Java – Guia Completo Passo a Passo
 
 Já precisou **converter SVG para AVIF** mas não tinha certeza de qual biblioteca Java faria o trabalho pesado? Você não está sozinho—muitos desenvolvedores se deparam com esse obstáculo ao tentar servir imagens modernas e nítidas na web. A boa notícia? Com Aspose.HTML for Java você pode transformar um gráfico vetorial SVG em um pequeno arquivo AVIF em apenas algumas linhas de código.
@@ -233,8 +229,6 @@ public class SvgToAvif {
 
 > **Observação:** A classe executa ambas as conversões sequencialmente, sobrescrevendo o mesmo `logo.avif`. Em um script real, você provavelmente gravaria em nomes de arquivos diferentes (por exemplo, `logo_lossy.avif` e `logo_lossless.avif`).
 
-![diagrama do fluxo de conversão de svg para avif](https://example.com/convert-svg-to-avif.png "Diagrama mostrando o processo de conversão de svg para avif, do SVG de origem ao AVIF de saída")
-
 *Texto alternativo: “diagrama do fluxo de conversão de svg para avif ilustrando SVG de origem, etapas de conversão Aspose.HTML e saída AVIF.”*
 
 ## Perguntas Frequentes & Casos Limítrofes
@@ -274,8 +268,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [svg para png java – Converter SVG para Imagem com Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Como Converter SVG para XPS com Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Converter html para webp – Guia Java Completo com Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

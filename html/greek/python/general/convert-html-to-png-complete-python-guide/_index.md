@@ -32,10 +32,6 @@ title: Μετατροπή HTML σε PNG – Πλήρης Οδηγός Python
 url: /el/python/general/convert-html-to-png-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PNG – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε HTML σε PNG** χωρίς να παλεύετε με έναν περιηγητή; Δεν είστε οι μόνοι. Είτε χρειάζεστε μικρογραφίες για email, είτε θέλετε να αρχειοθετήσετε ιστοσελίδες, είτε να τροφοδοτήσετε εικόνες σε μια αλυσίδα μηχανικής μάθησης, η μετατροπή ενός αρχείου HTML σε καθαρό PNG είναι ένα χρήσιμο κόλπο που πρέπει να έχετε στο ρεπερτόριο σας.  
@@ -47,7 +43,7 @@ url: /el/python/general/convert-html-to-png-complete-python-guide/
 Πριν ξεκινήσουμε, βεβαιωθείτε ότι έχετε:
 
 - Εγκατεστημένο Python 3.8+ (ο κώδικας λειτουργεί σε Windows, macOS και Linux)
-- Πακέτο `aspose.html` – μπορείτε να το εγκαταστήσετε μέσω `pip install aspose-html`
+- Πακέτο `aspose.html` – μπορείτε να το εγκαταστήσετε μέσω `pip install aspose-html-net`
 - Ένα απλό αρχείο HTML που θέλετε να μετατρέψετε (θα το ονομάσουμε `input.html`)
 
 Καμία επιπλέον εξάρτηση συστήματος, χωρίς headless browsers. Απλώς καθαρός Python.
@@ -200,8 +196,3 @@ python convert_html_to_png.py
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

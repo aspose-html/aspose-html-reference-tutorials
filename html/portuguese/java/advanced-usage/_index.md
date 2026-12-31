@@ -10,10 +10,6 @@ url: /pt/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar numeração de páginas com Aspose.HTML Java – Uso avançado
 
 No desenvolvimento web moderno, ajustar finamente a aparência da saída HTML pode fazer uma enorme diferença na legibilidade e no profissionalismo. **Com Aspose.HTML for Java você pode facilmente adicionar numeração de páginas, definir margens e controlar o layout do documento** — tudo sem sair do Java. Neste guia percorreremos vários cenários avançados, desde a personalização de margens de página até o monitoramento de alterações no DOM, manipulação de HTML5 Canvas, automação de preenchimento de formulários e ajuste de tamanhos de página PDF/XPS.
@@ -226,12 +222,6 @@ Aprenda a executar código JavaScript dentro de aplicações Java com Aspose.HTM
 **Testado com:** Aspose.HTML for Java 24.11  
 **Autor:** Aspose  
 
-
-
-
-
-
-
 ### [Extrair HTML de MHTML – Guia Completo em Java](./extract-html-from-mhtml-complete-java-guide/)
 Aprenda a extrair HTML de arquivos MHTML usando Aspose.HTML for Java, com exemplos completos.
 
@@ -243,10 +233,3 @@ Descubra como executar scripts JavaScript em Java com Aspose.HTML, incluindo exe
 **Última atualização:** 2025-11-29  
 **Testado com:** Aspose.HTML for Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

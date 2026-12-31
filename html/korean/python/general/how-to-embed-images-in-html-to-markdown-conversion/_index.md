@@ -41,10 +41,6 @@ title: HTML‑to‑Markdown 변환에서 이미지를 삽입하는 방법
 url: /ko/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑Markdown 변환에서 이미지 삽입 방법
 
 웹 페이지를 깔끔한 Markdown으로 변환할 때 **이미지를 어떻게 삽입할지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 변환된 Markdown에 이미지 자체가 아닌 깨진 이미지 링크가 들어가는 문제에 부딪히곤 합니다.  
@@ -60,7 +56,7 @@ url: /ko/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8 이상 설치
-- 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험). `pip install aspose-html` 로 패키지를 설치할 수 있습니다.
+- 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험). `pip install aspose-html-net` 로 패키지를 설치할 수 있습니다.
 - 최소 하나의 `<img>` 태그를 포함한 샘플 HTML 파일(`page-with-images.html`이라고 부르겠습니다)
 - Python 스크립트와 가상 환경에 대한 기본적인 이해
 
@@ -87,7 +83,7 @@ url: /ko/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 아직 설치하지 않았다면 먼저 라이브러리를 설치하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv .venv`)을 사용하면 의존성을 격리할 수 있어 다른 프로젝트와의 버전 충돌을 방지할 수 있습니다.
@@ -183,25 +179,19 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHandlingOptions
 
 def convert_html_to_markdown_with_images(html
-
+```
 
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 예제 코드를 제공합니다.
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

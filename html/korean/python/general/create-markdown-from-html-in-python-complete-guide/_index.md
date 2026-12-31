@@ -53,10 +53,6 @@ title: Python에서 HTML을 마크다운으로 변환하기 – 완전 가이드
 url: /ko/python/general/create-markdown-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 Markdown으로 변환하기 – 완전 가이드
 
 HTML을 **깨끗하고 읽기 쉬운 Markdown**으로 바꾸는 방법이 궁금하셨나요? 블로그를 이전하거나 정적 사이트 생성기를 만들거나 단 한 번의 변환이 필요할 때, **HTML에서 Markdown을 만들기**는 모든 Python 개발자에게 유용한 스킬입니다.
@@ -87,7 +83,7 @@ Markdown 파서를 사용해 본 경험이 없어도 괜찮습니다—Python과
 Python에서 **HTML을 Markdown으로 만들기** 가장 쉬운 방법은 `aspose.html` 패키지를 사용하는 것입니다. 이 패키지는 신뢰할 수 있는 `MarkdownSaveOptions` 클래스를 제공합니다. 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(강력히 권장) 안에서 작업한다면 먼저 활성화하세요; 그렇지 않으면 패키지가 전역에 설치돼 다른 프로젝트와 충돌할 수 있습니다.
@@ -225,7 +221,7 @@ options.decode_entities = False
 
 ## 빠른 요약
 
-- `aspose-html` 설치 (`pip install aspose-html`)  
+- `aspose-html` 설치 (`pip install aspose-html-net`)  
 - `HTMLDocument`로 HTML 로드  
 - 필요 시 `MarkdownSaveOptions` 조정  
 - `Converter.convert_html` 호출해 `.md` 파일 생성  
@@ -254,8 +250,3 @@ options.decode_entities = False
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: ตัวจัดการทรัพยากรแบบกำหน�
 url: /th/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเองใน C# – เรนเดอร์หน้าเว็บเป็นภาพ
 
 เคยสงสัยไหมว่า **custom resource handler** จะช่วยให้คุณได้ภาพหน้าจอที่สมบูรณ์แบบของเว็บไซต์ใดก็ได้? คุณไม่ได้เป็นคนเดียว การจับภาพหน้าจอของหน้าเว็บโดยโปรแกรมอาจรู้สึกเหมือนตามล่าหากลุ่มเป้าหมายที่เคลื่อนที่ได้ โดยเฉพาะเมื่อคุณต้องการให้ภาพและฟอนต์ถูกบันทึกไว้ในตำแหน่งที่ต้องการอย่างแม่นยำ
@@ -72,8 +68,6 @@ url: /th/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 - โฟลเดอร์ผลลัพธ์ที่ตัวเรนเดอร์สามารถวางไฟล์ได้ (คุณสามารถสร้างด้วยตนเองหรือให้โค้ดสร้างให้)
 
 แค่นั้นเอง ไม่ต้องใช้บริการเสริม ไม่ต้องใช้ headless browser เพียงแค่โค้ด .NET ธรรมดา
-
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
 
 ## ขั้นตอนที่ 1: สร้าง **Custom Resource Handler**
 
@@ -241,8 +235,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

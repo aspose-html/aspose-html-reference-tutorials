@@ -62,10 +62,6 @@ title: Πώς να ενσωματώσετε εικόνες κατά τη μετ�
 url: /el/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες κατά τη μετατροπή HTML σε Markdown με Python
 
 Αν χρειάζεστε **πώς να ενσωματώσετε εικόνες** κατά τη μετατροπή HTML‑σε‑Markdown, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Χρησιμοποιώντας το Aspose.HTML για Python μπορείτε να ενσωματώσετε εικόνες ως συμβολοσειρές Base‑64, ώστε το παραγόμενο αρχείο Markdown να περιέχει τις εικόνες ενσωματωμένες. Αυτό εξαλείφει τα σπασμένα links και κάνει το έγγραφο φορητό.
@@ -84,7 +80,7 @@ url: /el/python/general/how-to-embed-images-when-converting-html-to-markdown-in-
 
 * Python 3.8 ή νεότερη έκδοση εγκατεστημένη.  
 * Ένα έγκυρο license του Aspose.HTML για Python (η δωρεάν δοκιμή λειτουργεί για αξιολόγηση).  
-* `pip install aspose-html` εκτελεσμένο στο εικονικό σας περιβάλλον.  
+* `pip install aspose-html-net` εκτελεσμένο στο εικονικό σας περιβάλλον.  
 * Ένα αρχείο HTML (`input.html`) που αναφέρει τοπικές ή απομακρυσμένες εικόνες.
 
 Αν λείπει κάποιο από τα παραπάνω, εγκαταστήστε το τώρα για να αποφύγετε σφάλματα χρόνου εκτέλεσης.
@@ -218,8 +214,3 @@ for filename in os.listdir(input_dir):
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

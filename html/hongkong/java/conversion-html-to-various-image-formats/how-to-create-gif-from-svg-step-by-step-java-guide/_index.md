@@ -22,10 +22,6 @@ title: 如何從 SVG 製作 GIF – Java 步驟指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-create-gif-from-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 SVG 建立 GIF – 完整 Java 教學
 
 有沒有想過 **how to create GIF** 直接從 SVG 檔案，而不需要使用第三方工具？你並不孤單。許多開發者在需要用於網站橫幅、電郵簽名或 UI 資產的輕量級動畫 GIF 時，卻發現原始圖形是可縮放向量格式。好消息是？使用 Aspose.HTML for Java，你可以將 SVG 轉換為動畫 GIF、產生動畫 GIF，甚至只需幾行程式碼就能微調幀率。
@@ -181,8 +177,3 @@ GIF 只支援單一透明色。Aspose 會遵循 SVG 的 `fill-opacity` 與 `stro
 準備好接受下一個挑戰了嗎？試著將一批 SVG 圖示轉換為單一的 sprite‑sheet GIF，或是實驗不同的幀率，觀察運動感知的變化。若遇到怪異情況——例如不支援的 SMIL 屬性——歡迎在下方留言；社群（以及 Aspose 支援）會快速協助您。
 
 祝程式開發順利，盡情將這些清晰的向量轉換成活潑的 GIF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

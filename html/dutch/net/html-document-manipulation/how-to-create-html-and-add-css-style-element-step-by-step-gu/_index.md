@@ -24,10 +24,6 @@ title: Hoe HTML te maken en een CSS‑stijlelement toe te voegen – Stapsgewijz
 url: /nl/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te maken en een CSS‑stijlelement toe te voegen – Complete C# Tutorial
 
 HTML maken in C# met Aspose.Html is een veelvoorkomende taak wanneer je webpagina’s on‑the‑fly moet genereren. In deze tutorial zie je **hoe je een CSS‑stijlelement toevoegt**, **hoe je CSS wijzigt**, en **hoe je lettertype‑stijl toepast** programmatisch—zonder een fysiek bestand aan te raken.
@@ -221,8 +217,3 @@ Je weet nu **hoe je HTML maakt**, **hoe je CSS toevoegt**, **hoe je CSS wijzigt*
 Klaar voor de volgende uitdaging? Probeer `WebFontStyle.BoldItalic` te vervangen door `WebFontStyle.Normal` en zie hoe de pagina verandert, of experimenteer met extra selectors zoals `.subtitle`. Je kunt ook een volledig stylesheet dynamisch genereren op basis van gebruikersvoorkeuren en het vervolgens met hetzelfde `CreateElement("style")`‑patroon toevoegen.
 
 Als je deze gids nuttig vond, deel hem dan met je teamgenoten, laat een reactie achter met je eigen tweaks, of verken gerelateerde onderwerpen zoals **how to modify css at runtime** en **how to add css style element** voor complexe thematiseringsscenario’s. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

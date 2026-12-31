@@ -48,10 +48,6 @@ title: Cara mengubah template menjadi HTML dengan mesin template Java
 url: /id/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi template menjadi HTML dengan mesin template Java
 
 Jika Anda perlu **how to convert template** menjadi halaman HTML yang siap disajikan, panduan ini menyediakan solusi lengkap. Anda akan melihat cara **generate HTML from template** file, mengaktifkan perulangan dengan **how to use foreach**, dan menelusuri **java template engine example** yang bekerja dengan sumber data XML atau JSON.
@@ -217,8 +213,6 @@ File `result.html` yang dihasilkan akan menjadi:
 
 Berikut adalah kelas Java mandiri yang menggabungkan semua langkah. Simpan sebagai `TemplateConverter.java` dan jalankan dari IDE atau baris perintah Anda.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -226,8 +220,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun pada teknik yang dit
 - [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Mengonversi HTML ke String menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

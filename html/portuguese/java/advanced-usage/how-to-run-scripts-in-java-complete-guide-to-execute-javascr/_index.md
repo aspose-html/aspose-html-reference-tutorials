@@ -70,10 +70,6 @@ title: Como executar scripts – executar JavaScript e extrair dados
 url: /pt/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como executar scripts – executar JavaScript e extrair dados
 
 Se você precisa **como executar scripts** que estão incorporados em uma página HTML a partir de uma aplicação Java simples, você está no lugar certo. Muitos cenários de web‑scraping ou automação falham porque os dados só aparecem após a execução do JavaScript da página. Neste tutorial você aprenderá uma maneira completa e pronta para produção de **executar scripts**, então **obter elemento por id**, e finalmente **extrair texto interno** usando Aspose.HTML for Java. Também abordaremos **como executar javascript** em outros ambientes e por que **executar javascript em java** pode ser um divisor de águas para automação sem interface gráfica.
@@ -346,10 +342,3 @@ Agora você tem uma receita sólida e completa para **como executar scripts**, r
 - [Habilitar Execução de Script em Java Guia Completo Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Executar Javascript em Java Guia Completo Aspose Html](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Executar Javascript em HTML com Aspose Html para Java Guia Completo](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

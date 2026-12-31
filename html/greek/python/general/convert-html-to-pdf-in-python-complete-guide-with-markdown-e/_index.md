@@ -35,10 +35,6 @@ title: Μετατροπή HTML σε PDF με Python – πλήρης οδηγό�
 url: /el/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF με Python – πλήρης οδηγός με εξαγωγή σε Markdown
 
 Αν χρειάζεστε **convert HTML to PDF in Python**, αυτό το tutorial σας παρουσιάζει μια έτοιμη προς εκτέλεση λύση. Θα ανακαλύψετε επίσης πώς να **save HTML as PDF** και **export HTML to Markdown** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML, ώστε να μπορείτε να δημιουργείτε τόσο PDF αναφορές όσο και τεκμηρίωση ελεγχόμενη από έκδοση από ένα ενιαίο αρχείο προέλευσης.
@@ -50,7 +46,7 @@ url: /el/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Python 3.8 ή νεότερη έκδοση εγκατεστημένη.
-* Το πακέτο `aspose.html` (`pip install aspose-html`) – αυτό είναι το επίσημο Aspose.HTML SDK για Python μέσω .NET.
+* Το πακέτο `aspose.html` (`pip install aspose-html-net`) – αυτό είναι το επίσημο Aspose.HTML SDK για Python μέσω .NET.
 * Ένα έγκυρο αρχείο άδειας Aspose.HTML (προαιρετικό για λειτουργία αξιολόγησης).  
 * Ένα αρχείο HTML (`large_page.html`) που θέλετε να μετατρέψετε.
 
@@ -62,7 +58,7 @@ url: /el/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -238,8 +234,3 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

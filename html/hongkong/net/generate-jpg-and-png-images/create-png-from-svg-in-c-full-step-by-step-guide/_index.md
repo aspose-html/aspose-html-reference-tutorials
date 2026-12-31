@@ -22,10 +22,6 @@ title: 在 C# 中將 SVG 轉換為 PNG – 完整逐步指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-svg-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從 SVG 建立 PNG – 完整逐步指南
 
 是否曾需要 **從 SVG 建立 PNG**，卻不確定該選哪個函式庫？你並不孤單——許多開發者在需要將設計資產顯示於僅支援點陣圖的平台時，都會遇到這個問題。好消息是，只要幾行 C# 程式碼加上 Aspose.HTML 函式庫，你就能 **將 SVG 轉換為 PNG**、**將 SVG 儲存為 PNG**，並在數分鐘內掌握完整的 **向量轉點陣圖的轉換** 流程。
@@ -215,8 +211,3 @@ foreach (var file in Directory.GetFiles(inputFolder, "*.svg"))
 歡迎自行實驗：變更 `Width`/`Height`、切換 `UseAntialiasing`，或將轉換整合至 ASP.NET Core API，讓 PNG 可即時提供。未來你也可以探索 **向量轉點陣圖** 的其他格式（JPEG、BMP），或將多個 PNG 合併成 sprite sheet 以提升網頁效能。
 
 對於邊緣案例有疑問，或想了解如何將此流程納入更大的影像處理管線？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

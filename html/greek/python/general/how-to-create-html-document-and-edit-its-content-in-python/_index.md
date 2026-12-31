@@ -60,10 +60,6 @@ title: Πώς να δημιουργήσετε έγγραφο HTML και να ε
 url: /el/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα έγγραφο html και να επεξεργαστείτε το περιεχόμενό του σε Python
 
 Αν χρειάζεστε **να δημιουργήσετε ένα έγγραφο html** από το μηδέν και να αλλάξετε τα στοιχεία του προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα σύντομο, εκτελέσιμο σενάριο που δημιουργεί ένα αρχείο, επιλέγει μια παράγραφο με έναν CSS selector, ενημερώνει το κείμενο και γράφει το αποτέλεσμα πίσω στο δίσκο.
@@ -237,8 +233,3 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

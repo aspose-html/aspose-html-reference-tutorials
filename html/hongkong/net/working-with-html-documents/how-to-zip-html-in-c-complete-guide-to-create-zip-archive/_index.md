@@ -23,10 +23,6 @@ title: 如何在 C# 中壓縮 HTML – 完整指南：建立 ZIP 壓縮檔
 url: /zh-hant/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中壓縮 HTML – 完整的 ZIP 壓縮檔建立指南
 
 有沒有想過 **如何在 C# 應用程式中直接壓縮 HTML** 檔案，而不必先把它們取出來？你並不是唯一有這個疑問的人。許多開發者在需要將 HTML 頁面連同圖片、CSS 與腳本一起打包成單一可攜式檔案時，常會卡關。好消息是，只要幾行程式碼就能做到——**如何壓縮 HTML** 變得輕而易舉。
@@ -241,8 +237,3 @@ A: 內建的 `ZipArchive` 不支援加密。如需加密，必須使用第三方
 現在你已掌握在 C# 中 **如何壓縮 HTML** 的完整、可投入生產的解法。透過自訂 `ResourceHandler`，即可 **c# create zip archive**、**save html as zip**，並在不重複寫入磁碟的情況下達成 **optimal zip compression**。此模式足夠彈性，能應付多頁面網站、選擇性排除與自訂命名規則，只要微調處理程式邏輯即可。
 
 Ready for the next step
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

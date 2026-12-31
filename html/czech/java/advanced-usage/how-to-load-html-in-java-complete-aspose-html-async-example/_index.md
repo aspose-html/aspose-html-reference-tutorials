@@ -25,10 +25,6 @@ title: Jak načíst HTML v Javě – kompletní asynchronní příklad Aspose.HT
 url: /cs/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML v Javě – Kompletní příklad Aspose.HTML Async
 
 Už jste se někdy zamýšleli **jak načíst HTML** v Java programu, aniž byste spouštěli celý prohlížeč? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují vyhodnotit malý skript – například asynchronní funkci, která načítá data – v headless prostředí. Dobrá zpráva? S Aspose.HTML můžete vytvořit `HTMLDocument`, poskytnout mu řetězec a nechat vložený JavaScript běžet až do konce.  
@@ -248,8 +244,3 @@ Nyní máte pevný základ pro vkládání mini‑webových stránek, vyhodnocov
 Vyzkoušejte tyto nápady a rychle uvidíte, jak všestranný tento přístup je. Máte vlastní úpravu? Zanechte komentář níže – rádi slyšíme, jak vývojáři posouvají hranice.
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

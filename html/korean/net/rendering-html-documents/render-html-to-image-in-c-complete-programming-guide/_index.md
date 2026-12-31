@@ -42,10 +42,6 @@ title: C#에서 HTML을 이미지로 렌더링 – 완전한 프로그래밍 가
 url: /ko/net/rendering-html-documents/render-html-to-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 이미지로 렌더링 – 완전 프로그래밍 가이드
 
 HTML을 직접 C# 애플리케이션에서 **이미지로 렌더링**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 이메일 미리보기용 썸네일이 필요하든, 동적인 보고서의 스냅샷이 필요하든, 혹은 스타일이 적용된 문단을 빠르게 PNG로 만들고 싶든, Aspose.HTML을 사용하면 HTML을 PNG로 변환하는 것이 놀라울 정도로 간단합니다. 이번 가이드에서는 C#에서 HTML 문서를 만들고, 굵은‑이탤릭 폰트 스타일을 프로그래밍 방식으로 적용한 뒤, **HTML을 PNG로 저장**하는 전체 과정을 몇 줄의 코드만으로 보여드립니다.
@@ -235,8 +231,3 @@ foreach (var item in dataCollection)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

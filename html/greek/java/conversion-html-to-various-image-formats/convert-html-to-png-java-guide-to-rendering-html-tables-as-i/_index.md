@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PNG – Οδηγός Java για τη δημ
 url: /el/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή html σε png – Οδηγός Java για απόδοση πινάκων HTML ως εικόνες
 
 Έχετε ποτέ χρειαστεί να **convert html to png** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν πρέπει να μετατρέψουν ένα δυναμικό απόσπασμα HTML—ιδιαίτερα ένα που δημιουργείται με JavaScript—σε μια στατική εικόνα. Σε αυτό το tutorial θα περάσουμε βήμα-βήμα από ένα πλήρες, εκτελέσιμο παράδειγμα που παίρνει μια μικρή σελίδα HTML, γεμίζει έναν πίνακα με JavaScript και τελικά τον αποδίδει ως αρχείο PNG χρησιμοποιώντας το Aspose.HTML for Java.
@@ -176,8 +172,6 @@ public class JsDomManipulation {
 
 Όταν ανοίξετε το `table.png`, θα πρέπει να δείτε κάτι όπως αυτό:
 
-![παράδειγμα εξόδου μετατροπής html σε png](https://example.com/assets/table.png "convert html to png – αποδοθείς πίνακας")
-
 Η εικόνα εμφανίζει έναν πίνακα 5 γραμμών με το μοτίβο “Row 1 – Odd” … “Row 5 – Odd”, μορφοποιημένο με λεπτά περιγράμματα και εσωτερικά περιθώρια.
 
 ## Συνηθισμένα προβλήματα και πώς να τα αποφύγετε
@@ -200,8 +194,3 @@ public class JsDomManipulation {
 Τώρα έχετε μια σταθερή, έτοιμη για παραγωγή συνταγή για **convert html to png** χρησιμοποιώντας καθαρή Java. Το tutorial κάλυψε τα πάντα από τη δημιουργία ενός κενό HTML εγγράφου, τη σύνταξη του markup, **populate html table javascript**, τη διαμόρφωση των επιλογών **render html to png**, και τέλος την εκτέλεση της μετατροπής.
 
 Μη διστάσετε να πειραματιστείτε: δοκιμάστε μεγαλύτερους πίνακες, διαφορετικά θέματα CSS ή ακόμη και ενσωματώστε γραφικά SVG. Όταν είστε έτοιμοι, εξερευνήστε άλλες δυνατότητες του Aspose.HTML όπως η μετατροπή σε PDF ή HTML‑to‑DOCX. Καλή κωδικοποίηση, και οι στιγμιότυπές σας να είναι πάντα pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

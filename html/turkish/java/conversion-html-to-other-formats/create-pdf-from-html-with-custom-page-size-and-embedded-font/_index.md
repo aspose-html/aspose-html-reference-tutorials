@@ -24,10 +24,6 @@ title: HTML'den Özel Sayfa Boyutu ve Gömülü Yazı Tipleriyle PDF Oluştur
 url: /tr/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF Oluşturma: Özel Sayfa Boyutu ve Gömülü Yazı Tipleri
 
 Hiç **HTML'den PDF oluşturma** ihtiyacı hissettiniz mi ama stil aşamasında takıldınız mı? Tek başınıza değilsiniz. İster bir pazarlama açılış sayfasını basılabilir bir broşüre dönüştürmek, ister bir web uygulamasında oluşturulan faturaları arşivlemek isteyin, muhtemelen markanızın tam boyutlarına uyan ve tüm yazı tiplerinin keskin göründüğü bir PDF istiyorsunuz.  
@@ -193,8 +189,3 @@ Daha ileri gitmek ister misiniz? Şunları deneyin:
 Bu konular, az önce inşa ettiğimiz temelin üzerine kuruludur; böylece sorunsuz bir şekilde ilerleyebilirsiniz.
 
 İyi kodlamalar ve web sayfalarınızı kusursuz biçimlendirilmiş PDF'lere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

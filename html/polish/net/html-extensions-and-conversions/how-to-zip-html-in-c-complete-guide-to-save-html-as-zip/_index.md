@@ -24,10 +24,6 @@ title: Jak spakować HTML w C# – Kompletny przewodnik, jak zapisać HTML jako 
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML w C# – Kompletny przewodnik, jak zapisać HTML jako ZIP
 
 Zastanawiałeś się kiedyś **jak spakować HTML** bez używania ciężkiej biblioteki archiwizującej? Być może próbowałeś ręcznie przeciągać pliki do ZIP i pomyślałeś: „Musi istnieć programistyczny sposób, aby zrobić to w mojej aplikacji C#.” Dobra wiadomość jest taka, że możesz to zrobić w kilku linijkach kodu, dzięki `ResourceHandler` z Aspose.HTML oraz wbudowanemu w .NET `ZipArchive`.  
@@ -294,8 +290,3 @@ If you open `output.zip` in your file explorer, you’ll see the same structure 
 ---
 
 ## Frequently Asked
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

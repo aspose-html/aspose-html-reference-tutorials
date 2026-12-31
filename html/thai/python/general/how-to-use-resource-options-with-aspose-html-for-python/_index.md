@@ -64,10 +64,6 @@ title: วิธีใช้ตัวเลือกทรัพยากรก�
 url: /th/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ตัวเลือกทรัพยากรกับ Aspose.HTML สำหรับ Python
 
 หากคุณสงสัย **วิธีใช้ทรัพยากร** handling options กับ Aspose.HTML สำหรับ Python บทแนะนำนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เรียนรู้วิธีกำหนดค่า `ResourceHandlingOptions` จำกัดความลึกสูงสุดของการจัดการ และโหลดหน้า HTML ขนาดใหญ่โดยไม่ทำให้หน่วยความจำหมด
@@ -84,7 +80,7 @@ url: /th/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## ข้อกำหนดเบื้องต้น
 
 * Python 3.8 หรือใหม่กว่า
-* แพคเกจ Aspose.HTML สำหรับ Python (`aspose-html`) ติดตั้งแล้ว (`pip install aspose-html`)
+* แพคเกจ Aspose.HTML สำหรับ Python (`aspose-html`) ติดตั้งแล้ว (`pip install aspose-html-net`)
 * ไฟล์ HTML ตัวอย่าง (เช่น `bigpage.html`) ที่มีทรัพยากรซ้อนกัน
 * ความคุ้นเคยพื้นฐานกับไวยากรณ์ Python และการเขียนโปรแกรมเชิงวัตถุ
 
@@ -240,8 +236,3 @@ Document title: Sample Big Page
 - [วิธีบันทึก HTML ใน C# – คู่มือครบถ้วนโดยใช้ตัวจัดการทรัพยากรแบบกำหนดเอง](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [วิธีเพิ่มตัวจัดการกับ Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [การจัดการข้อมูลและสตรีมใน Aspose.HTML สำหรับ Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

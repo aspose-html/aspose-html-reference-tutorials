@@ -26,10 +26,6 @@ title: C# में मेमोरी स्ट्रीम बनाना –
 url: /hi/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में मेमोरी स्ट्रीम बनाएं – HTML रेंडरिंग और ZIP एक्सपोर्ट के साथ पूर्ण गाइड
 
 क्या आप कभी सोचते थे कि C# में **create memory stream** कैसे बनाएं और फिर एक HTML दस्तावेज़ को PNG इमेज, ZIP फ़ाइल में बदलें, या यहाँ तक कि फ़ॉन्ट शैली को तुरंत बदलें? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें दस्तावेज़ का इन‑मेमोरी प्रतिनिधित्व चाहिए लेकिन फ़ाइल सिस्टम को छूना नहीं चाहते।
@@ -171,10 +167,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **What you’ll see:** `YOUR_DIRECTORY` के अंतर्गत `out.png` नाम की एक PNG फ़ाइल होगी जो बिल्कुल उसी तरह दिखेगी जैसे ब्राउज़र HTML को रेंडर करता है, लेकिन पहले सेट किए गए बोल्ड‑इटैलिक स्टाइल के साथ।
 
-![मेमोरी स्ट्रीम निर्माण आउटपुट का स्क्रीनशॉट](placeholder-image.png "मेमोरी स्ट्रीम निर्माण उदाहरण")
-
-*Image alt text includes the primary keyword to satisfy SEO.*
-
 ## सामान्य प्रश्न और समस्याएँ
 
 | Question | Answer |
@@ -275,8 +267,3 @@ class Program
 - **Combine multiple HTML pages** को एक ZIP में मिलाकर बल्क एक्सपोर्ट करें।
 
 बिना झिझक प्रयोग करें, और यदि कोई समस्या आती है तो टिप्पणी छोड़ें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cómo convertir HTML a Markdown y extraer enlaces en Python
 url: /es/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir HTML a Markdown y extraer enlaces en Python
 
 Si necesitas **convertir HTML a Markdown**, este tutorial te ofrece una solución completa y lista para ejecutar. Verás cómo extraer enlaces de HTML, elegir el formateador de Markdown con sabor a GitLab y guardar el resultado con solo unas pocas líneas de código.
@@ -69,7 +65,7 @@ La guía cubre todo lo que necesitas: paquetes requeridos, carga de HTML desde d
 Puedes instalar la biblioteca con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Usa un entorno virtual para mantener las dependencias aisladas.
@@ -238,8 +234,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convert HTML to Markdown Python – extract links & paragraphs](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

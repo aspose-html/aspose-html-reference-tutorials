@@ -51,10 +51,6 @@ title: Генерация html из markdown – руководство по Jav
 url: /ru/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация HTML из Markdown – руководство по Java с выводом PDF
 
 Если вам нужно **генерировать html из markdown** внутри Java‑приложения и также создавать печатный PDF, вы попали в нужное место. Преобразование файлов README, технических спецификаций или черновиков блога в готовые к вебу страницы и PDF‑документы является обычной задачей для конвейеров документации, отчётности CI/CD и автоматической публикации. Это руководство проведёт вас через полностью готовое решение, использующее Aspose.HTML for Java для чтения файла `.md`, создания файла `.html` и последующего создания соответствующего `.pdf`. Никаких внешних скриптов, никаких командных ухищрений — только чистый Java‑код, который можно добавить в любой проект Maven или Gradle.
@@ -270,20 +266,12 @@ A: Да. Создайте endpoint `POST /convert`, принимающий markd
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-19  
+**Тестировано с:** Aspose.HTML for Java 24.12  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [How To Generate Pdf From Markdown In Java Step By Step Guide](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create Pdf From Html In Java Complete Step By Step Guide](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

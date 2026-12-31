@@ -32,10 +32,6 @@ title: HTML-Dokument in C# erstellen – Vollständiger Programmierleitfaden
 url: /de/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument in C# – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **create html document** in C# benötigt, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; viele Entwickler stoßen an diese Grenze, wenn sie zum ersten Mal versuchen, HTML serverseitig zu manipulieren. In diesem Leitfaden zeigen wir, wie man **load html string** lädt, einen Knoten mit **get element by id** findet und dann **set font style** oder **modify paragraph style** anwendet, ohne eine schwere Browser-Engine zu verwenden.
@@ -270,8 +266,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen-Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML-Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständiger Leitfaden](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Leitfaden](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

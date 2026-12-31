@@ -23,10 +23,6 @@ title: HTML renderelése PNG-re – Teljes C# útmutató
 url: /hu/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan renderelj html-t png-re – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan renderelj html-t** egy tiszta PNG képre anélkül, hogy alacsony szintű grafikus API-kkal küzdenél? Nem vagy egyedül. Akár egy e‑mail előnézethez szükséges bélyegképre, egy tesztcsomaghoz készült pillanatképre, vagy egy UI makett statikus elemére van szükséged, a HTML bitmap‑re konvertálása egy hasznos trükk a szerszámkészletedben.
@@ -207,8 +203,3 @@ Ebben az útmutatóban megválaszoltuk a fő kérdést, **hogyan renderelj html-
 Készen állsz a következő kihívásra? Próbáld meg renderelni a többoldalas jelentéseket, kísérletezz különböző betűtípusokkal, vagy váltsd át a kimeneti formátumot JPEG‑re vagy BMP‑re. Ugyanaz a minta érvényes, így könnyedén bővítheted ezt a megoldást.
 
 Boldog kódolást, és legyenek a képernyőképeid mindig pixel‑tökéletesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

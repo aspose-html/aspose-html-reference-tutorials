@@ -46,10 +46,6 @@ title: JavaテンプレートエンジンでテンプレートをHTMLに変換�
 url: /ja/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テンプレートをJavaテンプレートエンジンでHTMLに変換する方法
 
 テンプレートをすぐに配信できるHTMLページに**how to convert template**する必要がある場合、このガイドは完全なソリューションを提供します。**generate HTML from template**ファイルの生成方法、**how to use foreach**でのループ有効化、そしてXMLまたはJSONデータソースで動作する**java template engine example**を順に解説します。
@@ -329,7 +325,7 @@ class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
                                        Template
-
+```
 
 ## 次に学ぶべきことは？
 
@@ -338,8 +334,3 @@ class Template {
 - [HTML を PDF に変換する方法（Java） – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java を使用した HTML の編集方法](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Aspose.HTML for Java を使用して HTML を文字列に変換する](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

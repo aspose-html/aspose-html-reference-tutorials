@@ -33,10 +33,6 @@ title: HTMLからPDFおよびMarkdownへのリソース制限方法
 url: /ja/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF と Markdown に変換する際のリソース制限方法
 
 大規模な HTML 変換中に **リソースを制限する方法** が必要な場合、このガイドでは完全なソリューションを示します。リソース処理オプションを設定することで、外部取得を深く行うことを防ぎ、メモリ使用量を抑えつつ、正確な PDF と Markdown の出力を得られます。
@@ -184,8 +180,3 @@ else:
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

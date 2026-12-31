@@ -25,10 +25,6 @@ title: วิธีโหลด HTML ใน Java – ตัวอย่างเ
 url: /th/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด HTML ใน Java – ตัวอย่าง Aspose.HTML แบบอะซิงค์แบบครบถ้วน
 
 เคยสงสัย **วิธีโหลด HTML** ในโปรแกรม Java โดยไม่ต้องเปิดเบราว์เซอร์เต็มรูปแบบหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีความสงสัยนี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องประเมินสคริปต์ขนาดเล็ก—เช่น ฟังก์ชัน async ที่ดึงข้อมูล—ในสภาพแวดล้อมแบบไม่มีหัว (headless) ข่าวดีคือ? ด้วย Aspose.HTML คุณสามารถสร้าง `HTMLDocument` ขึ้นมา ป้อนสตริงให้มัน และให้ JavaScript ที่ฝังอยู่ทำงานจนเสร็จสิ้น  
@@ -249,8 +245,3 @@ document.getWindow().setConsole(new Console() {
 ลองทำตามไอเดียเหล่านี้และคุณจะเห็นว่าการใช้วิธีนี้มีความยืดหยุ่นแค่ไหน มีการปรับแต่งที่คุณทำแล้วหรือยัง? แสดงความคิดเห็นด้านล่าง—we love hearing how developers push the envelope.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

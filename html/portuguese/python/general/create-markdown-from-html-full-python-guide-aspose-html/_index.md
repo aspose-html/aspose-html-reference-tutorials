@@ -41,7 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -51,10 +51,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Criar markdown a partir de HTML – Guia completo de Python (Aspose.HTML)
 url: /pt/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Crie markdown a partir de html – Guia Completo em Python (Aspose.HTML)
 
@@ -98,7 +93,7 @@ Antes de começar, certifique‑se de que você tem:
 Instale a biblioteca com um único comando pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica de especialista:** Se você trabalha dentro de um ambiente virtual (altamente recomendado), ative‑o primeiro para manter as dependências organizadas.
@@ -264,7 +259,7 @@ Você deverá ver a mensagem de confirmação e encontrar `sample.md` ao lado do
 ## Perguntas Frequentes (FAQs)
 
 **Q: Isso funciona no Windows, macOS e Linux?**  
-A: Sim. Aspose.HTML é puro Python com binários nativos para todas as principais plataformas. Basta garantir que você tenha a roda correta (`pip install aspose-html` cuida disso).
+A: Sim. Aspose.HTML é puro Python com binários nativos para todas as principais plataformas. Basta garantir que você tenha a roda correta (`pip install aspose-html-net` cuida disso).
 
 **Q: E se meu HTML contiver JavaScript que manipula o DOM?**  
 A: Aspose.HTML analisa apenas a marcação estática; ele não executa scripts. Para conteúdo dinâmico, renderize a página em um navegador headless (por exemplo, Playwright) primeiro, depois alimente o HTML resultante ao conversor.
@@ -308,7 +303,6 @@ Sinta‑se à vontade para experimentar — troque opções, teste diferentes fo
 *Imagem: Uma captura de tela do resultado da conversão (sample.md) mostrando Markdown limpo após o uso do Aspose.HTML para Python.*  
 **Texto alternativo:** *crie markdown a partir de html – exemplo de arquivo Markdown gerado pelo Aspose.HTML para Python*
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -316,8 +310,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /hi/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB से छवियों को निकालें – EPUB से इमेज रूपांतरण के लिए कस्टम स्ट्रीम प्रोवाइडर निर्दिष्ट करना
 
 इस ट्यूटोरियल में आप **EPUB से छवियों को निकालने** की प्रक्रिया सीखेंगे, **Aspose.HTML for Java** का उपयोग करके कस्टम स्ट्रीम प्रोवाइडर के साथ। चाहे आप क्लाउड‑आधारित ईबुक प्रीव्यू सेवा बना रहे हों या डिजिटल लाइब्रेरी के लिए थंबनेल जनरेट करने की जरूरत हो, यहाँ दिखाया गया तरीका आपको फ़ाइल सिस्टम को छुए बिना इमेज आउटपुट पर पूर्ण नियंत्रण देता है।
@@ -204,14 +200,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML for Java का उपयोग करके EPUB को इमेज में बदलें – कस्टम पेज साइज सेट करें](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Aspose.HTML for Java के साथ EPUB को इमेज में कैसे बदलें](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB से PDF – कस्टम स्ट्रीम प्रोवाइडर निर्दिष्ट करना](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

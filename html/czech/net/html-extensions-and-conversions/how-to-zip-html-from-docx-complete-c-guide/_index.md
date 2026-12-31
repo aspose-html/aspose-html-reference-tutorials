@@ -26,10 +26,6 @@ title: Jak vytvořit zip HTML z DOCX – Kompletní průvodce C#
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML z DOCX – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak zkomprimovat html**, které generujete z dokumentu Word? Možná potřebujete jeden archiv, který pošlete klientovi nebo uložíte do cloudu, a nechcete složku plnou volných souborů. V tomto tutoriálu projdeme převodem souboru .docx na HTML, zabalením výsledku do ZIP souboru a následným vykreslením stejného dokumentu do PNG obrázku s vlastní velikostí a tučným textem. Po cestě se také podíváme na *convert docx to html*, *set image size*, *export word to png* a *how to set bold font* — vše v jednom koherentním příkladu.
@@ -289,8 +285,3 @@ Rozhodně. Aspose.Words je multiplatformní; stačí mít nainstalovaný přísl
 | `OutOfMemoryException` během PNG renderu | Velmi velký dokument nebo obrovské rozměry obrázku | Snižte `Width`/`Height` nebo renderujte stránky jednotlivě (`ImageRenderer.Render(pageIndex)`). |
 | ZIP obsahuje prázdnou složku `document_files` | `MyResourceHandler` vrátil jiný název souboru nebo vyvolal výjimku | Ujistěte se, že `ResourceSaving` neodruší uložení (`args.Cancel = false`). |
 | Text není tučný v PNG | ` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

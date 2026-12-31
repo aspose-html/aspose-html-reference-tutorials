@@ -30,10 +30,6 @@ title: 如何使用Python创建资源处理选项
 url: /zh/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 创建资源处理选项
 
 如果您需要为 Markdown 导出 **创建资源处理选项**，本指南提供完整的解决方案。您将看到 **如何设置最大处理深度**，以便在达到期望层级后停止对嵌套资源的处理。
@@ -174,7 +170,6 @@ viewer.set_logging(True)  # Enable detailed logs
 
 欢迎将代码片段适配到自己的工作流，并与社区分享您的经验。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方案，每个资源均提供完整可运行的代码示例和逐步说明。
@@ -182,8 +177,3 @@ viewer.set_logging(True)  # Enable detailed logs
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

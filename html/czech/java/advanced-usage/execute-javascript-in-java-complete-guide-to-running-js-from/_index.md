@@ -51,10 +51,6 @@ title: Spuštění JavaScriptu v Javě – Kompletní průvodce spouštěním JS
 url: /cs/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spuštění JavaScriptu v Javě – kompletní průvodce spouštěním JS z Javy
 
 Spouštění JavaScriptu na straně klienta uvnitř Java aplikace se dříve podobalo chůzi po laně: jeden nevyzpytatelný skript mohl pozastavit JVM nebo odhalit bezpečnostní mezery. S sandboxem Aspose.HTML získáte uzavřené prostředí, které omezuje dobu běhu, využití paměti a přístup k souborovému systému. V tomto tutoriálu se naučíte, jak **načíst HTML soubor v Javě**, bezpečně **volat JavaScript z Javy** a získat výsledek – vše při zachování stability a bezpečnosti serveru.
@@ -268,11 +264,3 @@ function add(a, b) { return a + b; }
 - [Vytvoření kompletního průvodce sandboxem Aspose Html pro Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Jak povolit JavaScript v Aspose Html – načíst HTML a získat text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Povolení spouštění skriptů v Javě – kompletní průvodce Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

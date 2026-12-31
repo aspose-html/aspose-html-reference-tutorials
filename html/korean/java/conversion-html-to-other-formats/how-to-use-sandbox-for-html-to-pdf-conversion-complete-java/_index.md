@@ -52,10 +52,6 @@ title: HTML‑to‑PDF 변환을 위한 샌드박스 사용법 – 완전한 Jav
 url: /ko/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑PDF 변환을 위한 샌드박스 사용 방법 – 완전한 Java 가이드
 
 위험한 스크립트에 노출되지 않으면서 웹 페이지를 PDF로 변환해야 할 때 **샌드박스를 어떻게 사용하는지** 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 **HTML을 PDF로 변환**하려고 할 때 악성 JavaScript나 예상치 못한 네트워크 호출을 우려하며 난관에 부딪히곤 합니다.
@@ -155,8 +151,6 @@ Conversion.convert(
 
 프로그램이 종료되면 `output` 폴더에 `responsive.pdf`가 생성됩니다. PDF 뷰어로 열면 1280 × 800 가상 화면에 DPI 배율 2.0을 적용해 렌더링된 `responsive.html`과 동일한 레이아웃을 확인할 수 있습니다. 모든 이미지, 폰트, CSS 미디어 쿼리는 앞서 정의한 **뷰포트 크기**와 **사용자 지정 사용자 에이전트**를 그대로 따릅니다.
 
-![샌드박스 사용 예시 다이어그램](https://example.com/images/sandbox-diagram.png "샌드박스 사용 방법")
-
 *이미지 대체 텍스트:* 샌드박스 사용 – 샌드박스 워크플로우 다이어그램
 
 ## Step 5 – 전체 작업 예제
@@ -239,8 +233,3 @@ public class SandboxExample {
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

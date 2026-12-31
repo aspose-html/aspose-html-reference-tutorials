@@ -31,10 +31,6 @@ title: Convertir le HTML en PNG – Guide complet Python
 url: /fr/python/general/convert-html-to-png-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PNG – Guide complet Python
 
 Vous vous êtes déjà demandé comment **convertir HTML en PNG** sans vous battre avec un navigateur ? Vous n'êtes pas le seul. Que vous ayez besoin de générer des miniatures pour des e‑mails, d'archiver des pages web, ou d'alimenter des images dans un pipeline d'apprentissage automatique, transformer un fichier HTML en un PNG net est une astuce pratique à avoir sous la main.  
@@ -46,7 +42,7 @@ Dans ce tutoriel, nous parcourrons un script Python propre en trois étapes qui 
 Avant de commencer, assurez-vous d'avoir :
 
 - Python 3.8+ installé (le code fonctionne sous Windows, macOS et Linux)
-- `aspose.html` package – vous pouvez l'installer via `pip install aspose-html`
+- `aspose.html` package – vous pouvez l'installer via `pip install aspose-html-net`
 - Un fichier HTML simple que vous souhaitez convertir (nous l'appellerons `input.html`)
 
 Aucune dépendance système supplémentaire, aucun navigateur sans tête. Juste du Python pur.
@@ -199,8 +195,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [HTML en PNG Java - Convertir HTML en PNG avec Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convertir HTML en PNG en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

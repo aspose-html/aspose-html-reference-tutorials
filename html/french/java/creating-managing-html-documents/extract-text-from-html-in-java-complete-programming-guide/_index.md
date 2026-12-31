@@ -22,10 +22,6 @@ title: Extraire du texte du HTML en Java – Guide complet de programmation
 url: /fr/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à partir de HTML en Java – Guide de programmation complet
 
 Vous avez déjà eu besoin d'**extraire du texte depuis HTML** sans savoir quelle bibliothèque vous donnerait un résultat propre et fiable ? Vous n'êtes pas seul — la plupart des développeurs Java commencent par chercher « extract text from html » sur Google et finissent par se débattre avec des expressions régulières fragiles ou des navigateurs lourds.  
@@ -220,8 +216,3 @@ N’hésitez pas à expérimenter ces idées et à faire évoluer le code selon 
 Extraire du texte depuis HTML ne doit pas être une corvée. En **chargeant le document HTML Java** avec Aspose.HTML et en exploitant XPath, vous obtenez une solution concise et maintenable qui passe d’un petit extrait à une extraction de données à l’échelle d’entreprise. Essayez, ajustez le XPath à votre balisage, et vous verrez à quel point il est rapide de transformer des pages Web désordonnées en données propres et exploitables.
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

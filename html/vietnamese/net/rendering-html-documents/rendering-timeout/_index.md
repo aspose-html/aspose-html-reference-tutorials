@@ -7,12 +7,7 @@ weight: 12
 url: /vi/net/rendering-html-documents/rendering-timeout/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị thời gian chờ trong .NET với Aspose.HTML
-
 
 Trong thế giới phát triển web, việc hiển thị nội dung HTML là một nhiệm vụ cơ bản. Cho dù bạn đang tạo trang web, tạo báo cáo hay thực hiện phân tích dữ liệu, bạn thường cần chuyển đổi tài liệu HTML sang các định dạng khác. Aspose.HTML cho .NET là một thư viện mạnh mẽ giúp đơn giản hóa quy trình này. Trong hướng dẫn này, chúng ta sẽ đi sâu vào khái niệm về thời gian chờ hiển thị và khám phá cách bạn có thể sử dụng Aspose.HTML để kiểm soát thời lượng hiển thị hiệu quả.
 
@@ -161,13 +156,3 @@ Bây giờ bạn đã nắm vững cách hiển thị thời gian chờ trong As
 
 ### Tôi có thể tìm kiếm sự trợ giúp và hỗ trợ cho Aspose.HTML cho .NET ở đâu?
    Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ với Aspose.HTML cho .NET, bạn có thể truy cập[Diễn đàn Aspose.HTML](https://forum.aspose.com/) để nhận được sự trợ giúp từ cộng đồng và đội ngũ hỗ trợ của Aspose.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

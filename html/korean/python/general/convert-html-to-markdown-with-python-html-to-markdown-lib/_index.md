@@ -32,15 +32,7 @@ schemas:
       → `*italic*`. If you only want links and paragraphs, those lines will be stripped
       by our filter, but you can relax the filter to keep them.'
   - name: 3. Is the conversion Unicode‑safe?
-    text: ' ## Related Tutorials
-
-      - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-      - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-      - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+    text: Related Tutorials
   type: HowTo
 tags:
 - HTML
@@ -50,10 +42,6 @@ tags:
 title: Python으로 HTML을 Markdown으로 변환 – html to markdown 라이브러리
 url: /ko/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML을 Markdown으로 변환 – 전체 Python 워크스루
 
@@ -253,8 +241,3 @@ elif keep_tables and stripped.startswith("|"):
 `markdownify`는 `<strong>`를 자동으로 `**bold**`로, `<em>`을 `*italic*`로 변환합니다. 링크와 단락만 원한다면 해당 라인은 필터에 의해 제거되지만, 필터를 완화하면 유지할 수 있습니다.
 
 ### 3. 변환이 Unicode 안전한가요?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

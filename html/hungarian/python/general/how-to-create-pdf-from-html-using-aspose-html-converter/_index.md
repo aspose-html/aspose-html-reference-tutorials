@@ -55,10 +55,6 @@ title: PDF létrehozása HTML‑ből az Aspose HTML Converter használatával
 url: /hu/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre PDF-et HTML-ből az Aspose HTML Converter segítségével
 
 Ha egy Python projektben **PDF-et kell létrehozni HTML-ből**, ez az útmutató bemutatja a teljes folyamatot. Megtanulja, hogyan konvertáljon HTML-t PDF-re, hogyan mentse a HTML-t PDF-ként, és hogyan kezelje a gyakori edge case-eket az Aspose HTML Converter könyvtárral.
@@ -80,7 +76,7 @@ Az egyetlen külső függőség a **Aspose.HTML for Python via .NET**, amelyet `
 Az Aspose HTML Converter egy NuGet csomagként kerül terjesztésre, amely a `pythonnet` hidat használja. Telepítse egyszerre az `aspose.html`‑t és a `pythonnet`‑et egy parancsban:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Ez a parancs letölti a könyvtárat, regisztrálja a .NET futtatókörnyezetet, és elérhetővé teszi az `aspose.html` Python csomagot. Ha jogosultsági hibákat kap, adja hozzá a `--user` kapcsolót, vagy futtassa a parancsot egy virtuális környezetben.
@@ -202,14 +198,13 @@ Ezt a CSS‑t helyezze el a HTML fájlban, majd futtassa ugyanazokat a konverzi�
 * **Pro tip:** Mindig használjon abszolút útvonalakat, ha a szkript ütemezett feladatként fut. A relatív útvonalak hibát okozhatnak, ha a munkakönyvtár megváltozik.  
 * **Buktató:** Ha egy HTML fájl olyan külső erőforrásokra hivatkozik (betűkészletek, képek), amelyek privát hálózaton vannak, a konverzió sikertelen lesz, hacsak a szkriptnek nincs hálózati hozzáférése. Töltse le ezeket az erőforrásokat előre, vagy ágyazza be őket data URI‑ként.  
 * **Pro tip:** Állítsa be `pdf_options.optimize_output = True`‑t nagy dokumentumoknál, hogy a fájlméret csökkenjen a minőség romlása nélkül.  
-* **Buktató:** Az Aspose HTML elavult verziójának használata megjelenítési különbségeket okozhat. Tartsa naprakészen a könyvtárat a `pip install -U aspose.html` paranccsal.
+* **Buktató:** Az Aspose HTML elavult verziójának használata megjelenítési különbségeket okozhat. Tartsa naprakészen a könyvtárat a `pip install -U aspose-html-net` paranccsal.
 
 ## Összegzés
 
 Most már tudja, hogyan **hozzon létre PDF-et HTML‑ből** az Aspose HTML Converter segítségével Pythonban. A tutorial bemutatta a könyvtár telepítését, a HTML előkészítését, az opcionális PDF konfigurációt, a konverzió végrehajtását és az eredmény ellenőrzését. Ezzel a lépésekkel **HTML‑t PDF‑re konvertálhat**, **HTML‑t PDF‑ként menthet**, és a folyamatot kötegelt konverziókhoz vagy egyedi láblécekhez is kiterjesztheti.
 
 Ezután fedezze fel a kapcsolódó témákat, mint a **egyedi betűkészletek beágyazása**, **JavaScript‑generált tartalom kezelése**, vagy **a konverzió integrálása webszolgáltatásba**. Ezek a kiegészítések lehetővé teszik robusztus PDF‑generálási csővezetékek építését, amelyek bármely Python‑alapú munkafolyamatba illeszkednek.
-
 
 ## Mit érdemes még megtanulni?
 
@@ -218,8 +213,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

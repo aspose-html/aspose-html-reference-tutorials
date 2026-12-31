@@ -64,10 +64,6 @@ title: 리소스 제한으로 HTML 문서 저장하기 – 완전 파이썬 가�
 url: /ko/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 저장 방법 – 완전한 Python 가이드
 
 **HTML 문서를 저장하면서** 연결된 리소스의 크기를 꽉 잡고 싶었던 적이 있나요? 대규모 웹사이트를 크롤링했지만, 내보낸 HTML이 모든 CSS와 JavaScript 파일이 추가 파일을 불러오고, 그 파일들이 또 다른 파일을 불러오면서 급격히 커진 적이 있나요? 요컨대, 저장기에 “몇 단계까지만 파고들어라”라고 알려줄 방법이 필요합니다.  
@@ -85,7 +81,7 @@ url: /ko/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### 전제 조건
 
 - Python 3.8 이상 설치되어 있음.  
-- Aspose.HTML for Python 패키지 (`pip install aspose-html`).  
+- Aspose.HTML for Python 패키지 (`pip install aspose-html-net`).  
 - 처리하려는 HTML 파일의 로컬 복사본 (예: `big_site.html`).  
 - Python 스크립팅에 대한 기본적인 이해 (고급 지식은 필요 없음).
 
@@ -228,7 +224,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **순환 가져오기** | CSS A가 B를 가져오고, B가 다시 A를 가져와 무한 루프 발생. | Aspose.HTML은 순환을 감지하지만, 낮은 `max_handling_depth`(예: 2) 설정으로 과도한 처리를 방지할 수 있습니다. |
 | **대용량 삽입 이미지** | 나중에 `opts.embed_images = True`를 활성화하면 큰 이미지가 파일 크기를 부풀립니다. | 삽입 전에 이미지를 리사이즈하거나 압축하고, 외부에 유지하세요. |
 | **잘못된 경로 구분자** | Windows 역슬래시(`\`)를 raw 문자열 없이 사용하면 이스케이프 문자 오류 발생. | raw 문자열(`r"C:\path\file.html"`)이나 슬래시(`/`)를 사용하세요. |
-| **버전 불일치** | 오래된 Aspose.HTML 버전에는 `max_handling_depth`가 없음. | `pip install --upgrade aspose-html`로 최신 버전으로 업그레이드하세요. |
+| **버전 불일치** | 오래된 Aspose.HTML 버전에는 `max_handling_depth`가 없음. | `pip install --upgrade aspose-html-net`로 최신 버전으로 업그레이드하세요. |
 
 ### `max_handling_depth`를 늘려야 할 때
 
@@ -265,8 +261,3 @@ CSS/JS 없이 정적 마크업만 필요하면 `rh.max_handling_depth = 0`으로
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

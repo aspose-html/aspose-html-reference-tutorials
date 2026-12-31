@@ -23,10 +23,6 @@ title: Как включить сглаживание при конвертац�
 url: /ru/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание при конвертации DOCX в PNG/JPG
 
 Вы когда‑нибудь задумывались **как включить сглаживание**, чтобы ваши преобразованные изображения DOCX выглядели чётко, а не зубчато? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить документ Word в PNG или JPG и получают размытые края линий и текста. Хорошая новость? С несколькими строками C# вы можете превратить такой грубый вывод в пиксельно‑идеальную графику — без сторонних графических редакторов.
@@ -252,8 +248,3 @@ class Program
 ## Заключение
 
 Мы рассмотрели **как включить сглаживание** при **конвертации DOCX в PNG или JPG**, прошли через точные шаги **convert docx to png**, **convert docx to jpg**, и даже коснулись **how to render docx** для пользовательских
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

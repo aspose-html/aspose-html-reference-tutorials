@@ -25,10 +25,6 @@ title: Chuyển đổi EPUB sang PDF với kích thước phông chữ tùy ch�
 url: /vi/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển EPUB sang PDF với Kích Thước Phông Tùy Chỉnh – Hướng Dẫn Java
 
 Bạn đã bao giờ cần **convert epub to pdf** nhưng PDF tạo ra lại rất nhỏ trên màn hình? Đây là một phàn nàn phổ biến—các EPUB thường đi kèm phông chữ mặc định rất nhỏ, và các thư viện chuyển đổi chỉ giữ nguyên điều đó. Tin tốt là bạn có thể can thiệp trước khi chuyển đổi, chèn một quy tắc CSS, và buộc kích thước phông cơ bản lớn hơn. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chi tiết, cho bạn xem toàn bộ mã Java, và giải thích *tại sao* mỗi phần lại quan trọng, để bạn có được một PDF thực sự dễ đọc.
@@ -178,8 +174,6 @@ A: Đặt mã trong một vòng lặp, thay đổi đường dẫn đầu vào/�
 
 ## 🎨 Tổng Quan Hình Ảnh
 
-![Chuyển EPUB sang PDF với kích thước phông cơ bản lớn hơn – Minh hoạ Java](https://example.com/convert-epub-to-pdf-diagram.png "chuyển epub sang pdf")
-
 *Sơ đồ cho thấy luồng xử lý: tải EPUB → chèn CSS → chuyển đổi → PDF với phông chữ được tăng kích thước.*
 
 ---
@@ -200,8 +194,3 @@ Thử nghiệm với các giá trị `font-size` khác nhau, kết hợp điều
 Chúng tôi vừa trình bày cho bạn một cách sạch sẽ, toàn diện để **convert epub to pdf** đồng thời kiểm soát giao diện qua CSS. Bằng cách tải EPUB dưới dạng `HTMLDocument`, chèn một phần tử `<style>` để **set base font size**, và sau đó gọi `Converter.convertEpubToPdf`, bạn sẽ có một PDF đáp ứng các tùy chọn kiểu chữ của mình. Mẫu này có thể tái sử dụng, hoạt động với bất kỳ phiên bản Aspose.HTML nào được hỗ trợ, và có thể mở rộng để bao gồm lề, màu sắc, hoặc thậm chí watermark.
 
 Hãy thử với bộ sưu tập EPUB của bạn, điều chỉnh `font-size` cho đến khi vừa ý, rồi tiến tới các kiểu dáng nâng cao hơn. Chúc lập trình vui vẻ, và chúc PDF của bạn luôn dễ đọc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

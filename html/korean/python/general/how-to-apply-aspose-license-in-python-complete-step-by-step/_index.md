@@ -50,10 +50,6 @@ title: Python에서 Aspose 라이선스 적용 방법 – 완전한 단계별 �
 url: /ko/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose 라이선스 적용 방법 – 완전 단계별 가이드
 
 Aspose API를 처음 호출했을 때 라이선스 예외가 발생해 머리를 싸매던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 첫 호출에서 라이선스 예외에 부딪히지만, 올바른 절차만 알면 해결은 매우 간단합니다.
@@ -77,7 +73,7 @@ Aspose API를 처음 호출했을 때 라이선스 예외가 발생해 머리를
 **Aspose 라이선스를 적용**하려면 먼저 기본 라이브러리가 존재해야 합니다. 가장 쉬운 방법은 .NET 어셈블리를 래핑한 Aspose‑HTML 휠을 `pip`으로 설치하는 것입니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **팁:** 가상 환경(강력히 권장) 안에서 작업한다면 먼저 활성화하세요. 이렇게 하면 의존성을 격리하고 다른 프로젝트와의 버전 충돌을 방지할 수 있습니다.
@@ -273,8 +269,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

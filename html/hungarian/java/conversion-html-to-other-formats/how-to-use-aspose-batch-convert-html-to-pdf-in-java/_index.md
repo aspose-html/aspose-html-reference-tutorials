@@ -24,10 +24,6 @@ title: Hogyan használjuk az Aspose‑t – HTML tömeges konvertálása PDF‑r
 url: /hu/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose – HTML kötegelt konvertálása PDF‑re Java‑ban
 
 Gondoltad már **hogyan használjuk az Aspose‑t**, hogy egy mappában lévő HTML‑oldalakat PDF‑ekké alakítsuk anélkül, hogy minden fájlt külön-külön kezelnénk? Nem vagy egyedül. Sok fejlesztő ütközik ebben a problémában, amikor jelentéseket, számlákat vagy statikus webarchívumokat kell gyorsan generálni. A jó hír? A **Aspose HTML Converter** segítségével **HTML‑t PDF‑re konvertálhatsz** egyetlen, hatékony kötegelt műveletben.
@@ -237,8 +233,3 @@ Ha érdekel a minta továbbfejlesztése, fontold meg:
 - **aspose html converter** használata más formátumok, például **DOCX** vagy **PNG** konvertálására.
 
 Próbáld ki, állítsd be a szálak számát, és figyeld, ahogy a konverziós idők csökkennek. Van kérdésed a **hogyan konvertáljunk HTML‑t PDF‑re** más környezetben? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

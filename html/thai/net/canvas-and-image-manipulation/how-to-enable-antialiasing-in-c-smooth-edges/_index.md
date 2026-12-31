@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน Antialiasing ใน C# – ท
 url: /th/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing ใน C# – ขอบเรียบ
 
 เคยสงสัย **how to enable antialiasing** ในกระบวนการวาดภาพด้วย C# ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องต่อสู้กับเส้นขรุขระและข้อความเบลออยู่เสมอ, โดยเฉพาะเมื่อเรนเดอร์กราฟิกที่มี UI หนาแน่น. ข่าวดีคือการปรับคุณสมบัติบางอย่างสามารถเปลี่ยนขอบที่หยาบเหล่านั้นให้เป็นภาพที่เรียบเนียนเหมือนไหม, และคุณยังจะได้รับการเพิ่มคุณภาพที่เห็นได้ชัดใน **improve text rendering**.
@@ -218,8 +214,3 @@ renderingOptions = renderingOptions.WithProgressiveRendering(true);
 Happy coding, and enjoy those buttery‑smooth visuals! 
 
 ![Screenshot of antialias_demo.png showing smooth edges and clear text – how to enable antialias]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

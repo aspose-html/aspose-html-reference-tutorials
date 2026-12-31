@@ -24,10 +24,6 @@ title: hoe DPI in te stellen – HTML renderen naar PNG met AsposeHTML
 url: /nl/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe DPI in te stellen – HTML renderen naar PNG met AsposeHTML
 
 Heb je je ooit afgevraagd **hoe je DPI instelt** voor een screenshot‑achtig beeld dat van een webpagina wordt gegenereerd? Misschien heb je een 300 DPI PNG nodig voor afdrukken, of een lage‑res thumbnail voor een mobiele app. In beide gevallen is de truc om de renderengine te vertellen welke logische DPI je wilt, en het vervolgens het zware werk te laten doen.  
@@ -35,8 +31,6 @@ Heb je je ooit afgevraagd **hoe je DPI instelt** voor een screenshot‑achtig be
 In deze tutorial nemen we een live URL, renderen we deze naar een PNG‑bestand, **stellen we de viewport‑grootte in**, passen we de DPI aan, en slaan we tenslotte **HTML op als PNG**—alles met Aspose.HTML voor Java. Geen externe browsers, geen rommelige command‑line tools—gewoon nette Java‑code die je in elk Maven‑ of Gradle‑project kunt gebruiken.
 
 > **Pro tip:** Als je alleen een snelle thumbnail wilt, kun je de DPI op 96 DPI houden (de standaard voor de meeste schermen). Voor print‑klare assets, verhoog je deze naar 300 DPI of hoger.
-
-![voorbeeld hoe DPI in te stellen](https://example.com/images/how-to-set-dpi.png "voorbeeld hoe DPI in te stellen")
 
 ## Wat je nodig hebt
 
@@ -217,8 +211,3 @@ We hebben stap voor stap uitgelegd **hoe je DPI instelt** wanneer je **HTML rend
 Vanaf hier kun je experimenteren met verschillende DPI‑waarden, grotere viewports, of zelfs een batch‑verwerking van een lijst URL's. Wil je een hele website omzetten naar PNG‑thumbnails? Loop gewoon over een array van URL's en hergebruik dezelfde sandbox‑configuratie.
 
 Veel renderplezier, en moge je screenshots altijd pixel‑perfect zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

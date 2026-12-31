@@ -24,10 +24,6 @@ title: Načtení HTML dokumentu pomocí Aspose.HTML – Kompletní průvodce C#
 url: /cs/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení HTML dokumentu pomocí Aspose.HTML – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **load HTML document** v .NET aplikaci, ale nebyli jste si jisti, jak zachovat všechny zdroje — CSS, obrázky, dokonce vložená písma — tam, kde je potřebujete? Nejste v tom sami. V tomto tutoriálu vás provedeme načtením HTML dokumentu, použitím **custom resource handler**, vložením písem, přetočením paměťového proudu a nakonec voláním **aspose html save**, aby byl výstup připraven pro další zpracování.
@@ -221,8 +217,3 @@ Ukázali jsme, jak **load html document** pomocí Aspose.HTML, nakonfigurovat **
 - **Implementujte vrstvu cache** pro často přistupované zdroje, čímž snížíte I/O při následných uloženích.
 
 Klidně experimentujte, rozbíjejte věci a pak se vraťte k tomuto průvodci pro rychlé osvěžení. Šťastné programování a ať se váš HTML vždy vykreslí přesně tak, jak jste zamýšleli!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

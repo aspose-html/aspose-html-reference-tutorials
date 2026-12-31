@@ -51,10 +51,6 @@ title: Cách giới hạn tài nguyên trong Aspose HTML sang PDF (Python)
 url: /vi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên trong Aspose HTML sang PDF (Python)
 
 Bạn đã bao giờ tự hỏi **cách giới hạn tài nguyên** khi chuyển một trang web rộng lớn thành một PDF gọn gàng chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi CSS, hình ảnh hoặc script bên ngoài lan sâu hơn dự kiến, làm tăng kích thước tệp hoặc thậm chí gây lỗi chuyển đổi.  
@@ -78,7 +74,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh
 Đầu tiên, nếu bạn chưa làm, hãy tải gói từ PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc. Điều này ngăn xung đột phiên bản, đặc biệt nếu bạn đang làm việc với nhiều thư viện PDF.
@@ -259,21 +255,10 @@ Sẵn sàng cho bước tiếp theo? Hãy thử nghiệm với các giá trị �
 
 Có câu hỏi hoặc trang web khó chịu không hợp? Để lại bình luận bên dưới, chúng ta sẽ cùng giải quyết. Chúc bạn lập trình vui vẻ!  
 
-
-
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

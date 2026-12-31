@@ -24,10 +24,6 @@ title: Απόδοση HTML σε PNG σε C# – Οδηγός βήμα‑προς
 url: /el/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Κάποτε χρειάστηκε να **αποδώσετε HTML σε PNG** αλλά δεν ήξερες ποια βιβλιοθήκη θα σου έδινε αποτελέσματα pixel‑perfect; Δεν είσαι μόνος/η. Σε πολλές αλυσίδες web‑to‑image οι προγραμματιστές αντιμετωπίζουν ελλιπή fonts, θολό κείμενο ή το τρομακτικό “πώς να καταγράψω το HTML χωρίς να το γράψω πρώτα στο δίσκο;”.
@@ -140,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Αν τρέξεις το πρόγραμμα, θα δεις ένα αρχείο με όνομα `output.png` στον τρέχοντα φάκελο εργασίας. Περιέχει την ετικέτα `<h1>` αποδομένη με στυλ bold‑italic.
 
-### Αναμενόμενο Αποτέλεσμα
-
-| Περιγραφή | Στιγμιότυπο |
-|-----------|-------------|
-| PNG που εμφανίζει “Aspose.HTML demo – render html to png” με bold italic | ![παράδειγμα εξόδου render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png example output* – αυτό ικανοποιεί την απαίτηση SEO για εναλλακτικά κείμενα.
-
 ---
 
 ## Βήμα 5: Πλήρες Παράδειγμα Λειτουργίας  
@@ -259,8 +247,3 @@ Rendered image saved.
 - **Μετατροπή σε PDF:** Αντικατάσταση του `ImageRenderer` με `PdfRenderer` αν χρειαστεί ποτέ να **convert html to pdf** αντί για PNG.  
 
 Πειραματίσου με διαφορετικές επιλογές απόδοσης, άλλαξε τη μορφή εξόδου ή ενσωμάτωσε τον κώδικα σε ένα web API που επιστρέφει εικόνες άμεσα. Αν αντιμετωπίσεις πρόβλημα, άφησε ένα σχόλιο παρακάτω – καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

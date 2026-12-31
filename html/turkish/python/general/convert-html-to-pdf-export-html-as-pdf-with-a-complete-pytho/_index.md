@@ -46,10 +46,6 @@ title: HTML'yi PDF'ye Dönüştür – Tam Bir Python Kılavuzu ile HTML'yi PDF 
 url: /tr/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştür – Tam Python Kılavuzu ile HTML'yi PDF Olarak Dışa Aktarın
 
 Hiç **HTML'yi nasıl PDF'ye dönüştürebileceğinizi** komut satırı araçlarıyla uğraşmadan merak ettiniz mi? Tek başınıza değilsiniz. Bir web makalesini arşivlemeniz, bir şablondan fatura oluşturmanız veya bir raporu müşteri için paketlemeniz gerektiğinde, *convert html to pdf* düşündüğünüzden daha sık karşınıza çıkan bir görev.
@@ -72,7 +68,7 @@ Ağır framework'ler yok, harici hizmetler yok—sadece saf Python kodu.
 Python'da *convert html to pdf* yapmanın en kolay yolu **Aspose.HTML for Python via .NET** paketidir. CSS, JavaScript ve hatta görüntüler gibi harici kaynakları da işleyebilir.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Kurumsal bir proxy'nin arkasındaysanız, komuta `--proxy http://your-proxy:port` ekleyin.
@@ -142,8 +138,6 @@ Oluşturulan `output.pdf` dosyasını herhangi bir PDF görüntüleyiciyle açı
 * Görüntüler doğru şekilde gösterilmiş, `pdf_resources` klasöründen alınmış
 * Düzen, orijinal HTML sayfasıyla aynı (kenar boşlukları, başlıklar ve altbilgiler dahil)
 
-![convert html to pdf sonuç örneği](https://example.com/images/pdf-screenshot.png "Python kullanarak HTML'yi PDF'ye dönüştürmenin sonucu")
-
 *Alt metin:* *convert html to pdf sonuç örneği* – PDF çıktısını orijinal HTML'nin yanında gösterir.
 
 ## Yaygın Sorular & Kenar Durumları
@@ -208,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Kılavuzu](/html/english/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

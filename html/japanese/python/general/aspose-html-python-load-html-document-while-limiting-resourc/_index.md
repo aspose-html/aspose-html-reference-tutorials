@@ -33,10 +33,6 @@ title: 'Aspose HTML Python: リソースを制限しながらHTMLドキュメン
 url: /ja/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: リソースを制限しながらHTMLドキュメントをロードする
 
 Aspose HTML PythonでHTMLドキュメントを**ロード**する必要がある場合、このガイドでは完全な、すぐに実行できるソリューションを示します。ライブラリを設定して、ネストされたリソースが定義された深さで停止するようにする方法が分かります。これにより、ページが自分自身を繰り返し参照する際の**無限再帰を防止**できます。
@@ -58,7 +54,7 @@ HTMLファイルのロードは、PDFを生成したり、テキストを抽出�
 
 | 要件 | 満たし方 |
 |-------------|----------------|
-| Aspose.HTML for Python パッケージ | `pip install aspose-html` |
+| Aspose.HTML for Python パッケージ | `pip install aspose-html-net` |
 | 有効なライセンスファイル（評価用はオプション） | `Aspose.Total.lic` をプロジェクトのルートに配置するか、プログラムでライセンスを設定してください。 |
 | テスト用HTMLファイル | 参照できるフォルダーにシンプルな `input.html` を保存します。例: `./samples/input.html` |
 | 基本的なPython知識 | このチュートリアルは、コマンドラインからスクリプトを実行できることを前提としています。 |
@@ -160,8 +156,3 @@ Number of processed resources: 4
 - [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for JavaでURLからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for JavaでストリームからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

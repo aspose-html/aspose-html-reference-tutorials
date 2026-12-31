@@ -37,10 +37,6 @@ title: Cara mengonversi HTML ke Markdown dalam Python dan mengekstrak tautan ser
 url: /id/python/general/how-to-convert-html-to-markdown-in-python-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi HTML ke Markdown di Python dan mengekstrak tautan serta paragraf
 
 Jika Anda perlu **convert HTML to markdown** di Python, tutorial ini menunjukkan solusi siap‑jalankan. Baik Anda sedang membangun generator static‑site atau mengumpulkan dokumentasi, Anda akan belajar cara mengekstrak tautan dari HTML, mengekstrak paragraf dari HTML, dan menyimpan HTML sebagai markdown dengan kontrol yang tepat atas output.
@@ -51,13 +47,13 @@ Anda akan menyelesaikan panduan dengan skrip lengkap yang membaca file HTML, mem
 
 * Python 3.8 atau yang lebih baru terpasang.
 * Lisensi aktif Aspose.HTML untuk Python (versi percobaan gratis dapat digunakan untuk evaluasi).
-* `pip install aspose-html` untuk menginstal SDK.
+* `pip install aspose-html-net` untuk menginstal SDK.
 * File HTML contoh (`sample.html`) yang berada di folder yang dapat Anda referensikan.
 
 Jika Anda belum menginstal SDK, jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Langkah 1: Muat dokumen HTML yang ingin Anda konversi
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

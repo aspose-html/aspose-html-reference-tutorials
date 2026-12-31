@@ -22,10 +22,6 @@ title: كيفية استخدام المعالج في Aspose.HTML – تحميل 
 url: /ar/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام المعالج في Aspose.HTML – تحميل HTML، حفظ كملف ZIP
 
 هل تساءلت يومًا **كيفية استخدام المعالج** عند سحب صفحة ويب إلى تطبيق .NET الخاص بك؟ ربما جرّبت `HtmlDocument.Open` وحصلت على الـ HTML، لكن الصور وملفات CSS والخطوط اختفت كأنها في الهواء. هذه مشكلة شائعة—فالموارد تُفقد ما لم تخبر Aspose.HTML بما يجب فعله بها.  
@@ -175,8 +171,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **استكشاف ميزات Aspose.HTML الأخرى:** تحويل PDF، تعديل DOM، أو العرض بدون رأس.
 
 هل لديك أسئلة حول حالة استخدام معينة—ربما تحتاج إلى الحفاظ على JavaScript أو التعامل مع صفحات محمية بالمصادقة؟ اترك تعليقًا أدناه؛ سأكون سعيدًا بالغوص أعمق. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

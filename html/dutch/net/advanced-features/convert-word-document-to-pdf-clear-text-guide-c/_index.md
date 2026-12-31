@@ -68,10 +68,6 @@ title: Word-document naar PDF converteren – Duidelijke tekstgids (C#)
 url: /nl/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document naar PDF converteren – Duidelijke tekstgids (C#)
 
 Heb je ooit moeten **Word-document naar PDF converteren** en je afgevraagd waarom de resulterende tekst soms een beetje wazig lijkt? Je bent niet de enige. In veel projecten ziet de PDF er op het scherm goed uit, maar verliest hij scherpte op high‑DPI monitoren of bij afdrukken. Het goede nieuws? Een kleine aanpassing in de renderopties kan de helderheid van PDF‑tekst drastisch verbeteren.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [SVG naar PDF converteren in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/java/converting-epub-to-pdf/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 將 EPUB 轉換為 JPG
 
 在本分步指南中，您將學會使用功能強大的 Aspose.HTML for Java 函式庫 **將 epub 轉換為 jpg** 圖片。無論您是要建置電子書閱讀器、為數位圖書館產生縮圖，或是需要擷取頁面級別的圖形，本教學都會從前置條件說明到最終的轉換呼叫，完整帶領您完成整個流程。
@@ -95,23 +91,6 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 - **缺少字型** – 確認嵌入字型可被存取；Aspose.HTML 會自動抽取嵌入字型，若使用自訂字型則需將其加入 classpath。  
 - **圖片方向不正確** – 檢查來源 EPUB 的 CSS；必要時可使用標準 Java 圖片函式庫在轉換後旋轉圖片。
 
-## 常見問答 (FAQs)
-
-### Aspose.HTML for Java 可以免費使用嗎？
-Aspose.HTML for Java 為商業函式庫，但您可透過 [免費試用](https://releases.aspose.com/) 進行體驗。
-
-### 能否使用 Aspose.HTML for Java 轉換其他檔案格式？
-可以，Aspose.HTML for Java 支援多種格式的轉換，包括 HTML、EPUB 等。
-
-### 如何取得 Aspose.HTML for Java 的臨時授權？
-您可從 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
-
-### 有沒有完整的 Aspose.HTML for Java 文件資源？
-有，請參閱 [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/)。
-
-### 在哪裡可以購買 Aspose.HTML for Java 的正式授權？
-您可於 [此處](https://purchase.aspose.com/buy) 購買正式授權。
-
 ## 其他常見問答
 
 **Q: 可以為每頁指定自訂圖片尺寸嗎？**  
@@ -126,6 +105,21 @@ A: 完全可以。建立 `ImageSaveOptions` 時使用 `ImageFormat.Png` 即可�
 **Q: API 是否支援只轉換選定的頁面？**  
 A: 可以透過 `options.setPageIndex(startIndex)` 與 `options.setPageCount(count)` 來限制轉換範圍。
 
+**Q: Aspose.HTML for Java 可以免費使用嗎？**  
+A: Aspose.HTML for Java 為商業函式庫，但您可透過 [免費試用](https://releases.aspose.com/) 進行體驗。
+
+**Q: 能否使用 Aspose.HTML for Java 轉換其他檔案格式？**  
+A: 可以，Aspose.HTML for Java 支援多種格式的轉換，包括 HTML、EPUB 等。
+
+**Q: 如何取得 Aspose.HTML for Java 的臨時授權？**  
+A: 您可從 [此處](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
+
+**Q: 有沒有完整的 Aspose.HTML for Java 文件資源？**  
+A: 有，請參閱 [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/)。
+
+**Q: 在哪裡可以購買 Aspose.HTML for Java 的正式授權？**  
+A: 您可於 [此處](https://purchase.aspose.com/buy) 購買正式授權。
+
 ---
 
 **結論**
@@ -139,10 +133,3 @@ A: 可以透過 `options.setPageIndex(startIndex)` 與 `options.setPageCount(cou
 **最後更新：** 2026-03-24  
 **測試環境：** Aspose.HTML for Java 23.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

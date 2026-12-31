@@ -30,10 +30,6 @@ title: 使用 Aspose.HTML 在 Python 中將 HTML 轉換為 Markdown
 url: /zh-hant/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 Python 中將 HTML 轉換為 Markdown
 
 有沒有曾經需要 **convert html to markdown**，卻不確定哪個函式庫能提供細緻的控制？你並不孤單。無論你是為靜態網站生成器抓取內容，或是從舊系統抽取文件，將 HTML 轉換成乾淨的 Markdown 常常是一大痛點。
@@ -42,12 +38,10 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-with-aspose-html
 
 ---
 
-![Diagram of convert html to markdown workflow using Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "convert html to markdown workflow")
-
 ## 你需要的環境
 
 - Python 3.8+（此程式碼在 3.9、3.10 以及更新版本皆可執行）
-- `aspose.html` 套件 – 透過 `pip install aspose-html` 安裝
+- `aspose.html` 套件 – 透過 `pip install aspose-html-net` 安裝
 - 文字編輯器或 IDE（VS Code、PyCharm，或是傳統的記事本）
 
 就這樣。無需外部服務，亦不需要雜亂的正則表達式。讓我們直接進入程式碼。
@@ -57,7 +51,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-in-python-with-aspose-html
 首先，從 PyPI 取得此函式庫。開啟終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安裝完成後，匯入我們需要的類別：
@@ -186,8 +180,3 @@ print(f"✅ Markdown saved to {output_path}")
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 轉 HTML（Java）- 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Convert HTML to PDF in Java – Complete High‑Quality Guide
 url: /java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-high-quality-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF in Java – Complete High‑Quality Guide
 
 Ever needed to **convert HTML to PDF** but worried the result would look fuzzy or miss a font? You're not the only one. Whether you're turning a web report into a printable invoice or archiving a blog post for compliance, getting a crisp, professional PDF matters.
@@ -226,17 +222,10 @@ Next steps? Try adding a **header/footer** with page numbers, or experiment with
 
 Got more questions about Aspose.HTML, PDF/A compliance, or performance tuning? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

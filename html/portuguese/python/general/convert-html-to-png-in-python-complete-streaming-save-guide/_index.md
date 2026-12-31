@@ -29,10 +29,6 @@ title: Converter HTML para PNG em Python – Guia Completo de Salvamento em Stre
 url: /pt/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PNG em Python – Guia Completo de Salvamento em Streaming
 
 Já se perguntou **como converter HTML para PNG em Python** sem criar um arquivo temporário no disco? Neste tutorial vamos guiá‑lo pelos passos exatos para **converter HTML para PNG** usando o recurso de salvamento em streaming, para que você possa **escrever PNG em arquivo** de forma rápida e limpa. Seja transformando uma página de relatório enorme em uma imagem ou precisando de uma miniatura para uma pré‑visualização web, a técnica funciona para documentos HTML de qualquer tamanho.
@@ -56,7 +52,7 @@ Não é necessária experiência prévia com bibliotecas de conversão de imagen
 Antes de podermos **convert HTML to PNG**, precisamos de uma biblioteca que entenda a renderização de HTML e possa gerar imagens raster. Neste exemplo, usaremos **Aspose.HTML for Python via .NET**, que oferece a classe `Converter` com suporte integrado a streaming.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Se você está em um ambiente restrito (por exemplo, AWS Lambda), considere usar uma imagem Docker enxuta que já contenha as dependências nativas. Isso evita que você lute contra erros de tempo de execução mais tarde.
@@ -202,8 +198,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Usar Aspose para Renderizar HTML em PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML para PNG Java - Converter HTML em PNG com Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Como Renderizar HTML em PNG com Aspose – Guia Completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

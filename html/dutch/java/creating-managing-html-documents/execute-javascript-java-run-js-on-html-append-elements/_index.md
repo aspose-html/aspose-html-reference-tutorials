@@ -23,10 +23,6 @@ title: Voer JavaScript Java uit – Voer JS uit op HTML & Voeg elementen toe
 url: /nl/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript uitvoeren met Java – JS uitvoeren op HTML & Elementen toevoegen
 
 Heb je je ooit afgevraagd hoe je **JavaScript Java** kunt uitvoeren zonder een browser te starten? Misschien heb je een HTML‑rapport dat je ter plekke wilt aanpassen, of wil je simpelweg programmatic een `<p>`‑tag toevoegen vanuit je Java‑backend. Het goede nieuws is dat je geen zware engine zoals Node.js nodig hebt—Aspose.HTML biedt je een lichtgewicht `ScriptEngine` die JavaScript direct tegen een `HTMLDocument` uitvoert.  
@@ -199,8 +195,6 @@ Als je CSS‑lay‑outberekeningen of daadwerkelijke weergave nodig hebt, heb je
 
 ## Visueel overzicht
 
-![Werkstroomdiagram JavaScript uitvoeren met Java](https://example.com/execute-js-java.png "Execute JavaScript Java diagram dat document laden → script engine → DOM-modificatie → output")
-
 *Afbeeldings‑alt‑tekst:* *werkstroomdiagram JavaScript uitvoeren met Java dat de stappen toont om JavaScript op HTML uit te voeren en een element aan de body toe te voegen.*
 
 ## Conclusie
@@ -210,8 +204,3 @@ We hebben zojuist laten zien hoe je **JavaScript Java** code kunt **run javascri
 Als je klaar bent om verder te verkennen, probeer dan een externe URL te laden, CSS‑klassen te manipuleren, of zelfs een volledig extern scriptbestand te evalueren. Hetzelfde patroon—laden → binden → evalueren → verifiëren—zal je goed van dienst zijn voor elke DOM‑gerichte automatiseringstaak.
 
 Heb je meer vragen over **run js from java** of heb je hulp nodig bij het opschalen van deze aanpak? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

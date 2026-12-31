@@ -53,10 +53,8 @@ schemas:
     question: Can I convert multiple HTML files in one go?
   - answer: Swap `MarkdownSaveOptions.Formatter.GIT` with `MarkdownSaveOptions.Formatter.GITHUB`.
     question: What if I need GitHub flavored markdown instead?
-  - answer: 'Aspose offers a 30‑day evaluation license. For production you’ll need
-      a paid license, but the API itself is stable and well‑documented. --- ## Conclusion
-      We’ve just shown you how to **convert HTML to markdown** in Python, leveraging
-      a robust **python html markdown library** and configuring it for **'
+  - answer: Aspose offers a 30‑day evaluation license. For production you’ll need
+      a paid license, but the API itself is stable and well‑documented.
     question: Is there a free tier for Aspose.HTML?
   type: FAQPage
 tags:
@@ -66,10 +64,6 @@ tags:
 title: 使用 Python 将 HTML 转换为 Markdown – 完整指南
 url: /zh/python/general/convert-html-to-markdown-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python 将 HTML 转换为 Markdown – 完整指南
 
@@ -102,7 +96,7 @@ url: /zh/python/general/convert-html-to-markdown-with-python-complete-guide/
 首先，你需要为转换提供动力的 **python html markdown library**。该包通过 `pip` 分发，并封装了强大的 Aspose.HTML .NET 引擎。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **此步骤的重要性：** 没有此库，你将不得不自行编写 HTML 解析器，既容易出错又耗时。Aspose 能自动处理嵌套表格、内联样式以及不规范标签等边缘情况。
@@ -309,8 +303,3 @@ python convert_html_to_md.py YOUR_DIRECTORY/input.html YOUR_DIRECTORY/output.md
 - [Markdown 转 HTML（Java） - 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

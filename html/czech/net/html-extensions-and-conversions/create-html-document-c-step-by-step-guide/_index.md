@@ -22,10 +22,6 @@ title: Vytvoření HTML dokumentu v C# – krok za krokem
 url: /cs/net/html-extensions-and-conversions/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu C# – krok za krokem průvodce
 
 Už jste někdy potřebovali **create HTML document C#** a během okamžiku jej převést do PDF? Nejste v tom sami – vývojáři, kteří vytvářejí zprávy, faktury nebo e‑mailové šablony, si často kladou stejnou otázku. Dobrou zprávou je, že s Aspose.HTML můžete během několika řádků vytvořit HTML soubor, stylovat jej programově pomocí CSS a **render HTML to PDF**.
@@ -230,8 +226,3 @@ Pokud vám tento postup vyhovuje, můžete nyní experimentovat s:
 Možnosti jsou neomezené – jakmile máte pipeline HTML‑to‑PDF nastavenou, můžete automatizovat faktury, zprávy nebo dokonce dynamické e‑knihy, aniž byste museli využívat služby třetích stran.
 
 *Připraveni posunout se dál? Pořiďte si nejnovější verzi Aspose.HTML, vyzkoušejte různé CSS vlastnosti a podělte se o své výsledky v komentářích. Šťastné programování!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

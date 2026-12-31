@@ -8,10 +8,6 @@ url: /ja/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法
 
 ## はじめに
@@ -152,32 +148,23 @@ Aspose.HTML for Java は、開発者が Java を使用してプログラムで H
 ### Where can I find support for Aspose.HTML?
 サポートは Aspose フォーラム [here](https://forum.aspose.com/c/html/29) で受けられます。
 
-## よくある質問
+### 既存の HTML ファイルを編集できますか（新規作成ではなく）？
+もちろんです。`new HTMLDocument("input.html")` でファイルを読み込み、上記の例と同様に DOM を操作できます。
 
-**Q: 既存の HTML ファイルを編集できますか（新規作成ではなく）？**  
-A: もちろんです。`new HTMLDocument("input.html")` でファイルを読み込み、上記の例と同様に DOM を操作できます。
+### 要素に複数のカスタム属性を追加するには？
+異なる属性名で `setAttribute` を繰り返し呼び出します。例: `p.setAttribute("class", "myClass");`。
 
-**Q: 要素に複数のカスタム属性を追加するには？**  
-A: 異なる属性名で `setAttribute` を繰り返し呼び出します。例: `p.setAttribute("class", "myClass");`。
+### プログラムで CSS スタイルを挿入できますか？
+はい。`document.createElement("style")` で `<style>` 要素を作成し、テキストコンテンツを設定して `<head>` に追加します。
 
-**Q: プログラムで CSS スタイルを挿入できますか？**  
-A: はい。`document.createElement("style")` で `<style>` 要素を作成し、テキストコンテンツを設定して `<head>` に追加します。
+### Aspose.HTML は HTML5 要素をサポートしていますか？
+ライブラリは `<section>`、`<article>`、`<canvas>` などの最新 HTML5 タグを完全にサポートします。
 
-**Q: Aspose.HTML は HTML5 要素をサポートしていますか？**  
-A: ライブラリは `<section>`、`<article>`、`<canvas>` などの最新 HTML5 タグを完全にサポートします。
-
-**Q: 最適な互換性のために推奨される Java バージョンは？**  
-A: Java 11 以降が Aspose.HTML for Java の最も安定したランタイムを提供します。
+### 最適な互換性のために推奨される Java バージョンは？
+Java 11 以降が Aspose.HTML for Java の最も安定したランタイムを提供します。
 
 ---
 
 **最終更新日:** 2026-02-12  
 **テスト環境:** Aspose.HTML for Java 24.11 (執筆時点での最新)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

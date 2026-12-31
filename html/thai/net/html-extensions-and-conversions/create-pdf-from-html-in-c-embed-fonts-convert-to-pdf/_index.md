@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML ด้วย C# – ฝังฟอน
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ใน C# – ฝังฟอนต์ & แปลงเป็น PDF
 
 เคยต้องการ **สร้าง PDF จาก HTML** แต่ไม่แน่ใจว่าจะทำให้ฟอนต์ที่กำหนดเองคมชัดได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อนำเนื้อหาเว็บไปสู่รูปแบบที่พิมพ์ได้ ข่าวดีคือ Aspose.HTML ทำให้เรื่องนี้ง่ายดาย: คุณสามารถฝังเว็บ‑ฟอนต์, แปลง HTML เป็น PDF, และแม้กระทั่ง **บันทึก HTML เป็น PDF** ด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -237,8 +233,3 @@ class FontStyleDemo
 <img src="assets/create-pdf-from-html-diagram.png" alt="Create PDF from HTML example with embedded font">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

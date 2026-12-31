@@ -24,10 +24,6 @@ title: Wie man Antialiasing beim Rendern von HTML nach PNG in C# aktiviert
 url: /de/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Antialiasing beim Rendern von HTML zu PNG in C# aktiviert
 
 Haben Sie sich jemals gefragt, **wie man Antialiasing** aktiviert, wenn Sie eine Webseite in ein Bitmap umwandeln? Das ist ein häufiges Stolperstein für alle, die versucht haben, scharfe Screenshots aus HTML unter Linux oder Windows zu erzeugen. In diesem Leitfaden führen wir Sie durch ein komplettes, sofort ausführbares Beispiel, das HTML mit glatten Kanten und Text‑Hinting mithilfe der Aspose.HTML‑Bibliothek zu PNG rendert.
@@ -159,8 +155,6 @@ Der Code‑Block oben folgt bereits diesen fünf Schritten, sodass Sie ihn wört
 
 Nach dem Ausführen des Programms sollten Sie eine Datei namens `hinted.png` in Ihrem Projektordner sehen. Das Bild wird 800 × 200 px groß sein, mit dem Satz *„Hinted text looks sharper on Linux.“* in einem sauberen, antialiased Stil gerendert. Vergleichen Sie es mit einer Version, die mit `UseAntialiasing = false` gerendert wurde; der Unterschied ist besonders bei diagonalen Strichen und kleinen Schriftgrößen sichtbar.
 
-![Beispiel für das Aktivieren von Antialiasing](placeholder.png)
-
 *Der obige Screenshot (Platzhalter) zeigt die glatten Kanten, die Sie erhalten, wenn Antialiasing und Hinting aktiviert sind.*
 
 ## Fazit
@@ -168,8 +162,3 @@ Nach dem Ausführen des Programms sollten Sie eine Datei namens `hinted.png` in 
 Wir haben **wie man Antialiasing** beim Rendern von HTML zu PNG in C# aktiviert, **HTML zu PNG rendert**, gezeigt, wie man **einen Absatz zu HTML hinzufügt**, und den **Erstellungsprozess eines HTML‑Dokuments in C#** mit Aspose.HTML durchgegangen. Das vollständige, ausführbare Beispiel beweist, dass Sie mit nur wenigen Codezeilen hochqualitative Bilder erzeugen können, und die zusätzlichen Tipps behandeln die typischen Fallstricke, die auf verschiedenen Plattformen auftreten können.
 
 Bereit für den nächsten Schritt? Versuchen Sie, den Absatz durch eine komplexe Tabelle zu ersetzen, experimentieren Sie mit SVG‑Grafiken oder erhöhen Sie die DPI für druckfertige Ausgaben. Das gleiche Muster gilt – Dokument erstellen, Rendering konfigurieren
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: PDF létrehozása HTML‑ből Java‑ban – Teljes Aspose.HTML útmutat�
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből Java‑ban – Teljes Aspose.HTML útmutató
 
 Gondoltad már, hogyan **hozz létre PDF‑t HTML‑ből** anélkül, hogy a kusza CSS rendereléssel vagy harmadik fél webszolgáltatásaival kellene küzdened? Nem vagy egyedül. Sok vállalati alkalmazásban dinamikus HTML‑jelentést kell nyomtatható PDF‑vé alakítani, és ezt megbízhatóan megvalósítani olyan, mintha egy unikornist próbálnál elkapni.  
@@ -228,8 +224,6 @@ Ezek a finomhangolások azt mutatják, hogy a **convert html to pdf** nem csak e
 
 Az alábbi egyszerű diagram összefoglalja a HTML fájlból PDF fájlba történő átalakítás folyamatát az Aspose.HTML használatával.
 
-![Diagram showing create pdf from html flow](https://example.com/images/html-to-pdf-flow.png "Diagram showing create pdf from html flow")
-
 *Kép alternatív szöveg:* **Diagram showing create pdf from html flow** – bemutatja a HTML olvasásának, az erőforrások feldolgozásának és a PDF írásának lépéseit.
 
 ## Az eredmény tesztelése
@@ -275,8 +269,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML konvertálása PDF‑re Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑to‑PDF Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

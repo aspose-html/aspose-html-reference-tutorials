@@ -53,10 +53,6 @@ title: Utwórz PDF z HTML w C# – Kompletny przewodnik programistyczny
 url: /pl/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z HTML w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **utworzyć PDF z HTML** bez walki z dziesiątką narzędzi wiersza poleceń? Nie jesteś sam. Większość programistów napotyka ten problem, gdy muszą przekształcić dynamiczną stronę internetową w raport do wydrukowania, fakturę lub pobierany broszurę.
@@ -229,8 +225,6 @@ W C# możesz także podzielić HTML na sekcje i wywoływać `AddPdfPages` wielok
 
 Po uruchomieniu przykładu otwórz `output.pdf` dowolnym przeglądarką PDF. Powinieneś zobaczyć wierne odwzorowanie `input.html` — nagłówki, akapity i obrazy (jeśli są) rozmieszczone na stronach A4. Rozmiar pliku zazwyczaj waha się od 50 KB dla czystego tekstu do kilku setek kilobajtów dla stron z dużą ilością obrazów.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Powyższy zrzut ekranu pokazuje prostą stronę HTML przekształconą w czysty PDF.*
 
 ## Podsumowanie i dalsze kroki
@@ -242,8 +236,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz PDF z HTML – Przewodnik krok po kroku w C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Konwertuj HTML do PDF w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Utwórz dokument HTML ze stylowanym tekstem i wyeksportuj do PDF – Pełny przewodnik](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

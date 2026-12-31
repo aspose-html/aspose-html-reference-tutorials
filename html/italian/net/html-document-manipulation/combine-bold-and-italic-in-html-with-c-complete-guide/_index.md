@@ -23,10 +23,6 @@ title: Combina Grassetto e Corsivo in HTML con C# – Guida Completa
 url: /it/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unire Grassetto e Corsivo in HTML con C# – Guida Completa
 
 Ti è mai capitato di dover **unire grassetto e corsivo** in uno snippet HTML ma non sapevi come farlo programmaticamente? Non sei l'unico: molti sviluppatori incontrano questo ostacolo quando generano email o report dinamici. La buona notizia è che, con poche righe di C# e la libreria Aspose.HTML, puoi applicare uno stile di carattere combinato grassetto‑e‑corsivo a qualsiasi documento e poi **salvare l'HTML modificato** per usi futuri.
@@ -40,8 +36,6 @@ In questo tutorial percorreremo l'intero processo: caricare un piccolo frammento
 - Un editor di testo o IDE (Visual Studio, VS Code, Rider—quello che preferisci)  
 
 Nessuna altra dipendenza. Se hai già un progetto, aggiungi semplicemente il pacchetto NuGet e sei pronto.
-
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
 
 *Testo alternativo dell'immagine: unire grassetto e corsivo*
 
@@ -192,8 +186,3 @@ Ora sai come **unire grassetto e corsivo** in un documento HTML usando C#. Caric
 Qual è il prossimo passo? Prova a sperimentare con altri valori di `WebFontStyle`—`Underline`, `StrikeThrough`, o anche classi CSS personalizzate—per ampliare il tuo toolkit di styling. Potresti anche esplorare le funzionalità di gestione immagini o conversione PDF di Aspose.HTML per trasformare lo stesso documento stilizzato in un PDF al volo.
 
 Hai domande o un caso limite difficile? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Aspose.HTML का उपयोग करके Python में HTML क
 url: /hi/python/general/convert-html-to-markdown-with-aspose-html-in-python-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ Python में HTML को Markdown में बदलें
 
 क्या आपने कभी सोचा है कि **convert html to markdown** को regex और edge cases की परेशानियों के बिना कैसे किया जाए? आप अकेले नहीं हैं। जब आपको वेब लेख, दस्तावेज़ या ईमेल टेम्पलेट को साफ़ Markdown में बदलना हो, तो एक भरोसेमंद लाइब्रेरी मैन्युअल काम में घंटों बचा सकती है। इस ट्यूटोरियल में हम Aspose.HTML for Python का उपयोग करके **save html as markdown** करेंगे—कोई बाहरी टूल नहीं, सिर्फ कुछ लाइनों का कोड।
@@ -81,7 +77,7 @@ Aspose.HTML के साथ कोई पूर्व अनुभव आवश
 
 1. Python 3.8 या उससे नया संस्करण स्थापित हो।
 2. Aspose.HTML for Python का सक्रिय लाइसेंस (फ़्री ट्रायल अधिकांश प्रयोगों के लिए काम करता है)।
-3. `pip install aspose-html` आपके वर्चुअल एन्वायरनमेंट में चलाया गया हो।
+3. `pip install aspose-html-net` आपके वर्चुअल एन्वायरनमेंट में चलाया गया हो।
 4. वह HTML फ़ाइल जिसे आप Markdown में बदलना चाहते हैं (हम इसे `article.html` कहेंगे)।
 
 यदि इनमें से कोई भी चीज़ गायब है, तो अभी रुकें और सेटअप कर लें—अन्यथा बाद में इम्पोर्ट एरर मिलेंगे।
@@ -91,7 +87,7 @@ Aspose.HTML के साथ कोई पूर्व अनुभव आवश
 सबसे पहले लाइब्रेरी को PyPI से प्राप्त करें और आवश्यक क्लासेस को इम्पोर्ट करें।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -272,8 +268,3 @@ html_doc = HTMLDocument.from_string(html_string)
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown को HTML Java में बदलें - Aspose.HTML के साथ](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

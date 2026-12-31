@@ -25,10 +25,6 @@ title: HTML zipelése C#‑ban – HTML mentése ZIP‑be
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljuk be a HTML-t ZIP-be C#‑ban – HTML mentése ZIP-be
 
 A HTML ZIP‑be csomagolása C#‑ban gyakori igény, ha weboldalakat szeretnénk offline használatra csomagolni. Akár egyetlen oldalt és annak képeit, akár egy teljes webhelyet exportálunk, az **HTML ZIP‑be mentése** minden fájlt rendezett és hordozható formában tart. Ebben az útmutatóban egy teljes, azonnal futtatható megoldáson keresztül vezetünk végig, amely nemcsak a HTML‑markupt csomagolja be, hanem minden hivatkozott erőforrást közvetlenül az archívumba stream‑eli.
@@ -223,8 +219,3 @@ image.png
 Ha kicsomagolod a fájlt és megnyitod az `index.html`‑t egy böngészőben, a kép helyesen jelenik meg, mivel a relatív útvonal megmaradt.
 
 ## Gyakran feltett kérdések
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Convert HTML to Image in C# – Complete Guide
 url: /net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Image in C# – Complete Guide
 
 Ever needed to **convert HTML to image** for a dashboard thumbnail, an email preview, or a PDF report? It’s a scenario that pops up more often than you’d expect, especially when you’re dealing with dynamic web content that must be embedded somewhere else.  
@@ -180,8 +176,3 @@ You now have a solid, end‑to‑end solution to **convert HTML to image** in C#
 From simple screenshots to automated report generation, this technique scales nicely. Next, try experimenting with other output formats like JPEG or BMP, or integrate the code into an ASP.NET Core API that returns the PNG directly to callers. The possibilities are practically endless.
 
 Happy coding, and may your rendered images always look pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: تحويل html إلى pdf java باستخدام fixed thread pool
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل html إلى pdf java باستخدام مجموعة مؤشرات ثابتة
 
 إذا كنت بحاجة إلى **convert html to pdf java** وكان البرنامج النصي أحادي‑الخيط الحالي يتعطل عند التعامل مع عشرات الملفات، فأنت في المكان الصحيح. في العديد من التطبيقات الموجهة للويب، نقوم بإنشاء دفعة من تقارير HTML التي يجب أرشفتها أو إرسالها بالبريد الإلكتروني أو تخزينها كملفات PDF للامتثال. من خلال الاستفادة من **fixed thread pool java**، يمكنك **معالجة الملفات بشكل متوازي**، مما يقلل وقت التحويل بشكل كبير مع الحفاظ على استهلاك الذاكرة بشكل متوقع.
@@ -88,6 +84,7 @@ url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## كيف تحسن مجموعة المؤشرات الثابتة سرعة التحويل؟
 تحدد مجموعة المؤشرات الثابتة عدد الخيوط النشطة إلى عدد معروف، مما يسمح لنظام التشغيل بجدولة وقت المعالج بفعالية. كل خيط يعالج تحويلًا واحدًا، لذا يمكن تشغيل عدة ملفات في وقت واحد دون تحميل زائد على المعالج. على خادم بثماني نوى، ضبط حجم المجموعة إلى ثمانية يمكن أن يقلل الوقت الإجمالي للمعالجة حتى 80 % مقارنةً بحلقة أحادية الخيط.
@@ -164,7 +161,7 @@ if (!finished) {
 - **الاكتشاف الديناميكي:** استبدل المصفوفة الثابتة بـ `Files.list(Paths.get("YOUR_DIRECTORY"))` وصّف للملفات ذات الامتداد `*.html`.
 
 ## مثال كامل قابل للتنفيذ
-فيما يلي البرنامج الكامل الذي يمكنك لصقه في بيئة تطوير وتشغيله فورًا. جميع العناصر النائبة (`CODE_BLOCK_PLACEHOLDER_X_END`) تتطابق مع المقاطع المعروضة في الخطوات السابقة.
+فيما يلي البرنامج الكامل الذي يمكنك لصقه في بيئة تطوير وتشغيله فورًا.
 
 ```java
 import com.aspose.html.*;
@@ -244,8 +241,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![مخطط يوضح مجموعة مؤشرات ثابتة تتعامل مع مهام تحويل HTML إلى PDF بشكل متوازي](image-placeholder.png "مخطط مجموعة مؤشرات ثابتة java")
-
 *نص بديل الصورة:* “مخطط مجموعة مؤشرات ثابتة java يوضح مهام تحويل html إلى pdf المتوازية”
 
 ## أسئلة متكررة
@@ -276,11 +271,3 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java Thread Pool Tutorial Convert Multiple Html Files To Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf In Java Quick Step By Step Guide](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

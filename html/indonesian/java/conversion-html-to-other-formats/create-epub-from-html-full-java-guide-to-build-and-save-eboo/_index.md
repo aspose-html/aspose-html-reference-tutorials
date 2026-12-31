@@ -25,10 +25,6 @@ title: Buat EPUB dari HTML – Panduan Java Lengkap untuk Membuat dan Menyimpan 
 url: /id/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat EPUB dari HTML – Tutorial Java Lengkap
 
 Pernah perlu **create EPUB from HTML** tetapi tidak yakin pustaka mana yang harus dipilih? Anda bukan satu‑satunya—banyak pengembang mengalami hal yang sama saat mengubah konten web menjadi e‑book. Kabar baiknya, dengan Aspose.HTML for Java Anda dapat mengonversi HTML ke EPUB, menambahkan gambar sampul EPUB, dan akhirnya **save EPUB file** dengan hanya beberapa baris kode.
@@ -85,8 +81,6 @@ Styling menentukan kualitas pengalaman membaca. Anda dapat **add cover image epu
 Gambar sampul akan digunakan oleh sebagian besar e‑reader sebagai thumbnail buku. Pastikan ukurannya setidaknya 1400 × 2100 piksel untuk tampilan optimal.
 
 ![Sampul eBook contoh – create EPUB from HTML](/images/epub-cover.png "Gambar sampul untuk tutorial create EPUB from HTML")
-
-*Teks alt gambar mencakup kata kunci utama untuk membantu SEO.*
 
 ## Langkah 4 – Atur Metadata (Judul, Penulis, Bahasa)
 
@@ -191,8 +185,3 @@ Sekarang Anda dapat mengotomatisasi pembuatan e‑book untuk dokumentasi, tutori
 - Gabungkan pendekatan ini dengan pipeline CI/CD sehingga setiap rilis secara otomatis mengirim EPUB yang diperbarui.
 
 Silakan ubah kode, ganti dengan aset Anda sendiri, dan biarkan imajinasi Anda mengalir bebas. Selamat membangun e‑book!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

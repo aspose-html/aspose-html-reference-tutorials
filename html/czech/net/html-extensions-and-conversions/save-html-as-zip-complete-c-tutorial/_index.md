@@ -23,10 +23,6 @@ title: Uložit HTML jako ZIP – kompletní C# tutoriál
 url: /cs/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML jako ZIP – Kompletní C# tutoriál
 
 Už jste se někdy zamýšleli, jak **uložit HTML jako ZIP** bez používání nástrojů třetích stran? Nejste sami. Mnoho vývojářů potřebuje archivovat kompletní webovou stránku—včetně obrázků, CSS a skriptů—aby ji mohli distribuovat, uložit nebo později analyzovat. Dobrá zpráva? S Aspose.HTML to můžete provést programově a trik spočívá v **vlastním resource handleru**, který zapisuje každý stažený asset přímo do ZIP položky.
@@ -216,8 +212,3 @@ Nyní máte plně funkční metodu k **uložení HTML jako ZIP** pomocí **vlast
 Co dál? Zkuste vyměnit `FileStream` za `MemoryStream`, abyste ZIP vrátili přímo z ASP.NET Core API endpointu. Nebo experimentujte s post‑processingem extrahovaného CSS — například spusťte minifikátor před uložením archivu. Možnosti jsou prakticky neomezené a základní koncept zůstává stejný: nechte Aspose.HTML stahovat a nechte svůj handler zapisovat.
 
 Pokud narazíte na problémy, podívejte se do výstupu konzole na varování a pamatujte na výše uvedené tipy. Šťastné archivování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

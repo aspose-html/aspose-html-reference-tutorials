@@ -22,10 +22,6 @@ title: Aspose를 사용한 C#에서 HTML을 PDF로 변환하기 – 완전 가�
 url: /ko/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose를 사용해 HTML을 PDF로 변환 – 완전 가이드
 
 HTML을 **PDF로 변환**하려고 저수준 PDF 원시 요소들을 직접 다루어 본 적 있나요? 혼자만 그런 것이 아닙니다. 많은 개발자들이 인보이스, 보고서, 전자책 등을 위해 *HTML을 PDF로 저장*해야 할 때 벽에 부딪히고, 결국 휠을 다시 만들게 됩니다.  
@@ -184,8 +180,6 @@ class Program
 
 프로그램을 실행하면 친절한 확인 메시지가 출력되고 `output.pdf`가 생성됩니다. PDF를 열어 보면 깨끗한 텍스트, 부드러운 그래픽, 정확한 폰트 렌더링을 확인할 수 있습니다. 이것이 잘 튜닝된 **convert html to pdf** 파이프라인의 결과입니다.
 
-![convert html to pdf example using Aspose](https://example.com/convert-html-to-pdf.png "convert html to pdf example using Aspose")
-
 *(이미지 alt 텍스트는 SEO 요구사항을 만족시키기 위해 “convert html to pdf example using Aspose”로 고정했습니다.)*
 
 ## Common Questions & Gotchas
@@ -227,8 +221,3 @@ Aspose HTML은 *정확한* HTML/CSS 레이아웃 렌더링에 중점을 두는
 ### TL;DR
 
 Aspose HTML을 사용한 **convert html to pdf** 전체 예제를 C#으로 살펴보았습니다. HTML을 로드하고, `PdfSaveOptions`(**how to set font**, 이미지 안티앨리어싱, 텍스트 힌팅 포함)를 구성한 뒤 `Save`를 호출하면 배포용 고품질 PDF가 생성됩니다. 코드는 프로덕션 수준이며 Windows, macOS, Linux 모두에서 동작합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

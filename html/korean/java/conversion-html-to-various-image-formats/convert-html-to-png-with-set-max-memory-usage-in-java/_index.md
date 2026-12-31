@@ -22,10 +22,6 @@ title: Java에서 최대 메모리 사용량을 설정하여 HTML을 PNG로 변�
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-with-set-max-memory-usage-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 최대 메모리 사용량을 설정하여 HTML을 PNG로 변환하기
 
 대용량 페이지가 모든 RAM을 잡아먹을까 걱정하면서 **HTML을 PNG로 변환**해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 기본 변환이 메모리를 무제한으로 할당하려고 시도하기 때문에 거대한 HTML 파일을 렌더링할 때 벽에 부딪히며, 종종 `OutOfMemoryError`가 발생합니다.  
@@ -218,8 +214,3 @@ my-html2png/
 - 동일 페이지에 대해 PNG와 PDF 버전이 모두 필요할 때를 대비해 Aspose.HTML의 PDF 내보내기 기능 탐색  
 
 한 번 시도해 보고, 메모리 제한을 조정한 뒤 여러분의 환경에서 어떻게 동작하는지 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

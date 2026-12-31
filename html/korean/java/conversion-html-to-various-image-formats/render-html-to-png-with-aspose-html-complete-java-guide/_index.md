@@ -22,10 +22,6 @@ title: Aspose.HTML를 사용하여 HTML을 PNG로 렌더링 – 완전한 Java �
 url: /ko/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG – Complete Java Guide
 
 HTML을 **PNG로 렌더링**해야 하는데 어떤 API를 선택해야 할지 고민된 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서, 썸네일, 이메일 미리보기 등을 위해 웹 페이지의 픽셀‑완벽 스냅샷을 만들고자 할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.HTML for Java를 사용하면 **HTML을 PNG로 저장**하는 코드를 몇 줄만으로 구현할 수 있습니다—헤드리스 브라우저도, 외부 서비스도 필요 없습니다.
@@ -137,8 +133,3 @@ System.out.println("HTML rendered to PNG with sandbox.");
 Aspose.HTML for Java를 이용해 **HTML을 PNG로 렌더링**하는 전체 파이프라인을 살펴보았습니다: 화면 크기 정의, 사용자‑에이전트 설정, PNG 저장 옵션 구성, 그리고 단일 메서드 호출로 **HTML을 PNG로 변환**하는 과정입니다. 위에 제시된 완전한 실행 코드를 활용해 이미지 미리보기, 이메일 썸네일, 웹 콘텐츠 시각화 등 다양한 용도로 활용해 보세요.
 
 직접 HTML 페이지로 실험해 보고, 다양한 뷰포트 크기를 시도해 보며 샌드박스가 무거운 작업을 대신해 주는 것을 체험해 보시기 바랍니다. 즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

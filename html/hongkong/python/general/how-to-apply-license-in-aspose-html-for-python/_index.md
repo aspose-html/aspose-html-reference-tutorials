@@ -48,10 +48,6 @@ title: 如何在 Aspose.HTML for Python 中套用授權
 url: /zh-hant/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Python 中套用授權
 
 如果您需要在 Aspose.HTML for Python 中 **套用授權**，本指南將提供完整、可直接執行的解決方案。閱讀前兩句後，您將確切了解如何設定授權路徑，使程式庫在非試用模式下正常運作。
@@ -73,7 +69,7 @@ url: /zh-hant/python/general/how-to-apply-license-in-aspose-html-for-python/
 Aspose.HTML for Python 以 .NET 為基礎的套件形式發佈，您可透過 `pip` 安裝。請在終端機或命令提示字元中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安裝程式會下載必要的 .NET 執行時元件，並將 `aspose.html` 命名空間提供給您的 Python 程式碼使用。套件安裝只需一次，之後您即可專注於腳本中的 **套用授權**。
@@ -228,8 +224,3 @@ if __name__ == "__main__":
 - [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose HTML 將 HTML 轉換為 PDF – 非同步 Java 指南](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

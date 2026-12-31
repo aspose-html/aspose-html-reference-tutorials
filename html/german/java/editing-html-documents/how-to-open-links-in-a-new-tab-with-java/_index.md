@@ -35,10 +35,6 @@ title: Wie man Links mit Java in einem neuen Tab öffnet
 url: /de/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Links in Java in einem neuen Tab öffnet
 
 Wenn Sie **Links in einem neuen Tab** aus einer statischen HTML‑Datei öffnen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie lernen, **HTML in Java zu parsen**, **externe Links zu finden**, **target="_blank" hinzuzufügen** und **das modifizierte HTML zu speichern**, ohne Ihre IDE zu verlassen.
@@ -221,14 +217,8 @@ Experimentieren Sie gern mit verschiedenen Selektoren oder Ausgabeformaten und t
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

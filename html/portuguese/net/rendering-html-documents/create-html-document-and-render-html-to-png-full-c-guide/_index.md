@@ -24,10 +24,6 @@ title: Criar documento HTML e renderizar HTML para PNG – Guia completo em C#
 url: /pt/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento HTML e Renderizar HTML para PNG – Guia Completo em C#
 
 Já precisou **criar documento html** programaticamente e depois transformá-lo em uma imagem que você pode incorporar em um relatório? Você não está sozinho. Em muitos painéis, newsletters por e‑mail ou pipelines de testes automatizados, os desenvolvedores precisam **renderizar html para png** em tempo real.  
@@ -226,8 +222,3 @@ A partir daqui você pode explorar:
 Experimente, ajuste as dimensões, troque a marcação e veja como é fácil transformar qualquer trecho HTML em uma imagem PNG nítida. Se encontrar problemas, revise a tabela “Perguntas Frequentes” ou deixe um comentário — feliz codificação!  
 
 ![create html document rendered as PNG](images/create-html-doc.png "create html document")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

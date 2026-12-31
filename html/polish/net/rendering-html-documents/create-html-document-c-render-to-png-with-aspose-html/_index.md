@@ -24,10 +24,6 @@ title: Utwórz dokument HTML w C# – renderuj do PNG przy użyciu Aspose.Html
 url: /pl/net/rendering-html-documents/create-html-document-c-render-to-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument HTML C# – renderowanie do PNG przy użyciu Aspose.Html
 
 Czy kiedykolwiek potrzebowałeś **create HTML document C#** i zamienić go w obrazek do raportu lub miniaturki e‑maila? Nie jesteś sam. W wielu projektach .NET kończymy z fragmentami HTML, które muszą stać się PNG w locie, a robienie tego ręcznie jest uciążliwe.  
@@ -101,10 +97,6 @@ imageRenderer.Render();
 ```
 
 > **Co zobaczysz:** Po tym wywołaniu `imageRenderer` zawiera bitmapową reprezentację HTML. Możesz ją przeglądać, modyfikować lub bezpośrednio zapisać do strumienia.
-
-![create html document c# example](https://example.com/assets/create-html-document-csharp.png "create html document c# example")
-
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe dla SEO.*
 
 ## Krok 5 – Zapisz wyrenderowany obraz  
 
@@ -185,8 +177,3 @@ Teraz, gdy wiesz, jak **create HTML document C#**, **set custom font**, **render
 Śmiało eksperymentuj z różnymi czcionkami, kolorami lub nawet treścią SVG. Możliwości są praktycznie nieograniczone, gdy masz już gotowy pipeline renderowania.
 
 *Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na ulepszenia, zostaw komentarz poniżej. Będziemy kontynuować dyskusję.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

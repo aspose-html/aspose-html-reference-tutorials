@@ -61,10 +61,6 @@ url: /cs/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak používat aspose: Pokročilé techniky rozšíření CSS s Aspose.HTML pro Java
 
 ## Úvod
@@ -95,10 +91,8 @@ Třídy `Configuration`, `UserAgent`, `HTMLDocument` a `XpsDevice` jsou pro tent
 
 Třída `Configuration` je centrální objekt Aspose.HTML, který ukládá nastavení vykreslování, jako je načítání zdrojů a vkládání CSS.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Krok 1: Nastavení konfigurace
@@ -108,11 +102,9 @@ Objekt `Configuration` vám umožňuje přepínat funkce jako `setEnableJavaScri
 
 Configuration je centrální objekt, který obsahuje nastavení vykreslování, jako je povolení JavaScriptu a CSS.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Krok 2: Přístup ke službě User Agent
@@ -122,11 +114,9 @@ Služba `UserAgent` je mostem Aspose.HTML k zpracování CSS, který vám umož�
 
 UserAgent je služba, která řídí načítání zdrojů a umožňuje vkládání vlastních stylových listů.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Krok 3: Definování vlastního CSS pro okraje stránky
@@ -134,7 +124,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 Řetězec CSS je předán metodě `setUserStyleSheet`, která zajistí, že pravidla budou aplikována před vykreslením dokumentu.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +144,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Krok 4: Inicializace HTML dokumentu
 **Přímá odpověď:** Vytvořte instanci `HTMLDocument` s jednoduchým HTML úryvkem a připravenou `Configuration`; tím propojte vlastní CSS s obsahem dokumentu.  
 
 `HTMLDocument` představuje v paměti jediný HTML soubor; parsuje značky, aplikuje vložený stylový list a připravuje DOM pro vykreslení.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Krok 5: Nastavení výstupního zařízení
@@ -174,11 +160,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Zařízení abstrahuje výstupní formát, automaticky zpracovává stránkování, vkládání fontů a rasterizaci obrázků.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Krok 6: Vykreslení dokumentu
@@ -186,11 +170,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` streamuje vykreslené stránky přímo do zařízení, minimalizuje využití paměti a zajišťuje rychlou generaci i pro velké dokumenty.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Časté problémy a řešení
@@ -232,10 +214,3 @@ Nyní víte **jak používat Aspose.HTML pro Java** k aplikaci pokročilých roz
 - [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Vytvořit HTML dokument v Javě s interním CSS pomocí Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Vytvořit PDF z HTML – Nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

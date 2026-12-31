@@ -34,10 +34,6 @@ title: HTML omzetten naar Markdown met GitLab Markdown
 url: /nl/python/general/convert-html-to-markdown-with-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar Markdown converteren – Complete tutorial
 
 Heb je ooit **HTML naar markdown moeten converteren** maar wist je niet welke bibliotheek de GitLab‑geflavorde syntaxis ondersteunt? Je bent niet de enige. In veel projecten moet de markdown‑output overeenkomen met de eigenaardigheden van GitLab—tabellen, takenlijsten en fenced code blocks gedragen zich een beetje anders dan standaard CommonMark.  
@@ -58,7 +54,7 @@ In deze gids lopen we stap voor stap een volledige **html to markdown conversion
 Allereerst. Haal het pakket op van PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden. Het bespaart je later veel hoofdpijn.
@@ -128,7 +124,7 @@ Hieronder vind je het complete, zelfstandige script dat je in elk project kunt p
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys
@@ -198,8 +194,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

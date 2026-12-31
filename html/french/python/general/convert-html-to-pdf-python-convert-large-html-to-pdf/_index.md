@@ -47,10 +47,6 @@ title: convertir html en pdf python – convertir un grand html en pdf
 url: /fr/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir html en pdf python – guide complet
 
 Si vous devez **convertir html en pdf python** pour un rapport web ou une facture, ce guide vous montre comment le faire avec Aspose.HTML. Lorsque le document source contient de nombreuses ressources imbriquées, vous apprendrez également à **convertir un grand html en pdf** sans épuiser la mémoire ou atteindre les limites de récursion.
@@ -63,7 +59,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 - Python 3.8 ou une version plus récente installé  
 - Une licence active d’Aspose.HTML for Python (ou un essai gratuit)  
-- Le package `aspose-html` installé (`pip install aspose-html`)  
+- Le package `aspose-html` installé (`pip install aspose-html-net`)  
 - Un dossier contenant le fichier HTML que vous souhaitez convertir (par ex., `big.html`)  
 
 Ces exigences garantissent que le code s’exécute sous Windows, macOS ou Linux sans configuration supplémentaire.
@@ -74,7 +70,7 @@ Tout d’abord, installez la bibliothèque et importez les classes qui effectuen
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

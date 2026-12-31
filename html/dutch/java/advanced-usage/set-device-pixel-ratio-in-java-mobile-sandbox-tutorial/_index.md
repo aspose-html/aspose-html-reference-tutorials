@@ -53,10 +53,6 @@ title: Pagina-titel ophalen in Java – device pixel ratio instellen in Java san
 url: /nl/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-titel ophalen in Java – apparaat-pixelverhouding instellen in Java sandbox-tutorial
 
 Heb je ooit moeten **set device pixel ratio** tijdens het testen van een responsieve site in Java? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de pagina er perfect uitziet op desktop maar breekt op high‑DPI-telefoons. Het goede nieuws? Met de sandbox van Aspose.HTML kun je een iPhone X (of elk apparaat) emuleren rechtstreeks vanuit je Java-code—geen browser nodig.
@@ -222,8 +218,6 @@ A: Elke `Sandbox`‑instantie is geïsoleerd, maar je moet vermijden een enkele 
 
 ## Visueel overzicht
 
-![Diagram die set device pixel ratio in mobile sandbox toont](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram die set device pixel ratio in mobile sandbox toont](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *De illustratie hierboven toont de stroom van het configureren van `SandboxOptions` (inclusief **set screen width height** en **set device pixel ratio**) tot het laden van een URL en het extraheren van de title.*
@@ -247,10 +241,3 @@ Veel plezier met coderen, en moge je mobiele lay-outs altijd scherp blijven—on
 - [HTML-titel ophalen Java – pagina renderen in sandbox met schermbreedte](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Maak Aspose HTML Sandbox volledige Java-gids](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Device Pixel Ratio instellen in Java volledige gids](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

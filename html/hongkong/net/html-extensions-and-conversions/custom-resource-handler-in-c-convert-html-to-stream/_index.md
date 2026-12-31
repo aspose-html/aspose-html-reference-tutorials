@@ -27,10 +27,6 @@ title: C# 自訂資源處理程式 – 將 HTML 轉換為串流
 url: /zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的自訂資源處理程序 – 將 HTML 轉換為串流
 
 你是否曾好奇如何透過 **custom resource handler** 在記憶體中完成 HTML 轉換？你並不孤單。許多開發者在需要 *convert HTML to stream* 而不觸及檔案系統時會卡關，尤其在雲原生或沙盒環境中。
@@ -251,8 +247,3 @@ HTML saved to MemoryStream and written to output.html
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [從字串建立 HTML（C#） – 自訂資源處理程序指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

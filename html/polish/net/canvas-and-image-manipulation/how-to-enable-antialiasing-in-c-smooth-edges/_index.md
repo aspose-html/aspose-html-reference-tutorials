@@ -24,10 +24,6 @@ title: Jak włączyć antyaliasing w C# – Gładkie krawędzie
 url: /pl/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć antyaliasing w C# – Gładkie krawędzie
 
 Zastanawiałeś się kiedyś **jak włączyć antyaliasing** w rutynie rysowania w C#? Nie jesteś jedyny — programiści nieustannie walczą z ząbkowanymi liniami i rozmytym tekstem, szczególnie przy renderowaniu bogatych w UI grafik. Dobre wieści są takie, że kilka drobnych zmian właściwości może zamienić te szorstkie krawędzie w jedwabiście‑gładkie wizualizacje, a także zauważalnie poprawi **jakość renderowania tekstu**.
@@ -212,8 +208,3 @@ Gotowy na kolejny krok? Spróbuj eksperymentować z różnymi szerokościami pi�
 Miłego kodowania i ciesz się maślanie‑gładkimi wizualizacjami! 
 
 ![Zrzut ekranu antialias_demo.png pokazujący gładkie krawędzie i wyraźny tekst – jak włączyć antyaliasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

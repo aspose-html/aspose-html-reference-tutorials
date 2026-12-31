@@ -27,10 +27,6 @@ title: Jak uložit HTML s řízenou hloubkou – krok za krokem průvodce v Pyth
 url: /cs/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML s řízenou hloubkou – krok za krokem průvodce v Pythonu
 
 Ukládání HTML může být obtížné, když bojujete s obrovskými stránkami, které načítají desítky obrázků, skriptů a stylových souborů. V tomto tutoriálu vás provedeme načtením HTML dokumentu, konfigurací zpracování zdrojů a **jak omezit hloubku**, aby proces nikdy nevedl k nekonečné rekurzi.
@@ -49,7 +45,7 @@ Pokud jste někdy zírali na nafouknutý `bigpage.html` a přemýšleli, proč s
 ### Požadavky
 
 * Python 3.8 nebo novější.  
-* Balíček `aspose.html` (nainstalujte pomocí `pip install aspose-html`).  
+* Balíček `aspose.html` (nainstalujte pomocí `pip install aspose-html-net`).  
 * Ukázkový HTML soubor (`bigpage.html`) umístěný ve složce, do které můžete zapisovat.  
 
 Pokud vám něco chybí, nainstalujte to nyní — jinak kódové úryvky nebudou fungovat.
@@ -61,7 +57,7 @@ Pokud vám něco chybí, nainstalujte to nyní — jinak kódové úryvky ne
 Než budeme moci **load html document**, potřebujeme správné nástroje. Knihovna Aspose.HTML pro Python poskytuje čisté API jak pro načítání, tak pro ukládání.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

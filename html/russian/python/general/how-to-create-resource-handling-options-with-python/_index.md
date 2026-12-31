@@ -34,10 +34,6 @@ title: Как создать варианты обработки ресурсо�
 url: /ru/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать параметры обработки ресурсов с помощью Python
 
 Если вам нужно **создать параметры обработки ресурсов** для экспорта в Markdown, это руководство предоставляет полное решение. Вы увидите точно **как установить максимальную глубину обработки**, чтобы вложенные ресурсы прекращали обработку после нужного уровня.
@@ -185,8 +181,3 @@ viewer.set_logging(True)  # Enable detailed logs
 - [Как сохранить HTML в C# – Полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Как упаковать HTML в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Как создать пользовательский обработчик схемы с Aspose.HTML для Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

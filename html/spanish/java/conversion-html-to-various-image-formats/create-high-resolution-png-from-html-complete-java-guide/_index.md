@@ -73,10 +73,6 @@ title: Crear PNG de alta resolución a partir de HTML – Guía completa de Java
 url: /es/java/conversion-html-to-various-image-formats/create-high-resolution-png-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PNG de alta resolución a partir de HTML – Guía completa en Java
 
 ¿Alguna vez te has preguntado cómo **crear PNG de alta resolución** directamente desde un archivo HTML sin perder nitidez? No eres el único. Ya sea que estés generando facturas, miniaturas para una galería o recursos imprimibles, un PNG nítido puede marcar la diferencia.
@@ -277,8 +273,6 @@ Ahora que sabes **cómo establecer la resolución png** y puedes **exportar html
 * **Integrar con un servicio web** – expón la conversión como un endpoint REST, permitiendo que los clientes suban HTML y reciban un PNG de alta resolución al instante.  
 * **Explorar generación de PDF** – Aspose.HTML también te permite **convertir html a pdf** con el mismo control de DPI, útil para informes imprimibles.
 
-Cada uno de estos temas incorpora naturalmente nuestras palabras clave secundarias—**convertir html a png**, **exportar html como png** y **cómo establecer la resolución png**—para que mantengas el impulso SEO mientras amplías tus habilidades.
-
 ---
 
 ## Conclusión
@@ -290,8 +284,3 @@ Acabamos de cubrir todo lo que necesitas para **crear PNG de alta resolución** 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

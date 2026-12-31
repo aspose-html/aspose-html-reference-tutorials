@@ -24,10 +24,6 @@ title: جلب JSON جافا سكريبت في جافا باستخدام Aspose H
 url: /ar/java/message-handling-networking/fetch-json-javascript-in-java-with-aspose-html-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript في Java مع Aspose HTML – دليل كامل
 
 هل احتجت إلى **fetch json javascript** من API بعيد أثناء معالجة ملف HTML في Java؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون الجمع بين `fetch` في JavaScript على الجانب العميل وتحليل HTML على الجانب الخادم. الخبر السار؟ باستخدام Aspose.HTML for Java يمكنك تنفيذ نفس السكريبت غير المتزامن الذي تكتبه في المتصفح، ثم سحب الـ DOM الناتج إلى كود Java الخاص بك.
@@ -228,8 +224,3 @@ Injected JSON: {"userId":1,"id":1,"title":"delectus aut autem","completed":false
 *هل أنت مستعد لتجربتها؟ احصل على حزمة Aspose.HTML من Maven، ضع الشفرة في IDE الخاص بك، وشاهد الـ JSON يظهر في وحدة التحكم. إذا واجهت أي صعوبات، لا تتردد بترك تعليق—برمجة سعيدة!*
 
 ![fetch json javascript example](/images/fetch-json-javascript-demo.png "fetch json javascript demonstration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

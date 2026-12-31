@@ -21,10 +21,6 @@ title: Создание HTML‑документа в C# – Полное рук�
 url: /ru/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑документа C# – Полное руководство с пользовательским обработчиком ресурсов
 
 Когда‑нибудь задумывались, как **создать HTML‑документ C#** без записи статического файла на диск? Вы не одиноки. Многие разработчики нуждаются в генерации HTML «на лету» — например, тела писем, динамические отчёты или сервер‑сайд рендеринг — но не хотят загрязнять файловую систему.  
@@ -236,8 +232,3 @@ namespace HtmlGenerationDemo
 Что дальше? Попробуйте добавить CSS‑стили через обработчик или напрямую передать HTML в ответ ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Вы также можете передать вывод в конвертер PDF или библиотеку преобразования HTML в изображение для более сложных сценариев.
 
 Есть вопросы по работе с изображениями, асинхронному сохранению или интеграции с другими библиотеками? Оставляйте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

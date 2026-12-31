@@ -52,10 +52,6 @@ url: /sv/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar HTML till PDF Java: Ställ in sidomarginaler med Aspose.HTML
 
 I den här handledningen kommer du att upptäcka **hur man konverterar HTML till PDF Java**‑stil med Aspose.HTML för Java samtidigt som du lär dig att ange anpassade sidomarginaler, infoga sidnummer och lägga till en dokumenttitel. Vi går igenom tydliga, steg‑för‑steg‑instruktioner som du kan kopiera in i ditt eget projekt, så att du kan producera professionella PDF‑filer direkt från HTML på bara några minuter.
@@ -207,15 +203,8 @@ För djupare vägledning, konsultera den officiella [Aspose.HTML för Java-dokum
 **Testat med:** Aspose.HTML for Java 23.12  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Lägg till sidnummer med Aspose.HTML Java – Avancerad användning](/html/java/advanced-usage/)
 - [Justera PDF‑sidstorlek med Aspose.HTML för Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Hur man konverterar HTML till PDF Java – Med Aspose.HTML för Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

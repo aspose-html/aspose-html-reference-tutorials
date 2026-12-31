@@ -29,10 +29,6 @@ title: إنشاء مستند SVG في بايثون – دليل تحويل SVG �
 url: /ar/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند SVG في بايثون – دليل تحويل SVG إلى PNG
 
 هل احتجت يومًا إلى **create SVG document** في بايثون لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار، “كيف أحول رسمًا متجهيًا إلى PNG دون العبث بالأدوات الخارجية؟” الخبر السار هو أنه باستخدام Aspose.HTML للبايثون يمكنك إنشاء SVG، **save SVG file**، و**export SVG as PNG** كل ذلك في بضع أسطر من الشيفرة.
@@ -55,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 ثم قم بتثبيت حزمة Aspose.HTML:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** حزمة `aspose-html` wheel تجلب جميع الثنائيات الأصلية، لذا لن تحتاج إلى أي مكتبات نظام إضافية.
@@ -199,9 +195,6 @@ print("Custom rectangle PNG created.")
 
 هل لديك SVG غريب تواجه صعوبة معه؟ اترك تعليقًا، وسنحل المشكلة معًا. برمجة سعيدة، واستمتع بتحويل تلك المتجهات إلى PNG واضح!
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -209,8 +202,3 @@ print("Custom rectangle PNG created.")
 - [حفظ مستند SVG في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – تحويل SVG إلى صورة باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [عرض مستند SVG كـ PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

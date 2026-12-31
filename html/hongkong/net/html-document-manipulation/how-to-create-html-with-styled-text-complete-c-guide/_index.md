@@ -20,10 +20,6 @@ title: 如何建立帶樣式文字的 HTML – 完整 C# 指南
 url: /zh-hant/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 建立具樣式文字的 HTML – 完整指南
 
 有沒有想過 **如何從 C# 建立 HTML** 而不必與字串串接糾纏？你並不孤單。在許多專案中，你需要產生一小段標記——可能是電子郵件內容或動態報告——同時保持樣式乾淨且易於維護。好消息是？使用 Aspose.HTML 你可以以程式方式完成，且你將會看到 **如何套用字型** 設定、**將文字加粗斜體**，以及 **新增段落元素**，而無需離開 IDE。
@@ -231,8 +227,3 @@ A: 你可以設定 `paragraph.ClassName = "myClass"`，然後在文件的 `<head
 ![產生的 HTML 截圖，顯示加粗斜體文字 – 如何建立 html](/images/generated-html.png){alt="如何建立 html 截圖"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

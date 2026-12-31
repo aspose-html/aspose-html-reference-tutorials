@@ -61,10 +61,6 @@ url: /hu/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk az aspose-ot: Fejlett CSS kiterjesztési technikák az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -93,10 +89,8 @@ A `Configuration`, `UserAgent`, `HTMLDocument` és `XpsDevice` osztályok szüks
 A Configuration tárolja a renderelési beállításokat; a UserAgent kezeli a CSS injektálást; a HTMLDocument a DOM‑ot képviseli; az XpsDevice XPS kimenetet ír.  
 A `Configuration` osztály az Aspose.HTML központi objektuma, amely a renderelési beállításokat, például az erőforrás‑betöltést és a CSS injektálást tárolja.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## 1. lépés: A Configuration beállítása
@@ -104,11 +98,9 @@ import com.aspose.html.HTMLDocument;
 A `Configuration` objektum lehetővé teszi, hogy a `setEnableJavaScript` és a `setEnableCss` funkciókat átkapcsold, mielőtt bármely dokumentumot feldolgoznád.  
 A Configuration a központi objektum, amely a renderelési beállításokat, például a JavaScript és a CSS engedélyezését tárolja.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## 2. lépés: A User Agent szolgáltatás elérése
@@ -116,18 +108,15 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 A `UserAgent` szolgáltatás az Aspose.HTML CSS feldolgozásához való hídja, lehetővé téve a stíluslapok dinamikus hozzáadását vagy felülírását.  
 A UserAgent az a szolgáltatás, amely szabályozza az erőforrás‑betöltést és engedélyezi az egyedi stíluslap injektálását.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## 3. lépés: Egyedi CSS definiálása az oldal margókhoz
 **Közvetlen válasz:** Használj egy `@page` szabályt a `margin-top`, `margin-bottom`, `margin-left` és `margin-right` beállításához, majd adj hozzá `@bottom-right` és `@top-center` pszeudo‑elemeket a dinamikus oldalszámok és címek megjelenítéséhez.  
 A CSS karakterláncot a `setUserStyleSheet`-nek adjuk át, amely biztosítja, hogy a szabályok a dokumentum renderelése előtt alkalmazásra kerüljenek.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -148,39 +137,32 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## 4. lépés: A HTML dokumentum inicializálása
 **Közvetlen válasz:** Hozd létre a `HTMLDocument`‑et egy egyszerű HTML részlettel és a előkészített `Configuration`‑nal; ez összekapcsolja az egyedi CSS‑t a dokumentum tartalmával.  
 A `HTMLDocument` egyetlen HTML fájlt képvisel a memóriában; elemzi a jelölőnyelvet, alkalmazza az injektált stíluslapot, és előkészíti a DOM‑ot a rendereléshez.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## 5. lépés: A kimeneti eszköz beállítása
 **Közvetlen válasz:** Hozz létre egy `XpsDevice`‑et (vagy `PdfDevice`‑et PDF kimenethez), amely a célfájl útvonalára mutat; ez az eszköz kapja a renderelt oldalakat az Aspose.HTML‑től.  
 Az eszköz absztrahálja a kimeneti formátumot, automatikusan kezeli az oldaltördelést, betűtípus beágyazást és a képek rasterizálását.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## 6. lépés: A dokumentum renderelése
 **Közvetlen válasz:** Hívd meg a `document.renderTo(device)`‑t a HTML feldolgozásához, az egyedi CSS alkalmazásához, és a végső XPS (vagy PDF) fájl lemezre írásához egyetlen műveletben.  
 A `renderTo` közvetlenül az eszközre streameli a renderelt oldalakat, minimalizálva a memóriahasználatot és gyors generálást biztosítva még nagy dokumentumok esetén is.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Gyakori problémák és megoldások
@@ -222,11 +204,3 @@ Most már tudod, **hogyan használjuk az Aspose.HTML for Java‑t** a fejlett CS
 - [Hogyan szerkesszünk CSS‑t – Fejlett külső CSS szerkesztés az Aspose.HTML for Java‑val](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [HTML dokumentum létrehozása Java‑ban belső CSS‑szel az Aspose.HTML használatával](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java‑ban](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

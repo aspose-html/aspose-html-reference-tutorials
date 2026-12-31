@@ -56,10 +56,6 @@ title: Cómo limitar la recursión en el procesamiento de HTML – Guía complet
 url: /es/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo limitar la recursión en el procesamiento de HTML – Guía completa
 
 ¿Alguna vez te has preguntado **cómo limitar la recursión** al analizar un archivo HTML enorme? Lo más probable es que hayas encontrado un error de desbordamiento de pila o que tu script se quede bloqueado indefinidamente porque un recurso sigue cargando más recursos. En resumen, una profundidad de recursión descontrolada puede convertir una simple transformación en una pesadilla.  
@@ -93,7 +89,7 @@ Antes de sumergirnos, asegúrate de tener:
 | Un archivo HTML grande (`big_document.html`) que quieras limpiar | Demuestra el límite de recursión en acción |
 | Permisos de escritura en la carpeta de salida | Necesario para `doc.save(...)` |
 
-Si falta alguno de estos, instala la biblioteca con `pip install aspose.html` (o el paquete correspondiente) y estarás listo para continuar.
+Si falta alguno de estos, instala la biblioteca con `pip install aspose-html-net` (o el paquete correspondiente) y estarás listo para continuar.
 
 ---
 
@@ -254,8 +250,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Aspose.HTML ile HTML'yi PNG Olarak Render Etme
 url: /tr/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG Olarak Render Etme Aspose.HTML ile
 
 Hiç **HTML'yi doğrudan bir resim dosyasına nasıl render edeceğinizi** bir tarayıcı ekran görüntüsü almadan merak ettiniz mi? Tek başınıza değilsiniz. İster bültenler için bir küçük resim oluşturucu geliştirin, ister kullanıcı‑tarafından oluşturulan işaretlemeyi hızlıca ön izlemek isteyin, HTML'yi resme dönüştürmek kullanışlı bir hile. Bu öğreticide **HTML'yi resme dönüştürme**, **resim boyutunu yapılandırma** ve **metin seçeneklerini ayarlama** adımlarını adım adım göstereceğiz—böylece sadece birkaç C# satırıyla **HTML'yi PNG olarak kaydedebileceksiniz**.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

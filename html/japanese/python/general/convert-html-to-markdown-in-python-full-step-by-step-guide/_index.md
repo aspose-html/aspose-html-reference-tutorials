@@ -49,10 +49,6 @@ title: PythonでHTMLをMarkdownに変換する – 完全ステップバイス�
 url: /ja/python/general/convert-html-to-markdown-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLをMarkdownに変換 – 完全ステップバイステップガイド
 
 Ever wondered **how to convert HTML** into clean, Git‑flavored markdown without pulling your hair out? You’re not alone. In this tutorial we’ll walk through the entire **convert html to markdown** process using a tiny Python script, so you can go from a saved `.html` file to a ready‑to‑commit `.md` in seconds.
@@ -80,7 +76,7 @@ If you haven’t already, install the library that gives us `HTMLDocument` and `
 まだインストールしていない場合は、`HTMLDocument` と `MarkdownSaveOptions` を提供するライブラリをインストールしてください。ターミナルで以下を一度実行します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 仮想環境（`python -m venv .venv`）を使用すると、パッケージがグローバルの site‑packages から分離されます。
@@ -209,7 +205,7 @@ Absolutely. Replace the file‑based constructor with `HTMLDocument.from_string(
 
 ## ステップバイステップまとめ
 
-1. **Install** `aspose-html` → `pip install aspose-html`.
+1. **Install** `aspose-html` → `pip install aspose-html-net`.
 2. **Load** `HTMLDocument` を使用して HTML ドキュメントファイルをロード。
 3. **Configure** `git = True` を設定した `MarkdownSaveOptions`。
 4. **Convert** と **save** を `Converter.convert_html` で実行。
@@ -229,8 +225,6 @@ That’s the entire **convert html to markdown** workflow, distilled into four e
 
 *ドキュメントパイプラインを自動化する準備はできましたか？ スクリプトを取得し、HTML ソースを指定して、変換に重い処理を任せましょう。問題があれば下にコメントを残してください—ハッピーコーディング！*
 
-![HTML ファイル → HTMLDocument → MarkdownSaveOptions（Git フレーバー） → Converter → Markdown ファイルへのフローを示す図](image-placeholder.png "HTML から Markdown への変換フローの図")
-
 ## 次に学ぶべきことは？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -240,8 +234,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown を HTML に変換（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

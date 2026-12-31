@@ -29,10 +29,6 @@ title: Jak włączyć strumieniowanie w Aspose HTML dla Pythona – kompletny pr
 url: /pl/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć strumieniowanie w Aspose HTML dla Pythona – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak włączyć strumieniowanie** przy pracy z dużymi plikami HTML w Pythonie? W wielu rzeczywistych projektach napotkasz limity pamięci w momencie, gdy spróbujesz załadować lub zapisać obszerną stronę, i właśnie wtedy strumieniowanie przychodzi z pomocą.  
@@ -42,19 +38,17 @@ W tym samouczku przeprowadzimy Cię krok po kroku przez **ładowanie dokumentu H
 ## Wymagania wstępne
 
 - Python 3.8+ (preferowana najnowsza wersja 3.x)  
-- pakiet `aspose.html` zainstalowany (`pip install aspose-html`)  
+- pakiet `aspose.html` zainstalowany (`pip install aspose-html-net`)  
 - umiarkowana ilość miejsca na dysku dla plików wejściowych i wyjściowych  
 
 Jeśli masz to wszystko, zanurzmy się w temat.
-
-![Diagram przedstawiający przepływ strumieniowania – jak włączyć strumieniowanie w przykładzie Aspose HTML dla Pythona](https://example.com/placeholder.png "jak włączyć strumieniowanie w przykładzie Aspose HTML dla Pythona")
 
 ## Krok 1: Instalacja i import Aspose.HTML
 
 Zanim uruchomisz jakikolwiek kod, potrzebujesz biblioteki. Otwórz terminal i wpisz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Następnie zaimportuj klasy, których będziemy używać:
@@ -160,8 +154,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: 如何在 Aspose HTML 转 PDF 转换时限制资源
 url: /zh/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML 转 PDF 转换中限制资源
 
 是否曾想过 **如何限制资源** 在使用 Aspose 将 HTML 转换为 PDF 时？你并不孤单——许多开发者在面对复杂页面不断加载样式、脚本或图片时会卡住，转换要么挂起要么耗尽内存。好消息是，你可以明确告诉 Aspose 递归抓取外部资源的深度，从而让过程保持快速且可预测。
@@ -76,7 +72,7 @@ url: /zh/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 
 - 安装了 Python 3.8+（代码使用官方 Aspose.HTML for Python 库）。
 - 拥有 Aspose.HTML for Python 许可证或有效的评估密钥。
-- 安装了 `aspose-html` 包（`pip install aspose-html`）。
+- 安装了 `aspose-html` 包（`pip install aspose-html-net`）。
 - 准备好一个示例 HTML 文件（`complex_page.html`），该文件引用外部 CSS/JS/图片——通常会导致深度资源递归。
 
 就这些——无需重量级框架，也不需要 Docker。只要普通的 Python 和 Aspose 即可。
@@ -86,7 +82,7 @@ url: /zh/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 首先，从 PyPI 获取库。打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 使用虚拟环境（`python -m venv venv`）可以让项目依赖保持整洁。
@@ -230,8 +226,6 @@ else:
 
 遇到仍然异常的复杂 HTML 页面？在下方留言，我们一起排查。祝转换愉快！
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "如何限制资源")
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步深入。每篇资源都提供完整的可运行代码示例和逐步解释，助你掌握更多 API 功能并探索在项目中的不同实现方式。
@@ -239,8 +233,3 @@ else:
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

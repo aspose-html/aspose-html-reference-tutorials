@@ -24,10 +24,6 @@ title: Utwórz PNG z HTML – Kompletny przewodnik C#
 url: /pl/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PNG z HTML – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **utworzyć PNG z HTML**, ale nie wiedziałeś, którą bibliotekę wybrać? Nie jesteś jedyny. W wielu scenariuszach web‑to‑desktop — pomyśl o miniaturkach e‑maili, migawkach raportów lub podglądach PDF — przekształcenie strony HTML w obraz PNG jest powszechnym, choć zaskakująco trudnym zadaniem.  
@@ -169,8 +165,6 @@ foreach (var file in htmlFiles)
 **Q: Co jeśli mój HTML odwołuje się do zdalnych czcionek?**  
 **A:** Zdalne czcionki są pobierane automatycznie, jeśli masz dostęp do internetu. W scenariuszach offline osadź czcionki przy pomocy `@font-face` z danymi URI w formacie Base64.
 
-![Diagram ilustrujący przepływ od pliku HTML → silnika renderującego Aspose.HTML → wyjścia PNG](https://example.com/placeholder.png "Diagram przepływu tworzenia PNG z HTML")
-
 *Image alt text:* **Utwórz PNG z diagramem przepływu HTML**
 
 ---
@@ -188,8 +182,3 @@ Wypróbuj – zmień szerokość, poeksperymentuj z DPI lub spróbuj ciemnego t�
 * Skorzystaj z podejścia `ImageDevice`, aby generować miniatury dla widoku galerii.
 
 Jeśli coś wydaje się niejasne, zostaw komentarz poniżej. Szczęśliwego kodowania i przyjemności z zamieniania HTML w piękne PNG!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

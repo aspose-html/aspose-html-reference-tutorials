@@ -64,10 +64,6 @@ title: How to Save HTML Document with Resource Limits – Complete Python Guide
 url: /python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML Document – Complete Python Guide
 
 Ever wondered **how to save html document** while keeping a tight grip on the size of its linked resources? Maybe you’ve crawled a massive website, but the exported HTML balloons because every CSS and JavaScript file pulls in more files, and those pull in even more. In short, you need a way to tell the saver, “stop digging after a few levels.”  
@@ -85,7 +81,7 @@ In this tutorial we’ll walk through a practical, end‑to‑end solution that 
 ### Prerequisites
 
 - Python 3.8 or newer installed.  
-- Aspose.HTML for Python package (`pip install aspose-html`).  
+- Aspose.HTML for Python package (`pip install aspose-html-net`).  
 - A local copy of the HTML file you want to process (e.g., `big_site.html`).  
 - Basic familiarity with Python scripting (no advanced knowledge required).
 
@@ -228,7 +224,7 @@ Open the generated file in a browser—you’ll notice that external CSS/JS beyo
 | **Circular imports** | CSS A imports B, which imports A again, causing an infinite loop. | Aspose.HTML detects cycles, but setting a low `max_handling_depth` (e.g., 2) prevents runaway processing. |
 | **Huge embedded images** | If you later enable `opts.embed_images = True`, large images inflate the file size. | Resize or compress images before embedding, or keep them external. |
 | **Incorrect path separators** | Using Windows backslashes (`\`) without raw strings leads to escape‑character bugs. | Use raw strings (`r"C:\path\file.html"`) or forward slashes (`/`). |
-| **Version mismatch** | Older Aspose.HTML versions lack `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html`. |
+| **Version mismatch** | Older Aspose.HTML versions lack `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html-net`. |
 
 ### When to Increase `max_handling_depth`
 
@@ -258,17 +254,10 @@ Give it a try: tweak the depth, experiment with embedding images, or wrap the fu
 
 Got questions or a use‑case you’re stuck on? Drop a comment below, and let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

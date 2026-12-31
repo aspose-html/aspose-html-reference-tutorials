@@ -48,10 +48,6 @@ title: Python ile HTML'yi Markdown'a Dönüştürme – Tam Adım Adım Rehber
 url: /tr/python/general/convert-html-to-markdown-with-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to markdown with Python – Complete Step‑by‑Step Guide
 
 Ever needed to **convert html to markdown** but weren’t sure which library could handle a full‑page URL without blowing up your memory? You’re not alone. In the Python ecosystem there are a handful of parsers, yet most of them stumble when the source contains nested assets or remote images.  
@@ -82,7 +78,7 @@ Before we dive in, make sure you have:
 Install the package with pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** If you’re behind a proxy, set the `HTTPS_PROXY` environment variable before running pip.
@@ -235,8 +231,6 @@ Now that the basics work, consider these next steps:
 * **Integration with CI/CD** – Add the script to a GitHub Action that auto‑generates Markdown docs from your site on each push.
 * **Error logging** – Wrap the conversion call in a `try/except` block and log failed URLs to a file for later review.
 
-All of these ideas naturally incorporate the secondary keywords **convert html url to markdown** and **how to convert html to markdown python**, reinforcing the tutorial’s SEO footprint without sounding forced.
-
 ## Conclusion
 
 We’ve walked through a complete, production‑ready way to **convert html to markdown** in Python, demonstrated how to **convert html url to markdown** with Aspose.HTML, and explained **how to convert html to markdown python** step by step. The code is fully functional, the options are explained, and you now have a solid foundation to adapt the process to larger workflows.
@@ -252,8 +246,3 @@ The following tutorials cover closely related topics that build on the technique
 - [HTML'yi Markdown'e Dönüştürme – Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown'tan HTML'e Java – Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML'yi PDF'e Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

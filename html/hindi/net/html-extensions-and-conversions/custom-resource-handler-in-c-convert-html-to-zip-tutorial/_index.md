@@ -25,10 +25,6 @@ title: C# में कस्टम रिसोर्स हैंडलर –
 url: /hi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम रिसोर्स हैंडलर – C# में HTML को ZIP में बदलें
 
 क्या आपने कभी सोचा है कि **कस्टम रिसोर्स हैंडलर** की मदद से कच्चे HTML को सीधे ZIP फ़ाइल में कैसे बदला जाए? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उन्हें HTML पेज को उसके एसेट्स के साथ बंडल करना होता है बिना डिस्क पर टेम्पररी फ़ाइलें छोड़े। अच्छी खबर? Aspose.HTML के साथ आप यह सब मेमोरी में कर सकते हैं, और इसका रहस्य एक कस्टम रिसोर्स हैंडलर में है।
@@ -236,10 +232,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *कस्टम रिसोर्स हैंडलर को HTML को ZIP फ़ाइल में बदलते हुए दिखाने वाला चित्र।*
-
-![कस्टम रिसोर्स हैंडलर वर्कफ़्लो](https://example.com/placeholder-image.png "कस्टम रिसोर्स हैंडलर वर्कफ़्लो")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

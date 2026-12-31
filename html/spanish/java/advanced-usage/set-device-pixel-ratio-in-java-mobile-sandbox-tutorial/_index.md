@@ -53,10 +53,6 @@ title: Obtener título de página Java – tutorial para establecer device pixel
 url: /es/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener título de página java – establecer relación de píxeles del dispositivo en el tutorial de sandbox Java
 
 ¿Alguna vez necesitaste **set device pixel ratio** mientras probabas un sitio responsivo en Java? No eres el único. Muchos desarrolladores se topan con un problema cuando la página se ve perfecta en escritorio pero se rompe en teléfonos de alta‑DPI. ¿La buena noticia? Con el sandbox de Aspose.HTML puedes emular un iPhone X (o cualquier dispositivo) directamente desde tu código Java—sin necesidad de navegador.
@@ -222,8 +218,6 @@ R: Cada instancia de `Sandbox` está aislada, pero debe evitar compartir una ún
 
 ## Visión general visual
 
-![Diagrama que muestra set device pixel ratio en sandbox móvil](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagrama que muestra set device pixel ratio en sandbox móvil](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *La ilustración anterior mapea el flujo desde la configuración de `SandboxOptions` (incluyendo **set screen width height** y **set device pixel ratio**) hasta la carga de una URL y la extracción del título.*
@@ -247,10 +241,3 @@ Ahora sabes **cómo establecer device pixel ratio** en Java, cómo **set screen 
 - [Obtener título HTML Java renderizar página en sandbox con ancho de pantalla](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Crear guía completa de sandbox Aspose Html para Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Guía completa para establecer device pixel ratio en Java](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

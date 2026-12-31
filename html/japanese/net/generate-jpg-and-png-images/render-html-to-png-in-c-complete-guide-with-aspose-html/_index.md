@@ -30,10 +30,8 @@ schemas:
       required for layout. For heavy client‑side scripts you might need a full browser
       engine.
     question: Does Aspose.HTML support CSS3 and modern JavaScript?
-  - answer: 'Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
-      or use `FontSettings` to register fonts programmatically. ## Conclusion We’ve
-      covered everything you need to **render HTML to PNG** in C# using Aspose.HTML:
-      loading the document, configuring width and height, and finally saving'
+  - answer: Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
+      or use `FontSettings` to register fonts programmatically.
     question: How do I embed fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -43,10 +41,6 @@ tags:
 title: C#でHTMLをPNGに変換する – Aspose.HTMLによる完全ガイド
 url: /ja/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C#でHTMLをPNGにレンダリング – Aspose.HTML 完全ガイド
 
@@ -264,8 +258,3 @@ Aspose.HTML を使用して C# で **HTMLをPNGにレンダリング** するた
 - [Aspose.HTML を使用した .NET での HTML を PNG にレンダリング](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [HTML を PNG にレンダリングする方法 – 完全 C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose.HTML を使用した .NET での HTML を PNG に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

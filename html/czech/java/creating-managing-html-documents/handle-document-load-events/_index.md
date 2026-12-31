@@ -15,10 +15,6 @@ url: /cs/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vnějšího HTML a zpracování událostí načítání v Aspose.HTML pro Java
 
 ## Úvod
@@ -126,10 +122,3 @@ A: Dočasnou licenci můžete získat návštěvou [stránky dočasné licence A
 **Poslední aktualizace:** 2026-04-23  
 **Testováno s:** Aspose.HTML pro Java 24.11  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

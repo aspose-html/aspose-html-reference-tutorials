@@ -35,10 +35,6 @@ url: /ja/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java における Mutation Observer と Handler を使用した DOM の監視方法
 
 ## はじめに
@@ -119,15 +115,8 @@ A: Aspose.HTML は最大 500 MB のファイルを扱え、ストリーミン�
 **テスト環境:** Aspose.HTML for Java 24.10  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [DOM Mutation Observer を使用した Aspose.HTML for Java で要素を Body に追加](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Aspose.HTML for Java の高度な Mutation Observer](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Aspose.HTML for Java で Credential Handler を使用する](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

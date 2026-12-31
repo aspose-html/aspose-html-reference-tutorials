@@ -47,10 +47,6 @@ title: Abrir enlaces en una nueva pestaña – Guía completa para actualizar an
 url: /es/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrir enlaces en una nueva pestaña – Guía completa para actualizar anclas HTML
 
 ¿Alguna vez necesitaste **abrir enlaces en una nueva pestaña** en una página HTML estática pero no sabías por dónde empezar? No estás solo. Muchos desarrolladores se topan con este problema al limpiar sitios heredados o al agregar ajustes de accesibilidad. En este tutorial recorreremos una solución práctica que **añade target blank**, **cambia el objetivo del enlace**, y guarda de forma segura el **html modificado**—todo con unas pocas líneas de Python.
@@ -266,8 +262,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cómo editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

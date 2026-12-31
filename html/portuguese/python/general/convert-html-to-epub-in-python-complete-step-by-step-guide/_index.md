@@ -46,10 +46,6 @@ title: Converter HTML para EPUB em Python – Guia Completo Passo a Passo
 url: /pt/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converta HTML para EPUB em Python – Guia Completo Passo a Passo
 
 Já se perguntou como **converter HTML para EPUB** sem perder a cabeça? Você não está sozinho — desenvolvedores precisam constantemente transformar páginas da web em e‑books para leitura offline, e fazer isso em Python é surpreendentemente simples. Neste tutorial vamos percorrer o carregamento de um arquivo HTML em Python, a conversão desse HTML para EPUB e até a transformação da mesma fonte em MHTML para arquivos de e‑mail.
@@ -57,8 +53,6 @@ Já se perguntou como **converter HTML para EPUB** sem perder a cabeça? Você n
 Ao final do guia você terá um script pronto‑para‑executar que recebe um único arquivo `sample.html` e gera tanto `sample.epub` quanto `sample.mhtml`. Sem mistério, apenas código claro e explicações.
 
 ---
-
-![Diagrama do pipeline de conversão](https://example.com/images/convert-html-epub.png "Diagrama mostrando o fluxo de conversão de html para epub")
 
 ## O Que Você Vai Construir
 
@@ -309,18 +303,12 @@ Date: 2026‑07‑18
 from pathlib import Path
 import uuid
 import mimetypes
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

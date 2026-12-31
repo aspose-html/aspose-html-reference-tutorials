@@ -62,10 +62,6 @@ title: Fixed thread pool java – Pulizia HTML parallela con ExecutorService
 url: /it/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pool di thread fisso java – Pulizia HTML parallela con ExecutorService
 
 Hai mai avuto bisogno di un **fixed thread pool java** per accelerare l'elaborazione di massa di HTML? Non sei solo. Quando hai decine — o anche centinaia — di file HTML pieni di elementi `<script>`, eseguire il lavoro in modo sequenziale può sembrare guardare la vernice asciugare.  
@@ -309,23 +305,14 @@ Provalo, modifica la dimensione del pool o aggiungi regole di pulizia extra — 
 
 ---
 
-![Illustrazione Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Illustrazione Fixed thread pool java")
-
 [Illustrazione Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "Illustrazione Fixed thread pool java")
 
 **Ultimo aggiornamento:** 2026-06-24  
 **Testato con:** Aspose.HTML 24.12 per Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Crea documenti HTML in modo asincrono in Aspose.HTML per Java](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [Carica documenti HTML da file in Aspose.HTML per Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Come interrogare HTML in Java – Tutorial completo](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

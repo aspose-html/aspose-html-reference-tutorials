@@ -20,10 +20,6 @@ title: Javaでデバイスピクセル比を設定する – モバイルシミ�
 url: /ja/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java でデバイスピクセル比を設定する – モバイルシミュレーションガイド
 
 Retina 対応のスマートフォンでページがどのように見えるかを確認したくて **デバイスピクセル比を設定** したことはありませんか？ あなただけではありません。Aspose.HTML を使えばサンドボックスを立ち上げ、**カスタム User Agent を設定** し、さらに **要素の背景色を取得** することが、IDE を離れることなく可能です。
@@ -130,8 +126,6 @@ Header background: rgb(255, 255, 255)
 
 ## ビジュアル概要
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *画像の alt テキストには主要キーワードが含まれており、検索クローラーとスクリーンリーダーの両方に役立ちます。*
 
 ## よくある落とし穴と回避策
@@ -156,8 +150,3 @@ Java で **デバイスピクセル比を設定** し、**カスタム User Agen
 ビューポートサイズを変更したり、別の URL を試したり、`font-size` や `margin` など他の CSS プロパティを調べたりしてみてください。同じパターンで任意の要素を検査できるため、Web テストの汎用ツールとして活用できます。
 
 このガイドが役立ったら、チームメンバーと共有したり、GitHub の Aspose.HTML リポジトリにスターを付けたりしてください。コーディングを楽しみながら、ピクセルパーフェクトなテストが常に成功することを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

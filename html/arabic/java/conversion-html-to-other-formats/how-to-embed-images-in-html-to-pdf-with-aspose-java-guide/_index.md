@@ -22,10 +22,6 @@ title: كيفية تضمين الصور في HTML إلى PDF باستخدام As
 url: /ar/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في HTML إلى PDF باستخدام Aspose – دليل Java
 
 هل تساءلت يومًا **عن كيفية تضمين الصور** عند تحويل HTML إلى PDF في Java؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يشير HTML إلى صور موجودة داخل الـ JAR أو على خادم خاص، وينتهي التحويل بوجود أماكن فارغة. الخبر السار؟ Aspose HTML for Java يتيح لك إدخال **معالج موارد مخصص** بحيث يمكن حل كل صورة أو CSS أو سكريبت بالطريقة التي تحتاجها تمامًا.
@@ -269,10 +265,3 @@ public class CustomResourceHandler {
 برمجة سعيدة، ولتظل ملفات PDF دائمًا كما صممتها!  
 
 ---  
-
-![مثال على تضمين الصور](placeholder.png "كيفية تضمين الصور في تحويل PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

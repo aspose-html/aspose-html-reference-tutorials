@@ -53,10 +53,6 @@ url: /zh/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 PDF 使用 Aspose.HTML
 
 如果您需要使用 **Aspose.HTML 将 HTML 转换为 PDF** 快速且可靠，您来对地方了。Aspose.HTML 为您提供强大的跨平台 API，不仅可以将 HTML 页面转换为完美的 PDF，还可以 **将 HTML 渲染为图像**、**从 HTML 生成 JPG**，甚至处理 EPUB 文件。在本指南中，我们将逐步演示 .NET 和 Java 的最实用教程，解释这些功能为何重要，并告诉您在哪里可以找到所需的完整代码。
@@ -93,9 +89,8 @@ Aspose.HTML 是一个独立的库，可实现对 HTML、CSS、SVG 和 EPUB 内�
 - 具备 HTML/CSS 基础以及所选开发语言的基本知识。
 
 ## Aspose.HTML .NET 教程
-{{% alert color="primary" %}}
-探索全面的教程和示例，充分利用 Aspose.HTML 在 .NET 中的功能。深入丰富的资源，释放 Aspose.HTML 的全部潜力，提升您的 .NET 开发技能至新高度。无论您是想解析、操作，还是 **convert HTML to PDF**，我们的教程都提供您在开发项目中取得成功所需的知识和指导。  
-{{% /alert %}}
+> [!NOTE]
+> 探索全面的教程和示例，充分利用 Aspose.HTML 在 .NET 中的功能。深入丰富的资源，释放 Aspose.HTML 的全部潜力，提升您的 .NET 开发技能至新高度。无论您是想解析、操作，还是 **convert HTML to PDF**，我们的教程都提供您在开发项目中取得成功所需的知识和指导。  
 
 - [HTML 扩展和转换](./net/html-extensions-and-conversions/)
 - [HTML 文档操作](./net/html-document-manipulation/)
@@ -113,9 +108,8 @@ Aspose.HTML 是一个独立的库，可实现对 HTML、CSS、SVG 和 EPUB 内�
 查看 “HTML Extensions and Conversions” 部分——其中包含将 EPUB 包转换为 PDF 报告或一系列 PNG/JPG 页面 的分步代码，涵盖 **convert epub to pdf** 和 **convert epub to image** 场景。
 
 ## Aspose.HTML Java 教程
-{{% alert color="primary" %}}
-探索 Aspose.HTML for Java 的全面教程集合，提供深入的指导和对该强大库多功能特性的洞察。无论您是想自定义 HTML 页面边距、实现 DOM Mutation Observer、操作 HTML5 Canvas、自动填写 HTML 表单，还是精通将 EPUB 转换为图像和 PDF 等多种格式的技巧，这些教程都提供逐步说明和代码示例，提升您的 HTML 处理技能。释放 Aspose.HTML for Java 的全部潜力，轻松简化您的 Web 开发和文档转换任务。  
-{{% /alert %}}
+> [!NOTE]
+> 探索 Aspose.HTML for Java 的全面教程集合，提供深入的指导和对该强大库多功能特性的洞察。无论您是想自定义 HTML 页面边距、实现 DOM Mutation Observer、操作 HTML5 Canvas、自动填写 HTML 表单，还是精通将 EPUB 转换为图像和 PDF 等多种格式的技巧，这些教程都提供逐步说明和代码示例，提升您的 HTML 处理技能。释放 Aspose.HTML for Java 的全部潜力，轻松简化您的 Web 开发和文档转换任务。  
 
 - [Aspose.HTML Java 高级用法](./java/advanced-usage/)
 - [转换 - Canvas 到 PDF](./java/conversion-canvas-to-pdf/)
@@ -184,10 +178,3 @@ A: 商业许可证消除所有评估限制，并授予您在生产环境中部�
 **最后更新：** 2026-08-28  
 **测试环境：** Aspose.HTML 24.11 for .NET & Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

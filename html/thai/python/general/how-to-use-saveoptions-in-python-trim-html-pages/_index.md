@@ -29,10 +29,6 @@ title: วิธีใช้ SaveOptions ใน Python – ตัดหน้า
 url: /th/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ SaveOptions ใน Python – ตัดหน้า HTML
 
 เคยสงสัยไหมว่า **how to use SaveOptions** จะทำให้ไฟล์ HTML ขนาดใหญ่ลดขนาดลงโดยไม่ทำให้สิ่งใดเสียหาย? คุณไม่ได้เป็นคนเดียวที่คิดแบบนั้น เมื่อคุณดึงหน้าเว็บที่มีทรัพยากรซ้อนกันหลายชั้น—เช่น CSS, JS หรือแม้แต่ส่วน HTML อื่นๆ—ผลลัพธ์ของคุณอาจพุ่งใหญ่เกินควบคุม  
@@ -192,8 +188,6 @@ if __name__ == "__main__":
 
 ด้านล่างเป็นแผนภาพสั้นที่แสดงกระบวนการ—from การโหลดเอกสาร, ผ่านการจัดการทรัพยากร, ไปจนถึงการบันทึกผลลัพธ์ที่ถูกตัด
 
-![ตัวอย่างการใช้ SaveOptions](https://example.com/placeholder.png "แผนภาพแสดงการใช้ SaveOptions เพื่อตัดหน้า HTML")
-
 *ข้อความแทนภาพ:* **how to use saveoptions example** – แสดงกระบวนการสามขั้นตอนของการโหลด, การกำหนดค่า, และการบันทึกเอกสาร HTML
 
 ---
@@ -232,8 +226,3 @@ if __name__ == "__main__":
 - [วิธีบันทึก HTML ใน C# – คู่มือเต็มด้วย Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [วิธีแปลง HTML เป็น PNG – คู่มือ C# เต็มรูปแบบ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML เป็น Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

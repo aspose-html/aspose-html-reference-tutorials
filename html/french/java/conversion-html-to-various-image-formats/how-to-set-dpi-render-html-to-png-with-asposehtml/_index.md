@@ -24,10 +24,6 @@ title: Comment définir le DPI – Rendre le HTML en PNG avec AsposeHTML
 url: /fr/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment définir le DPI – Rendu HTML en PNG avec AsposeHTML
 
 Vous vous êtes déjà demandé **comment définir le DPI** pour une image de type capture d'écran générée à partir d'une page web ? Peut‑être avez‑vous besoin d'un PNG à 300 DPI pour l'impression, ou d'une vignette basse résolution pour une application mobile. Dans les deux cas, l'astuce consiste à indiquer au moteur de rendu le DPI logique souhaité, puis le laisser faire le travail lourd.  
@@ -35,8 +31,6 @@ Vous vous êtes déjà demandé **comment définir le DPI** pour une image de ty
 Dans ce tutoriel, nous prendrons une URL en direct, la rendrons en fichier PNG, **définirons la taille du viewport**, ajusterons le DPI, et enfin **enregistrerons le HTML en PNG** — le tout avec Aspose.HTML pour Java. Aucun navigateur externe, aucun outil en ligne de commande encombrant — juste du code Java propre que vous pouvez intégrer à n'importe quel projet Maven ou Gradle.
 
 > **Astuce :** Si vous ne cherchez qu'une vignette rapide, vous pouvez garder le DPI à 96 DPI (la valeur par défaut pour la plupart des écrans). Pour des actifs prêts à l'impression, montez-le à 300 DPI ou plus.
-
-![exemple de comment définir le DPI](https://example.com/images/how-to-set-dpi.png "exemple de comment définir le DPI")
 
 ## Ce dont vous avez besoin
 
@@ -219,8 +213,3 @@ Nous avons parcouru **comment définir le DPI** lors du **rendu HTML en PNG**, c
 À partir d’ici, vous pouvez expérimenter avec différentes valeurs de DPI, des viewports plus grands, ou même traiter un lot d’URL. Vous voulez convertir tout un site web en vignettes PNG ? Il suffit de boucler sur un tableau d’URL et de réutiliser la même configuration de sandbox.
 
 Bon rendu, et que vos captures d’écran soient toujours pixel‑perfect !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

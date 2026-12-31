@@ -22,10 +22,6 @@ title: Jak renderovat HTML – Kompletní průvodce s vlastním správcem zdroj�
 url: /cs/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML – Kompletní průvodce s vlastním manipulátorem zdrojů
 
 Už jste se někdy zamýšleli **jak renderovat HTML** do bitmapy, aniž byste museli sami manipulovat s prohlížečovým enginem? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují rychlý snímek dynamické stránky pro e‑maily, reporty nebo miniatury. Dobrá zpráva? S Aspose.HTML můžete převést libovolný HTML řetězec na obrázek – bez UI, bez headless Chrome, jen čistý C# kód.
@@ -140,8 +136,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Získáte `demo.png`, který vypadá zhruba takto:
 
-![příklad výstupu renderování html](https://example.com/assets/render-html-output.png "příklad výstupu renderování html")
-
 *Alt text:* **příklad výstupu renderování html** – malá bitmapa zobrazující vykreslený HTML úryvek.
 
 ## Převod HTML na obrázek – Časté úskalí a tipy
@@ -217,8 +211,3 @@ Probrali jsme **jak renderovat HTML** do bitmapy kompletně v paměti, prozkouma
 Jste připraveni na další krok? Zkuste nahradit PNG výstup JPEG, experimentujte s různými velikostmi stránek nebo připojte manipulátor k vrstvě cache, aby opakované vykreslování bylo okamžité. Možnosti jsou neomezené, když máte kontrolu nad všemi zdroji.
 
 Máte otázky nebo zajímavý případ použití, který byste chtěli sdílet? Zanechte komentář níže a šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

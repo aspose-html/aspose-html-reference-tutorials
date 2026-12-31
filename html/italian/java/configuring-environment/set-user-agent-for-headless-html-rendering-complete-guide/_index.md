@@ -23,10 +23,6 @@ title: Imposta User Agent per il Rendering HTML Headless – Guida Completa
 url: /it/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta User Agent per il Rendering HTML Headless – Guida Completa
 
 Hai mai avuto bisogno di **impostare user agent** durante lo scraping di un sito ma non eri sicuro di come influisca sulla pagina renderizzata? Non sei solo. In molti scenari headless il server decide quale HTML inviare in base alla stringa UA, quindi impostarla correttamente può fare la differenza tra una pagina vuota e il contenuto di cui hai realmente bisogno.
@@ -191,8 +187,3 @@ Ora sai come **impostare user agent** per un **rendering HTML headless** affidab
 Ora, prova a sostituire l'URL con un sito che fornisce contenuti diversi in base alla stringa UA, o sperimenta con valori DPI più alti per vedere come cambiano i layout CSS. Potresti anche esplorare le overload di `HTMLDocument.save` della libreria per generare PDF—un altro modo pratico per archiviare le pagine renderizzate.
 
 Buon coding, e che i tuoi scraper rimangano inosservati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

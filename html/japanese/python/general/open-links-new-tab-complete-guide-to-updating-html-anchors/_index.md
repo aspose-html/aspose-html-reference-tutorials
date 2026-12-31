@@ -44,10 +44,6 @@ title: リンクを新しいタブで開く – HTMLアンカーの更新完全�
 url: /ja/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リンクを新しいタブで開く – HTMLアンカー更新の完全ガイド
 
 静的なHTMLページで **リンクを新しいタブで開く** 必要があったけど、どこから始めればいいか分からなかったことはありませんか？ あなたは一人ではありません。レガシーサイトのクリーンアップやアクセシビリティの調整を行う際、多くの開発者がこの壁にぶつかります。このチュートリアルでは、**target blank を追加**し、**リンクのターゲットを変更**し、**変更したHTMLを安全に保存**する実用的な解決策を、数行のPythonで解説します。
@@ -263,8 +259,3 @@ anchors = soup.select(selector)
 
 - [Aspose.HTML for Java を使用した HTML 編集方法](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Aspose.HTML for Java で HTML ドキュメントに CSS を追加 – インライン CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

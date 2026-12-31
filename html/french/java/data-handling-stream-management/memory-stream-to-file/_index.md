@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -63,10 +63,6 @@ title: Convertir HTML en JPEG et enregistrer le flux mémoire dans un fichier en
 url: /fr/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Convertir HTML en JPEG et enregistrer le flux mémoire dans un fichier avec Aspose.HTML pour Java
 
@@ -142,8 +138,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Étape 5 : Écrire le flux dans un fichier physique
 Enfin, utilisez `FileOutputStream` avec `Files.copy` pour persister les octets JPEG sur le disque sous le nom `output.jpg`. Cette étape est le seul endroit où le système de fichiers est touché.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Problèmes courants et solutions
 - **Erreurs de type Out‑Of‑Memory sur de gros HTML** – Augmentez le tas JVM (`-Xmx2g`) ou passez à une sortie directe vers fichier en utilisant `FileStreamProvider`.  
 - **Polices ou CSS manquants** – Assurez‑vous que les fichiers de police sont accessibles sur le classpath ou spécifiez un `ResourceResolver` personnalisé.  
@@ -171,22 +165,15 @@ Vous avez maintenant appris comment **convertir HTML en JPEG** avec Aspose.HTML 
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Dernière mise à jour :** 2026-06-19  
+**Testé avec :** Aspose.HTML 23.12 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 
 - [Gestion des données et des flux dans Aspose.HTML pour Java](/html/java/data-handling-stream-management/)
 - [Convertir HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java](/html/java/configuring-environment/use-message-handlers/)
 - [Enregistrer le document HTML dans un fichier avec Aspose.HTML pour Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

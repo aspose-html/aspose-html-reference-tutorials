@@ -55,10 +55,6 @@ title: Tạo PDF từ HTML – Hướng dẫn chi tiết từng bước
 url: /vi/python/general/create-pdf-from-html-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **tạo PDF từ HTML** nhưng lo lắng về hình ảnh bị hỏng hoặc thời gian chờ vô hạn? Bạn không phải là người duy nhất. Trong nhiều quy trình chuyển đổi web‑to‑PDF, các tệp CSS thiếu hoặc liên kết ảnh chết có thể làm toàn bộ quá trình chuyển đổi thất bại, biến một nhiệm vụ đơn giản thành cơn ác mộng.
@@ -200,14 +196,8 @@ Hãy thử với các trang HTML của bạn, tinh chỉnh các tùy chọn, và
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

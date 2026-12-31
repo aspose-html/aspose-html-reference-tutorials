@@ -22,10 +22,6 @@ title: Získání verze sestavení v C# – Rychlý průvodce získáním verze 
 url: /cs/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání verze sestavení v C# – Rychlý průvodce
 
 Už jste někdy potřebovali **získat verzi sestavení** třetí strany DLL, ale nevedeli jste, kde začít? Nejste sami; mnoho vývojářů narazí na tento problém při ladění nebo zaznamenávání podrobností o knihovně. Dobrou zprávou je, že .NET obsahuje úhledné reflexní API, které vám umožní **jak získat verzi** bez nutnosti instalovat další balíčky.
@@ -213,8 +209,6 @@ Nyní máte utility **získat verzi knihovny**, kterou můžete vložit do libov
 
 ![Diagram zobrazující kroky k získání verze sestavení v C#](/images/get-assembly-version-diagram.png){: .align-center alt="Pracovní postup získání verze sestavení"}
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, což vyhovuje SEO.*
-
 ## Závěr
 
 Probrali jsme vše, co potřebujete k **získání verze sestavení** v C# — od získání sestavení pomocí známého typu, extrakce `Version` a volitelně zobrazení verze souboru pro vylepšený výstup **zobrazit verzi knihovny**. Také jste se naučili, jak řešit scénáře, kdy máte jen cestu k souboru, jak přečíst verzi vlastního spustitelného souboru a jak zabalit logiku do znovupoužitelné pomocné metody.
@@ -222,8 +216,3 @@ Probrali jsme vše, co potřebujete k **získání verze sestavení** v C# — o
 S těmito úryvky můžete nyní sebejistě odpovědět na otázku “**jak získat verzi**” pro libovolnou .NET knihovnu, ať už jde o Aspose.HTML, Newtonsoft.Json nebo vlastní plugin, který jste vytvořili. Další kroky? Zkuste zaznamenávat verzi při startu aplikace, nebo vytvořte malou diagnostickou stránku, která vypíše všechna načtená sestavení a jejich verze — skvělé pro podporné ticketů a audity souladu.
 
 Šťastné programování a pamatujte: rychlé volání reflexe je často vše, co potřebujete k **získání verze knihovny** a udržení vašeho softwaru transparentního. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

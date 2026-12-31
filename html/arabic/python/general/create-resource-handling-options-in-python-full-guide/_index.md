@@ -51,10 +51,6 @@ title: إنشاء خيارات معالجة الموارد في بايثون –
 url: /ar/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خيارات معالجة الموارد في بايثون – دليل شامل
 
 هل تساءلت يومًا كيف **تنشئ خيارات معالجة الموارد** لصفحة HTML ضخمة دون استنزاف الذاكرة؟ لست وحدك. عندما تُمرِّر مستندًا ضخمًا إلى المُحلل، يمكن للموارد المتداخلة مثل الإطارات، iframes، أو ملفات CSS المرتبطة أن تنفجر بسرعة.  
@@ -239,8 +235,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

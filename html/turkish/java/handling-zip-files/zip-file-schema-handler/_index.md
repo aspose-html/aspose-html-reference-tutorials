@@ -61,10 +61,6 @@ url: /tr/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP Girişi Java Okuma – Aspose.HTML'de ZIP İşleyicisi
 
 ## Giriş
@@ -198,15 +194,8 @@ A: `Range` başlığını kontrol ederek HTTP aralık isteklerini uygulayın ve 
 **Q: Bu işleyici çok iş parçacıklı bir ortamda güvenli bir şekilde kullanılabilir mi?**  
 A: Evet, her isteğin kendi `ZipFile` örneğini oluşturması koşuluyla (gösterildiği gibi). İş parçacıkları arasında değiştirilebilir durumu paylaşmaktan kaçının.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.HTML for Java'da ZIP Arşivi Mesaj İşleyicisi](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Aspose.HTML for Java ile özel şema işleyicisi nasıl oluşturulur](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java'da Özel Şema Filtresi ve Mesaj İşleme](/html/java/custom-schema-message-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

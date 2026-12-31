@@ -49,10 +49,6 @@ title: Converti HTML in PDF con C# – Guida completa
 url: /it/net/html-extensions-and-conversions/convert-html-to-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti HTML in PDF con C# – Guida Completa
 
 Se hai bisogno di **convertire HTML in PDF** rapidamente, Aspose.HTML per .NET lo rende un gioco da ragazzi. In questo tutorial risponderemo anche a **come renderizzare HTML in PDF in C#** con pieno controllo sulle opzioni di rendering, così non dovrai più indovinare.
@@ -251,8 +247,3 @@ Cosa fare dopo? Prova ad aggiungere:
 - [Converti HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Converti EPUB in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Converti SVG in PDF in .NET con Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

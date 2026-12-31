@@ -58,10 +58,6 @@ url: /hu/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméret beállítása Aspose.HTML for Java használatával
 
 A HTML‑ből PDF‑eket generálni gyakori igény számlák, jelentések, e‑könyvek és megfelelőségi dokumentumok esetén. Amikor **adjust pdf page size**‑t alkalmazol, biztosítod, hogy a végleges PDF megegyezzen a HTML‑ben megtervezett elrendezéssel, elkerülve a levágott tartalmat vagy a nem kívánt üres helyeket. Ebben az oktatóanyagban megtanulod, hogyan renderelj HTML‑t PDF‑be, állíts be egyedi PDF‑dimenziókat, és szabályozd, hogy az oldal automatikusan a legszélesebb elemhez nyúljon-e. Egy komplett, gyakorlati példán keresztül mutatjuk be az Aspose.HTML for Java használatát, hogy magabiztosan módosíthasd a PDF oldalméreteket saját projektjeidben.
@@ -224,9 +220,9 @@ Most már tudod, hogyan **adjust pdf page size**, **render html to pdf**, és **
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-28  
+**Tesztelve:** Aspose.HTML for Java (latest)  
+**Szerző:** Aspose  
 **Related resources:** [API Reference](https://reference.aspose.com/html/java/) | [Download Free Trial](https://releases.aspose.com/html/java/)
 
 ## Kapcsolódó oktatóanyagok
@@ -234,11 +230,3 @@ Most már tudod, hogyan **adjust pdf page size**, **render html to pdf**, és **
 - [PDF oldalméret beállítása Aspose HTML teljes Java útmutatóval](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [HTML konvertálása PDF-be Java-ban – PDF oldalméret, felbontás és](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML konvertálása XPS-be és XPS oldalméret beállítása Aspose.HTML for Java használatával](/html/java/advanced-usage/adjust-xps-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

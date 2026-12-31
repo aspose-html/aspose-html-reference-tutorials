@@ -48,10 +48,6 @@ title: แปลง HTML เป็น PDF ด้วย Python – คู่ม�
 url: /th/python/general/convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ด้วย Python – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **แปลง HTML เป็น PDF** อย่างรวดเร็ว บทแนะนำนี้จะแสดงวิธีแก้ไขที่ครบถ้วนด้วย Python คุณจะได้เห็นวิธีสร้าง PDF จาก HTML, บันทึก HTML เป็น PDF, และควบคุมกระบวนการแปลงโดยไม่ต้องออกจากโค้ดของคุณ
@@ -238,7 +234,7 @@ OPTIONS = {
     "margin-right": "0.75in",
     "margin-bottom": "0.75in",
     "margin-left":
-
+```
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
@@ -247,8 +243,3 @@ OPTIONS = {
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

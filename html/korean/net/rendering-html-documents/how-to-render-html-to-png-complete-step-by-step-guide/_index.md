@@ -22,10 +22,6 @@ title: HTML을 PNG로 렌더링하는 방법 – 완전한 단계별 가이드
 url: /ko/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링하는 방법 – 완전 단계별 가이드
 
 웹 페이지를 이미지로 **렌더링하는 방법**을 찾고 있다면, 여기서 바로 해결할 수 있습니다. 썸네일용 **웹페이지를 이미지로 변환**하거나, 페이지를 PNG로 보관하거나, 소셜 미디어 미리보기를 실시간으로 생성하고 싶을 때, 적절한 라이브러리만 있으면 과정이 놀라울 정도로 간단합니다.
@@ -224,8 +220,3 @@ Aspose.HTML for .NET을 사용해 **html을 PNG로 렌더링**하는 방법을 �
 ---
 
 *레벨업 준비되셨나요?* NuGet 패키지를 받아 프로젝트에 코드를 삽입하고 오늘 바로 웹페이지를 이미지로 변환해 보세요. 문제 발생 시 언제든 댓글을 남겨 주세요—행복한 렌더링 되시길!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

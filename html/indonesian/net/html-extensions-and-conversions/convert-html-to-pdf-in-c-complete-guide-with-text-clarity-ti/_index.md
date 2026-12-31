@@ -56,10 +56,6 @@ title: Mengonversi HTML ke PDF di C# – Panduan Lengkap dengan Tips Kejernihan 
 url: /id/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-guide-with-text-clarity-ti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF di C# – Panduan Lengkap dengan Tips Kejernihan Teks
 
 Pernahkah Anda perlu **convert HTML to PDF** dalam aplikasi .NET tetapi tidak yakin pengaturan mana yang memberikan hasil yang tajam dan mudah dibaca? Anda tidak sendirian. Banyak pengembang mengalami kendala ketika PDF yang dihasilkan terlihat buram pada layar beresolusi rendah, terutama ketika HTML sumber berisi banyak font kecil atau tata letak yang rumit.  
@@ -267,8 +263,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

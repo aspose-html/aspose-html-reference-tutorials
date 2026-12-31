@@ -9,10 +9,6 @@ url: /ko/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB를 이미지로 변환하기 위한 이미지 배경 색상 설정
 
 현대 웹 및 문서 워크플로에서 **Aspose.HTML for Java**는 EPUB와 같은 전자책을 래스터 이미지로 변환하면서 시각적 출력에 대한 완전한 제어 권한을 제공합니다. **set image background color** 옵션과 **custom page size**를 함께 사용하면 UI 구성 요소, 인쇄 레이아웃 또는 모든 후속 처리 요구 사항에 완벽히 맞는 이미지를 생성할 수 있습니다. 이 가이드에서는 전제 조건부터 최종 변환까지 전체 과정을 단계별로 안내하므로 **convert EPUB to image**를 자신 있게 수행할 수 있습니다.
@@ -125,16 +121,14 @@ Converter.convertEPUB(fileInputStream, options, Resources.output("output.jpg"));
 ### 5. Aspose.HTML for Java가 초보자와 숙련 개발자 모두에게 적합한가요?
 물론입니다! 초보자는 간단한 예제로 시작할 수 있고, 고급 사용자는 복잡한 워크플로를 위해 전체 API를 활용할 수 있습니다.
 
-**추가 Q&A**
+### 6. 여러 EPUB 페이지를 개별 이미지로 변환할 수 있나요?
+예. 페이지 인덱스를 순회하는 루프를 사용하고, 각 페이지마다 `options.setPageSetup(pageSetup)`를 조정한 뒤 `Converter.convertEPUB`를 반복 호출합니다.
 
-**Q: 여러 EPUB 페이지를 개별 이미지로 변환할 수 있나요?**  
-A: 예. 페이지 인덱스를 순회하는 루프를 사용하고, 각 페이지마다 `options.setPageSetup(pageSetup)`를 조정한 뒤 `Converter.convertEPUB`를 반복 호출합니다.
+### 7. JPEG 출력의 이미지 품질을 어떻게 변경하나요?
+변환을 호출하기 전에 `options.setQuality(90)`(값 0‑100)을 설정합니다.
 
-**Q: JPEG 출력의 이미지 품질을 어떻게 변경하나요?**  
-A: 변환을 호출하기 전에 `options.setQuality(90)`(값 0‑100)을 설정합니다.
-
-**Q: 라이브러리가 투명 배경을 지원하나요?**  
-A: PNG 출력의 경우 `options.setBackgroundColor(Color.getTransparent())`를 사용할 수 있습니다.
+### 8. 라이브러리가 투명 배경을 지원하나요?
+PNG 출력의 경우 `options.setBackgroundColor(Color.getTransparent())`를 사용할 수 있습니다.
 
 ## 관련 주제 탐색
 - **EPUB를 PNG로 변환하는 방법** – `ImageFormat.Png`로 전환하고 필요에 따라 투명 배경을 설정합니다.  
@@ -152,10 +146,3 @@ Aspose.HTML for Java는 EPUB‑to‑image 변환에 대한 세밀한 제어를 �
 **마지막 업데이트:** 2026-03-24  
 **테스트 환경:** Aspose.HTML for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

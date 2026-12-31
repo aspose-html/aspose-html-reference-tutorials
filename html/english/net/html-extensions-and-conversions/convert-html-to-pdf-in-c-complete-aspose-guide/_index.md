@@ -42,10 +42,6 @@ title: Convert HTML to PDF in C# – Complete Aspose Guide
 url: /net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF in C# – Complete Aspose Guide
 
 Ever wondered how to **convert HTML to PDF** without wrestling with dozens of third‑party tools? You're not alone. Whether you need to generate invoices from a web template or archive web pages for compliance, mastering the “convert HTML to PDF” workflow in C# can save you countless hours.
@@ -172,8 +168,6 @@ If something looks off, double‑check the following:
 2. **Font Availability:** Custom web fonts need to be either embedded in the HTML via `@font-face` or installed on the machine.  
 3. **JavaScript Execution:** Aspose.HTML has limited JavaScript support; complex scripts may need server‑side preprocessing.
 
-Below is a quick screenshot of a successful conversion (alt text includes the primary keyword for SEO):
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ---
@@ -287,17 +281,10 @@ We’ve just covered everything you need to **convert HTML to PDF** in C# using 
 
 Feel free to experiment—swap
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /ja/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java を使用した HTML の文字列への変換
 
 ## はじめに
@@ -188,18 +184,11 @@ A: `document.save("output.pdf")` や `document.save("output.png")` を使用し�
 ## 結論
 Aspose.HTML for Java で **HTML を文字列に変換** し、`setInnerHTML` で内部 HTML を管理し、`getOuterHTML` で外部 HTML を取得する方法を学びました。これらの機能により、動的なウェブコンテンツの構築、メールの生成、または保存前の HTML の前処理をすべてプログラム上で効率的に行えます。次は、ライブラリの変換機能を調査し、HTML を PDF、画像、さらには Word 文書にワンコールで変換してみましょう。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.HTML for Java で文字列から HTML ドキュメントを作成](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java の HTML ドキュメント編集](/html/java/editing-html-documents/)
 - [Java で HTML を PDF に変換するステップバイステップガイド（ページサイズ付き）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

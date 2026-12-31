@@ -34,10 +34,10 @@ schemas:
   - answer: Yes, but it’s unnecessary. The first successful call registers the license
       globally; subsequent calls simply overwrite the existing registration.
     question: Can I use `set_license` multiple times in the same process?
-  - answer: 'Include the license file in the deployment package and reference it with
+  - answer: Include the license file in the deployment package and reference it with
       an absolute path derived from the function’s temporary directory (`/tmp` on
       Lambda). Ensure the runtime has write permissions if you extract the file at
-      startup. ## Next steps Now that you’ve mastered the **set_license method a'
+      startup.
     question: What if I’m deploying to Azure Functions or AWS Lambda?
   type: FAQPage
 tags:
@@ -48,10 +48,6 @@ title: Phương thức set_license của Aspose HTML – cách kích hoạt Aspo
   Python
 url: /vi/python/general/set-license-method-aspose-html-how-to-activate-aspose-html-i/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # phương thức set_license aspose html – kích hoạt Aspose.HTML trong Python
 
@@ -84,7 +80,7 @@ brew install --cask dotnet-sdk   # macOS
 sudo apt-get install dotnet-sdk-6.0   # Ubuntu
 
 # Install the Python wrapper
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Tại sao cần bước này?* Lớp bao bọc phụ thuộc vào runtime .NET; nếu không có, lớp `License` sẽ không thể khởi tạo và bạn sẽ nhận được lỗi `PlatformNotSupportedException`.
@@ -246,17 +242,10 @@ Thử nghiệm với các đầu vào HTML khác nhau, nhúng CSS, hoặc tích 
 
 *Bạn đã biết cách gọi set_license method aspose html một cách chính xác, tại sao mỗi bước lại quan trọng, và cách xử lý các lỗi thường gặp. Áp dụng kiến thức này vào bất kỳ dự án Python nào sử dụng Aspose.HTML và tận hưởng đầy đủ chức năng không bị giới hạn.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
 - [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

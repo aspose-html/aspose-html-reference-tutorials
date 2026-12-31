@@ -22,10 +22,6 @@ title: إنشاء مستند HTML باستخدام Java – جلب JSON وتول
 url: /ar/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML – دليل Java كامل
 
 هل احتجت يوماً إلى **إنشاء مستند HTML** في الوقت الفعلي لكنك لم تكن متأكدًا من كيفية سحب البيانات عن بُعد إليه؟ لست وحدك. في العديد من المشاريع ستحتاج إلى جلب JSON باستخدام JavaScript، حقن النتيجة في صفحة، ثم حفظ العلامات النهائية كملف ثابت. يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.HTML for Java.
@@ -218,8 +214,3 @@ public class JsFetchExample {
 الخطوة التالية: جرّب توسيع السكريبت لتكرار مصفوفة من الكائنات، أضف تنسيق CSS، أو أنشئ صفحات متعددة باستخدام نفس التقنية. يمكنك أيضًا استبدال عنوان `fetch` بواجهة API الخاصة بك لتحويل البيانات الديناميكية إلى لقطات ثابتة—مثالي لتوليد صفحات صديقة لمحركات البحث مسبقًا.
 
 برمجة سعيدة، ولا تتردد في مشاركة تجاربك في التعليقات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

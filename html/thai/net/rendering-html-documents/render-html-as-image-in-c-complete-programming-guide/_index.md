@@ -21,10 +21,6 @@ title: เรนเดอร์ HTML เป็นภาพใน C# – คู�
 url: /th/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML เป็นภาพใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **render html as image** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อพวกเขาต้องการภาพย่อของหน้าเว็บ, ตัวอย่าง PDF, หรือแบนเนอร์อีเมลที่สร้างแบบเรียลไทม์  
@@ -275,8 +271,3 @@ class Program
 - เล่นกับ `ImageRenderingOptions.BackgroundColor` เพื่อสร้างภาพที่มีพื้นหลังตามที่กำหนด  
 
 หากคุณเจอปัญหาใด ๆ — เช่น ฟอนต์หายหรือทรัพยากรภายนอกไม่โหลด — ให้กลับไปดูส่วน “คำถามทั่วไป” หรือแสดงความคิดเห็นด้านล่าง ขอให้เรนเดอร์สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

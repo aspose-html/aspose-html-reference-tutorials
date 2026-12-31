@@ -15,10 +15,6 @@ url: /de/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erhalte das äußere HTML & verarbeite Ladeereignisse in Aspose.HTML für Java
 
 ## Einleitung
@@ -123,13 +119,6 @@ A: Sie können eine temporäre Lizenz beantragen, indem Sie die [Aspose temporar
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-04-23  
+**Getestet mit:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose

@@ -25,10 +25,6 @@ title: Penangan Sumber Daya Kustom di C# – Mengonversi HTML ke Arsip ZIP dari 
 url: /id/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penangan Sumber Daya Kustom – Mengonversi HTML ke Arsip ZIP dari Memori
 
 Pernah membutuhkan **custom resource handler** untuk mengambil setiap gambar, file CSS, atau skrip yang dimuat oleh halaman HTML, dan kemudian mengompres semuanya tanpa menyentuh disk? Anda tidak sendirian. Dalam banyak skenario otomasi web atau templating email, Anda ingin seluruh halaman dibundel sebagai satu paket portabel, dan Anda lebih suka menyimpan semuanya di RAM untuk kecepatan dan keamanan.
@@ -265,8 +261,3 @@ Cobalah—ganti `YOUR_DIRECTORY/input.html` dengan halaman apa pun yang Anda suk
 ---
 
 *Siap untuk naik level?* Selanjutnya, jelajahi cara **convert HTML to PDF** menggunakan Aspose.HTML, atau bereksperimen dengan mengenkripsi ZIP untuk keamanan tambahan. Langit adalah batasnya ketika Anda menguasai streaming dalam memori di C#. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

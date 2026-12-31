@@ -24,10 +24,6 @@ title: Jak renderovat HTML do PNG – Kompletní Java průvodce
 url: /cs/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG – Kompletní Java průvodce
 
 Už jste se někdy zamýšleli **jak renderovat HTML** do souboru s obrázkem, aniž byste spouštěli prohlížeč? Nejste sami – mnoho vývojářů potřebuje spolehlivý způsob, jak převést webovou stránku na PNG pro zprávy, náhledy nebo PDF. Dobrou zprávou je, že Aspose.HTML to dělá hračkou. V tomto tutoriálu projdeme celý proces, od načtení HTML dokumentu po nastavení velikosti viewportu a DPI a nakonec převod stránky do PNG obrázku.
@@ -202,8 +198,6 @@ Uvidíte zprávu v konzoli potvrzující úspěch a PNG bude umístěno tam, kam
 
 ## Očekávaný výsledek – screenshot
 
-![výsledek renderování html](https://example.com/output-screenshot.png "Snímek obrazovky vykresleného PNG souboru – jak renderovat html")
-
 *Obrázek výše ukazuje typický výstup při renderování jednoduché HTML stránky.*
 
 ---
@@ -228,8 +222,3 @@ S těmito komponentami můžete automatizovat generování náhledů, vytvářet
 - **Performance Tuning:** Experimentovat s různými DPI hodnotami a opakovaným použitím sandboxu pro zrychlení rozsáhlých úloh.
 
 Máte-li jakékoli otázky – například „Co když moje HTML používá JavaScript?“ – zanechte komentář níže. Šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

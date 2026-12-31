@@ -22,10 +22,6 @@ title: สร้าง PNG จาก HTML – การแปลงชุดอ�
 url: /th/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก HTML – การแปลงแบบแบตช์อย่างรวดเร็วโดยใช้ Thread Pool
 
 เคยต้อง **create PNG from HTML** แต่รู้สึกว่ากระบวนการช้าเกินไปหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อมีหลายสิบหน้าให้แปลงเป็นภาพราสเตอร์ ข่าวดีคือด้วยไม่กี่บรรทัดของ Java และไลบรารี Aspose.HTML ที่ทรงพลัง คุณสามารถ **convert HTML to PNG** แบบขนานได้อย่างมหาศาล **speed up conversion** และ **batch convert HTML files** โดยไม่ต้องเขียนเอนจินประมวลผลภาพของคุณเอง
@@ -227,8 +223,3 @@ Aspose.HTML จะ resolve URL แบบ relative ได้ตราบใดท
 Happy coding, and may your conversions always finish before your coffee gets cold! 
 
 ![ภาพประกอบการสร้าง PNG จาก HTML](image.png "แผนภาพแสดงกระบวนการแปลงแบบขนานเพื่อสร้าง PNG จาก HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

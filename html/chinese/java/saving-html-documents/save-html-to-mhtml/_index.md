@@ -7,10 +7,6 @@ weight: 13
 url: /zh/java/saving-html-documents/save-html-to-mhtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 将 HTML 保存为 MHTML
 
 ## 介绍
@@ -115,9 +111,3 @@ Aspose.HTML for Java 提供了一个易于使用的 API，用于操作、转换�
 
 ### 在哪里可以找到有关 Aspose.HTML for Java 的更多文档？
 您可以在[Aspose HTML 文档页面](https://reference.aspose.com/html/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

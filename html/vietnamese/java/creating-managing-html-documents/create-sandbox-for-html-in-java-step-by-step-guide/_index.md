@@ -20,10 +20,6 @@ title: Cách chặn HTML trong Java – Tạo sandbox và lấy tiêu đề
 url: /vi/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chặn HTML trong Java – Hướng dẫn đầy đủ
 
 Nếu bạn từng cần **how to block HTML** khi xử lý các trang của bên thứ ba trong một ứng dụng Java, bạn sẽ hiểu nỗi đau của các cuộc gọi mạng không mong muốn và việc thực thi script. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách tạo một sandbox, **open HTML file sandbox** một cách an toàn, và **retrieve HTML title Java** mà không để bất kỳ tài nguyên bên ngoài nào lọt qua. Các bước ngắn gọn, mã đã sẵn sàng chạy, và bạn sẽ hiểu tại sao mỗi cài đặt lại quan trọng.
@@ -178,8 +174,3 @@ A: Bao quanh lời gọi `sandbox.open()` trong khối try‑catch như đã min
 **Cập nhật lần cuối:** 2026-04-12  
 **Kiểm thử với:** Aspose.HTML for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

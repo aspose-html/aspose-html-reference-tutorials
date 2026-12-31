@@ -23,10 +23,6 @@ title: java 11 httpclient 인증기 – 보안 요청을 위한 완전 가이드
 url: /ko/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – Secure 요청을 위한 완전 가이드
 
 보호된 API에서 데이터를 가져오기 위해 **java 11 httpclient authenticator**가 필요했던 적이 있나요? 혼자가 아닙니다. 간단한 GET 요청이 서버가 Basic Auth를 요구해서 401 오류가 발생하는 경우를 많이 겪습니다. 이 튜토리얼에서는 Java 11에 포함된 최신 `HttpClient`를 사용하여 **how to set basic auth java**를 설정하는 방법을 보여드리고, 이를 Aspose.HTML에 연결해 원격 HTML 문서를 손쉽게 로드하는 방법을 안내합니다.
@@ -219,8 +215,3 @@ return new PasswordAuthentication(user, token.toCharArray());
 - OAuth 보호 엔드포인트를 위한 토큰 갱신 로직 구현하기.
 
 코드를 실행해 보고, 자격 증명을 조정해 보면서 Java 11 코드가 보안 서비스와 얼마나 손쉽게 통신할 수 있는지 체험해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose HTML إلى PDF في C# – دليل شامل مع أرشيف ZIP
 url: /ar/net/html-extensions-and-conversions/aspose-html-to-pdf-in-c-complete-guide-with-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML إلى PDF في C# – دليل كامل
 
 هل تساءلت يومًا كيف تقوم بـ **aspose html to pdf** دون البحث في خيوط المنتديات اللامتناهية؟ لست وحدك. تحويل صفحات HTML إلى ملفات PDF واضحة هو حاجة شائعة—سواء كنت تبني محرك تقارير، أو تقوم بأرشفة الفواتير، أو مجرد تقديم زر *تحميل‑كـ‑PDF* في تطبيق ويب.  
@@ -245,8 +241,3 @@ public IActionResult ConvertHtmlToPdfZip([FromBody] string htmlContent)
 - **التكامل مع التخزين السحابي** – حمّل ZIP الناتج مباشرةً إلى Azure Blob Storage أو AWS S3 لتوزيع قابل للتوسع.
 
 إذا كنت تبحث عن **generate pdf from html c#** في سيناريوهات أكثر تقدمًا—مثل إضافة علامات مائية أو توقيعات رقمية—تحقق من الوحدات الأخرى لـ Aspose. برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما هو مقصود!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: HTML을 마크다운으로 변환 – 단계별 변환 가이드
 url: /ko/python/general/convert-html-to-markdown-step-by-step-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – 단계별 변환 가이드
 
 머리카락을 뽑지 않고 **convert html to markdown** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 블로그를 마이그레이션하거나 가벼운 문서를 생성하거나 웹 콘텐츠의 깔끔한 버전‑관리 복사본을 유지하려는 경우, HTML을 Markdown으로 변환하는 것은 유용한 요령입니다. 이 튜토리얼에서는 Python을 사용한 **step by step conversion**을 단계별로 안내하고, **save html as markdown** 및 **export html as markdown**을 세밀하게 제어하는 방법을 정확히 보여드립니다.
@@ -267,8 +263,3 @@ python convert_html_to_markdown.py
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML을 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown을 HTML(Java)로 변환 - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

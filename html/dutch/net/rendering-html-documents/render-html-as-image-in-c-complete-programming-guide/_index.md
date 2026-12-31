@@ -23,10 +23,6 @@ title: HTML renderen als afbeelding in C# – Complete programmeergids
 url: /nl/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML als afbeelding in C# – Complete programmeergids
 
 Heb je ooit **html als afbeelding renderen** nodig gehad, maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige—veel ontwikkelaars lopen tegen dat probleem aan wanneer ze een thumbnail van een webpagina, een PDF-preview of een e‑mailbanner on‑the‑fly moeten genereren.  
@@ -277,8 +273,3 @@ We hebben je zojuist laten zien hoe je **html als afbeelding renderen** met Aspo
 - Speel met `ImageRenderingOptions.BackgroundColor` om afbeeldingen met aangepaste achtergronden te genereren.  
 
 Als je tegen vreemde problemen aanloopt—zoals ontbrekende lettertypen of externe bronnen—raadpleeg dan de sectie “Veelgestelde vragen” of laat een reactie achter. Veel renderplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

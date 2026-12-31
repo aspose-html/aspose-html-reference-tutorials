@@ -25,10 +25,6 @@ title: ZIP archívum létrehozása C#-ban – HTML konvertálása ZIP-be beágya
 url: /hu/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zip Archívum létrehozása C#‑ban – HTML konvertálása ZIP‑be beágyazott képekkel
 
 Valaha is szükséged volt **zip archívum** létrehozására egy HTML oldalból, de nem tudtad, hogyan csomagold be a HTML‑t, a stíluslapokat és egy renderelt pillanatképet egyetlen fájlba? Nem vagy egyedül. Sok web‑tól‑asztali forgatókönyvben egy önálló csomagra van szükség, amely tartalmazza az eredeti markup‑ot **és** egy előnézeti képet – gondolj offline dokumentációra, e‑mail mellékletekre vagy hordozható demókra.
@@ -296,8 +292,3 @@ A program futtatása a következőt írja ki:
 ```
 
 És a `result.zip` tartalmazza a HTML fájlt, a beillesztett CSS‑t, az eredeti eszközöket, valamint egy `preview.png`‑t, amely a félkövér‑aláhúzott `<h1>`‑et mutatja
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

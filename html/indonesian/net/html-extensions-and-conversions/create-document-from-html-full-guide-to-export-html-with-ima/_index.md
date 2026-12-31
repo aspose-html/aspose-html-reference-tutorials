@@ -61,10 +61,6 @@ title: Buat Dokumen dari HTML – Panduan Lengkap untuk Mengekspor HTML dengan G
 url: /id/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen dari HTML – Tutorial Lengkap
 
 Pernah perlu **create document from HTML** tetapi tidak yakin bagaimana cara menjaga gambar tetap bersama? Anda tidak sendirian. Dalam banyak skenario web‑to‑document gambar hilang, meninggalkan halaman rusak yang tidak mirip dengan aslinya.  
@@ -306,8 +302,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengompres HTML dalam C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Simpan HTML sebagai ZIP – Tutorial C# Lengkap](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Cara Menyimpan HTML dalam C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

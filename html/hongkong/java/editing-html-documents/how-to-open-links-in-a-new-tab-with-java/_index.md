@@ -33,10 +33,6 @@ title: 如何使用 Java 在新分頁中開啟連結
 url: /zh-hant/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中於新分頁開啟連結
 
 如果你需要 **在新分頁開啟連結**（來自靜態 HTML 檔案），本指南會一步步說明如何完成。你將學會 **在 Java 中解析 HTML**、**尋找外部連結**、**加入 target="_blank"**，以及 **儲存修改後的 HTML**，全程不必離開 IDE。
@@ -224,8 +220,3 @@ public class LinkUpdater {
 - [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

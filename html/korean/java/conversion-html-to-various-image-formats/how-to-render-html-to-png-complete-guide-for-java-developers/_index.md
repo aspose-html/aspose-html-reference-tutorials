@@ -22,10 +22,6 @@ title: HTML을 PNG로 렌더링하는 방법 – Java 개발자를 위한 완전
 url: /ko/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링하는 방법 – Java 개발자를 위한 완전 가이드
 
 브라우저를 열지 않고도 **HTML을 렌더링**하고 완벽한 PNG 스냅샷을 얻는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 보고서, 이메일, 자동화 테스트 등을 위해 **웹페이지 스크린샷을 캡처**해야 하지만 전체 브라우저 스택을 실행하는 것은 과도합니다. 이 튜토리얼에서는 Aspose.HTML 라이브러리를 사용하여 **HTML을 PNG로 변환**, **HTML을 PNG로 저장**, 그리고 궁극적으로 **HTML에서 이미지 생성**하는 간결하고 엔드‑투‑엔드 솔루션을 단계별로 살펴보겠습니다.
@@ -152,8 +148,6 @@ public class JsExecution {
 
 프로그램을 실행하면 다음과 유사한 PNG가 생성됩니다:
 
-![HTML 렌더링 예시 스크린샷](https://example.com/assets/render-html-example.png "HTML 렌더링 스크린샷")
-
 *이미지 대체 텍스트: “HTML 렌더링 예시 스크린샷”* – 주요 키워드가 alt 속성에 포함되어 이미지 SEO를 만족합니다.
 
 ## 일반 변형 및 엣지 케이스
@@ -221,8 +215,3 @@ renderOptions.setPageSize(htmlDocument.getDocumentElement().getScrollWidth(),
 코드를 직접 실행해 보고 다양한 마크업을 실험해 보세요. 문제가 발생하면 위 FAQ를 참고하거나 Aspose 공식 문서를 확인하세요—다양한 렌더링 옵션이 여러분을 기다리고 있습니다.
 
 행복한 코딩 되시고, 선명한 스크린샷을 즐기세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

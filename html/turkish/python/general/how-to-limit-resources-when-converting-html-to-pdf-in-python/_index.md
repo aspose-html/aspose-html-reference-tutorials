@@ -35,10 +35,6 @@ title: Python'da HTML'yi PDF'ye dönüştürürken kaynakları nasıl sınırlar
 url: /tr/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da HTML'yi PDF'ye Dönüştürürken Kaynakları Sınırlama
 
 Eğer bir HTML‑to‑PDF dönüşümü sırasında **kaynakları nasıl sınırlayacağınızı** öğrenmeniz gerekiyorsa, bu kılavuz eksiksiz, hemen çalıştırılabilir bir çözüm sunar. Kaynak yönetimini yapılandırarak derin bağlantıların alınmasını, büyük resim indirmelerini veya sonsuz betik yürütülmesini önlersiniz; bu da dönüşümün hızlı ve öngörülebilir olmasını sağlar.
@@ -56,7 +52,7 @@ Bu önkoşulları kurmuş olmak, kodun ek yapılandırma olmadan çalışmasın�
 ## Adım 1: Aspose.HTML paketini kurun
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` paketi, belgeleri yüklemek, yapılandırmak ve kaydetmek için kullanılan sınıfları sağlar. Tek sefer kurmak, sonraki tüm içe aktarmaları karşılar.
@@ -139,7 +135,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -199,8 +195,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [C#'ta HTML'yi Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Stilize Metinli HTML Belgesi Oluşturma ve PDF'ye Dışa Aktarma – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

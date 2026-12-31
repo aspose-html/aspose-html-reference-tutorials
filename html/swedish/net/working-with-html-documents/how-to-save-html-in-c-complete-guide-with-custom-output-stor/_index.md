@@ -53,10 +53,6 @@ title: Hur man sparar HTML i C# – Komplett guide med anpassad lagring av utdat
 url: /sv/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar HTML i C# – Komplett guide med anpassad lagring av utdata
 
 Har du någonsin undrat **hur man sparar HTML** från en C#-applikation utan att sluta med överblivna filer eller låsta strömmar? Du är inte ensam. I många projekt—tänk e‑postmallar, rapportgenerering i farten eller ett litet CMS—behöver du omvandla en HTML‑sträng eller fil till en ren, portabel utdata. Den goda nyheten? Aspose.HTML gör det enkelt, och med en anpassad `ResourceHandler` får du total kontroll över var resultatet hamnar.
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar HTML i C# – Komplett guide med anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

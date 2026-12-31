@@ -56,10 +56,6 @@ schemas:
       forum](https://forum.aspose.com/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom PDF Page Size: Specifying PDF Save Options for EPUB to PDF
 
 ## Introduction
@@ -205,11 +201,3 @@ A: You can find answers to your questions and seek support on the [Aspose.HTML f
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

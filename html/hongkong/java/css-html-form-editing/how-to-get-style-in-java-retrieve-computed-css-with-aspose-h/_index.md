@@ -21,10 +21,6 @@ title: 在 Java 中取得樣式 – 使用 Aspose.HTML 取得已計算的 CSS
 url: /zh-hant/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中取得樣式 – 使用 Aspose.HTML 取得計算後的 CSS
 
 有沒有想過在 Java 中處理 HTML 時，**如何取得特定元素的樣式**？你並不孤單。許多開發者在需要精確的渲染後 CSS（例如高亮 `<div>` 的背景顏色）卻不想啟動瀏覽器時，常會卡住。
@@ -197,8 +193,3 @@ String fontSize = computedStyle.getPropertyValue("font-size");
 祝開發順利，願你的 CSS 抽取永遠精準！
 
 ![How to get style in Java screenshot](/images/how-to-get-style-java.png "how to get style in Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

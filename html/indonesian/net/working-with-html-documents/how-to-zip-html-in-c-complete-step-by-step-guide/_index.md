@@ -25,14 +25,6 @@ title: Cara Mengompres HTML di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara zip html di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **how to zip html** file sehingga Anda dapat mengirimkan sebuah halaman beserta CSS, gambar, dan skripnya sebagai satu paket? Anda tidak sendirian. Dalam banyak skenario penyebaran web Anda menginginkan bundel portabel yang dapat ditaruh rekan kerja ke dalam folder dan langsung dibuka. Kabar baiknya, dengan beberapa baris C# dan pustaka Aspose.HTML Anda dapat **save html with css**, menyematkan gambar, dan **create zip archive c#** tanpa folder temporer apa pun.
@@ -264,8 +256,3 @@ Siap untuk tantangan berikutnya? Coba kemas beberapa halaman HTML menjadi satu Z
 Jika Anda menemukan panduan ini bermanfaat, bagikan, tinggalkan komentar dengan penyesuaian Anda, atau jelajahi dokumentasi Aspose.HTML untuk skenario lanjutan seperti konversi PDF atau rendering HTML ke gambar. Selamat coding!
 
 ![cara zip html](/images/how-to-zip-html.png){: .center-image alt="ilustrasi cara zip html"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

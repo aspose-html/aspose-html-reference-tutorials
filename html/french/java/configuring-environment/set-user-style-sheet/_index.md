@@ -17,10 +17,6 @@ url: /fr/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML – Définir la feuille de style utilisateur dans Aspose.HTML pour Java
 
 ## Introduction
@@ -155,10 +151,3 @@ if (configuration != null) {
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.HTML pour Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

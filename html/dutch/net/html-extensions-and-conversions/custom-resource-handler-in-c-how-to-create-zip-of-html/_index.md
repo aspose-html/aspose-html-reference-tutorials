@@ -60,10 +60,6 @@ title: Aangepaste resourcehandler in C# – Hoe een ZIP van HTML te maken
 url: /nl/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste Resource Handler in C# – Hoe een ZIP van HTML te maken
 
 Heb je je ooit afgevraagd hoe je een **aangepaste resource handler** kunt maken die een HTML‑document omzet in een nette ZIP‑file? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een HTML‑pagina moeten bundelen met de bijbehorende CSS, afbeeldingen en scripts voor offline gebruik. Het goede nieuws? Met Aspose.HTML kun je dit in slechts een paar regels C#‑code doen – en je krijgt volledige controle over waar elke resource terechtkomt.
@@ -304,8 +300,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)  
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)  
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

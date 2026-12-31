@@ -53,10 +53,6 @@ title: Chuyển đổi HTML sang Markdown với Aspose.HTML – Hướng dẫn P
 url: /vi/python/general/convert-html-to-markdown-with-aspose-html-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang Markdown với Aspose.HTML – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi HTML sang Markdown** mà không cần viết trình phân tích tùy chỉnh? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chuyển đổi nội dung web phong phú thành Markdown nhẹ—đặc biệt khi nền tảng đích yêu cầu cú pháp kiểu GitLab. Tin tốt? Với Aspose.HTML cho Python, bạn có thể thực hiện trong ba bước gọn gàng, và thậm chí sẽ học **cách bật các tùy chọn markdown** phù hợp với những điểm đặc biệt của GitLab.
@@ -65,7 +61,7 @@ Trong tutorial này chúng ta sẽ đi qua toàn bộ quy trình: tải một t�
 
 > **Prerequisites**  
 > • Python 3.8+ đã được cài đặt  
-> • Gói `aspose.html` (`pip install aspose-html`)  
+> • Gói `aspose.html` (`pip install aspose-html-net`)  
 > • Một tệp HTML đơn giản mà bạn muốn chuyển đổi (chúng tôi sẽ gọi nó là `input.html`)  
 
 Nếu bạn đã có những yếu tố cơ bản này, hãy bắt đầu ngay.
@@ -229,6 +225,7 @@ print("Hello, world!")
 ```
 
 Lưu ý khối mã được bao quanh và cú pháp in đậm — chính xác những gì GitLab mong đợi.
+```
 
 ## Các lỗi thường gặp và cách tránh chúng
 
@@ -265,8 +262,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

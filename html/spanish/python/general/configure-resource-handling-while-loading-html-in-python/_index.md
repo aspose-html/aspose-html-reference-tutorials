@@ -34,10 +34,6 @@ title: Configurar el manejo de recursos al cargar HTML en Python
 url: /es/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar el manejo de recursos al cargar HTML en Python
 
 Si necesita **configurar el manejo de recursos** para una canalización de conversión de HTML, esta guía le muestra exactamente cómo hacerlo en Python usando Aspose.HTML. También aprenderá la forma más fiable de **cargar un documento HTML en Python**, para que su código se ejecute de forma segura incluso cuando la fuente contenga muchos recursos externos.
@@ -50,7 +46,7 @@ Antes de comenzar, asegúrese de tener:
 
 * Python 3.8 o superior instalado.
 * Una licencia activa de Aspose.HTML para Python (o una prueba gratuita) – puede obtenerla en el sitio web de Aspose.
-* Paquete `aspose-html` instalado mediante `pip install aspose-html`.
+* Paquete `aspose-html` instalado mediante `pip install aspose-html-net`.
 * Una carpeta que contenga un archivo `input.html` que desea procesar.
 
 Estos requisitos son mínimos; el tutorial funciona en cualquier IDE o editor que prefiera.
@@ -182,8 +178,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo usar opciones de recursos con Aspose.HTML para Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [Cómo guardar documento HTML con límites de recursos – Guía completa de Python](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Cómo establecer max_handling_depth en Aspose.HTML Python – Guía completa](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

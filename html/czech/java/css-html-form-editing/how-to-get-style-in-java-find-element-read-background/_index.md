@@ -23,10 +23,6 @@ title: Jak získat styl v Javě – najít prvek a přečíst pozadí
 url: /cs/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat styl v Javě – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak získat styl** DOM elementu při práci s Javou? Možná vytváříte web‑scraper, generátor PDF, nebo jen potřebujete ověřit vzhled stránky. V tom případě jste na správném místě. Tento tutoriál vám ukáže **jak získat styl** pomocí Aspose.HTML, od načtení HTML souboru až po čtení barvy pozadí konkrétního `<div>`.
@@ -190,8 +186,3 @@ Měli byste vidět vypočtenou barvu pozadí vytištěnou do konzole, což potvr
 - **Multiple CSS files** – Aspose.HTML automaticky načítá externí styly uvedené v `<link>` tagách. Jen se ujistěte, že cesty v `href` jsou přístupné ze souborového systému nebo URL.
 - **Inline vs. External** – Inline atributy `style` mají vyšší prioritu, ale vypočtený styl už zohledňuje kaskádu, takže není potřeba další logika.
 - **Transparency handling** – Pokud je
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

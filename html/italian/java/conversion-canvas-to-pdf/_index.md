@@ -76,10 +76,6 @@ url: /it/java/conversion-canvas-to-pdf/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire canvas in pdf con Aspose.HTML per Java
 
 In questo tutorial imparerai a **convertire canvas in pdf** usando Aspose.HTML per Java. Inizieremo spiegando perché l'esportazione di un elemento HTML `<canvas>` come PDF è utile, poi passeremo all'installazione della libreria, alla configurazione delle opzioni di rendering e infine alla generazione di un file PDF che preserva perfettamente i tuoi grafici. Alla fine sarai pronto a integrare questa funzionalità in qualsiasi applicazione web o desktop basata su Java.
@@ -184,10 +180,3 @@ R: Aspose.HTML fornisce opzioni per creare documenti conformi a PDF/A‑1b o PDF
 - [Esporta Canvas come PDF con Aspose.HTML per Java](/html/java/advanced-usage/html5-canvas-manipulation-using-code/)
 - [Crea PDF da Canvas usando Aspose.HTML per Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Aspose Html To Pdf in Java Guida completa passo passo](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

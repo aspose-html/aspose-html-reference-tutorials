@@ -23,10 +23,6 @@ title: كيفية ضغط HTML في C# – حفظ HTML في ملف Zip
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML في C# – حفظ HTML إلى Zip
 
 ضغط HTML في C# هو احتياج شائع عندما تريد تجميع صفحات الويب للاستخدام دون اتصال. سواءً كنت تجمع صفحة واحدة مع صورها أو تصدر موقعًا كاملاً، فإن **حفظ HTML إلى zip** يبقي كل شيء منظمًا ومحمولًا. في هذا الدرس سنستعرض حلًا كاملًا جاهزًا للتنفيذ لا يضغط فقط شفرة HTML بل يبث كل مورد مُشار إليه مباشرةً إلى الأرشيف.
@@ -221,8 +217,3 @@ image.png
 إذا فكّ ضغط الملف وفتحت `index.html` في متصفح، ستظهر الصورة بشكل صحيح لأن المسار النسبي محفوظ.
 
 ## الأسئلة المتكررة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

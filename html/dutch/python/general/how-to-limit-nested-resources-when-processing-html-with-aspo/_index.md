@@ -63,10 +63,6 @@ title: Hoe geneste bronnen te beperken bij het verwerken van HTML met Aspose.HTM
 url: /nl/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe geneste resources te beperken bij het verwerken van HTML met Aspose.HTML voor Python
 
 Als je **geneste resources moet beperken** tijdens het renderen of converteren van HTML, laat deze gids je de exacte stappen zien om Aspose.HTML voor Python te configureren. Het beheersen van de diepte van resource‑verwerking voorkomt uit de hand lopende recursie wanneer een pagina veel lagen CSS, JavaScript of afbeeldingsreferenties bevat.
@@ -99,7 +95,7 @@ Hieronder staat een volledig, uitvoerbaar voorbeeld dat de volledige workflow de
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Berichtenafhandeling en netwerken in Aspose.HTML voor Java](/html/english/java/message-handling-networking/)
 - [Aangepaste schemafilter en berichtenafhandeling in Aspose.HTML voor Java](/html/english/java/custom-schema-message-handling/)
 - [Gegevensafhandeling en streambeheer in Aspose.HTML voor Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

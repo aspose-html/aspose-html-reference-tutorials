@@ -24,10 +24,6 @@ title: Cara Mengatur DPI Saat Mengonversi HTML ke PNG – Panduan Java Lengkap
 url: /id/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur DPI Saat Mengonversi HTML ke PNG – Panduan Lengkap Java
 
 Pernah bertanya‑tanya **cara mengatur DPI** untuk gambar yang dihasilkan dari HTML? Mungkin Anda sedang menyiapkan laporan yang akan dicetak dan DPI default 96 menjadi buram di atas kertas. Kabar baiknya, Anda tidak perlu mencari perpustakaan yang sulit—Aspose.HTML melakukan semua pekerjaan berat, dan Anda dapat mengontrol resolusi hanya dengan beberapa baris kode. Dalam tutorial ini kami juga akan menunjukkan **cara mengonversi HTML ke PNG**, **mengekspor HTML sebagai PNG**, dan bahkan **mengganti latar belakang transparan** dengan warna solid.
@@ -184,8 +180,3 @@ Selamat coding, semoga PNG Anda selalu tajam!
 ![Diagram yang menunjukkan alur konversi DPI – cara mengatur DPI saat mengonversi HTML ke PNG](/images/dpi-conversion-diagram.png){: .img-responsive alt="cara mengatur dpi saat mengonversi html ke png"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

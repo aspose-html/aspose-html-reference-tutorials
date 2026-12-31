@@ -23,10 +23,6 @@ title: 'Tutorial HTML a PDF: Converti le pagine web in PDF con Java'
 url: /it/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Tutorial – Trasforma qualsiasi pagina web in un PDF con Java
 
 Hai mai avuto bisogno di un **HTML to PDF tutorial** perché vuoi fornire una versione stampabile di un report, fattura o pagina di marketing? Non sei l’unico. In molti progetti il modo più veloce per condividere un documento formattato è convertire una pagina web direttamente in PDF. Fortunatamente, Aspose HTML for Java rende quella conversione un’operazione a una sola riga.
@@ -262,8 +258,3 @@ Hai domande, o hai incontrato un caso limite strano? Lascia un commento qui sott
 ---
 
 ![Screenshot del tutorial HTML to PDF](image.png "Tutorial HTML to PDF"){: alt="Screenshot del tutorial HTML to PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

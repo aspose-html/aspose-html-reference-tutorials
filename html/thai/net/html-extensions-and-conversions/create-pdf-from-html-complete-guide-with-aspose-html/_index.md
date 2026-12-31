@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML – คู่มือฉบับส�
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML – คู่มือฉบับสมบูรณ์ด้วย Aspose.Html
 
 เคยต้อง **สร้าง PDF จาก HTML** แต่ไม่แน่ใจว่าคลังไหนจะให้ข้อความคมชัดและการเรนเดอร์ที่เชื่อถือได้หรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากต้องต่อสู้กับปริศนา *html to pdf conversion* โดยเฉพาะเมื่อผลลัพธ์ดูเบลอหรือเลย์เอาต์เปลี่ยนแปลง  
@@ -150,8 +146,6 @@ namespace AsposeHtmlToPdfDemo
 - **ภาพ:** PDF หน้าหนึ่งที่มีหัวเรื่องและย่อหน้า ย่อหน้าข้อความแสดงผลคมชัด, ไม่มีการเบลอจาก anti‑aliasing  
 - **ข้อความคอนโซล:** `PDF successfully created at: output/hinted.pdf`
 
-![Create PDF from HTML example](https://example.com/images/create-pdf-from-html.png "Create PDF from HTML – rendered output")
-
 *ข้อความแทนภาพ:* **ตัวอย่างการสร้าง pdf จาก html** – แสดง PDF ที่เรนเดอร์พร้อมข้อความที่ใช้ hinting
 
 ## ปรับปรุงคุณภาพข้อความใน PDF – ทำไม Hinting ถึงช่วยได้
@@ -203,8 +197,3 @@ namespace AsposeHtmlToPdfDemo
 เราได้เดินผ่าน **วิธีสร้าง PDF จาก HTML** ด้วย Aspose.Html, แสดง **การเรนเดอร์ html to pdf** พร้อมเปิดใช้งาน hinting, และอธิบายเหตุผลที่ **ปรับปรุงคุณภาพข้อความใน pdf** ตัวอย่างโค้ดที่พร้อมคัดลอก‑วางด้านบนให้จุดเริ่มต้นที่มั่นคงสำหรับโปรเจกต์ .NET ใด ๆ ที่ต้องการ **html to pdf conversion** ที่เชื่อถือได้  
 
 ลองเปลี่ยน HTML, สลับ `UseHinting`, หรือใส่ CSS ของคุณเอง เมื่อพร้อมสำหรับความท้าทายต่อไป, สำรวจการฝังฟอนต์หรือการสร้างรายงานหลายหน้า ขอให้เขียนโค้ดสนุกและ PDF ของคุณคมชัดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

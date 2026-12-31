@@ -35,10 +35,6 @@ title: Python में HTML लोड करते समय संसाधन
 url: /hi/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure resource handling while loading HTML in Python
 
 यदि आपको **resource handling** को कॉन्फ़िगर करने की आवश्यकता है किसी HTML रूपांतरण पाइपलाइन के लिए, तो यह गाइड आपको Python में Aspose.HTML का उपयोग करके यह कैसे करना है, दिखाता है। आप यह भी सीखेंगे कि **Python में HTML दस्तावेज़ को कैसे लोड करें**, ताकि आपका कोड स्रोत में कई बाहरी संसाधन होने पर भी सुरक्षित रूप से चले।
@@ -51,7 +47,7 @@ HTML फ़ाइलों को प्रोसेस करना जो छ�
 
 * Python 3.8 या उससे नया संस्करण स्थापित हो।
 * एक सक्रिय Aspose.HTML for Python लाइसेंस (या फ्री ट्रायल) – आप इसे Aspose वेबसाइट से प्राप्त कर सकते हैं।
-* `aspose-html` पैकेज `pip install aspose-html` के माध्यम से स्थापित हो।
+* `aspose-html` पैकेज `pip install aspose-html-net` के माध्यम से स्थापित हो।
 * एक फ़ोल्डर जिसमें वह `input.html` फ़ाइल हो जिसे आप प्रोसेस करना चाहते हैं।
 
 ये आवश्यकताएँ न्यूनतम हैं; ट्यूटोरियल किसी भी IDE या एडिटर में काम करता है जो आप पसंद करते हैं।
@@ -183,8 +179,3 @@ print("HTML processing complete. Output saved to output.html")
 - [How to use resource options with Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [How to Save HTML Document with Resource Limits – Complete Python Guide](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

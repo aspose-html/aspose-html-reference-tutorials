@@ -56,10 +56,6 @@ title: Comment définir la taille de page PDF lors de la conversion de HTML en P
 url: /fr/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la taille de page PDF lors de la conversion HTML en PDF avec Java
 
 Vous avez déjà eu besoin de **créer des PDF de taille personnalisée** à partir d’une source HTML mais vous ne saviez pas comment contrôler les dimensions ou la netteté des images ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsque la sortie A4 par défaut ne convient pas à leurs modèles de factures ou à leurs flyers marketing.  
@@ -190,9 +186,7 @@ Compilez la classe, exécutez‑la, puis ouvrez `output.pdf`. Vous devriez voir 
 - **DPI inattendu** – Vérifiez que vous ne surchargez pas la résolution plus tard dans le pipeline (par ex., via un post‑processeur PDF).  
 
 ## Référence visuelle
-Voici une capture d’écran rapide du PDF généré (portrait A5). Le texte alternatif contient délibérément le mot‑clé principal à des fins SEO.
-
-![Exemple de création de PDF taille personnalisée](https://example.com/images/create-pdf-custom-size.png "Exemple de création de PDF taille personnalisée")
+Voici une capture d’écran rapide du PDF généré (portrait A5).
 
 ## Récapitulatif : ce que nous avons réalisé
 Nous **avons créé un programme Java qui convertit du HTML en PDF**, en définissant explicitement **une taille de page personnalisée**, et **en augmentant le DPI** pour une sortie plus nette. La solution est autonome, utilise uniquement Aspose.HTML, et peut être intégrée dans n’importe quel projet basé sur Maven.
@@ -232,11 +226,3 @@ R : Une licence commerciale Aspose.HTML est requise pour la production ; une
 - [Convertir HTML en PDF Java – Configurer l’environnement dans Aspose.HTML](/html/java/configuring-environment/)
 - [Comment convertir HTML en PDF Java – Définir les marges de page avec Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convertir Canvas en PDF avec Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

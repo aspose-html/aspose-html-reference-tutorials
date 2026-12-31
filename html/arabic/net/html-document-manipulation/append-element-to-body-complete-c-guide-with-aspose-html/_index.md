@@ -24,10 +24,6 @@ title: إضافة عنصر إلى الـ Body – دليل C# الكامل مع 
 url: /ar/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلحاق عنصر إلى الجسم – دليل C# كامل مع Aspose.HTML
 
 هل احتجت يومًا إلى **append element to body** في مستند HTML من C# وتساءلت لماذا تبدو الأمثلة دائمًا غير مكتملة؟ لست وحدك. في العديد من مقتطفات البدء السريع سترى فقرة تُضاف، لكن تفاصيل التنسيق—مثل جعل النص **set font weight bold** أو استخدام **set font family arial**—تُترك.
@@ -266,8 +262,3 @@ paragraph.SetAttribute("data-id", "12345");
 <img src="append-element-to-body.png" alt="append element to body example" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

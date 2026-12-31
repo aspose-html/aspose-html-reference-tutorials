@@ -24,10 +24,6 @@ title: Πώς να αποκτήσετε στυλ στο Aspose HTML Java – Χ�
 url: /el/java/css-html-form-editing/how-to-get-style-in-aspose-html-java-use-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε το Στυλ στο Aspose HTML Java – Χρήση του Query Selector
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε το στυλ** από ένα στοιχείο HTML όταν εργάζεστε με Aspose HTML for Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες προσπαθώντας να διαβάσουν τους ακριβείς κανόνες CSS που χρησιμοποιεί ένα στοιχείο, ειδικά όταν η σελίδα συνδυάζει ενσωματωμένα στυλ, εξωτερικά φύλλα και προεπιλογές του προγράμματος περιήγησης.  
@@ -238,8 +234,3 @@ Specified font‑size: 1.2em
 Στη συνέχεια, δοκιμάστε να εξάγετε άλλες ιδιότητες όπως `background-color` ή `border-width`, ή πειραματιστείτε με δυναμικό HTML που δημιουργείται εν κινήσει. Αν σας ενδιαφέρουν ευρύτερα καθήκοντα στυλ, ρίξτε μια ματιά στο “get computed style” για ψευδο‑στοιχεία (`::before`, `::after`) — το Aspose HTML τα υποστηρίζει επίσης.
 
 Καλό κώδικα, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε προβλήματα! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

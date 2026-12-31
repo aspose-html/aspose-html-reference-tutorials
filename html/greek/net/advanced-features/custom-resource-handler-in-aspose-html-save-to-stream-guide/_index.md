@@ -27,10 +27,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων στο A
 url: /el/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένος Διαχειριστής Πόρων – Καταγραφή Εξόδου HTML με Aspose HTML
 
 Έχετε χρειαστεί ποτέ έναν **custom resource handler** για να παρεμβείτε σε κάθε αρχείο που γράφει το Aspose HTML κατά τη διάρκεια μιας μετατροπής; Ίσως θέλετε να μεταφέρετε HTML, εικόνες ή CSS απευθείας στη μνήμη αντί για το δίσκο. Αυτό είναι ένα πολύ συνηθισμένο σενάριο όταν χτίζετε μια web‑service που πρέπει να παραμείνει stateless ή όταν απλώς θέλετε να **save HTML to stream** για επεξεργασία αργότερα.
@@ -283,8 +279,3 @@ class SaveToStreamTutorial
 - **Streaming απευθείας σε HTTP response** σε ASP.NET Core για άμεση λήψη.
 
 Δοκιμάστε τα και θα δείτε πόσο ισχυρός μπορεί να είναι ένας προσαρμοσμένος **custom resource handler** σε πραγματικά σενάρια. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

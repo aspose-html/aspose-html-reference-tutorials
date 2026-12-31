@@ -25,10 +25,6 @@ title: C#'ta HTML nasıl ziplenir – özel kaynak işleyici rehberi
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'i C#'ta zipleme – özel kaynak işleyici rehberi
 
 C# kodunuzdan doğrudan **HTML'i ziplemeyi** düşündünüz mü, dosyaları önce diske çekmeden? Tek başınıza değilsiniz. Birçok geliştirici, bir HTML sayfasını CSS, görseller ve fontlarla birlikte çevrim dışı dağıtım için paketlemesi gerektiğinde bir duvara çarpar ve hızla bakım kabusuna dönüşen geçici dosya sistemi kodları yazmak zorunda kalır.
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Yaygın Varyasyonlar ve Kenar Durumları
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

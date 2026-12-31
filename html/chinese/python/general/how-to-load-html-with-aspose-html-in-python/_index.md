@@ -45,10 +45,6 @@ title: 如何在 Python 中使用 Aspose.HTML 加载 HTML
 url: /zh/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 加载 HTML
 
 如果您需要在 Python 项目中快速且安全地 **加载 HTML**，本指南将向您展示完整步骤。阅读前两句话后，您将了解如何配置资源处理、加载文件，并为后续的 **HTML 转换** 或编辑做好准备。
@@ -190,7 +186,7 @@ How to load HTML with Aspose.HTML in Python – complete demo
 """
 
 # 1️⃣ Install Aspose.HTML for Python (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # 2️⃣ Import required classes
 from aspose.html import HTMLDocument, ResourceHandlingOptions, PDFSaveOptions, PageSetup
@@ -271,8 +267,3 @@ python load_html_demo.py
 - [如何在 Java 中解析 HTML – 加载、查询和计数元素](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [在 Aspose.HTML for Java 中处理文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

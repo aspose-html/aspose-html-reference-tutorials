@@ -52,10 +52,6 @@ title: Πώς να διαβάσετε HTML και να εξάγετε κείμε
 url: /el/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε HTML και να εξάγετε κείμενο σε Java – ένας οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **how to read html** από τοπικό αρχείο, αυτός ο οδηγός παρέχει μια πλήρη λύση. Θα μάθετε πώς να φορτώνετε ένα έγγραφο HTML, να εξάγετε το απλό κείμενο και προαιρετικά να μετατρέπετε το HTML σε κείμενο με λεπτομερή έλεγχο. Στο τέλος του οδηγού μπορείτε να εκτελέσετε τον κώδικα παραδείγματος και να δείτε το εξαγόμενο κείμενο να εκτυπώνεται στην κονσόλα.
@@ -308,8 +304,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [Πώς να χρησιμοποιήσετε XPath σε Java – Διαβάστε HTML και εξάγετε κείμενο](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Πώς να αναλύσετε HTML σε Java – Εξάγετε κείμενο από άρθρα HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Εξαγωγή κειμένου από HTML με Java – Πλήρης οδηγός βήμα‑βήμα](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

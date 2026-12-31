@@ -66,10 +66,6 @@ url: /el/java/creating-managing-html-documents/load-html-documents-from-url/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Ιστοσελίδας Java – Φόρτωση Εγγράφων HTML από URL με Aspose.HTML
 
 ## Εισαγωγή
@@ -204,15 +200,8 @@ A: Το φόρουμ της κοινότητας Aspose παρέχει γρήγ�
 **Δοκιμάστηκε Με:** Aspose.HTML for Java 24.10  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Φόρτωση Εγγράφων HTML από Ροή με Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

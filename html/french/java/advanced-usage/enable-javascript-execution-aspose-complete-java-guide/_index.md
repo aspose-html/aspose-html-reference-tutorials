@@ -53,10 +53,6 @@ title: Activer l'exécution JavaScript Aspose – Guide complet Java
 url: /fr/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer l'exécution JavaScript Aspose – Guide Java complet
 
 L'activation de l'exécution JavaScript Aspose est souvent le maillon manquant lorsque vous devez rendre du HTML dynamique dans un environnement Java. Vous avez du mal à faire fonctionner les scripts côté client dans **Aspose HTML for Java** ? Vous n'êtes pas seul—de nombreux développeurs rencontrent cet obstacle lorsqu'ils migrent des flux de travail centrés sur le web vers des services backend. Dans ce tutoriel, nous allons configurer un **sandbox JavaScript**, charger une page dynamique et extraire le balisage final du `HTMLDocument`. À la fin, vous disposerez d'un exemple solide et exécutable que vous pourrez intégrer à n'importe quel projet Maven ou Gradle.
@@ -222,8 +218,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un PDF à partir de HTML avec Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convertir HTML en PDF – Exécution de requêtes Web dans Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 et rendu Canvas avec Aspose.HTML pour Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

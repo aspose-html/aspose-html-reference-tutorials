@@ -25,10 +25,6 @@ title: Пользовательский обработчик ресурсов в
 url: /ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский обработчик ресурсов – загрузка HTML из URL и сохранение HTML в ZIP
 
 Когда‑нибудь вам нужен был **custom resource handler**, чтобы загрузить живую страницу, собрать все изображения, скрипты и таблицы стилей, а затем упаковать всё в аккуратный ZIP‑файл? Вы не одиноки. Во многих проектах автоматизации — например, офлайн‑читалках, инструментах архивирования или тестовых наборах — требуется **load HTML from URL**, захватить каждый внешний ресурс и затем **save HTML as ZIP**, не записывая их на диск.  
@@ -213,8 +209,3 @@ class Program
 Что дальше? Попробуйте заменить `MemoryStream` на поток, записывающийся в файл, чтобы обрабатывать огромные сайты, или поэкспериментировать с `HtmlSaveOptions` для настройки вывода. Вы также можете изучить возможности конвертации PDF в Aspose.HTML, если понадобится **download HTML with resources** в виде PDF вместо ZIP.
 
 Удачной разработки, и пусть ваши архивы всегда будут в порядке!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

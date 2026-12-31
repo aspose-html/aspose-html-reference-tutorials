@@ -73,10 +73,6 @@ url: /it/java/converting-between-epub-and-image-formats/convert-epub-to-image-sp
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti EPUB in immagine con dimensioni di pagina personalizzate
 
 Nella pubblicazione digitale moderna, poter trasformare un file EPUB in un'immagine di alta qualità offre flessibilità per miniature, anteprime e risorse di marketing. **Aspose.HTML for Java** rende questa conversione semplice e consente di controllare con precisione l'output impostando dimensioni di pagina personalizzate per l'immagine. Questo tutorial ti guida attraverso l'intero processo—dalla configurazione dell'ambiente al rendering del JPEG o PNG finale—spiegando perché ogni impostazione è importante.
@@ -215,11 +211,3 @@ Seguendo questa guida ora sai come **convertire EPUB in immagine** impostando **
 - [How to Convert EPUB Pages to Images with Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Convert EPUB to BMP and Other Images – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
 - [Set Image Background Color for EPUB to Image Conversion](/html/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

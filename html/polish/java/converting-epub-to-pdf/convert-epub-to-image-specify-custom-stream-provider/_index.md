@@ -65,10 +65,6 @@ url: /pl/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie obrazów z EPUB – określanie własnego dostawcy strumieni dla konwersji EPUB na obrazy
 
 W tym samouczku nauczysz się **jak wyodrębnić obrazy z plików EPUB** przy użyciu **Aspose.HTML for Java** z własnym dostawcą strumieni. Niezależnie od tego, czy tworzysz usługę podglądu e‑booków w chmurze, czy potrzebujesz generować miniatury dla biblioteki cyfrowej, przedstawione podejście daje pełną kontrolę nad wyjściem obrazu bez konieczności dotykania systemu plików.
@@ -207,15 +203,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Konwertuj EPUB na obraz przy użyciu Aspose.HTML for Java – ustaw niestandardowy rozmiar strony](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Jak konwertować EPUB na obrazy przy użyciu Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB do PDF – określanie własnego dostawcy strumieni](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

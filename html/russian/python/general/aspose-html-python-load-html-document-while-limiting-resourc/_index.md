@@ -36,10 +36,6 @@ title: 'Aspose HTML Python: загрузка HTML‑документа с огр
 url: /ru/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: загрузка HTML‑документа с ограничением ресурсов
 
 Если вам нужно **загрузить HTML‑документ с помощью Aspose HTML Python**, это руководство покажет готовое решение, которое можно сразу запустить. Вы увидите, как настроить библиотеку так, чтобы вложенные ресурсы прекращали загрузку после заданной глубины, что **предотвращает бесконечную рекурсию**, когда страница неоднократно ссылается сама на себя.
@@ -61,7 +57,7 @@ url: /ru/python/general/aspose-html-python-load-html-document-while-limiting-res
 
 | Требование | Как выполнить |
 |-------------|----------------|
-| Пакет Aspose.HTML for Python | `pip install aspose-html` |
+| Пакет Aspose.HTML for Python | `pip install aspose-html-net` |
 | Файл лицензии (опционально для оценки) | Поместите `Aspose.Total.lic` в корень проекта или задайте лицензию программно. |
 | HTML‑файл для теста | Сохраните простой `input.html` в папке, к которой можно обратиться, например, `./samples/input.html`. |
 | Базовые знания Python | В этом руководстве предполагается, что вы умеете запускать скрипт из командной строки. |
@@ -177,8 +173,3 @@ Number of processed resources: 4
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

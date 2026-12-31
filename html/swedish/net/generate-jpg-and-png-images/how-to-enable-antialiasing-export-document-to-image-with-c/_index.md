@@ -24,10 +24,6 @@ title: Hur man aktiverar kantutjämning – Exportera dokument till bild med C#
 url: /sv/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning – Exportera dokument till bild i C#
 
 Har du någonsin undrat **hur man aktiverar kantutjämning** när du omvandlar ett dokument till en bild? Kanske provade du ett snabbt `Save`‑anrop och resultatet såg hackigt ut, särskilt på diagonala linjer. Den goda nyheten är att du inte behöver vara en grafikexpert—bara några rader C# och rätt alternativ.
@@ -217,8 +213,3 @@ Nästa steg kan vara att utforska att lägga till vattenstämplar, justera DPI f
 Lycka till med kodningen, och njut av de skarpa, kantutjämnade bilderna! 
 
 ![Renderad PNG med kantutjämning aktiverad](output.png "Renderad PNG med kantutjämning aktiverad")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

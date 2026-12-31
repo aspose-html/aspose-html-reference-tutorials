@@ -59,10 +59,6 @@ title: How to use HtmlSaveOptions in C# with Aspose.HTML
 url: /net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use HtmlSaveOptions in C# with Aspose.HTML
 
 If you need to control how Aspose.HTML saves an HTML document, **learning how to use HtmlSaveOptions is essential**. This tutorial shows you step‑by‑step how to use HtmlSaveOptions to enable bold and italic web‑font styles while saving a document.
@@ -297,17 +293,10 @@ From here you can explore other `HtmlSaveOptions` properties such as `ImageSavin
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

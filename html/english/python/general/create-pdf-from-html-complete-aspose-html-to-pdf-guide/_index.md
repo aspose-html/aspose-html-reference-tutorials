@@ -45,10 +45,6 @@ title: Create PDF from HTML – Complete Aspose HTML to PDF Guide
 url: /python/general/create-pdf-from-html-complete-aspose-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from HTML – Complete Aspose HTML to PDF Guide
 
 Ever needed to **create PDF from HTML** but weren’t sure which library would do the job without a million dependencies? You’re not alone. In many web‑app scenarios—think invoices, reports, or static site snapshots—you’ll want to **save HTML as PDF** on the fly, and Aspose’s HTML converter makes that a breeze.
@@ -67,7 +63,7 @@ Before we dive, make sure you have:
 > Pro tip: If you’re on Windows, install the **pythonnet** package first; it bridges Python and the underlying .NET library that Aspose uses.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Now that the prerequisites are out of the way, let’s get our hands dirty.
@@ -264,17 +260,10 @@ What’s next? Try swapping the HTML string for a full‑featured template, expe
 
 Got questions about edge cases, licensing, or performance? Drop a comment below, and let’s keep the conversation going. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

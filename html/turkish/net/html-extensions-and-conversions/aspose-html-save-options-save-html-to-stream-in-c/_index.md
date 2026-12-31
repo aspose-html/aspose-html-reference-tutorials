@@ -24,10 +24,6 @@ title: 'Aspose HTML Kaydetme Seçenekleri: C#''ta HTML''yi Akışa Kaydet'
 url: /tr/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: C#'ta HTML'i Akışa Kaydetme
 
 Hiç **Aspose HTML Save Options**'ı, dosya sistemine dokunmadan oluşturulmuş bir HTML belgesini yakalamak için ihtiyaç duydunuz mu? Tek başınıza değilsiniz. Birçok web‑odaklı uygulamada her şeyi bellekte tutmak istiyoruz—ister birim testi için, işaretlemeyi bir ağ üzerinden göndermek için, ister sadece geçici dosyalardan kaçınmak için.  
@@ -227,8 +223,3 @@ Tam bir **Aspose HTML Save Options** senaryosunu adım adım inceledik: bir belg
 Sırada ne var? Handler'ı CSS dosyalarını da yakalayacak şekilde genişletin ya da elde edilen dizeyi doğrudan bir web API'sinin HTTP yanıtına yönlendirin. Aynı bellek içi belgeyi PDF'ye dönüştürmek için `PdfSaveOptions` ile deney yapabilirsiniz—Aspose bu geçişi çok basit hâle getirir.
 
 Sorularınız veya ilginç bir kullanım senaryonuz mu var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

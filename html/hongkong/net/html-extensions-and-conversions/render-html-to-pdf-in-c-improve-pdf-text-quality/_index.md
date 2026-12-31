@@ -52,10 +52,9 @@ schemas:
       font files are accessible to the renderer. The `TextOptions` will respect the
       font’s own hinting tables.
     question: Can I embed custom fonts?
-  - answer: 'For multi‑page HTML, the library automatically paginates. However, you
+  - answer: For multi‑page HTML, the library automatically paginates. However, you
       may want to increase the `DPI` or tweak page margins in `PdfRenderingOptions`
-      to avoid content overflow. ## Next Steps & Related Topics - **Add Images & Vector
-      Graphics:** Explore `PdfImage` and `PdfGraphics` for richer PDFs. {{<'
+      to avoid content overflow.
     question: What about large documents?
   type: FAQPage
 tags:
@@ -66,10 +65,6 @@ tags:
 title: 在 C# 中將 HTML 渲染為 PDF – 改善 PDF 文字品質
 url: /zh-hant/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 C# 中將 HTML 轉換為 PDF – 提升 PDF 文字品質
 
@@ -246,8 +241,3 @@ A: 對於多頁的 HTML，函式庫會自動分頁。但您可能需要提升 `D
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

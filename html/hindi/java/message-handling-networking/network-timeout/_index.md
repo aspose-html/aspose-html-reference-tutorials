@@ -10,12 +10,6 @@ url: /hi/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टाइमआउट कैसे सेट करें – Aspose.HTML for Java में नेटवर्क टाइमआउट प्रबंधित करें
 
 ## Introduction
@@ -127,13 +121,6 @@ A: You can request a temporary license for testing purposes [here](https://purch
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-02-23  
+**परीक्षित संस्करण:** Aspose.HTML for Java 23.12  
+**लेखक:** Aspose  

@@ -42,10 +42,6 @@ title: Jak osadzać obrazy w konwersji HTML‑do‑Markdown
 url: /pl/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić obrazy w konwersji HTML‑do‑Markdown
 
 Zastanawiałeś się kiedyś **jak osadzić obrazy**, gdy musisz przekształcić stronę internetową w czysty Markdown? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy wygenerowany Markdown zawiera zepsute linki do obrazów zamiast samych zdjęć.  
@@ -61,7 +57,7 @@ W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia r
 Zanim zanurkujemy, upewnij się, że masz:
 
 - Zainstalowany Python 3.8 lub nowszy.
-- Aktywną licencję Aspose.HTML for Python (lub darmową wersję próbną). Pakiet możesz zainstalować poleceniem `pip install aspose-html`.
+- Aktywną licencję Aspose.HTML for Python (lub darmową wersję próbną). Pakiet możesz zainstalować poleceniem `pip install aspose-html-net`.
 - Przykładowy plik HTML zawierający przynajmniej jeden znacznik `<img>` (nazwijmy go `page-with-images.html`).
 - Podstawową znajomość skryptów Python oraz środowisk wirtualnych.
 
@@ -84,7 +80,7 @@ Każdy krok jest rozbity w osobnej sekcji, wraz z kodem i wyjaśnieniem.
 Najpierw zainstaluj bibliotekę, jeśli jeszcze tego nie zrobiłeś:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Użyj środowiska wirtualnego (`python -m venv .venv`), aby utrzymać zależności w izolacji. Zapobiega to konfliktom wersji z innymi projektami.
@@ -165,8 +161,6 @@ Te wskazówki pomogą Ci udoskonalić potok **konwersji html do markdown** pod k
 
 Poniżej znajduje się kompletny, samodzielny skrypt, który zawiera wszystkie omówione kroki. Zastąp `YOUR_DIRECTORY` rzeczywistym folderem, w którym znajduje się Twój plik HTML.
 
-
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -174,8 +168,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do Markdown w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konwertuj HTML do Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Jak konwertować HTML do PDF w Javie – przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

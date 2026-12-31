@@ -58,10 +58,6 @@ title: Cómo convertir HTML a flujo con un controlador personalizado en C#
 url: /es/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir HTML a stream con un controlador personalizado en C#
 
 Si necesitas **convertir HTML a stream** en una aplicación .NET, esta guía muestra una solución completa y lista para ejecutar. Verás por qué un *custom resource handler* es la forma recomendada de capturar la salida HTML generada directamente en un `MemoryStream`, y obtendrás el código exacto que puedes pegar en tu proyecto hoy.
@@ -289,8 +285,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Controlador de recursos personalizado en Aspose HTML – Guía de guardado en stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Opciones de guardado de Aspose HTML: Guardar HTML en stream en C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [Cómo guardar HTML en C# con controlador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

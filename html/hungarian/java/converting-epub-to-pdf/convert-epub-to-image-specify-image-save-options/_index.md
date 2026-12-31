@@ -10,10 +10,6 @@ url: /hu/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a kép háttérszínét EPUB‑ról képre konvertáláshoz
 
 A modern web‑ és dokumentumfolyamatokban a **Aspose.HTML for Java** lehetővé teszi, hogy EPUB‑ként tárolt e‑könyveket raszteres képekké konvertáljon, miközben teljes irányítást biztosít a vizuális kimenet felett. A **set image background color** opció és egy **custom page size** használatával olyan képeket hozhat létre, amelyek tökéletesen illeszkednek UI‑elemekhez, nyomtatási elrendezésekhez vagy bármely további feldolgozási követelményhez. Ebben az útmutatóban végigvezetjük a teljes folyamaton – az előfeltételektől a végső konverzión át – hogy magabiztosan **convert EPUB to image** tudjon.
@@ -124,16 +120,14 @@ Igen, az Aspose.HTML for Java számos konverziót támogat, többek között HTM
 ### 5. Alkalmas az Aspose.HTML for Java kezdők és tapasztalt fejlesztők számára is?
 Természetesen! A kezdők egyszerű példákkal indíthatnak, míg a haladó felhasználók a teljes API‑t használhatják összetett munkafolyamatokhoz.
 
-**További kérdések és válaszok**
+### 6. Konvertálhatok több EPUB oldalt különálló képekké?
+Igen. Használjon ciklust az oldalak indexein, állítsa be a `options.setPageSetup(pageSetup)`‑t minden oldalra, és ismételten hívja a `Converter.convertEPUB`‑t.
 
-**K: Konvertálhatok több EPUB oldalt különálló képekké?**  
-V: Igen. Használjon ciklust az oldalak indexein, állítsa be a `options.setPageSetup(pageSetup)`‑t minden oldalra, és ismételten hívja a `Converter.convertEPUB`‑t.
+### 7. Hogyan változtathatom meg a JPEG kimenet minőségét?
+Állítsa be az `options.setQuality(90)`‑t (0‑100 érték) a konverzió meghívása előtt.
 
-**K: Hogyan változtathatom meg a JPEG kimenet minőségét?**  
-V: Állítsa be az `options.setQuality(90)`‑t (0‑100 érték) a konverzió meghívása előtt.
-
-**K: Támogatja a könyvtár az átlátszó hátteret?**  
-V: PNG kimenet esetén használhatja az `options.setBackgroundColor(Color.getTransparent())` beállítást.
+### 8. Támogatja a könyvtár az átlátszó hátteret?
+PNG kimenet esetén használhatja az `options.setBackgroundColor(Color.getTransparent())` beállítást.
 
 ## Kapcsolódó témák, amelyeket érdemes felfedezni
 - **Hogyan konvertáljunk EPUB‑ot PNG‑re** – cserélje `ImageFormat.Png`‑re, és opcionálisan állítson be átlátszó hátteret.  
@@ -151,10 +145,3 @@ Kérdése van, vagy segítségre van szüksége? Lépjen kapcsolatba az [Aspose.
 **Utolsó frissítés:** 2026-03-24  
 **Tesztelt verzió:** Aspose.HTML for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

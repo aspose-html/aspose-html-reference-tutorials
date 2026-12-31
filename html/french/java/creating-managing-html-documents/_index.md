@@ -7,12 +7,6 @@ weight: 27
 url: /fr/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création et gestion de documents HTML dans Aspose.HTML pour Java
 
 ## Introduction
@@ -121,11 +115,6 @@ Apprenez à exécuter du JavaScript de façon asynchrone dans vos applications J
 ### [Itérer NodeList Java – Lire le HTML et obtenir le src de l'image](./iterate-nodelist-java-read-html-get-image-src/)
 Apprenez à parcourir un NodeList en Java pour lire le HTML et extraire les attributs src des images.
 
-
-
-
-
-
 ### [Comment convertir un modèle en HTML avec un moteur de modèles Java](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Apprenez à transformer un template en HTML en Java avec un moteur de templates, guide étape par étape.
 ### [Lier des données à un tableau HTML dynamique avec colonnes prénom et nom de famille](./how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/)
@@ -195,10 +184,3 @@ Apprenez à créer et enregistrer du HTML en Java avec Aspose.HTML, en couvrant 
 
 ### [Tutoriel Java XPath : extraire le src d’une image à partir d’un fichier HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Le tutoriel Java XPath montre comment lire un fichier HTML en Java, charger un document HTML en Java et extraire le src d’une image en Java à l’aide de XPath. Un exemple complet et exécutable est inclus.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

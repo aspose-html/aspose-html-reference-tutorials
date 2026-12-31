@@ -22,10 +22,6 @@ title: เรนเดอร์ HTML เป็น PNG ใน C# – คู่ม
 url: /th/net/rendering-html-documents/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML เป็น PNG ใน C# – คู่มือฉบับสมบูรณ์กับ Aspose.HTML
 
 เคยต้องการ **render HTML to PNG** แต่ไม่แน่ใจว่าห้องสมุดไหนจะให้ผลลัพธ์ที่คมชัด? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพยายามจับภาพหน้าเว็บสดสำหรับรายงาน, รูปย่อ, หรือพรีวิวอีเมล  
@@ -198,8 +194,3 @@ Aspose.HTML จะโหลดเว็บ‑ฟอนต์ที่อ้า�
 - รวมหลายการเรนเดอร์เป็นสเปร이트ชีตเดียวสำหรับ pipeline สินทรัพย์ UI  
 
 มีคำถามหรือเจออุปสรรค? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

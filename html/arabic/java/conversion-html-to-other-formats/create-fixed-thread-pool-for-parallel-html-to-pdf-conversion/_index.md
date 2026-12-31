@@ -51,10 +51,6 @@ title: إضافة فقرة إلى HTML في تحويل PDF باستخدام مج
 url: /ar/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة فقرة إلى HTML في تحويل PDF باستخدام مجموعة خيوط ثابتة
 
 إذا كنت بحاجة إلى **إضافة فقرة إلى HTML** أثناء تحويل دفعة كبيرة من الصفحات إلى PDF، فإن **مجموعة الخيوط الثابتة** توفر لك أداءً يمكن التنبؤ به وتجنب إغراق وحدة المعالجة المركزية. في هذا البرنامج التعليمي ستتعرف على كيفية عمل `ExecutorService` في Java مع Aspose.HTML لتحميل كل ملف HTML، حقن علامة `<p>`، وحفظ النتيجة كملف PDF—كل ذلك دون التضحية بالاستقرار. في النهاية ستحصل على مثال جاهز للتنفيذ يتوسع مع عدد الأنوية المنطقية على أي جهاز.
@@ -80,8 +76,6 @@ url: /ar/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * استراتيجيات **معالجة ملفات متعددة بشكل متزامن** مع الحفاظ على استهلاك الذاكرة المتوقع.  
 * حيلة سريعة **لإضافة فقرة HTML** إلى كل مستند لتظهر التحويل.  
 * الخطوات الدقيقة **لحفظ HTML كـ PDF** وتنظيف مجموعة الخيوط.
-
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="إنشاء مخطط مجموعة الخيوط الثابتة"}
 
 [إنشاء مخطط مجموعة الخيوط الثابتة](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram")
 
@@ -153,11 +147,6 @@ executor.awaitTermination(1, TimeUnit.HOURS);
 **آخر تحديث:** 2026-11-05  
 **تم الاختبار مع:** Aspose.HTML 24.11 for Java  
 **المؤلف:** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -274,11 +263,3 @@ public class ParallelConversion {
 - [تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية دليل](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [دورة مجموعة خيوط Java تحويل ملفات Html متعددة إلى Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [إنشاء مجموعة خيوط ثابتة لتحويل دفعة Html إلى Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

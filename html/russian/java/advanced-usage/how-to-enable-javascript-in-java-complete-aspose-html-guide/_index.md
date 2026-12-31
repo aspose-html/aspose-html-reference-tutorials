@@ -51,10 +51,6 @@ title: 'Запуск javascript в Java с Aspose.HTML: полное руков�
 url: /ru/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск JavaScript в Java: полное руководство Aspose.HTML
 
 Если вам нужно **запускать JavaScript в Java** при обработке HTML на сервере, Aspose.HTML предоставляет лёгкий движок, который исполняет скрипты без запуска полноценного браузера. В этом руководстве вы узнаете, как загрузить HTML‑файл, включить движок скриптов и затем получить вычисленное значение из элемента по его ID. К концу вы сможете **запускать JavaScript в Java**, **читать элемент по ID** и **получать внутренний текст элемента** всего в несколько строк кода.
@@ -191,7 +187,6 @@ Script result: fallback
 **Тестировано с:** Aspose.HTML 24.11 for Java  
 **Автор:** Aspose  
 
-
 ```java
         var outputElem = htmlDocWithJs.getElementById("output");
         if (outputElem != null) {
@@ -235,11 +230,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Enable Javascript In Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [How To Sandbox Javascript Complete Aspose Html Guide](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

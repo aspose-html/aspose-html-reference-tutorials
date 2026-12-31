@@ -29,10 +29,6 @@ title: 使用 Python 从 HTML 中提取 SVG – 完整指南
 url: /zh/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 中提取 SVG（使用 Python）— 完整指南
 
 有没有想过如何 **extract SVG from HTML** 而不手动复制标记？你并不孤单——开发者经常需要从网页中提取矢量图形以便复用、报告或设计调整。好消息是，只需几行 Python 代码和 Aspose.HTML 库，就可以自动化整个过程，**save SVG as file**，甚至把每个图形当作独立的文档来处理。
@@ -44,7 +40,7 @@ url: /zh/python/general/extract-svg-from-html-with-python-complete-guide/
 在开始之前，请确保你已经：
 
 - 已安装 Python 3.8+（任何近期版本均可）。
-- 安装了 `aspose.html` 包。通过 `pip install aspose-html` 安装。
+- 安装了 `aspose.html` 包。通过 `pip install aspose-html-net` 安装。
 - 本地复制包含您想提取的 SVG 图形的 HTML 文件。
 - 对 Python 有基本了解——无需高级技巧，只需能够运行脚本。
 
@@ -204,8 +200,6 @@ All SVG files have been extracted successfully.
 
 下面是一张快速示意图，展示了数据流向——从源 HTML 文件到磁盘上的各个 SVG 文件。
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt text: 展示如何使用 Python 和 Aspose.HTML 从 HTML 中提取 SVG 的流程图。*
 
 ## 扩展解决方案
@@ -231,8 +225,3 @@ All SVG files have been extracted successfully.
 - [在 .NET 中使用 Aspose.HTML 将 SVG 转换为图像](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [在 Java 中使用 Aspose.HTML 创建和管理 SVG 文档](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

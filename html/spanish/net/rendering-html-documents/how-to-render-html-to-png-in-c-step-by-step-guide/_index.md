@@ -24,10 +24,6 @@ title: Cómo renderizar HTML a PNG en C# – Guía paso a paso
 url: /es/net/rendering-html-documents/how-to-render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Renderizar HTML a PNG en C# – Guía Paso a Paso
 
 ¿Alguna vez te has preguntado **cómo renderizar html** directamente en un archivo de imagen sin complicarte con un navegador? Tal vez necesites una miniatura para un correo electrónico, una vista previa para un CMS, o una vista rápida para un panel de informes. Sea cual sea el caso, no estás solo: los desarrolladores preguntan constantemente cómo renderizar html en un bitmap que pueda guardarse como PNG.
@@ -199,8 +195,3 @@ Ahora que sabes **cómo renderizar html**, puedes explorar:
 Hemos cubierto todo lo que necesitas saber para **renderizar html** en un PNG usando Aspose.HTML para .NET. Siguiendo los seis pasos —instalar la biblioteca, habilitar text hinting, establecer dimensiones de la imagen, cargar HTML, renderizar a bitmap y guardar el bitmap como PNG— puedes convertir HTML a imagen, exportar HTML como PNG y guardar el bitmap como PNG de forma fiable en cualquier proyecto C#.
 
 Pruébalo, ajusta las dimensiones, experimenta con CSS y verás rápidamente lo versátil que es este enfoque. ¿Necesitas escenarios más avanzados? Consulta la documentación de Aspose sobre renderizado de PDF, soporte SVG o procesamiento de imágenes del lado del servidor. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

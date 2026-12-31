@@ -23,10 +23,6 @@ title: Chuyển đổi HTML sang PNG – Hướng dẫn C# đầy đủ với xu
 url: /vi/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PNG – Hướng dẫn đầy đủ bằng C# với xuất ZIP
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang PNG** nhưng không chắc thư viện nào có thể thực hiện mà không cần dùng trình duyệt không giao diện? Bạn không phải là người duy nhất. Trong nhiều dự án—hình thu nhỏ email, bản xem trước tài liệu, hoặc hình ảnh xem nhanh—việc biến một trang web thành một bức ảnh tĩnh là nhu cầu thực tế.  
@@ -227,8 +223,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi kích thước rende
 Nếu bạn gặp khó khăn hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Chúc lập trình vui! 
 
 ![ví dụ chuyển html sang png](example.png "ví dụ chuyển html sang png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

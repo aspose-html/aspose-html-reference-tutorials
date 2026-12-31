@@ -33,10 +33,6 @@ title: Jak nakonfigurovat zpracování HTML zdrojů v Pythonu a načíst HTML do
 url: /cs/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakonfigurovat zpracování HTML zdrojů v Pythonu a načíst HTML dokument
 
 Pokud potřebujete **nakonfigurovat zpracování HTML zdrojů** při práci s HTML soubory v Pythonu, tento návod vám ukáže přesně jak na to. Navíc se dozvíte nejlepší způsob, jak **načíst HTML dokument v Pythonu** pomocí knihovny Aspose.HTML for Python, abyste mohli bezpečně a efektivně zpracovávat vnořené zdroje.
@@ -48,7 +44,7 @@ Zpracování HTML často zahrnuje externí zdroje, jako jsou obrázky, CSS nebo 
 Než začnete, ujistěte se, že máte:
 
 - Python 3.8 nebo novější nainstalovaný.
-- Balíček `aspose.html` (nainstalujete pomocí `pip install aspose-html`).
+- Balíček `aspose.html` (nainstalujete pomocí `pip install aspose-html-net`).
 - Vstupní HTML soubor umístěný v známém adresáři (např. `YOUR_DIRECTORY/input.html`).
 
 Tyto předpoklady zajišťují, že kód poběží bez dalšího nastavení.
@@ -171,7 +167,7 @@ Tyto varianty vám umožní jemně doladit **configure html resource handling** 
 
 ## Kontrolní seznam řešení problémů
 
-- **ImportError** – Ověřte, že je `aspose-html` nainstalováno (`pip install aspose-html`).
+- **ImportError** – Ověřte, že je `aspose-html` nainstalováno (`pip install aspose-html-net`).
 - **FileNotFoundError** – Zkontrolujte, že `input_path` ukazuje na existující soubor.
 - **Neočekávaná ztráta zdrojů** – Pokud zdroje zmizí, zvyšte `max_handling_depth` nebo povolte konkrétní příznaky `handle_*`.
 - **Obavy o výkon** – Snižte hloubku nebo vypněte zbytečné zpracovatele (např. JavaScript) pro zrychlení zpracování.
@@ -191,8 +187,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak renderovat HTML – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Vytvoření HTML dokumentu s Aspose.HTML – Krok za krokem](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Vytvoření HTML ze řetězce v C# – Průvodce vlastním správcem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

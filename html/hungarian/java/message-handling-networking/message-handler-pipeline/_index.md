@@ -93,10 +93,6 @@ url: /hu/java/message-handling-networking/message-handler-pipeline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk PDF-et ZIP-ből az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -247,11 +243,3 @@ Most már tudja, **hogyan generáljon PDF** fájlokat ZIP archívumokból az Asp
 - [Titkosított PDF generálása PdfDevice segítségével .NET-ben az Aspose.HTML használatával](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [HTML konvertálása PDF‑be .NET-ben az Aspose.HTML használatával](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [SVG konvertálása PDF‑be .NET-ben az Aspose.HTML használatával](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

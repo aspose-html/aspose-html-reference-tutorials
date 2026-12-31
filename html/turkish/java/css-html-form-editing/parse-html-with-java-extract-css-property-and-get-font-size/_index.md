@@ -24,10 +24,6 @@ title: 'Java ile HTML Ayrıştırma: CSS Özelliğini Çıkar ve Yazı Tipi Boyu
 url: /tr/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile HTML Ayrıştırma – CSS Özelliğini Çıkarma ve Yazı Tipi Boyutunu Alma Tam Kılavuzu
 
 Hiç **parse HTML with Java** nasıl yapılır ve bir öğenin tam stilini nasıl çıkarılır diye merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle sayfa harici stil sayfaları veya satır içi kurallar kullanıyorsa, bir paragrafın rengini veya font‑size değerini doğrudan işaretlemeden okumak zorunda kaldığında bir duvara çarpar.
@@ -248,8 +244,3 @@ Bu uzantıların her biri, ele aldığımız temel tekniğe dayanır—bu yüzde
 ## Sonuç
 
 Tam ve çalıştırılabilir bir örnek üzerinden geçtik; bu örnek **parse HTML with Java** nasıl yapılacağını gösteriyor,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

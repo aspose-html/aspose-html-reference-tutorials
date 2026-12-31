@@ -46,10 +46,6 @@ title: Jak sandboxovat JavaScript – Kompletní průvodce Aspose.HTML
 url: /cs/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sandboxovat JavaScript – kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli **jak sandboxovat JavaScript**, aby nebezpečné skripty nepropíchly díry ve vašem systému? Nejste sami. V mnoha pipelinech pro web‑automatizaci nebo zpracování HTML potřebujete nechat stránku spustit své vlastní skripty, ale zároveň musíte tyto skripty omezit — žádné síťové volání, žádné nekonečné smyčky a žádná překvapení ohledně velikosti obrazovky. Tento tutoriál vám přesně ukáže, jak to provést, a také odpoví na související otázku **jak spustit JavaScript v sandboxu** pomocí knihovny Aspose.HTML pro Javu.
@@ -93,7 +89,6 @@ Objekt **load options** je místem, kde říkáte Aspose.HTML, jak má zacházet
 `HtmlLoadOptions` je třída, která ukládá nastavení používaná při načítání HTML dokumentu.  
 Metody `setScreenWidth` a `setScreenHeight` definují rozměry viewportu pro sandboxovanou stránku.  
 Třída `Sandbox` je bezpečnostní kontejner Aspose.HTML, který izoluje JavaScript, omezuje časovače a blokuje externí zdroje.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -115,19 +110,16 @@ public class SandboxJsDemo {
         // ③ Attach the sandbox to the load options
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## Krok 2: načtení HTML dokumentu uvnitř sandboxu
 
 Nyní, když je sandbox připraven, můžete načíst svůj HTML soubor. Aspose.HTML parsuje značky, spustí lehký JavaScript engine a vykoná skripty s ohledem na pravidla sandboxu.
 
 `HTMLDocument` představuje v‑paměti HTML dokument, který lze manipulovat pomocí DOM API.  
-```text
 ```java
         // ④ Load the HTML file using the sandboxed options
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## Krok 3: interakce se zpracovaným DOM
@@ -135,19 +127,15 @@ Nyní, když je sandbox připraven, můžete načíst svůj HTML soubor. Aspose.
 Po vykonání skriptů DOM odráží všechny změny provedené stránkou — aktualizace titulku, mutace DOM nebo dokonce vygenerovaný markup. Nyní můžete dotazovat dokument stejně jako v prohlížeči.
 
 Objekt `document` vystavený sandboxem dodržuje standardní W3C DOM API, umožňující `getElementById`, `querySelectorAll` a další známé metody.  
-```text
 ```java
         // ⑤ Access the DOM after script execution (e.g., read the page title)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
 ```
-```
 
 Typický výstup:
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Pokud vaše stránka upravuje jiné elementy, můžete je procházet pomocí `document.getElementById`, `document.querySelectorAll` atd., vše bezpečně omezené v sandboxu.
@@ -157,7 +145,6 @@ Pokud vaše stránka upravuje jiné elementy, můžete je procházet pomocí `do
 Často budete chtít uložit transformovaný markup pro pozdější zpracování — např. pro konverzi do PDF nebo SEO analýzu. Aspose.HTML to umožňuje jedním řádkem.
 
 Metoda `save` zapíše DOM v paměti zpět do souboru a zachová původní kódování a konce řádků.  
-```text
 ```java
         // ⑥ Save the processed DOM to a new file
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -166,26 +153,21 @@ Metoda `save` zapíše DOM v paměti zpět do souboru a zachová původní kódo
     }
 }
 ```
-```
 
 Když otevřete `output.html`, uvidíte stejnou strukturu jako v `input.html`, ale se všemi změnami řízenými JavaScriptem již zapracovanými. Není potřeba živý prohlížeč.
 
 ## Krok 5: spuštění programu a ověření výsledku
 
 Přeložte a spusťte třídu:
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
 ```
-```
 
 Měli byste vidět dva řádky v konzoli:
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Otevřete `output.html` v libovolném textovém editoru; všimnete si, že `<title>` tag byl aktualizován a všechny DOM manipulace (např. vložené `<div>`y) jsou přítomny.
@@ -201,10 +183,8 @@ Pokud potřebujete načíst lokální zdroje (např. obrázky uložené na stejn
 Dlouho běžící skripty mohou zablokovat vaši pipeline. `Sandbox` v Aspose.HTML vám také umožňuje nastavit časový limit:
 
 `setExecutionTimeout` nastavuje maximální dobu (v milisekundách), po kterou může skript běžet, než bude ukončen.
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milliseconds
-```
 ```
 
 Když časový limit vyprší, engine přeruší skript a vyhodí `TimeoutException`. Zachyťte jej pro logování nebo elegantní náhradní řešení.
@@ -260,8 +240,3 @@ Další kroky? Zkuste převést sandbox‑zpracované HTML do PDF pomocí Aspose
 - [Vytvoření sandboxu pro HTML v Javě – průvodce krok za krokem](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Povolení vykonávání skriptů v Javě – kompletní průvodce Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Jak spustit JavaScript v Javě – kompletní průvodce](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

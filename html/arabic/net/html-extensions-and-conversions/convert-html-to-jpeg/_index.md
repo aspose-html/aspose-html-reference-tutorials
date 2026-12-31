@@ -7,12 +7,7 @@ weight: 17
 url: /ar/net/html-extensions-and-conversions/convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى JPEG في .NET باستخدام Aspose.HTML
-
 
 في عالم تطوير الويب، يعد Aspose.HTML for .NET أداة قوية ومتعددة الاستخدامات تتيح للمطورين التعامل مع مستندات HTML بسهولة. سيأخذك هذا الدليل الشامل خلال عملية استيراد مساحات الأسماء وتقسيم الأمثلة إلى خطوات متعددة باستخدام Aspose.HTML for .NET. سواء كنت مطورًا متمرسًا أو مبتدئًا، سيساعدك هذا البرنامج التعليمي على الاستفادة من إمكانات هذه المكتبة.
 
@@ -135,9 +130,3 @@ Converter.ConvertHTML(htmlDocument, options, outputFile);
 
 ### هل Aspose.HTML for .NET مناسب لكشط الويب؟
    على الرغم من أن Aspose.HTML لـ .NET مخصص في المقام الأول لمعالجة المستندات، إلا أنه يمكن استخدامه لكشط الويب عن طريق استخراج البيانات من مستندات HTML.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

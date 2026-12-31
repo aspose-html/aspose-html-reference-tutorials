@@ -22,10 +22,6 @@ title: Tutoriel HTML vers PDF – Convertir HTML en PDF avec Aspose
 url: /fr/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel HTML vers PDF – Convertir HTML en PDF avec Aspose
 
 Vous vous êtes déjà demandé comment transformer une page web désordonnée en un fichier PDF net sans perdre patience ? Vous n'êtes pas seul. Dans ce **html to pdf tutorial** nous vous montrerons exactement comment **render html as pdf** en utilisant Aspose HTML pour .NET, avec exécution JavaScript et antialiasing afin que le résultat ait un aspect professionnel.
@@ -176,8 +172,6 @@ class Program
 
 **Sortie attendue :** Un fichier nommé `output.pdf` placé à côté de `input.html`. Ouvrez‑le, et vous verrez une représentation PDF fidèle de la page originale, incluant tout le contenu généré par JavaScript.
 
-![Aperçu du résultat du tutoriel HTML vers PDF](https://example.com/preview.png "Tutoriel HTML vers PDF – résultat PDF rendu")
-
 *Texte alternatif de l’image :* **html to pdf tutorial** aperçu montrant la page PDF rendue.
 
 ## Conclusion  
@@ -187,8 +181,3 @@ Dans ce **html to pdf tutorial** nous avons parcouru tout le cycle de transforma
 Et après ? Essayez de fournir au convertisseur une URL au lieu d’un fichier local, expérimentez les requêtes média CSS pour l’impression, ou intégrez le code dans un point de terminaison ASP.NET Core afin que les utilisateurs puissent télécharger des PDF à la volée. Le ciel est la limite lorsque vous combinez la flexibilité d’Aspose avec une bonne compréhension du pipeline de rendu.
 
 Des questions sur les cas particuliers, la licence ou les performances ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

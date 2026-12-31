@@ -23,10 +23,6 @@ title: Guardar HTML en ZIP con C# – Guía completa
 url: /es/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar HTML en ZIP – Guía Completa
 
 ¿Alguna vez necesitaste **guardar HTML en ZIP** pero no sabías qué clases usar? No estás solo. En muchos proyectos de automatización web terminarás con un archivo HTML más imágenes, CSS y scripts que deben viajar juntos. La buena noticia es que con unas pocas líneas de C# puedes transmitir cada recurso directamente a un archivo ZIP—sin carpetas temporales.
@@ -236,8 +232,3 @@ Acabamos de demostrar cómo **guardar HTML en ZIP** en C# conectando la canaliza
 A partir de aquí podrías:
 
 - Explorar la transmisión de archivos muy grandes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

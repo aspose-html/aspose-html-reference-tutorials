@@ -50,10 +50,6 @@ title: كيفية تطبيق ترخيص Aspose في بايثون – دليل خ
 url: /ar/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق ترخيص Aspose في بايثون – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تطبق ترخيص Aspose** في مشروع بايثون دون أن تفقد أعصابك؟ لست وحدك. يواجه العديد من المطورين جدارًا عندما تُلقي أول استدعاء لواجهة Aspose API استثناء ترخيص، والحل بسيط بشكل مفاجئ بمجرد معرفة الخطوات الصحيحة.
@@ -77,7 +73,7 @@ url: /ar/python/general/how-to-apply-aspose-license-in-python-complete-step-by-s
 قبل أن تتمكن من **تطبيق ترخيص Aspose**، يجب أن تكون المكتبة الأساسية موجودة. أسهل طريقة هي استخدام `pip` مع حزمة Aspose‑HTML التي تغلف تجميعات .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل داخل بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا. هذا يحافظ على عزل الاعتمادات ويتجنب تضارب الإصدارات مع مشاريع أخرى.
@@ -273,8 +269,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

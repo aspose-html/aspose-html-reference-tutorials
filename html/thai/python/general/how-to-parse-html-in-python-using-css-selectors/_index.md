@@ -32,10 +32,6 @@ title: วิธีแยกวิเคราะห์ HTML ด้วย Python
 url: /th/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแยกวิเคราะห์ HTML ใน Python ด้วย CSS selectors
 
 หากคุณต้องการ **how to parse html** ในสคริปต์ Python คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เรียนรู้วิธีโหลดเอกสาร HTML, วิธีใช้ไวยากรณ์ selector เพื่อค้นหาองค์ประกอบ, และวิธีดึง hyperlink จาก html โดยไม่ต้องเขียน parser เอง
@@ -216,8 +212,3 @@ if __name__ == "__main__":
 - [วิธีกำหนดการจัดการทรัพยากร HTML ใน Python และโหลดเอกสาร HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [วิธีแยกวิเคราะห์ HTML ใน Python – คู่มือฉบับสมบูรณ์](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [วิธีโหลด HTML ใน Python – คู่มือแบบขั้นตอนต่อขั้นตอน](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

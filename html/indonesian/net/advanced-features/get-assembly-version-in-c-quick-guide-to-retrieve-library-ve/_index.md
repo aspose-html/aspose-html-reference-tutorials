@@ -23,10 +23,6 @@ title: Dapatkan Versi Assembly di C# – Panduan Cepat untuk Mengambil Versi Per
 url: /id/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Versi Assembly di C# – Panduan Cepat
 
 Pernah perlu **mendapatkan versi assembly** dari DLL pihak ketiga tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami hal yang sama saat melakukan debugging atau mencatat detail pustaka. Kabar baiknya, .NET dilengkapi dengan API refleksi yang rapi yang memungkinkan Anda **cara mendapatkan versi** tanpa harus menambahkan paket tambahan.
@@ -214,8 +210,6 @@ Sekarang Anda memiliki utilitas **retrieve library version** yang dapat Anda sis
 
 ![Diagram yang menunjukkan langkah-langkah untuk mendapatkan versi assembly di C#](/images/get-assembly-version-diagram.png){: .align-center alt="Alur mendapatkan versi assembly"}
 
-*Teks alt gambar berisi kata kunci utama, memenuhi kebutuhan SEO.*
-
 ## Kesimpulan
 
 Kami telah membahas semua yang Anda perlukan untuk **mendapatkan versi assembly** di C#—dari mengambil assembly melalui tipe yang dikenal, mengekstrak `Version`, dan secara opsional menampilkan versi file untuk output **display library version** yang rapi. Anda juga belajar cara menangani skenario di mana Anda hanya memiliki jalur file, cara membaca versi eksekutabel Anda sendiri, dan cara membungkus logika ke dalam pembantu yang dapat digunakan kembali.
@@ -223,8 +217,3 @@ Kami telah membahas semua yang Anda perlukan untuk **mendapatkan versi assembly*
 Dengan potongan kode ini Anda kini dapat dengan yakin menjawab “**cara mendapatkan versi**” untuk pustaka .NET apa pun, apakah itu Aspose.HTML, Newtonsoft.Json, atau plugin khusus yang Anda buat sendiri. Langkah selanjutnya? Coba catat versi saat aplikasi dimulai, atau buat halaman diagnostik kecil yang menampilkan semua assembly yang dimuat beserta versinya—berguna untuk tiket dukungan dan audit kepatuhan.
 
 Selamat coding, dan ingat: panggilan refleksi singkat seringkali sudah cukup untuk **retrieve library version** dan membuat perangkat lunak Anda transparan. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /ko/net/canvas-and-image-manipulation/convert-svg-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용하여 .NET에서 SVG를 이미지로 변환
-
 
 디지털 시대에 확장 가능 벡터 그래픽(SVG) 파일을 다양한 이미지 형식으로 원활하게 변환하는 기능은 귀중한 자산입니다. Aspose.HTML for .NET은 이 변환 프로세스를 쉽게 수행하는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.HTML for .NET의 세계를 탐구하고 SVG를 이미지로 변환하는 단계를 안내하며, 동시에 높은 수준의 혼란과 폭발성을 보장합니다.
 
@@ -27,7 +22,6 @@ SVG를 이미지로 변환하는 여정을 시작하기 전에 다음 필수 구
 3. SVG 문서: 이미지로 변환하려는 SVG 문서가 있는지 확인하세요. 코드에서 이 파일의 경로를 제공해야 합니다.
 
 ## 네임스페이스 가져오기
-
 
 첫 번째 단계는 프로젝트에 필요한 네임스페이스를 가져오는 것입니다. 이렇게 하면 코드가 .NET 라이브러리용 Aspose.HTML에서 제공하는 기능에 액세스할 수 있습니다.
 
@@ -106,9 +100,3 @@ A2: .NET용 Aspose.HTML은 JPEG, PNG, BMP, GIF 등 여러 이미지 형식을 �
 ### Q5. Aspose.HTML for .NET은 최신 .NET Framework와 호환됩니까?
 
 A5: .NET용 Aspose.HTML은 최신 .NET Framework 버전과의 호환성을 보장하기 위해 정기적으로 업데이트됩니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

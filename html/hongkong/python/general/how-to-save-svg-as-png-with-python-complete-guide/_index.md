@@ -56,10 +56,6 @@ title: 如何使用 Python 將 SVG 另存為 PNG – 完整指南
 url: /zh-hant/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 將 SVG 儲存為 PNG – 完整指南
 
 如果你需要 **how to save SVG** 為點陣圖，這篇教學會提供一個即時可執行的解決方案。你將學會如何載入向量 SVG 檔案、可選地調整影像儲存設定，並僅用三行程式碼將結果匯出為 PNG。
@@ -74,7 +70,7 @@ url: /zh-hant/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 * `aspose.svg` 套件（官方的 Aspose SVG for Python via .NET）。使用以下指令安裝：
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * 磁碟上有效的 SVG 檔案（例如 `vector.svg`）
@@ -249,8 +245,3 @@ PNG size: (1024, 768), mode: RGBA
 - [svg to png java – 使用 Aspose.HTML for Java 轉換 SVG 為影像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [使用 Aspose.HTML 在 .NET 中將 SVG 文件呈現為 PNG](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [使用 Java 轉換 SVG 為 PNG 時如何設定 DPI](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

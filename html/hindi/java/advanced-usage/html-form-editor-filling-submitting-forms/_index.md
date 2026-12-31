@@ -71,10 +71,6 @@ url: /hi/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON पार्सिंग जावा जबकि HTML लोड कर रहे हैं – फ़ॉर्म भरने को स्वचालित करें
 
 आधुनिक जावा बैक‑एंड सेवाओं में आपको अक्सर वेब पेज के साथ प्रोग्रामेटिक रूप से इंटरैक्ट करने के बाद **जावा में JSON पार्स** करने की आवश्यकता होती है। Aspose.HTML for Java का उपयोग करके आप एक HTML दस्तावेज़ लोड कर सकते हैं, उसके `<form>` तत्वों को भर सकते हैं, अनुरोध सबमिट कर सकते हैं, और फिर सर्वर के JSON पेलोड को **जावा में JSON पार्स** कर सकते हैं—बिना किसी हेडलेस ब्राउज़र के। यह ट्यूटोरियल आपको प्रत्येक चरण के माध्यम से ले जाता है, पेज लोड करने से लेकर JSON प्रतिक्रिया निकालने तक, ताकि आप फ़ॉर्म ऑटोमेशन को सीधे अपने जावा एप्लिकेशन में एम्बेड कर सकें।
@@ -216,11 +212,3 @@ if (result.isSuccess()) {
 - [Aspose.HTML for Java में URL से HTML दस्तावेज़ लोड करें](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [फ़ॉर्म सबमिशन जाँचें - Aspose.HTML for Java के साथ HTML फ़ॉर्म एडिटिंग और सबमिशन](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को हैंडल करें](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

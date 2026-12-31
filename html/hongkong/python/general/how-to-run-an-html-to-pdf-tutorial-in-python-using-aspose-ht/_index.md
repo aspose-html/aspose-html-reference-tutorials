@@ -32,10 +32,6 @@ title: 如何在 Python 中使用 Aspose.HTML 執行 HTML 轉 PDF 教學
 url: /zh-hant/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 轉 PDF 教學（Python）– 使用 Aspose.HTML 的快速指南
 
 如果您需要 **html to pdf tutorial**，本文將帶您完整了解整個流程。您將學習如何使用 Python 以及 Aspose HTML 轉換器 **generate pdf from html**，而無需離開您的 IDE。
@@ -57,7 +53,7 @@ url: /zh-hant/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 執行上述指令會將 `aspose.html` 模組加入您的 Python 環境。安裝完成後，您即可匯入 `Converter` 類別，它是 **aspose html converter** 的核心。
@@ -203,8 +199,3 @@ Converter.convert(html_path, pdf_path, options)
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整步驟指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [如何使用 Aspose.HTML 於 Java 轉換 HTML 為 PDF – 設定頁面邊距](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

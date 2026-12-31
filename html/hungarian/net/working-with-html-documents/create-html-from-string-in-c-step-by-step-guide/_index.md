@@ -24,10 +24,6 @@ title: HTML létrehozása karakterláncból C#‑ban – Lépésről‑lépésre
 url: /hu/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML létrehozása karakterláncból C#‑ban – Lépés‑ről‑lépésre útmutató
 
 Valaha is szükséged volt **HTML létrehozására karakterláncból** egy .NET alkalmazásban, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő ütközik ebben a problémában, amikor dinamikus oldalakat, e‑mail törzseket vagy PDF‑kész markup‑ot szeretne generálni „on the fly”. A jó hír? Az Aspose.HTML segítségével egy nyers karakterláncot teljes értékű HTML dokumentummá alakíthatsz, pontosan meghatározhatod, hogyan legyen mentve, sőt akár közvetlenül egy memóriafolyamba is irányíthatod az eredményt. Ebben a tutorialban végigvezetünk a teljes folyamaton – **hogyan mentünk HTML‑t**, **hogyan konvertálunk HTML‑t folyamra**, és hogyan kapcsolunk be egy **egyedi erőforráskezelőt** a `HtmlSaveOptions` segítségével.
@@ -42,8 +38,6 @@ Valaha is szükséged volt **HTML létrehozására karakterláncból** egy .NET 
 - Visual Studio, Rider vagy bármely kedvenc szerkesztőd.
 
 Ennyi. Nincs extra szolgáltatás, nincs külső fájl, csak kód.
-
-![Diagram, amely bemutatja, hogyan hozhatunk létre HTML‑t karakterláncból, menthetjük, és irányíthatjuk egy folyamba](placeholder-image.png "HTML létrehozása karakterláncból folyamatábra")
 
 ## 1. lépés – Projekt létrehozása és az Aspose.HTML telepítése
 
@@ -217,8 +211,3 @@ Ha tetszett ez a bemutató, próbáld ki a `HTMLDocument` konstruktort URL‑bet
 ### TL;DR
 
 Most már tudod, hogyan **hozz létre HTML‑t karakterláncból** C#‑ban, hogyan irányítsd **hogyan mentünk HTML‑t**, **konvertáljunk HTML‑t stream‑re**, és hogyan csatlakoztass egy **egyedi erőforráskezelőt** a `Aspose.HtmlSaving.HtmlSaveOptions`‑on keresztül. A kód teljesen futtatható, a magyarázatok mind a *mit*, mind a *miért* lefedik, és tippeket kaptál a valós‑világi széljegyek kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Εκτέλεση JavaScript σε Java με τον πλήρη οδηγό A
 url: /el/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλήρης οδηγός εκτέλεσης JavaScript σε Java με Aspose.HTML
 
 Αν χρειάζεστε **εκτέλεση JavaScript σε Java** ενώ επεξεργάζεστε HTML στον διακομιστή, το Aspose.HTML σας παρέχει μια ελαφριά μηχανή που εκτελεί σενάρια χωρίς να εκκινεί πλήρη πρόγραμμα περιήγησης. Σε αυτό το tutorial θα μάθετε πώς να φορτώσετε ένα αρχείο HTML, να ενεργοποιήσετε τη μηχανή σεναρίων και στη συνέχεια να διαβάσετε την υπολογισμένη τιμή από ένα στοιχείο με το ID του. Στο τέλος θα μπορείτε να **εκτελέσετε JavaScript σε Java**, **διαβάσετε στοιχείο με ID**, και **ανακτήσετε το εσωτερικό κείμενο του στοιχείου** με λίγες μόνο γραμμές κώδικα.
@@ -234,10 +230,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Ενεργοποίηση Εκτέλεσης Σεναρίου σε Java Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Πώς να Ενεργοποιήσετε το Javascript σε Aspose Html Φόρτωση Html Λήψη Κειμένου](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Πώς να Απομονώσετε το Javascript Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

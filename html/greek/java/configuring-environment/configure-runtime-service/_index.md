@@ -56,10 +56,6 @@ url: /el/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε χρονικό όριο για τη μετατροπή html σε png στο Aspose.HTML για Java Runtime Service
 
 ## Εισαγωγή
@@ -188,15 +184,8 @@ try {
 **Ε: Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;**  
 Α: Επισκεφθείτε το [φόρουμ Aspose.HTML](https://forum.aspose.com/c/html/29) για βοήθεια από την κοινότητα και το προσωπικό.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία αρχείου HTML Java & Ρύθμιση Network Service (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [Πώς να ορίσετε χρονικό όριο – Διαχείριση Network Timeout στο Aspose.HTML για Java](/html/java/message-handling-networking/network-timeout/)
 - [Μετατροπή HTML σε PNG με Aspose.HTML για Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

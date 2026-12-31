@@ -41,10 +41,6 @@ url: /hu/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszünk CSS-t: Haladó külső CSS szerkesztés az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -181,11 +177,3 @@ Most már egy teljes, vég‑től‑végig példát láttál arra, hogyan **how 
 - [Add CSS to HTML Documents with Aspose.HTML for Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Advanced CSS Extension Techniques with Aspose.HTML for Java](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

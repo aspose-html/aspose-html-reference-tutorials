@@ -20,10 +20,6 @@ title: 从 DOCX 创建 HTML 存档 – 步骤指南
 url: /zh/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML archive from DOCX – 完整 C# 教程
 
 是否曾经需要 **创建 HTML archive from DOCX**，但不确定如何将生成的文件打包成一个单一的包？你并不是唯一遇到这种情况的人。无论是构建网页预览功能，还是导出文档供离线使用，将 Word 文件转换为自包含的 HTML ZIP 是一个常见需求。
@@ -183,8 +179,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![Diagram illustrating the flow from DOCX to HTML archive to ZIP file](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *图片替代文字：“展示如何从 DOCX 创建 HTML archive 并生成 Word 文档的 ZIP 文件的流程图”。*
 
 ---
@@ -196,8 +190,3 @@ styles.css   (auto‑generated stylesheet)
 现在，你可以将此代码片段嵌入更大的应用——Web API、后台服务，甚至桌面工具。接下来，尝试自定义 CSS、嵌入字体，或为更丰富的集成添加 JSON 清单。
 
 如果遇到问题或有扩展想法，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

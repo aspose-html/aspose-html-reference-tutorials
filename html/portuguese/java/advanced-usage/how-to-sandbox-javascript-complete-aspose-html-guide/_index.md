@@ -46,10 +46,6 @@ title: Como isolar o JavaScript – Guia completo do Aspose.HTML
 url: /pt/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como isolar JavaScript – guia completo do Aspose.HTML
 
 Já se perguntou **como isolar JavaScript** para que scripts maliciosos não criem brechas no seu sistema? Você não está sozinho. Em muitos pipelines de automação web ou processamento de HTML você precisa deixar uma página executar seus próprios scripts, mas deve mantê‑los confinados — sem chamadas de rede, sem loops infinitos e sem surpresas de tamanho de tela. Este tutorial mostra exatamente isso, e também responde à pergunta relacionada **como executar JavaScript em sandbox** usando a biblioteca Aspose.HTML para Java.
@@ -93,7 +89,6 @@ O objeto **load options** é onde você indica ao Aspose.HTML como tratar o HTML
 `HtmlLoadOptions` é a classe que armazena as configurações usadas ao carregar um documento HTML.  
 Os métodos `setScreenWidth` e `setScreenHeight` definem as dimensões do viewport para a página sandboxed.  
 A classe `Sandbox` é o contêiner de segurança do Aspose.HTML que isola JavaScript, limita timers e bloqueia recursos externos.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -115,19 +110,16 @@ public class SandboxJsDemo {
         // ③ Anexe a sandbox às opções de carregamento
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## Etapa 2: carregar o documento HTML dentro da sandbox
 
 Agora que a sandbox está pronta, você pode carregar seu arquivo HTML. Aspose.HTML analisará a marcação, iniciará um motor JavaScript leve e executará os scripts respeitando as regras da sandbox.
 
 `HTMLDocument` representa um documento HTML em memória que pode ser manipulado via API DOM.  
-```text
 ```java
         // ④ Carregue o arquivo HTML usando as opções sandboxed
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## Etapa 3: interagir com o DOM processado
@@ -135,20 +127,16 @@ Agora que a sandbox está pronta, você pode carregar seu arquivo HTML. Aspose.H
 Depois que os scripts forem executados, o DOM refletirá quaisquer alterações feitas pela página — atualizações de título, mutações de DOM ou até marcação gerada. Você pode agora consultar o documento como faria em um navegador.
 
 O objeto `document` exposto pela sandbox segue a API padrão W3C DOM, permitindo `getElementById`, `querySelectorAll` e outros métodos familiares.  
-```text
 ```java
         // ⑤ Acesse o DOM após a execução do script (ex.: leia o título da página)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
 ```
-```
 
 Saída típica:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Se sua página modificar outros elementos, você pode percorrê‑los usando `document.getElementById`, `document.querySelectorAll`, etc., tudo seguramente confinado dentro da sandbox.
@@ -158,7 +146,6 @@ Se sua página modificar outros elementos, você pode percorrê‑los usando `do
 Frequentemente você desejará salvar a marcação transformada para processamento posterior — talvez para conversão em PDF ou análise SEO. Aspose.HTML torna isso uma única linha.
 
 O método `save` grava o DOM em memória de volta para um arquivo, preservando a codificação e quebras de linha originais.  
-```text
 ```java
         // ⑥ Salve o DOM processado em um novo arquivo
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -167,7 +154,6 @@ O método `save` grava o DOM em memória de volta para um arquivo, preservando a
     }
 }
 ```
-```
 
 Ao abrir `output.html` você verá a mesma estrutura de `input.html`, mas com quaisquer alterações impulsionadas por JavaScript já incorporadas. Não há necessidade de um navegador ativo.
 
@@ -175,20 +161,16 @@ Ao abrir `output.html` você verá a mesma estrutura de `input.html`, mas com qu
 
 Compile e execute a classe:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 Você deverá ver duas linhas no console:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Abra `output.html` em qualquer editor de texto; você notará a tag `<title>` atualizada e quaisquer manipulações de DOM (como `<div>`s injetados) presentes.
@@ -204,10 +186,8 @@ Se precisar buscar recursos locais (por exemplo, imagens armazenadas no mesmo se
 Scripts de longa duração podem travar seu pipeline. A `Sandbox` do Aspose.HTML também permite definir um timeout:
 
 `setExecutionTimeout` define o tempo máximo (em milissegundos) que um script pode rodar antes de ser interrompido.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milissegundos
-```
 ```
 
 Quando o timeout expira, o motor aborta o script e lança uma `TimeoutException`. Capture-a para registrar ou fazer fallback de forma elegante.
@@ -263,9 +243,3 @@ Feliz codificação, e lembre‑se: sandboxing não é apenas uma rede de segura
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

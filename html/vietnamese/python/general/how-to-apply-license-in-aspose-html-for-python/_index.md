@@ -51,10 +51,6 @@ title: Cách áp dụng giấy phép cho Aspose.HTML trong Python
 url: /vi/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng giấy phép trong Aspose.HTML cho Python
 
 Nếu bạn cần **cách áp dụng giấy phép** trong Aspose.HTML cho Python, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sau hai câu đầu tiên, bạn sẽ biết chính xác cách đặt đường dẫn giấy phép để thư viện hoạt động mà không bị giới hạn chế độ dùng thử.
@@ -78,7 +74,7 @@ Nếu bạn đã có những điều kiện tiên quyết này, bạn có thể 
 Aspose.HTML cho Python được phân phối dưới dạng gói dựa trên .NET mà bạn cài đặt qua `pip`. Chạy lệnh sau trong terminal hoặc command prompt của bạn:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Trình cài đặt sẽ tải các thành phần runtime .NET cần thiết và làm cho không gian tên `aspose.html` có sẵn cho mã Python của bạn. Cài đặt gói là một bước duy nhất; sau đó bạn có thể tập trung vào **cách áp dụng giấy phép** trong các script của mình.
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Áp dụng giấy phép Metered trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Cách sử dụng Aspose để render HTML sang PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cách chuyển đổi HTML sang PDF với Aspose HTML – Hướng dẫn Async Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

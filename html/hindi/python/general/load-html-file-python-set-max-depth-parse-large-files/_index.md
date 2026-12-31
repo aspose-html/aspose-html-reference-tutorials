@@ -49,10 +49,6 @@ title: Python में HTML फ़ाइल लोड करें – अध�
 url: /hi/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML फ़ाइल Python में लोड करें – अधिकतम गहराई सेट करें और बड़े फ़ाइलों को पार्स करें
 
 क्या आपने कभी सोचा है कि **load html file python** को मेमोरी उपयोग को नियंत्रित रखते हुए कैसे लोड किया जाए? आप अकेले नहीं हैं—कई डेवलपर्स को तब समस्या आती है जब एक विशाल HTML पेज उनके पार्सर को फाड़ देता है या स्क्रिप्ट को क्रैश कर देता है। अच्छी खबर यह है कि *max handling depth* को कॉन्फ़िगर करके आप पार्सर को बहुत गहराई तक जाने से रोक सकते हैं, जिससे आप **parse large html file** को बिना मशीन को ओवरलोड किए कर सकते हैं।
@@ -217,7 +213,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
-
+```
 
 ## अब आप क्या सीखें?
 
@@ -226,8 +222,3 @@ class HTMLDocument:
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 使用 Aspose.HTML 將 HTML 儲存為 ZIP – 完整 C# 指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 儲存為 ZIP（使用 Aspose.HTML） – 完整 C# 指南
 
 是否曾需要 **將 HTML 儲存為 ZIP**，卻不確定要使用哪個 API 呼叫？你並不孤單——許多開發者在嘗試將 HTML 頁面與其圖片、CSS 與字型一起打包時，都會卡在同一個問題。好消息是？Aspose.HTML 讓整個流程變得輕鬆，且只要加上一個簡易的自訂 *resource handler*，就能精確決定每個外部檔案在壓縮檔中的存放位置。
@@ -338,8 +334,3 @@ class Program
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

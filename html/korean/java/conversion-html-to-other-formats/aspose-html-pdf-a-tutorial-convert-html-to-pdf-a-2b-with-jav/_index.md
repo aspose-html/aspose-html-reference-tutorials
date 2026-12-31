@@ -49,10 +49,6 @@ title: Java와 Aspose.HTML을 사용해 HTML에서 PDF/A 만드는 방법
 url: /ko/java/conversion-html-to-other-formats/aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML PDF/A 튜토리얼 – Java에서 HTML을 PDF/A‑2b로 변환
 
 일반 HTML 인보이스를 보관 검사를 통과하는 PDF/A‑2b 파일로 변환하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 이 **aspose html pdfa tutorial**에서는 환경 설정부터 준수 여부 확인까지 필요한 정확한 단계들을 안내하며, 바로 실행 가능한 Java 코드를 제공합니다. HTML에서 **PDF/A**를 만드는 것은 장기 문서 보관을 위한 일반적인 요구 사항이며, 이 가이드는 프로덕션에 바로 적용 가능한 방법을 보여줍니다.
@@ -318,11 +314,3 @@ A: 물론입니다. Aspose.HTML는 순수 Java이며 Docker 기반 Linux 이미�
 - [HTML을 PDF Java로 변환 – Aspose.HTML에서 환경 구성](/html/java/configuring-environment/)
 - [HTML을 PDF Java로 변환하는 방법 – Aspose.HTML for Java 사용](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML을 PDF Java로 변환하는 방법 - Aspose.HTML로 페이지 여백 설정](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

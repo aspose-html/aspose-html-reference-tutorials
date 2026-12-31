@@ -44,8 +44,7 @@ schemas:
     question: What about CSS `@media print` rules?
   - answer: 'Yes—wrap the `Converter.convert` call in a simple `for (File f : folder.listFiles())`
       loop. Remember to reuse the same `Sandbox` and `RenderingOptions` objects for
-      better performance. ## Wrap‑Up We’ve walked through how to **convert HTML to
-      PNG** in Java using Aspose.HTML, from sandbox creation to f'
+      better performance.'
     question: Can I batch‑process a folder of HTML files?
   type: FAQPage
 tags:
@@ -55,10 +54,6 @@ tags:
 title: แปลง HTML เป็น PNG ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 url: /th/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-aspose-html-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # แปลง HTML เป็น PNG ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
@@ -245,8 +240,3 @@ A: Yes—wrap the `Converter.convert` call in a simple `for (File f : folder.lis
 - [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML เป็น Image Java – แปลง HTML เป็น TIFF ด้วย Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 從 HTML 建立 PDF – 使用 Aspose.Html 的完整指南
 url: /zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PDF – Aspose.Html 完整指南
 
 是否曾需要 **create PDF from HTML**（從 HTML 建立 PDF），卻不確定哪個函式庫能提供清晰的文字與可靠的渲染？你並不孤單。許多開發者在 *html to pdf conversion*（HTML 轉 PDF）迷宮中掙扎，尤其是當輸出模糊或版面移位時。  
@@ -149,8 +145,6 @@ namespace AsposeHtmlToPdfDemo
 - **Visual:** 單頁 PDF，包含標題與段落。段落文字呈現銳利，無抗鋸齒模糊。  
 - **Console output:** `PDF successfully created at: output/hinted.pdf`
 
-![從 HTML 建立 PDF 範例](https://example.com/images/create-pdf-from-html.png "從 HTML 建立 PDF – 渲染結果")
-
 *圖片替代文字:* **從 HTML 建立 PDF 範例** – 顯示帶有 hinting 文字的渲染 PDF。
 
 ## 提升 PDF 文字品質 – 為何 Hinting 有效
@@ -198,8 +192,3 @@ namespace AsposeHtmlToPdfDemo
 我們已說明如何使用 Aspose.Html **create PDF from HTML**，示範了啟用 hinting 的 **render html to pdf**，並闡述了 **improve pdf text quality** 背後的原因。上方完整、可直接複製貼上的程式碼為任何需要可靠 **html to pdf conversion** 的 .NET 專案提供了堅實的起點。
 
 隨意嘗試——更換 HTML、切換 `UseHinting`，或加入您自己的 CSS。當您準備好迎接下一個挑戰時，可探索字型嵌入或產生多頁報告。祝開發愉快，願您的 PDF 永遠銳利如刀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

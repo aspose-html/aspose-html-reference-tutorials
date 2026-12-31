@@ -31,10 +31,6 @@ title: Загрузка HTML по URL и получение иконок сай�
 url: /ru/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML из URL и получение иконок сайта – Полное руководство
 
 Когда‑нибудь вам нужно было **load HTML from URL**, чтобы получить крошечный логотип сайта? Вы не одиноки. Независимо от того, создаёте ли вы менеджер закладок, SEO‑панель или просто личный проект‑хобби, получение иконок сайта — небольшая, но важная часть задачи.
@@ -204,8 +200,3 @@ for site in domains:
 - [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Загрузка HTML‑документов из потока в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Обработка событий загрузки документа в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

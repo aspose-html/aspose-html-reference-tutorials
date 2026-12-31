@@ -63,10 +63,6 @@ title: Hogyan hozhat PDF-et sablonból Java-ban az Aspose.HTML használatával
 url: /hu/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF-et sablonból Java-val az Aspose.HTML segítségével
 
 Ha gyorsan és megbízhatóan szeretne **create PDF from template**-t készíteni, jó helyen jár. Sok vállalati helyzetben a fejlesztőknek nagymértékben kell dinamikus HTML oldalakat PDF dokumentumokká konvertálni, és ha ezt egy jól megtervezett csővezeték nélkül teszik, teljesítménybottleneck alakulhat ki. Ez a bemutató megmutatja, hogyan generáljon PDF-et HTML‑ből az Aspose.HTML for Java segítségével, hogyan használjon újrahasznosítható dokumentumpoolt, és hogyan futtassa a konverziókat egy fix szálpoolon a maximális áteresztőképesség érdekében. A útmutató végére egy teljes, termelés‑kész kódmintát kap, amelyet bármely Java szolgáltatásba be lehet illeszteni.
@@ -282,11 +278,3 @@ Ez a minta a egyszerű parancssori segédprogramoktól a nagy áteresztőképess
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java-ban](/html/java/configuring-environment/set-user-style-sheet/)
 - [Fix szálpool létrehozása párhuzamos HTML‑tól PDF‑ig konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [PDF oldalméret beállítása az Aspose.HTML for Java segítségével](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

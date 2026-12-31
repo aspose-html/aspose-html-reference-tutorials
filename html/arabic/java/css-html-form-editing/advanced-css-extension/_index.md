@@ -60,10 +60,6 @@ url: /ar/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام aspose: تقنيات امتداد CSS المتقدمة مع Aspose.HTML للـ Java
 
 ## مقدمة
@@ -94,10 +90,8 @@ Configuration تخزن خيارات التصيير؛ UserAgent يدير حقن C
 
 فئة `Configuration` هي الكائن المركزي في Aspose.HTML الذي يخزن إعدادات التصيير مثل تحميل الموارد وحقن CSS.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## الخطوة 1: إعداد التكوين
@@ -107,11 +101,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration هو الكائن المركزي الذي يحمل خيارات التصيير مثل تمكين JavaScript و CSS.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## الخطوة 2: الوصول إلى خدمة User Agent
@@ -121,11 +113,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent هي الخدمة التي تتحكم في تحميل الموارد وتسمح بحقن ورقة الأنماط المخصصة.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## الخطوة 3: تعريف CSS مخصص لهوامش الصفحة
@@ -133,7 +123,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 سلسلة CSS تُمرّر إلى `setUserStyleSheet`، مما يضمن تطبيق القواعد قبل تصيير المستند.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -154,18 +143,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## الخطوة 4: تهيئة مستند HTML
 **الإجابة المباشرة:** أنشئ `HTMLDocument` باستخدام مقطع HTML بسيط والتكوين المُعدّ؛ هذا يربط CSS المخصص بمحتوى المستند.  
 
 `HTMLDocument` يمثل ملف HTML واحد في الذاكرة؛ يقوم بتحليل العلامات، تطبيق ورقة الأنماط المُحقنة، وتحضير DOM للتصيير.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## الخطوة 5: إعداد جهاز الإخراج
@@ -173,11 +159,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 الجهاز يج abstracts صيغة الإخراج، ويتعامل مع ترقيم الصفحات، تضمين الخطوط، ورستر الصور تلقائيًا.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## الخطوة 6: تصيير المستند
@@ -185,11 +169,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` يبث الصفحات المصيّرة مباشرة إلى الجهاز، مما يقلل استهلاك الذاكرة ويضمن توليدًا سريعًا حتى للمستندات الكبيرة.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## المشكلات الشائعة والحلول
@@ -222,20 +204,12 @@ document.renderTo(device);
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-04  
+**تم الاختبار مع:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [كيفية تعديل CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML للـ Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [إنشاء مستند html في Java مع CSS داخلي باستخدام Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [إنشاء PDF من HTML – ضبط ورقة الأنماط للمستخدم في Aspose.HTML للـ Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

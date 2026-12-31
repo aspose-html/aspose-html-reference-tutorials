@@ -24,10 +24,6 @@ title: 'Poradnik HTML do PDF: Konwertuj strony internetowe na PDF w Javie'
 url: /pl/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek HTML do PDF – Zamień dowolną stronę internetową na PDF przy użyciu Javy
 
 Kiedykolwiek potrzebowałeś **samouczka HTML do PDF**, ponieważ chciałeś udostępnić drukowaną wersję raportu, faktury lub strony marketingowej? Nie jesteś sam. W wielu projektach najszybszym sposobem udostępnienia sformatowanego dokumentu jest konwersja strony internetowej bezpośrednio do PDF. Na szczęście Aspose HTML for Java umożliwia tę konwersję w jednej linii.
@@ -243,8 +239,3 @@ Co dalej? Spróbuj podać dynamicznie generowany HTML (np. z silnika szablonów 
 Masz pytania lub napotkałeś dziwny przypadek? zostaw komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
 ![HTML to PDF tutorial screenshot](image.png "HTML to PDF tutorial"){: alt="HTML to PDF tutorial"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

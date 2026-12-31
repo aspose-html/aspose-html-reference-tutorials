@@ -25,10 +25,6 @@ title: HTML PDF útmutató – HTML konvertálása PDF-re Java fix szálkészlet
 url: /hu/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Párhuzamos konvertálás Java fix szálkészlettel
 
 Valaha is elgondolkodtál, hogyan lehet tucatnyi HTML oldalt kötegelt módon PDF‑vé konvertálni anélkül, hogy leterhelnéd a CPU‑t? Egy **html to pdf tutorial**‑ban hamar rájössz, hogy egy naív ciklus teljesítményrémálttá válhat, különösen, ha minden konvertálás a lemezt és az Aspose motorját érinti.
@@ -241,8 +237,3 @@ Ebben a **html to pdf tutorial**‑ban bemutattunk egy tiszta, termelés‑kész
 Most már rendelkezel egy újrahasználható kódrészlettel, ismered a **aspose pdf save options**‑t, és van egy útiterv a megoldás nagyobb kötegekhez való skálázásához. Próbáld meg változtatni a pool méretét, finomhangolni a `PdfSaveOptions`‑t, vagy integráld a logikát egy webszolgáltatásba – a következő PDF‑generálási kihívásod csak néhány sorra van.
 
 *Boldog konvertálást, és nyugodtan oszd meg saját trükkjeidet a kommentekben!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

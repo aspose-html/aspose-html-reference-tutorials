@@ -31,10 +31,6 @@ title: HTML-document maken in C# – Complete programmeergids
 url: /nl/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Document maken in C# – Complete programmeergids
 
 Heb je ooit een **create html document** in C# moeten maken, maar wist je niet waar te beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst HTML aan de serverkant proberen te manipuleren. In deze gids lopen we stap voor stap door hoe je een **load html string** laadt, een knooppunt vindt met **get element by id**, en vervolgens **set font style** of **modify paragraph style** toepast zonder een zware browserengine te gebruiken.
@@ -269,8 +265,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

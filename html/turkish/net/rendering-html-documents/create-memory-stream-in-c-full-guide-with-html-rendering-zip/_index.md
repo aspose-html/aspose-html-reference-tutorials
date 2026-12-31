@@ -26,10 +26,6 @@ title: C#'ta Bellek Akışı Oluşturma – HTML İşleme ve ZIP Dışa Aktarma 
 url: /tr/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Bellek Akışı Oluşturma – HTML Render’ı & ZIP Dışa Aktarma ile Tam Kılavuz
 
 Hiç **bellek akışı oluşturma** (memory stream) konusunda C#’ta merak ettiniz mi ve ardından bir HTML belgesini PNG görüntüsüne, ZIP dosyasına dönüştürmek ya da anında yazı tipi stilini değiştirmek istediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir belgenin bellek içi temsiline ihtiyaç duyduğunda fakat dosya sistemine dokunmak istemediğinde bir çıkmaza giriyor.  
@@ -171,10 +167,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Gördükleriniz:** `YOUR_DIRECTORY` altında `out.png` adlı bir PNG dosyası, tarayıcının HTML’i render ettiği gibi görünecek, ancak daha önce ayarladığımız kalın‑eğik stil de uygulanmış olacak.
 
-![Bellek akışı oluşturma çıktısının ekran görüntüsü](placeholder-image.png "bellek akışı oluşturma örneği")
-
-*Görsel alt metni, SEO gereği birincil anahtar kelimeyi içerir.*
-
 ## Sık Sorulan Sorular & Dikkat Edilmesi Gerekenler
 
 | Soru | Cevap |
@@ -275,8 +267,3 @@ Daha ileri gitmek isterseniz şunları deneyin:
 - **Birden çok HTML sayfasını** tek bir ZIP içinde birleştirerek toplu dışa aktarım yapın.
 
 Deney yapmaktan çekinmeyin ve takıldığınız bir nokta olursa yorum bırakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

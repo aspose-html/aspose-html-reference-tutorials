@@ -47,10 +47,6 @@ title: Java에서 HTML을 PDF로 변환 – 한 줄 코드 예제
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 생성 – 한 줄 코드 예제
 
 Ever needed to **convert HTML to PDF** but felt the API was too heavyweight? You're not alone. In many projects—think invoices, reports, or static site snapshots—the fastest way to get a PDF is to hand the HTML over to a library and let it do the heavy lifting.  
@@ -172,8 +168,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## 시각적 요약
 
-![convert html to pdf workflow diagram](placeholder.png){alt="HTML을 PDF로 변환 워크플로우 다이어그램"}
-
 [HTML을 PDF로 변환 워크플로우 다이어그램](placeholder.png)
 
 위 다이어그램(alt 텍스트에 주요 키워드 포함)은 간단한 흐름을 보여줍니다: **HTML 소스 → Aspose HTML 변환기 → PDF 출력 + 페이지 수**.
@@ -208,8 +202,6 @@ A: `convertHTML`을 호출하기 전에 `PdfConversionOptions.setDpi(300)`을 �
 **최종 업데이트:** 2026-10-19  
 **테스트 환경:** Aspose HTML for Java 24.10  
 **작성자:** Aspose  
-
-
 
 ```xml
 <!-- pom.xml -->
@@ -282,11 +274,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [Java에서 HTML을 PDF로 변환 – Aspose.HTML 환경 구성](/html/java/configuring-environment/)
 - [Aspose HTML Full Java 가이드로 PDF 페이지 크기 설정](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Aspose HTML Async Java 가이드로 HTML을 PDF로 변환하는 방법](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

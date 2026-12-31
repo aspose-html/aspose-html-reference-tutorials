@@ -22,10 +22,6 @@ title: PDF maken van HTML met aangepaste paginagrootte en ingesloten lettertypen
 url: /nl/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van HTML met aangepaste paginagrootte en ingesloten lettertypen
 
 Heb je ooit **PDF maken van HTML** nodig gehad, maar zat je vast bij de styling? Je bent niet de enige. Of je nu een marketing‑landingspagina omzet in een afdrukbare brochure of facturen archiveert die in een webapplicatie zijn gegenereerd, je wilt waarschijnlijk een PDF die exact overeenkomt met de afmetingen van je merk en waarbij elk lettertype scherp blijft.  
@@ -191,8 +187,3 @@ Wil je verder gaan? Probeer te experimenteren met:
 Elk van deze bouwt voort op dezelfde basis die we net hebben gelegd, zodat je ze zonder problemen kunt aanpakken.
 
 Veel programmeerplezier, en geniet van het omzetten van je webpagina’s naar perfect gestylede PDF’s!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

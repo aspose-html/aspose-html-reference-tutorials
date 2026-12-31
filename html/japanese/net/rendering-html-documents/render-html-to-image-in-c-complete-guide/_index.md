@@ -60,10 +60,6 @@ title: C#でHTMLを画像にレンダリングする – 完全ガイド
 url: /ja/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を画像にレンダリング – 完全ガイド
 
 .NET アプリで **HTML を画像にレンダリング** したいと思ったことはありませんか？最初の一歩が分からずに戸惑う方は多いです。ウェブプレビュー用のサムネイルジェネレーターを作る場合でも、メールテンプレートを共有可能な PNG に変換する場合でも、鮮明なグラフィックと読みやすいテキストは非常に重要です。
@@ -82,8 +78,6 @@ url: /ja/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - .NET 6+（コードは .NET Framework 4.6+ でも動作します）  
 - 使用している HTML レンダリングライブラリへの参照（例: **HtmlRenderer**、**HtmlAgilityPack**、または `HtmlRenderer.Render` を提供する任意のライブラリ）  
 - 既にファイルまたは文字列から読み込まれている `HtmlDocument` インスタンス
-
-![HTML を画像にレンダリングした例](https://example.com/render-html-to-image.png "HTML を画像にレンダリングした例 – スタイリングされたウェブページのクリーンな PNG スナップショット")
 
 ## Step 1 – 画像レンダリングオプションの設定（アンチエイリアシング）
 
@@ -218,8 +212,3 @@ C# で **HTML を画像にレンダリング** しながら **テキストの鮮
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML を PNG としてレンダリングする – 完全 C# ガイド](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose.HTML を使って .NET で HTML を PNG にレンダリング](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

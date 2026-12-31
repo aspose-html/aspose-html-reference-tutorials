@@ -22,10 +22,6 @@ title: Jak parsovat HTML v Javě – načíst, dotazovat a počítat prvky
 url: /cs/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak parsovat HTML v Javě – Načíst, dotazovat a počítat prvky
 
 Už jste se někdy zamýšleli **jak parsovat HTML v Javě**, když potřebujete získat data o produktech nebo analyzovat webovou stránku? Nejste v tom sami — vývojáři neustále narazí na problém, jak přečíst statický HTML soubor a vybrat jen ty části, které je zajímají.  
@@ -158,8 +154,3 @@ Jste připraveni na další krok? Zkuste vyměnit XPath výraz tak, aby získáv
 Pokud se vám tento návod hodil, dejte mu palec nahoru, sdílejte ho s kolegou nebo zanechte komentář níže se svým vlastním případem použití. Šťastné parsování!  
 
 ![Příklad, jak parsovat HTML v Javě](/images/how-to-parse-html-java.png)<!-- alt: jak parsovat html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

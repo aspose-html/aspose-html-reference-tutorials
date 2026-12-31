@@ -25,10 +25,6 @@ title: Πώς να κρυπτογραφήσετε PDF σε Java – Προστα
 url: /el/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κρυπτογραφήσετε PDF σε Java – Προστασία PDF με κωδικό από HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να κρυπτογραφήσετε PDF** αρχεία απευθείας από τον κώδικα Java; Ίσως δημιουργείτε μια διαδικτυακή πύλη που επιτρέπει στους χρήστες να κατεβάζουν αναφορές, αλλά χρειάζεται να διασφαλίσετε ότι αυτά τα έγγραφα παραμένουν ασφαλή από ανεπιθύμητες ματιές. Τα καλά νέα; Με το Aspose.HTML for Java μπορείτε **να προστατεύσετε PDF με κωδικό** ενώ μετατρέπετε σελίδες HTML σε PDF — χωρίς επιπλέον εργαλεία, χωρίς χειροκίνητα βήματα.
@@ -173,8 +169,6 @@ Converter.convertDocument(
 
 ### Οπτική Επισκόπηση
 
-![διάγραμμα πώς να κρυπτογραφήσετε PDF](https://example.com/images/pdf-encryption.png "διάγραμμα πώς να κρυπτογραφήσετε PDF")
-
 *Το διάγραμμα απεικονίζει τη ροή: HTML → Converter → PdfSaveOptions (με κρυπτογράφηση) → Κρυπτογραφημένο PDF.*
 
 ---
@@ -217,8 +211,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - **Δοκιμάστε άλλους συνδυασμούς αδειών**: απενεργοποιήστε την εκτύπωση για εξαιρετικά εμπιστευτικά έγγραφα.  
 - **Επεξεργασία παρτίδας πολλαπλών αρχείων HTML**: τυλίξτε τη μετατροπή σε βρόχο και δημιουργήστε ένα zip κρυπτογραφημένων PDFs.  
 - **Συνδυάστε με ψηφιακές υπογραφές**: μετά την κρυπτογράφηση, χρησιμοποιήστε το Aspose.PDF για να προσθέσετε κρυπτογραφική υπογραφή για μη‑αποδοχή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

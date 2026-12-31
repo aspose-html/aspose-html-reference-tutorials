@@ -31,10 +31,6 @@ title: แปลง HTML เป็น Markdown – คู่มือแบบ G
 url: /th/python/general/convert-html-to-markdown-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown – คู่มือ GitLab Flavored
 
 เคยสงสัยไหมว่า **convert HTML to Markdown** อย่างไรโดยไม่ทำให้หัวเสีย? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะย้ายเว็บไซต์เอกสารไปยัง GitLab หรือแค่ต้องการเวอร์ชันข้อความธรรมดาที่เรียบร้อยของหน้าเว็บ การแปลง HTML เป็น Markdown อาจรู้สึกเหมือนการแก้ปริศนาที่ขาดชิ้นส่วน
@@ -186,17 +182,10 @@ with open(output_path, "r", encoding="utf-8") as f:
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

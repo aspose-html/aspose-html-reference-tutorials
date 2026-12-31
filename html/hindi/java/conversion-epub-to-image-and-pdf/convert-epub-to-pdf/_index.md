@@ -60,10 +60,6 @@ url: /hi/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB को PDF में कैसे बदलें – Aspose.HTML के साथ EPUB को PDF में बदलें
 
 इस व्यापक ट्यूटोरियल में, आप **EPUB को PDF में कैसे बदलें** सीखेंगे Java और Aspose.HTML का उपयोग करके। चाहे आप एक बैच प्रोसेसर, एक ई‑बुक प्रकाशन पाइपलाइन बना रहे हों, या सिर्फ EPUB फ़ाइलों को प्रिंटेबल PDF में बदलने का भरोसेमंद तरीका चाहिए, हम सब कुछ कवर करेंगे—पर्यावरण सेटअप से लेकर आउटपुट फाइन‑ट्यूनिंग और वैकल्पिक वॉटरमार्किंग तक।
@@ -200,14 +196,8 @@ A: जबकि बेसिक `convertEPUB` मेथड सीधे वॉ�
 **परीक्षित संस्करण:** Aspose.HTML for Java (नवीनतम संस्करण)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML for Java के साथ EPUB पृष्ठों को छवियों में कैसे बदलें](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose.HTML for Java के साथ EPUB को XPS में बैच रूपांतरण कैसे करें](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [HTML को PDF में Java के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

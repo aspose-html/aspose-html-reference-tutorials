@@ -58,10 +58,6 @@ title: 如何在 Python 中套用 Aspose.HTML 授權檔案 – 步驟指南
 url: /zh-hant/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中套用 Aspose.HTML 授權檔案 – 步驟說明指南
 
 如果您需要在 Python 專案中 **套用 Aspose.HTML 授權檔案**，本教學會提供您完整的程式碼範例。無論是開發網頁爬蟲工具或產生 HTML 報告，正確載入授權即可解除評估水印，解鎖全部功能。
@@ -73,7 +69,7 @@ url: /zh-hant/python/general/how-to-apply-aspose-html-license-file-in-python-ste
 在開始之前，請確保您已具備：
 
 * 已安裝 Python 3.8 或更新版本。
-* 透過 `pip install aspose-html` 安裝 **Aspose.HTML for Python via .NET** 套件（`aspose-html`）。
+* 透過 `pip install aspose-html-net` 安裝 **Aspose.HTML for Python via .NET** 套件（`aspose-html`）。
 * 有效的授權檔案 (`Aspose.HTML.Python.via.NET.lic`)，放置於程式可讀取的位置。
 * 與 Aspose.HTML 版本相符的 .NET 執行環境（套件安裝程式通常會自動處理）。
 
@@ -220,7 +216,6 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 
 *想深入了解嗎？請參考下一系列教學：「Aspose.HTML 在 Python 中的 HTML 轉 PDF」以及「使用 Aspose.HTML for Python 操作 DOM」*
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧緊密相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索其他實作方式。
@@ -228,8 +223,3 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 - [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

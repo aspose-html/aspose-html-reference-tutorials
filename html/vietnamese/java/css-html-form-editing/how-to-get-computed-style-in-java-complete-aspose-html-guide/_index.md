@@ -24,10 +24,6 @@ title: Cách lấy kiểu đã tính toán trong Java – Hướng dẫn đầy 
 url: /vi/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy Computed Style trong Java – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách lấy computed style** cho một nút DOM khi làm việc với Java chưa? Có thể bạn đang xây dựng một trình tạo PDF, một công cụ web‑scraper, hoặc chỉ cần xác thực giao diện cuối cùng của một trang—bất kể trường hợp nào, bạn sẽ cần các giá trị CSS chính xác sau khi cascade được thực thi.  
@@ -243,8 +239,3 @@ Tiếp theo, bạn có thể muốn khám phá:
 - Kết hợp Aspose.HTML với chuyển đổi PDF để nhúng nội dung đã style trực tiếp vào PDF.
 
 Hãy thử, điều chỉnh selector, lấy các thuộc tính khác nhau, và xem các giá trị computed thay đổi như thế nào. Chúc lập trình vui vẻ, và đừng ngần ngại để lại bình luận nếu gặp khó khăn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

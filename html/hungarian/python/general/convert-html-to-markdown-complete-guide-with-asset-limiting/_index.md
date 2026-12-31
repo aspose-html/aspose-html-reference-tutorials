@@ -53,10 +53,6 @@ title: HTML átalakítása Markdown-re – Teljes útmutató az eszközök korl�
 url: /hu/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown-re – Teljes útmutató eszközök korlátozásával
 
 Szükséged volt már **HTML-t Markdown-re konvertálni**, de a képek, szkriptek vagy mélyen beágyazott erőforrások miatt összegabalyodtál? Nem vagy egyedül. Sok projektben – statikus weboldalkészítők, dokumentációs pipeline‑ok vagy gyors tartalomátvitel – a tiszta Markdown előállítása gazdag HTML‑ből mindennapi fájdalomforrás.  
@@ -77,7 +73,7 @@ Külső dokumentáció nélkül – csak másold, illeszd be és futtasd.
 
 Mindent átbeszélünk, ami szükséges, a előfeltételektől a szélső esetek kezeléséig:
 
-- **Előfeltételek** – Python 3.9+, `pip install aspose-html` (vagy bármely hasonló konverter).  
+- **Előfeltételek** – Python 3.9+, `pip install aspose-html-net` (vagy bármely hasonló konverter).  
 - **Lépés‑ről‑lépésre kód**, amelyet beilleszthetsz egy `html_to_md.py` nevű fájlba.  
 - **Miért fontos minden beállítás** – különösen a `max_handling_depth` opció, amely megválaszolja a **hogyan korlátozhatók az eszközök** kérdést.  
 - **Gyakori buktatók**, mint hiányzó fájlok, nem támogatott tagek vagy a túl sok eszköz véletlen beolvasása.  
@@ -92,7 +88,7 @@ Kész? Merüljünk el.
 Mielőtt **HTML dokumentumot betölthetnénk**, szükségünk van egy olyan könyvtárra, amely mind a HTML‑t, mind a Markdown‑t érti. A példában **Aspose.HTML for Python via .NET**‑t használunk, de bármely hasonló API‑val rendelkező könyvtár (pl. `html2text`, `pandoc`) működni fog.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha tisztán Python‑os megoldást részesítesz előnyben, cseréld le a következő szakaszok importjait `import html2text`‑re. A fő koncepciók változatlanok maradnak.
@@ -297,8 +293,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML konvertálása Markdown-re Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown konvertálása HTML-re Java‑ban – Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML konvertálása Markdown-re .NET‑ben Aspose.HTML‑al](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

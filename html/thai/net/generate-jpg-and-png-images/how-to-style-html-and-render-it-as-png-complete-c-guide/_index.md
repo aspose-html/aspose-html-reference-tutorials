@@ -22,10 +22,6 @@ title: วิธีจัดรูปแบบ HTML และแปลงเป�
 url: /th/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดรูปแบบ HTML – แปลง HTML เป็น PNG ด้วย C#
 
 เคยสงสัย **วิธีจัดรูปแบบ HTML** แล้วแปลงมาร์กอัปที่จัดรูปแบบแล้วเป็นภาพที่คุณสามารถใส่ลงในรายงานหรืออีเมลได้หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการ PNG อย่างรวดเร็วของย่อหน้าที่มีฟอนต์กำหนดเอง, การผสมแบบหนา‑เอียง, และขนาดที่แม่นยำ—โดยไม่ต้องเปิดเบราว์เซอร์
@@ -139,8 +135,6 @@ class Program
 
 ![ตัวอย่างวิธีจัดรูปแบบ HTML แสดงข้อความ Arial หนา‑เอียงที่แสดงเป็น PNG](styled-html-example.png "วิธีจัดรูปแบบ HTML")
 
-*ข้อความ alt ของรูปภาพรวมถึงคีย์เวิร์ดหลักสำหรับ SEO.*
-
 ## ข้อผิดพลาดทั่วไป & เคล็ดลับมืออาชีพ
 
 | ปัญหา | สิ่งที่เกิดขึ้น | วิธีแก้ |
@@ -176,8 +170,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - สำรวจการประมวลผลแบบชุด: แปลงคอลเลกชันของส่วนย่อย HTML เป็นแกลเลอรี PNG  
 
 มีคำถามเกี่ยวกับการขยายโซลูชันนี้หรือการรวมเข้ากับ ASP.NET Core API? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

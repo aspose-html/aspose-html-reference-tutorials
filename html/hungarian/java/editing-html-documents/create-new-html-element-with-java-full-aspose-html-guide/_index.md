@@ -24,10 +24,6 @@ title: Új HTML elem létrehozása Java-val – Teljes Aspose.HTML útmutató
 url: /hu/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új HTML elem létrehozása Java-val – Teljes Aspose.HTML útmutató
 
 Gondoltad már, **hogyan lehet új html elemet** létrehozni Java-ból anélkül, hogy alacsony szintű elemzőkkel küzdenél? Nem vagy egyedül. Sok fejlesztőnek szüksége van arra, hogy **html-t módosítson java-val** valós időben – gondolj e‑mail sablonokra, dinamikus jelentéskészítésre vagy egyszerű tartalom finomhangolásra. Ebben az útmutatóban betöltünk egy HTML fájlt, beillesztünk egy friss `<p>` elemet, és elmentjük az eredményt, mindezt az Aspose.HTML for Java használatával.
@@ -209,8 +205,3 @@ Következő lépések? Próbáld meg betölteni a HTML dokumentumot egy URL-ről
 Van még kérdésed? Hagyj egy megjegyzést, kísérletezz a kóddal, és jó kódolást! 
 
 ![új html elem példája](image.png "Képernyőkép, amely egy új bekezdést mutat a HTML oldalon – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

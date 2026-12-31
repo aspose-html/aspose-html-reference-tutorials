@@ -23,10 +23,6 @@ title: C# ile HTML'yi PNG'ye Dönüştür – Adım Adım Rehber
 url: /tr/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML’yi PNG’ye Dönüştür – Tam Programlama Rehberi
 
 Hiç **HTML'yi PNG'ye dönüştürmek** gerektiğinde, hangi kütüphanenin pikselleri mükemmel sonuç vereceğinden emin olamıyor muydunuz? Yalnız değilsiniz. Birçok web‑to‑image işlem hattında geliştiriciler eksik yazı tipleri, bulanık metinler veya “HTML'yi diske yazmadan nasıl yakalarım?” gibi korkutucu sorunlarla karşılaşıyor.  
@@ -131,14 +127,6 @@ Console.WriteLine("Rendered image saved.");
 
 Programı çalıştırırsanız, çalışma dizininde `output.png` adlı bir dosya göreceksiniz. Bu dosya, kalın‑italik stilinde render edilmiş `<h1>` başlığını içerir.
 
-### Beklenen Çıktı
-
-| Description | Screenshot |
-|-------------|------------|
-| Kalın italik olarak “Aspose.HTML demo – render html to png” gösteren render edilmiş PNG | ![render html to png örnek çıktısı](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png örnek çıktısı* – bu, alt öznitelikleri için SEO gereksinimini karşılar.
-
 ## Adım 5: Tam Çalışan Örnek  
 
 Her şeyi bir araya getirdiğinizde tek bir, bağımsız konsol uygulaması elde edersiniz. Aşağıdaki kodu yeni bir `Program.cs` dosyasına kopyalayıp **Run** (Çalıştır) tuşuna basın.
@@ -242,8 +230,3 @@ Bu rehberde Aspose.HTML kullanarak **HTML'yi PNG'ye render ettik**, **HTML'den P
 - **PDF conversion:** PNG yerine **convert html to pdf** yapmanız gerektiğinde `ImageRenderer` yerine `PdfRenderer` kullanın.  
 
 Farklı render seçenekleriyle denemeler yapmaktan, çıktı formatını değiştirmekten veya kodu anlık görüntü dönen bir web API'sine entegre etmekten çekinmeyin. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın – iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

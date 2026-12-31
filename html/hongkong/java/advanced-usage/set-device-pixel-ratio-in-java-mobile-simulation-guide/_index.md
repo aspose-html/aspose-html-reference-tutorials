@@ -20,10 +20,6 @@ title: 在 Java 中設定裝置像素比 – 行動模擬指南
 url: /zh-hant/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中設定裝置像素比率 – 行動模擬指南
 
 有沒有需要在 Java 中 **設定裝置像素比率**，以查看頁面在 Retina 手機上的顯示效果？你並不是唯一有此需求的人。使用 Aspose.HTML，你可以啟動一個 sandbox，**設定自訂 User Agent**，甚至 **取得元素背景** 顏色——全部在 IDE 裡完成。
@@ -130,8 +126,6 @@ Header background: rgb(255, 255, 255)
 
 ## 視覺概覽
 
-![示意圖說明在 Aspose.HTML sandbox 中，設定裝置像素比率、自訂 User Agent 與視口如何結合以模擬行動裝置](https://example.com/images/sandbox-diagram.png)
-
 *圖片的 alt 文字包含主要關鍵字，有助於搜尋爬蟲與螢幕閱讀器。*
 
 ## 常見陷阱與避免方法
@@ -156,8 +150,3 @@ Header background: rgb(255, 255, 255)
 隨意調整視口尺寸、嘗試不同的 URL，或實驗其他 CSS 屬性，如 `font-size` 或 `margin`。相同的模式適用於任何你想檢查的元素，使此方法成為你網站測試工具箱中多功能的利器。
 
 如果你覺得本指南有幫助，歡迎與同事分享或在 GitHub 上為 Aspose.HTML 倉庫加星。祝編程愉快，願你的像素完美測試永遠通過！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

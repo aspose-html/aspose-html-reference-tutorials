@@ -56,10 +56,6 @@ title: Hur man laddar en HTML‑fil i Python med Aspose.HTML
 url: /sv/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så laddar du en HTML-fil i Python med Aspose.HTML
 
 Om du behöver **load HTML file python** och arbeta med dess DOM, visar den här handledningen hela arbetsflödet. Du kommer att se hur du importerar Aspose.HTML‑biblioteket, laddar en HTML‑fil, manipulerar DOM genom att lägga till element, och slutligen **convert HTML to PDF**—allt med tydlig, körbar kod.
@@ -76,7 +72,7 @@ Att arbeta med HTML i Python stannar ofta vid att parsra strängar. Genom att an
 ## Steg 1: Installera Aspose.HTML för Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet innehåller namnutrymmet `aspose.html` som används genom hela guiden. Att installera det en gång gör **load html file python**‑funktionen tillgänglig i alla projekt.
@@ -197,8 +193,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
 - [Ladda HTML‑dokument från fil i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Hur man konverterar HTML till PDF i Java – med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

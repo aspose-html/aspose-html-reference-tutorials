@@ -19,10 +19,6 @@ title: 在 Java 中提取 HTML 元素 – 完整教程
 url: /zh/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中提取 HTML 元素 – 完整教程
 
 有没有想过 **如何提取 html 元素** 而不让自己抓狂？你并不是唯一有这种困惑的人。许多开发者在需要从静态目录中提取数据或抓取简易页面时会碰壁，而常规的 DOM 技巧显得笨拙。  
@@ -54,8 +50,6 @@ Aspose.HTML 提供了 **单一且文档完善的 API**，同时支持 CSS 选择
 - 应用 CSS 选择器，包括 **选择多个 css 类**。  
 - **以 Java 方式统计元素**。  
 - 实际场景中的技巧、陷阱和变体。
-
-![如何查询 html 示例](https://example.com/images/query-html.png "展示如何使用 Java 查询 html 的截图")
 
 ## 如何查询 HTML – 加载文档
 
@@ -248,8 +242,3 @@ A: 该库兼容 Java 8 及以上版本，包括 Java 11、17 以及后续的
 **最后更新：** 2026-04-23  
 **测试环境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

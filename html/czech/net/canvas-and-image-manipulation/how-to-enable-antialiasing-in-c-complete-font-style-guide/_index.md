@@ -22,10 +22,6 @@ title: Jak povolit antialiasing v C# – Kompletní průvodce stylováním písm
 url: /cs/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak povolit antialiasing v C# – Kompletní průvodce stylů písma
 
 Už jste se někdy zamýšleli **jak povolit antialiasing** při kreslení textu v .NET aplikaci? Nejste v tom sami. Většina vývojářů narazí na problém, když jejich UI vypadá zubatě na obrazovkách s vysokým DPI a oprava je často skryta za několika přepínači vlastností. V tomto tutoriálu vás provedeme přesnými kroky, jak zapnout antialiasing, **jak použít tučný styl**, a dokonce **jak použít hinting**, aby i nízké rozlišení displejů vypadaly ostře. Na konci budete schopni **nastavit styl písma programově** a kombinovat **více stylů písma** bez potíží.
@@ -247,8 +243,3 @@ Co dál? Můžete chtít:
 - Přidat **uživatelsky řízené UI** (checkboxy pro antialiasing/hinting), abyste viděli dopad v reálném čase.
 
 Klidně upravte třídu `TextOptions`, vyměňte fonty nebo integrujte tuto logiku do WPF nebo WinUI aplikace. Principy zůstávají stejné: set the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

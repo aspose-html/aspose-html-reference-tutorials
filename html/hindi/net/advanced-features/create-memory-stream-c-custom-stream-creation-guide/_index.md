@@ -23,10 +23,6 @@ title: मेमोरी स्ट्रीम बनाएं C# – कस्
 url: /hi/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create memory stream c# – कस्टम स्ट्रीम निर्माण गाइड
 
 क्या आपको कभी **create memory stream c#** बनाने की ज़रूरत पड़ी लेकिन नहीं पता था कि कौन सा API चुनें? आप अकेले नहीं हैं। कई लेगेसी प्रोजेक्ट्स में आपको `IOutputStorage` मिलेगा, जबकि नए कोडबेस `ResourceHandler` को प्राथमिकता देते हैं। किसी भी तरह, लक्ष्य वही है: एक `Stream` बनाना जिसे आपका फ्रेमवर्क उपयोग कर सके।
@@ -151,8 +147,6 @@ public class MyHandler : ResourceHandler
 
 ## चित्रण
 
-![Create memory stream c# प्रक्रिया दिखाने वाला डायग्राम](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* create memory stream c# प्रक्रिया दिखाने वाला डायग्राम
 
 ## पूर्ण चलाने योग्य उदाहरण
@@ -257,8 +251,3 @@ A: मॉडर्न `ResourceHandler` अतिरिक्त बेस‑क
 
 हमने अभी **create memory stream c#** को हर उस पहलू से कवर किया है जो आप वास्तविक दुनिया में मिल सकते हैं। अब आप दोनों लेगेसी `IOutputStorage` पैटर्न और नए `ResourceHandler` क्लास का उपयोग करके **how to create stream** करना जानते हैं, साथ ही **how to handle resources** को जिम्मेदारी से संभालने के व्यावहारिक टिप्स और बड़े फ़ाइलों या async परिदृश्यों के लिए **custom stream creation** को विस्तारित करने के तरीके देखे हैं।  
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

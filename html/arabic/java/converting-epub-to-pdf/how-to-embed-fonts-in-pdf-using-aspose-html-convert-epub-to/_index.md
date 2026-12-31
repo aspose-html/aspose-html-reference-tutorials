@@ -23,10 +23,6 @@ title: كيفية تضمين الخطوط في PDF باستخدام Aspose HTML 
 url: /ar/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في PDF باستخدام Aspose HTML – دليل كامل
 
 هل تساءلت يومًا **كيفية تضمين الخطوط** في PDF دون كسر التخطيط؟ لست وحدك—المطورون يسألون ذلك باستمرار عندما يحتاجون إلى PDF موثوق وجاهز للأرشفة. الخبر السار هو أن Aspose.HTML يجعل الأمر سهلًا بشكل مفاجئ، ويمكنك القيام بذلك أثناء **تحويل epub إلى pdf** في خطوة واحدة.
@@ -190,8 +186,3 @@ public class EpubToPdfA3 {
 - استفد من نفس النمط لمهام **aspose html conversion** الأخرى.
 
 هل أنت مستعد للخطوة التالية؟ جرّب تحويل دفعة من ملفات EPUB، أضف علامة مائية مخصصة، أو جرب الامتثال لـ PDF/A‑2. واجهة برمجة تطبيقات Aspose.HTML مرنة بما يكفي للتعامل مع كل ذلك، والآن لديك a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

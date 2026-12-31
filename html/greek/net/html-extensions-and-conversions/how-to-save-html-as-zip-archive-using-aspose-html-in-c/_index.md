@@ -48,10 +48,8 @@ schemas:
       the generated ZIP with a library like `System.IO.Compression.ZipFile` and set
       a password.'
     question: Can I encrypt the ZIP archive?
-  - answer: 'Aspose.HTML 23.12 and later support .NET 6, .NET 7, and .NET Framework
-      4.6.2+. Check the NuGet package page for the exact matrix. --- ## Conclusion
-      You now have a complete, production‑ready method to **save HTML as ZIP** using
-      Aspose.HTML in C#. By creating a custom `ResourceHandler` you control exa'
+  - answer: Aspose.HTML 23.12 and later support .NET 6, .NET 7, and .NET Framework
+      4.6.2+. Check the NuGet package page for the exact matrix.
     question: What .NET versions are supported?
   type: FAQPage
 tags:
@@ -61,10 +59,6 @@ tags:
 title: Πώς να αποθηκεύσετε HTML ως αρχείο ZIP χρησιμοποιώντας το Aspose.HTML σε C#
 url: /el/net/html-extensions-and-conversions/how-to-save-html-as-zip-archive-using-aspose-html-in-c/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να αποθηκεύσετε HTML ως αρχείο ZIP χρησιμοποιώντας το Aspose.HTML σε C#
 
@@ -323,8 +317,3 @@ HTML successfully saved as ZIP at YOUR_DIRECTORY/output.zip
 - [Προσαρμοσμένος Διαχειριστής Πόρων σε C# – Οδηγός Μετατροπής HTML σε ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Πώς να Αποθηκεύσετε HTML σε C# – Προσαρμοσμένοι Διαχειριστές Πόρων & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [Πώς να Συμπιέσετε HTML σε ZIP σε C# – Αποθήκευση HTML σε ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

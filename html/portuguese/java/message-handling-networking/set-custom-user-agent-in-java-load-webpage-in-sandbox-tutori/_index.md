@@ -25,10 +25,6 @@ title: Defina um agente de usuário personalizado em Java – Tutorial de carreg
 url: /pt/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir agente de usuário personalizado em Java – Carregar página da web em sandbox
 
 Já precisou **definir agente de usuário personalizado em Java** mas não tinha certeza de como fazer o site de destino pensar que você está usando um navegador móvel? Você não está sozinho. Muitos sites servem HTML diferente ou até bloqueiam solicitações a menos que o cabeçalho *User‑Agent* pareça familiar. A boa notícia? Com Aspose.HTML você pode **definir agente de usuário personalizado** dentro de um sandbox, carregar a página e trabalhar com o DOM exatamente como se um dispositivo real a tivesse renderizado.
@@ -43,8 +39,6 @@ Neste tutorial vamos percorrer um exemplo completo e executável que mostra como
 - Acesso à internet para a URL de exemplo (`https://example.com`)
 
 É isso — sem servidores extras, sem navegadores headless, apenas algumas linhas de Java limpo.
-
-![Exemplo de agente de usuário personalizado](https://example.com/image.png "agente de usuário personalizado em sandbox Java")
 
 ## Etapa 1: Configurar o sandbox – o local onde você **define agente de usuário personalizado**
 
@@ -191,8 +185,3 @@ Em seguida, considere estender o exemplo para extrair elementos específicos (`h
 Sinta‑se à vontade para experimentar diferentes strings de dispositivos, tamanhos de tela ou até cabeçalhos personalizados. Quanto mais você brincar, melhor entenderá como os servidores reagem a vários agentes — uma habilidade crucial para automação web, testes e extração de dados.
 
 Feliz codificação, e que suas requisições sejam sempre bem‑recebidas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

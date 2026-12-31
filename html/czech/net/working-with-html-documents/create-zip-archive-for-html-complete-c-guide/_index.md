@@ -24,10 +24,6 @@ title: Vytvořte ZIP archiv pro HTML – Kompletní průvodce C#
 url: /cs/net/working-with-html-documents/create-zip-archive-for-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření zip archivu pro HTML – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit zip archiv** pro webovou stránku, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když chtějí distribuovat HTML report, offline dokumentaci nebo statický snímek webu. Dobrá zpráva? Několik řádků C# a Aspose.HTML vám umožní **uložit HTML do zipu** téměř jako kouzlem.
@@ -233,8 +229,3 @@ Spusťte program (`dotnet run`, pokud používáte .NET CLI) a po vytvoření ZI
 Právě jsme si ukázali, jak **vytvořit zip archiv** pro HTML stránku pomocí C# a Aspose.HTML, představili jsme mechaniku **vlastního resource handleru**, přesné kroky k **uložení HTML do zipu** a několik praktických tipů pro reálné scénáře. Ať už budujete generátor offline dokumentace, reporting engine nebo jednoduchou funkci „stáhnout tuto stránku“, tento přístup se dobře škáluje.
 
 Next, you might explore **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

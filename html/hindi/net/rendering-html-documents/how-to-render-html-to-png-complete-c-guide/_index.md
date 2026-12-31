@@ -23,10 +23,6 @@ title: HTML को PNG में रेंडर कैसे करें – �
 url: /hi/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में रेंडर कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **HTML को** एक साफ़ PNG इमेज में बदलने के बारे में सोचा है बिना लो‑लेवल ग्राफ़िक्स API से जूझे? आप अकेले नहीं हैं। चाहे आपको ई‑मेल प्रीव्यू के लिए थंबनेल चाहिए, टेस्ट सूट के लिए स्नैपशॉट चाहिए, या UI मॉक‑अप के लिए स्थिर एसेट चाहिए, HTML को बिटमैप में बदलना एक उपयोगी ट्रिक है।  
@@ -213,8 +209,3 @@ class RenderTextWithNewOptions
 अगली चुनौती के लिए तैयार हैं? मल्टी‑पेज रिपोर्ट रेंडर करें, विभिन्न फ़ॉन्ट्स के साथ प्रयोग करें, या आउटपुट फ़ॉर्मेट को JPEG या BMP में बदलें। वही पैटर्न लागू होता है, इसलिए आप इस समाधान को आसानी से विस्तारित कर पाएँगे।
 
 हैप्पी कोडिंग, और आपकी स्क्रीनशॉट हमेशा पिक्सेल‑परफेक्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

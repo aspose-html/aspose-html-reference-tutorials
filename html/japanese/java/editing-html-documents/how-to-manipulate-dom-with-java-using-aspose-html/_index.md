@@ -56,10 +56,6 @@ title: Java と Aspose.HTML を使用した DOM の操作方法
 url: /ja/java/editing-html-documents/how-to-manipulate-dom-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.HTML を使用した DOM の操作方法
 
 If you need to **how to manipulate DOM with Java**, this guide shows you the exact steps to load an HTML file, run JavaScript, and save the updated content. You’ll also see **how to execute JavaScript in Java** so that dynamic page elements are processed correctly on the server side.
@@ -283,17 +279,6 @@ DOM manipulation completed. Check afterScript.html.
 ## Frequently asked questions
 
 * **Can I run multiple scripts sequentially?**  
-  Yes. Call `engine.eval` repeatedly; each call works against the current DOM state.
-
-* **Do I need a full browser engine?**  
-  No. Aspose.HTML’s `ScriptEngine` implements the ECMAScript 5.1 standard and core DOM APIs, which is sufficient for most server‑side transformations.
-
-* **What about CSS manipulation?**  
-  You can modify `document.styleSheets` or element `style` attributes via JavaScript, and the changes will be saved with the document.
-
-## Frequently asked questions
-
-* **Can I run multiple scripts sequentially?**  
   Yes. `engine.eval` を繰り返し呼び出すことで、各呼び出しは現在の DOM 状態に対して実行されます。
 
 * **Do I need a full browser engine?**  
@@ -333,8 +318,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java DOM で子要素を追加する方法 – 完全な Aspose.HTML ガイド](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
 - [Java で JavaScript を有効にする方法 – 完全な Aspose.HTML ガイド](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
 - [Aspose.HTML for Java を使用した HTML 編集方法](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: जावा के साथ HTML को PDF में बदलें �
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ HTML को PDF में बदलें – समानांतर बैच गाइड
 
 क्या आपको कभी **HTML को PDF में बदलने** की ज़रूरत पड़ी है लेकिन दर्जनों फ़ाइलों को संभालते‑संबालते अटक गए? आप अकेले नहीं हैं—कई डेवलपर्स रिपोर्ट जेनरेटर या इनवॉइस एक्सपोर्टर बनाते समय इस समस्या का सामना करते हैं। अच्छी खबर? कुछ ही Java लाइनों और एक स्मार्ट थ्रेड पूल के साथ, आप **HTML को PDF में बैच रूप में बदल सकते** हैं, **HTML दस्तावेज़ को PDF के रूप में सहेज सकते** हैं, और काम समाप्त होने पर **ExecutorService को सुगमता से बंद कर सकते** हैं।
@@ -200,8 +196,6 @@ public class HTMLDocument {
 
 नीचे पूरा प्रोग्राम दिया गया है जिसे आप एक ही `HtmlToPdfBatch.java` फ़ाइल में कॉपी‑पेस्ट कर सकते हैं। बस OpenHTMLtoPDF डिपेंडेंसी (या अपनी पसंदीदा लाइब्रेरी) को अपने `pom.xml` या Gradle बिल्ड में जोड़ें, और आप तैयार हैं।
 
-
-
 ## अब आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -209,8 +203,3 @@ public class HTMLDocument {
 - [HTML को PDF में बदलने का तरीका – Java के लिए Aspose.HTML का उपयोग](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML को PDF में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/english/java/configuring-environment/)
 - [Java में HTML को PDF में बदलें – पेज साइज सेटिंग्स के साथ चरण‑दर‑चरण गाइड](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

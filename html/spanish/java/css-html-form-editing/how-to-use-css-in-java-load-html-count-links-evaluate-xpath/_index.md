@@ -50,10 +50,6 @@ title: Cómo usar CSS en Java – Cargar HTML, contar enlaces y evaluar XPath
 url: /es/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar CSS en Java – Cargar HTML, Contar Enlaces y Evaluar XPath
 
 ¿Alguna vez te has preguntado **cómo usar CSS** selectores al procesar un archivo HTML en Java? Tal vez estés construyendo un rastreador web, un scraper, o simplemente necesites auditar un sitio estático. ¿La buena noticia? No tienes que escribir un analizador personalizado desde cero—las bibliotecas modernas te permiten combinar selectores CSS4 con expresiones XPath 3.1 en un único flujo de trabajo ordenado.
@@ -261,21 +257,12 @@ A partir de aquí puedes ampliar el script: añadir más selectores, escribir re
 
 Si encontraste útil esta guía, siéntete libre de compartirla, darle una estrella al repositorio o dejar un comentario con tus propios casos de uso. ¡Feliz codificación!
 
-![how to use css example diagram](https://example.com/diagram.png "cómo usar css ejemplo")
-
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cómo agregar CSS – CSS en línea a documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cómo editar CSS - Edición avanzada de CSS externo con Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Cómo editar el árbol del documento HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

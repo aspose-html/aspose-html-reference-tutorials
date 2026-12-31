@@ -61,10 +61,6 @@ title: Hogyan konvertáljunk HTML-t markdownra képekkel Python használatával
 url: /hu/python/general/how-to-convert-html-to-markdown-with-images-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t markdownra képekkel Python segítségével
 
 Ha **HTML-t markdownra** kell konvertálni és meg szeretné tartani az összes hivatkozott képet, ez az útmutató egy komplett, azonnal futtatható megoldást nyújt. Akár blogot migrál, dokumentációt nyer ki, vagy statikus weboldalkészítőt épít, az alábbi lépések lehetővé teszik, hogy **HTML-t markdownként exportáljon** néhány másodperc alatt.
@@ -224,8 +220,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML konvertálása Markdownra Aspose.HTML Java verzióban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET-ben HTML konvertálása Markdownra Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown HTML-re Java - konvertálás Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Aspose の使い方 – HTML を Markdown に変換し、リンクを抽�
 url: /ja/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使い方 – HTML を Markdown に変換しリンクを抽出する方法
 
 乱雑な HTML ページをきれいな Markdown ファイルに変換する **Aspose の使い方** を知りたくありませんか？ あなた一人だけではありません。多くの開発者が HTML ドキュメントからリンクや段落だけを抽出したいと考えています – たとえばブログをスクレイピングしてニュースレターを作成したり、静的サイトジェネレータを構築したりする場合です。朗報です。Aspose.HTML for Python を使えば、これがとても簡単にできます。
@@ -58,7 +54,7 @@ url: /ja/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 ## 前提条件
 
 - Python 3.8 以上  
-- `aspose.html` パッケージ（`pip install aspose-html` でインストール）  
+- `aspose.html` パッケージ（`pip install aspose-html-net` でインストール）  
 - 処理したい入力 HTML ファイル（`input.html`）  
 - 出力ディレクトリへの書き込み権限  
 
@@ -69,7 +65,7 @@ url: /ja/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 まずは Aspose.HTML ライブラリを入手します。商用製品ですが、学習目的であれば無料トライアルで十分です。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストールが完了したら、使用するクラスをインポートします。
@@ -267,8 +263,3 @@ Contact us at support@example.com.
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

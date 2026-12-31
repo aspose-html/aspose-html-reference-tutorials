@@ -33,10 +33,6 @@ title: 載入 SVG 檔案 Python – 完整指南：匯出、嵌入與轉換
 url: /zh-hant/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 SVG 檔案 Python – 完整指南：匯出、嵌入與轉換
 
 有沒有想過要 **load SVG file python** 並對它做些有用的事？你並非唯一有此需求的人——開發者常常需要將 SVG 拉入腳本、調整它，或將其轉換為點陣圖。本教學將一步步說明這些操作，並說明如何 **export SVG from HTML**、**embed SVG in HTML**、**convert HTML to SVG**，甚至使用 Aspose .HTML 函式庫 **convert SVG to PNG**。
@@ -55,7 +51,7 @@ url: /zh-hant/python/general/load-svg-file-python-complete-guide-to-export-embed
 ### 前置條件
 
 - Python 3.8 或更新版本。
-- `aspose.html` 套件（透過 `pip install aspose-html` 安裝）。
+- `aspose.html` 套件（透過 `pip install aspose-html-net` 安裝）。
 - 可寫入的資料夾（在程式碼中將 `YOUR_DIRECTORY` 替換為實際路徑）。
 
 如果你已具備上述條件，讓我們開始吧。
@@ -239,8 +235,3 @@ Resized PNG saved.
 - [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為影像](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [使用 Aspose.HTML 在 .NET 中將 SVG 轉換為 XPS](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

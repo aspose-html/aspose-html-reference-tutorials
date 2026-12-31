@@ -48,10 +48,6 @@ title: Konwertuj HTML na Markdown – Zapisz HTML jako Markdown z filtrowaniem f
 url: /pl/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj HTML na Markdown – Zapisz HTML jako Markdown z filtrowaniem funkcji
 
 Zastanawiałeś się kiedyś, jak **convert HTML to Markdown** bez wciągania każdego niepotrzebnego tagu? Nie jesteś jedyny. Wielu programistów potrzebuje czystej, lekkiej wersji Markdown strony internetowej — być może do generatorów statycznych stron, potoków dokumentacji lub szybkiego notowania. Dobra wiadomość? Kilka linijek kodu pozwala **save HTML as markdown**, wybierając dokładnie te elementy, które są istotne.
@@ -63,7 +59,7 @@ W tym tutorialu przejdziemy przez cały proces: wczytanie pliku HTML, skonfiguro
 Zanim zaczniemy, upewnij się, że masz:
 
 - Python 3.9+ (przykład używa biblioteki Aspose.HTML for Python, ale koncepcje działają z dowolnym podobnym API)
-- pakiet `aspose.html` zainstalowany (`pip install aspose-html`)
+- pakiet `aspose.html` zainstalowany (`pip install aspose-html-net`)
 - przykładowy plik HTML (nazwijmy go `sample.html`) umieszczony w folderze, do którego możesz odwołać się w kodzie
 - edytor tekstu lub IDE według własnego wyboru
 
@@ -232,8 +228,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

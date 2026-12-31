@@ -50,10 +50,6 @@ title: 마크다운에서 html 생성 – PDF 출력이 포함된 Java 가이드
 url: /ko/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운에서 HTML 생성 – PDF 출력이 가능한 Java 가이드
 
 If you need to **마크다운에서 HTML 생성** inside a Java application and also produce a printable PDF, you’ve come to the right place. Turning README files, technical specifications, or blog drafts into web‑ready pages and PDF documents is a common requirement for documentation pipelines, CI/CD reporting, and automated publishing. This tutorial walks you through a complete, ready‑to‑run solution that uses Aspose.HTML for Java to read a `.md` file, emit an `.html` file, and then create a matching `.pdf`. No external scripts, no command‑line hacks—just pure Java code you can drop into any Maven or Gradle project.
@@ -269,20 +265,12 @@ We’ve covered everything you need to **마크다운에서 HTML 생성** and **
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-19  
+**테스트 환경:** Aspose.HTML for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [How To Generate Pdf From Markdown In Java Step By Step Guide](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create Pdf From Html In Java Complete Step By Step Guide](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

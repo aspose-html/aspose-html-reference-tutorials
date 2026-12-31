@@ -60,10 +60,6 @@ title: สร้างเอกสาร SVG – เพิ่มวงกลม�
 url: /th/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร SVG – เพิ่มวงกลมและบันทึกเป็น SVG
 
 เคยต้อง **สร้างเอกสาร SVG** จากโค้ดแต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อลองทำงานกับกราฟิกเวกเตอร์เป็นครั้งแรก ในบทเรียนนี้เราจะเดินผ่านตัวอย่างขนาดเล็กที่ทำงานได้เองซึ่งจะแสดงวิธี **เพิ่มวงกลมลงใน SVG**, แล้ว **บันทึกไฟล์ SVG** เพื่อที่คุณจะ **ส่งออกกราฟิกเป็น SVG** สำหรับใช้บนเว็บหรือในเครื่องมือออกแบบ
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [บันทึกเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [สร้างและจัดการเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

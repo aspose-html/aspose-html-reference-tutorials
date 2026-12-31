@@ -54,10 +54,6 @@ title: 使用 Aspose 將 HTML 儲存為 ZIP – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 將 HTML 儲存為 ZIP – 完整指南
 
 有沒有想過如何在不編寫大量樣板程式碼的情況下 **save HTML to ZIP**？你並不孤單。許多開發者需要將 HTML 頁面與所有相關資源——圖片、PDF、CSS——打包在一起，以便傳送單一壓縮檔或供其他服務使用。  
@@ -254,7 +250,7 @@ class Program
         {
             ImageFormat = ImageFormat.Png,
             Resolution =
-
+```
 
 ## 接下來該學什麼？
 
@@ -263,8 +259,3 @@ class Program
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

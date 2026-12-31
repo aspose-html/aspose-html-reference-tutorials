@@ -49,10 +49,6 @@ tags:
 title: HTML को PDF में Java के साथ बदलें – pdf page size और resolution सेट करें
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में Java के साथ बदलें – PDF पेज साइज और रिज़ॉल्यूशन सेट करें
 
 क्या आपने कभी सोचा है कि Java में **HTML को PDF में बदलना** कैसे किया जाए और साथ ही **PDF पेज साइज सेट करना** और DPI नियंत्रित करना संभव है? आप अकेले नहीं हैं। कई डेवलपर्स को सटीक पेज आयाम, मार्जिन, या प्रिंटेबल PDF जैसे इनवॉइस, रिपोर्ट, या ई‑बुक्स के लिए इमेज रिज़ॉल्यूशन की आवश्यकता होने पर रुकावट आती है।  
@@ -248,9 +244,9 @@ A: बिल्कुल – लाइब्रेरी Java 11 के लि
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-09-03  
+**परीक्षित संस्करण:** Aspose.HTML 23.10 for Java  
+**लेखक:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;
@@ -285,10 +281,3 @@ public class ConvertWithOptions {
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

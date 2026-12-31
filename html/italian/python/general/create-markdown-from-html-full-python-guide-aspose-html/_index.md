@@ -40,7 +40,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -50,10 +50,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: Crea markdown da HTML – Guida completa Python (Aspose.HTML)
 url: /it/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Crea markdown da html – Guida completa Python (Aspose.HTML)
 
@@ -97,7 +92,7 @@ Prima di iniziare, assicurati di avere:
 Puoi installare la libreria con un unico comando pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consiglio:** Se lavori all’interno di un ambiente virtuale (altamente consigliato), attivalo prima per mantenere le dipendenze ordinate.
@@ -263,7 +258,7 @@ Dovresti vedere il messaggio di conferma e trovare `sample.md` accanto al file s
 ## Domande frequenti (FAQ)
 
 **D: Funziona su Windows, macOS e Linux?**  
-R: Sì. Aspose.HTML è puro Python con binari nativi per tutte le principali piattaforme. Basta assicurarsi di avere la wheel corretta (`pip install aspose-html` se ne occupa).
+R: Sì. Aspose.HTML è puro Python con binari nativi per tutte le principali piattaforme. Basta assicurarsi di avere la wheel corretta (`pip install aspose-html-net` se ne occupa).
 
 **D: E se il mio HTML contiene JavaScript che manipola il DOM?**  
 R: Aspose.HTML analizza solo il markup statico; non esegue script. Per contenuti dinamici, rendi prima la pagina in un browser headless (es., Playwright) e poi passa l’HTML risultante al convertitore.
@@ -307,17 +302,10 @@ Sperimenta liberamente—cambia opzioni, prova diverse sorgenti HTML e osserva c
 *Immagine: Uno screenshot del risultato della conversione (sample.md) che mostra Markdown pulito dopo l’uso di Aspose.HTML.*  
 **Alt text:** *crea markdown da html – file Markdown di esempio generato da Aspose.HTML per Python*
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Converti HTML in Markdown in Aspose.HTML per Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converti HTML in Markdown in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown a HTML Java - Converti con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

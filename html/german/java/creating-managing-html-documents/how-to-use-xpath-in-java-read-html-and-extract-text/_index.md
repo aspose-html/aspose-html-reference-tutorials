@@ -23,10 +23,6 @@ title: Wie man XPath in Java verwendet – HTML lesen und Text extrahieren
 url: /de/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XPath in Java verwendet – HTML lesen und Text extrahieren
 
 Haben Sie sich jemals gefragt, **wie man xpath verwendet**, wenn Sie eine HTML‑Datei in Java lesen müssen? Sie sind nicht allein – viele Entwickler stoßen genau auf dieses Problem, wenn sie Titel, Überschriften oder andere Knoten aus einer webgenerierten Seite extrahieren wollen. Die gute Nachricht? Mit ein paar Code‑Zeilen können Sie den DOM genau so abfragen, wie Sie es im Browser tun würden, und dann den benötigten Text holen.
@@ -200,8 +196,3 @@ Wir haben gezeigt, **wie man xpath** in Java verwendet, um eine HTML‑Datei zu 
 Als Nächstes können Sie **xpath select element java** für komplexere Abfragen erkunden oder diesen Ansatz mit **java extract element text** von mehreren Knoten kombinieren, um einen Mini‑Crawler zu bauen. Die Möglichkeiten sind endlos, und der Code, den Sie gerade geschrieben haben, wird ein zuverlässiger Baustein sein.
 
 Haben Sie Fragen zum Umgang mit Attributen, Namespaces oder Performance‑Optimierungen? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

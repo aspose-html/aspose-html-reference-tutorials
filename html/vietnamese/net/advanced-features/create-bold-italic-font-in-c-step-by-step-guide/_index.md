@@ -52,10 +52,6 @@ title: Tạo phông chữ in đậm và nghiêng trong C# – hướng dẫn t�
 url: /vi/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phông chữ in đậm nghiêng trong C# – hướng dẫn từng bước
 
 Nếu bạn cần **tạo phông chữ in đậm nghiêng** trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ thấy một ví dụ đầy đủ, có thể chạy được, đồng thời minh họa cách **tạo phông chữ trong C#** bằng lớp `Font` chuẩn của .NET.
@@ -252,8 +248,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách kết hợp phông chữ một cách lập trình trong C# – Hướng dẫn từng bước](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Tạo tài liệu HTML với văn bản có kiểu và xuất ra PDF – Hướng dẫn đầy đủ](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [chuyển đổi docx sang png – tạo tệp zip c# hướng dẫn](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 27
 url: /hi/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.HTML में HTML दस्तावेज़ बनाना और प्रबंधित करना
 
 ## परिचय
@@ -167,7 +161,6 @@ Aspose.HTML के साथ Java में HTML दस्तावेज़ ल
 ### [Java के लिए Aspose.HTML में टेम्पलेट से HTML उत्पन्न करें](./generate-html-from-a-template-with-aspose-html-for-java/)
 Aspose.HTML for Java का उपयोग करके टेम्पलेट से डायनामिक HTML बनाना सीखें। चरण‑दर‑चरण मार्गदर्शिका।
 
-
 ### [Java और Aspose.HTML का उपयोग करके HTML टेम्पलेट को अंतिम पृष्ठ में बदलना](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Java और Aspose.HTML के साथ HTML टेम्पलेट को पूर्ण वेब पेज में परिवर्तित करने की चरण‑दर‑चरण गाइड।
 
@@ -179,9 +172,3 @@ Aspose.HTML के साथ जावा में HTML कैसे बना�
 
 ### [जावा XPath ट्यूटोरियल: HTML फ़ाइल से इमेज src निकालें](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath ट्यूटोरियल दिखाता है कि Java में HTML फ़ाइल को कैसे पढ़ें, HTML दस्तावेज़ को कैसे लोड करें, और XPath का उपयोग करके इमेज src को कैसे निकालें। पूर्ण, चलाने योग्य उदाहरण शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

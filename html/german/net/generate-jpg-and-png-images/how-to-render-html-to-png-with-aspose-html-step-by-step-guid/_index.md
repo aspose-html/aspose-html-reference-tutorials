@@ -24,10 +24,6 @@ title: HTML mit Aspose.Html in PNG rendern – Schritt‑für‑Schritt‑Anleit
 url: /de/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML mit Aspose.Html in PNG rendert – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man HTML** in eine Bitmap‑Datei rendert? In diesem Leitfaden zeigen wir Ihnen, **wie man HTML** mit Aspose.Html für .NET in PNG umwandelt. Egal, ob Sie einen Reporting‑Service bauen, Thumbnails für E‑Mails generieren oder einfach nur eine schnelle Vorschau eines Snippets benötigen – HTML in ein Bild zu verwandeln ist ein praktischer Trick.
@@ -127,8 +123,6 @@ Falls das Verzeichnis nicht existiert, wirft `Save` eine Ausnahme – stellen Si
 
 Nach dem Ausführen des Programms sollten Sie `output.png` an dem von Ihnen angegebenen Ort finden. Beim Öffnen wird eine weiße 800 × 600‑Leinwand mit dem Wort **Hello** in Fettschrift, zentriert (oder linksbündig, je nach Ihrem HTML) angezeigt. Hier ein kurzer visueller Platzhalter:
 
-![Beispiel für das Rendern von HTML](https://example.com/placeholder.png "HTML mit Aspose.Html in PNG rendern")
-
 *Bild‑Alt‑Text*: **HTML rendern** – Beispiel‑PNG‑Ausgabe, erzeugt von Aspose.Html.
 
 ## Randfälle & Häufige Fragen
@@ -216,8 +210,3 @@ Wir haben **wie man HTML** in ein PNG‑Bild mit Aspose.Html rendert, von Laden 
 Was kommt als Nächstes? Versuchen Sie, das PNG‑Format durch JPEG zu ersetzen, wenn die Dateigröße wichtig ist, experimentieren Sie mit höheren DPI‑Einstellungen für druckqualität, oder füttern Sie das erzeugte PNG in einen PDF‑Generator für einen vollständigen Dokument‑Workflow. Die API ist flexibel genug, um all diese Szenarien zu unterstützen.
 
 Wenn Sie auf Probleme stoßen – etwa eine fehlende Schriftart oder ein unerwartetes Layout – hinterlassen Sie unten einen Kommentar. Viel Spaß beim Rendern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

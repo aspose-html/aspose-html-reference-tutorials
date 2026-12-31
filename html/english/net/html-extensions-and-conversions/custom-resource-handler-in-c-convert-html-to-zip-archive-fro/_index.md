@@ -24,10 +24,6 @@ title: Custom Resource Handler in C# – Convert HTML to ZIP Archive from Memory
 url: /net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Convert HTML to ZIP Archive from Memory
 
 Ever needed a **custom resource handler** to grab every image, CSS file, or script that an HTML page pulls in, and then zip everything up without touching the disk? You're not the only one. In many web‑automation or email‑templating scenarios you want the whole page bundled as a single, portable package, and you’d rather keep everything in RAM for speed and security.
@@ -264,8 +260,3 @@ Give it a try—swap `YOUR_DIRECTORY/input.html` for any page you like, tweak th
 ---
 
 *Ready to level up?* Next, explore how to **convert HTML to PDF** using Aspose.HTML, or experiment with encrypting the ZIP for added security. The sky's the limit when you master in‑memory streaming in C#. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

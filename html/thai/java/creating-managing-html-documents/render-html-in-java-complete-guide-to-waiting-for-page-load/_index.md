@@ -23,10 +23,6 @@ title: เรนเดอร์ HTML ใน Java – คู่มือฉบั
 url: /th/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **เรนเดอร์ HTML ใน Java** แต่หน้าติดโหลดตลอดเวลาเพราะสคริปต์แบบ async หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจออุปสรรคนี้ เว็บไซต์สมัยใหม่พึ่งพา `async/await` , การเรียก fetch และการเทมเพลตฝั่งคลไอเอนท์, ดังนั้น `HttpURLConnection` ธรรมดาจะให้แค่โครงกระดูกของหน้า ไม่ใช่ DOM สุดท้ายที่คุณต้องการจริง ๆ
@@ -162,8 +158,3 @@ System.out.println("Background color: " + bgColor);
 ลองเปลี่ยน selector, ถ่าย screenshot (`htmlDoc.save("page.png")`), หรือแม้กระทั่ง inject JavaScript ของคุณเองก่อนเรียก `waitForLoad()` ได้เลย ความเป็นไปได้ไม่มีที่สิ้นสุดเหมือนเว็บ
 
 มีคำถามหรือเจอบั๊กแปลก ๆ? แสดงความคิดเห็นด้านล่าง แล้วเรามาช่วยกันแก้ไขกันเถอะ. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

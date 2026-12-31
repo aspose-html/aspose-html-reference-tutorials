@@ -26,10 +26,6 @@ title: Πώς να δημιουργήσετε HTML και να προσθέσε�
 url: /el/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε HTML και να προσθέσετε στοιχείο στυλ CSS – Πλήρες C# Εκπαιδευτικό
 
 Η δημιουργία HTML σε C# χρησιμοποιώντας το Aspose.Html είναι μια συνηθισμένη εργασία όταν χρειάζεται να δημιουργήσετε ιστοσελίδες εν κινήσει. Σε αυτό το tutorial θα δείτε **πώς να προσθέσετε ένα στοιχείο στυλ CSS**, **πώς να τροποποιήσετε το CSS**, και **πώς να εφαρμόσετε στυλ γραμματοσειράς** προγραμματιστικά—χωρίς να αγγίξετε κάποιο φυσικό αρχείο.
@@ -223,8 +219,3 @@ class Program
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αντικαταστήσετε το `WebFontStyle.BoldItalic` με `WebFontStyle.Normal` και δείτε πώς αλλάζει η σελίδα, ή πειραματιστείτε με πρόσθετους selectors όπως `.subtitle`. Μπορείτε επίσης να δημιουργήσετε ολόκληρο φύλλο στυλ δυναμικά βάσει προτιμήσεων χρήστη, και στη συνέχεια να το συνδέσετε με το ίδιο μοτίβο `CreateElement("style")`.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον με τους συναδέλφους σας, αφήστε ένα σχόλιο με τις δικές σας προσαρμογές, ή εξερευνήστε συναφή θέματα όπως **πώς να τροποποιήσετε css σε χρόνο εκτέλεσης** και **πώς να προσθέσετε στοιχείο στυλ css** για σύνθετα σενάρια θεματοποίησης. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

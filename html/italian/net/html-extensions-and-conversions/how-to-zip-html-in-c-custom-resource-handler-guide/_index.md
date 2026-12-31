@@ -24,10 +24,6 @@ title: come comprimere html in C# – guida al gestore di risorse personalizzato
 url: /it/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come comprimere html in C# – guida al gestore di risorse personalizzato
 
 Ti sei mai chiesto **come comprimere html** direttamente dal tuo codice C# senza prima scrivere i file su disco? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono impacchettare una pagina HTML insieme a CSS, immagini e font per la distribuzione offline, e finiscono per scrivere codice ad‑hoc per il file‑system che rapidamente diventa un incubo di manutenzione.
@@ -239,8 +235,3 @@ namespace ZipHtmlDemo
 ## Variazioni Comuni & Casi Limite
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Membaca CSS di Java – Panduan Lengkap dengan Aspose.HTML
 url: /id/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara membaca css di Java – Panduan Lengkap dengan Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara membaca css** dari sebuah dokumen HTML saat Anda menulis kode Java? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan nilai yang sebenarnya dirender dari sebuah gaya—misalnya warna tepat sebuah paragraf—bukan teks stylesheet mentah.  
@@ -182,8 +178,6 @@ Jika paragraf mewarisi warnanya dari induk, output akan mencerminkan nilai yang 
 
 ## Visual Overview
 
-![contoh cara membaca css yang menunjukkan output konsol warna terhitung](placeholder-image.png){alt="contoh cara membaca css"}
-
 Tangkapan layar di atas menggambarkan konsol setelah menjalankan program, mengonfirmasi bahwa kami berhasil **membaca css**, mengambil **warna terhitung**, dan mencetaknya.
 
 ---
@@ -195,8 +189,3 @@ Kami telah membahas **bagaimana cara membaca css** di Java dari awal hingga akhi
 Siap untuk tantangan berikutnya? Coba ekstrak properti lain seperti `font-size`, atau bereksperimen dengan beberapa selector untuk membangun alat audit gaya lengkap. Anda juga dapat menggabungkan pendekatan ini dengan pembuatan PDF, pengambilan screenshot, atau pengujian UI otomatis—setiap skenario di mana CSS yang *sebenarnya* dirender penting.
 
 Punya pertanyaan atau kasus penggunaan lain? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

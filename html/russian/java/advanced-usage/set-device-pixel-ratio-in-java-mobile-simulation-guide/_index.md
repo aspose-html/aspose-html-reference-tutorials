@@ -26,10 +26,6 @@ title: Установка коэффициента пикселей устрой
 url: /ru/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device pixel ratio in Java – Руководство по мобильному моделированию
 
 Когда‑нибудь вам нужно было **set device pixel ratio** в Java, чтобы увидеть, как страница выглядит на телефоне с Retina‑ready дисплеем? Вы не одиноки. С Aspose.HTML вы можете создать песочницу, **set custom user agent**, и даже **retrieve element background** цвета — всё без выхода из вашей IDE.
@@ -136,8 +132,6 @@ Header background: rgb(255, 255, 255)
 
 ## Visual overview
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *Текст alt изображения содержит основной ключевой запрос, помогая как поисковым роботам, так и скрин‑ридерам.*
 
 ## Common pitfalls and how to avoid them
@@ -162,8 +156,3 @@ Header background: rgb(255, 255, 255)
 Не стесняйтесь менять размеры области просмотра, пробовать другой URL или экспериментировать с другими CSS‑свойствами, такими как `font-size` или `margin`. Та же схема работает для любого элемента, который нужно проанализировать, делая этот подход универсальным инструментом в вашем наборе средств веб‑тестирования.
 
 Если этот гид оказался полезным, поделитесь им с коллегами или поставьте звёздочку репозиторию Aspose.HTML на GitHub. Приятного кодинга, и пусть ваши пиксельно‑идеальные тесты всегда проходят!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

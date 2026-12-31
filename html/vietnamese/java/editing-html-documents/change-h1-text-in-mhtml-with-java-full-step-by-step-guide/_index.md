@@ -24,10 +24,6 @@ title: Thay đổi văn bản h1 trong MHTML bằng Java – Hướng dẫn chi 
 url: /vi/java/editing-html-documents/change-h1-text-in-mhtml-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi văn bản h1 trong MHTML bằng Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **thay đổi văn bản h1** trong một tệp MHTML nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi muốn chỉnh sửa các trang web đã lưu trữ. Trong tutorial này, bạn sẽ thấy cách tải tài liệu MHTML, sửa đổi phần tử `<h1>`, và lưu lại kết quả, tất cả chỉ với vài dòng Java sử dụng Aspose.HTML. Đồng thời, chúng ta sẽ xem cách **chuyển đổi MHTML sang HTML** và **sửa đổi DOM HTML** cho các trường hợp sử dụng khác.
@@ -203,15 +199,8 @@ Aspose.HTML cung cấp một DOM đầy đủ tính năng giống trình duyệt
 
 ## Tổng quan hình ảnh
 
-![ví dụ thay đổi văn bản h1](https://example.com/images/change-h1-text.png "Sơ đồ hiển thị trước và sau khi thay đổi văn bản h1 trong MHTML")
-
 *Văn bản thay thế ảnh: ví dụ thay đổi văn bản h1* – hình ảnh này minh họa tiêu đề trước và sau khi chạy mã Java.
 
 ## Kết luận
 
 Bây giờ bạn đã biết cách **thay đổi văn bản h1** trong một kho lưu trữ MHTML, cách **chuyển đổi MHTML sang
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

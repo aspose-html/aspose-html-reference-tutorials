@@ -64,10 +64,6 @@ title: Hoe maak je een PDF van HTML in Java – stapsgewijze handleiding
 url: /nl/java/conversion-html-to-other-formats/how-to-create-pdf-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe pdf van html te maken in Java – stapsgewijze gids
 
 Als je **pdf van html moet maken** in een Java‑applicatie, laat deze gids je een complete, kant‑klaar oplossing zien. Je ziet hoe je **html naar pdf kunt converteren** met één methode‑aanroep, de conversie kunt configureren en typische randgevallen kunt afhandelen.
@@ -298,8 +294,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [PDF maken van HTML in Java – Complete stap‑voor‑stap gids](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [html to pdf tutorial: HTML naar PDF converteren in Java in één regel](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

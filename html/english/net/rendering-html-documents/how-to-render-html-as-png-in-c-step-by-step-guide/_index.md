@@ -22,10 +22,6 @@ title: How to render HTML as PNG in C# – Step‑by‑Step Guide
 url: /net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to render HTML as PNG in C# – Step‑by‑Step Guide
 
 Ever wondered **how to render HTML** straight to a PNG file without juggling a browser? Maybe you need to embed a tiny snapshot of a webpage in an email, or you’re building a thumbnail service for a CMS. Either way, the problem boils down to turning markup into a bitmap you can store or serve.  
@@ -213,10 +209,3 @@ Run the program (`dotnet run`), then open `C:\Temp\Images\output.png`. If everyt
 Feel free to tweak the dimensions, try different HTML snippets, or integrate this snippet into a web API that serves PNG previews on the fly. The sky’s the limit when you know **how to render HTML** programmatically.
 
 ---
-
-![How to render HTML as PNG example](https://example.com/placeholder.png "How to render HTML as PNG – sample output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

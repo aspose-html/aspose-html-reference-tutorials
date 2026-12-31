@@ -61,10 +61,6 @@ url: /vi/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng aspose: Kỹ thuật mở rộng CSS nâng cao với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -95,10 +91,8 @@ Configuration lưu trữ các tùy chọn render; UserAgent quản lý việc ti
 
 Lớp `Configuration` là đối tượng trung tâm của Aspose.HTML, lưu trữ các cài đặt render như tải tài nguyên và tiêm CSS.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Bước 1: Thiết lập Configuration
@@ -108,11 +102,9 @@ The `Configuration` object lets you toggle features like `setEnableJavaScript` a
 
 Configuration is the central object that holds rendering options such as JavaScript and CSS enablement.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Bước 2: Truy cập dịch vụ User Agent
@@ -122,11 +114,9 @@ The `UserAgent` service is Aspose.HTML’s bridge to CSS processing, allowing yo
 
 UserAgent is the service that controls resource loading and enables custom stylesheet injection.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Bước 3: Định nghĩa CSS tùy chỉnh cho lề trang
@@ -134,7 +124,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 The CSS string is passed to `setUserStyleSheet`, which ensures the rules are applied before the document is rendered.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +144,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Bước 4: Khởi tạo tài liệu HTML
 **Direct answer:** Instantiate `HTMLDocument` with a simple HTML snippet and the prepared `Configuration`; this ties your custom CSS to the document content.  
 
 `HTMLDocument` represents a single HTML file in memory; it parses the markup, applies the injected stylesheet, and prepares the DOM for rendering.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Bước 5: Thiết lập thiết bị đầu ra
@@ -174,11 +160,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 The device abstracts the output format, handling pagination, font embedding, and image rasterization automatically.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Bước 6: Render tài liệu
@@ -186,11 +170,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` streams the rendered pages directly to the device, minimizing memory usage and ensuring fast generation even for large documents.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Các vấn đề thường gặp và giải pháp
@@ -232,11 +214,3 @@ Bạn đã biết **cách sử dụng Aspose.HTML cho Java** để áp dụng c�
 - [Cách chỉnh sửa CSS - Chỉnh sửa CSS bên ngoài nâng cao với Aspose.HTML cho Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Tạo tài liệu html java với CSS nội bộ bằng Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Tạo PDF từ HTML – Đặt User Style Sheet trong Aspose.HTML cho Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

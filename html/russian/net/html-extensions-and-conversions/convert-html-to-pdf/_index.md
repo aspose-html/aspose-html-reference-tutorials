@@ -7,12 +7,7 @@ weight: 10
 url: /ru/net/html-extensions-and-conversions/convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте HTML в PDF в .NET с помощью Aspose.HTML
-
 
 В постоянно развивающемся мире веб-разработки нельзя недооценивать важность преобразования HTML-контента в различные форматы, особенно в столь желанный формат PDF. Aspose.HTML для .NET здесь, чтобы предоставить разработчикам возможность легко преобразовывать HTML в PDF. Эта статья послужит вашим всеобъемлющим руководством по освоению этого преобразования с помощью Aspose.HTML для .NET. Мы проведем вас через предварительные условия, необходимое пространство имен, а затем разберем весь процесс в пошаговом руководстве. Давайте начнем!
 
@@ -121,9 +116,3 @@ Aspose.HTML для .NET — это мощная библиотека, котор
 ### 5. Где я могу получить поддержку по Aspose.HTML для .NET?
 
  Если у вас есть вопросы или вам нужна поддержка, вы можете посетить форумы Aspose по адресу[Поддержка Aspose.HTML для .NET](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

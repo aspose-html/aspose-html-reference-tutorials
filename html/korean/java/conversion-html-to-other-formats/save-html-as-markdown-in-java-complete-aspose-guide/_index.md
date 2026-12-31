@@ -60,10 +60,8 @@ schemas:
   - answer: 'Yes—wrap the logic inside a `for (File htmlFile : folder.listFiles(...))`
       loop and change the output filename accordingly.'
     question: Can I convert multiple files in a batch?
-  - answer: 'Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
-      flavors out of the box. ## Wrap‑Up We’ve shown you **how to save HTML as markdown**
-      using Aspose.HTML for Java, covered the *GitHub flavor* specifics, and highlighted
-      the little gotchas that can trip up a first‑time conversi'
+  - answer: Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
+      flavors out of the box.
     question: What if I need a different Markdown flavor (e.g., CommonMark)?
   type: FAQPage
 tags:
@@ -73,10 +71,6 @@ tags:
 title: Java에서 HTML을 Markdown으로 저장 – 완전한 Aspose 가이드
 url: /ko/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java에서 HTML을 Markdown으로 저장하기 – 완전한 Aspose 가이드
 
@@ -263,8 +257,6 @@ A: `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`를 사용하면 됩니다. Asp
 
 특별한 팁이 있나요? 댓글을 남기거나 GitHub에서 예제를 포크하고 풀 리퀘스트를 열어 주세요. 즐거운 코딩 되세요!
 
-![HTML → Aspose.HTML → GitHub‑flavored Markdown 흐름도](https://example.com/diagram.png "HTML을 markdown으로 저장하는 워크플로우")
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
@@ -272,8 +264,3 @@ A: `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`를 사용하면 됩니다. Asp
 - [Markdown을 HTML로 변환 Java - Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [.NET에서 Aspose.HTML으로 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환 (스페인어)](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

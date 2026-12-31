@@ -23,10 +23,6 @@ title: Aspose – Java गाइड के साथ HTML से PDF में �
 url: /hi/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में Aspose – Java गाइड के साथ इमेजेज एम्बेड कैसे करें
 
 क्या आप कभी सोचते रहे हैं **इमेजेज एम्बेड कैसे करें** जब आप Java में HTML को PDF में कनवर्ट करते हैं? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब उनका HTML उन इमेजेज को रेफ़र करता है जो JAR के अंदर या प्राइवेट सर्वर पर होते हैं, और कन्वर्ज़न में खाली प्लेसहोल्डर दिखते हैं। अच्छी खबर? Aspose HTML for Java आपको एक **custom resource handler** प्लग इन करने देता है ताकि हर इमेज, CSS, या स्क्रिप्ट को बिल्कुल उसी तरह रिजॉल्व किया जा सके जैसा आपको चाहिए।
@@ -270,10 +266,3 @@ public class CustomResourceHandler {
 हैप्पी कोडिंग, और आपके PDFs हमेशा वैसे ही दिखें जैसे आपने डिज़ाइन किए हैं!  
 
 ---  
-
-![इमेजेज एम्बेड करने का उदाहरण](placeholder.png "PDF कन्वर्ज़न में इमेजेज एम्बेड करना")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

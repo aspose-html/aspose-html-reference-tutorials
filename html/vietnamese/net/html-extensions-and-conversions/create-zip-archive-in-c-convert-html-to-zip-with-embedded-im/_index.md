@@ -23,10 +23,6 @@ title: Tạo tệp Zip trong C# – Chuyển đổi HTML sang ZIP với hình �
 url: /vi/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Zip Archive trong C# – Chuyển Đổi HTML thành ZIP với Hình Ảnh Nhúng
 
 Bạn đã bao giờ cần **tạo zip archive** từ một trang HTML nhưng không chắc cách gói HTML, các style của nó và một ảnh chụp đã render vào một file duy nhất chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản web‑to‑desktop, bạn muốn gửi một gói tự chứa bao gồm markup gốc **và** một ảnh preview — nghĩ đến tài liệu offline, tệp đính kèm email, hoặc demo di động.
@@ -294,8 +290,3 @@ Chạy chương trình sẽ in ra:
 ```
 
 Và `result.zip` chứa tệp HTML, CSS đã chèn, bất kỳ tài sản gốc nào, và một `preview.png` phản ánh `<h1>` đậm‑gạch dưới
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

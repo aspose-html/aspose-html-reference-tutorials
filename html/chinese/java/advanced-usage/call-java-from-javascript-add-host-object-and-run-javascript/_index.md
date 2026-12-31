@@ -50,10 +50,6 @@ title: 从 JavaScript 调用 Java – 添加宿主对象并在 Java 中运行 Ja
 url: /zh/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 JavaScript 调用 Java – 添加宿主对象并在 Java 中运行 JavaScript
 
 是否曾经需要在 Java 应用程序中**从 JavaScript 调用 Java**？也许你正在构建一个动态 HTML 报告引擎，或者只是想将 Java 日志记录器暴露给你控制的脚本。在本教程中，你将看到如何添加宿主对象、在 Java 中运行 JavaScript，甚至**从 JavaScript 记录日志**回到 JVM——全部使用 Aspose.HTML。
@@ -331,11 +327,3 @@ javaLogger.log('Hello from JavaScript!');
 - [在 Java 中启用脚本执行完整 Aspose HTML 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [在 Java 中执行 JavaScript 完整指南](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [如何在 Aspose HTML 中对 Javascript 进行沙箱化完整指南](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

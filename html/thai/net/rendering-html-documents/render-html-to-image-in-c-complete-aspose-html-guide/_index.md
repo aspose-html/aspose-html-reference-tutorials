@@ -68,10 +68,6 @@ title: เรนเดอร์ HTML เป็นภาพใน C# – คู�
 url: /th/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image in C# – Complete Aspose.HTML Guide
 
 เคยต้องการ **render HTML to image** แต่ไม่แน่ใจว่าคลังใดจะให้ผลลัพธ์ที่พิกเซล‑เพอร์เฟคท์หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพยายามแปลงหน้าเว็บสดเป็น PNG สำหรับรายงาน, รูปย่อ, หรือพรีวิวอีเมล
@@ -201,8 +197,6 @@ htmlDoc.RenderTo(imageDevice);
 
 ![ภาพหน้าจอของไฟล์ PNG ที่เรนเดอร์แสดงผลลัพธ์ของกระบวนการ render html to image](/images/rendered_page_example.png "ตัวอย่าง render html to image")
 
-*(ข้อความ Alt ใช้คีย์เวิร์ดหลักสำหรับ SEO.)*
-
 ## คำถามทั่วไป & กรณีขอบ
 
 - **ถ้าหน้าเว็บมี JavaScript จะทำอย่างไร?**  
@@ -240,8 +234,3 @@ htmlDoc.RenderTo(imageDevice);
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนต่อขั้นตอน](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [วิธีเรนเดอร์ HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [เรนเดอร์ HTML เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

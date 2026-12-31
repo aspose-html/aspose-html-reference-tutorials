@@ -45,10 +45,6 @@ title: เลือกองค์ประกอบ HTML ตามคลาส�
 url: /th/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เลือกองค์ประกอบ HTML ตามคลาสใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **select HTML element by class in Java** แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องสร้าง scraper, ทดสอบ UI component, หรือสร้างรายงานจากหน้าเว็บแบบสแตติก ในบทแนะนำนี้เราจะโหลดไฟล์ HTML, แยกวิเคราะห์เอกสาร, และ **extract the CSS color property** ขององค์ประกอบที่ต้องการ ทั้งหมดโดยใช้โค้ด Java ธรรมดา
@@ -302,8 +298,3 @@ Computed color: rgb(34, 34, 34)
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [วิธีแก้ไขโครงสร้างต้นไม้ของเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

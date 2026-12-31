@@ -53,10 +53,6 @@ title: Как использовать CSS в Java — загрузить HTML, 
 url: /ru/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать CSS в Java – загрузка HTML, подсчёт ссылок и оценка XPath
 
 Когда‑нибудь задумывались **как использовать CSS**‑селекторы при обработке HTML‑файла в Java? Возможно, вы создаёте веб‑краулер, скрейпер или просто хотите проанализировать статический сайт. Хорошая новость: не нужно писать собственный парсер с нуля — современные библиотеки позволяют сочетать селекторы CSS4 с выражениями XPath 3.1 в одном удобном рабочем процессе.
@@ -264,21 +260,12 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 Если руководство оказалось полезным, поделитесь им, поставьте звёздочку репозиторию или оставьте комментарий со своими сценариями использования. Приятного кодинга!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом материале. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

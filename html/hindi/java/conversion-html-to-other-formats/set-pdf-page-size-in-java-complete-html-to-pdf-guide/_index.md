@@ -22,10 +22,6 @@ title: जावा में PDF पृष्ठ आकार सेट कर�
 url: /hi/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में PDF पेज साइज सेट करें – पूर्ण HTML से PDF गाइड
 
 क्या आपको कभी जावा का उपयोग करके HTML फ़ाइल को PDF में बदलते समय **PDF पेज साइज सेट** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को वही समस्या आती है: डिफ़ॉल्ट पेज डाइमेंशन ब्राउज़र में डिज़ाइन किए गए लेआउट से मेल नहीं खाते, और परिणाम संकुचित या ओवरफ़्लो दिखता है।
@@ -226,8 +222,3 @@ license.setLicense("Aspose.Total.Java.lic");
 **html file to pdf** रूपांतरण के बारे में और प्रश्न हैं, या फ़ॉन्ट एम्बेड करने का तरीका देखना चाहते हैं? टिप्पणी छोड़ें, और बातचीत जारी रखें। Happy coding! 
 
 ![सेट pdf पेज साइज के साथ रूपांतरण प्रवाह को दिखाने वाला आरेख](/images/set-pdf-page-size.png "सेट pdf पेज साइज उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

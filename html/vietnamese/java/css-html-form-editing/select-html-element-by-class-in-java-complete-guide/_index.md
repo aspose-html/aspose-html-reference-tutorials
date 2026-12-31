@@ -46,10 +46,6 @@ title: Chọn phần tử HTML theo lớp trong Java – Hướng dẫn đầy �
 url: /vi/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chọn phần tử HTML theo lớp trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **chọn phần tử HTML theo lớp trong Java** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi xây dựng trình thu thập dữ liệu, kiểm thử các thành phần UI, hoặc tạo báo cáo từ các trang tĩnh. Trong hướng dẫn này, chúng ta sẽ tải một tệp HTML, phân tích tài liệu, và **trích xuất thuộc tính màu CSS** của một phần tử mục tiêu, tất cả đều bằng mã Java thuần.
@@ -305,8 +301,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

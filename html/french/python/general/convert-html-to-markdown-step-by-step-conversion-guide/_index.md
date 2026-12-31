@@ -60,10 +60,6 @@ title: convertir le HTML en Markdown – guide de conversion étape par étape
 url: /fr/python/general/convert-html-to-markdown-step-by-step-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir html en markdown – guide de conversion étape par étape
 
 Vous vous êtes déjà demandé comment **convertir html en markdown** sans perdre patience ? Vous n'êtes pas le seul. Que vous ayez besoin de migrer un blog, de générer une documentation légère, ou simplement de garder une copie versionnée propre de votre contenu web, transformer du HTML en Markdown est une astuce pratique. Dans ce tutoriel, nous allons parcourir une **conversion étape par étape** avec Python, en vous montrant exactement comment **enregistrer html en markdown** et même **exporter html en markdown** avec un contrôle fin.
@@ -262,17 +258,10 @@ N’hésitez pas à expérimenter, à ajuster le masque de fonctionnalités ou �
 
 Bonne conversion, et que votre documentation reste légère !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Convertir HTML en Markdown avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML en Markdown en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown vers HTML Java – Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

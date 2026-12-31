@@ -22,10 +22,6 @@ title: إنشاء PNG من SVG في C# – دليل كامل خطوة بخطوة
 url: /ar/net/generate-jpg-and-png-images/create-png-from-svg-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG من SVG في C# – دليل كامل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء PNG من SVG** لكن لم تكن متأكدًا من المكتبة التي تختارها؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاج أصل تصميم إلى العرض على منصة تدعم الصور النقطية فقط. الخبر السار هو أنه ببضع أسطر من C# ومكتبة Aspose.HTML، يمكنك **تحويل SVG إلى PNG**، **حفظ SVG كـ PNG**، وإتقان عملية **تحويل المتجه إلى نقطية** في دقائق.
@@ -215,8 +211,3 @@ foreach (var file in Directory.GetFiles(inputFolder, "*.svg"))
 لا تتردد في التجربة: غيّر `Width`/`Height`، فعّل أو عطل `UseAntialiasing`، أو دمج التحويل في API لـ ASP.NET Core يقدم PNG عند الطلب. في المستقبل، يمكنك استكشاف **تحويل المتجه إلى نقطية** لصيغ أخرى (JPEG، BMP) أو دمج عدة PNGs في صفّ صور (sprite sheet) لتحسين أداء الويب.
 
 هل لديك أسئلة حول الحالات الخاصة أو تريد معرفة كيف يندمج هذا في خط أنابيب معالجة صور أكبر؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

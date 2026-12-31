@@ -23,10 +23,6 @@ title: C# में HTML कैसे सहेजें – कस्टम र
 url: /hi/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को कैसे सहेजें – कस्टम रिसोर्स हैंडलर्स और ZIP
 
 क्या आपने कभी सोचा है कि **HTML को कैसे सहेजें** C# में बिना फ़ाइल सिस्टम को छुए? शायद आपको ईमेल टेम्पलेट के लिए मार्कअप चाहिए, या आप इसे सीधे ब्राउज़र में स्ट्रीम करना चाहते हैं। जो भी हो, समस्या वही है: आपके पास एक `HTMLDocument` ऑब्जेक्ट है, लेकिन आपको नहीं पता कि आउटपुट कहाँ जाना चाहिए।
@@ -285,8 +281,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## निष्कर्ष
 
 आप अब जानते हैं कि C# में कस्टम `MemoryResourceHandler` का उपयोग करके **HTML को कैसे सहेजें**, और आपने **ZIP कैसे बनाएं** आर्काइव्स की एक ठोस इम्प्लीमेंटेशन देखी है `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

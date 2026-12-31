@@ -39,10 +39,6 @@ url: /vi/java/converting-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTML sang Hình ảnh: Chuyển HTML sang PNG với Aspose.HTML
 
 Trong các dịch vụ web Java hiện đại, việc chuyển đổi **java html to image** là nhu cầu thường gặp—cho dù bạn đang xây dựng công cụ tạo thumbnail, lưu trữ các trang web, hoặc tạo đồ họa sẵn sàng cho email. Aspose.HTML for Java cung cấp một engine thuần Java, độ trung thực cao cho phép bạn render bất kỳ tài liệu HTML nào và xuất trực tiếp dưới dạng ảnh PNG mà không cần trình duyệt. Trong hướng dẫn này, bạn sẽ thấy cách thực hiện chuyển đổi, các tùy chọn có thể điều chỉnh, và cách tránh các lỗi thường gặp.
@@ -76,67 +72,55 @@ Quá trình chuyển đổi bao gồm ba bước chính: tải HTML vào một `
 ### Nhập các gói
 
 `HTMLDocument`, `ImageSaveOptions`, và `ImageFormat` là các lớp cốt lõi của API chuyển đổi. `HTMLDocument` là đối tượng cấp cao của Aspose.HTML đại diện cho một tệp HTML duy nhất trong bộ nhớ. `ImageSaveOptions` định nghĩa các tham số để lưu ảnh đã render, như định dạng và độ phân giải. `ImageFormat` liệt kê các định dạng ảnh được hỗ trợ như PNG và JPEG. `Converter` cung cấp các phương thức tĩnh để thực hiện chuyển đổi HTML‑to‑image thực tế.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### Chuẩn bị nội dung HTML
 
 Bạn có thể cung cấp HTML thô, đọc từ tệp, hoặc trỏ tới một URL trực tiếp. Trong ví dụ này, chúng tôi ghi một chuỗi HTML đơn giản vào `document.html` để minh bạch.  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### Lưu HTML vào tệp (Tùy chọn)
 
 `java.io.FileWriter` ghi dữ liệu ký tự vào tệp bằng một stream.  
 Lưu HTML vào tệp giúp dễ dàng gỡ lỗi các vấn đề render.  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
-```
 ```
 
 ### Khởi tạo một HTML Document
 
 `HTMLDocument` tải và phân tích một tệp HTML để render.  
 Tạo một thể hiện `HTMLDocument` từ tệp vừa lưu. Đối tượng này phân tích markup, xây dựng DOM, và chuẩn bị tài nguyên cho việc render.  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### Chuyển đổi HTML sang PNG
 
 `ImageSaveOptions` cấu hình các thuộc tính ảnh đầu ra như định dạng và DPI. `Converter` thực hiện chuyển đổi từ một `HTMLDocument` sang tệp ảnh được chỉ định.  
 Cấu hình `ImageSaveOptions` – bạn có thể đặt DPI, màu nền và định dạng đầu ra. Sau đó gọi `document.save` với tùy chọn PNG.  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### Dọn dẹp
 
 `dispose()` giải phóng các tài nguyên gốc mà thể hiện `HTMLDocument` giữ.  
 Giải phóng `HTMLDocument` để giải phóng tài nguyên gốc và đóng bất kỳ stream nào đang mở.  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 Chúc mừng! Bạn đã có chuyển đổi **java html to image** hoạt động trong ứng dụng Java của mình. PNG đã tạo có thể được lưu trữ, gửi qua HTTP, hoặc nhúng vào báo cáo.
@@ -176,15 +160,8 @@ Hướng dẫn này đã trình bày quy trình **java html to image** hoàn ch�
 **Kiểm thử với:** Aspose.HTML for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [HTML sang Hình ảnh Java – Chuyển HTML sang TIFF với Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Chuyển đổi Html sang Webp – Hướng dẫn Java đầy đủ với Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Chuyển đổi HTML sang Các Định dạng Ảnh Khác nhau](/html/java/converting-html-to-various-image-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

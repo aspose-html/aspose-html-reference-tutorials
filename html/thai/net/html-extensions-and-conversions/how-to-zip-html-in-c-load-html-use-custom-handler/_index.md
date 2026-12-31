@@ -23,10 +23,6 @@ title: วิธีบีบอัด HTML ด้วย C# – โหลด HTML
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP ใน C# – คู่มือเต็มขั้นตอนตั้งแต่ต้นจนจบ
 
 เคยสงสัย **วิธีบีบอัด HTML** ขณะยังสามารถแก้ไขไฟล์ต้นฉบับและแม้กระทั่งเรนเดอร์เป็นภาพได้หรือไม่? บางทีคุณอาจกำลังสร้างเครื่องมือรายงานที่ต้องบรรจุหน้าเว็บพร้อมทรัพยากรของมัน, หรือคุณแค่ต้องการส่งมอบเว็บไซต์แบบสแตติกเป็นไฟล์เดียว. ไม่ว่ากรณีใด คุณมาถูกที่แล้ว.
@@ -241,10 +237,3 @@ class Program
 ขั้นตอนต่อไป? ลองบีบอัดหลายหน้าเป็นหนึ่งไฟล์ ZIP, หรือสร้าง PDF แทน PNG ด้วยตัวเลือกการเรนเดอร์ PDF ของไลบรารี. คุณอาจสำรวจการเข้ารหัส ZIP หรือเพิ่มไฟล์ manifest เพื่อเวอร์ชัน
 
 ขอให้เขียนโค้ดสนุก, และเพลิดเพลินกับความง่ายของการบรรจุเนื้อหาเว็บด้วย C#!
-
-![แผนภาพแสดงกระบวนการจากการโหลด HTML, การใช้ตัวจัดการแบบกำหนดเอง, การบีบอัดเป็น ZIP, และการเรนเดอร์เป็น PNG](https://example.com/placeholder.png "แผนภาพตัวอย่างวิธีบีบอัด HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

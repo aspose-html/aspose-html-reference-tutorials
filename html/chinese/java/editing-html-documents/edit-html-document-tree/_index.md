@@ -8,10 +8,6 @@ url: /zh/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Java 中编辑 HTML 文档树
 
 ## 介绍
@@ -151,31 +147,23 @@ Aspose.HTML for Java 是一个库，允许开发者使用 Java 以编程方式�
 ### 我在哪里可以找到 Aspose.HTML 的支持？
 您可以在 Aspose 论坛[此处](https://forum.aspose.com/c/html/29)获取支持。
 
-## 常见问答
-**问：我可以编辑已有的 HTML 文件而不是创建新文件吗？**  
-答：完全可以。使用 `new HTMLDocument("input.html")` 加载文件，然后像上面的示例一样操作 DOM。
+### 我可以编辑已有的 HTML 文件而不是创建新文件吗？
+完全可以。使用 `new HTMLDocument("input.html")` 加载文件，然后像上面的示例一样操作 DOM。
 
-**问：如何为元素添加多个自定义属性？**  
-答：多次调用 `setAttribute`，使用不同的属性名，例如 `p.setAttribute("class", "myClass");`。
+### 如何为元素添加多个自定义属性？
+多次调用 `setAttribute`，使用不同的属性名，例如 `p.setAttribute("class", "myClass");`。
 
-**问：可以以编程方式插入 CSS 样式吗？**  
-答：可以。通过 `document.createElement("style")` 创建 `<style>` 元素，设置其文本内容，然后将其追加到 `<head>`。
+### 可以以编程方式插入 CSS 样式吗？
+可以。通过 `document.createElement("style")` 创建 `<style>` 元素，设置其文本内容，然后将其追加到 `<head>`。
 
-**问：Aspose.HTML 支持 HTML5 元素吗？**  
-答：该库完整支持现代 HTML5 标签，如 `<section>`、`<article>`、`<canvas>` 等。
+### Aspose.HTML 支持 HTML5 元素吗？
+该库完整支持现代 HTML5 标签，如 `<section>`、`<article>`、`<canvas>` 等。
 
-**问：推荐使用哪个 Java 版本以获得最佳兼容性？**  
-答：Java 11 或更高版本提供了与 Aspose.HTML for Java 最稳定的运行时环境。
+### 推荐使用哪个 Java 版本以获得最佳兼容性？
+Java 11 或更高版本提供了与 Aspose.HTML for Java 最稳定的运行时环境。
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-02-12  
+**测试环境：** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

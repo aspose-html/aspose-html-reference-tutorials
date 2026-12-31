@@ -24,10 +24,6 @@ title: Mengonversi HTML ke Gambar di C# – Panduan Lengkap
 url: /id/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Gambar di C# – Panduan Lengkap
 
 Pernahkah Anda perlu **mengonversi HTML ke gambar** untuk thumbnail dasbor, pratinjau email, atau laporan PDF? Ini adalah skenario yang muncul lebih sering daripada yang Anda kira, terutama ketika Anda menangani konten web dinamis yang harus disematkan di tempat lain.  
@@ -182,8 +178,3 @@ Anda kini memiliki solusi menyeluruh, ujung‑ke‑ujung, untuk **mengonversi HT
 Dari screenshot sederhana hingga pembuatan laporan otomatis, teknik ini skalabel dengan baik. Selanjutnya, coba bereksperimen dengan format output lain seperti JPEG atau BMP, atau integrasikan kode ke dalam API ASP.NET Core yang mengembalikan PNG langsung ke pemanggil. Kemungkinannya hampir tak terbatas.
 
 Selamat coding, semoga gambar yang Anda render selalu tampak pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

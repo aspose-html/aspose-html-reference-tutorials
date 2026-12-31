@@ -48,10 +48,6 @@ title: 将 docx 转换为 zip – 完整指南及图像渲染
 url: /zh/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 转换为 zip – 完整教程（含 PNG 导出）
 
 有没有想过如何 **convert docx to zip** 同时将每页导出为清晰的 PNG 图像？你并不是唯一的。许多开发者需要获取 Word 文件，进行打包，然后渲染每一页用于预览或缩略图生成——尤其是在 Linux 服务器上，无法使用 Office 互操作时。
@@ -287,8 +283,3 @@ FontSettings.GetInstance().SetFontsFolder("/usr/share/fonts/truetype", true);
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

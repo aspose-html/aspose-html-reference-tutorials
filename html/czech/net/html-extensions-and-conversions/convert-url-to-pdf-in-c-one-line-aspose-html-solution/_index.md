@@ -23,10 +23,6 @@ title: Převod URL na PDF v C# – Jednořádkové řešení Aspose HTML
 url: /cs/net/html-extensions-and-conversions/convert-url-to-pdf-in-c-one-line-aspose-html-solution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod URL na PDF v C# – Jednořádkové řešení Aspose HTML
 
 Už jste někdy potřebovali **převést URL na PDF** za běhu, ale nebyli jste si jisti, která knihovna vám poskytne pixel‑dokonalé výsledky? Nejste v tom sami. Ať už budujete reportingovou službu, archivní nástroj, nebo jen rychlé tlačítko „uložit jako PDF“ pro váš intranet, převod živé webové stránky do PDF souboru je častý problém.
@@ -220,8 +216,3 @@ Probrali jsme vše, co potřebujete k **převodu URL na PDF** pomocí Aspose.HTM
 Jste připraveni na další krok? Zkuste přidat vlastní záhlaví/patičky, spojit více stránek dohromady nebo integrovat tuto logiku do ASP.NET Core API, aby uživatelé mohli požadovat PDF na vyžádání. Možnosti jsou neomezené a Aspose.HTML vám dává flexibilitu pro škálování.
 
 Šťastné kódování a ať vaše PDF vždy vypadají přesně jako zdrojové stránky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

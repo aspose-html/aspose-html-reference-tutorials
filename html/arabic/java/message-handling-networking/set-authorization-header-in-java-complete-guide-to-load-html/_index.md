@@ -23,10 +23,6 @@ title: تعيين رأس التفويض في جافا – دليل كامل لت
 url: /ar/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رأس التفويض – تحميل HTML من URL باستخدام Aspose.HTML
 
 هل احتجت يومًا إلى **set authorization header** عند جلب صفحة ويب محمية في Java؟ ربما كنت تجلب تقريرًا من API داخلي، أو تقوم باستخلاص لوحة تحكم لا يمكن فتحها إلا برمز الخدمة الخاص بك. الخبر السار هو أنك لست مضطرًا لكتابة كود `HttpURLConnection` منخفض المستوى. باستخدام Aspose.HTML يمكنك إرفاق رؤوس HTTP مخصصة—*بما في ذلك* رأس `Authorization` المهم—مباشرةً إلى محمل المستند.
@@ -205,8 +201,3 @@ public class UrlWithHeaders {
 بعد ذلك، قد ترغب في **add HTTP headers Java** لطلبات POST، أو تحليل DOM المسترجع، أو دمج هذا المقتطف في إطار عمل أكبر لاستخلاص الويب. مهما كان اختيارك، يبقى النمط نفسه: أنشئ خريطة رؤوس، أرفقها عبر `HTMLDocumentLoadOptions`، ودع Aspose.HTML يتولى العمل الشاق.
 
 برمجة سعيدة، ولتُعيد مكالمات HTTP الخاصة بك دائمًا البيانات التي تحتاجها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

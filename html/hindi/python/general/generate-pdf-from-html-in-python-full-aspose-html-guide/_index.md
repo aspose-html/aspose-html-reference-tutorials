@@ -51,8 +51,7 @@ schemas:
     question: What if my HTML contains JavaScript?
   - answer: 'Absolutely. Replace the file path with the URL string: `Converter.convert_html_to_pdf("https://example.com/report.html",
       "report.pdf")`. Just be aware of network latency and possible authentication
-      requirements. ## Full Working Example Recap Below is the entire script—including
-      imports, conversion l'
+      requirements.'
     question: Can I convert a remote URL directly?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: Python में HTML से PDF बनाएं – पूर्ण Aspose.HTML गाइड
 url: /hi/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में HTML से PDF उत्पन्न करें – पूर्ण Aspose.HTML गाइड
 
@@ -95,7 +90,7 @@ url: /hi/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 सबसे पहले—आइए लाइब्रेरी को आपके सिस्टम पर स्थापित करें। एक टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 यह एकल कमांड नवीनतम Aspose.HTML व्हील और उसके नेटिव बाइनरीज़ को डाउनलोड करता है। यदि आप वर्चुअल एनवायरनमेंट (बहुत अनुशंसित) का उपयोग कर रहे हैं, तो इंस्टॉल चलाने से पहले इसे सक्रिय करना सुनिश्चित करें।
@@ -295,8 +290,3 @@ if __name__ == "__main__":
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
 - [HTML को PDF Java में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

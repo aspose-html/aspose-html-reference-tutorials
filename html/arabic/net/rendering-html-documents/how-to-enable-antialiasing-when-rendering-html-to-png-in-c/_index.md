@@ -23,10 +23,6 @@ title: كيفية تمكين التنعيم عند تحويل HTML إلى PNG ف
 url: /ar/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين مضاد التعرجات عند تحويل HTML إلى PNG في C#
 
 هل تساءلت يومًا **كيف يمكنك تمكين مضاد التعرجات** عندما تقوم بتحويل صفحة ويب إلى صورة نقطية؟ إنه عائق شائع لأي شخص حاول إنشاء لقطات شاشة حادة المظهر من HTML على Linux أو Windows. في هذا الدليل سنستعرض مثالًا كاملًا وجاهزًا للتنفيذ يقوم بتحويل HTML إلى PNG بحواف ناعمة وتلميحات نصية باستخدام مكتبة Aspose.HTML.
@@ -158,8 +154,6 @@ htmlDoc.Body.AppendChild(p);
 
 بعد تشغيل البرنامج يجب أن ترى ملفًا باسم `hinted.png` في مجلد المشروع الخاص بك. ستكون الصورة بحجم 800 × 200 بكسل، مع الجملة *“Hinted text looks sharper on Linux.”* مُصوَّرة بأسلوب نظيف ومضاد للتعرجات. قارنها بإصدار تم تصييره مع `UseAntialiasing = false`؛ الفرق واضح خاصةً في الخطوط المائلة وحجم الخطوط الصغيرة.
 
-![مثال على تمكين مضاد التعرجات](placeholder.png)
-
 *اللقطة أعلاه (placeholder) توضح الحواف الناعمة التي تحصل عليها عندما يتم تشغيل مضاد التعرجات والتلميح.*
 
 ## الخلاصة
@@ -167,8 +161,3 @@ htmlDoc.Body.AppendChild(p);
 لقد غطينا **how to enable antialiasing** عند تصيير HTML إلى PNG في C#، وعرضنا **render html to png**، وأظهرنا لك كيفية **add paragraph to html**، وتناولنا **create html document c#** باستخدام Aspose.HTML. المثال الكامل القابل للتنفيذ يثبت أنه يمكنك إنشاء صور عالية الجودة ببضع أسطر من الشيفرة فقط، وتقدم النصائح الإضافية حلولًا للمشكلات الشائعة التي قد تواجهها على منصات مختلفة.
 
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال الفقرة بجدول معقد، جرب رسومات SVG، أو زد الـ DPI للحصول على مخرجات جاهزة للطباعة. النمط نفسه ينطبق—أنشئ المستند، اضبط التصيير
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

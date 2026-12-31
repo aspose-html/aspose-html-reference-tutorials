@@ -24,10 +24,6 @@ title: Aspose HTML Java'da Stili Nasıl Alırsınız – Sorgu Seçiciyi Kullana
 url: /tr/java/css-html-form-editing/how-to-get-style-in-aspose-html-java-use-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Java’da Stil Nasıl Alınır – Query Selector Kullanımı
 
 Hiç Aspose HTML for Java ile çalışırken bir HTML öğesinden **stili nasıl alacağınızı** merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, sayfa satır içi stiller, dış stil sayfaları ve tarayıcı varsayılanlarını karıştırdığında, bir öğenin kullandığı tam CSS kurallarını okumaya çalışırken bir duvara çarpar.  
@@ -238,8 +234,3 @@ Artık Aspose HTML for Java kullanarak herhangi bir öğeden **stili nasıl al
 Şimdi `background-color` ya da `border-width` gibi diğer özellikleri çıkarmayı deneyin, ya da dinamik olarak oluşturulan HTML ile oynayın. Daha geniş stil görevleriyle ilgileniyorsanız, pseudo‑elementler (`::before`, `::after`) için “get computed style” konusuna bakın—Aspose HTML bunları da destekliyor.
 
 Kodlamanın tadını çıkarın ve bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

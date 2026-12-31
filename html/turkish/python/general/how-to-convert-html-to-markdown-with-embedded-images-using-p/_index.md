@@ -36,10 +36,6 @@ title: Python kullanarak gömülü resimlerle HTML'yi markdown'a nasıl dönüş
 url: /tr/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi gömülü resimlerle Python kullanarak markdown'a nasıl dönüştürürsünüz
 
 Her bir resmi koruyarak **HTML'yi markdown'a dönüştürmeniz** gerekiyorsa, bu kılavuz tam olarak nasıl yapacağınızı gösterir. Dönüşüm motorunu resimleri Base64 olarak gömmek üzere yapılandırarak, her yerde çalışan tek bir, bağımsız `.md` dosyası elde edersiniz—GitHub README'larından statik site jeneratörlerine kadar.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [HTML'yi .NET'te Aspose.HTML ile Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML'yi Java için Aspose.HTML ile Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose HTML Converter (Java) kullanarak Markdown'tan PDF Oluştur](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

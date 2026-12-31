@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/rendering-html-documents/render-multiple-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση πολλαπλών εγγράφων σε .NET με Aspose.HTML
 
 Στον γρήγορο κόσμο της ανάπτυξης ιστού και της επεξεργασίας εγγράφων, είναι απαραίτητο να έχετε τα σωστά εργαλεία στη διάθεσή σας. Το Aspose.HTML για .NET είναι μια ισχυρή βιβλιοθήκη που δίνει τη δυνατότητα στους προγραμματιστές να χειρίζονται και να αποδίδουν έγγραφα HTML χωρίς κόπο. Σε αυτό το σεμινάριο, θα εμβαθύνουμε στην απόδοση πολλών εγγράφων χρησιμοποιώντας το Aspose.HTML για .NET.
@@ -97,10 +93,3 @@ using (XpsDevice device = new XpsDevice(dataDir + @"document_out.xps"))
 
 ### 5. Πού μπορώ να λάβω υποστήριξη για το Aspose.HTML για .NET;
  Μπορείτε να βρείτε υποστήριξη και συζητήσεις κοινότητας στο[Aspose.HTML φόρουμ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

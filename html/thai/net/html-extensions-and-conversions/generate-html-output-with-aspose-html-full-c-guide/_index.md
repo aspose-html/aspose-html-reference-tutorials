@@ -23,10 +23,6 @@ title: สร้างผลลัพธ์ HTML ด้วย Aspose.HTML – �
 url: /th/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างผลลัพธ์ HTML ด้วย Aspose.HTML – คู่มือเต็ม C#
 
 เคยสงสัยไหมว่า **generate HTML output** จากเทมเพลตโดยไม่ต้องสัมผัสระบบไฟล์? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ฝั่งเซิร์ฟเวอร์คุณต้องการ HTML เป็นสตรีม—อาจจะเพื่อบีบอัดเป็น zip, ส่งผ่าน HTTP, หรือฝังลงในเอกสารอื่น  
@@ -232,8 +228,3 @@ class Program
 * **Streaming the result to an ASP.NET Core endpoint** เพื่อแปลงเป็น PDF แบบ on‑the‑fly.
 
 ลองทำตามและคุณจะเห็นว่าเอนจินการเรนเดอร์ของ Aspose.HTML มีความยืดหยุ่นแค่ไหน. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

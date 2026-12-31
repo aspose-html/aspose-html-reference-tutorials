@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -63,10 +63,6 @@ title: Convertir HTML a JPEG y guardar Memory Stream en archivo usando Aspose.HT
 url: /es/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Convertir HTML a JPEG y guardar Memory Stream en archivo usando Aspose.HTML para Java
 
@@ -144,8 +140,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Paso 5: Escribir el stream en un archivo físico
 Finalmente, usa `FileOutputStream` junto con `Files.copy` para persistir los bytes JPEG en disco como `output.jpg`. Este paso es el único lugar donde se toca el sistema de archivos.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Problemas comunes y soluciones
 - **Errores de Out‑Of‑Memory con HTML grande** – Incrementa el heap de JVM (`-Xmx2g`) o cambia a salida directa a archivo usando `FileStreamProvider`.  
 - **Fuentes o CSS faltantes** – Asegúrate de que los archivos de fuentes sean accesibles en el classpath o especifica un `ResourceResolver` personalizado.  
@@ -177,18 +171,11 @@ Ahora sabes cómo **convertir HTML a JPEG** usando Aspose.HTML para Java, captur
 **Probado con:** Aspose.HTML 23.12 para Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Manejo de datos y gestión de streams en Aspose.HTML para Java](/html/java/data-handling-stream-management/)
 - [Convertir HTML a PNG con Aspose.HTML Message Handlers en Java](/html/java/configuring-environment/use-message-handlers/)
 - [Guardar documento HTML en archivo en Aspose.HTML para Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

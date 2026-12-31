@@ -25,10 +25,6 @@ title: Comment rendre le HTML – Guide complet avec gestionnaire de ressources 
 url: /fr/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre du HTML – Guide complet avec un gestionnaire de ressources personnalisé
 
 Vous vous êtes déjà demandé **comment rendre du HTML** en bitmap sans devoir manipuler vous‑même un moteur de navigateur ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils ont besoin d’une capture d’écran rapide d’une page dynamique pour des e‑mails, des rapports ou des miniatures. La bonne nouvelle ? Avec Aspose.HTML, vous pouvez transformer n’importe quelle chaîne HTML en image—sans UI, sans Chrome headless, juste du pur code C#.
@@ -147,8 +143,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Vous obtiendrez un `demo.png` qui ressemble approximativement à :
 
-![how to render html output example](https://example.com/assets/render-html-output.png "how to render html output example")
-
 *Texte alternatif :* **how to render html output example** – un petit bitmap montrant l’extrait HTML rendu.
 
 ---
@@ -224,8 +218,3 @@ Nous avons couvert **comment rendre du HTML** en bitmap entièrement en mémoire
 Prêt pour l’étape suivante ? Essayez de remplacer la sortie PNG par un JPEG, expérimentez différentes tailles de page, ou branchez le gestionnaire à une couche de cache afin que les rendus répétés soient instantanés. Le ciel est la limite quand vous contrôlez chaque ressource vous‑même.
 
 Des questions ou un cas d’usage intéressant à partager ? Laissez un commentaire ci‑dessous, et bon rendu !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Αποκτήστε το ID του στοιχείου HTML σε Python –
 url: /el/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση ID Στοιχείου HTML σε Python – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **get HTML element ID in Python** αλλά δεν ήξερες πώς να φορτώσεις ακατέργαστα bytes ως έγγραφο; Σε αυτό το tutorial θα σου δείξουμε πώς να **convert bytes to HTML**, **retrieve element by ID**, και **display HTML element** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML.  
@@ -76,7 +72,7 @@ url: /el/python/general/get-html-element-id-in-python-complete-guide/
 
 **Προαπαιτούμενα**  
 - Python 3.8+ εγκατεστημένο στον υπολογιστή σας.  
-- Το πακέτο `aspose-html` (εγκατάσταση μέσω `pip install aspose-html`).  
+- Το πακέτο `aspose-html` (εγκατάσταση μέσω `pip install aspose-html-net`).  
 - Βασική κατανόηση της δομής HTML—τίποτα περίπλοκο, μόνο ετικέτες και IDs.
 
 Αν είστε άνετοι με ένα τερματικό και μπορείτε να εκτελέσετε `pip`, είστε έτοιμοι. Ας βουτήξουμε.
@@ -252,8 +248,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [Προσθήκη Στοιχείου στο Body με Aspose.HTML για Java χρησιμοποιώντας DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

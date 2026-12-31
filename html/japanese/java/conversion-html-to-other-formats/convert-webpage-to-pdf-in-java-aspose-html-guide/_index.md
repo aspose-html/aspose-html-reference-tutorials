@@ -70,10 +70,6 @@ title: JavaでウェブページをPDFに変換 – Aspose HTML ガイド
 url: /ja/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java でウェブページを PDF に変換 – Aspose HTML ガイド
 
 **ウェブページを PDF に変換**したいけれど、細かい制御ができるライブラリが分からない、ということはありませんか？Java エコシステムでは、Aspose.HTML が手間なく実現でき、ページサイズ、向き、余白、さらにはラスター解像度まで数行のコードで指定できます。
@@ -259,8 +255,3 @@ public class ConvertWithOptions {
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

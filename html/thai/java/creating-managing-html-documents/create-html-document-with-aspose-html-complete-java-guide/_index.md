@@ -31,10 +31,6 @@ title: สร้างเอกสาร HTML ด้วย Aspose.HTML - คู�
 url: /th/java/creating-managing-html-documents/create-html-document-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML ด้วย Aspose.HTML – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **สร้างเอกสาร HTML ด้วย Aspose.HTML** อย่างไรโดยไม่ต้องใช้เครื่องมือเบราว์เซอร์เต็มรูปแบบ? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนา Java จำนวนมากต้องการวิธีที่เบาในการสร้างหรือแก้ไข HTML บนเซิร์ฟเวอร์ และ Aspose.HTML ทำให้เรื่องนี้ง่ายกว่าที่คาดคิด
@@ -208,7 +204,6 @@ java -cp "path/to/aspose-html.jar;." JsExecutionExample
 
 ![Result of creating HTML document with Aspose.HTML in Java](images/result.png "Result of creating HTML document with Aspose.HTML in Java")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -216,8 +211,3 @@ java -cp "path/to/aspose-html.jar;." JsExecutionExample
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

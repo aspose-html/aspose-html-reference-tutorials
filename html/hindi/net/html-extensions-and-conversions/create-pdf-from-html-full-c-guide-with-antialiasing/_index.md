@@ -24,10 +24,6 @@ title: HTML से PDF बनाएं – एंटीएलियासिं�
 url: /hi/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाना – पूर्ण C# ट्यूटोरियल
 
 क्या आपको **HTML से PDF बनाना** पड़ा है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी साफ़ टेक्स्ट और स्मूद ग्राफ़िक्स देगी? आप अकेले नहीं हैं। कई डेवलपर्स वेब पेज को प्रिंटेबल PDF में बदलने के दौरान लेआउट, फ़ॉन्ट और इमेज क्वालिटी को बनाए रखने में संघर्ष करते हैं।  
@@ -300,10 +296,3 @@ pdfSaveOptions.PageSetup = new PageSetup
 आगे आप **HTML को PDF में कस्टम हेडर/फ़ूटर के साथ कैसे कन्वर्ट करें** या **हाइपरलिंक संरक्षित रखते हुए HTML को PDF में कैसे सहेजें** जैसी चीज़ें एक्सप्लोर कर सकते हैं। दोनों टॉपिक इस बेस पर आसानी से बनते हैं, और वही लाइब्रेरी इन एक्सटेंशन को भी सहज बनाती है।
 
 और सवाल हैं? कमेंट करें, विकल्पों के साथ प्रयोग करें, और हैप्पी कोडिंग! 
-
-![HTML फ़ाइल → Aspose.HTML इंजन → PDF फ़ाइल (create pdf from html) प्रवाह को दर्शाता डायग्राम](image-placeholder.png "Create PDF from HTML conversion flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

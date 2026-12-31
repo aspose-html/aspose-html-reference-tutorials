@@ -24,10 +24,6 @@ title: Jak použít Aspose k převodu HTML na Markdown v Javě
 url: /cs/java/conversion-html-to-other-formats/how-to-use-aspose-to-convert-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose k převodu HTML na Markdown v Javě
 
 Už jste se někdy zamýšleli **jak používat Aspose** pro rychlý převod HTML‑na‑Markdown? Možná spravujete dokumentaci, generátory statických stránek, nebo jen potřebujete čistou markdown verzi existující webové stránky. Ať už je to jakkoli, jste na správném místě. V tomto tutoriálu projdeme celý proces – žádné vágní odkazy, jen solidní, spustitelný kód, který můžete dnes vložit do svého projektu.
@@ -174,10 +170,6 @@ Markdown sám o sobě nepřenáší CSS, ale Aspose může vložit inline styly 
 
 ## Vizualizace
 
-![diagram toku převodu pomocí aspose](https://example.com/images/aspose-html-to-md.png "diagram toku převodu pomocí aspose")
-
-*Alt text obrázku obsahuje hlavní klíčové slovo, splňující SEO požadavky.*
-
 ---
 
 ## Pro tipy pro plynulý průběh
@@ -209,8 +201,3 @@ Přehledně jsme prošli **how to use Aspose** pro převod HTML na Markdown v Ja
 Další kroky? Zkuste převést celý adresář dokumentace, experimentujte s `ConversionFormat.MARKDOWN_WITH_HTML`, nebo integrujte převod do CI pipeline, aby vaše README soubory zůstaly synchronizovány se zdrojovým HTML. Možností je spousta a s Aspose máte spolehlivý motor pod kapotou.
 
 Šťastné programování a ať je váš markdown vždy čistý!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

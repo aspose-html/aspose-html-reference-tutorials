@@ -24,10 +24,6 @@ title: Créer un flux mémoire C# – Guide de création de flux personnalisé
 url: /fr/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un flux mémoire c# – Guide de création de flux personnalisé
 
 Vous avez déjà eu besoin de **créer un flux mémoire c#** sans savoir quelle API choisir ? Vous n'êtes pas seul. Dans de nombreux projets hérités, vous trouverez `IOutputStorage`, tandis que les bases de code plus récentes privilégient `ResourceHandler`. Dans les deux cas, l'objectif est le même : produire un `Stream` que votre framework peut consommer.
@@ -41,7 +37,6 @@ Dans ce tutoriel, vous apprendrez **comment créer des objets stream**, **commen
 - Des astuces pour les cas limites comme la libération des flux, la gestion de gros chargements, et les tests de votre flux personnalisé.  
 
 > **Astuce pro :** Si vous ciblez .NET 8, le nouveau `ResourceHandler` vous offre un support asynchrone intégré, ce qui peut économiser des millisecondes dans les scénarios à haut débit.
-
 
 ## Créer un flux mémoire c# – Approche héritée (pré‑24.2)
 
@@ -84,7 +79,6 @@ public class MyStorage : IOutputStorage
 | Retour d'un flux fermé | Les consommateurs recevront `ObjectDisposedException` lors de l'écriture. | Assurez‑vous que le flux est **ouvert** lorsqu'il est remis. |
 | Oublier de définir `Position = 0` après l'écriture | Les données semblent vides lors de la lecture ultérieure. | Appelez `stream.Seek(0, SeekOrigin.Begin)` avant de retourner le flux si vous le pré‑remplissez. |
 | Utiliser un `MemoryStream` gigantesque pour de gros fichiers | Crashs pour manque de mémoire. | Passez à un `FileStream` temporaire ou à un flux tampon personnalisé. |
-
 
 ## Créer un flux mémoire c# – Approche moderne (24.2+)
 
@@ -141,7 +135,6 @@ public class MyHandler : ResourceHandler
 
 3. **Tests** – Testez votre handler en injectant un `IServiceProvider` factice si la classe de base récupère des services via DI. Vérifiez que `HandleResource` renvoie un flux pouvant être écrit et lu.
 
-
 ## Comment créer un flux – Fiche mémo rapide
 
 | Scénario | API recommandée | Exemple de code |
@@ -153,13 +146,9 @@ public class MyHandler : ResourceHandler
 
 > **Remarque :** Toujours définir `stream.Position = 0` avant de retourner le flux si vous le pré‑remplissez ; sinon les lecteurs en aval penseront que le flux est vide.
 
-
 ## Illustration d'image
 
-![Diagramme montrant le processus de création d'un flux mémoire c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Texte alternatif :* diagramme montrant le processus de création d'un flux mémoire c# process
-
 
 ## Exemple complet exécutable
 
@@ -245,7 +234,6 @@ Hello from async API!
 
 Le programme montre trois façons de **créer un flux** : l'ancienne `IOutputStorage`, le nouveau `HandleResource` synchrone, et le `HandleResourceAsync` asynchrone. Les trois retournent un `MemoryStream`, prouvant que la création de flux personnalisés fonctionne quel que soit la version ciblée.
 
-
 ## Questions fréquemment posées (FAQ)
 
 **Q : Dois‑je appeler `Dispose` sur le flux que je récupère ?**  
@@ -260,14 +248,8 @@ R : Passez à un `FileStream` basé sur un fichier temporaire, ou implémentez u
 **Q : Y a‑t‑il une différence de performance entre les deux approches ?**  
 R : `ResourceHandler` moderne ajoute un léger surcoût lié à la logique de la classe de base, mais la version async peut améliorer considérablement le débit sous forte concurrence.
 
-
 ## Conclusion
 
 Nous venons de couvrir **créer un flux mémoire c#** sous tous les angles que vous pourriez rencontrer. Vous savez maintenant **comment créer des flux** en utilisant à la fois le modèle hérité `IOutputStorage` et la classe moderne `ResourceHandler`, ainsi que des astuces pratiques pour **gérer les ressources** de façon responsable et étendre le pattern avec **la création de flux personnalisés** pour les gros fichiers ou les scénarios async.
 
 Prêt pour
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

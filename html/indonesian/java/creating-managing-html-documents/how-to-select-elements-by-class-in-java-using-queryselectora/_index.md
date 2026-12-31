@@ -36,10 +36,8 @@ schemas:
       Libraries such as **HTMLUnit** or **jodd-lagarto** provide similar methods.
       The pattern shown here—load, select with CSS, iterate—remains the same.
     question: Can I use `querySelectorAll` without jsoup?
-  - answer: 'After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
-      and then write the document back to disk with `Files.writeString`. ## Conclusion
-      You now know how to **select elements by class**, **read HTML from file**, **find
-      external links**, and **iterate a NodeList in Java** using `qu'
+  - answer: After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
+      and then write the document back to disk with `Files.writeString`.
     question: What if I need to modify the links instead of just printing them?
   type: FAQPage
 tags:
@@ -49,10 +47,6 @@ tags:
 title: Cara memilih elemen berdasarkan kelas di Java menggunakan querySelectorAll
 url: /id/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara memilih elemen berdasarkan kelas di Java menggunakan querySelectorAll
 
@@ -241,17 +235,10 @@ Anda kini tahu cara **memilih elemen berdasarkan kelas**, **membaca HTML dari fi
 
 Selanjutnya, jelajahi topik terkait seperti **parsing konten dinamis dengan HTMLUnit**, **menulis HTML yang telah dimodifikasi kembali ke disk**, atau **menggunakan stream Java untuk mengumpulkan URL tautan ke dalam list**. Semua ini dibangun di atas teknik seleksi berbasis kelas yang ditunjukkan di sini. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

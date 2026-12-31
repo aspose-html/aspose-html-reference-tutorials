@@ -35,10 +35,6 @@ title: 'Aspose HTML Python: load HTML document while limiting resources'
 url: /python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: load HTML document while limiting resources
 
 If you need to **load an HTML document with Aspose HTML Python**, this guide shows you a complete, ready‑to‑run solution. You’ll see how to configure the library so that nested resources stop after a defined depth, which **prevents infinite recursion** when a page references itself repeatedly.
@@ -60,7 +56,7 @@ By the end of the article you will:
 
 | Requirement | How to satisfy |
 |-------------|----------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | Place `Aspose.Total.lic` in your project root or set the license programmatically. |
 | An HTML file to test | Save a simple `input.html` in a folder you can reference, e.g., `./samples/input.html`. |
 | Basic Python knowledge | This tutorial assumes you can run a script from the command line. |
@@ -169,17 +165,10 @@ You now have a reusable pattern for any **python load html** scenario that invol
 
 Feel free to adapt the code to your project’s needs, and share your results in the comments!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

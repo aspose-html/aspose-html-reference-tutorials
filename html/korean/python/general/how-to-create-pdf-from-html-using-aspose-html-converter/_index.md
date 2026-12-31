@@ -53,10 +53,6 @@ title: Aspose HTML Converter를 이용한 HTML에서 PDF 생성 방법
 url: /ko/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Converter를 사용하여 HTML에서 PDF 만들기
 
 Python 프로젝트에서 **HTML에서 PDF 만들기**가 필요하다면, 이 가이드는 전체 과정을 보여줍니다. HTML을 PDF로 변환하고, HTML을 PDF로 저장하며, Aspose HTML Converter 라이브러리로 일반적인 엣지 케이스를 처리하는 방법을 배울 수 있습니다.
@@ -78,7 +74,7 @@ Python 프로젝트에서 **HTML에서 PDF 만들기**가 필요하다면, 이 �
 Aspose HTML Converter는 `pythonnet` 브리지와 함께 동작하는 NuGet 패키지 형태로 배포됩니다. `aspose.html`과 `pythonnet`을 한 번에 설치하세요:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 이 명령을 실행하면 라이브러리가 다운로드되고 .NET 런타임이 등록되며 `aspose.html` Python 패키지를 사용할 수 있게 됩니다. 권한 오류가 발생하면 `--user` 옵션을 추가하거나 가상 환경에서 실행하세요.
@@ -200,7 +196,7 @@ for filename in os.listdir(folder):
 * **Pro tip:** 스크립트를 예약 작업으로 실행할 경우 절대 경로를 항상 사용하세요. 작업 디렉터리가 바뀌면 상대 경로가 깨질 수 있습니다.  
 * **Pitfall:** 외부 네트워크에 있는 리소스(폰트, 이미지)를 참조하는 HTML을 변환하려 하면 스크립트에 네트워크 접근 권한이 없을 경우 실패합니다. 해당 리소스를 미리 다운로드하거나 data URI 형태로 포함하세요.  
 * **Pro tip:** 대용량 문서에서는 `pdf_options.optimize_output = True`를 설정해 품질을 유지하면서 파일 크기를 줄이세요.  
-* **Pitfall:** 오래된 버전의 Aspose HTML을 사용하면 렌더링 차이가 발생할 수 있습니다. `pip install -U aspose.html`으로 최신 버전을 유지하세요.
+* **Pitfall:** 오래된 버전의 Aspose HTML을 사용하면 렌더링 차이가 발생할 수 있습니다. `pip install -U aspose-html-net`으로 최신 버전을 유지하세요.
 
 ## Conclusion
 
@@ -215,8 +211,3 @@ for filename in os.listdir(folder):
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

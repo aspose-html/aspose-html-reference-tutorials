@@ -27,10 +27,6 @@ title: Hoe HTML op te slaan met gecontroleerde diepte – Stapsgewijze Python‑
 url: /nl/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML op te slaan met gecontroleerde diepte – Stapsgewijze Python‑gids
 
 HTML opslaan kan lastig aanvoelen wanneer je te maken hebt met enorme pagina’s die tientallen afbeeldingen, scripts en stylesheets binnenhalen. In deze tutorial lopen we stap voor stap door het laden van een HTML‑document, het configureren van resource‑handling en **hoe je de diepte beperkt** zodat het proces nooit in een eindeloze recursie terechtkomt.
@@ -49,7 +45,7 @@ Geen magie, alleen duidelijke code die je vandaag kunt kopiëren‑plakken en ui
 ### Vereisten
 
 * Python 3.8 of nieuwer.  
-* Het `aspose.html`‑pakket (installeren met `pip install aspose-html`).  
+* Het `aspose.html`‑pakket (installeren met `pip install aspose-html-net`).  
 * Een voorbeeld‑HTML‑bestand (`bigpage.html`) in een map waar je schrijfrechten hebt.  
 
 Als een van deze ontbreekt, installeer ze dan nu — anders zullen de code‑fragmenten niet werken.
@@ -61,7 +57,7 @@ Als een van deze ontbreekt, installeer ze dan nu — anders zullen de code‑fra
 Voordat we **html document kunnen laden**, hebben we de juiste tools nodig. De Aspose.HTML voor Python‑bibliotheek biedt een nette API voor zowel laden als opslaan.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -240,8 +236,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

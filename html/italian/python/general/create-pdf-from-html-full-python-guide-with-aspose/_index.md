@@ -31,10 +31,6 @@ title: Crea PDF da HTML – Guida completa Python con Aspose
 url: /it/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF da HTML – Guida completa Python con Aspose
 
 Creare PDF da HTML è una necessità comune ogni volta che si dispone di contenuti formattati come pagine web che devono diventare un documento stampabile. Che tu stia lavorando con un file HTML locale, una stringa HTML grezza o persino una pagina remota, **Aspose.HTML for Python** ti offre un modo affidabile per **salvare HTML come PDF** senza dover lottare con browser headless.
@@ -45,7 +41,7 @@ In questo tutorial vedrai come trasformare un file HTML in un PDF, come fornire 
 
 - Python 3.8+ (il codice funziona anche su 3.10 e versioni successive)  
 - Una licenza attiva di Aspose.HTML for Python o una chiave di valutazione gratuita  
-- `pip install aspose-html` per scaricare la libreria da PyPI  
+- `pip install aspose-html-net` per scaricare la libreria da PyPI  
 - Un file HTML locale, una stringa HTML o un URL che desideri convertire  
 
 Tutto qui—nessun browser pesante, nessun Selenium, solo puro Python.
@@ -55,7 +51,7 @@ Tutto qui—nessun browser pesante, nessun Selenium, solo puro Python.
 Prima di poter **create pdf from html**, la libreria deve essere installata e importata. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Se possiedi un file di licenza, posizionalo in un percorso accessibile (ad esempio, nella radice del progetto) e caricalo subito:
@@ -229,8 +225,3 @@ Hai uno scenario specifico che non è stato coperto? Lascia un commento e trovia
 - [Converti HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

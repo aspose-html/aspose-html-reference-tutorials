@@ -22,10 +22,6 @@ title: Cómo cargar HTML en Java – Guía paso a paso
 url: /es/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar HTML en Java – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo cargar HTML** en una aplicación Java sin volverte loco? No eres el único. La mayoría de los desarrolladores se topan con un obstáculo cuando necesitan leer una página estática, extraer algunos enlaces o contar cuántas imágenes hay. ¿La buena noticia? Con Aspose.HTML puedes hacer todo eso—y más—en solo unas pocas líneas.
@@ -39,8 +35,6 @@ En este tutorial recorreremos la carga de un archivo HTML, la selección de elem
 - Un archivo HTML de ejemplo (`sample.html`) colocado en una carpeta a la que puedas referenciar, por ejemplo `C:/myproject/resources/`.
 
 Si te sientes cómodo con un IDE básico como IntelliJ IDEA o Eclipse, estás listo. De lo contrario, una simple línea de comandos `javac`/`java` será suficiente.
-
-![how to load html example](placeholder.png){alt="how to load html"}
 
 ## Cómo cargar HTML y acceder a su contenido
 
@@ -198,8 +192,3 @@ Hemos cubierto **cómo cargar HTML** con Aspose.HTML, demostrado **selección de
 ¿Listo para el siguiente paso? Prueba agregar una rutina que reescriba cada atributo `src` para que apunte a un CDN, o construye un pequeño generador de mapa del sitio que recorra el DOM en profundidad. El cielo es el límite una vez que domines los conceptos básicos.
 
 Si encontraste útil esta guía, compártela, deja un comentario con tu propio caso de uso o explora otras funcionalidades de manipulación HTML de Aspose, como la conversión a PDF o la generación de capturas de pantalla. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

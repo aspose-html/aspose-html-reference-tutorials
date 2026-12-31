@@ -21,10 +21,6 @@ title: HTML を PNG に変換する際の DPI 設定方法
 url: /ja/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG に変換するときの DPI 設定方法
 
 ウェブページから生成するラスタ画像の **DPI の設定方法** を疑問に思ったことはありませんか？レポートツールやサムネイルサービス、印刷用アセットパイプラインを構築しているかもしれませんが、これらのシナリオは通常、HTML ドキュメントを高解像度 PNG に変換することから始まります。  
@@ -57,8 +53,6 @@ url: /ja/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-conve
 ---
 
 ## HTML を PNG に変換する際の DPI 設定方法
-
-![コード内での DPI 設定を示す図 – HTML を PNG に変換するときの DPI 設定方法](https://example.com/images/dpi-setting.png)
 
 **画像の鮮明さ** を制御する **主要なステップ** は `ImageSaveOptions` の `Resolution` プロパティです。以下では、プロセスを小さなステップに分解して説明します。
 
@@ -200,8 +194,3 @@ for (Path htmlPath : Files.newDirectoryStream(Paths.get("batch_html"))) {
 次のステップは？ PNG 形式を JPEG に置き換えて、圧縮が DPI とどのように相互作用するかを確認したり、バッチ処理で **convert HTML to PNG** をスケールさせてみてください。また、透かしやカスタムメタデータの追加も検討できます—どちらも Aspose.HTML の豊富な API でサポートされています。
 
 取り上げていない難しいシナリオがありますか？ コメントを残してください。一緒に解決策を考えましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

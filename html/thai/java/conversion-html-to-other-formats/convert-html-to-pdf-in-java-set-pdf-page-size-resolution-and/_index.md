@@ -48,10 +48,6 @@ tags:
 title: แปลง HTML เป็น PDF ใน Java – ตั้งค่าขนาดหน้า pdf และความละเอียด
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ใน Java – ตั้งขนาดหน้า pdf และความละเอียด
 
 เคยสงสัยไหมว่าจะแปลง **HTML เป็น PDF** ใน Java อย่างไร พร้อมกับสามารถ **ตั้งขนาดหน้า pdf** และควบคุม DPI ได้? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องกำหนดขนาดหน้าที่แม่นยำ, ระยะขอบ, หรือความละเอียดของภาพสำหรับ PDF ที่สามารถพิมพ์ได้ เช่น ใบแจ้งหนี้, รายงาน, หรือ e‑book.  
@@ -284,10 +280,3 @@ public class ConvertWithOptions {
 - [วิธีแปลง HTML เป็น PDF Java - ตั้งค่าขอบหน้าด้วย Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [ปรับขนาดหน้า PDF ด้วย Aspose.HTML สำหรับ Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

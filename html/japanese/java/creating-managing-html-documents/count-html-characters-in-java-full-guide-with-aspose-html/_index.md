@@ -20,10 +20,6 @@ title: JavaでHTML文字数をカウントする – Aspose HTMLによる完全�
 url: /ja/java/creating-managing-html-documents/count-html-characters-in-java-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTML文字数をカウント – Aspose HTML 完全ガイド
 
 大規模なファイルで **HTML文字数をカウント** したいと思ったことはありませんか？最初にウェブスクレイピングしたコンテンツを解析しようとしたとき、多くの開発者がこの壁にぶつかります。良いニュースは、Aspose HTML for Java を使えば数行のコードで実現でき、さらに *HTMLからテキストを抽出* したり、 **case insensitive search java** スタイルで検索したり、 任意の語句に対して **retrieve character index** を取得する方法も学べます。
@@ -154,8 +150,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## Visual Summary
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 この図（プレースホルダー）はフローを示しています: **Load → Extract → Count → Search → Retrieve Index**。チームメンバーにプロセスを説明するときの便利なメンタルモデルです。
 
 ## Conclusion
@@ -165,8 +159,3 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 次のステップは？「Aspose」を動的にユーザー入力キーワードに置き換えてみる、またはループで *すべて* のマッチを収集する、文字数を SEO ダッシュボードに送信する、インデックスを使って Web UI で検索ヒットをハイライトする、などです。
 
 このガイドが役立ったら、**タグなしでプレーン HTML テキストを取得**、**大容量 HTML ファイルのストリーミング**、**Java でシンプルな全文検索エンジンを構築** といった関連トピックもぜひチェックしてください。Happy coding、そして文字数カウントが常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

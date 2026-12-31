@@ -63,10 +63,6 @@ title: Cách bật khử răng cưa khi render HTML sang PNG
 url: /vi/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật khử răng cưa khi Render HTML sang PNG
 
 Bạn đã bao giờ tự hỏi **cách bật khử răng cưa** khi chuyển một trang web thành hình PNG sắc nét chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi kết quả trông răng cưa hoặc mờ. Tin tốt là với Aspose.HTML bạn có thể làm mịn các cạnh chỉ với vài dòng code. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để render HTML sang PNG, chuyển HTML thành hình ảnh, và cuối cùng **lưu HTML dưới dạng PNG** với khử răng cưa được bật.
@@ -200,8 +196,6 @@ Bây giờ bạn có thể gọi `SaveHtmlAsPng("<html>…</html>", @"C:\temp\ou
 
 Dưới đây là một ứng dụng console tự chứa, kết hợp mọi thứ lại. Sao chép‑dán, điều chỉnh placeholder `YOUR_DIRECTORY`, và chạy nó với .NET 6 hoặc phiên bản mới hơn.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -209,8 +203,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách sử dụng Aspose để Render HTML sang PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cách Render HTML sang PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML dưới dạng PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

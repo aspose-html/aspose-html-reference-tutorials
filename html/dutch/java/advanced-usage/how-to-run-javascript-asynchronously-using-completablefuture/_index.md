@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Hoe JavaScript uit te voeren in Java met CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe javascript in java uit te voeren met CompletableFuture
 
@@ -153,7 +150,6 @@ Nu voegen we een callback toe met `thenAccept` om het resultaat af te drukken, e
 > **Waarom we `get()` aanroepen:** In een echte applicatie zou je waarschijnlijk elders doorgaan met verwerken. Hier blokkeren we om het voorbeeld zelf‑voorzienend te houden.
 
 ## Visueel overzicht
-![Diagram dat laat zien hoe JavaScript asynchroon uit te voeren met CompletableFuture](https://example.com/diagram.png "Hoe JavaScript uit te voeren – Async Flow")
 
 [Diagram dat laat zien hoe JavaScript asynchroon uit te voeren met CompletableFuture](https://example.com/diagram.png "Hoe JavaScript uit te voeren – Async Flow")
 
@@ -233,11 +229,3 @@ A: Ja. Gebruik `scriptEngine.put("myObject", javaObject)` vóór evaluatie; het 
 - [Hoe JavaScript asynchroon uit te voeren met CompletableFuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Scriptuitvoering inschakelen in Java – Complete Aspose HTML‑gids](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [JavaScript uitvoeren in Java – Complete gids voor het uitvoeren van JS](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

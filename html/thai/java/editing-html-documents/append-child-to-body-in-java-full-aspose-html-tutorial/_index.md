@@ -22,10 +22,6 @@ title: เพิ่มโหนดย่อยลงใน body ใน Java – 
 url: /th/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # append child to body in Java – Complete Aspose.HTML Guide
 
 เคยต้องการ **append child to body** ของไฟล์ HTML ขณะทำงานใน Java แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้อง **add paragraph to html** แบบไดนามิก โดยเฉพาะเมื่อทำงานกับเทมเพลตอีเมลหรือหน้าเว็บที่เปลี่ยนแปลงบ่อย
@@ -140,8 +136,6 @@ HTML edited and saved.
 
 สังเกต `<p>` ใหม่ที่อยู่ก่อนแท็กปิด `</body>` – นั่นคือผลของ **append child to body** ที่เราตั้งเป้าหมายไว้
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Image alt text: **append child to body** illustration*
 
 ## Common Questions & Gotchas
@@ -186,8 +180,3 @@ Aspose.HTML ยังมี API สตรีม (`HtmlDocument.open` พร้�
 หากคุณทำตามขั้นตอนครบแล้ว ตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับการสร้าง HTML แบบไดนามิกใน Java อย่าลังเลที่จะปรับแต่งตัวอย่างนี้ ผสานกับไลบรารีอื่น ๆ หรือรวมเข้าไปในเว็บ‑เซอร์วิสขนาดใหญ่ ไม่จำกัดขอบเขต
 
 Happy coding, and may your DOM manipulations always be smooth!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

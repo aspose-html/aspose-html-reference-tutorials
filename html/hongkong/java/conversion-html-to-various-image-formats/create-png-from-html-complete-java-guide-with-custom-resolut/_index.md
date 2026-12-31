@@ -29,10 +29,8 @@ schemas:
   - answer: 'Set the background color to transparent in `ImageConversionOptions`:
       ```java conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT); ```'
     question: What if I need a transparent background for PNG?
-  - answer: 'Aspose offers a 30‑day free trial with full features. For production
-      use, a paid license removes the evaluation watermark. ## Conclusion We’ve covered
-      everything you need to **create PNG from HTML** using Java: adding the Aspose.HTML
-      dependency, configuring a **set custom resolution**, and invoking '
+  - answer: Aspose offers a 30‑day free trial with full features. For production use,
+      a paid license removes the evaluation watermark.
     question: Is there a license‑free version?
   type: FAQPage
 tags:
@@ -42,10 +40,6 @@ tags:
 title: 從 HTML 產生 PNG – 完整 Java 指南（自訂解析度）
 url: /zh-hant/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 從 HTML 建立 PNG – 完整 Java 指南與自訂解析度
 
@@ -238,8 +232,6 @@ A: Aspose 提供 30 天完整功能的免費試用版。正式使用時，付費
 
 祝程式開發順利，若遇到任何問題，歡迎留下評論！
 
-![示意圖：HTML 輸入 → Aspose 渲染引擎 → PNG 輸出（300 DPI）](image-placeholder.png "從 HTML 建立 PNG 工作流程 – 高解析度轉換")
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在此處示範的技術之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索替代實作方式。
@@ -247,8 +239,3 @@ A: Aspose 提供 30 天完整功能的免費試用版。正式使用時，付費
 - [HTML to PNG Java - 使用 Aspose.HTML 轉換 HTML 為 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [在 Java 中使用 Aspose.HTML 訊息處理程式將 HTML 轉換為 PNG](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – 使用 Aspose.HTML for Java 將 SVG 轉換為影像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

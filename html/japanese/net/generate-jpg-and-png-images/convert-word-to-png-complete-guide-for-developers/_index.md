@@ -21,10 +21,6 @@ title: Word を PNG に変換 – 開発者向け完全ガイド
 url: /ja/net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PNG に変換 – 開発者向け完全ガイド
 
 Ever needed to **Word を PNG に変換** but weren't sure which API call does the trick? You're not the only one—many developers hit this wall when building document‑preview features. The good news is that with a handful of lines of C# you can render a `.docx` straight to a bitmap, control its dimensions, and turn on antialiasing for a smooth finish.
@@ -176,8 +172,3 @@ renderOptions.BackgroundColor = System.Drawing.Color.Transparent;
 さまざまな幅、高さ、アンチエイリアシング設定を試して、アプリケーションに最適な見た目を見つけてください。問題が発生した場合は、Aspose.Words のドキュメントが頼りになりますが、上記のコードはほとんどのシナリオでそのまま動作するはずです。
 
 コーディングを楽しんで、Word ファイルを鮮明な PNG に変換する喜びを味わってください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

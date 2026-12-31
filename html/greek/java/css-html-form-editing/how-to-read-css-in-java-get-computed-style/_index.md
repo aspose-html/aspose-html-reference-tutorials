@@ -23,10 +23,6 @@ title: Πώς να διαβάσετε CSS σε Java – Λάβετε το υπο
 url: /el/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε CSS σε Java – Λήψη Υπολογισμένου Στυλ
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαβάσετε CSS** από ένα αρχείο HTML ενώ γράφετε κώδικα Java; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν χρειάζονται λογική που λαμβάνει υπόψη το στυλ ή να δημιουργήσουν αναφορές που αντικατοπτρίζουν την εμφάνιση της σελίδας. Τα καλά νέα είναι ότι με μερικά σύγχρονα APIs μπορείτε να εξάγετε τις ακριβείς υπολογισμένες τιμές που χρειάζεστε, όπως το χρώμα φόντου ενός div, χωρίς να αναλύετε τα ακατέργαστα φύλλα στυλ.
@@ -189,8 +185,3 @@ public class CssReader {
 ```
 
 **Αναμενόμενη έξοδος** (υπόθεση ότι το `sample.html` περιέχει `<div id="myDiv" style="background-color: #ff6600
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: जावा में CSS कैसे प्राप्त करे�
 url: /hi/java/css-html-form-editing/how-to-get-css-in-java-complete-guide-to-extract-styles-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में CSS कैसे प्राप्त करें – Aspose.HTML के साथ स्टाइल निकालने की पूरी गाइड
 
 क्या आपने कभी **how to get CSS** को एक HTML फ़ाइल से पढ़ने के बारे में सोचा है जबकि आप जावा कोड लिख रहे हैं? आप अकेले नहीं हैं। कई डेवलपर्स को CSS प्रॉपर्टी जावा पढ़ने में दिक्कत होती है, ख़ासकर जब स्टाइल कास्केडिंग नियमों का परिणाम हो न कि साधा इनलाइन वैल्यू।  
@@ -243,8 +239,3 @@ Computed स्टाइल ब्राउज़र द्वारा का�
 - **load HTML document java** विकल्पों में गहराई से जाएँ, जैसे कस्टम बेस URL सेट करना या स्क्रिप्ट एग्जीक्यूशन को हैंडल करना।
 
 प्रयोग करें, चीज़ें तोड़ें, और फिर ठीक करें—क्योंकि यही तरीका है कि आप जावा वातावरण में **how to get CSS** को पूरी तरह समझ सकें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء HTML من نص في C# – دليل كامل مع تدفق ا�
 url: /ar/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من سلسلة في C# – دليل كامل مع Memory Stream
 
 هل احتجت يومًا إلى **إنشاء HTML من سلسلة** والاحتفاظ بكل شيء في الذاكرة دون لمس نظام الملفات؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يرغبون في توليد علامات ديناميكية في الوقت الفعلي—مثل قالب بريد إلكتروني أو تحويل إلى PDF—مع أنهم لا يريدون ملفًا مؤقتًا يملأ القرص.  
@@ -269,8 +265,3 @@ string html = new StreamReader(ms).ReadToEnd();
 هذا النمط مرن بما يكفي لقوالب البريد الإلكتروني، توليد PDF، أو أي سيناريو تحتاج فيه إلى العلامات HTML في الوقت الفعلي. بعد ذلك، قد تستكشف تضمين الصور كـ Base64، تعديل `HtmlSaveOptions` للتقليل من الحجم، أو تمرير السلسلة إلى Aspose.PDF للتحويل إلى PDF.
 
 هل لديك أسئلة إضافية حول معالجة الموارد، الترميز، أو الأداء؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

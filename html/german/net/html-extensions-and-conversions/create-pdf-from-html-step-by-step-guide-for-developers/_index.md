@@ -24,10 +24,6 @@ title: PDF aus HTML erstellen – Schritt‑für‑Schritt‑Anleitung für Entw
 url: /de/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus HTML erstellen – Komplettes C#‑Tutorial
 
 Haben Sie jemals **PDF aus HTML erstellen** müssen, waren sich aber nicht sicher, welche API‑Aufrufe Sie verwenden sollen? Sie sind nicht allein. Egal, ob Sie ein Reporting‑Dashboard, einen Rechnungs‑Generator oder einen Exporter für statische Websites bauen, HTML in ein PDF zu verwandeln, ist eine häufige Anforderung moderner web‑zentrierter Apps.
@@ -199,8 +195,3 @@ Fühlen Sie sich frei, mit verschiedenen Optionen zu experimentieren – viellei
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Eigenheiten stoßen, hinterlassen Sie unten einen Kommentar oder schauen Sie auf der GitHub‑Issues‑Seite der Bibliothek nach. Die Community teilt gerne Anpassungen, die die **HTML‑zu‑PDF‑Konvertierung** noch reibungsloser machen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

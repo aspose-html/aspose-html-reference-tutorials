@@ -47,10 +47,6 @@ title: C# में कस्टम रिसोर्स हैंडलर –
 url: /hi/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम रिसोर्स हैंडलर – बोल्ड फ़ॉन्ट और फ़ॉन्ट हिन्टिंग के साथ Word को PNG में बदलें
 
 क्या आपने कभी सोचा है कि **कस्टम रिसोर्स हैंडलर** की मदद से .docx फ़ाइल से सीधे एक साफ़ PNG इमेज कैसे बनायीँ? आप अकेले नहीं हैं। कई डेवलपर्स को तब दिक्कत होती है जब उन्हें Word दस्तावेज़ों को स्ट्रीम और रेंडर करने पर बारीक नियंत्रण चाहिए, ख़ासकर जब वे **बोल्ड फ़ॉन्ट** सेट करना चाहते हैं या **फ़ॉन्ट हिन्टिंग** को सक्षम करके टेक्स्ट को तेज़ बनाना चाहते हैं।
@@ -311,8 +307,3 @@ class MemoryDocumentHandler : ResourceHandler
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

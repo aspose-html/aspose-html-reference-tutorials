@@ -7,12 +7,7 @@ weight: 19
 url: /sv/net/html-extensions-and-conversions/convert-html-to-mhtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till MHTML i .NET med Aspose.HTML
-
 
 I en värld av webbutveckling är effektiv dokumentkonvertering avgörande. Aspose.HTML for .NET-biblioteket är ett kraftfullt verktyg som förenklar konverteringen av HTML-dokument till olika format, inklusive MHTML. MHTML, förkortning för "MIME HTML", är ett webbsidearkivformat som låter dig spara en webbsida och dess resurser i en enda fil. I den här steg-för-steg-guiden går vi igenom processen att konvertera ett HTML-dokument till MHTML med Aspose.HTML för .NET.
 
@@ -114,11 +109,3 @@ MHTML, förkortning för "MIME HTML", är ett webbsidearkivformat som låter dig
 ### Hur får jag en tillfällig licens för Aspose.HTML för .NET?
 
  Om du behöver en tillfällig licens kan du få en från[Aspose.Purchase webbplats](https://purchase.aspose.com/temporary-license/). Denna tillfälliga licens ger dig tillgång till bibliotekets fulla funktionalitet under en begränsad tid.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

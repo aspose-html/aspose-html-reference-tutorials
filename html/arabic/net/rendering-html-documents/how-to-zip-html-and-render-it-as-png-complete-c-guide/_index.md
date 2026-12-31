@@ -50,10 +50,6 @@ title: كيفية ضغط HTML وعرضه كصورة PNG – دليل C# الكا
 url: /ar/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط ملفات HTML وعرضها كصورة PNG – دليل C# كامل
 
 هل تساءلت يومًا **how to zip HTML** بينما لا يزال بإمكانك معاينة الملفات كصور؟ ربما تقوم ببناء محرك تقارير يحتاج إلى تجميع HTML مُنسق مع صورة مصغرة سريعة بصيغة PNG. في هذا الدرس سنستعرض ذلك خطوة بخطوة — إنشاء مقطع HTML مُنسق، تطبيق تنسيق **bold underline**، حفظ كل ذلك كأرشيف ZIP، وأخيرًا تحويل HTML إلى PNG للتحقق من مضاد التسنين (antialiasing) والتلميح (hinting).
@@ -175,8 +171,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | يحتوي على `index.html` بالإضافة إلى أي موارد مضمنة (لا توجد موارد في هذا المثال البسيط). |
 | `styled_output.png` | صورة PNG بحجم 800 × 600 تُظهر الفقرة بخط عريض ومُسطّر. |
 
-![مثال على كيفية ضغط html](https://example.com/images/styled_output.png "مثال على كيفية ضغط html")
-
 *نص بديل للصورة*: **مثال على كيفية ضغط html**
 
 ## الخطوة 6: اختتام برسالة Console ودية
@@ -240,8 +234,3 @@ using (var ms = new MemoryStream())
 - [كيفية ضغط HTML في C# – حفظ HTML إلى Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

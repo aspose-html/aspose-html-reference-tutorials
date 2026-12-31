@@ -54,10 +54,6 @@ title: JavaScript végrehajtás engedélyezése az Aspose-ban – Teljes Java ú
 url: /hu/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript végrehajtás engedélyezése Aspose – Teljes Java útmutató
 
 A Java környezetben a dinamikus HTML rendereléséhez gyakran hiányzik a **JavaScript execution aspose**. Nehezen futtatja a kliens‑oldali szkripteket a **Aspose HTML for Java**? Nem vagy egyedül — sok fejlesztő ütközik ebbe a problémába, amikor web‑központú munkafolyamatokat migrál a háttérszolgáltatásokba. Ebben a bemutatóban beállítunk egy **JavaScript sandbox**‑ot, betöltünk egy dinamikus oldalt, és kinyerjük a végső markup‑ot a `HTMLDocument`‑ből. A végére egy stabil, futtatható példát kapsz, amelyet bármely Maven vagy Gradle projektbe beilleszthetsz.
@@ -225,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 - [PDF létrehozása HTML‑ből az Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [HTML konvertálása PDF‑be – Webkérés végrehajtása az Aspose.HTML for Java‑ban](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 és Canvas renderelés Aspose.HTML for Java‑val](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

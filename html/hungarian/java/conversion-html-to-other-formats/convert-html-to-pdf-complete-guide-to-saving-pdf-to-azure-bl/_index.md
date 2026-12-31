@@ -24,10 +24,6 @@ title: HTML konvertálása PDF‑re – Teljes útmutató a PDF Azure Blobba men
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF‑re – Teljes útmutató a PDF Azure Blobba mentéséhez
 
 Valaha is szükséged volt **HTML PDF‑re konvertálásra**, majd a PDF‑et közvetlenül az Azure Blob tárolóba helyezni? Nem vagy egyedül. Sok fejlesztő ütközik ebben a problémában jelentéskészítő csővezetékek, számlagenerátorok vagy statikus weboldal exportálók építésekor. A jó hír? Az Aspose HTML Cloud‑dal néhány Java sorral megoldható – helyi PDF könyvtárak nélkül.
@@ -164,8 +160,6 @@ Ha a méret nulla, ellenőrizd újra a forrás HTML útvonalát és a `PdfSaveOp
 
 ---
 
-![HTML konvertálása PDF‑re Aspose és Azure Blob használatával](https://example.com/images/convert-html-to-pdf-azure.png "HTML konvertálása PDF‑re Aspose és Azure Blob használatával")
-
 *Kép alternatív szöveg:* **HTML konvertálása PDF‑re Aspose és Azure Blob használatával**
 
 ---
@@ -177,8 +171,3 @@ Most már egy teljes, production‑kész mintát kapsz a **HTML PDF‑re konvert
 Mi a következő lépés? Próbáld ki a `PdfSaveOptions` helyett az `ImageSaveOptions` használatát, hogy PNG‑ket generálj PDF‑ek helyett, vagy csatlakoztasd a függvényt egy Azure Event Grid triggerhez, hogy minden új HTML fájl automatikusan konvertálódjon. A határ csak a felhő tárolás és a kérés‑alapú konvertálás kombinációjában rejlik.
 
 Boldog kódolást, és nyugodtan hagyj kommentet, ha bármilyen akadályba ütközöl!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

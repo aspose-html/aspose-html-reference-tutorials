@@ -29,10 +29,6 @@ title: วิธีเรนเดอร์ HTML – คู่มือเต็
 url: /th/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเรนเดอร์ HTML – คู่มือครบถ้วน Aspose HTML ไปยัง PNG
 
 เคยสงสัย **วิธีเรนเดอร์ HTML** ให้เป็นภาพคมชัดโดยไม่ต้องบิดหัวไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณต้องการ thumbnail สำหรับเว็บครอว์เลอร์, snapshot แบบออฟไลน์สำหรับรายงาน, หรือแค่วิธีเร็ว ๆ เพื่อแปลงหน้าเว็บขนาดใหญ่เป็น PNG, ไลบรารี Aspose.HTML for Java ทำให้ทุกอย่างง่ายกว่าที่คิด
@@ -47,8 +43,6 @@ url: /th/java/conversion-html-to-various-image-formats/how-to-render-html-comple
 - IDE ที่คุณชอบ หรือเพียงแค่เครื่องมือแก้ไขข้อความ + คำสั่งบิลด์ใน command‑line
 
 ไม่มีไลบรารีเนทีฟเพิ่มเติม, ไม่มี Chrome headless, เพียงแค่ Aspose ทำงานหนักให้คุณ
-
-![แผนภาพแสดงวิธีเรนเดอร์ HTML ไปยัง PNG ด้วย Aspose HTML for Java](https://example.com/diagram.png "แผนผังการเรนเดอร์ HTML ไปยัง PNG")
 
 *ข้อความแทนภาพ: แผนภาพแสดงวิธีเรนเดอร์ HTML ไปยัง PNG ด้วย Aspose HTML for Java*
 
@@ -152,8 +146,3 @@ Happy coding, and may your screenshots always be pixel‑perfect!
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

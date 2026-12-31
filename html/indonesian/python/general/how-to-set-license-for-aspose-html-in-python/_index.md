@@ -58,10 +58,6 @@ title: Cara mengatur lisensi untuk Aspose.HTML di Python
 url: /id/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur lisensi untuk Aspose.HTML di Python
 
 Jika Anda perlu **cara mengatur lisensi** untuk Aspose.HTML saat menggunakan Python, panduan ini memberikan solusi lengkap yang siap dijalankan. Dengan mengikuti langkah‑langkah ini Anda juga akan **menghapus watermark evaluasi** yang muncul pada setiap output HTML atau PDF yang dihasilkan.
@@ -83,7 +79,7 @@ Persyaratan ini memastikan proses **menerapkan lisensi aspose** dapat selesai ta
 Tugas pertama adalah menginstal pustaka resmi Aspose.HTML untuk Python. Paket ini didistribusikan sebagai wrapper berbasis .NET, sehingga perintah instalasi akan mengunduh binary yang diperlukan.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Menjalankan perintah ini menambahkan modul `aspose.html` ke lingkungan Anda, sehingga kelas lisensi tersedia untuk diimpor.
@@ -182,7 +178,7 @@ Menggabungkan semua bagian, berikut skrip lengkap yang dapat Anda salin, tempel,
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

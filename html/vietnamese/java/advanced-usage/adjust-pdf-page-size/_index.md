@@ -57,10 +57,6 @@ url: /vi/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh kích thước trang pdf với Aspose.HTML cho Java
 
 Việc tạo PDF từ HTML là nhu cầu thường xuyên cho hoá đơn, báo cáo, sách điện tử và tài liệu tuân thủ. Khi bạn **adjust pdf page size** (điều chỉnh kích thước trang pdf) bạn đảm bảo rằng PDF cuối cùng khớp với bố cục bạn thiết kế trong HTML, tránh nội dung bị cắt hoặc khoảng trắng không mong muốn. Trong hướng dẫn này, bạn sẽ học cách render HTML sang PDF, đặt kích thước pdf tùy chỉnh, và kiểm soát việc trang có tự động mở rộng để chứa phần tử rộng nhất hay không. Chúng tôi sẽ hướng dẫn qua một ví dụ thực tế đầy đủ sử dụng Aspose.HTML cho Java, để bạn có thể tự tin thay đổi kích thước trang PDF trong các dự án của mình.
@@ -236,10 +232,3 @@ Bây giờ bạn đã biết cách **adjust pdf page size**, **render html to pd
 - [Đặt kích thước trang Pdf với Hướng dẫn đầy đủ Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Chuyển đổi Html sang Pdf trong Java Đặt độ phân giải kích thước trang Pdf và](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Chuyển đổi HTML sang XPS và Điều chỉnh kích thước trang XPS với Aspose.HTML cho Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

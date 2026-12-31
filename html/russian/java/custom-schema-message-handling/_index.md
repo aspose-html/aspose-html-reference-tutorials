@@ -38,10 +38,6 @@ url: /ru/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как фильтровать сообщения с помощью Aspose.HTML для Java
 
 ## Введение
@@ -123,15 +119,8 @@ weight: 24
 **Тестировано с:** Aspose.HTML for Java 23.12 (latest)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебные материалы
 
 - [Как создать пользовательский обработчик схемы с Aspose.HTML для Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Обработка данных и управление потоками в Aspose.HTML для Java](/html/java/data-handling-stream-management/)
 - [Обработка сообщений и сетевые взаимодействия в Aspose.HTML для Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

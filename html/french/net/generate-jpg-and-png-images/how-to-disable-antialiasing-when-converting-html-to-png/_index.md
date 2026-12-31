@@ -24,10 +24,6 @@ title: Comment désactiver l'anticrénelage lors de la conversion de HTML en PNG
 url: /fr/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment désactiver l'anticrénelage lors de la conversion de HTML en PNG
 
 Vous vous êtes déjà demandé **comment désactiver l'anticrénelage** afin que votre conversion de HTML‑vers‑PNG ressemble exactement au balisage source ? Peut‑être créez‑vous un générateur de vignettes pour des composants UI et les bords flous nuisent à la fidélité visuelle. Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils essaient de **convertir du HTML en PNG** pour des captures d'écran pixel‑parfaites.
@@ -231,8 +227,3 @@ Nous avons couvert **comment désactiver l'anticrénelage** lorsque vous **conve
 Si vous souhaitez aller plus loin, essayez d'expérimenter avec différents formats d'image (JPEG, BMP), explorez les astuces de mise à l'échelle vecteur‑vers‑raster, ou intégrez cet extrait dans un service web qui génère des vignettes à la volée. Les mêmes principes s'appliquent que vous construisiez un générateur de documentation, un outil de tests de régression visuelle, ou un exportateur de graphiques dynamiques.
 
 Vous avez d'autres questions sur les particularités du rendu ou les fonctionnalités d'Aspose.HTML ? Laissez un commentaire ci‑dessus, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

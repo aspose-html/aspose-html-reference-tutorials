@@ -53,10 +53,6 @@ title: SVG Belgesi Oluştur – Başlangıç Seviyesi İçin Adım Adım Kılavu
 url: /tr/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG Belgesi Oluşturma – Başlangıç İçin Adım‑Adım Kılavuz
 
 Grafik editörü açmadan **SVG belgesi oluşturmanın** nasıl mümkün olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Bir web sayfası için küçük bir simgeye ya da anlık olarak oluşturulan dinamik bir grafiğe ihtiyacınız olsun, **SVG belgesi oluşturmak** programatik olarak zaman kazandırır ve her şeyin sürüm kontrolünde kalmasını sağlar.
@@ -281,8 +277,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alarak yak�
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

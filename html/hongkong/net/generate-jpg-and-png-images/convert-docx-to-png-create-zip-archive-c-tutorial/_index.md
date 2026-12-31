@@ -23,10 +23,6 @@ title: 將 docx 轉換為 png – 建立 zip 壓縮檔 C# 教學
 url: /zh-hant/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 docx 為 png – 建立 zip 壓縮檔 C# 教學
 
 是否曾需要 **convert docx to png**，同時將原始檔案打包成 ZIP 壓縮檔？你並不孤單。許多開發者在為 Web 應用、CI 流程或基於 Linux 的微服務建置文件處理服務時，都會遇到這種情況。
@@ -193,8 +189,3 @@ Console.WriteLine($"PNG size: {pngInfo.Length / 1024} KB");
 - **多頁處理：** 使用 `for (int i = 0; i < doc.PageCount; i++)` 迴圈，並將每張 PNG 命名為 `output_page_{i}.png`。  
 - **其他影像格式：** 在 `RenderToStream` 中改用 `ImageFormat.Jpeg` 或 `ImageFormat.Bmp`。  
 - **受密碼保護的 ZIP：** 可改用 `System.IO.Compression.ZipArchive` 搭配密碼設定，方法如下：
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: επιλογέας ερωτήματος div κλάση – Πώς να ε
 url: /el/java/css-html-form-editing/query-selector-div-class-how-to-select-a-div-by-class-and-ge/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # query selector div class – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **query selector div class** σε Java χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζεται να *select element by class* και στη συνέχεια να διαβάσουν τις τελικές τιμές CSS όπως το χρώμα κειμένου. Τα καλά νέα; Με το Aspose.HTML for Java η διαδικασία είναι παιχνιδάκι.
@@ -244,8 +240,3 @@ for (int i = 0; i < allHighlights.getLength(); i++) {
 Η κατανόηση του προτύπου **query selector div class** αποκαλύπτει μεγάλη δύναμη όταν χρειάζεται να ελέγξετε ή να μετασχηματίσετε HTML προγραμματιστικά. Είτε δημιουργείτε έναν crawler, ένα εργαλείο UI‑testing, ή έναν δυναμικό δημιουργό email, η δυνατότητα να **get element computed style** και να **retrieve text color** (ή οποιαδήποτε άλλη ιδιότητα) σας δίνει λεπτομερή έλεγχο χωρίς πρόγραμμα περιήγησης.
 
 Δοκιμάστε τον κώδικα, τροποποιήστε το CSS, και παρακολουθήστε την κονσόλα να αποκαλύπτει τα ακριβή χρώματα που χρησιμοποιεί η ιστοσελίδα σας. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

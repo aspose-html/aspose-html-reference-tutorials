@@ -49,10 +49,6 @@ title: Como usar o Aspose para transmitir HTML para um arquivo em Python
 url: /pt/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar Aspose para transmitir HTML para um arquivo em Python
 
 Se você precisa **how to use aspose** para lidar com arquivos HTML grandes, transmitir a saída é a abordagem mais eficiente em termos de memória. Neste tutorial você verá como transmitir HTML para um arquivo, converter a transmissão de HTML em um documento salvo e evitar carregar toda a marcação na RAM.
@@ -87,7 +83,7 @@ Abaixo está uma visão geral de alto nível das etapas:
 Execute o seguinte comando no seu terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O pacote contém as classes `HTMLDocument` e `SaveOptions` que você precisará. Após a instalação, você pode verificar a versão com:
@@ -194,8 +190,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como habilitar streaming no Aspose HTML para Python – Guia completo](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [Como usar SaveOptions no Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [como carregar licença no Aspose.HTML Python – Guia completo passo a passo](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

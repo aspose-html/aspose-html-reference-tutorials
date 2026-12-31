@@ -22,10 +22,6 @@ title: Cách bật khử răng cưa trong C# – Hướng dẫn đầy đủ v�
 url: /vi/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách bật khử răng cưa trong C# – Hướng dẫn đầy đủ về Kiểu Font
 
 Bạn đã bao giờ tự hỏi **cách bật khử răng cưa** khi vẽ văn bản trong một ứng dụng .NET chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi giao diện của họ trông răng cưa trên màn hình DPI cao, và giải pháp thường ẩn sau một vài thuộc tính chuyển đổi. Trong hướng dẫn này chúng tôi sẽ đi qua các bước chính xác để bật khử răng cưa, **cách áp dụng in đậm**, và thậm chí **cách sử dụng hinting** để giữ cho màn hình độ phân giải thấp trông sắc nét. Khi kết thúc, bạn sẽ có thể **đặt kiểu font bằng lập trình** và kết hợp **nhiều kiểu font** mà không gặp khó khăn.
@@ -243,8 +239,3 @@ Tiếp theo bạn có thể muốn:
 - Thêm **giao diện người dùng điều khiển** (checkbox cho antialiasing/hinting) để xem ảnh hưởng trong thời gian thực.
 
 Bạn có thể tự do chỉnh sửa lớp `TextOptions`, thay đổi font, hoặc tích hợp logic này vào một ứng dụng WPF hoặc WinUI. Các nguyên tắc vẫn giữ nguyên: set the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

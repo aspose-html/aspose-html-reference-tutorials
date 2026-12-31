@@ -46,10 +46,6 @@ title: HTML konvertálása EPUB formátumba Pythonban – Teljes lépésről‑l
 url: /hu/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása EPUB formátumba Pythonban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **konvertálj HTML‑t EPUB‑ba** anélkül, hogy a hajadba ragadnál? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van arra, hogy weboldalakat e‑könyvekké alakítsanak offline olvasáshoz, és Pythonban ez meglepően egyszerű. Ebben a tutorialban végigvezetünk a HTML‑fájl betöltésén Pythonban, a HTML‑ből EPUB‑ba történő konvertáláson, és még azt is megmutatjuk, hogyan alakítsuk ugyanazt a forrást MHTML‑dé, amely e‑mail‑barát archívumként használható.
@@ -57,8 +53,6 @@ Gondolkodtál már azon, hogyan **konvertálj HTML‑t EPUB‑ba** anélkül, ho
 A útmutató végére egy kész‑futású szkriptet kapsz, amely egyetlen `sample.html` fájlt vesz be, és létrehozza a `sample.epub` és a `sample.mhtml` fájlokat is. Nincs rejtély, csak tiszta kód és magyarázatok.
 
 ---
-
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
 
 ## Mit fogunk létrehozni
 
@@ -280,8 +274,6 @@ Most már mind a `sample.epub`, mind a `sample.mhtml` fájl egymás mellett áll
 
 Az alábbiakban a teljes, kész‑futású szkriptet találod, amely mindent egyesít. Mentsd `convert_html.py` néven, és cseréld le a `YOUR_DIRECTORY`‑t arra az útvonalra, ahol a `sample.html` található.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
@@ -289,8 +281,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertálj HTML‑t MHTML‑dé Aspose.HTML for Java‑val](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Hogyan konvertálj EPUB‑t PDF‑be Java‑val – Aspose.HTML használatával](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Hogyan konvertálj EPUB‑t képekké Aspose.HTML for Java‑val](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

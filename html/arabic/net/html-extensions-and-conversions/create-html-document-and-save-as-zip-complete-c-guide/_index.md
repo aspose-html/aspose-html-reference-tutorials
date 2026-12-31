@@ -22,10 +22,6 @@ title: إنشاء مستند HTML وحفظه كملف ZIP – دليل C# الك
 url: /ar/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند html وحفظه كملف zip – دليل C# الكامل
 
 هل احتجت إلى **إنشاء مستند html** في الوقت الفعلي وتجميعه في ملف ZIP للنقل؟ ربما تقوم ببناء خدمة تقارير تُخرج حزمة HTML مستقلة، أو تريد ببساطة أرشفة صفحة مُولدة مع صورها، CSS، والخطوط. على أي حال، أنت في المكان الصحيح.
@@ -214,8 +210,3 @@ ZIP created successfully. Contents:
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال `MemoryStream` الفارغ بصور حقيقية، أو سحب CSS من CDN، أو حتى تضمين خطوط. النمط نفسه يعمل لتقارير أكبر، قوالب بريد إلكتروني، أو أي سيناريو يحتاج حزمة HTML مستقلة.
 
 برمجة سعيدة، ولتكن ملفات ZIP دائمًا مرتبة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

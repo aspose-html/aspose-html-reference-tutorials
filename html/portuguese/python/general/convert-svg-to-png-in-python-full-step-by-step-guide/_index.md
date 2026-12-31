@@ -63,10 +63,6 @@ title: Converter SVG para PNG em Python – Guia Completo Passo a Passo
 url: /pt/python/general/convert-svg-to-png-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter SVG para PNG em Python – Guia Completo Passo a Passo
 
 Já precisou **converter SVG para PNG** usando Python, mas não sabia qual biblioteca escolher? Você não está sozinho; muitos desenvolvedores se deparam com esse problema quando precisam de imagens rasterizadas para miniaturas da web ou relatórios em PDF. Neste guia vamos percorrer o carregamento de um arquivo SVG, escolher um *python svg converter* sólido e, finalmente, **salvar SVG como PNG** com apenas algumas linhas de código. Ao final, você terá um script reutilizável que funciona no Windows, macOS e Linux.
@@ -201,8 +197,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Você deverá ver um check‑mark verde e o arquivo PNG aparecerá em `./output`.  
 
-![converter svg para png output](https://example.com/images/convert-svg-to-png.png "Resultado da operação de converter svg para png")
-
 *A imagem acima mostra um pequeno logotipo que era originalmente um SVG, agora rasterizado como um PNG nítido.*
 
 ---
@@ -270,8 +264,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [使用 Aspose.HTML 在 .NET 中将 SVG 文档渲染为 PNG](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

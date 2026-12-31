@@ -23,10 +23,6 @@ title: Převod EPUB na PDF s vlastní velikostí písma – Java průvodce
 url: /cs/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EPUB na PDF s vlastní velikostí písma – Java průvodce
 
 Už jste někdy potřebovali **convert epub to pdf**, ale výsledné PDF vypadá na obrazovce maličké? To je častá stížnost—EPUBy často obsahují malé výchozí písmo a konverzní knihovny to jen zachovají. Dobrou zprávou je, že můžete zasáhnout před samotnou konverzí, vložit CSS pravidlo a vynutit větší základní velikost písma. V tomto průvodci projdeme přesně kroky, ukážeme vám kompletní Java kód a vysvětlíme *proč* je každá část důležitá, abyste získali PDF, které je skutečně čitelné.
@@ -162,8 +158,6 @@ A: Zabalte kód do smyčky, měňte vstupní/výstupní cesty při každé itera
 
 ## 🎨 Přehled vizuálu
 
-![Převod EPUB na PDF s větší základní velikostí písma – Java ilustrace](https://example.com/convert-epub-to-pdf-diagram.png "převod epub na pdf")
-
 *Diagram ukazuje tok: načíst EPUB → vložit CSS → převést → PDF se zvětšeným písmem.*
 
 ## Další kroky a související témata
@@ -180,8 +174,3 @@ Experimentujte s různými hodnotami `font-size`, kombinujte úpravy `line-heigh
 Právě jsme vám ukázali čistý, end‑to‑end způsob, jak **convert epub to pdf**, zatímco řídíte vizuální vzhled pomocí CSS. Načtením EPUBu jako `HTMLDocument`, vložením elementu `<style>` pro **set base font size** a následným voláním `Converter.convertEpubToPdf` získáte PDF, které respektuje vaše typografické preference. Tento vzor je znovupoužitelný, funguje s libovolnou verzí podporovanou Aspose.HTML a lze jej rozšířit o okraje, barvy nebo dokonce vodoznaky.
 
 Vyzkoušejte to s vlastní sbírkou EPUBů, dolaďte `font-size`, dokud nebude vyhovovat, a pak přejděte k pokročilejšímu stylování. Šťastné kódování a ať jsou vaše PDF vždy čitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

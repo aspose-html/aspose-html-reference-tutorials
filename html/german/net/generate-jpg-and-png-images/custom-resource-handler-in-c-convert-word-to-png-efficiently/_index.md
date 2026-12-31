@@ -48,10 +48,6 @@ title: Benutzerdefinierter Ressourcen‑Handler in C# – Word effizient in PNG 
 url: /de/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Word in PNG konvertieren mit Fettschrift und Font Hinting
 
 Haben Sie sich schon einmal gefragt, wie Sie **custom resource handler** nutzen können, um eine .docx‑Datei direkt in ein gestochen scharfes PNG‑Bild zu verwandeln? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie feinkörnige Kontrolle darüber benötigen, wie Word‑Dokumente gestreamt und gerendert werden, insbesondere wenn sie **fette Schrift** setzen oder **Font Hinting** aktivieren wollen, um schärferen Text zu erhalten.
@@ -317,8 +313,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

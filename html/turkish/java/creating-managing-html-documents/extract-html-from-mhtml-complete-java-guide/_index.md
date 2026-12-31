@@ -23,10 +23,6 @@ title: MHTML'den HTML Çıkarma – Tam Java Rehberi
 url: /tr/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML'den HTML Çıkarma – Tam Java Rehberi
 
 Hiç **MHTML'den HTML çıkarmak** gerekti, ama nereden başlayacağınızı bilemediniz mi? Belki arşivlenmiş bir e‑posta (`.mht`) aldınız ve web önizlemesi için temiz gövdeyi istiyorsunuz, ya da eski arşivleri modern HTML sayfalarına dönüştüren bir taşıma betiği oluşturuyorsunuz. Hangi durumda olursanız olun, sorun aynı: tek‑dosyalı bir web arşiviniz var ve içindeki ham HTML işaretlemesini çıkarmanız gerekiyor.
@@ -211,8 +207,3 @@ Kod parçacığını istediğiniz gibi uyarlayın: arşivleriniz bir veritabanı
 - Temizlenmiş HTML'i Word veya PDF belgelerine gömmek için **Apache POI** ile birleştirin.
 
 Belirli bir kenar durumu hakkında sorularınız mı var ya da betiği nasıl genişlettiğinizi paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

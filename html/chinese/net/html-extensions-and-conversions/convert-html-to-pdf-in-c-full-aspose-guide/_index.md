@@ -21,10 +21,6 @@ title: 在 C# 中将 HTML 转换为 PDF – 完整 Aspose 指南
 url: /zh/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-full-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 转换为 PDF – 完整 Aspose 指南
 
 是否曾经想过如何 **将 HTML 转换为 PDF**，而不必与杂乱的库或外部服务搏斗？你并不孤单。许多开发者在需要将动态 HTML 文件转换为干净、可打印的 PDF 时会遇到瓶颈——尤其是当设计依赖自定义字体或像粗体 + 斜体这样的组合样式时。
@@ -193,8 +189,3 @@ using (var pdfDevice = new PdfDevice(outputPath))
 - 如果 HTML 依赖脚本生成的内容，启用 `htmlDoc.IsJavaScriptEnabled = true`（使用时请谨慎）。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

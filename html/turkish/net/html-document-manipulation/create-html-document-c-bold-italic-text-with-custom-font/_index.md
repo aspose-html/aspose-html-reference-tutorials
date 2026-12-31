@@ -24,10 +24,6 @@ title: HTML Belgesi Oluştur C# – Özel Yazı Tipiyle Kalın ve İtalik Metin
 url: /tr/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesi Oluştur C# – Özel Yazı Tipi ile Kalın İtalik Metin
 
 Ever needed to **create html document c#** and wondered how to make the text both bold *and* italic without wrestling with messy string concatenations? You're not alone—most developers hit that snag when they first try to style HTML from code. The good news is that with Aspose.Html you can spin up a full‑featured HTML file in a few lines, then **make text bold italic** by applying a custom font style.
@@ -164,8 +160,3 @@ Using a class keeps your HTML cleaner, especially when you have dozens of elemen
 | Assuming `FirstChild` is always a `<p>` | Validate with `if (htmlDoc.Body.FirstChild is HTMLParagraphElement paragraph) { … }` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

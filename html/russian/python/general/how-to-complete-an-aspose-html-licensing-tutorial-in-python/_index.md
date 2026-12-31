@@ -47,10 +47,6 @@ title: Как пройти учебник по лицензированию Aspo
 url: /ru/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по лицензированию Aspose HTML для Python – полное руководство
 
 Если вам нужно выполнить **aspose html licensing tutorial** в Python, это руководство показывает, как именно применить ваш файл лицензии Aspose.HTML. Вы узнаете, почему лицензирование важно, как загрузить лицензию и что делать, если файл не найден.
@@ -61,7 +57,7 @@ url: /ru/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-pyt
 
 - Python 3.8+ установлен на вашей машине разработки.
 - .NET 6.0 (или новее) runtime, так как Aspose.HTML for Python работает через мост .NET Core.
-- Пакет **Aspose.HTML for Python via .NET** установлен (`pip install aspose-html`).
+- Пакет **Aspose.HTML for Python via .NET** установлен (`pip install aspose-html-net`).
 - Действительный файл лицензии с именем `Aspose.HTML.Python.via.NET.lic`, размещённый в известном каталоге.
 - Права доступа для чтения файла лицензии из указанного каталога.
 
@@ -126,7 +122,7 @@ print("PDF generated successfully – license is active.")
 |----------|---------|---------|
 | `FileNotFoundError` | Неправильная строка пути или отсутствующий файл | Используйте raw‑строку (`r"path"`), двойные обратные слеши или `os.path.abspath` для построения абсолютного пути. |
 | `InvalidLicenseException` | Повреждённый или просроченный файл лицензии | Проверьте, что файл лицензии соответствует скачанному из портала Aspose и что дата истечения всё ещё действительна. |
-| `ImportError` | Пакет `aspose-html` не установлен | Выполните `pip install aspose-html` и убедитесь, что .NET runtime доступен из среды Python. |
+| `ImportError` | Пакет `aspose-html` не установлен | Выполните `pip install aspose-html-net` и убедитесь, что .NET runtime доступен из среды Python. |
 | License not applied to subsequent objects | Лицензия установлена после создания `HtmlDocument` | Вызовите `set_license` **до** создания любых объектов Aspose.HTML. |
 
 **Совет:** Сохраните путь к лицензии в файле конфигурации или переменной окружения. Это делает код чистым и упрощает переключение между средами (development, staging, production).
@@ -228,8 +224,3 @@ Aspose HTML licensing tutorial completed successfully.
 - [Применить Metered License в .NET с Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Применить Metered License в .NET с использованием Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Применить Metered License в .NET с Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

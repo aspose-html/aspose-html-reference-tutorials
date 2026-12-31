@@ -26,10 +26,6 @@ title: HTML als ZIP in C# speichern – Vollständige Anleitung mit benutzerdefi
 url: /de/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-with-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML als ZIP in C# speichern – Vollständiger Leitfaden mit benutzerdefiniertem Speicher
 
 Haben Sie jemals **HTML als ZIP speichern** müssen, während Sie jedes Bild, Skript und Stylesheet zusammengepackt behalten? Nach meiner Erfahrung ist der einfachste Weg in .NET, sich auf die integrierte ZIP‑Unterstützung von Aspose.HTML zu stützen.  
@@ -251,8 +247,3 @@ Sie wissen jetzt, **wie man HTML als ZIP** in C# mit einer **benutzerdefinierten
 Bereit für den nächsten Schritt? Versuchen Sie, eine vollwertige Webseite mit Bildern und Styles zu verarbeiten, oder verbinden Sie den Speicher mit Azure Blob Storage, um das lokale Dateisystem vollständig zu umgehen. Der Himmel ist die Grenze, wenn Sie die ZIP‑Funktionen von Aspose.HTML mit Ihrer eigenen Speicher‑Logik kombinieren.
 
 Viel Spaß beim Coden, und möge Ihr Archiv stets ordentlich sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

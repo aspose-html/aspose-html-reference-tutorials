@@ -49,10 +49,6 @@ title: วิธีแปลงไฟล์ HTML เป็น PDF ใน Python 
 url: /th/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงไฟล์ HTML เป็น PDF ใน Python ด้วย Aspose
 
 หากคุณต้องการ **วิธีแปลงไฟล์ HTML เป็น PDF** อย่างรวดเร็ว บทแนะนำนี้จะให้โซลูชันที่พร้อมใช้งาน ตั้งแต่ตอนท้ายของคู่มือคุณจะสามารถสร้าง PDF จาก HTML ใน Python, แปลง HTML ที่อยู่ในเครื่องเป็น PDF, และเข้าใจตัวเลือกสำคัญที่ Aspose.HTML มีให้
@@ -68,14 +64,14 @@ url: /th/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/
 - ไฟล์ HTML ที่ต้องการแปลง (เช่น `input.html`).
 - ใบอนุญาต Aspose.HTML ที่ถูกต้อง (ไม่บังคับสำหรับการทดสอบ; เวอร์ชันประเมินฟรีทำงานได้)
 
-> **เคล็ดลับ:** หากคุณวางแผนจะรันบน CI/CD pipeline ให้เพิ่ม `pip install aspose-html` ลงใน `requirements.txt` เพื่อให้การพึ่งพาถูกติดตามโดยอัตโนมัติ
+> **เคล็ดลับ:** หากคุณวางแผนจะรันบน CI/CD pipeline ให้เพิ่ม `pip install aspose-html-net` ลงใน `requirements.txt` เพื่อให้การพึ่งพาถูกติดตามโดยอัตโนมัติ
 
 ## ขั้นตอนที่ 1: ติดตั้งแพคเกจ Aspose.HTML สำหรับ Python
 
 Aspose มีแพคเกจ pure‑Python ที่บรรจุไบนารีเนทีฟสำหรับ Windows, macOS, และ Linux ติดตั้งด้วย pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 คำสั่งนี้จะดาวน์โหลด wheel ของ `aspose-html` และไฟล์ DLL/so ที่จำเป็นทั้งหมด หลังจากติดตั้งเสร็จคุณสามารถ import ไลบรารีโดยตรงในสคริปต์ของคุณได้
@@ -217,8 +213,3 @@ python convert_html_to_pdf.py
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [convert html to pdf – Comprehensive Aspose.HTML Tutorials](/html/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

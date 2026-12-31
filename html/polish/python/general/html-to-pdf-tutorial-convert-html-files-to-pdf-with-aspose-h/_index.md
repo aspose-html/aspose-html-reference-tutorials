@@ -55,10 +55,8 @@ schemas:
   - answer: Absolutely. Use the overload that accepts `PdfSaveOptions` and set properties
       like `author`, `title`, or `subject`.
     question: Can I set PDF metadata (author, title)?
-  - answer: 'The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
-      Combine them with the `convert` call for secure PDFs. --- ## ## Next Steps and
-      Related Topics Now that you’ve learned how to **generate pdf from html** with
-      Aspose.HTML, you might want to explore: * **Batch conversion** – loop'
+  - answer: The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
+      Combine them with the `convert` call for secure PDFs.
     question: What about password‑protecting the PDF?
   type: FAQPage
 tags:
@@ -68,10 +66,6 @@ tags:
 title: Poradnik HTML do PDF – Konwertuj pliki HTML na PDF za pomocą Aspose.HTML
 url: /pl/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Samouczek HTML do PDF – Konwertuj pliki HTML na PDF przy użyciu Aspose.HTML
 
@@ -105,7 +99,7 @@ Zanim zanurkujemy w kod, upewnij się, że masz następujące:
 Możesz zainstalować bibliotekę jednym poleceniem:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jeśli pracujesz w wirtualnym środowisku (bardzo zalecane), najpierw je aktywuj, aby utrzymać porządek w zależnościach.
@@ -285,8 +279,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Tworzenie PDF z HTML przy użyciu Aspose.HTML dla Javy – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Konwertowanie HTML do PDF przy użyciu Aspose.HTML – Pełny przewodnik manipulacji](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

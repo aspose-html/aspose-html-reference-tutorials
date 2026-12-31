@@ -58,10 +58,6 @@ url: /tr/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java ile PDF sayfa boyutunu ayarlama
 
 HTML'den PDF oluşturma, faturalar, raporlar, e‑kitaplar ve uyumluluk belgeleri için sıkça ihtiyaç duyulan bir durumdur. **PDF sayfa boyutunu ayarladığınızda**, son PDF'nin HTML'de tasarladığınız düzenle eşleştiğinden emin olur, kesilmiş içerik veya istenmeyen boşlukları önlersiniz. Bu öğreticide HTML'yi PDF'ye nasıl render edeceğinizi, özel PDF boyutlarını nasıl ayarlayacağınızı ve sayfanın en geniş öğeye otomatik olarak genişleyip genişlemeyeceğini nasıl kontrol edeceğinizi öğreneceksiniz. Aspose.HTML for Java kullanarak eksiksiz, uygulamalı bir örnek üzerinden ilerleyeceğiz, böylece kendi projelerinizde PDF sayfa boyutlarını güvenle değiştirebileceksiniz.
@@ -236,10 +232,3 @@ Artık Aspose.HTML for Java kullanarak **pdf sayfa boyutunu ayarlamayı**, **htm
 - [Aspose Html Tam Java Kılavuzu ile PDF Sayfa Boyutu Ayarlama](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Java'da Html'i Pdf'e Dönüştür: PDF Sayfa Boyutu Çözünürlüğü ve](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML'yi XPS'ye Dönüştür ve Aspose.HTML for Java ile XPS Sayfa Boyutunu Ayarla](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

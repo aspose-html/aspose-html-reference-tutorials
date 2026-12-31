@@ -20,10 +20,6 @@ title: 从HTML提取音频 – 如何提取媒体和视频
 url: /zh/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 中提取音频 – 全栈媒体提取教程
 
 是否曾经需要**从 HTML 中提取音频**但不确定哪个库能够完成繁重的工作？你并不孤单。许多开发者在网页嵌入视频或播客时会卡住，因为他们需要原始文件进行离线处理。
@@ -191,8 +187,3 @@ public class ExtractMedia {
 下一步？尝试遍历所有媒体元素，实验不同的输出格式，或将提取器集成到更大的网络爬虫流水线中。可能性如同网络本身一样无限。
 
 有疑问或遇到奇怪的边缘情况？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

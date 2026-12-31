@@ -36,10 +36,6 @@ title: Hur man skapar HTML programatiskt – en komplett guide
 url: /sv/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du HTML programatiskt – en komplett guide
 
 Om du behöver **how to create html** från grunden visar den här handledningen exakt hur. Du kommer också att upptäcka **how to add body**, **how to insert paragraph**, **how to set text** och **how to append child**-element med Pythons standardbibliotek. I slutet av guiden har du ett fullständigt HTML‑dokument som du kan spara till disk eller bädda in i ett webbsvar.
@@ -198,8 +194,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar HTML och lägger till CSS‑stilelement – steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hur man lägger till barn i Java DOM – komplett Aspose.HTML‑guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

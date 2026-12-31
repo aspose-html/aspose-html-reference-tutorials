@@ -51,10 +51,6 @@ title: كيفية الحصول على نسخة jar في Java – دليل سري
 url: /ar/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على إصدار المكتبة في Java – دليل سريع لعرض إصدار المكتبة
 
 هل احتجت يومًا إلى **get library version** أثناء تصحيح تطبيق Java ولم تكن متأكدًا من أين تبحث؟ لست وحدك؛ العديد من المطورين يواجهون هذا العائق عندما يبدو البناء كصندوق غامض. الخبر السار هو أن استرجاع الإصدار سهل للغاية—مجرد استدعاء واحد، ويمكنك **show library version** مباشرةً في وحدة التحكم الخاصة بك. في هذا الدليل سنغطي أيضًا كيفية **print library version java** لـ Aspose.HTML، حتى لا تتساءل أبدًا عن أي ملف jar تقوم بتشغيله فعليًا.
@@ -202,15 +198,6 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ## أسئلة شائعة
 
-- **هل يعمل هذا مع Maven/Gradle؟**  
-  بالتأكيد. فقط أضف تبعية Aspose.HTML إلى `pom.xml` أو `build.gradle`، وسيعمل نفس الكود دون تعديل مسار الفئة يدويًا.
-- **ماذا لو كنت أستخدم مشروع Java معياري (JPMS)؟**  
-  صدّر الحزمة `com.aspose.html` من الوحدة التي تحتوي على الـ JAR، ثم يبقى الاستدعاء كما هو.
-- **هل يمكنني استرجاع إصدار مكتبتي الخاصة؟**  
-  نعم—أنشئ إدخال `META-INF/MANIFEST.MF` يحتوي على `Implementation-Version` وعرّفه عبر أداة مساعدة ثابتة مماثلة.
-
-## الأسئلة المتكررة
-
 **س: هل سيعمل هذا النهج على Java 8؟**  
 ج: نعم، أداة `Version` متوافقة مع Java 8 وما فوق.
 
@@ -226,6 +213,15 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 **س: كم مرة يجب أن أتحقق من الإصدار في الإنتاج؟**  
 ج: عادةً مرة واحدة عند بدء تشغيل التطبيق أو خلال نقطة فحص الصحة؛ الفحوص المتكررة لا تضيف عبئًا ملحوظًا.
 
+**س: هل يعمل هذا مع Maven/Gradle؟**  
+ج: بالتأكيد. فقط أضف تبعية Aspose.HTML إلى `pom.xml` أو `build.gradle`، وسيعمل نفس الكود دون تعديل مسار الفئة يدويًا.
+
+**س: ماذا لو كنت أستخدم مشروع Java معياري (JPMS)؟**  
+ج: صدّر الحزمة `com.aspose.html` من الوحدة التي تحتوي على الـ JAR، ثم يبقى الاستدعاء كما هو.
+
+**س: هل يمكنني استرجاع إصدار مكتبتي الخاصة؟**  
+ج: نعم—أنشئ إدخال `META-INF/MANIFEST.MF` يحتوي على `Implementation-Version` وعرّفه عبر أداة مساعدة ثابتة مماثلة.
+
 ## الخلاصة
 
 أنت الآن تعرف بالضبط كيف **get library version** لـ Aspose.HTML في Java، وكيف **show library version** على وحدة التحكم، وحتى كيف **print library version java** باستخدام مسجل في سيناريوهات الإنتاج. المقتطف قابل للتنفيذ بالكامل، يتعامل مع الـ manifest الفارغ، ويمكن توسيعه لعدة منتجات Aspose.
@@ -236,9 +232,9 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-09  
+**تم الاختبار مع:** Aspose.HTML 23.9 for Java  
+**المؤلف:** Aspose
 
 ```java
 import com.aspose.html.Version;
@@ -255,11 +251,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Get Library Version In Java Quick Guide To Show Library Vers](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

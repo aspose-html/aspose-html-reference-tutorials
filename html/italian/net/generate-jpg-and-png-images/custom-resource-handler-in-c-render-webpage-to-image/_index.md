@@ -56,10 +56,6 @@ title: Gestore di risorse personalizzato in C# – Renderizza pagina web in imma
 url: /it/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestore di Risorse Personalizzato in C# – Renderizzare una Pagina Web in Immagine
 
 Ti sei mai chiesto come **gestire risorse personalizzate** per ottenere uno screenshot perfetto di qualsiasi sito? Non sei il solo. Catturare uno screenshot di una pagina web programmaticamente può sembrare una caccia al bersaglio in movimento, soprattutto quando devi salvare immagini e font esattamente dove desideri.
@@ -74,8 +70,6 @@ In questa guida percorreremo la creazione di un **gestore di risorse personalizz
 - Una cartella di output dove il renderer può depositare i file (creala manualmente o lascia che il codice lo faccia)
 
 Tutto qui. Nessun servizio aggiuntivo, nessun browser headless, solo puro codice .NET.
-
-![Gestore di risorse personalizzato che salva le risorse renderizzate](https://example.com/assets/custom-resource-handler.png "gestore di risorse personalizzato")
 
 ## Passo 1: Creare un **Gestore di Risorse Personalizzato**
 
@@ -243,8 +237,3 @@ Sentiti libero di lasciare un commento se incontri difficoltà o scopri un trucc
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

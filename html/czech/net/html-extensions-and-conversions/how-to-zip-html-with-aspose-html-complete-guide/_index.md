@@ -25,10 +25,6 @@ title: Jak zipovat HTML pomocí Aspose.HTML – kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML pomocí Aspose.HTML – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak zkomprimovat HTML** soubory, které obsahují externí zdroje jako obrázky, CSS nebo JavaScript? Nejste v tom sami. V mnoha projektech potřebujeme dodat jeden balíček, který zachová rozvržení stránky, a komprimace HTML spolu s jeho prostředky je nejčistším řešením.  
@@ -274,8 +270,3 @@ Vyzkoušejte to, upravte handler podle své struktury složek a nechte balení Z
 ---  
 
 ![how to zip html example](/images/how-to-zip-html.png "Illustration showing how to zip html with Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีสร้าง HTML และเพิ่มองค์ป�
 url: /th/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง HTML และเพิ่มองค์ประกอบสไตล์ CSS – คำแนะนำครบถ้วนสำหรับ C# Tutorial
 
 วิธีสร้าง HTML ใน C# ด้วย Aspose.Html เป็นงานทั่วไปเมื่อคุณต้องการสร้างหน้าเว็บแบบไดนามิก ในบทแนะนำนี้คุณจะได้เห็น **วิธีเพิ่มองค์ประกอบสไตล์ CSS**, **วิธีแก้ไข CSS**, และ **การใช้สไตล์ฟอนต์** ด้วยโปรแกรม—ทั้งหมดโดยไม่ต้องสัมผัสไฟล์จริง
@@ -220,8 +216,3 @@ class Program
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองสลับ `WebFontStyle.BoldItalic` เป็น `WebFontStyle.Normal` แล้วดูว่าหน้าตาเปลี่ยนอย่างไร หรือทดลองใช้ selector เพิ่มเติมเช่น `.subtitle` คุณอาจสร้าง stylesheet ทั้งหมดแบบไดนามิกตามความต้องการของผู้ใช้ แล้วแนบด้วยรูปแบบ `CreateElement("style")` เดียวกัน
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ โปรดแชร์ให้ทีมของคุณ, แสดงความคิดเห็นพร้อมการปรับแต่งของคุณ, หรือสำรวจหัวข้อที่เกี่ยวข้องเช่น **how to modify css at runtime** และ **how to add css style element** สำหรับการธีมขั้นสูง ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

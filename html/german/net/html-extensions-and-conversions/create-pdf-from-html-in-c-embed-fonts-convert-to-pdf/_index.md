@@ -23,10 +23,6 @@ title: PDF aus HTML in C# erstellen – Schriftarten einbetten & in PDF konverti
 url: /de/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus HTML in C# erstellen – Schriftarten einbetten & in PDF konvertieren
 
 Haben Sie jemals **PDF aus HTML erstellen** müssen, waren sich aber nicht sicher, wie Sie Ihre benutzerdefinierten Schriftarten scharf halten? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie Web‑Inhalte in ein druckbares Format überführen. Die gute Nachricht: Aspose.HTML macht es mühelos: Sie können eine Web‑Font einbetten, HTML in PDF konvertieren und sogar **HTML als PDF speichern** mit nur wenigen Zeilen C#.
@@ -238,8 +234,3 @@ Wenn Sie auf Probleme stoßen, überprüfen Sie den Schriftpfad erneut und stell
 <img src="assets/create-pdf-from-html-diagram.png" alt="Beispiel für PDF aus HTML mit eingebetteter Schrift">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

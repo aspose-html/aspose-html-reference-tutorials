@@ -32,10 +32,6 @@ title: HTML-dokumentum létrehozása C#-ban – Teljes programozási útmutató
 url: /hu/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **create html document**-ra C#‑ban, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor először próbálja meg a HTML‑t a szerveroldalon manipulálni. Ebben az útmutatóban végigvezetünk, hogyan **load html string**, hogyan találj meg egy csomópontot **get element by id**, és hogyan **set font style** vagy **modify paragraph style** anélkül, hogy nehéz böngészőmotort vonnánk be.
@@ -258,8 +254,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [PDF létrehozása HTML‑ből – C# lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

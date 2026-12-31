@@ -7,10 +7,6 @@ weight: 28
 url: /fr/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modification de documents HTML dans Aspose.HTML pour Java
 
 ## Introduction
@@ -88,9 +84,3 @@ Apprenez à manipuler le DOM avec Java et à exécuter du JavaScript en Java pou
 
 ### [Comment ouvrir des liens dans un nouvel onglet avec Java](./how-to-open-links-in-a-new-tab-with-java/)
 Apprenez à ouvrir les liens dans un nouvel onglet en analysant le HTML en Java, à identifier les liens externes et à ajouter target='_blank'.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

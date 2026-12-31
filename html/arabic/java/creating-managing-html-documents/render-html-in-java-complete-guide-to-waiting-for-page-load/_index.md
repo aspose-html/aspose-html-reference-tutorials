@@ -22,10 +22,6 @@ title: عرض HTML في Java – دليل شامل للانتظار حتى تح�
 url: /ar/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض HTML في Java – دليل شامل
 
 هل احتجت يومًا إلى **عرض HTML في Java** لكن الصفحة استمرت في التحميل إلى الأبد بسبب السكريبتات غير المتزامنة؟ لست الوحيد الذي يواجه هذه المشكلة. تعتمد المواقع الحديثة على `async/await`، واستدعاءات `fetch`، والقوالب الجانبية للعميل، لذا فإن `HttpURLConnection` العادي يمنحك الهيكل العظمي فقط، وليس الـ DOM النهائي الذي يهمك فعليًا.
@@ -161,8 +157,3 @@ System.out.println("Background color: " + bgColor);
 لا تتردد في تجربة محددات مختلفة، التقاط لقطات شاشة (`htmlDoc.save("page.png")`)، أو حتى حقن جافاسكريبت خاص بك قبل استدعاء `waitForLoad()`. الاحتمالات لا حدود لها كما هو الحال على الويب.
 
 هل لديك أسئلة أو صادفت خطأً غريبًا؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

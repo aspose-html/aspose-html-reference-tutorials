@@ -50,10 +50,6 @@ title: Как загрузить HTML в Python – пошаговое руко
 url: /ru/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML в Python – Полный учебник
 
 Когда‑нибудь задумывались **как загрузить HTML** в скрипт Python, не теряя волосы? Вы не одиноки. Будь то парсинг новостного сайта, обработка локального отчёта или просто извлечение заголовка из шаблона письма — умение загружать HTML является обязательным навыком для любого разработчика.
@@ -206,8 +202,6 @@ Welcome to My Site
 
 ## Визуальное резюме
 
-![пример загрузки html](https://example.com/placeholder-image.png "пример загрузки html")
-
 *Alt text:* пример загрузки html — диаграмма, показывающая поток от чтения файла до извлечения текста.
 
 ## Итоги
@@ -225,17 +219,10 @@ Welcome to My Site
 
 Счастливого кодинга! Если столкнётесь с проблемой или хотите поделиться интересным кейсом, оставляйте комментарий ниже.
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

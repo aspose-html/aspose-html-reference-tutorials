@@ -46,10 +46,6 @@ title: Comment exporter du HTML avec Aspose.HTML en Python
 url: /fr/python/general/how-to-export-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter du html – Guide complet Python
 
 Vous vous êtes déjà demandé **comment exporter du html** d’une page web vers un PDF soigné, un PNG net, ou même du Markdown en texte brut ? Vous n’êtes pas le seul. Dans de nombreux projets, le besoin de transformer un rapport HTML dynamique en document partageable apparaît plus vite que vous ne pouvez dire « render ». Heureusement, la bibliothèque Aspose.HTML pour Python rend cela très simple.
@@ -70,7 +66,7 @@ Dans ce tutoriel, nous parcourrons les étapes exactes pour **convert html to pd
 Première chose à faire — installons la bibliothèque sur votre machine.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ensuite, importez la classe `Converter` dans votre script.
@@ -227,8 +223,6 @@ Voici un aperçu rapide du rendu PDF (votre fichier réel sera identique, bien s
 
 ![how to export html example output](image.png "how to export html preview")
 
-*Le texte alternatif inclut le mot‑clé principal pour la conformité SEO.*
-
 ## Questions fréquentes & pièges
 
 | Question | Réponse |
@@ -263,8 +257,3 @@ Testez‑le, ajustez les options pour correspondre aux besoins de votre projet, 
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment utiliser Aspose pour rendre HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

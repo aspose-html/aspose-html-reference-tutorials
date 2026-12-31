@@ -22,10 +22,6 @@ title: HTML 문서 만들기 및 HTML을 PNG로 렌더링 – 전체 C# 가이�
 url: /ko/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 생성 및 HTML을 PNG로 렌더링 – 완전 C# 가이드
 
 프로그램matically **create html document**를 만들고 이를 보고서에 삽입할 수 있는 이미지로 변환해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 대시보드, 이메일 뉴스레터, 혹은 자동화 테스트 파이프라인에서 개발자들은 **render html to png**를 실시간으로 수행해야 합니다.  
@@ -216,8 +212,3 @@ namespace HtmlToPngDemo
 시도해 보고, 차원을 조정하고, 마크업을 교체해 보세요. 어떤 HTML 스니펫도 선명한 PNG 이미지로 변환하는 것이 얼마나 쉬운지 확인할 수 있습니다. 문제가 발생하면 “일반 질문” 표를 다시 참고하거나 댓글을 남겨 주세요—행복한 코딩 되세요!  
 
 ![HTML 문서를 PNG로 렌더링](images/create-html-doc.png "HTML 문서 생성")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

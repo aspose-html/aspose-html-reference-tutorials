@@ -29,10 +29,6 @@ title: استخراج SVG من HTML باستخدام بايثون – دليل �
 url: /ar/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج SVG من HTML باستخدام Python – دليل شامل
 
 هل تساءلت يومًا كيف **استخراج SVG من HTML** دون الحاجة إلى نسخ العلامات يدويًا؟ لست وحدك—المطورون غالبًا ما يحتاجون إلى سحب الرسوم المتجهة من صفحات الويب لإعادة استخدامها، أو للتقارير، أو لتعديلات التصميم. الخبر السار هو أنه ببضع أسطر من Python ومكتبة Aspose.HTML يمكنك أتمتة العملية بالكامل، **حفظ SVG كملف**، وحتى التعامل مع كل رسم كوثيقة مستقلة.
@@ -44,7 +40,7 @@ url: /ar/python/general/extract-svg-from-html-with-python-complete-guide/
 قبل أن نبدأ، تأكد من وجود ما يلي:
 
 - تثبيت Python 3.8+ (أي نسخة حديثة تعمل).
-- حزمة `aspose.html`. قم بتثبيتها عبر `pip install aspose-html`.
+- حزمة `aspose.html`. قم بتثبيتها عبر `pip install aspose-html-net`.
 - نسخة محلية من ملف HTML الذي يحتوي على رسومات SVG التي تريد استخراجها.
 - إلمام أساسي بـ Python—لا شيء معقد، فقط القدرة على تشغيل سكربت.
 
@@ -204,8 +200,6 @@ All SVG files have been extracted successfully.
 
 فيما يلي مخطط سريع لتدفق البيانات—from ملف HTML المصدر إلى ملفات SVG الفردية على القرص.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *نص بديل: مخطط يوضح كيفية استخراج SVG من HTML باستخدام Python و Aspose.HTML.*
 
 ## توسيع الحل
@@ -231,8 +225,3 @@ All SVG files have been extracted successfully.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

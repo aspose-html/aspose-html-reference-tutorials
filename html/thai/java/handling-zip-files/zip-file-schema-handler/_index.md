@@ -61,10 +61,6 @@ url: /th/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่าน ZIP Entry Java – ตัวจัดการ ZIP ใน Aspose.HTML
 
 ## บทนำ
@@ -196,14 +192,8 @@ A: ดำเนินการรองรับ HTTP range requests โดย�
 **Q: ตัวจัดการนี้สามารถใช้ได้อย่างปลอดภัยในสภาพแวดล้อมหลายเธรดหรือไม่?**  
 A: ได้, โดยที่แต่ละคำขอสร้างอินสแตนซ์ `ZipFile` ของตนเอง (ตามที่แสดง). หลีกเลี่ยงการแชร์สถานะที่เปลี่ยนแปลงได้ระหว่างเธรด.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ZIP Archive Message Handler in Aspose.HTML for Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ title: HTML konvertálása PDF-re Pythonban az Aspose.HTML használatával
 url: /hu/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Pythonban az Aspose.HTML segítségével
 
 Ha gyorsan és megbízhatóan szeretnél **HTML-t PDF-re konvertálni**, ez az útmutató pontosan megmutatja, hogyan teheted ezt Pythonban. Az első két mondat végére már ismerni fogod a egyszerű lépéseket a **HTML dokumentum PDF-re konvertálásához**, anélkül, hogy elhagynád a fejlesztői környezetet. Akár jelentéskészítő szolgáltatást építesz, akár számlagenerálást automatizálsz, a megoldás bármely helyi HTML fájlra működik.
@@ -102,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *The package bundles native binaries, so the first install may take a few seconds.*  
@@ -182,7 +178,7 @@ Converter.convert(input_path, output_path, options)
 |----------|----|----------|
 | Képek nem jelennek meg | Relatív `src` útvonalak a munkakönyvtáron kívülre mutatnak | Használj abszolút útvonalakat, vagy másold az eszközöket ugyanabba a könyvtárba, ahol a HTML fájl található |
 | CSS stílusok hiányoznak | A külső stíluslap URL‑jét a tűzfal blokkolja | Töltsd le a stíluslapot helyileg, és hivatkozz rá relatív útvonallal |
-| A Converter `ImportError` hibát dob | Az Aspose.HTML nincs telepítve a jelenlegi környezetben | Futtasd újra a `pip install aspose-html` parancsot az aktív virtuális környezetben |
+| A Converter `ImportError` hibát dob | Az Aspose.HTML nincs telepítve a jelenlegi környezetben | Futtasd újra a `pip install aspose-html-net` parancsot az aktív virtuális környezetben |
 | A PDF nagyobb, mint várható | A beágyazott betűtípusok nincsenek részhalmazra bontva | Állítsd `options.embed_fonts = False`-ra, ha csak szabványos betűtípusokra van szükséged |
 
 **Pro tip:** Sok fájl kötegelt konvertálásakor a konverziós hívást `try / except` blokkba tedd, hogy a hibákat naplózd anélkül, hogy a teljes folyamat leállna.
@@ -214,8 +210,6 @@ Most már egy komplett, termelés‑kész megoldással rendelkezel a **HTML PDF-
 
 Ezután fedezd fel a kapcsolódó témákat, például **HTML dokumentum PDF-re konvertálása egyedi fejléc/lábléc beállításokkal**, **PDF‑ek beágyazása e‑mail mellékletekbe**, vagy **az Aspose.HTML HTML‑to‑DOCX képességeinek használata**. Kísérletezz különböző CSS elrendezésekkel, nagy adat táblákkal és dinamikus diagramokkal, hogy lásd, a konverter hogyan őrzi meg a hűséget a különféle tartalmak esetén. Boldog kódolást!  
 
-![HTML PDF-re konvertálás példája](https://example.com/convert-html-to-pdf.png){alt="HTML PDF-re konvertálás példája"}
-
 ## What Should You Learn Next?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -223,8 +217,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML PDF-re konvertálás Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
 - [HTML PDF-re konvertálás Java‑val – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF-re konvertálás .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

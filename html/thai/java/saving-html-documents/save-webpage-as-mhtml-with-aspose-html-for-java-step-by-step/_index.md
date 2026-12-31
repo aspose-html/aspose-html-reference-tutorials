@@ -49,10 +49,6 @@ title: บันทึกหน้าเว็บเป็น mhtml ด้วย
 url: /th/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเว็บเพจเป็น mhtml – คำแนะนำ Java ฉบับสมบูรณ์
 
 เคยต้องการ **save webpage as mhtml** แต่ไม่แน่ใจว่าคลังใดจะทำงานหนักให้? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่ออยากได้สแนปช็อตไฟล์เดียวของเว็บไซต์ที่ทำงานอยู่—โดยเฉพาะเมื่อจำเป็นต้องรวมรูปภาพ, CSS, และสคริปต์ทั้งหมดไว้ด้วยกัน
@@ -244,8 +240,3 @@ Webpage saved successfully as MHTML at: output/example.mhtml
 - [บันทึก HTML เป็น MHTML ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [วิธีแปลง HTML เป็น MHTML ด้วย Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [บันทึกเอกสาร HTML ใน Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

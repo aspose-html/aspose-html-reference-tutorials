@@ -24,10 +24,6 @@ title: Konversi EPUB ke PDF dengan Ukuran Font Kustom – Panduan Java
 url: /id/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi EPUB ke PDF dengan Ukuran Font Kustom – Panduan Java
 
 Pernahkah Anda perlu **convert epub to pdf** tetapi PDF yang dihasilkan terlihat sangat kecil di layar? Ini adalah keluhan umum—EPUB sering kali dikirim dengan font default yang kecil, dan perpustakaan konversi hanya mempertahankannya. Kabar baiknya, Anda dapat campur tangan sebelum konversi terjadi, menyuntikkan aturan CSS, dan memaksa ukuran font dasar yang lebih besar. Dalam panduan ini kami akan menjelaskan langkah‑langkahnya secara detail, menunjukkan kode Java lengkap, dan menjelaskan *mengapa* setiap bagian penting, sehingga Anda akan mendapatkan PDF yang benar‑benar dapat dibaca.
@@ -177,8 +173,6 @@ A: Bungkus kode dalam loop, ubah path input/output per iterasi, dan opsional gun
 
 ## 🎨 Gambaran Visual
 
-![Mengonversi EPUB ke PDF dengan ukuran font dasar yang lebih besar – Ilustrasi Java](https://example.com/convert-epub-to-pdf-diagram.png "konversi epub ke pdf")
-
 *Diagram menunjukkan alur: muat EPUB → suntikkan CSS → konversi → PDF dengan font yang ditingkatkan.*
 
 ---
@@ -199,8 +193,3 @@ Bereksperimenlah dengan nilai `font-size` yang berbeda, gabungkan penyesuaian `l
 Kami baru saja menunjukkan cara bersih, end‑to‑end untuk **convert epub to pdf** sambil mengontrol tampilan visual melalui CSS. Dengan memuat EPUB sebagai `HTMLDocument`, menyuntikkan elemen `<style>` untuk **set base font size**, dan kemudian memanggil `Converter.convertEpubToPdf`, Anda mendapatkan PDF yang menghormati preferensi tipografi Anda. Pola ini dapat digunakan kembali, bekerja dengan versi Aspose.HTML apa pun yang didukung, dan dapat diperluas untuk mencakup margin, warna, atau bahkan watermark.
 
 Cobalah dengan koleksi EPUB Anda sendiri, sesuaikan `font-size` hingga terasa tepat, lalu lanjutkan ke styling yang lebih maju. Selamat coding, semoga PDF Anda selalu dapat dibaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

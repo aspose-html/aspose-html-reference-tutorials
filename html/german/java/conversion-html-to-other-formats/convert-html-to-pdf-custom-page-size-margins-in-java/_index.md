@@ -25,10 +25,6 @@ title: HTML in PDF konvertieren – Benutzerdefinierte Seitengröße und Ränder
 url: /de/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF konvertieren – Benutzerdefinierte Seitengröße & Ränder in Java
 
 Haben Sie jemals **HTML in PDF konvertieren** müssen und sich gefragt, wie Sie die Seitenabmessungen steuern können? In diesem Tutorial führen wir Sie durch eine komplette, sofort einsatzbereite Lösung, die zeigt, wie man **HTML in PDF konvertiert** mit einer *benutzerdefinierten PDF‑Seitengröße*, wie man **PDF‑Ränder festlegt** und sogar wie man **die PDF‑Seitenbreite setzt** mit Aspose.HTML für Java.  
@@ -179,8 +175,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * Einheitliche Ränder um den Inhalt.  
 * CSS angewendet, als wäre die Seite gedruckt (dank `setMediaType("print")`).  
 
-![Beispielausgabe HTML in PDF konvertieren](https://example.com/convert-html-to-pdf-output.png "Beispielausgabe HTML in PDF konvertieren")
-
 *Der Alt‑Text des Bildes enthält das Haupt‑Keyword für SEO.*
 
 ## Häufige Randfälle & wie man sie behandelt
@@ -232,8 +226,3 @@ public class PdfConversionAdvanced {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 將 Word 文件轉換為 PNG – 完整程式設計指南
 url: /zh-hant/net/generate-jpg-and-png-images/convert-word-document-to-png-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word Document to PNG – 完整程式指南
 
 有沒有曾經需要**將 Word 文件轉換為 PNG**，卻不確定該選擇哪個函式庫或設定？你並不孤單。在許多辦公自動化專案中，你最終會需要 `.docx` 檔案的點陣圖——可能是用於縮圖預覽、電子郵件嵌入，或快速視覺檢查。好消息是，只要幾行 C# 程式碼，你也可以**將 Word 文件儲存為 PNG**，不需要任何手動操作。
@@ -223,8 +219,3 @@ YOUR_DIRECTORY/page_3_antialiased.png
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

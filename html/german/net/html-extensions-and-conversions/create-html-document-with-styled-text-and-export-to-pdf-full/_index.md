@@ -25,10 +25,6 @@ title: HTML-Dokument mit formatiertem Text erstellen und als PDF exportieren –
 url: /de/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument mit formatiertem Text erstellen und als PDF exportieren
 
 Haben Sie schon einmal **HTML-Dokument** on the fly erstellen und in ein PDF umwandeln müssen, ohne Ihren C#‑Code zu verlassen? Vielleicht bauen Sie eine Reporting‑Engine, einen Rechnungsgenerator oder einfach eine Schnellvorschau für Benutzer. Die gute Nachricht: Mit ein paar Zeilen und Aspose.HTML können Sie das erledigen und haben die volle Kontrolle über Schriftfamilie, Schriftgröße und sogar fette‑kursiv‑Formatierung.
@@ -189,8 +185,3 @@ Wir haben behandelt, wie man in C# **HTML‑Dokument** erstellt, **Schriftfamili
 - Untersuchen Sie die PDF/A‑Konformität, falls Sie archivierungsfähige Dokumente benötigen.  
 
 Passen Sie Schrift, Größe oder Farben nach Belieben an – es gibt keine Grenze dafür, was Sie programmatisch erzeugen können. Viel Spaß beim Coden, und möge Ihr PDF stets genau so rendern, wie Sie es sich vorstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,11 +59,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Wie man Java aus JavaScript mit async fetch und JS-Engine aufruft"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man Java von JavaScript aus aufruft, async fetch und JS-Engine
 
@@ -311,9 +308,3 @@ Viel Spaß beim Coden!
 - [Java von JavaScript aus aufrufen, Host‑Objekt hinzufügen und JavaScript ausführen](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Wie man JavaScript in Java ausführt – vollständiger Leitfaden](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Skriptausführung in Java aktivieren – vollständiger Aspose HTML‑Leitfaden](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

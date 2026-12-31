@@ -34,10 +34,6 @@ title: Como criar opções de gerenciamento de recursos com Python
 url: /pt/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar opções de manipulação de recursos com Python
 
 Se você precisa **criar opções de manipulação de recursos** para uma exportação Markdown, este guia oferece uma solução completa. Você verá exatamente **como definir a profundidade máxima de manipulação** para que recursos aninhados parem de ser processados após o nível desejado.
@@ -178,17 +174,10 @@ Próximos passos que você pode explorar:
 
 Sinta‑se à vontade para adaptar os trechos de código ao seu fluxo de trabalho e compartilhar suas descobertas com a comunidade. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código totalmente funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

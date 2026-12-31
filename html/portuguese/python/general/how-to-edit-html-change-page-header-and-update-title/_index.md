@@ -45,10 +45,6 @@ title: Como editar HTML – Alterar o cabeçalho da página e atualizar o títul
 url: /pt/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar HTML – Alterar cabeçalho da página e atualizar o título
 
 Já se perguntou **como editar HTML** sem abrir um editor volumoso? Talvez você precise mudar programaticamente o cabeçalho da página, atualizar o título HTML ou simplesmente substituir um trecho de texto em dezenas de arquivos. A boa notícia? Algumas linhas de Python podem fazer isso por você, e você verá exatamente **como editar HTML** de forma confiável e fácil de manter.
@@ -288,17 +284,10 @@ Experimente, ajuste os parâmetros e deixe a automação fazer o trabalho pesado
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Como editar a árvore de documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Como editar HTML usando Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Como adicionar CSS – CSS embutido a documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

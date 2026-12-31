@@ -25,10 +25,6 @@ title: Tạo HTML từ JavaScript trong Java – Hướng dẫn chi tiết từn
 url: /vi/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML từ JavaScript – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **generate HTML from JavaScript** khi chạy trong môi trường Java thuần? Có thể bạn đang xây dựng một trình thu thập dữ liệu không giao diện, một công cụ tạo PDF, hoặc chỉ muốn thử một đoạn mã mà không mở trình duyệt. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình—sử dụng Aspose.HTML for Java để chạy một script bất đồng bộ, fetch JSON, và sau đó **save HTML document Java**‑style.  
@@ -245,8 +241,3 @@ Từ đây bạn có thể:
 - Tích hợp quy trình này vào một web‑service trả về các snapshot HTML đã render sẵn.
 
 Hãy thử nghiệm, điều chỉnh timeout, thay đổi endpoint API, hoặc thêm CSS—các khả năng của bạn chỉ bị giới hạn bởi trí tưởng tượng. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

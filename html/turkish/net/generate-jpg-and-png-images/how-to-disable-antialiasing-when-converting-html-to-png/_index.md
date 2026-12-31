@@ -25,10 +25,6 @@ title: HTML'yi PNG'ye dönüştürürken antialiasing'i nasıl devre dışı bı
 url: /tr/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Dönüştürürken Antialiasing'i Nasıl Devre Dışı Bırakırsınız
 
 Ever wondered **how to disable antialiasing** so your HTML‑to‑PNG conversion looks exactly like the source markup? Maybe you’re building a thumbnail generator for UI components and the blurry edges are killing the visual fidelity. You’re not alone—many developers hit this snag when they try to **convert HTML to PNG** for pixel‑perfect screenshots.
@@ -232,8 +228,3 @@ Programı çalıştırın; **output.png** çalıştırılabilir dosyanın yanın
 Daha ileri gitmek isterseniz, farklı görüntü formatları (JPEG, BMP) ile denemeler yapın, vektör‑to‑raster ölçekleme ipuçlarını keşfedin veya bu kod parçacığını anlık küçük resim üreten bir web servisine entegre edin. Aynı prensipler, bir dokümantasyon jeneratörü, görsel regresyon testi aracı veya dinamik grafik dışa aktarımcısı oluştururken de geçerlidir.
 
 Render sorunları veya Aspose.HTML özellikleri hakkında daha fazla sorunuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

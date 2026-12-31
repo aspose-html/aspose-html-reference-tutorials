@@ -22,10 +22,6 @@ title: Convertir docx a png en C# – Guía completa paso a paso
 url: /es/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir docx a png en C# – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **convertir docx a png** sin cargar una pesada interop de Office? No eres el único. En muchos servicios web o micro‑servicios necesitas una forma ligera de *renderizar un documento Word* a una imagen, y hacerlo en puro C# mantiene el despliegue simple.
@@ -243,8 +239,3 @@ Y encontrarás dos archivos PNG uno al lado del otro, cada uno demostrando una t
 ---
 
 ## Conclusión
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

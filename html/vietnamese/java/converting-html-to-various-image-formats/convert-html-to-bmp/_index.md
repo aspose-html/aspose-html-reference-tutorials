@@ -65,10 +65,6 @@ url: /vi/java/converting-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang BMP với Aspose.HTML cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách chuyển đổi html sang bmp** bằng cách sử dụng Aspose.HTML cho Java, một thư viện cung cấp khả năng render nội dung web trên máy chủ một cách pixel‑perfect. Dù bạn cần tạo thumbnail cho báo cáo, lưu trữ các trang web dưới dạng hình ảnh không mất dữ liệu, hay tự động hoá quy trình tài liệu, tutorial này sẽ hướng dẫn bạn từng bước — từ cài đặt môi trường đến các câu lệnh Java chính xác tạo ra tệp BMP. Khi hoàn thành, bạn sẽ có một mẫu có thể tái sử dụng cho bất kỳ nguồn HTML nào và có thể mở rộng sang các định dạng ảnh khác như PNG, JPEG hoặc GIF.
@@ -195,8 +191,6 @@ A: Aspose.HTML cho Java hỗ trợ hầu hết các thuộc tính CSS3 hiện đ
 **Q: Những phiên bản Java nào được hỗ trợ chính thức?**  
 A: Java 8, 11, 17 và các phiên bản LTS mới hơn đều được hỗ trợ đầy đủ, với cam kết tương thích ngược cho các phiên bản trước.
 
-## Câu hỏi thường gặp (FAQ)
-
 **Q: Tôi có cần kết nối internet để chuyển đổi không?**  
 A: Không. Khi JAR Aspose.HTML đã có trong classpath, mọi việc render diễn ra cục bộ. Các tài nguyên bên ngoài (ví dụ: hình ảnh, CSS) phải có thể truy cập được qua URL tuyệt đối hoặc được nhúng.
 
@@ -227,10 +221,3 @@ Bạn giờ đã có một phương pháp vững chắc, sẵn sàng cho sản x
 - [Chuyển đổi HTML sang các định dạng ảnh khác nhau](/html/java/converting-html-to-various-image-formats/)
 - [HTML sang Image Java – Chuyển đổi HTML sang TIFF với Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Chuyển đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

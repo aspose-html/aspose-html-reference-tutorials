@@ -24,10 +24,6 @@ title: Ορισμός μεγέθους σελίδας PDF & ενσωμάτωση
 url: /el/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μεγέθους σελίδας PDF & Ενσωμάτωση γραμματοσειρών για EPUB σε PDF σε Java
 
 Αν χρειάζεστε να **set PDF page size** ενώ **convert EPUB to PDF** και θέλετε να εγγυηθείτε ότι το παραγόμενο έγγραφο φαίνεται ακριβώς όπως το αρχικό, βρίσκεστε στο σωστό μέρος. Σε αυτό το tutorial θα περάσουμε από ένα πλήρες, έτοιμο για παραγωγή παράδειγμα Java που δείχνει πώς να **embed fonts pdf**, να επιλέξετε ένα **custom pdf page size**, και να εκτελέσετε τη μετατροπή με το Aspose.HTML. Στο τέλος θα έχετε ένα πρόγραμμα έτοιμο προς εκτέλεση που παράγει ένα πιστό PDF κάθε φορά.
@@ -209,17 +205,8 @@ A: Μια δωρεάν άδεια αξιολόγησης λειτουργεί γ
 
 Καλό κώδικα, και εύχομαι τα PDF σας να φαίνονται πάντα ακριβώς όπως επιθυμείτε! 
 
-![Πώς να ενσωματώσετε γραμματοσειρές σε μετατροπή PDF](https://example.com/images/embed-fonts.png "Πώς να ενσωματώσετε γραμματοσειρές σε μετατροπή PDF")
-
 ---
 
 **Τελευταία ενημέρωση:** 2026-04-12  
 **Δοκιμή με:** Aspose.HTML for Java 23.10  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

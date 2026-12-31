@@ -21,10 +21,6 @@ title: WordからPNGを作成する – ステップバイステップ C# ガイ
 url: /ja/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から PNG を作成 – 完全 C# チュートリアル
 
 ドキュメントのプレビュー用サムネイルやメールのクイックビュー画像が必要なのに、**Word から PNG を作成**する API が分からない、という経験はありませんか？ 同じ壁にぶつかる開発者は多いです。  
@@ -203,8 +199,3 @@ C# を使って **Word から PNG を作成**する方法が分かりました�
 コーディングを楽しんで、PNG が常に鮮明でありますように！
 
 ![create png from word example](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

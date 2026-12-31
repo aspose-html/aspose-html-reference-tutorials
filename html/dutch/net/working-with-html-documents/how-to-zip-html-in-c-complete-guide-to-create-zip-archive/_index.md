@@ -24,10 +24,6 @@ title: Hoe HTML zippen in C# – Complete gids voor het maken van een ZIP-archie
 url: /nl/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML zippen in C# – Complete gids om een ZIP-archief te maken
 
 Heb je je ooit afgevraagd **how to zip HTML** bestanden direct vanuit je C#-applicatie zonder ze eerst uit te pakken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een HTML-pagina moeten leveren samen met de afbeeldingen, CSS en scripts als één draagbaar pakket. Het goede nieuws? Met een paar regels code kun je precies dat doen—**how to zip HTML** wordt een eitje.
@@ -242,8 +238,3 @@ A: De ingebouwde `ZipArchive` ondersteunt geen encryptie. Hiervoor heb je een ex
 Je hebt nu een volledige, productie‑klare oplossing voor **how to zip HTML** in C#. Door een aangepaste `ResourceHandler` te gebruiken, kun je **c# create zip archive**, **save html as zip**, en **optimal zip compression** bereiken zonder ooit meer dan één keer het bestandssysteem aan te raken. Het patroon is flexibel genoeg om multi‑page sites, selectieve uitsluitingen en aangepaste naamgevingsschema's te verwerken—pas gewoon de handler‑logica aan.
 
 Klaar voor de volgende stap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

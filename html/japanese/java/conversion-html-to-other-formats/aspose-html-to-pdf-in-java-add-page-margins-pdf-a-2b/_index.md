@@ -21,10 +21,6 @@ title: JavaでAspose HTML to PDF – ページ余白の追加とPDF/A‑2b
 url: /ja/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf in Java – ページ余白の追加と PDF/A‑2b
 
 Ever needed to **aspose html to pdf** but also had to guarantee archival‑grade PDF/A‑2b compliance and uniform margins? You're not alone. Many developers hit this exact roadblock when turning web content into long‑term‑stable PDFs.  
@@ -188,8 +184,6 @@ Each of these builds on the foundation we just laid, letting you deliver robust,
 
 ---
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *上のスクリーンショットは、HTML ソースから生成された PDF/A‑2b ファイルの例で、20 pt の余白が適用されています。*
 
 ---
@@ -197,8 +191,3 @@ Each of these builds on the foundation we just laid, letting you deliver robust,
 ### Wrap‑Up
 
 We’ve walked through a complete, self‑contained solution for **aspose html to pdf** in Java, covering **add page margins pdf**, **set pdf page margins**, and **convert html to pdfa**. You now have a runnable class, a clear understanding of why each setting is important, and a set of best‑practice tips to keep your code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

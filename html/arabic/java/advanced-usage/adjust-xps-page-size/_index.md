@@ -74,10 +74,6 @@ url: /ar/java/advanced-usage/adjust-xps-page-size/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط حجم صفحة XPS عند تحويل HTML إلى XPS في Java
 
 في هذا البرنامج التعليمي ستتعلم **كيفية ضبط حجم صفحة XPS** أثناء تحويل HTML إلى XPS باستخدام Aspose.HTML for Java. سواء كنت بحاجة إلى فواتير قابلة للطباعة، تقارير أرشيفية، أو ملصقات بأحجام مخصصة، فإن التحكم في أبعاد الصفحة يضمن أن ملف XPS النهائي يبدو تمامًا كما هو مقصود. سنستعرض إعداد البيئة، خيارات العرض، وتوليد ملف XPS النهائي حتى تتمكن من دمج هذه القدرة مباشرةً في تطبيقات Java الخاصة بك.
@@ -236,10 +232,3 @@ renderer.render(device, html_document);
 - [تحويل HTML إلى XPS باستخدام Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
 - [ضبط حجم صفحة PDF باستخدام Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [تحويل EPUB إلى XPS باستخدام Aspose.HTML for Java](/html/java/converting-epub-to-xps/convert-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Jak osadzać obrazy przy konwertowaniu HTML na Markdown w Pythonie
 url: /pl/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzać obrazy podczas konwersji HTML do Markdown w Pythonie
 
 Jeśli potrzebujesz **jak osadzać obrazy** podczas konwersji HTML‑to‑Markdown, ten przewodnik zapewnia kompletną, gotową do uruchomienia rozwiązanie. Korzystając z Aspose.HTML for Python możesz osadzać obrazy jako ciągi Base‑64, dzięki czemu wynikowy plik Markdown zawiera obrazy w‑linii. To eliminuje zepsute linki i sprawia, że dokument jest przenośny.
@@ -84,7 +80,7 @@ Zanim rozpoczniesz, upewnij się, że masz:
 
 * Python 3.8 lub nowszy zainstalowany.  
 * Ważną licencję Aspose.HTML for Python (bezpłatna wersja próbna działa w celach oceny).  
-* `pip install aspose-html` wykonane w Twoim środowisku wirtualnym.  
+* `pip install aspose-html-net` wykonane w Twoim środowisku wirtualnym.  
 * Plik HTML (`input.html`), który odwołuje się do lokalnych lub zdalnych obrazów.
 
 Jeśli którekolwiek z tych elementów brakuje, zainstaluj je teraz, aby uniknąć błędów w czasie wykonywania.
@@ -218,8 +214,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

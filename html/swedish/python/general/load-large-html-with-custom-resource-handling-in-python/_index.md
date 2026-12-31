@@ -31,10 +31,6 @@ title: Läs in stor HTML med anpassad resurshantering i Python
 url: /sv/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs in stora HTML-filer med anpassad resurshantering i Python
 
 Om du behöver **ladda stora HTML**‑filer i Python visar den här guiden hur du gör det med Aspose.HTML. Med **anpassad resurshantering** kan du begränsa djupet på nästlade resurser, hålla minnesanvändningen förutsägbar och undvika oändlig rekursion när en sida refererar till många externa resurser.
@@ -54,7 +50,7 @@ Innan du börjar, se till att du har:
 
 * Python 3.8 eller nyare installerat.  
 * En aktiv Aspose.HTML för Python‑licens (eller en gratis provversion).  
-* `aspose.html`‑paketet installerat via `pip install aspose-html`.  
+* `aspose.html`‑paketet installerat via `pip install aspose-html-net`.  
 * En stor HTML‑fil (t.ex. `big.html`) som du vill testa.  
 
 Inga ytterligare tredjepartsbibliotek krävs.
@@ -230,8 +226,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

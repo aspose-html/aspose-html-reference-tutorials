@@ -24,10 +24,6 @@ title: HTML konvertálása PDF-re Java-ban – Oldalméret és margók beállít
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-be Java-ban – Oldalméret és margók beállítása
 
 Szükséged van **HTML PDF-be konvertálására Java-ban**? Küzdesz a **PDF oldalméret beállításával** vagy a **PDF margók hozzáadásával**? Nem vagy egyedül. Sok projektben a végső PDF-nek meg kell felelnie a vállalati arculatnak, ami pontos oldalméreteket és rendezett margókat jelent.  
@@ -188,8 +184,3 @@ Az Aspose.HTML lehetővé teszi, hogy HTML töredékeket injektálj, amelyek fej
 ## Tippek a termelésre kész kódhoz
 
 - **Licenceld a könyvtárat** – the free
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

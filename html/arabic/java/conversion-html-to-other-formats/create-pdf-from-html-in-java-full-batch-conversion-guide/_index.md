@@ -24,10 +24,6 @@ title: إنشاء PDF من HTML في جافا – دليل التحويل الك
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في Java – دليل التحويل الكامل للدفعات
 
 هل احتجت يومًا إلى **إنشاء PDF من HTML** في الوقت الفعلي لكنك لم تكن متأكدًا من كيفية توسيع النطاق؟ لست وحدك—المطورون يسألون باستمرار كيف يحولون مجلدًا من صفحات الويب إلى ملفات PDF مصقولة دون استهلاك مفرط للمعالج.  
@@ -242,8 +238,3 @@ queue.setMaxParallelism(Runtime.getRuntime().availableProcessors());
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة وسيط سطر أوامر لتحديد قيمة التوازي، أو دمج هذا الحل في نقطة نهاية REST باستخدام Spring Boot حتى يتمكن المستخدمون من رفع HTML والحصول على PDF فورًا. يمكنك أيضًا استكشاف إضافة علامات مائية أو حماية بكلمة مرور باستخدام Aspose.PDF—الخيار لك.
 
 برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تتوقع!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

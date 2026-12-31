@@ -24,10 +24,6 @@ title: Word'ü PNG'ye Dönüştür – Geliştiriciler İçin Tam Kılavuz
 url: /tr/net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'ü PNG'ye Dönüştürme – Geliştiriciler İçin Tam Kılavuz
 
 Word'ü PNG'ye **dönüştürmek** istediğinizde ama hangi API çağrısının işe yaradığını bilmediğiniz oldu mu? Tek başınıza değilsiniz—birçok geliştirici belge‑önizleme özellikleri oluştururken bu engelle karşılaşıyor. İyi haber şu ki, sadece birkaç satır C# kodu ile bir `.docx` dosyasını doğrudan bitmap olarak render edebilir, boyutlarını kontrol edebilir ve pürüzsüz bir sonuç için antialiasing'i etkinleştirebilirsiniz.
@@ -179,8 +175,3 @@ Bunların hepsi sadece birkaç satır C# ile yapıldı ve yöntem hem tek sayfal
 Uygulamanız için en iyi görüneni bulmak amacıyla farklı genişlik, yükseklik ve antialiasing ayarlarıyla denemeler yapmaktan çekinmeyin. Herhangi bir sorunla karşılaşırsanız, Aspose.Words dokümantasyonu sağlam bir kaynak, ancak yukarıdaki kod çoğu senaryo için doğrudan çalışmalıdır.
 
 Kodlamaktan keyif alın ve Word dosyalarınızı net PNG'lere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

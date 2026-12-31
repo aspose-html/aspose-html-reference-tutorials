@@ -27,10 +27,6 @@ title: 在 Java 中使用 JavaScript 获取 JSON – 完整指南
 url: /zh/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 中的 JavaScript 获取 JSON – 完整指南
 
 是否曾经需要在 Java 应用程序内部 **fetch json with javascript**？你并不是唯一遇到这种情况的人。在许多集成场景中，你会想要拉取远程数据，让脚本处理它，然后捕获渲染后的 HTML——全部无需启动浏览器。
@@ -218,8 +214,3 @@ public class JsAsyncExample {
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

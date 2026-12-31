@@ -22,10 +22,6 @@ title: Vytvořte PNG z HTML – Rychlá hromadná konverze pomocí poolu vláken
 url: /cs/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit PNG z HTML – Rychlá hromadná konverze pomocí Thread Pool
 
 Už jste někdy potřebovali **vytvořit PNG z HTML**, ale proces vám připadal bolestně pomalý? Nejste v tom sami – vývojáři často narazí na limit, když mají desítky stránek k rasterizaci. Dobrou zprávou je, že s několika řádky Java a výkonnou knihovnou Aspose.HTML můžete **převádět HTML na PNG** paralelně, dramaticky **zrychlit konverzi** a **hromadně převádět HTML soubory** bez psaní vlastního enginu pro zpracování obrázků.
@@ -227,8 +223,3 @@ Připravený na další krok? Zkuste přidat rozhraní příkazové řádky, aby
 Šťastné programování a ať vaše konverze vždy skončí dříve, než vám zchladne káva!
 
 ![ilustrace vytvoření png z html](image.png "Diagram ukazující paralelní konverzní pipeline pro vytvoření PNG z HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

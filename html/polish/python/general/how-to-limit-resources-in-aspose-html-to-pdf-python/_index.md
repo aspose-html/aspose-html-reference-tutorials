@@ -50,10 +50,6 @@ title: Jak ograniczyć zasoby w Aspose HTML do PDF (Python)
 url: /pl/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć zasoby w Aspose HTML do PDF (Python)
 
 Zastanawiałeś się kiedyś **jak ograniczyć zasoby** przy zamienianiu rozległej strony internetowej w schludny PDF? Nie jesteś sam — wielu programistów napotyka problemy, gdy zewnętrzne CSS, obrazy lub skrypty rozprzestrzeniają się głębiej niż oczekiwano, zwiększając rozmiar pliku lub nawet powodując niepowodzenia konwersji.  
@@ -77,7 +73,7 @@ W tym przewodniku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia pr
 Na początek. Jeśli jeszcze tego nie zrobiłeś, pobierz pakiet z PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Użyj wirtualnego środowiska (`python -m venv venv`), aby izolować zależności. Zapobiega to konfliktom wersji, szczególnie gdy pracujesz z wieloma bibliotekami PDF.
@@ -258,11 +254,6 @@ Gotowy na kolejny krok? Spróbuj eksperymentować z różnymi wartościami głę
 
 Masz pytania lub trudną witrynę, która nie chce współpracować? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
-
-
-![Diagram ilustrujący, jak ograniczyć zasoby w konwersji Aspose HTML do PDF](image-placeholder.png)
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -270,8 +261,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do PDF przy użyciu Aspose.HTML – Pełny przewodnik manipulacji](/html/english/)
 - [Utwórz PDF z HTML przy użyciu Aspose.HTML dla Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

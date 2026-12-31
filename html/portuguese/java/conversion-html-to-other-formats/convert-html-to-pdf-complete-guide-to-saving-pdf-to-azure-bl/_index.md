@@ -23,10 +23,6 @@ title: Converter HTML para PDF – Guia Completo para Salvar PDF no Azure Blob
 url: /pt/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF – Guia Completo para Salvar PDF no Azure Blob
 
 Já precisou **converter HTML para PDF** e depois colocar o PDF diretamente no armazenamento Azure Blob? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao construir pipelines de relatórios, geradores de faturas ou exportadores de sites estáticos. A boa notícia? Com Aspose HTML Cloud você pode fazer isso em poucas linhas de Java — sem precisar de bibliotecas PDF locais.
@@ -151,8 +147,6 @@ Se o tamanho for zero, verifique novamente o caminho do HTML de origem e o `PdfS
 * **Múltiplos contêineres** – Você pode ler de um contêiner e gravar em outro passando nomes de contêiner diferentes para `AzureBlobSource` e `AzureBlobTarget`.
 * **Implantação serverless** – Este código se encaixa bem em uma Azure Function. Basta expor os nomes dos contêineres e a string de conexão como variáveis de ambiente, e deixar a função ser acionada por um novo blob HTML.
 
-![converter html para pdf usando Aspose e Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "converter html para pdf usando Aspose e Azure Blob")
-
 *Texto alternativo da imagem:* **converter html para pdf usando Aspose e Azure Blob**
 
 ## Conclusão
@@ -162,8 +156,3 @@ Agora você tem um padrão completo e pronto para produção para **converter ht
 Qual o próximo passo? Experimente trocar `PdfSaveOptions` por `ImageSaveOptions` para gerar PNGs em vez de PDFs, ou conecte a função a um gatilho Azure Event Grid para que cada novo arquivo HTML seja convertido automaticamente. O céu é o limite quando você combina armazenamento em nuvem com conversão sob demanda.
 
 Feliz codificação, e sinta‑se à vontade para deixar um comentário se encontrar algum problema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose.HTML के साथ HTML को क्वेरी कैसे 
 url: /hi/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML क्वेरी कैसे करें – पूर्ण Java गाइड
 
 क्या आपने कभी सोचा है **how to query html** जब आपको पेज से विशिष्ट तत्व निकालने हों? शायद आप एक स्क्रैपर, एक टेस्ट हार्नेस बना रहे हैं, या सिर्फ एक आंतरिक पोर्टल में इमेज टैग्स को वैलिडेट करना चाहते हैं। मेरे अनुभव में सबसे आसान तरीका है कि एक मजबूत लाइब्रेरी को भारी काम करने दें, और **Aspose.HTML for Java** इस काम में पूरी तरह फिट बैठती है।  
@@ -177,8 +173,3 @@ for (int i = 0; i < xpathImages.getLength(); i++) {
 यदि आपको यह गाइड उपयोगी लगा, तो इसे शेयर करें, टिप्पणी छोड़ें, या Aspose.HTML के अन्य टॉपिक्स जैसे DOM मॉडिफ़िकेशन या PDF रेंडरिंग देखें। क्वेरींग का आनंद लें!  
 
 ![HTML क्वेरी का उदाहरण](/images/aspose-html-query.png "HTML क्वेरी का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#でHTMLをPNGにレンダリングする – 完全ステップバイ�
 url: /ja/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PNG にレンダリングする – 完全ステップバイステップガイド
 
 HTML を PNG に **レンダリング**したいけど、どのライブラリを選べばいいか分からないことはありませんか？サムネイルやメールプレビュー、PDF への変換など、ライブウェブページから画像を生成したい開発者は多くいます。朗報です！Aspose.HTML を使えば、数行のコードでウェブページを画像に変換でき、背景色や画像サイズ、テキストの描画方法まで細かく制御できます。
@@ -147,8 +143,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 プログラムを実行したら `output/page.png` を開いてください。`https://example.com` の 1024 × 768 ピクセルの忠実なスナップショットが白い背景で表示されます。画像がぼやけている場合は、サイズを大きくするか `renderingOptions.DpiX`/`DpiY` で DPI を上げてください。
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---
@@ -183,8 +177,3 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 ぜひ試してみてください：サイズを調整したり、別の URL を指定したり、JPEG で出力したり。PDF、SVG、マルチページ TIFF でも同様のパターンでレンダラークラスを差し替えるだけで対応できます。
 
 問題が発生したり、ヘッドレス JavaScript 実行など高度なシナリオを試したい場合は、Aspose の公式ドキュメントを参照するか、下のコメント欄に質問を残してください。快適なレンダリングをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

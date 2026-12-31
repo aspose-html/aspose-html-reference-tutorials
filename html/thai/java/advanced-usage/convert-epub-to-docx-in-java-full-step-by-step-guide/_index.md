@@ -45,10 +45,6 @@ title: แปลง EPUB เป็น DOCX ด้วย Java – คู่มื
 url: /th/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง EPUB เป็น DOCX ด้วย Java – คู่มือเต็มขั้นตอน
 
 เคยสงสัย **วิธีแปลงไฟล์ EPUB** ให้เป็นเอกสาร Word ที่แก้ไขได้โดยไม่เสียรูปแบบเดิมหรือไม่? คุณไม่ได้อยู่คนเดียว ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการ **แปลง EPUB เป็น DOCX** ด้วย Aspose.HTML for Java พร้อมแสดงวิธี **เพิ่มการแบ่งหน้าใน docx** เพื่อให้แต่ละบทเริ่มต้นบนหน้าใหม่ เมื่อเสร็จสิ้นคุณจะได้โปรแกรม Java ที่พร้อมรันเพื่อแปลง e‑book ใด ๆ ให้เป็นไฟล์ Word ที่เรียบร้อย—เหมาะสำหรับการแก้ไข, การเผยแพร่ หรือการเก็บรักษา
@@ -63,8 +59,6 @@ url: /th/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guid
 - IDE หรือโปรแกรมแก้ไขข้อความ (IntelliJ IDEA, Eclipse, VS Code… ใดก็ได้)
 
 เท่านี้แค่นั้น ไม่ต้องใช้เครื่องมือ PDF ขนาดใหญ่, ไม่ต้องอัตโนมัติ Office, และไม่ต้องกังวลเรื่องลิขสิทธิ์—Aspose.HTML for Java จะจัดการส่วนที่หนักให้คุณเอง
-
-![ตัวอย่างการแปลง epub เป็น docx](https://example.com/convert-epub-to-docx.png "ภาพหน้าจอของโค้ด Java ที่แปลง EPUB เป็น DOCX")
 
 *ข้อความแทนภาพ: ตัวอย่างการแปลง epub เป็น docx แสดงโค้ด Java และไฟล์ผลลัพธ์*
 
@@ -222,8 +216,3 @@ mvn clean compile exec:java -Dexec.mainClass=EpubToDocx
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/english/java/converting-epub-to-xps/)
 - [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

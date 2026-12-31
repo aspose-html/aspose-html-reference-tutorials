@@ -23,10 +23,6 @@ title: C#에서 HTML을 압축하는 방법 – 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 압축하기 – 단계별 가이드
 
 무거운 서드파티 도구 없이 **HTML 파일을 압축하는 방법**이 궁금하셨나요? 작은 웹 스크래퍼를 만들었거나, 정적 사이트를 오프라인 사용을 위해 하나의 번들로 배포해야 할 때가 있을 겁니다. 이런 경우 Aspose.HTML과 .NET 내장 ZIP 지원을 결합하면 놀라울 정도로 간단하게 해결할 수 있습니다.  
@@ -275,8 +271,3 @@ C#과 Aspose.HTML을 활용해 **HTML을 ZIP으로 압축**하는 방법을 단�
 다음에는 전체 정적 사이트를 패키징해 보거나, 다양한 압축 레벨을 실험하거나, CI 파이프라인에 통합해 문서를 자동으로 오프라인 배포용 번들로 만드는 작업을 시도해 보세요. 이제 여러분이 가진 코드는 탄탄한 기반이 될 것입니다.
 
 행복한 코딩 되세요, 그리고 문제가 생기면 언제든 댓글로 알려 주세요! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

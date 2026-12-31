@@ -70,10 +70,6 @@ url: /id/java/advanced-usage/dom-mutation-observer-observing-node-additions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan elemen ke body dengan Aspose.HTML untuk Java menggunakan pengamat mutasi DOM
 
 Jika Anda seorang pengembang Java yang perlu **append element to body** sambil memantau setiap perubahan yang terjadi di DOM, Anda berada di tempat yang tepat. Aspose.HTML untuk Java memudahkan **create HTML document Java** objek, melampirkan Mutation Observer, dan bereaksi secara instan ketika node ditambahkan, dihapus, atau diubah. Dalam tutorial langkah‑demi‑langkah ini kami akan membahas seluruh proses—dari menyiapkan dokumen hingga **disconnect mutation observer** secara bersih—sehingga Anda dapat memantau perubahan DOM dengan percaya diri dalam aplikasi Java Anda.
@@ -219,9 +215,9 @@ A: Panggil `observer.disconnect()` (Langkah 5) dan, jika Anda membuat `HTMLDoc
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-03  
+**Diuji Dengan:** Aspose.HTML for Java 24.11  
+**Penulis:** Aspose  
 **Related resources:** [forum Aspose.HTML](https://forum.aspose.com/) | [dokumentasi Aspose.HTML untuk Java](https://reference.aspose.com/html/java/)
 
 ## Tutorial Terkait
@@ -229,11 +225,3 @@ A: Panggil `observer.disconnect()` (Langkah 5) dan, jika Anda membuat `HTMLDoc
 - [Mutation Observer Lanjutan dengan Aspose.HTML untuk Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Menangani Peristiwa Muat Dokumen di Aspose.HTML untuk Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
 - [Membuat Dokumen HTML dari String di Aspose.HTML untuk Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

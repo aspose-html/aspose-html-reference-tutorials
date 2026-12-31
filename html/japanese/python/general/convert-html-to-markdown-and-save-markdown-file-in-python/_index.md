@@ -55,10 +55,6 @@ title: HTML を Markdown に変換し、Python で Markdown ファイルを保�
 url: /ja/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換し、Python で Markdown ファイルを保存する
 
 HTML を **convert HTML to markdown** する必要がある場合、このガイドでは完全に実行可能なソリューションを示します。外部リソースの処理を有効にする方法と、Python 環境から離れることなく **save markdown file** を行う方法が正確に分かります。ブログの移行、ドキュメントの生成、または静的サイトパイプラインの構築など、以下の手順は **html to markdown python** ワークフロー全体をカバーしています。
@@ -79,7 +75,7 @@ Aspose.HTML の事前知識は不要です—Python 3 が動作する環境さ
 開始する前に、以下が揃っていることを確認してください：
 
 * Python 3.8 以上がインストールされていること  
-* Aspose.HTML パッケージをダウンロードするためのインターネット接続（`pip install aspose-html`）  
+* Aspose.HTML パッケージをダウンロードするためのインターネット接続（`pip install aspose-html-net`）  
 * 変換したい HTML ファイル（例：`sample.html`）  
 
 多数のファイルを処理する予定がある場合は、コードを関数や CLI スクリプトでラップすることを検討してください—このチュートリアルは分かりやすさのために単一の変換に焦点を当てています。
@@ -91,7 +87,7 @@ Aspose.HTML の事前知識は不要です—Python 3 が動作する環境さ
 変換 API は `aspose.html` パッケージにあります。一度インストールしたら、使用するクラスをインポートします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -207,8 +203,3 @@ print(html_from_md[:200])
 - [HTML を Markdown に変換 – ステップバイステップ Python ガイド](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [Python で HTML を Markdown に変換 – 完全ガイド](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [Python で HTML を Markdown に変換 – Aspose.HTML で HTML を Markdown として保存](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Crear PDF a partir de HTML con hilos de Java – Guía completa
 url: /es/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF a partir de HTML con hilos de Java – Guía completa
 
 ¿Alguna vez necesitaste **crear PDF a partir de HTML** pero te sentiste atascado viendo cómo una conversión monohilo avanza lentamente? No estás solo. En muchos escenarios de aplicaciones web tienes docenas de informes HTML que deben convertirse en PDFs a velocidad relámpago, y un solo hilo de conversión simplemente no es suficiente.
@@ -289,8 +285,3 @@ public class ParallelPdfConverter {
 ## Conclusión
 
 Acabamos de mostrar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

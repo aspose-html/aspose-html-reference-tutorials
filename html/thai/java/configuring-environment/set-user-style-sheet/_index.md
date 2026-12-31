@@ -15,10 +15,6 @@ url: /th/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -146,13 +142,6 @@ A: คุณสมบัติที่ไม่รองรับจะถู�
 **Q: Can I convert HTML to formats other than PDF?**  
 A: ใช่, Aspose.HTML รองรับการแปลงเป็น XPS, TIFF, PNG, JPEG และอื่น ๆ โดยใช้คลาส `SaveOptions` ที่เหมาะสม.
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-04-05  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  

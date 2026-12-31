@@ -24,10 +24,6 @@ title: Buat teks kanvas – Panduan Lengkap untuk Menampilkan Teks pada Gambar
 url: /id/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat teks kanvas – Panduan Rendering Lengkap
 
 Pernah perlu **membuat teks kanvas** tetapi tidak yakin bagaimana cara mendapatkan glyph yang tajam di setiap platform? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika teks mereka terlihat buram di Linux, terutama saat mengonversi HTML menjadi gambar.  
@@ -228,8 +224,3 @@ Jika Anda menemukan kejanggalan atau memiliki ide untuk ekstensi, tinggalkan kom
 ---  
 
 *Gambar yang menggambarkan kanvas dengan teks tajam (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

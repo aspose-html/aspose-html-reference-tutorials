@@ -36,10 +36,6 @@ title: 如何在 Java 中使用 Aspose.HTML 跟随 HTML PDF 教程
 url: /zh/java/conversion-html-to-other-formats/how-to-follow-an-html-pdf-tutorial-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF 教程：在 Java 中使用 Aspose.HTML 将 HTML 转换为 PDF
 
 在寻找适用于 Java 的 **html pdf tutorial** 吗？本指南展示了如何使用 Aspose.HTML 库通过一次 API 调用 **convert html to pdf**。完成本教程后，您将能够以编程方式 **generate pdf from html** 文件，而无需额外的转换工具。
@@ -249,8 +245,3 @@ if (pdfFile.exists() && pdfFile.length() > 0) {
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

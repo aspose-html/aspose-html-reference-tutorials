@@ -23,10 +23,6 @@ title: Jak pobrać CSS w Javie – używając querySelector i stylu obliczonego
 url: /pl/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać CSS w Javie – przy użyciu querySelector i Computed Style
 
 Zastanawiałeś się kiedyś **jak uzyskać CSS** z węzła HTML podczas pisania kodu w Javie? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują rzeczywistego renderowanego stylu — na przykład ostatecznego `color` elementu `<p>`, który ma kilka kaskadowych reguł. Dobre wieści? Dzięki Aspose.HTML możesz zapytać DOM, poprosić silnik o *computed* style i wyciągnąć dokładnie to, czego potrzebujesz.
@@ -203,8 +199,3 @@ Aspose.HTML dąży do renderowania zgodnego ze standardami, jednak subtelne ró�
 Omówiliśmy **jak uzyskać CSS** w Javie przy użyciu Aspose.HTML, przedstawiliśmy pełny przepływ pracy **query selector java** i pokazaliśmy, jak **uzyskać computed style** oraz odczytać dowolną właściwość. Mając ten wzorzec, wyodrębnianie CSS z HTML staje się banalne — nie musisz już zgadywać, która reguła wygrywa w kaskadzie.
 
 Wypróbuj to, zmodyfikuj selektor, pobierz różne właściwości i szybko zobaczysz, dlaczego to podejście jest najczęściej wybierane do inspekcji stylów po stronie serwera. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

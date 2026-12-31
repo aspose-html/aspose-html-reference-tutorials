@@ -24,10 +24,6 @@ title: Πώς να ενεργοποιήσετε το antialiasing σε C# – Π
 url: /el/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να ενεργοποιήσετε το antialiasing σε C# – Πλήρης Οδηγός Στυλ Γραμματοσειράς
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** όταν σχεδιάζετε κείμενο σε μια εφαρμογή .NET; Δεν είστε οι μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το UI τους φαίνεται σκαλισμένο σε οθόνες υψηλής ανάλυσης (high‑DPI), και η λύση συχνά κρύβεται πίσω από μερικές εναλλαγές ιδιοτήτων. Σε αυτόν τον οδηγό θα περάσουμε βήμα-βήμα τις ακριβείς ενέργειες για να ενεργοποιήσετε το antialiasing, **πώς να εφαρμόσετε έντονη γραφή**, και ακόμη **πώς να χρησιμοποιήσετε hinting** ώστε οι οθόνες χαμηλής ανάλυσης να φαίνονται καθαρές. Στο τέλος θα μπορείτε να **ορίσετε το στυλ γραμματοσειράς προγραμματιστικά** και να συνδυάσετε **πολλαπλά στυλ γραμματοσειράς** χωρίς καμιά δυσκολία.
@@ -253,8 +249,3 @@ public class FullStyleDemo : Form
 - Προσθέσετε **UI ελεγχόμενο από τον χρήστη** (checkboxes για antialiasing/hinting) ώστε να δείτε την επίδραση σε πραγματικό χρόνο.
 
 Μη διστάσετε να τροποποιήσετε την κλάση `TextOptions`, να αλλάξετε γραμματοσειρές, ή να ενσωματώσετε αυτή τη λογική σε μια εφαρμογή WPF ή WinUI. Οι αρχές παραμένουν οι ίδιες: ορίστε το
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

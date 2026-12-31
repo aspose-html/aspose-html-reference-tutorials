@@ -68,10 +68,6 @@ title: Hogyan iteráljunk a NodeList-en Java-ban az Aspose HTML használatával
 url: /hu/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan iteráljunk a NodeList-en Java-ban az Aspose HTML használatával
 
 Gondoltad már valaha, **hogyan használjuk az Aspose-t** az HTML katalógus adatainak kinyerésére anélkül, hogy egyedi elemzőt írnál? Nem vagy egyedül. A legtöbb Java fejlesztő akadályba ütközik, amikor egy HTML fájlt kell lekérdezni XPath 3.1‑el, különösen, ha a cél a **get element text java** konkrét csomópontokhoz.  
@@ -137,7 +133,7 @@ Mentsd el a következő kódrészletet `catalog.html`‑ként egy `YOUR_DIRECTOR
 
 ## Hogyan használjuk az Aspose HTML-t a dokumentum betöltéséhez és szűréséhez
 
-Ez a cím pontosan a **elsődleges kulcsszót** tartalmazza, ahol az SEO szabályok megkövetelik. Alább a folyamatot apró lépésekre bontjuk, mindegyik saját alfejezettel, amely természetesen egy **másodlagos kulcsszót** tartalmaz.
+Alább a folyamatot apró lépésekre bontjuk, mindegyik saját alfejezettel, amely természetesen egy **másodlagos kulcsszót** tartalmaz.
 
 ### Hogyan állítsuk be az Aspose HTML for Java-t
 
@@ -285,8 +281,6 @@ A: Igen. A `NodeList` iterálása után minden árat egy `StringBuilder`‑be í
 
 Ha érdekel a **how to filter xml** a numerikus értékeken túl, nézd meg az Aspose hivatalos dokumentációját az XPath függvényekről. Ez egy igazi kincsesbánya a példákkal, amelyek kiegészítik a most bemutatottakat.
 
-![Aspose HTML használata Java-ban példa](https://example.com/images/aspose-java-xpath.png "Aspose HTML használata Java-ban – vizuális áttekintés")
-
 [Aspose HTML használata Java-ban példa](https://example.com/images/aspose-java-xpath.png "Aspose HTML használata Java-ban – vizuális áttekintés")
 
 *A fenti diagram a dokumentum betöltésétől a szűrt árak kiírásáig mutatja a folyamatot.*
@@ -300,10 +294,3 @@ Ha érdekel a **how to filter xml** a numerikus értékeken túl, nézd meg az A
 - [Iterálj Nodelist Java-ban HTML olvasás és kép src lekérése](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [XPath használata Java-ban HTML olvasás és szöveg kinyerése](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Aspose HTML használata Java-ban Teljes XPath szűrési útmutató](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Comment télécharger des icônes avec Python – Guide complet
 url: /fr/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment télécharger des icônes avec Python – Guide complet
 
 Vous vous êtes déjà demandé **comment télécharger des icônes** depuis un site web sans devoir faire un clic droit sur chacune d’elles ? Vous n'êtes pas le seul. Que vous construisiez un outil d’audit de marque ou que vous vouliez simplement une copie locale de chaque favicon que vous rencontrez, maîtriser cette tâche vous fait gagner du temps et des frappes.
@@ -52,8 +48,6 @@ Dans ce tutoriel, nous allons parcourir **comment télécharger des icônes** à
 - Aucun paquet externe requis, mais `beautifulsoup4` peut rendre les choses plus fluides si vous le préférez (optionnel)
 
 Vous avez tout ça ? Super—plongeons‑y.
-
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
 
 ---
 
@@ -246,8 +240,3 @@ Des questions ou envie de partager un cas d’utilisation intéressant ? Laiss
 - [Comment modifier l'arbre du document HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Comment convertir HTML en PDF Java – En utilisant Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

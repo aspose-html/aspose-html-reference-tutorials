@@ -25,10 +25,6 @@ title: Lettertype stijl programmatically toepassen – Snelle C#-gids
 url: /nl/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype‑stijl programmatically toepassen – Snelle C#‑gids
 
 Heb je ooit **lettertype‑stijl** moeten toepassen op een UI‑element, maar wist je niet waar te beginnen? Je bent niet de enige—de meeste ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst met dynamische tekstopmaak spelen. Het goede nieuws? Over een paar minuten weet je precies hoe je het uiterlijk van een label wijzigt, onderstreping van tekst verwijdert en vetgedrukte tekst programmatically instelt zonder eindeloos door documentatie te zoeken.
@@ -232,10 +228,3 @@ Wat nu? Probeer deze aanpak te combineren met door de gebruiker gedreven instell
 Als je deze **tekst‑opmaak‑tutorial** nuttig vond, laat dan een reactie achter of deel je eigen variaties. Happy coding, en moge je UI er altijd precies uitzien zoals jij het wilt! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

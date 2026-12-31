@@ -22,10 +22,6 @@ title: Převod HTML na řetězec v C# s Aspose.HTML – kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/convert-html-to-string-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na řetězec v C# – Kompletní tutoriál Aspose.HTML
 
 Už jste někdy potřebovali **convert HTML to string** za běhu, ale nebyli jste si jisti, které API vám poskytne čisté a paměťově efektivní výsledky? Nejste v tom sami. V mnoha webových aplikacích—šablony e‑mailů, generování PDF nebo odpovědi API—se vám může stát, že budete muset vzít DOM, převést jej na řetězec a odeslat ho dál.  
@@ -271,8 +267,3 @@ To je síla dobře strukturovaného **asp html tutorial**: málo kódu, hodně f
 ---
 
 *Šťastné kódování! Pokud narazíte na nějaké problémy při **write html to stream** nebo **generate html programmatically**, zanechte komentář níže. Rád vám pomohu s řešením.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

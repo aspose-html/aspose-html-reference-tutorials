@@ -57,10 +57,6 @@ title: Jak nastavit max_handling_depth v Aspose.HTML Python – Kompletní prův
 url: /cs/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit max_handling_depth v Aspose.HTML pro Python – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak nastavit max_handling_depth** při načítání obrovského HTML souboru pomocí Aspose.HTML v Pythonu? Nejste v tom sami. Velké stránky mohou obsahovat hluboce vnořené zdroje – například nekonečné iframe, importy stylů nebo fragmenty generované skripty – které mohou způsobit, že váš parser poběží donekonečna nebo spotřebuje příliš mnoho paměti.
@@ -79,7 +75,7 @@ Předchozí zkušenosti s Aspose.HTML nejsou vyžadovány – stačí zákla
 ## Požadavky
 
 1. Python 3.8 nebo novější nainstalovaný na vašem počítači.  
-2. Balíček Aspose.HTML pro Python via .NET (`aspose-html`) nainstalovaný (`pip install aspose-html`).  
+2. Balíček Aspose.HTML pro Python via .NET (`aspose-html`) nainstalovaný (`pip install aspose-html-net`).  
 3. Ukázkový HTML soubor (např. `big_page.html`), který obsahuje vnořené zdroje, jež chcete kontrolovat.  
 
 Pokud už máte vše připravené, skvělé – ponořme se do toho.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/english/java/message-handling-networking/)
 - [Jak přidat handler v Aspose.HTML pro Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

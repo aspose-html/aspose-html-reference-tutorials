@@ -22,10 +22,6 @@ title: Java에서 HTML 로드하는 방법 – 단계별 가이드
 url: /ko/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 로드하기 – 완전 프로그래밍 가이드
 
 Ever wondered **how to load HTML** in a Java application without pulling your hair out? You’re not the only one. Most developers hit a wall when they need to read a static page, pull out a few links, or count how many images are present. The good news? With Aspose.HTML you can do all that—and more—in just a handful of lines.
@@ -39,8 +35,6 @@ In this tutorial we’ll walk through loading an HTML file, selecting elements w
 - A sample HTML file (`sample.html`) placed in a folder you can reference, e.g. `C:/myproject/resources/`.
 
 If you’re comfortable with a basic IDE like IntelliJ IDEA or Eclipse, you’re set. Otherwise, a simple `javac`/`java` command line will do the trick.
-
-![how to load html example](placeholder.png){alt="HTML 로드 예시"}
 
 ## HTML 로드 및 내용 접근 방법
 
@@ -198,8 +192,3 @@ We’ve covered **how to load HTML** with Aspose.HTML, demonstrated **select ele
 Ready for the next step? Try adding a routine that rewrites every `src` attribute to point to a CDN, or build a tiny site‑map generator that walks the DOM depth‑first. The sky’s the limit once you’ve mastered the basics.
 
 If you found this guide helpful, give it a share, drop a comment with your own use‑case, or explore Aspose’s other HTML manipulation features like PDF conversion or screenshot generation. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 C# 中將 HTML 渲染為圖像 – 完整逐步指南
 url: /zh-hant/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為圖像 – 完整 C# 教程
 
 是否曾經需要 **render HTML to image** 卻不確定該選擇哪個函式庫？你並非唯一遇到此情況的人。在許多網頁自動化或報告情境中，你會得到一個即時的網頁，想要將其存檔為 PNG、JPEG，甚至 BMP。好消息是 Aspose.HTML 讓這變得輕而易舉，只需幾行程式碼即可 **convert webpage to PNG**。
@@ -274,8 +270,3 @@ foreach (var url in urls)
 ---
 
 ![已渲染頁面的螢幕截圖，顯示 render html to image 的結果](/images/render-html-to-image-example.png "render html to image 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

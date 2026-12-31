@@ -7,10 +7,6 @@ weight: 25
 url: /id/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java
 
 ## Perkenalan
@@ -65,9 +61,3 @@ Pelajari cara mengatur user agent khusus di Java untuk memuat halaman web dalam 
 
 ### [Mengambil Data API di Java dengan Aspose.HTML - Panduan Lengkap](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Pelajari cara mengambil data API menggunakan Java dan Aspose.HTML dalam panduan lengkap ini.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

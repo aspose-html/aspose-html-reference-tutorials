@@ -22,10 +22,6 @@ title: معالج الموارد المخصص في C# – تحميل HTML وحف
 url: /ar/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص – تحميل HTML من URL وحفظ HTML كملف ZIP
 
 هل احتجت يوماً إلى **معالج موارد مخصص** لسحب صفحة حية، وتخزين كل صورة، سكريبت، وملف نمط، ثم شحن كل ذلك كملف ZIP مرتب؟ لست وحدك. في العديد من مشاريع الأتمتة—مثل القارئات غير المتصلة، أدوات الأرشفة، أو مجموعات الاختبار—تريد **تحميل HTML من URL**، التقاط كل الأصول الخارجية، ثم **حفظ HTML كملف ZIP** دون لمس القرص.  
@@ -210,8 +206,3 @@ class Program
 الخطوات التالية؟ جرّب استبدال `MemoryStream` بتدفق يعتمد على ملف للتعامل مع المواقع الضخمة، أو استكشف `HtmlSaveOptions` لتخصيص تخطيط الإخراج. قد ترغب أيضاً في استكشاف قدرات تحويل PDF في Aspose.HTML إذا احتجت إلى **تحميل HTML مع الموارد** كملف PDF بدلاً من ZIP.
 
 برمجة سعيدة، ولتظل أرشيفاتك دائماً مرتبة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

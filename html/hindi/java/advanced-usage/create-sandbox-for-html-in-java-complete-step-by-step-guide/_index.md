@@ -65,10 +65,6 @@ title: जावा में HTML के लिए सैंडबॉक्स 
 url: /hi/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create sandbox for HTML in Java – Complete Step‑by‑Step Guide
 
 क्या आपको कभी **HTML के लिए सैंडबॉक्स बनाना** Java एप्लिकेशन में ज़रूरी लगा, लेकिन मालिशियस स्क्रिप्ट्स को दूर रखने का तरीका नहीं पता था? आप अकेले नहीं हैं। आधुनिक वेब‑सेंटरिक Java एप्स में, थर्ड‑पार्टी HTML को बिना उचित अलगाव के लोड करना समस्याओं का कारण बन सकता है।  
@@ -266,8 +262,3 @@ Document loaded with CSP enforcement.
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

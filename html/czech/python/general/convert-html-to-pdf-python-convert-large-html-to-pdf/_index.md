@@ -44,10 +44,6 @@ title: Převod HTML na PDF v Pythonu – převod velkého HTML na PDF
 url: /cs/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # převod html do pdf python – kompletní průvodce
 
 Pokud potřebujete **convert html to pdf python** pro web‑report nebo fakturu, tento průvodce vám ukáže, jak to provést pomocí Aspose.HTML. Když zdrojový dokument obsahuje mnoho vnořených zdrojů, také se naučíte **convert large html to pdf** aniž byste vyčerpali paměť nebo narazili na limity rekurze.
@@ -58,7 +54,7 @@ V následujících sekcích uvidíte kompletní spustitelný skript, pochopíte,
 
 - Nainstalovaný Python 3.8 nebo novější  
 - Aktivní licence Aspose.HTML pro Python (nebo zkušební verze)  
-- Nainstalovaný balíček `aspose-html` (`pip install aspose-html`)  
+- Nainstalovaný balíček `aspose-html` (`pip install aspose-html-net`)  
 - Složka, která obsahuje HTML soubor, který chcete převést (např. `big.html`)  
 
 Tyto požadavky zajišťují, že kód běží na Windows, macOS nebo Linuxu bez další konfigurace.
@@ -69,7 +65,7 @@ Nejprve nainstalujte knihovnu a importujte třídy, které provádějí konverzi
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

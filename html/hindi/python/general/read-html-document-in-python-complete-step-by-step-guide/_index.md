@@ -37,10 +37,6 @@ title: Python में HTML दस्तावेज़ पढ़ें – प
 url: /hi/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML दस्तावेज़ पढ़ें – पूर्ण चरण‑दर‑चरण गाइड
 
 यदि आपको **Python में HTML दस्तावेज़ पढ़ना** है, तो यह ट्यूटोरियल आपको ठीक‑ठीक बताता है कि इसे कैसे करें। चाहे आप Python में HTML फ़ाइल को पार्स करना चाहते हों, वेबसाइट से HTML प्राप्त करना चाहते हों, या डेटा निष्कर्षण के लिए Python में HTML लोड करना चाहते हों, नीचे दिया गया समाधान सभी सामान्य परिदृश्यों को कवर करता है।
@@ -267,8 +263,3 @@ python example.py
 - [फ़ाइल से HTML दस्तावेज़ लोड करना Aspose.HTML for Java में](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को संपादित करना](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ को फ़ाइल में सहेजना](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

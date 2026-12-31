@@ -50,10 +50,6 @@ title: Преобразование HTML в изображение с Aspose.HTM
 url: /ru/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в изображение с помощью Aspose.HTML – Полное руководство
 
 Когда‑нибудь вам нужно было **преобразовать HTML в изображение**, но вы не были уверены, какие настройки обеспечивают чёткий текст на любой платформе? Вы не одиноки. В этом руководстве мы пройдёмся по созданию параметров изображения, настройке рендеринга текста и даже **как отключить хинтинг**, чтобы результат точно соответствовал вашему дизайну пиксель‑в‑пиксель.
@@ -294,8 +290,3 @@ HtmlRenderer.Render(url, device);
 - [Как преобразовать HTML в PNG с помощью Aspose – Полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Как использовать Aspose для преобразования HTML в PNG – Пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Как преобразовать HTML в PNG – Полное руководство на C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

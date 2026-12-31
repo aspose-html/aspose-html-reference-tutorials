@@ -50,10 +50,6 @@ title: 在 Python 中將 HTML 轉換為 DOCX – 將 HTML 匯出為 PNG
 url: /zh-hant/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 於 Python 中將 HTML 轉換為 DOCX – 匯出 HTML 為 PNG
 
 Ever needed to **將 html 轉換為 docx** but weren't sure how to do it in Python? You're not alone—many developers also want to **匯出 html 為 png** for quick thumbnails or email previews. In this tutorial we'll walk through the complete, runnable solution using Aspose.HTML, covering everything from installing the library to handling edge‑cases like missing images or large files.
@@ -76,7 +72,7 @@ If any of these sound unfamiliar, pause here and set them up; the rest of the tu
 First things first—install the package from PyPI. Open your terminal (or command prompt) and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv`) to keep dependencies isolated. This prevents version clashes with other projects.
@@ -188,8 +184,6 @@ Aspose.HTML offers a rich set of knobs you can turn:
 | `ConversionOptions().preserve_fonts` | 在 DOCX 中嵌入字型 | 確保文件在任何機器上外觀相同 |
 | `ConversionOptions().pdf_compliance` | 對 DOCX/PNG 不適用，但對 PDF 有用 | 若之後需要匯出為 PDF |
 
-
-
 ## 接下來該學什麼？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -197,8 +191,3 @@ The following tutorials cover closely related topics that build on the technique
 - [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

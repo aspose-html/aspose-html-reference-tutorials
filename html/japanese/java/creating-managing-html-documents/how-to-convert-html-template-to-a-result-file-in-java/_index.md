@@ -44,10 +44,6 @@ title: JavaでHTMLテンプレートを結果ファイルに変換する方法
 url: /ja/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLテンプレートを結果ファイルに変換する方法
 
 最終的なHTMLファイルに**HTMLテンプレートを変換**する必要がある場合、このガイドで手順を示します。JSONデータソースの読み込み、テンプレートへの添付、そして数行のJavaコードで**テンプレートからHTMLを生成**する方法を順に説明します。
@@ -282,8 +278,3 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 - [JavaでHTMLドキュメントを作成 – JSONを取得してコンテンツを生成](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [JavaでHTMLをPDFに変換する方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java を使用してHTMLを文字列に変換](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

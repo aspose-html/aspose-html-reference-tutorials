@@ -34,10 +34,6 @@ url: /el/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε προσαρμοσμένο χειριστή σχήματος με το Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -171,20 +167,12 @@ A: Μπορείτε να λάβετε υποστήριξη επισκεπτόμ�
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-14  
+**Δοκιμή με:** Aspose.HTML for Java (latest)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Προσαρμοσμένο Φίλτρο Σχήματος και Διαχείριση Μηνυμάτων στο Aspose.HTML για Java](/html/java/custom-schema-message-handling/)
 - [Πώς να Φιλτράρετε HTML Χρησιμοποιώντας Προσαρμοσμένο Φίλτρο Σχήματος (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Διαχείριση Μηνυμάτων και Δικτύωση στο Aspose.HTML για Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีแยกวิเคราะห์ HTML ด้วย Java �
 url: /th/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแยกวิเคราะห์ HTML Java – โหลด, คิวรี & นับองค์ประกอบ
 
 เคยสงสัย **how to parse HTML Java** หรือไม่เมื่อคุณต้องการดึงข้อมูลสินค้า หรือวิเคราะห์หน้าเว็บ? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อต้องอ่านไฟล์ HTML แบบคงที่และดึงเอาส่วนที่ต้องการออกมา  
@@ -172,8 +168,3 @@ Aspose.HTML มี parser ที่ยืดหยุ่นซึ่งแก้
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์, ให้กดไลค์, แชร์ให้เพื่อนร่วมทีม, หรือแสดงความคิดเห็นด้านล่างพร้อมกรณีการใช้งานของคุณ. ขอให้สนุกกับการแยกวิเคราะห์!
 
 ![ตัวอย่างการแยกวิเคราะห์ HTML Java](/images/how-to-parse-html-java.png)<!-- alt: how to parse html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

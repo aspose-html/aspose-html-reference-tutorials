@@ -21,10 +21,6 @@ title: C#でHTMLを保存し、ファイルに書き込む方法
 url: /ja/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を保存し、ファイルに書き込む方法
 
 文字列や DOM オブジェクトから **HTML を保存する方法** を悩んだことはありませんか？ あなただけではありません。多くのデスクトップやサーバー側プロジェクトでは、HTML ドキュメントを永続化し、必要に応じて調整した後、別のシステムに渡す必要があります。良いニュースは、以下のスニペットが **HTML をファイルに書き込む** クリーンで再利用可能な方法を示し、さらに同じマークアップを PDF に変換する手順も案内してくれます。
@@ -233,8 +229,3 @@ htmlDoc.Save("YOUR_DIRECTORY/out.html", new HTMLSaveOptions());
 ぜひ挑戦してみてください。これであらゆる文書自動化ワークフローの堅実な基盤が手に入ります。質問や厄介なケースがあればコメントを残してください—ハッピーコーディング！
 
 ![HTML を保存する方法のイラスト](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

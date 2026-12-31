@@ -25,10 +25,6 @@ title: PDF'ye Yazı Tipi Gömme – Aspose HTML'den PDF'ye Tam Kılavuz (Java)
 url: /tr/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – Tam Aspose HTML'den PDF'ye Rehber (Java)
 
 Her zaman **embed fonts pdf**'ye ihtiyaç duydunuz mu, böylece belgeniz her cihazda aynı görünsün? Tek başınıza değilsiniz. İster yasal sözleşmeler gönderiyor olun, ister tasarım ağırlıklı bültenleri koruyor olun, ister uzun vadeli raporları arşivliyor olun, eksik fontlar bir kabus.
@@ -252,8 +248,3 @@ Java'da Aspose HTML dönüşümünü kullanarak **embed fonts pdf** yapmanız i�
 Bir deneyin, uyumluluk seviyesini ayarlayın veya kod parçacığını daha büyük bir belge‑oluşturma servisine entegre edin. Font gömme ve PDF çıktısını kontrol etme konusunda uzmanlaştığınızda, sınır yoktur.  
 
 Sorularınız veya ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

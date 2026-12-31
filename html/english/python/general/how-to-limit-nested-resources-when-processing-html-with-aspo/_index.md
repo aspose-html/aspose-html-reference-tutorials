@@ -59,10 +59,6 @@ title: How to limit nested resources when processing HTML with Aspose.HTML for P
 url: /python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to limit nested resources when processing HTML with Aspose.HTML for Python
 
 If you need to **limit nested resources** while rendering or converting HTML, this guide shows you the exact steps to configure Aspose.HTML for Python. Controlling the depth of resource handling prevents runaway recursion when a page includes many layers of CSS, JavaScript, or image references.
@@ -95,7 +91,7 @@ Below is a complete, runnable example that demonstrates the entire workflow:
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -228,17 +224,10 @@ From this point you can:
 
 Experiment with different depth values and observe how the loaded resource count changes. When you’re ready, integrate this pattern into your larger HTML conversion or rendering service to ensure predictable, safe, and efficient execution.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

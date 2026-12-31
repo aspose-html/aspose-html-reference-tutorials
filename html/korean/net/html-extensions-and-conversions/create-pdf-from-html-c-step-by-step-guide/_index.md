@@ -22,10 +22,6 @@ title: HTML에서 PDF 만들기 – C# 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 만들기 – C# 단계별 가이드
 
 HTML에서 **PDF를 만들** 필요가 있었지만, 어느 라이브러리가 깔끔한 타이포그래피와 페이지 크기에 대한 완전한 제어를 제공할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑투‑문서 파이프라인에서 가장 큰 골칫거리는 렌더링된 PDF가 브라우저 화면과 정확히 일치하도록 만드는 것입니다—특히 Linux에서는 힌팅이 텍스트 선명도에 큰 영향을 미칩니다.  
@@ -185,8 +181,3 @@ namespace HtmlToPdfDemo
 새로운 시도를 해보고 싶나요? 댓글로 공유하거나 아래 GitHub gist에 풀 리퀘스트를 남겨 주세요. 즐거운 코딩 되시고, 선명한 PDF를 마음껏 활용하세요!  
 
 ![HTML에서 PDF 만들기 예시](image.png "HTML에서 PDF 만들기 – 렌더링된 출력")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

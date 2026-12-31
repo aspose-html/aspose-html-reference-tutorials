@@ -33,10 +33,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ tags:
 title: PythonでHTMLをMarkdownに変換する：HTMLからMarkdownへのPythonガイド
 url: /ja/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでHTMLマークダウンを変換: html to markdown python ガイド
 
@@ -64,12 +58,12 @@ HTMLをMarkdownに変換することは、軽量なドキュメントやバー�
 | 要件 | 理由 |
 |------|------|
 | Python 3.8+ | Aspose.HTML SDK は最新の Python ランタイムを対象としています。 |
-| `aspose-html` パッケージ | `HTMLDocument`、`Converter`、`MarkdownSaveOptions` を提供します。`pip install aspose-html` でインストールしてください。 |
+| `aspose-html` パッケージ | `HTMLDocument`、`Converter`、`MarkdownSaveOptions` を提供します。`pip install aspose-html-net` でインストールしてください。 |
 | 変換対象のHTMLファイル | Markdown に変換したい元コンテンツです。 |
 | 出力フォルダーへの書き込み権限 | 生成された `.md` ファイルを保存するために必要です。 |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv venv`) を使用して依存関係を分離しましょう。
@@ -232,7 +226,6 @@ A: Markdown はすべてのHTML機能（例: 複雑なCSS）を表現できま�
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能をマスターしたり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -240,8 +233,3 @@ A: Markdown はすべてのHTML機能（例: 複雑なCSS）を表現できま�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

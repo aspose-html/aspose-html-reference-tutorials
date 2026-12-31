@@ -23,10 +23,6 @@ title: Cách Lưu HTML – Hướng Dẫn Toàn Diện Aspose HTMLDocument
 url: /vi/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML – Hướng Dẫn Toàn Diện Aspose HTMLDocument
 
 Bạn đã bao giờ tự hỏi **cách lưu html** từ một trang web đang hoạt động mà không phải sao chép mã nguồn thủ công chưa? Bạn không phải là người duy nhất—các nhà phát triển thường cần lưu trữ một trang, nhúng nó vào email, hoặc truyền nó tới một dịch vụ khác. Trong tutorial này, chúng ta sẽ đi qua một giải pháp sạch sẽ, từ đầu tới cuối, **tải html từ url**, sử dụng một **custom resource handler**, và cuối cùng **bắt các tài nguyên của trang web** vào một memory stream.
@@ -305,8 +301,3 @@ Chạy chương trình, và bạn sẽ thấy phần đầu của HTML đã bắ
 ## Kết Luận
 
 Bạn giờ đã có một mẫu pattern vững chắc, sẵn sàng cho production để **cách lưu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

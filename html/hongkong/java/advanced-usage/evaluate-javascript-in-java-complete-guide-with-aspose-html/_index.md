@@ -20,10 +20,6 @@ title: 在 Java 中評估 JavaScript – 使用 Aspose.HTML 的完整指南
 url: /zh-hant/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中評估 JavaScript – Aspose.HTML 完整指南
 
 曾經需要 **在 Java 中評估 JavaScript**，卻不確定哪個 API 能夠橋接兩者嗎？你並不孤單；許多 Java 開發者在嘗試操作 HTML 或在伺服器上執行客戶端邏輯時都會碰到這個問題。好消息是？Aspose.HTML 為你提供一個腳本引擎，讓你 **在 Java 中執行 JavaScript**、修改 DOM，並呼叫函式——全部不需要瀏覽器。
@@ -117,8 +113,6 @@ Aspose.HTML 內建一個符合 JSR‑223（javax.script）規範的 `ScriptEngin
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *圖片說明文字：evaluate javascript in java example – 顯示 Java 主控台列印結果*
 
 ## 常見變化與邊緣情況
@@ -207,8 +201,3 @@ Body text: Hello
 盡情實驗吧——將 `add` 函式換成更複雜的，或將 JSON 字串傳入腳本再在 Java 中解析。其可能性如同瀏覽器的主控台般無限，但具備伺服器端 Java 程序的安全性與效能。
 
 有任何問題或遇到卡關嗎？留下評論吧，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

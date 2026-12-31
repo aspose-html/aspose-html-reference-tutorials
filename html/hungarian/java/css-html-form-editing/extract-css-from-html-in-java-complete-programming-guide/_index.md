@@ -30,10 +30,6 @@ title: CSS kinyerése HTML‑ből Java‑ban – Teljes programozási útmutató
 url: /hu/java/css-html-form-editing/extract-css-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS kinyerése HTML-ből Java-ban – Teljes programozási útmutató
 
 Valaha is elgondolkodtál, hogyan **extract CSS from HTML**, amikor Java‑alapú scraper‑t vagy UI‑tesztelő eszközt építesz? Nem vagy egyedül – sok fejlesztő elakad, amikor a számított stílusokat próbálja beolvasni böngésző nélkül. A jó hír? Az Aspose.HTML for Java segítségével betölthetsz egy HTML fájlt, futtathatsz egy **query selector Java** lekérdezést, és azonnal **get computed style Java** értékeket kaphatsz. Ebben az útmutatóban végigvezetünk a teljes folyamaton, a dokumentum elemzésétől egyetlen CSS tulajdonság kiírásáig.
@@ -211,8 +207,3 @@ Van kérdésed, vagy egy nehezen feltörhető HTML részleted? Írj egy megjegyz
 - [Hogyan kérdezzünk le HTML-t Java‑ban – Teljes oktatóanyag](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz az Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszünk CSS‑t – Haladó külső CSS szerkesztés az Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

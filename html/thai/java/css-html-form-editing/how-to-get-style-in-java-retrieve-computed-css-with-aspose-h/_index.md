@@ -23,10 +23,6 @@ title: วิธีดึงสไตล์ใน Java – ดึง CSS ที�
 url: /th/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงสไตล์ใน Java – ดึง CSS ที่คำนวณแล้วด้วย Aspose.HTML
 
 เคยสงสัย **วิธีดึงสไตล์** ขององค์ประกอบเฉพาะขณะประมวลผล HTML ใน Java หรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องการค่า CSS ที่แสดงผลจริง—เช่นสีพื้นหลังของ div ที่ไฮไลท์—โดยไม่ต้องเปิดเบราว์เซอร์  
@@ -209,8 +205,3 @@ String fontSize = computedStyle.getPropertyValue("font-size");
 ขอให้เขียนโค้ดสนุกและการสกัด CSS ของคุณแม่นยำเสมอ!
 
 ![วิธีดึงสไตล์ใน Java screenshot](/images/how-to-get-style-java.png "ตัวอย่างวิธีดึงสไตล์ใน Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

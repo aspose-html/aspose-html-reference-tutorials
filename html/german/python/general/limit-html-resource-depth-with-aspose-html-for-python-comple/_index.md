@@ -57,10 +57,6 @@ title: Begrenzen Sie die HTML‑Ressourcentiefe mit Aspose.HTML für Python – 
 url: /de/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Begrenzen Sie die HTML‑Ressourcentiefe mit Aspose.HTML für Python – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man die **HTML‑Ressourcentiefe** beim Konvertieren oder Verarbeiten von Webseiten in Python **begrenzt**? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn externe Assets wie Bilder, Skripte oder Stylesheets viel weiter reichen, als tatsächlich benötigt, was zu langsameren Builds und aufgeblähten Ausgaben führt.  
@@ -83,7 +79,7 @@ Bevor wir loslegen, stellen Sie sicher, dass Sie Folgendes haben:
 Falls Ihnen etwas davon nicht vertraut ist, pausieren Sie kurz und holen Sie sich das offizielle Aspose.HTML‑für‑Python‑Paket:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---
@@ -246,13 +242,7 @@ Viel Spaß beim Coden, und hinterlassen Sie gern einen Kommentar, falls Sie auf 
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

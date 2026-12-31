@@ -24,10 +24,6 @@ title: Java’da HTML Nasıl Ayrıştırılır – HTML Makalelerinden Metin Ç�
 url: /tr/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Nasıl Ayrıştırılır – HTML Makalelerinden Metin Çıkarma
 
 Veri‑akışı için ham makale metnine ya da hızlı bir içerik denetimi için **HTML nasıl ayrıştırılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli bir HTML dosyasını okumaya, ana makaleyi çekmeye ve düz metne dönüştürmeye çalışırken sorun yaşıyor.  
@@ -246,8 +242,3 @@ Bu desenle artık makale gövdelerini arama indekslerine besleyebilir, duygu ana
 **read html file java** hakkında daha fazla sorunuz varsa ya da çözümü ölçeklendirme konusunda yardıma ihtiyacınız varsa, aşağıya yorum bırakın; mutlu kodlamalar! 
 
 ![Screenshot of console output showing extracted article text – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

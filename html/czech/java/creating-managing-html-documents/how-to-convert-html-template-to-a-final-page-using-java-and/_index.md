@@ -60,10 +60,6 @@ title: Jak převést HTML šablonu na finální stránku pomocí Javy a Aspose.H
 url: /cs/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML šablony pomocí Javy – kompletní programovací průvodce
 
 Pokud potřebujete **convert HTML template** do připravené stránky, tento průvodce vám přesně ukáže, jak na to. Uvidíte, jak načíst JSON data v Javě, sloučit je s HTML souborem a nakonec **save the converted HTML file** na disk. Tento přístup funguje pro těla e‑mailů, zprávy nebo jakýkoli dynamický webový obsah, který generujete za běhu.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak převést HTML do MHTML pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Jak použít Aspose – hromadný převod HTML do PDF v Javě](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

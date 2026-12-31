@@ -37,10 +37,6 @@ url: /zh-hant/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Java 篩選訊息
 
 ## 介紹
@@ -120,15 +116,8 @@ A: 需要購買商業版 Aspose.HTML for Java 授權才能在評估以外的部�
 **測試環境:** Aspose.HTML for Java 23.12 (latest)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.HTML for Java 建立 custom schema 處理器](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java 的資料處理與串流管理](/html/java/data-handling-stream-management/)
 - [Aspose.HTML for Java 的訊息處理與網路](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

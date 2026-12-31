@@ -51,10 +51,6 @@ url: /el/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε HTML σε PDF Java: Ορισμός Περιθωρίων Σελίδας με Aspose.HTML
 
 Σε αυτό το σεμινάριο θα ανακαλύψετε **πώς να μετατρέψετε HTML σε PDF Java**‑στυλ χρησιμοποιώντας το Aspose.HTML για Java, ενώ θα μάθετε επίσης πώς να ορίζετε προσαρμοσμένα περιθώρια σελίδας, να εισάγετε αριθμούς σελίδων και να προσθέτετε τίτλο εγγράφου. Θα περάσουμε βήμα‑βήμα καθοδήγηση που μπορείτε να αντιγράψετε στο δικό σας έργο, ώστε να παράγετε επαγγελματικά PDFs απευθείας από HTML σε λίγα μόνο λεπτά.
@@ -200,15 +196,8 @@ try {
 **Δοκιμή Με:** Aspose.HTML for Java 23.12  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Σεμινάρια
 
 - [Προσθήκη αριθμών σελίδων με Aspose.HTML Java – Προχωρημένη Χρήση](/html/java/advanced-usage/)
 - [Ρύθμιση Μεγέθους Σελίδας PDF με Aspose.HTML για Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρήση Aspose.HTML για Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

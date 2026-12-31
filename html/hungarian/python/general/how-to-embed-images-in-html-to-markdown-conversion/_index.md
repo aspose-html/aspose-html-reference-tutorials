@@ -43,10 +43,6 @@ title: Hogyan ágyazzunk be képeket HTML‑ról Markdown‑ra konvertálás sor
 url: /hu/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket HTML‑ról‑Markdown konverzió során
 
 Gondolkodtál már azon, **hogyan ágyazzunk be képeket**, amikor egy weboldalt tiszta Markdown‑ra szeretnél átalakítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor a generált Markdown törött képhivatkozásokat tartalmaz a képek helyett.  
@@ -62,7 +58,7 @@ Ebben az útmutatóban végigvezetünk egy teljes, futtatható megoldáson, amel
 Mielőtt belevágnánk, győződj meg róla, hogy a következők rendelkezésre állnak:
 
 - Python 3.8 vagy újabb telepítve.
-- Aktív Aspose.HTML for Python licenc (vagy ingyenes próba). A csomagot a `pip install aspose-html` paranccsal telepítheted.
+- Aktív Aspose.HTML for Python licenc (vagy ingyenes próba). A csomagot a `pip install aspose-html-net` paranccsal telepítheted.
 - Minta HTML fájl, amely legalább egy `<img>` elemet tartalmaz (ezt `page-with-images.html`‑nek hívjuk).
 - Alapvető ismeretek Python szkriptekről és virtuális környezetekről.
 
@@ -89,7 +85,7 @@ Minden lépést külön szekcióban bontunk le, kóddal és magyarázattal együ
 Először telepítsd a könyvtárat, ha még nem tetted meg:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv .venv`), hogy a függőségeid izoláltak legyenek. Ez megakadályozza a verzióütközéseket más projektekben.
@@ -180,8 +176,6 @@ Ezek a tippek segítenek finomítani a **html to markdown conversion** folyamato
 
 Az alábbiakban a teljes, önálló szkript található, amely tartalmazza a megbeszélt összes lépést. Cseréld le a `YOUR_DIRECTORY`‑t arra a tényleges mappára, ahol az HTML fájlod található.
 
-
-
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -189,8 +183,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

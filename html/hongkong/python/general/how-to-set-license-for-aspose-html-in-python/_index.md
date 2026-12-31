@@ -54,10 +54,6 @@ title: 如何在 Python 中設定 Aspose.HTML 授權
 url: /zh-hant/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中設定 Aspose.HTML 授權
 
 如果您需要在使用 Python 時 **設定授權** Aspose.HTML，本指南提供完整、可直接執行的解決方案。依照步驟操作，亦可 **移除評估水印**，該水印會出現在每個產生的 HTML 或 PDF 輸出中。
@@ -77,7 +73,7 @@ url: /zh-hant/python/general/how-to-set-license-for-aspose-html-in-python/
 第一步是安裝官方的 Aspose.HTML Python 函式庫。此套件以 .NET 為基礎的封裝方式發佈，安裝指令會下載所需的二進位檔。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 執行此指令後，`aspose.html` 模組會加入您的環境，讓授權類別可供匯入使用。
@@ -176,7 +172,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -218,8 +214,3 @@ if __name__ == "__main__":
 - [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 將 HTML 轉為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose.Html 儲存 HTML – 完整 C# 教學](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Genereerde HTML-resultaat opslaan – Volledige gids voor sjabloonverwerk
 url: /nl/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegenereerd HTML-resultaat opslaan – Volledige sjabloonverwerkingsgids
 
 Heb je je ooit afgevraagd hoe je **gegenereerd HTML-resultaat opslaan** kunt **opslaan** zonder je haar uit je hoofd te trekken? Je bent niet de enige. Of je nu een static site generator, een e‑mail sjabloonengine bouwt, of gewoon wat gegevens in een mooi opgemaakte pagina wilt dumpen, de stappen zijn verrassend eenvoudig zodra je ze opsplitst.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

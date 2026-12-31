@@ -36,10 +36,6 @@ title: Как ограничить вложенные ресурсы с помо
 url: /ru/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить вложенные ресурсы с помощью Aspose.HTML для Python
 
 Если вам нужно **ограничить вложенные ресурсы** при загрузке большой HTML‑страницы, это руководство покажет надёжный способ остановить глубокую рекурсию с помощью Aspose.HTML для Python. Настраивая `ResourceHandlingOptions`, вы можете предотвратить то, что парсер будет бесконечно следовать за фреймами, iframe или импортами CSS, что иначе может привести к переполнению памяти.
@@ -51,7 +47,7 @@ url: /ru/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Перед началом убедитесь, что у вас есть:
 
 * Установлен Python 3.8 или новее.
-* Пакет **Aspose.HTML for Python via .NET** (`aspose.html`) установлен (`pip install aspose-html`).
+* Пакет **Aspose.HTML for Python via .NET** (`aspose.html`) установлен (`pip install aspose-html-net`).
 * Локальная копия HTML‑файла, который вы хотите загрузить (например, `large_page.html`).
 * Базовые знания обработки исключений в Python.
 
@@ -60,7 +56,7 @@ url: /ru/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Сначала установите библиотеку, если вы ещё этого не сделали:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Затем импортируйте необходимые классы. Класс `ResourceHandlingOptions` является ключевым для **ограничения вложенных ресурсов**, а `HTMLDocument` отвечает за фактическую загрузку.
@@ -199,8 +195,3 @@ Applied nesting limit: 5
 Теперь вы знаете, как **ограничить вложенные ресурсы** при загрузке HTML с помощью Aspose.HTML для Python. Создав объект `ResourceHandlingOptions`, задав `max_handling_depth` и передав его в `HTMLDocument`, вы защищаете приложение от бесконтрольной рекурсии, одновременно обрабатывая необходимые ресурсы. Настройте глубину в соответствии с требованиями к производительности и полноте, и комбинируйте эту технику с другими возможностями Aspose.HTML для построения полнофункциональных конвейеров обработки HTML.
 
 Готовы обрабатывать больше HTML? Попробуйте поэкспериментировать с `ResourceLoadingMode`, чтобы управлять загрузкой изображений и скриптов, или передайте загруженный документ в API конвертации в PDF для автоматической генерации отчётов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

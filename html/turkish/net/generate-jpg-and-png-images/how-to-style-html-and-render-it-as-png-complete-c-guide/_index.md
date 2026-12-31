@@ -24,10 +24,6 @@ title: HTML'yi nasıl stilize eder ve PNG olarak render edersiniz – Tam C# Reh
 url: /tr/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html nasıl stillenir – Render HTML to PNG with C#
 
 Hiç **html nasıl stillenir** diye merak ettiniz mi ve ardından bu stillendirilmiş işaretlemeyi bir rapora ya da e-postaya ekleyebileceğiniz bir resme dönüştürmek istediniz mi? Yalnız değilsiniz. Birçok geliştirici, özel bir font, kalın‑eğik karışımı ve kesin bir boyutla bir paragrafın hızlı bir PNG'sine ihtiyaç duyduğunda, tarayıcı açmadan bir engelle karşılaşıyor.
@@ -178,8 +174,3 @@ Aynı stil kodu değişmeden çalışır, **html nasıl stillenir** yaklaşımı
 - Toplu işleme keşfedin: HTML parçacıklarını bir PNG galerisine render edin.
 
 Bu çözümü ölçeklendirme veya bir ASP.NET Core API'ye entegre etme konusunda sorularınız mı var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

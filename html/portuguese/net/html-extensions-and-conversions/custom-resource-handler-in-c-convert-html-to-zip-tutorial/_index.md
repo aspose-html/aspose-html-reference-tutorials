@@ -25,10 +25,6 @@ title: Manipulador de Recurso Personalizado em C# – Tutorial de Conversão de 
 url: /pt/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulador de Recurso Personalizado – Converter HTML para ZIP em C#
 
 Já se perguntou como **personalizar o manipulador de recursos** para transformar HTML bruto diretamente em um arquivo ZIP? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando precisam agrupar uma página HTML com seus recursos sem sujar o disco com arquivos temporários. A boa notícia? Com Aspose.HTML você pode fazer tudo na memória, e o truque está em um manipulador de recurso personalizado.
@@ -236,10 +232,3 @@ Pronto para o próximo passo? Experimente incorporar CSS e imagens no seu HTML, 
 --- 
 
 *Imagem ilustrando o fluxo de um manipulador de recurso personalizado transformando HTML em um arquivo ZIP.*
-
-![fluxo do manipulador de recurso personalizado](https://example.com/placeholder-image.png "fluxo do manipulador de recurso personalizado")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

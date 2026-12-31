@@ -25,10 +25,6 @@ title: टॉप लेवल अवेट उदाहरण – जावा�
 url: /hi/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टॉप लेवल अवेट उदाहरण – जावास्क्रिप्ट में await delay का उपयोग
 
 क्या आप कभी सोचते थे कि सभी को async IIFE में लपेटे बिना मॉड्यूल निष्पादन को कैसे रोकें? यही वह चीज़ है जो **टॉप लेवल अवेट उदाहरण** आपको करने देता है। इस ट्यूटोरियल में हम एक छोटा वेब पेज देखेंगे जो `await delay javascript` का उपयोग करके काम को स्थगित करता है, फिर एक `increment counter class` बनाता है जो **public class fields javascript** का लाभ उठाता है। अंत तक आपके पास एक पूर्ण, कॉपी‑पेस्ट करने योग्य स्निपेट होगा जो किसी भी आधुनिक ब्राउज़र में चल सके।
@@ -165,8 +161,3 @@ class Counter {
 अब आप अधिक जटिल async फ्लो के साथ प्रयोग कर सकते हैं, डिले को वास्तविक API कॉल से बदल सकते हैं, या क्लास में अतिरिक्त मेथड जोड़ सकते हैं। याद रखें, आधुनिक जावास्क्रिप्ट आपको मॉड्यूल्स को प्रथम‑श्रेणी के async एंटिटी के रूप में ट्रीट करने देता है—कोई अतिरिक्त रैपर नहीं चाहिए।
 
 हैप्पी कोडिंग, और अपने वैरिएशन कमेंट्स में शेयर करें। यदि आपको यह गाइड उपयोगी लगा, तो इसे उस टीममेट के साथ शेयर करें जो अभी भी async पैटर्न से जूझ रहा है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

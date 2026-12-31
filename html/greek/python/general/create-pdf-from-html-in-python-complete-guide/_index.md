@@ -66,10 +66,6 @@ title: Δημιουργία PDF από HTML σε Python – Πλήρης Οδη�
 url: /el/python/general/create-pdf-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML σε Python – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε PDF από HTML** χρησιμοποιώντας Python αλλά δεν ήξερες ποια βιβλιοθήκη να επιλέξεις; Δεν είστε μόνοι. Σε πολλές web‑εφαρμογές δημιουργούμε αποδείξεις, αναφορές ή διαφημιστικά φυλλάδια σε πραγματικό χρόνο, και ο καλύτερος τρόπος για να αποκτήσετε ένα εκτυπώσιμο έγγραφο είναι να **μετατρέψετε HTML σε PDF**.
@@ -104,7 +100,7 @@ url: /el/python/general/create-pdf-from-html-in-python-complete-guide/
 Το πρώτο που χρειάζεστε είναι η βιβλιοθήκη Aspose.HTML. Είναι εμπορικό προϊόν, αλλά προσφέρει μια δωρεάν **λειτουργία αξιολόγησης** που λειτουργεί τέλεια για εκμάθηση και πρωτοτυποποίηση.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν εργάζεστε μέσα σε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πριν τρέξετε την εντολή. Αυτό διατηρεί τις εξαρτήσεις σας απομονωμένες και αποτρέπει συγκρούσεις εκδόσεων.
@@ -282,8 +278,3 @@ html_doc.base_uri = "file:///YOUR_DIRECTORY/"
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

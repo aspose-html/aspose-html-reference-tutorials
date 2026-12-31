@@ -30,10 +30,6 @@ title: Cách bắt đầu luồng trong Java – Hướng dẫn chi tiết
 url: /vi/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bắt đầu thread trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách bắt đầu thread** trong Java mà không bị ngập trong mã lặp lại? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một trình thu thập web, một bộ cập nhật UI, hay chỉ cần chuyển một phép tính nặng sang nền, việc thành thạo tạo thread là kỹ năng không thể thiếu đối với bất kỳ lập trình viên Java nào.
@@ -238,8 +234,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Fixed thread pool java – Làm sạch HTML song song với ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cách chuyển HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

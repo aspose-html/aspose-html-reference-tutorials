@@ -47,10 +47,6 @@ title: Pobieranie danych API w Javie z Aspose.HTML – Kompletny przewodnik
 url: /pl/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pobieranie danych API w Javie z Aspose.HTML – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **fetch api data** w Javie bez wychodzenia z komfortu swojego IDE? Nie jesteś sam. Wielu programistów napotyka trudności, gdy muszą wywołać zdalny serwis z strony HTML renderowanej przez Aspose.HTML i następnie pobrać wynik z powrotem do Javy.  
@@ -106,8 +102,6 @@ Najpierw utwórz minimalny plik HTML, który będzie hostował funkcję async. N
 ```
 
 Zapisz ten plik w miejscu dostępnym, np. `C:/temp/async-page.html`. Ścieżka będzie użyta w kodzie Java.
-
-![przykład pobierania danych API](https://example.com/fetch-api-data.png "przykład pobierania danych API")
 
 *Tekst alternatywny obrazu: przykład pobierania danych API pokazujący wyjście konsoli z liczbą gwiazdek GitHub.*
 
@@ -275,8 +269,3 @@ Każdy z nich opiera się na tych samych podstawowych pomysłach: **execute asyn
 - [Jak uruchomić JavaScript w Javie – Kompletny przewodnik](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Dodaj element do ciała za pomocą Aspose.HTML dla Javy używając obserwatora mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Jak ustawić timeout – Zarządzanie timeoutem sieciowym w Aspose.HTML dla Javy](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

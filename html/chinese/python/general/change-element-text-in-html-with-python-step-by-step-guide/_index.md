@@ -49,10 +49,6 @@ title: 使用Python更改HTML元素文本——一步一步指南
 url: /zh/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 更改 HTML 中元素文本 – 步骤指南
 
 如果您需要 **更改元素文本** 于 HTML 文档，本指南将向您展示如何使用 Python 完成此操作。无论是修复过时的 `<title>` 标签还是更新其他元素，您都将学习到 **加载 HTML 文件**、修改文本以及安全地 **更新 HTML 标题**（或任意元素）的完整流程。
@@ -220,8 +216,3 @@ doc.write(destination, encoding="utf-8")
 - [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [如何在 Java 中解析 HTML – 加载、查询和计数元素](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

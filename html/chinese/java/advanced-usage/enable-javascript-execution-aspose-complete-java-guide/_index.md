@@ -50,10 +50,6 @@ title: 在 Aspose 中启用 JavaScript 执行 – 完整 Java 指南
 url: /zh/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable JavaScript Execution Aspose – 完整 Java 指南
 
 Enable JavaScript execution aspose 常常是你在 Java 环境中渲染动态 HTML 时缺失的关键环节。为 **Aspose HTML for Java** 中的客户端脚本无法运行而苦恼吗？你并不孤单——许多开发者在将面向网页的工作流迁移到后端服务时都会遇到这个障碍。在本教程中，我们将搭建一个 **JavaScript sandbox**，加载动态页面，并从 `HTMLDocument` 中获取最终的标记。完成后，你将拥有一个可直接放入任意 Maven 或 Gradle 项目的完整可运行示例。
@@ -214,7 +210,6 @@ sandbox.setConsole(new MyConsole()); // MyConsole implements com.aspose.html.san
 
 祝编码愉快！
 
-
 ## 接下来你可以学习什么？
 
 以下教程围绕本指南中演示的技术，提供了紧密相关的主题。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -222,8 +217,3 @@ sandbox.setConsole(new MyConsole()); // MyConsole implements com.aspose.html.san
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

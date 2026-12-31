@@ -23,10 +23,6 @@ title: كيفية ضغط ملفات HTML في C# – دليل معالج الم�
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML في C# – دليل معالج الموارد المخصص
 
 هل تساءلت يومًا **كيفية ضغط HTML** مباشرةً من كود C# الخاص بك دون سحب الملفات إلى القرص أولاً؟ أنت لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى حزم صفحة HTML مع ملفات CSS والصور والخطوط لتوزيعها دون اتصال، وينتهي بهم الأمر بكتابة كود نظام ملفات عشوائي يتحول بسرعة إلى كابوس صيانة.
@@ -238,8 +234,3 @@ namespace ZipHtmlDemo
 ## الاختلافات الشائعة وحالات الحافة
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

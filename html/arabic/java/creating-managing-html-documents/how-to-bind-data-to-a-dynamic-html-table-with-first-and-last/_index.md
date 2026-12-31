@@ -34,10 +34,6 @@ title: كيفية ربط البيانات بجدول HTML ديناميكي يح�
 url: /ar/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ربط البيانات بجدول HTML ديناميكي يحتوي على عمودي الاسم الأول والاسم الأخير
 
 إذا كنت بحاجة إلى **how to bind data** داخل جدول يتوسع مع كل سجل، يوضح هذا الدليل حلاً كاملاً. ستتعرف على كيفية إنشاء جدول HTML ديناميكي، تعبئة صفوف الجدول، وعرض الاسم الأول والاسم الأخير لكل شخص دون كتابة علامات مكررة.
@@ -316,8 +312,3 @@ if (items.length === 0) {
 - [كيفية إضافة CSS – CSS مضمّن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [كيفية تحرير شجرة مستند HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

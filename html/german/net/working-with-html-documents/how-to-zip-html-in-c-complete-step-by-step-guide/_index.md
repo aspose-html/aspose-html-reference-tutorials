@@ -25,10 +25,6 @@ title: Wie man HTML in C# zippt – Vollständige Schritt‑für‑Schritt‑Anl
 url: /de/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mit C# zippen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **HTML zippen** müssen, damit Sie eine Seite mit ihrem CSS, Bildern und Skripten als ein einziges Paket ausliefern können? Sie sind nicht der Einzige. In vielen Web‑Deploymentszenarien möchte man ein portables Bundle, das ein Kollege einfach in einen Ordner legt und sofort öffnet. Die gute Nachricht ist, dass Sie mit ein paar Zeilen C# und der Aspose.HTML‑Bibliothek **HTML mit CSS speichern**, Bilder einbetten und **ZIP‑Archiv in C# erstellen** können, ohne temporäre Ordner zu verwenden.
@@ -260,8 +256,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, mehrere HTML‑Seiten i
 Wenn Ihnen diese Anleitung geholfen hat, teilen Sie sie, hinterlassen Sie einen Kommentar mit Ihren eigenen Anpassungen oder stöbern Sie in den Aspose.HTML‑Dokumenten für weiterführende Szenarien wie PDF‑Konvertierung oder HTML‑zu‑Bild‑Rendering. Viel Spaß beim Coden!
 
 ![HTML zippen](/images/how-to-zip-html.png){: .center-image alt="HTML zippen Illustration"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

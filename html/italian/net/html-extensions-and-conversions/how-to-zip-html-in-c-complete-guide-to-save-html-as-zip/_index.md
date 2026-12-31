@@ -24,10 +24,6 @@ title: Come comprimere HTML in C# – Guida completa per salvare HTML come ZIP
 url: /it/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come comprimere HTML in C# – Guida completa per salvare HTML come ZIP
 
 Ti sei mai chiesto **come comprimere HTML** senza dover includere una pesante libreria di archiviazione? Forse hai provato a trascinare i file in un ZIP manualmente e hai pensato: “Deve esserci un modo programmatico per farlo all'interno della mia app C#.” La buona notizia è che puoi farlo con poche righe di codice, grazie al `ResourceHandler` di Aspose.HTML e al `ZipArchive` integrato in .NET.  
@@ -280,8 +276,3 @@ Contents of the generated ZIP:
 Se apri `output.zip` nel tuo file explorer, vedrai la stessa struttura della cartella del sito originale – un perfetto artefatto di **save html as zip**.
 
 ## Domande frequenti
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

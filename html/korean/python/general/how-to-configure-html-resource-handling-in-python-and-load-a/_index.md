@@ -31,10 +31,6 @@ title: Python에서 HTML 리소스 처리를 구성하고 HTML 문서를 로드�
 url: /ko/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML 리소스 처리를 구성하고 HTML 문서를 로드하는 방법
 
 HTML 파일을 Python에서 작업할 때 **HTML 리소스 처리 구성**이 필요하다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. 또한 Aspose.HTML for Python 라이브러리를 사용하여 **load HTML document python**을(를) 가장 좋은 방법으로 배우게 되어, 중첩된 리소스를 안전하고 효율적으로 처리할 수 있습니다.
@@ -46,7 +42,7 @@ HTML을 처리할 때는 이미지, CSS, JavaScript 파일과 같은 외부 리�
 시작하기 전에 다음이 설치되어 있는지 확인하세요:
 
 - Python 3.8 이상
-- `aspose.html` 패키지 (`pip install aspose-html` 로 설치)
+- `aspose.html` 패키지 (`pip install aspose-html-net` 로 설치)
 - 알려진 디렉터리에 위치한 입력 HTML 파일 (예: `YOUR_DIRECTORY/input.html`)
 
 이 전제 조건들은 추가 설정 없이 코드를 실행할 수 있게 해 줍니다.
@@ -169,7 +165,7 @@ python configure_html_resource_handling_example.py
 
 ## 문제 해결 체크리스트
 
-- **ImportError** – `aspose-html`이 설치되어 있는지 확인하세요 (`pip install aspose-html`).
+- **ImportError** – `aspose-html`이 설치되어 있는지 확인하세요 (`pip install aspose-html-net`).
 - **FileNotFoundError** – `input_path`가 실제 파일을 가리키는지 다시 확인하세요.
 - **Unexpected resource loss** – 리소스가 사라지는 경우 `max_handling_depth`를 늘리거나 특정 `handle_*` 플래그를 활성화하세요.
 - **Performance concerns** – 깊이를 낮추거나 불필요한 핸들러(예: JavaScript)를 비활성화하여 처리 속도를 높이세요.
@@ -189,8 +185,3 @@ python configure_html_resource_handling_example.py
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

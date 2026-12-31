@@ -56,10 +56,6 @@ title: जावा में कंप्यूटेड स्टाइल क
 url: /hi/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java कैसे प्राप्त करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी HTML फ़ाइल में किसी तत्व के लिए **how to get computed style java** के बारे में सोचा है? आप अकेले नहीं हैं। चाहे आप वेब‑स्क्रैपर, टेस्टिंग टूल बना रहे हों, या सिर्फ रनटाइम पर CSS की पुष्टि करनी हो, Java से computed style पढ़ना सूई ढूँढ़ने जैसा महसूस हो सकता है।  
@@ -294,8 +290,3 @@ java -cp ".;path/to/aspose-html.jar" ComputedStyleExample
 - [कैसे जोड़ें CSS – Aspose.HTML for Java में HTML दस्तावेज़ों में इनलाइन CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [कैसे संपादित करें CSS - Aspose.HTML for Java के साथ उन्नत बाहरी CSS संपादन](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Aspose.HTML का उपयोग करके आंतरिक CSS के साथ html दस्तावेज़ java बनाएं](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

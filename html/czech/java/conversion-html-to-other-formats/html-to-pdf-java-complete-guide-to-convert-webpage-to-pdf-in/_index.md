@@ -46,10 +46,6 @@ title: 'HTML na PDF v Javě: Kompletní průvodce převodem webové stránky do 
 url: /cs/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – Převod webové stránky do PDF v jednom řádku
 
 Už jste se někdy zamysleli, jak **html to pdf java** provést bez psaní desítek řádků boilerplate? Nejste v tom sami. Ať už potřebujete archivovat marketingovou stránku, automatizovat generování faktur, nebo jen uživatelům poskytnout ke stažení verzi zprávy, převod HTML souboru na PDF je běžná potřeba.
@@ -66,8 +62,6 @@ V tomto průvodci projdeme řešení **convert webpage to pdf**, které je stru�
 Předchozí zkušenost s Aspose není vyžadována – stačí základní Java IDE a trochu zvědavosti.
 
 ---
-
-![Diagram konverze html to pdf java](image-placeholder.png "průběh konverze html to pdf java")
 
 *Alt text: diagram ilustrující proces konverze html to pdf java ze zdrojového HTML souboru do vygenerovaného PDF dokumentu.*
 
@@ -272,8 +266,3 @@ Vyzkoušejte to, upravte stylování a nechte knihovnu zvládnout těžkou čás
 - [Převod HTML do PDF v Javě – Nastavení prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
 - [Jak převést HTML do PDF v Javě – Nastavení okrajů stránky pomocí Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Převod HTML do PDF v Javě – Průvodce krok za krokem s nastavením velikosti stránky](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

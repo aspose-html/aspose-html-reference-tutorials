@@ -24,10 +24,6 @@ title: Vlastní handler zdrojů – převod webové stránky do ZIP v C#
 url: /cs/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vlastní manipulátor zdrojů – Převod webové stránky do ZIP v C#
 
 Už jste někdy potřebovali **custom resource handler**, který načte živou stránku a uloží všechny její soubory do jediného ZIP souboru? Jo, je to situace, kterou mnozí z nás zažijí, když chtějí archivovat marketingovou vstupní stránku nebo poskytnout offline kopii článku nápovědy. Dobrá zpráva? S Aspose.HTML můžete **convert URL to zip** během několika řádků C#—žádné externí nástroje, žádné ruční zipování.
@@ -270,8 +266,3 @@ Spusťte jej pomocí `dotnet run`. Po několika sekundách uvidíte `output.zip`
 ## Závěr
 
 Právě jsme ukázali, jak **custom resource handler** může převést libovolnou živou URL do úhledného ZIP balíčku – v podstatě **download webpage zip** utilitu vytvořenou pomocí několika řádků C#. Přístup je
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

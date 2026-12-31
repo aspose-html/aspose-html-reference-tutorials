@@ -24,10 +24,6 @@ title: Создание MemoryStream в C# – Руководство по с�
 url: /ru/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание memory stream c# – Руководство по пользовательскому созданию потоков
 
 Когда‑нибудь вам нужно было **создать memory stream c#**, но вы не знали, какой API выбрать? Вы не одиноки. Во многих устаревших проектах вы найдете `IOutputStorage`, в то время как более новые кодовые базы предпочитают `ResourceHandler`. В любом случае цель одна: получить `Stream`, который может использовать ваш фреймворк.
@@ -152,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Иллюстрация
 
-![Диаграмма, показывающая процесс создания memory stream c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* диаграмма, показывающая процесс создания memory stream c# process
 
 ## Полный исполняемый пример
@@ -259,8 +253,3 @@ A: Современный `ResourceHandler` добавляет небольши�
 Мы только что рассмотрели **create memory stream c#** со всех сторон, с которыми вы можете столкнуться в реальных проектах. Теперь вы знаете **как создавать поток** с использованием как устаревшего шаблона `IOutputStorage`, так и нового класса `ResourceHandler`, а также получили практические советы по **как работать с ресурсами** ответственно и расширять шаблон с помощью **пользовательского создания потоков** для больших файлов или async‑сценариев.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

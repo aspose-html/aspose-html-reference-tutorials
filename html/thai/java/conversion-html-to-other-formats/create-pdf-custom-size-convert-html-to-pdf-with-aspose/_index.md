@@ -23,10 +23,6 @@ title: สร้าง PDF ขนาดกำหนดเอง – แปลง
 url: /th/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ขนาดกำหนดเอง – แปลง HTML เป็น PDF ด้วย Aspose
 
 เคยต้องการ **สร้าง PDF ขนาดกำหนดเอง** จากไฟล์ HTML หรือไม่? ในบทแนะนำนี้เราจะสาธิตวิธี **แปลง HTML เป็น PDF** และตั้งค่าขนาดหน้าของ PDF ด้วย Aspose.HTML สำหรับ Java  
@@ -187,8 +183,3 @@ pdfOptions.setUseMemoryCache(true);
 ลองทดลองปรับเปลี่ยน – สลับ `PageSize.LETTER` เป็นขนาด legal, ปรับขอบ, หรือฝังฟอนต์ของคุณเอง ต่อไปคุณอาจสำรวจ **การเพิ่มลายน้ำ**, **การเข้ารหัส PDF**, หรือ **การประมวลผลหลายไฟล์ HTML พร้อมกัน** ทุกหัวข้อเหล่านี้สร้างบนแนวคิดพื้นฐานที่เราเพิ่งเรียนรู้  
 
 มีคำถามเกี่ยวกับกรณีขอบเฉพาะหรือไม่? แสดงความคิดเห็นด้านล่าง แล้วฉันจะช่วยคุณแก้ไขปัญหา Happy coding!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

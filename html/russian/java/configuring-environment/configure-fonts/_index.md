@@ -15,10 +15,6 @@ url: /ru/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка шрифтов для HTML‑to‑PDF Java с Aspose.HTML
 
 ## Введение
@@ -194,10 +190,3 @@ A: Временная лицензия снимает ограничение в 
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.HTML for Java 24.12 (последняя версия на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

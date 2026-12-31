@@ -60,10 +60,6 @@ title: إنشاء ماركداون من HTML في بايثون – دليل كا
 url: /ar/python/general/create-markdown-from-html-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Markdown من HTML في Python – دليل كامل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء markdown من html** لكن لم تكن متأكدًا من المكتبة التي تختارها؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عند محاولة أتمتة خطوط توثيق المستندات. الخبر السار هو أنه ببضع أسطر من Python يمكنك **تحويل html إلى markdown** بشكل موثوق، وستتحكم بالكامل في الحالات الخاصة مثل الجداول، مقتطفات الشيفرة، وحروف Unicode.
@@ -323,8 +319,3 @@ def verify_markdown(md_path: pathlib.Path) -> bool:
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

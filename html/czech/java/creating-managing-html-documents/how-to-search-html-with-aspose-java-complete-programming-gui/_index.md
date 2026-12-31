@@ -31,10 +31,6 @@ title: Jak vyhledávat HTML pomocí Aspose Java – Kompletní programovací pr�
 url: /cs/java/creating-managing-html-documents/how-to-search-html-with-aspose-java-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyhledávat HTML pomocí Aspose Java – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli **jak vyhledávat HTML** pro konkrétní slovo, aniž byste museli psát vlastní parser? Nejste v tom sami — vývojáři neustále potřebují spolehlivý způsob, jak najít text ve velkých HTML souborech, ať už pro extrakci dat, validaci obsahu nebo automatizované testování. Dobrou zprávou je, že Aspose.HTML pro Java tuto úlohu činí téměř triviální.
@@ -208,8 +204,3 @@ Máte-li otázky, napište do komentářů — šťastné programování!
 - [Jak upravit HTML pomocí Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

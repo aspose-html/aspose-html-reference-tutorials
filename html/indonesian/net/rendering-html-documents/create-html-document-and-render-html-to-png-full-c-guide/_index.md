@@ -24,10 +24,6 @@ title: Buat Dokumen HTML dan Render HTML ke PNG – Panduan Lengkap C#
 url: /id/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen HTML dan Render HTML ke PNG – Panduan Lengkap C#
 
 Pernahkah Anda perlu **create html document** secara programatis dan kemudian mengubahnya menjadi gambar yang dapat Anda sematkan dalam laporan? Anda bukan satu-satunya. Di banyak dasbor, buletin email, atau pipeline pengujian otomatis, pengembang harus **render html to png** secara langsung.  
@@ -224,8 +220,3 @@ Dari sini Anda mungkin ingin menjelajahi:
 Cobalah, ubah dimensi, ganti markup, dan lihat betapa mudahnya mengubah potongan HTML apa pun menjadi gambar PNG yang tajam. Jika Anda mengalami masalah, tinjau kembali tabel “Pertanyaan Umum” atau tinggalkan komentar—selamat coding!  
 
 ![dokumen html dibuat dirender sebagai PNG](images/create-html-doc.png "dokumen html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

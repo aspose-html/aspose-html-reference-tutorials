@@ -25,10 +25,6 @@ title: HTML'yi PDF'ye Dönüştür ve Ziple – Tam C# Rehberi
 url: /tr/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştür ve Zip'le – Tam C# Rehberi
 
 Canlı olarak **HTML'yi PDF'ye dönüştürmek** ve ardından dosyayı tek bir arşiv olarak bir müşteriye göndermek hiç ihtiyacınız oldu mu? Belki bir raporlama servisi oluşturuyorsunuz; canlı bir web sayfasını alıp PDF'ye çeviriyor ve indirmeyi kolaylaştırmak için sonucu bir zip içinde saklıyor. Bu öğreticide tam olarak bunu yapacağız—uzak bir web sayfasını PDF'ye dönüştürmek, ardından **PDF'yi bir zip içinde sıkıştırmak** ve diske hiç dokunmadan işlemi tamamlamak.
@@ -227,8 +223,3 @@ Programı çalıştırıp zip boş çıkarsa, URL'nin erişilebilir olduğundan 
 ## Wrapping Up
 
 **HTML'yi PDF'ye render etme**, **URL'yi PDF'ye dönüştürme**, **web sitesinden PDF oluşturma** ve son olarak **PDF dosyasını zip'leme** işlemlerini temiz, bellek içi bir iş akışıyla nasıl yapacağınızı gösterdik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

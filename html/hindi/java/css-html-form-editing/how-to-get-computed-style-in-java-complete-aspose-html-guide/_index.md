@@ -25,10 +25,6 @@ title: जावा में कंप्यूटेड स्टाइल क
 url: /hi/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Computed Style कैसे प्राप्त करें – पूर्ण Aspose.HTML गाइड
 
 क्या आप कभी सोचते थे कि Java के साथ काम करते समय DOM नोड के लिए **how to get computed style** कैसे प्राप्त किया जाए? शायद आप एक PDF जेनरेटर, वेब‑स्क्रैपर बना रहे हैं, या सिर्फ पेज के अंतिम रूप को वैध करना चाहते हैं—जो भी हो, आपको cascade चलने के बाद सटीक CSS मानों की आवश्यकता होगी।  
@@ -224,8 +220,3 @@ for (String prop : props) {
 - Aspose.HTML को PDF कन्वर्ज़न के साथ मिलाकर स्टाइल्ड कंटेंट को सीधे PDFs में एम्बेड करें।
 
 इसे आज़माएँ, सेलेक्टर को बदलें, विभिन्न प्रॉपर्टी प्राप्त करें, और देखें कि computed मान कैसे अनुकूल होते हैं। कोडिंग का आनंद लें, और यदि कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

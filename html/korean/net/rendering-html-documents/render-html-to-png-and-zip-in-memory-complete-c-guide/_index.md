@@ -23,10 +23,6 @@ title: HTML을 메모리 내에서 PNG와 ZIP으로 렌더링 – 완전한 C# �
 url: /ko/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 메모리 내에서 HTML을 PNG와 ZIP으로 렌더링 – 완전한 C# 가이드
 
 실시간으로 **HTML을 PNG로 렌더링**하고 소스를 해당 자산과 함께 번들링해야 했던 적이 있나요? 썸네일 서비스, 이메일 미리보기 생성기, 혹은 자체 포함된 HTML 패키지를 제공하는 보고서 도구를 만들고 있을지도 모릅니다. 어떤 상황이든 보통 겪는 문제는 동일합니다: 마크업 문자열이 있고, 스타일을 적용하고 싶으며, 래스터 이미지가 필요하고, 파일 시스템을 건드리지 않고 모든 것을 ZIP으로 압축하고 싶습니다.
@@ -228,8 +224,3 @@ class Program
 우리는 **render html to png** 워크플로를 완전하게 수행하면서 동시에 **create zip in memory**, **load html from string**, **add bold style html**, **save html as zip**을 구현했습니다. 코드는 자체 포함형이며 Aspose.HTML과 .NET 기본 클래스 라이브러리만 사용해 래스터와 아카이브 두 출력을 모두 보여줍니다.
 
 다음 단계는? PNG 대신 JPEG을 사용해 보거나, CSS 변형을 실험하거나, ZIP을 HTTP 응답 스트림으로 직접 전송해 다운로드 엔드포인트를 만들 수 있습니다. 또한 같은 아카이브에 여러 HTML 페이지를 포함하려면 추가 `Document` 객체를 만들고 동일 `resourceHandler`로 `doc.Save`를 호출하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

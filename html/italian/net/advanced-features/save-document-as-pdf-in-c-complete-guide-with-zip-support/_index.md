@@ -23,10 +23,6 @@ title: Salva documento come PDF in C# – Guida completa con supporto ZIP
 url: /it/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva documento come PDF in C# – Guida completa con supporto ZIP
 
 Ti è mai capitato di dover **salvare documento come pdf** da un'app C# ma non eri sicuro di quali classi collegare? Non sei l'unico: gli sviluppatori chiedono continuamente come trasformare dati in memoria in un file PDF corretto e, a volte, inserire quel file direttamente in un archivio ZIP.
@@ -288,8 +284,3 @@ namespace PdfZipDemo
 **Risultato atteso:**  
 - `output.pdf` contiene una singola pagina con il testo di saluto.  
 - `output.zip` contiene `Report.pdf`, che mostra lo stesso saluto ma
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

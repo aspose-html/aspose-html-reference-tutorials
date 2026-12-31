@@ -58,10 +58,6 @@ url: /it/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un gestore personalizzato java con Aspose.HTML
 
 ## Introduzione
@@ -180,9 +176,3 @@ Seguendo questi passaggi ora sai **come aggiungere un gestore personalizzato jav
 - [Carica HTML tramite URL in .NET con Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Configurazione dell’ambiente in .NET con Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Crea Stream Provider in .NET con Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

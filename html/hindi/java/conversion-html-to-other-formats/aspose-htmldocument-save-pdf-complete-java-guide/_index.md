@@ -50,10 +50,6 @@ title: Aspose HtmlDocument को PDF में सहेजें – पूर
 url: /hi/java/conversion-html-to-other-formats/aspose-htmldocument-save-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HtmlDocument Save PDF – पूरा जावा गाइड
 
 क्या आपको कभी **aspose htmldocument save pdf** करने की ज़रूरत पड़ी है लेकिन पासवर्ड‑सुरक्षित पेज को कैसे संभालें, यह नहीं पता था? आप अकेले नहीं हैं। कई एंटरप्राइज़ ऐप्स में हमें एक सुरक्षित HTML रिपोर्ट को डाउनलोड करके उसे आर्काइविंग या ईमेलिंग के लिए PDF में बदलना पड़ता है, और इसे मैन्युअल रूप से करना कष्टदायक होता है।
@@ -259,8 +255,3 @@ document.save("C:/output/custom.pdf", pdfOptions);
 - [HTML को PDF में जावा के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ को सहेजें](/html/english/java/saving-html-documents/save-html-document/)
 - [HTML‑to‑PDF जावा के लिए फ़ॉन्ट कॉन्फ़िगर करने हेतु Aspose.HTML का उपयोग कैसे करें](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Javaで要素の表示値を取得 – Aspose HTML Sandbox ガイド
 url: /ja/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで要素のdisplay値を取得する – Aspose HTML Sandbox ガイド
 
 ライブHTMLページから **get element display value** を取得しながら、まるでスマートフォンで閲覧しているかのように振る舞う方法、考えたことはありませんか？ あなたは一人ではありません。多くのテストや自動化シナリオでは、ナビゲーションバーが非表示か表示か、あるいはCSSメディアクエリで切り替わっているかを把握する必要があります。このチュートリアルでは、Aspose.HTML for Java のサンドボックス機能を使用してHTMLドキュメントをロードし、モバイルに似たユーザーエージェントを設定し、セレクタで要素をクエリし、最終的に計算されたスタイルを読み取る手順を詳しく解説します。
@@ -229,8 +225,3 @@ public class CustomSandboxDemo {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

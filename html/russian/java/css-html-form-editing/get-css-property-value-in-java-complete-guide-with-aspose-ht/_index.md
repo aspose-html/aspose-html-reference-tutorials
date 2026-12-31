@@ -74,10 +74,6 @@ title: Получение значения CSS‑свойства в Java — П
 url: /ru/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить значение CSS‑свойства в Java – Полное руководство с Aspose.HTML
 
 Когда‑нибудь вам нужно было **get CSS property value** в Java, но вы не знали, какой API использовать? Вы не одиноки. Будь то создание веб‑скрейпера, PDF‑рендерера или тестового каркаса UI, получение вычисленного стиля, например ширины элемента, может сэкономить массу догадок. В этом руководстве мы пошагово разберём пример, показывающий, как **get element width java**, читать CSS‑свойства и работать с объектом вычисленного стиля с помощью Aspose.HTML.
@@ -285,8 +281,3 @@ Background color: rgb(255, 255, 0)
 - [Как добавить CSS — Inline CSS в HTML‑документы в Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Как редактировать CSS — продвинутое внешнее редактирование CSS с Aspose.HTML для Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Создать HTML‑документ Java с внутренним CSS с помощью Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

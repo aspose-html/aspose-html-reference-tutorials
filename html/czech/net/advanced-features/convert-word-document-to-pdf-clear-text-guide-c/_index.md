@@ -66,10 +66,6 @@ title: Převod Word dokumentu do PDF – Jednoduchý textový návod (C#)
 url: /cs/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Word dokumentu do PDF – Průvodce s jasným textem (C#)
 
 Už jste někdy potřebovali **convert Word document to PDF** a přemýšleli, proč text ve výsledném PDF někdy vypadá trochu rozmazaně? Nejste v tom sami. V mnoha projektech PDF vypadá na obrazovce dobře, ale ztrácí ostrost na monitorech s vysokým DPI nebo při tisku. Dobrá zpráva? Malá úprava v nastavení renderování může dramaticky zlepšit ostrost textu v PDF.
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Převod EPUB do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Převod SVG do PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

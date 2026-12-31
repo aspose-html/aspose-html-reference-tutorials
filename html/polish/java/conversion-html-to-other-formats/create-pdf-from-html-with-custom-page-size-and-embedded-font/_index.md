@@ -24,10 +24,6 @@ title: Utwórz PDF z HTML z niestandardowym rozmiarem strony i osadzonymi czcion
 url: /pl/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z HTML z niestandardowym rozmiarem strony i osadzonymi czcionkami
 
 Czy kiedykolwiek potrzebowałeś **create PDF from HTML**, ale utknąłeś na etapie stylizacji? Nie jesteś jedyny. Niezależnie od tego, czy przekształcasz stronę docelową marketingową w drukowaną broszurę, czy archiwizujesz faktury generowane w aplikacji webowej, prawdopodobnie chcesz uzyskać PDF, który dokładnie odpowiada wymiarom Twojej marki i zachowuje ostrość każdej czcionki.  
@@ -193,8 +189,3 @@ Chcesz pójść dalej? Wypróbuj:
 Każdy z tych elementów opiera się na tej samej bazie, którą właśnie zbudowaliśmy, więc będziesz gotowy, aby je wdrożyć bez problemu.
 
 Miłego kodowania i przyjemności z przekształcania stron internetowych w perfekcyjnie sformatowane PDF‑y!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,7 +28,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -59,10 +59,9 @@ schemas:
   - answer: Loading it as bytes is fine; just be mindful of memory constraints. For
       massive assets, consider streaming via `pkgutil.get_data` + `io.BytesIO`.
     question: What if the license file is large (several MBs)?
-  - answer: 'The Aspose documentation states that licensing is a one‑time global operation.
+  - answer: The Aspose documentation states that licensing is a one‑time global operation.
       Call it early in your program (e.g., in the `if __name__ == "__main__"` block)
-      before spawning worker threads. --- ## Conclusion We’ve covered everything you
-      need to **read embedded resource file** in Python, from packagi'
+      before spawning worker threads.
     question: Is `set_license` thread‑safe?
   type: FAQPage
 tags:
@@ -73,10 +72,6 @@ tags:
 title: Python में एम्बेडेड रिसोर्स फ़ाइल पढ़ें – पूर्ण गाइड
 url: /hi/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में Embedded Resource फ़ाइल पढ़ें – पूर्ण गाइड
 
@@ -95,7 +90,7 @@ url: /hi/python/general/read-embedded-resource-file-in-python-complete-guide/
 ### पूर्वापेक्षाएँ
 
 - Python 3.6+ (कोड 3.8, 3.10, और यहाँ तक कि 3.11 पर भी काम करता है)।
-- `aspose.html` पैकेज स्थापित (`pip install aspose-html`)।
+- `aspose.html` पैकेज स्थापित (`pip install aspose-html-net`)।
 - एक वैध `license.lic` फ़ाइल `your_package/resources/` के तहत रखी हुई।
 - Python मॉड्यूल पैकेजिंग की बुनियादी जानकारी (जैसे `setup.py` या `pyproject.toml`)।
 
@@ -309,14 +304,8 @@ A: Aspose दस्तावेज़ कहता है कि लाइसे
 
 ![Embedded resource फ़ाइल उदाहरण आरेख](read-embedded-resource.png "Python में embedded resource फ़ाइल पढ़ने की प्रक्रिया का प्रवाह दिखाता आरेख")
 
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java के लिए Aspose.HTML में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

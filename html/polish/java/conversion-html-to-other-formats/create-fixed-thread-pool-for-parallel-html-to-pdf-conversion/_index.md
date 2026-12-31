@@ -51,10 +51,6 @@ title: Dodaj akapit do HTML w konwersji PDF przy użyciu fixed thread pool
 url: /pl/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj akapit do HTML w konwersji PDF przy użyciu stałej puli wątków
 
 Jeśli potrzebujesz **dodać akapit do HTML** podczas konwertowania dużej partii stron do PDF, **stała pula wątków** zapewnia przewidywalną wydajność i zapobiega przeciążeniu procesora. W tym samouczku zobaczysz, jak `ExecutorService` Javy współpracuje z Aspose.HTML, aby wczytać każdy plik HTML, wstrzyknąć znacznik `<p>` i zapisać wynik jako PDF — wszystko bez utraty stabilności. Po zakończeniu będziesz mieć gotowy do uruchomienia przykład, który skaluje się wraz z liczbą logicznych rdzeni w dowolnym komputerze.
@@ -78,8 +74,6 @@ Wstawienie elementu `<p>` nadaje każdemu wygenerowanemu PDF wyraźną etykietę
 * Strategie **przetwarzania wielu plików jednocześnie** przy zachowaniu przewidywalnego zużycia pamięci.  
 * Szybki trik, aby **dodać akapit HTML** do każdego dokumentu, aby zobaczyć transformację.  
 * Dokładne kroki, aby **zapisać HTML jako PDF** i wyczyścić pulę wątków.
-
-![Diagram tworzenia stałej puli wątków](https://example.com/fixed-thread-pool.png "Diagram tworzenia stałej puli wątków"){alt="Diagram tworzenia stałej puli wątków"}
 
 [Diagram tworzenia stałej puli wątków](https://example.com/fixed-thread-pool.png "Diagram tworzenia stałej puli wątków")
 
@@ -150,11 +144,6 @@ Jeśli ten przewodnik był dla Ciebie pomocny, wystaw gwiazdkę, podziel się ni
 **Ostatnia aktualizacja:** 2026-11-05  
 **Testowano z:** Aspose.HTML 24.11 for Java  
 **Autor:** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -271,11 +260,3 @@ public class ParallelConversion {
 - [Konwertuj HTML do PDF w Javie przy użyciu równoległej stałej puli wątków – przewodnik](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Samouczek puli wątków w Javie – konwersja wielu plików HTML do PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Utwórz stałą pulę wątków do wsadowej konwersji HTML do PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

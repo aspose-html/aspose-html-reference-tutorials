@@ -67,10 +67,6 @@ url: /nl/java/conversion-html-to-other-formats/convert-svg-to-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SVG naar afbeelding converteren met Aspose.HTML voor Java
 
 ## Introductie
@@ -200,15 +196,8 @@ A7: Ja — stel simpelweg `ImageFormat.Bmp` in bij het aanmaken van `ImageSaveOp
 **Getest met:** Aspose.HTML voor Java 24.12 (latest)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe SVG naar XPS converteren met Aspose.HTML voor Java](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [SVG‑document opslaan in Aspose.HTML voor Java](/html/java/saving-html-documents/save-svg-document/)
 - [HTML naar PNG converteren met Aspose.HTML voor Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

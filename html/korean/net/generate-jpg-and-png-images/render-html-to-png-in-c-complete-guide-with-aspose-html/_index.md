@@ -31,10 +31,8 @@ schemas:
       required for layout. For heavy client‑side scripts you might need a full browser
       engine.
     question: Does Aspose.HTML support CSS3 and modern JavaScript?
-  - answer: 'Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
-      or use `FontSettings` to register fonts programmatically. ## Conclusion We’ve
-      covered everything you need to **render HTML to PNG** in C# using Aspose.HTML:
-      loading the document, configuring width and height, and finally saving'
+  - answer: Add a `@font-face` rule in your HTML that points to a local `.ttf` file,
+      or use `FontSettings` to register fonts programmatically.
     question: How do I embed fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: C#에서 HTML을 PNG로 렌더링하기 – Aspose.HTML를 활용한 완전 가이드
 url: /ko/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C#에서 HTML을 PNG로 렌더링 – Aspose.HTML 완전 가이드
 
@@ -260,7 +254,6 @@ A: 로컬 `.ttf` 파일을 가리키는 `@font-face` 규칙을 HTML에 추가하
 
 ![렌더링된 HTML PNG 출력](rendered-html-to-png.png "HTML을 PNG로 렌더링")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -268,8 +261,3 @@ A: 로컬 `.ttf` 파일을 가리키는 `@font-face` 규칙을 HTML에 추가하
 - [Aspose.HTML을 사용한 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose.HTML으로 .NET에서 HTML을 PNG로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

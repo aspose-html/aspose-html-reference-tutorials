@@ -64,10 +64,6 @@ title: Πώς να περιορίσετε το βάθος των ένθετων 
 url: /el/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε το βάθος εμφωλευμένων πόρων με το Aspose.HTML σε Python
 
 Εάν χρειάζεται να **περιορίσετε το βάθος εμφωλευμένων πόρων** κατά τη μετατροπή HTML με το Aspose.HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε Python. Ο έλεγχος της ιδιότητας `max_handling_depth` αποτρέπει την ανεξέλεγκτη επανάληψη όταν μια σελίδα περιλαμβάνει βαθιά εμφωλευμένους πόρους όπως frames ή συνδεδεμένα stylesheets.
@@ -79,7 +75,7 @@ url: /el/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-p
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 - Εγκατεστημένο Python 3.8 ή νεότερο  
-- Το πακέτο `aspose.html` (`pip install aspose-html`)  
+- Το πακέτο `aspose.html` (`pip install aspose-html-net`)  
 - Βασική εξοικείωση με τη ροή εργασίας μετατροπής του Aspose.HTML  
 
 Αυτά είναι τα μόνα εξαρτήματα για τα παραδείγματα παρακάτω.
@@ -200,7 +196,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *Εικόνα που απεικονίζει τη ρύθμιση ορίου βάθους (προαιρετικό):*  
-![Στιγμιότυπο οθόνης που δείχνει τη ρύθμιση περιορισμού εμφωλευμένων πόρων σε Python](placeholder.png "όριο εμφωλευμένων πόρων")
 
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη Στιγμή;
 
@@ -209,8 +204,3 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

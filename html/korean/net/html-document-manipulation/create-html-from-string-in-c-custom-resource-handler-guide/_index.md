@@ -22,10 +22,6 @@ title: C#에서 문자열로 HTML 만들기 – 커스텀 리소스 핸들러 �
 url: /ko/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문자열에서 HTML 생성 (C#) – 커스텀 리소스 핸들러 가이드
 
 .NET 애플리케이션에서 **문자열에서 html을 생성**해야 하는데, 임시 파일을 만들지 않고 출력 결과를 캡처하는 방법을 몰라 고민한 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 자동화 시나리오에서 **html을 문자열로 변환**하고, 이를 메모리 버퍼에 바로 파이프한 뒤, 디버깅을 위해 **html을 콘솔에 출력**하고 싶을 때가 있습니다.  
@@ -41,8 +37,6 @@ url: /ko/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 - 빠른 검증을 위한 **html을 콘솔에 출력**하는 간단한 방법.  
 
 외부 서비스 없이, 파일 I/O 없이, 순수 C# 코드만으로 콘솔 애플리케이션이든 ASP.NET 프로젝트이든 바로 사용할 수 있습니다.
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
@@ -234,8 +228,3 @@ class Program
 다음 마이크로서비스, 단위 테스트, 혹은 빠른 스크립트에 적용해 보세요. 패턴은 확장 가능하고 성능도 뛰어나며 코드베이스를 깔끔하게 유지합니다.  
 
 문제에 부딪히거나 확장 아이디어가 있으면 아래 댓글에 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Definir DPI do dispositivo Aspose em Java – Guia Completo do Sandbox
 url: /pt/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Tutorial de Sandbox Java
 
 Já se perguntou como **set device dpi aspose** ao renderizar uma página web em Java? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo quando precisam que a página renderizada tenha exatamente a mesma aparência de um dispositivo real—especialmente quando o DPI influencia os cálculos de layout.  
@@ -198,19 +194,10 @@ Pronto para o próximo passo? Tente renderizar uma página que use CSS Grid, ou 
 
 Se encontrar algum obstáculo, deixe um comentário abaixo ou consulte a documentação do Aspose.HTML for Java—embora tudo o que você precisa já esteja aqui. Boa codificação!  
 
-![diagrama do sandbox set device dpi aspose](https://example.com/images/set-device-dpi-aspose.png "Diagrama mostrando a configuração de DPI e viewport no sandbox Aspose.HTML")
-
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

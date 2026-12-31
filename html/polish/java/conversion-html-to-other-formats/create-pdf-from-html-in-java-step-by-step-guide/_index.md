@@ -23,10 +23,6 @@ title: Tworzenie PDF z HTML w Javie – Przewodnik krok po kroku
 url: /pl/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z HTML w Javie – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **create PDF from HTML**, ale nie byłeś pewien, która biblioteka wykona ciężką pracę? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz generator raportów, usługę fakturowania, czy po prostu musisz zarchiwizować stronę internetową, przekształcenie HTML w plik PDF jest częstą przeszkodą dla programistów Java.
@@ -235,8 +231,3 @@ Masz więcej pytań dotyczących **convert html to pdf**, licencjonowania lub op
 <img src="https://example.com/assets/create-pdf-from-html.png" alt="Diagram przykładu tworzenia PDF z HTML" width="600"/>
 
 *Obraz: Wizualny przegląd pipeline konwersji — od źródła HTML do wyjścia PDF.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

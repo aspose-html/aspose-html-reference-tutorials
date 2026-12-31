@@ -34,10 +34,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -47,10 +45,6 @@ tags:
 title: 'Python के साथ HTML को Markdown में बदलें: HTML से Markdown Python गाइड'
 url: /hi/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python के साथ html markdown को परिवर्तित करें: html to markdown python गाइड
 
@@ -65,12 +59,12 @@ HTML को Markdown में बदलना एक सामान्य क�
 | आवश्यकता | क्यों महत्वपूर्ण है |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML SDK आधुनिक Python रनटाइम को लक्षित करता है। |
-| `aspose-html` पैकेज | `HTMLDocument`, `Converter`, और `MarkdownSaveOptions` प्रदान करता है। इसे `pip install aspose-html` से स्थापित करें। |
+| `aspose-html` पैकेज | `HTMLDocument`, `Converter`, और `MarkdownSaveOptions` प्रदान करता है। इसे `pip install aspose-html-net` से स्थापित करें। |
 | एक HTML फ़ाइल जिसे परिवर्तित करना है | वह स्रोत सामग्री जिसे आप Markdown में बदलेंगे। |
 | आउटपुट फ़ोल्डर में लिखने की अनुमति | उत्पन्न `.md` फ़ाइल को सहेजने के लिए आवश्यक। |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **प्रो टिप:** निर्भरताओं को अलग रखने के लिए एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) का उपयोग करें।
@@ -233,7 +227,6 @@ This is an example paragraph rendered from HTML.
 
 ---
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -241,8 +234,3 @@ This is an example paragraph rendered from HTML.
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

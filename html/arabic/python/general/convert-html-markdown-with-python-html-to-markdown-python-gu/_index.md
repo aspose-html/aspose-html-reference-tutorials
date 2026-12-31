@@ -33,10 +33,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ tags:
 title: 'تحويل HTML إلى ماركداون باستخدام بايثون: دليل بايثون لتحويل HTML إلى ماركداون'
 url: /ar/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل html markdown باستخدام Python: دليل html إلى markdown بايثون
 
@@ -62,12 +56,12 @@ url: /ar/python/general/convert-html-markdown-with-python-html-to-markdown-pytho
 | المتطلب | لماذا يهم |
 |-------------|----------------|
 | Python 3.8+ | يستهدف Aspose.HTML SDK بيئات Python الحديثة. |
-| `aspose-html` package | يوفر `HTMLDocument` و `Converter` و `MarkdownSaveOptions`. قم بتثبيته باستخدام `pip install aspose-html`. |
+| `aspose-html` package | يوفر `HTMLDocument` و `Converter` و `MarkdownSaveOptions`. قم بتثبيته باستخدام `pip install aspose-html-net`. |
 | ملف HTML للتحويل | المحتوى المصدر الذي ستحوله إلى Markdown. |
 | إذن كتابة لمجلد الإخراج | مطلوب لحفظ ملف `.md` المُولد. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) للحفاظ على عزل الاعتمادات.
@@ -237,8 +231,3 @@ This is an example paragraph rendered from HTML.
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

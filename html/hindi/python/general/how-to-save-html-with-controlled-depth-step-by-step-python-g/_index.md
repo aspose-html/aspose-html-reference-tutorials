@@ -29,10 +29,6 @@ title: नियंत्रित गहराई के साथ HTML को 
 url: /hi/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नियंत्रित गहराई के साथ HTML सहेजने का चरण‑दर‑चरण Python गाइड
 
 HTML सहेजना जटिल लग सकता है जब आप उन बड़े पृष्ठों से निपट रहे हों जो दर्जनों छवियों, स्क्रिप्ट्स और स्टाइल शीट्स को लाते हैं। इस ट्यूटोरियल में हम आपको एक HTML दस्तावेज़ लोड करने, रिसोर्स हैंडलिंग को कॉन्फ़िगर करने, और **गहराई को सीमित करने** के बारे में बताएँगे ताकि प्रक्रिया कभी अनंत पुनरावृत्ति में न फँसे।
@@ -51,7 +47,7 @@ HTML सहेजना जटिल लग सकता है जब आप �
 ### पूर्वापेक्षाएँ
 
 * Python 3.8 या नया।  
-* `aspose.html` पैकेज (`pip install aspose-html` के साथ इंस्टॉल करें)।  
+* `aspose.html` पैकेज (`pip install aspose-html-net` के साथ इंस्टॉल करें)।  
 * एक नमूना HTML फ़ाइल (`bigpage.html`) जो ऐसी फ़ोल्डर में रखी हो जहाँ आप लिख सकें।  
 
 यदि इनमें से कोई भी चीज़ आपके पास नहीं है, तो अभी इंस्टॉल करें—अन्यथा कोड स्निपेट्स चलेंगे नहीं।
@@ -63,7 +59,7 @@ HTML सहेजना जटिल लग सकता है जब आप �
 **HTML दस्तावेज़ लोड** करने से पहले हमें सही टूल्स चाहिए। Aspose.HTML for Python लाइब्रेरी हमें लोडिंग और सहेजने दोनों के लिए एक साफ़ API देती है।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -242,8 +238,3 @@ HTML फ़ाइल को किसी भी आधुनिक ब्रा�
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

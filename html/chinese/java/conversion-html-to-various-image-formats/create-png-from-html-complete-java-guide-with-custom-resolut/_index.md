@@ -29,10 +29,8 @@ schemas:
   - answer: 'Set the background color to transparent in `ImageConversionOptions`:
       ```java conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT); ```'
     question: What if I need a transparent background for PNG?
-  - answer: 'Aspose offers a 30‑day free trial with full features. For production
-      use, a paid license removes the evaluation watermark. ## Conclusion We’ve covered
-      everything you need to **create PNG from HTML** using Java: adding the Aspose.HTML
-      dependency, configuring a **set custom resolution**, and invoking '
+  - answer: Aspose offers a 30‑day free trial with full features. For production use,
+      a paid license removes the evaluation watermark.
     question: Is there a license‑free version?
   type: FAQPage
 tags:
@@ -42,10 +40,6 @@ tags:
 title: 从HTML生成PNG – 完整的Java指南，带自定义分辨率
 url: /zh/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Java 完整指南创建 PNG（自定义分辨率）
 
@@ -240,9 +234,6 @@ conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT);
 
 祝编码愉快，如有疑问欢迎留言交流！
 
-![展示 HTML 输入 → Aspose 渲染引擎 → PNG 输出（300 DPI）的示意图](image-placeholder.png "创建 PNG from HTML 工作流 – 高分辨率转换")
-
-
 ## 接下来你可以学习什么？
 
 以下教程与本指南紧密相关，进一步深化所演示的技术。每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -250,8 +241,3 @@ conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [HTML to PNG Java - 使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [使用 Aspose.HTML 消息处理器在 Java 中转换 HTML 为 PNG](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

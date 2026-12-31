@@ -23,10 +23,6 @@ title: Extrahovat HTML z MHTML – kompletní průvodce Java
 url: /cs/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování HTML z MHTML – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **extract HTML from MHTML**, ale nebyli jste si jisti, kde začít? Možná jste obdrželi archivovaný e‑mail (`.mht`) a chcete čisté tělo pro webový náhled, nebo vytváříte migrační skript, který převádí staré archivy na moderní HTML stránky. V obou případech je problém stejný: máte jednofázový webový archiv a potřebujete z něj získat surový HTML markup.
@@ -208,8 +204,3 @@ Klidně si upravte úryvek: vyměňte `FileInputStream` za `ByteArrayInputStream
 - Kombinujte to s **Apache POI** pro vložení vyčištěného HTML do dokumentů Word nebo PDF.
 
 Máte otázky ohledně konkrétního okrajového případu nebo chcete sdílet, jak jste skript rozšířili? Zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

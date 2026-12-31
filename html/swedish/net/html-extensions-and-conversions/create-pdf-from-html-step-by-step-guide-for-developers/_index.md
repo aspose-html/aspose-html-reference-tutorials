@@ -23,10 +23,6 @@ title: Skapa PDF från HTML – Steg‑för‑steg guide för utvecklare
 url: /sv/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från HTML – Komplett C#‑handledning
 
 Har du någonsin behövt **create PDF from HTML** men varit osäker på vilka API‑anrop du ska använda? Du är inte ensam. Oavsett om du bygger en rapporteringsdashboard, en fakturagenerator eller en exportör för statiska webbplatser, är det en vanlig krav att omvandla HTML till en PDF för moderna web‑centrerade appar.
@@ -198,8 +194,3 @@ Känn dig fri att experimentera med olika alternativ – kanske byta till `PdfA`
 ---
 
 *Lycka till med kodandet! Om du stöter på några konstigheter, lämna en kommentar nedan eller kolla in bibliotekets GitHub‑issues‑sida. Communityn är duktig på att dela knep som gör **html to pdf conversion** ännu smidigare.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

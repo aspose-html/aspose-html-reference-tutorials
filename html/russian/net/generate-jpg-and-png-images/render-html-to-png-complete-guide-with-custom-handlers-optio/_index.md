@@ -43,10 +43,6 @@ title: Преобразование HTML в PNG – Полное руков�
 url: /ru/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG – Complete Guide with Custom Handlers & Options
 
 Когда‑то вам нужно было **преобразовать HTML в PNG**, но вы не знали, какие вызовы API использовать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при создании рассылок, миниатюр или превью, похожих на PDF. Хорошая новость: несколькими строками C# вы можете **конвертировать HTML в изображение** «на лету», а также настроить *параметры рендеринга изображения* для получения кристально‑чистого результата.
@@ -280,14 +276,8 @@ class Program
 
 Попробуйте, поиграйте с настройками, и позвольте отрендеренным изображениям говорить за вас в следующей email‑кампании, дашборде или системе отчётности. Got
 
-
 ## Related Tutorials
 
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

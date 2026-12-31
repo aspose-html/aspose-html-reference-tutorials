@@ -22,10 +22,6 @@ title: Cómo analizar HTML en Java – Cargar, consultar y contar elementos
 url: /es/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo analizar HTML Java – Cargar, consultar y contar elementos
 
 ¿Alguna vez te has preguntado **cómo analizar HTML Java** cuando necesitas extraer datos de productos o analizar una página web? No eres el único—los desarrolladores constantemente se topan con el problema de leer un archivo HTML estático y extraer solo las partes que les interesan.  
@@ -172,8 +168,3 @@ Ahora sabes **cómo analizar HTML Java** usando Aspose.HTML: cargar un archivo H
 Si encontraste útil esta guía, dale un pulgar arriba, compártela con un compañero o deja un comentario abajo con tu propio caso de uso. ¡Feliz análisis!  
 
 ![Ejemplo de cómo analizar HTML Java](/images/how-to-parse-html-java.png)<!-- alt: how to parse html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

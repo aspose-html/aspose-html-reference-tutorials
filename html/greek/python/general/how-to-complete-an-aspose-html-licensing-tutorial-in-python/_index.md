@@ -47,10 +47,6 @@ title: Πώς να ολοκληρώσετε ένα σεμινάριο αδειο
 url: /el/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός αδειοδότησης Aspose HTML για Python – πλήρης οδηγός
 
 Αν χρειάζεστε να εκτελέσετε ένα **aspose html licensing tutorial** σε Python, αυτός ο οδηγός δείχνει ακριβώς πώς να εφαρμόσετε το αρχείο άδειας Aspose.HTML. Θα δείτε γιατί η αδειοδότηση είναι σημαντική, πώς να φορτώσετε την άδεια και τι να κάνετε αν το αρχείο δεν βρεθεί.
@@ -61,7 +57,7 @@ url: /el/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-pyt
 
 - Python 3.8+ εγκατεστημένο στο μηχάνημα ανάπτυξης.
 - .NET 6.0 (ή νεότερο) runtime επειδή το Aspose.HTML for Python λειτουργεί μέσω της γέφυρας .NET Core.
-- Το πακέτο **Aspose.HTML for Python via .NET** εγκατεστημένο (`pip install aspose-html`).
+- Το πακέτο **Aspose.HTML for Python via .NET** εγκατεστημένο (`pip install aspose-html-net`).
 - Ένα έγκυρο αρχείο άδειας με όνομα `Aspose.HTML.Python.via.NET.lic` τοποθετημένο σε γνωστό φάκελο.
 - Δικαιώματα ανάγνωσης του αρχείου άδειας από το φάκελο που καθορίζετε.
 
@@ -126,7 +122,7 @@ print("PDF generated successfully – license is active.")
 |----------|-------|----------|
 | `FileNotFoundError` | Λανθασμένη συμβολοσειρά διαδρομής ή έλλειψη αρχείου | Χρησιμοποιήστε raw string (`r"path"`), διπλές ανάστροφες κάθετες (`\\`), ή `os.path.abspath` για να δημιουργήσετε απόλυτη διαδρομή. |
 | `InvalidLicenseException` | Κατεστραμμένο ή ληγμένο αρχείο άδειας | Επαληθεύστε ότι το αρχείο άδειας ταιριάζει με αυτό που κατεβάσατε από το portal της Aspose και ότι η ημερομηνία λήξης είναι ακόμη έγκυρη. |
-| `ImportError` | Το πακέτο `aspose-html` δεν είναι εγκατεστημένο | Εκτελέστε `pip install aspose-html` και βεβαιωθείτε ότι το .NET runtime είναι προσβάσιμο από το περιβάλλον Python. |
+| `ImportError` | Το πακέτο `aspose-html` δεν είναι εγκατεστημένο | Εκτελέστε `pip install aspose-html-net` και βεβαιωθείτε ότι το .NET runtime είναι προσβάσιμο από το περιβάλλον Python. |
 | Η άδεια δεν εφαρμόζεται σε επόμενα αντικείμενα | Η άδεια ορίστηκε μετά τη δημιουργία ενός `HtmlDocument` | Καλέστε `set_license` **πριν** δημιουργήσετε οποιοδήποτε αντικείμενο Aspose.HTML. |
 
 **Pro tip:** Αποθηκεύστε τη διαδρομή της άδειας σε αρχείο ρυθμίσεων ή μεταβλητή περιβάλλοντος. Αυτό διατηρεί τον κώδικα καθαρό και διευκολύνει την εναλλαγή περιβαλλόντων (development, staging, production).
@@ -226,8 +222,3 @@ Aspose HTML licensing tutorial completed successfully.
 - [Εφαρμογή Metered License σε .NET με Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Εφαρμογή Metered License σε .NET χρησιμοποιώντας Aspose.HTML](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Χρήση Metered License σε .NET με Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Python'da HTML'den PDF'ye Dönüştürme Öğreticisi Nasıl Yapılır
 url: /tr/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da html to pdf öğreticisini nasıl gerçekleştirirsiniz
 
 Eğer bir **html to pdf tutorial**'ına ihtiyacınız varsa, bu rehber Python kullanarak **html'yi pdf olarak kaydetmeyi**, **html'yi pdf'ye dönüştürmeyi** ve **html'yi pdf'ye dışa aktarmayı** gösterir. Ayrıca **resource handling pdf** seçeneklerini nasıl yapılandıracağınızı öğrenecek ve dönüşümün hızlı ve güvenilir kalmasını sağlayacaksınız.
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java'da HTML'yi PDF'ye Dönüştür – PDF Sayfa Boyutunu, Çözünürlüğü Ayarla ve HTML'yi Kaydet](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML'den PDF'ye Öğretici: Web Sayfalarını Java ile PDF'ye Dönüştür](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Java'da HTML'yi Tek Satırda PDF'ye Dönüştür](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

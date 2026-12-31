@@ -70,10 +70,6 @@ title: 在 Java 中將網頁轉換為 PDF – Aspose HTML 指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將網頁轉換為 PDF – Aspose HTML 指南
 
 是否曾需要 **將網頁轉換為 PDF**，卻不確定哪個函式庫能提供細緻的控制？您並不孤單。在 Java 生態系統中，Aspose.HTML 讓這項工作變得輕鬆，只需幾行程式碼即可設定頁面大小、方向、邊距，甚至光柵解析度。
@@ -95,7 +91,7 @@ url: /zh-hant/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-ja
 
 ## 步驟實作說明
 
-以下我們將解決方案分成多個邏輯步驟。每個步驟皆以 H2 標題包住，且至少有一個 H2 含有 **主要關鍵字** 以符合 SEO。
+以下我們將解決方案分成多個邏輯步驟。
 
 ### 1. 建立專案並加入 Aspose.HTML 相依性
 
@@ -257,8 +253,3 @@ public class ConvertWithOptions {
 - [如何在 Java 中將 HTML 轉換為 PDF - 使用 Aspose.HTML 設定頁面邊距](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [在 Java 中將 HTML 轉換為 PDF – 含頁面大小設定的逐步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [在 Java 中將 HTML 轉換為 PDF – Aspose.HTML 環境設定](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

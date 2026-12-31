@@ -23,10 +23,6 @@ title: تطبيق نمط الخط برمجيًا – دليل C# السريع
 url: /ar/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق نمط الخط برمجيًا – دليل سريع بلغة C#
 
 هل احتجت يومًا إلى **تطبيق نمط الخط** على عنصر واجهة المستخدم لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يبدأون بالتحكم الديناميكي في تنسيق النص. الخبر السار؟ خلال دقائق قليلة ستعرف بالضبط كيف تغير مظهر تسمية، وتزيل الخط السفلي من النص، وتضبط النص الغامق برمجيًا دون الحاجة للبحث في وثائق لا نهائية.
@@ -230,10 +226,3 @@ namespace FontStyleDemo
 إذا وجدت هذا **الدليل لتنسيق النص** مفيدًا، لا تتردد في ترك تعليق أو مشاركة تنويعاتك الخاصة. برمجة سعيدة، ولتظهر واجهاتك دائمًا كما تريد! 
 
 ---
-
-![لقطة شاشة تُظهر كيفية تطبيق نمط الخط على تسمية في C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

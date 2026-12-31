@@ -47,10 +47,6 @@ title: Python'da Aspose HTML lisanslama öğreticisini nasıl tamamlayabilirsini
 url: /tr/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML lisanslama öğreticisi Python için – tam kılavuz
 
 Python'da bir **aspose html licensing tutorial** çalıştırmanız gerekiyorsa, bu kılavuz Aspose.HTML lisans dosyanızı nasıl uygulayacağınızı tam olarak gösterir. Lisanslamanın neden önemli olduğunu, lisansı nasıl yükleyeceğinizi ve dosya bulunamadığında ne yapmanız gerektiğini göreceksiniz.
@@ -61,7 +57,7 @@ Bu öğretici, önkoşullar, tam çalıştırılabilir bir betik ve sorun giderm
 
 - Geliştirme makinenizde Python 3.8+ yüklü.
 - .NET 6.0 (veya daha yeni) çalışma zamanı, çünkü Aspose.HTML for Python .NET Core köprüsü üzerinde çalışır.
-- **Aspose.HTML for Python via .NET** paketinin yüklü (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** paketinin yüklü (`pip install aspose-html-net`).
 - `Aspose.HTML.Python.via.NET.lic` adlı geçerli bir lisans dosyasının bilinen bir dizine yerleştirilmiş olması.
 - Belirttiğiniz dizinden lisans dosyasını okuma izinleri.
 
@@ -126,7 +122,7 @@ Eğer betik bir lisans istisnası fırlatmadan çalışır ve ortaya çıkan PDF
 |-------|-------|-----|
 | `FileNotFoundError` | Yanlış yol dizesi veya eksik dosya | Ham bir dize (`r"path"`), çift ters eğik çizgi veya `os.path.abspath` kullanarak mutlak bir yol oluşturun. |
 | `InvalidLicenseException` | Bozuk veya süresi dolmuş lisans dosyası | Lisans dosyasının Aspose portalından indirilen dosyayla eşleştiğini ve son kullanım tarihinin hâlâ geçerli olduğunu doğrulayın. |
-| `ImportError` | `aspose-html` paketi yüklü değil | `pip install aspose-html` komutunu çalıştırın ve .NET çalışma zamanının Python ortamından erişilebilir olduğundan emin olun. |
+| `ImportError` | `aspose-html` paketi yüklü değil | `pip install aspose-html-net` komutunu çalıştırın ve .NET çalışma zamanının Python ortamından erişilebilir olduğundan emin olun. |
 | License not applied to subsequent objects | Lisans, bir `HtmlDocument` oluşturulduktan sonra ayarlandı | `set_license` metodunu **herhangi bir** Aspose.HTML nesnesi örneklenmeden **önce** çağırın. |
 
 **Pro ipucu:** Lisans yolunu bir yapılandırma dosyasında veya ortam değişkeninde saklayın. Bu, kodun temiz kalmasını sağlar ve ortamları (geliştirme, test, üretim) değiştirmeyi kolaylaştırır.
@@ -228,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.HTML ile .NET'te Ölçümlü Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML kullanarak .NET'te Ölçümlü Lisans Uygulama](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML ile .NET'te Ölçümlü Lisans Kullanma](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

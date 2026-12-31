@@ -31,10 +31,6 @@ title: Πώς να ορίσετε την άδεια Aspose σε Python – Γρ�
 url: /el/python/general/how-to-set-aspose-license-in-python-quick-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την άδεια Aspose σε Python – Πλήρης Οδηγός
 
 Το πώς να ορίσετε την άδεια Aspose σε Python είναι ένα κοινό εμπόδιο όταν αρχίζετε να αυτοματοποιείτε μετατροπές HTML‑σε‑PDF. Αν έχετε ποτέ κολλήσει μπροστά σε ένα ακατανόητο σφάλμα “License not found”, δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα τις ακριβείς διαδικασίες για να εφαρμόσετε την άδεια Aspose.HTML, να επαληθεύσετε ότι λειτουργεί και να αντιμετωπίσετε τα συνηθισμένα προβλήματα—χωρίς εικασίες.
@@ -197,16 +193,9 @@ apply_license_from_env()
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή εφαρμογής άδειας Aspose σε Python – πώς να ορίσετε την άδεια Aspose](https://example.com/images/aspose-license-flow.png "παράδειγμα πώς να ορίσετε την άδεια Aspose σε Python")
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες λειτουργίες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Εφαρμογή Μετρημένης Άδειας σε .NET με Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

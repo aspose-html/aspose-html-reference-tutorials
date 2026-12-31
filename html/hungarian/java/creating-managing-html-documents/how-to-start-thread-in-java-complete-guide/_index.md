@@ -32,10 +32,6 @@ title: Hogyan indítsunk szálat Java-ban – Teljes útmutató
 url: /hu/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan indítsunk szálat Java-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan indítsunk szálat** Java-ban anélkül, hogy a sablonkódokba fulladnál? Nem vagy egyedül. Akár webkötőt, UI frissítőt építesz, vagy csak egy nehéz számítást kell kiszervezned, a szálak létrehozásának elsajátítása elengedhetetlen képesség minden Java fejlesztő számára.
@@ -240,8 +236,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

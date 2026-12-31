@@ -60,10 +60,6 @@ title: Java와 Aspose.HTML을 사용하여 HTML 템플릿을 최종 페이지로
 url: /ko/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML template with Java – complete programming guide
 
 HTML 템플릿을 **사용 가능한 페이지**로 변환해야 할 때, 이 가이드는 정확한 방법을 보여줍니다. Java에서 JSON 데이터를 로드하고, 이를 HTML 파일과 병합한 뒤, 최종적으로 **변환된 HTML 파일을** 디스크에 **저장**하는 과정을 확인할 수 있습니다. 이 접근 방식은 이메일 본문, 보고서, 혹은 실시간으로 생성되는 동적 웹 콘텐츠에 모두 적용할 수 있습니다.
@@ -276,8 +272,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

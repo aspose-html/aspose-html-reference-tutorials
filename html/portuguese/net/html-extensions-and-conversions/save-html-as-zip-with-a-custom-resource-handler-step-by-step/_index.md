@@ -26,10 +26,6 @@ title: Salvar HTML como ZIP com um manipulador de recursos personalizado – gui
 url: /pt/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # salvar html como zip – Tutorial Completo
 
 Já precisou **salvar html como zip** para enviar uma página inteira com suas imagens, CSS e scripts em um único pacote organizado? Talvez você esteja construindo um rastreador que arquiva artigos, ou simplesmente queira um botão rápido de “baixar html como zip” para seus usuários. De qualquer forma, provavelmente está se perguntando como fazer isso sem escrever milhares de linhas de código de I/O de arquivos.
@@ -235,8 +231,3 @@ Sinta‑se à vontade para experimentar — armazenar streams em disco, armazena
 *Texto alternativo da imagem:* **diagrama do fluxo de salvar html como zip**
 
 Se este tutorial foi útil, deixe um comentário, compartilhe com um colega, ou dê uma estrela ao repositório onde você guarda seus scripts utilitários. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

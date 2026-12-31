@@ -57,10 +57,6 @@ title: Giới hạn độ sâu tài nguyên HTML với Aspose.HTML cho Python �
 url: /vi/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giới hạn độ sâu tài nguyên HTML với Aspose.HTML cho Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **giới hạn độ sâu tài nguyên HTML** khi chuyển đổi hoặc xử lý các trang web trong Python chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các tài nguyên bên ngoài như hình ảnh, script hoặc stylesheet lan truyền quá sâu so với nhu cầu thực tế, gây ra việc xây dựng chậm và đầu ra phình to.  
@@ -83,7 +79,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 Nếu bất kỳ mục nào trên còn lạ, hãy tạm dừng và tải gói Aspose.HTML cho Python chính thức:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---
@@ -250,8 +246,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

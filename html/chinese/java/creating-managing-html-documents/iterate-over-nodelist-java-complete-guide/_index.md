@@ -23,10 +23,6 @@ title: 在 Java 中遍历 NodeList – 完整指南
 url: /zh/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 遍历 NodeList Java – 完整指南
 
 需要 **iterate over NodeList Java** 来提取链接 URL 吗？在本教程中，我们将带您通过一个真实的示例来实现这一点。无论您是在构建爬虫、数据迁移脚本，还是仅仅需要抓取几个锚点标签，下面的步骤都能帮助您在几秒钟内从原始 HTML 文件得到 `href` 值列表。
@@ -128,10 +124,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![遍历 NodeList Java 图示，展示加载、命名空间注册、querySelectorAll 和迭代步骤](https://example.com/iterate-nodelist-java.png "遍历 NodeList Java")
-
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Conclusion
@@ -141,8 +133,3 @@ https://example.com/page2
 接下来可以尝试将选择器换成其他元素（`x|div`、`x|span[data-id]`），或将收集到的 URL 导出为 CSV 文件。如果需要并行处理大量文件，还可以尝试异步加载。
 
 如果遇到问题，欢迎留言讨论，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

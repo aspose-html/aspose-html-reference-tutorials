@@ -22,10 +22,6 @@ title: Jak extrahovat HTML v Javě – extrahovat text a zvýraznit slova
 url: /cs/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat HTML v Javě – Extrahovat text a zvýraznit slova
 
 Už jste se někdy zamysleli **jak extrahovat html** z obrovského souboru, aniž byste si trhali vlasy? Nejste v tom sami. Když potřebujete získat čistý text z konkrétních stránek, označit každý výskyt termínu a poté uložit zvýrazněnou verzi, může se proces zdát jako žonglování noži.  
@@ -44,8 +40,6 @@ Na konci tohoto tutoriálu budete mít spustitelný program, který:
 Požadavky? Pouze aktuální JDK (8 nebo novější) a knihovna Aspose.HTML pro Java ve vašem classpath. Pokud jste s Aspose nikdy nepracovali, představte si ji jako švýcarský armádní nůž pro manipulaci s HTML – rychlá, spolehlivá a plně zdokumentovaná.
 
 ---
-
-![jak extrahovat html diagram](https://example.com/placeholder.png "příklad jak extrahovat html ukazující workflow od načtení po uložení")
 
 *Text obrázku: příklad jak extrahovat html ukazující workflow od načtení po uložení.*
 
@@ -202,8 +196,3 @@ Být si vědom těchto nuancí činí váš **jak extrahovat html** workflow dos
 Právě jsme pokryli **jak extrahovat html** pomocí Aspose.HTML pro Java, ukázali vám, jak **extrahovat text z html**, předvedli čistý způsob **zvýraznění slova v html** a vysvětlili **jak vyhledávat html** pro jakýkoli termín, který vás zajímá. Kompletní příklad spojuje vše dohromady, takže jej můžete nyní zkopírovat, vložit a spustit.
 
 Další kroky? Zkuste vyměnit červený
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

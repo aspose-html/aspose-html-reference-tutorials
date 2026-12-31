@@ -15,10 +15,6 @@ url: /ru/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML файлы в Java с помощью Aspose.HTML
 
 ## Введение
@@ -103,31 +99,23 @@ Aspose.HTML for Java — это мощная библиотека для раб�
 ### Как приобрести лицензию на Aspose.HTML?  
 Лицензию можно купить на [странице покупки Aspose](https://purchase.aspose.com/buy).
 
-## Часто задаваемые вопросы
-**Q: Можно ли загрузить HTML‑строку вместо файла?**  
-A: Да, вы можете создать `HTMLDocument` из `String` или `InputStream`, содержащего HTML‑разметку.
+### Можно ли загрузить HTML‑строку вместо файла?
+Да, вы можете создать `HTMLDocument` из `String` или `InputStream`, содержащего HTML‑разметку.
 
-**Q: Поддерживает ли Aspose.HTML выполнение CSS и JavaScript?**  
-A: Он полностью парсит CSS для расчётов макета, но не выполняет JavaScript. При необходимости выполнения скриптов используйте безголовый браузер.
+### Поддерживает ли Aspose.HTML выполнение CSS и JavaScript?
+Он полностью парсит CSS для расчётов макета, но не выполняет JavaScript. При необходимости выполнения скриптов используйте безголовый браузер.
 
-**Q: Как конвертировать загруженный HTML в PDF?**  
-A: После загрузки используйте `com.aspose.html.rendering.pdf.PdfSaveOptions` вместе с методом `document.save()` для создания PDF‑файла.
+### Как конвертировать загруженный HTML в PDF?
+После загрузки используйте `com.aspose.html.rendering.pdf.PdfSaveOptions` вместе с методом `document.save()` для создания PDF‑файла.
 
-**Q: Можно ли изменить DOM после загрузки?**  
-A: Конечно. Вы можете использовать стандартные методы DOM, такие как `getElementById`, `createElement` и `appendChild`, на объекте `HTMLDocument`.
+### Можно ли изменить DOM после загрузки?
+Конечно. Вы можете использовать стандартные методы DOM, такие как `getElementById`, `createElement` и `appendChild`, на объекте `HTMLDocument`.
 
-**Q: Какие требования к памяти существуют для больших HTML‑файлов?**  
-A: Для очень больших файлов рекомендуется загружать документ в потоковом режиме или увеличить размер кучи JVM.
+### Какие требования к памяти существуют для больших HTML‑файлов?
+Для очень больших файлов рекомендуется загружать документ в потоковом режиме или увеличить размер кучи JVM.
 
 ---
 
 **Последнее обновление:** 2026-05-04  
 **Тестировано с:** Aspose.HTML for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

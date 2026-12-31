@@ -54,10 +54,6 @@ title: जावा में HTML को PNG में रेंडर कर�
 url: /hi/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML को PNG में रेंडर करें – पूर्ण Aspose HTML ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **HTML को PNG में रेंडर** कैसे किया जाए सीधे Java से? आप अकेले नहीं हैं—डेवलपर्स को अक्सर लाइव वेब पेजों को रिपोर्ट, थंबनेल या ई‑मेल प्रीव्यू के लिए इमेज में बदलना पड़ता है। इस गाइड में हम Aspose.HTML for Java का उपयोग करके रिमोट वेबपेज को PNG फ़ाइल में बदलने की प्रक्रिया को चरण‑दर‑चरण देखेंगे, और viewport आकार सेट करने से लेकर क्रिस्टल‑क्लियर रिज़ल्ट के लिए DPI ट्यून करने तक सब कुछ कवर करेंगे।
@@ -272,8 +268,3 @@ A: हाँ, Aspose.HTML अधिकांश क्लाइंट‑सा�
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Trích xuất HTML từ MHTML – Hướng dẫn Java đầy đủ
 url: /vi/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất HTML từ MHTML – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **trích xuất HTML từ MHTML** nhưng không chắc bắt đầu từ đâu chưa? Có thể bạn đã nhận được một email đã lưu trữ (`.mht`) và muốn phần thân sạch để xem trước trên web, hoặc bạn đang xây dựng một script di chuyển để chuyển các kho lưu trữ cũ thành các trang HTML hiện đại. Trong cả hai trường hợp, vấn đề vẫn giống nhau: bạn có một kho lưu trữ web dạng tệp đơn và cần lấy ra mã HTML thô từ nó.
@@ -209,8 +205,3 @@ Bạn có thể tùy chỉnh đoạn mã: thay `FileInputStream` bằng `ByteArr
 - Kết hợp với **Apache POI** để nhúng HTML đã làm sạch vào tài liệu Word hoặc PDF.
 
 Có câu hỏi về trường hợp góc cụ thể hoặc muốn chia sẻ cách bạn mở rộng script? Để lại bình luận bên dưới — chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

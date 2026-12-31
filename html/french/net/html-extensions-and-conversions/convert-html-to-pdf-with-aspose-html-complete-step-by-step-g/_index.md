@@ -61,10 +61,6 @@ title: Convertir le HTML en PDF avec Aspose.HTML – Guide complet étape par é
 url: /fr/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF avec Aspose.HTML – Guide complet étape par étape
 
 Vous vous êtes déjà demandé comment **convertir HTML en PDF** sans vous battre avec des outils en ligne de commande fragiles ? Vous n'êtes pas seul. Que vous ayez besoin d'archiver une page web, de générer des factures ou d'intégrer un rapport dans un e‑mail, maîtriser la conversion de HTML en PDF est une compétence indispensable pour tout développeur .NET.
@@ -312,8 +308,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment utiliser Aspose.HTML pour configurer les polices pour HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Comment convertir HTML en PDF Java – Définir les marges de page avec Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

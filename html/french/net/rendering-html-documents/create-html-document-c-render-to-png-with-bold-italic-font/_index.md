@@ -24,10 +24,6 @@ title: Créer un document HTML C# – Rendu en PNG avec une police en gras et it
 url: /fr/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document HTML C# – Rendu en PNG avec police gras italique
 
 Vous vous êtes déjà demandé comment **create HTML document C#** et obtenir instantanément un PNG ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent **render HTML to PNG** pour des miniatures d'e‑mail, des tableaux de bord de reporting, ou simplement des aperçus rapides.  
@@ -161,8 +157,3 @@ Nous venons de démontrer comment **create HTML document C#**, configurer le pip
 Et après ? Essayez de remplacer le `<div>` par une page HTML complète, expérimentez différentes valeurs `DpiX/DpiY` pour une sortie haute résolution, ou intégrez le code dans un point de terminaison ASP.NET qui renvoie un PNG à la volée. Les possibilités sont pratiquement infinies.
 
 Si vous rencontrez des problèmes ou avez des idées d’extensions, laissez un commentaire ci‑dessous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

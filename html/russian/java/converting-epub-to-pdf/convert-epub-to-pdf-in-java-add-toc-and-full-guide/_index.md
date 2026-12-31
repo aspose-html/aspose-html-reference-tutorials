@@ -25,10 +25,6 @@ title: Конвертировать EPUB в PDF на Java – добавить 
 url: /ru/java/converting-epub-to-pdf/convert-epub-to-pdf-in-java-add-toc-and-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация EPUB в PDF на Java – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **конвертировать epub в pdf**, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой при создании приложений для электронного чтения или автоматизированных конвейеров публикации. Хорошая новость? С несколькими строками кода на Java и Aspose.HTML вы можете превратить файл EPUB в отшлифованный PDF — с кликабельным оглавлением.  
@@ -193,8 +189,3 @@ A: Да — используйте `PdfOptions.setEmbedFonts(true)` при по�
 Готовы к следующему вызову? Попробуйте конвертировать пакет eBooks, поэкспериментировать с пользовательским CSS для стилизации или интегрировать эту процедуру в сервис Spring Boot, который по запросу выдаёт PDF. Возможности безграничны, и с Aspose.HTML вы полностью к ним подготовлены.
 
 Удачной разработки, и пусть ваши PDF всегда имеют идеальное оглавление!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

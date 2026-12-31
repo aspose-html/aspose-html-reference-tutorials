@@ -21,10 +21,6 @@ title: 使用 Java 從 HTML 提取文字 – 完整逐步指南
 url: /zh-hant/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 提取文字 – 完整逐步指南
 
 是否曾需要 **從 HTML 提取文字**，卻不確定該選擇哪個 API？你並不孤單。許多 Java 開發者面對龐大的 `<div>` 時，會想如何只抓取可讀的文字，尤其當文件是分頁的時候。  
@@ -229,8 +225,3 @@ A: 基本上沒有，但極大的頁面可能會增加記憶體使用量。若�
 試試看，調整設定，讓渲染後的文字流入你的下一個大型專案。  
 
 祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

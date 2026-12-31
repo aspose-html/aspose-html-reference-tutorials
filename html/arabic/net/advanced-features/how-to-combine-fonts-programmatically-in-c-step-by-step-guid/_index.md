@@ -22,10 +22,6 @@ title: كيفية دمج الخطوط برمجيًا في C# – دليل خطو
 url: /ar/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج الخطوط برمجياً في C#
 
 هل تساءلت يومًا **كيفية دمج الخطوط** في سطر واحد من كود C#؟ ربما تقوم ببناء محرر ويب، أو مولد PDF، أو واجهة مستخدم لعبة، وتحتاج إلى نص يكون **غامقًا** *و* *مائلًا* في نفس الوقت. الخبر السار هو أنك لست بحاجة إلى كتابة عشرات الاستدعاءات المنفصلة—فقط حيلة بسيطة باستخدام العمليات البتية وستكون جاهزًا.
@@ -240,8 +236,3 @@ myLabel.Font = new Font(myLabel.Font, FontStyle.Bold | FontStyle.Italic);
 الآن بعد أن عرفت الحيلة، جرب إضافة تسطير، شطب، أو حتى أعلام مخصصة للظل أو النقش. النمط قابل للتوسيع بسهولة، ما يسمح لك بالحفاظ على شفرة واجهة المستخدم نظيفة ومعبرة.
 
 إذا وجدت هذا الدليل مفيدًا، شاركه مع زملائك أو ضع نجمة على المستودع الذي تحتفظ فيه بأدوات الرسومات الخاصة بك. برمجة سعيدة، ولتظهر نصوصك دائمًا كما تتخيل! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

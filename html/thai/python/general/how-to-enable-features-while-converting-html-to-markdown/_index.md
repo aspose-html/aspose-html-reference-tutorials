@@ -35,10 +35,6 @@ title: วิธีเปิดใช้งานฟีเจอร์ขณะ�
 url: /th/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งานฟีเจอร์ขณะแปลง HTML เป็น Markdown
 
 หากคุณต้องการ **how to enable features** ระหว่างการแปลง คู่มือนี้จะให้วิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธีแปลง HTML เป็น Markdown อย่างแม่นยำ การควบคุมว่าฟีเจอร์ของ Markdown ใดบ้างที่ถูกสร้างออกมา และการบันทึก HTML เป็น Markdown ในหนึ่งขั้นตอน
@@ -211,8 +207,3 @@ Another paragraph follows without any images or tables.
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML & ดึงข้อความ](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

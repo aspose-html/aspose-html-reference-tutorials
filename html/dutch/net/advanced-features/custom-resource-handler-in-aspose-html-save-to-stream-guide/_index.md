@@ -24,10 +24,6 @@ title: Aangepaste resourcehandler in Aspose HTML – Gids voor opslaan naar st
 url: /nl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste Resource Handler – HTML‑uitvoer vastleggen met Aspose HTML
 
 Heb je ooit een **custom resource handler** nodig gehad om elk bestand dat Aspose HTML tijdens een conversie schrijft te onderscheppen? Misschien wilde je HTML, afbeeldingen of CSS rechtstreeks naar het geheugen sturen in plaats van naar de schijf. Dat is een veelvoorkomend scenario wanneer je een web‑service bouwt die stateless moet blijven of wanneer je simpelweg **HTML naar stream opslaan** wilt voor latere verwerking.
@@ -278,8 +274,3 @@ Vervolgens kun je verkennen:
 - **Direct streamen naar een HTTP‑respons** in ASP.NET Core voor directe download.
 
 Probeer die uit, en je zult zien hoe krachtig een op maat gemaakte **custom resource handler** kan zijn in real‑world scenario's. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

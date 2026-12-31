@@ -24,10 +24,6 @@ title: HTML konvertálása képpé C#-ban – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása képpé C#-ban – Teljes útmutató
 
 Valaha is szükséged volt **convert HTML to image** műveletre egy irányítópult előnézetéhez, egy e‑mail előnézethez vagy egy PDF‑jelentéshez? Ez a szituáció gyakrabban merül fel, mint gondolnád, különösen, ha dinamikus webtartalommal dolgozol, amelyet máshová kell beágyazni.  
@@ -182,8 +178,3 @@ Most már egy szilárd, vég‑től‑végig megoldással rendelkezel a **conver
 Az egyszerű képernyőképektől az automatizált jelentéskészítésig ez a technika könnyen skálázható. Következő lépésként kísérletezz más kimeneti formátumokkal, például JPEG‑el vagy BMP‑vel, vagy integráld a kódot egy ASP.NET Core API‑ba, amely közvetlenül visszaadja a PNG‑t a hívóknak. A lehetőségek gyakorlatilag végtelenek.
 
 Boldog kódolást, és legyenek a renderelt képeid mindig pixel‑tökéletesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

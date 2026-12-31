@@ -21,10 +21,6 @@ title: 将 EPUB 转换为 PDF 并自定义字体大小 – Java 指南
 url: /zh/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 EPUB 转换为 PDF 并自定义字体大小 – Java 指南
 
 是否曾经需要 **convert epub to pdf**，但生成的 PDF 在屏幕上看起来非常小？这是一个常见的抱怨——EPUB 往往默认字体很小，转换库只会保留这个尺寸。好消息是，你可以在转换之前介入，注入一段 CSS 规则，强制使用更大的基础字体大小。在本指南中，我们将逐步演示具体步骤，展示完整的 Java 代码，并解释每一步的原因，让你最终得到一份真正可读的 PDF。
@@ -174,8 +170,6 @@ styleElement.setTextContent(
 
 ## 🎨 可视化概览
 
-![将 EPUB 转换为 PDF 并增大基础字体大小 – Java 示意图](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *该图展示了流程：加载 EPUB → 注入 CSS → 转换 → 生成带增大字体的 PDF。*
 
 ---
@@ -196,8 +190,3 @@ styleElement.setTextContent(
 我们展示了一种简洁、端到端的方式来 **convert epub to pdf**，并通过 CSS 控制视觉效果。通过将 EPUB 加载为 `HTMLDocument`、注入 `<style>` 元素以 **set base font size**，再调用 `Converter.convertEpubToPdf`，即可得到符合排版需求的 PDF。此模式可复用，适用于任何支持的 Aspose.HTML 版本，并可进一步扩展以处理边距、颜色甚至水印。
 
 快用你的 EPUB 集合试一试，调节 `font-size` 直至满意，然后继续探索更高级的样式技巧。祝编码愉快，愿你的 PDF 永远易读！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

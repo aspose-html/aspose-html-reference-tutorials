@@ -14,10 +14,6 @@ url: /fr/java/creating-managing-html-documents/create-html-documents-async/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html dépendance Maven – Création asynchrone de documents HTML en Java
 
 ## Introduction
@@ -140,10 +136,3 @@ R : Absolument. Construisez le DOM de votre rapport, écoutez l’état ready,
 **Dernière mise à jour :** 2026-04-08  
 **Testé avec :** Aspose.HTML pour Java 24.12 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

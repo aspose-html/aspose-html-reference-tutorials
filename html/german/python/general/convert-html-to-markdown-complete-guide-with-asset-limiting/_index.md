@@ -53,10 +53,6 @@ title: HTML in Markdown konvertieren – Vollständiger Leitfaden mit Asset‑Be
 url: /de/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Markdown konvertieren – Vollständiger Leitfaden mit Asset‑Begrenzung
 
 Haben Sie jemals **HTML in Markdown konvertieren** müssen, wurden dabei aber von Bildern, Skripten oder tief verschachtelten Assets behindert? Sie sind nicht allein. In vielen Projekten – Static‑Site‑Generatoren, Dokumentations‑Pipelines oder schnelle Content‑Migrationen – ist die saubere Umwandlung von reichhaltigem HTML in Markdown ein täglicher Schmerzpunkt.  
@@ -77,7 +73,7 @@ Keine externe Dokumentation nötig – einfach kopieren, einfügen und ausf�
 
 Wir behandeln alles, was Sie wissen müssen, von den Voraussetzungen bis hin zur Behandlung von Randfällen:
 
-- **Voraussetzungen** – Python 3.9+, `pip install aspose-html` (oder ein ähnlicher Konverter).  
+- **Voraussetzungen** – Python 3.9+, `pip install aspose-html-net` (oder ein ähnlicher Konverter).  
 - **Schritt‑für‑Schritt‑Code**, den Sie in eine Datei namens `html_to_md.py` einfügen können.  
 - **Warum jede Einstellung wichtig ist** – insbesondere die Option `max_handling_depth`, die beantwortet, **wie man Assets begrenzt**.  
 - **Häufige Stolperfallen** wie fehlende Dateien, nicht unterstützte Tags oder das versehentliche Einbinden zu vieler Assets.  
@@ -92,7 +88,7 @@ Bereit? Dann legen wir los.
 Bevor wir ein **HTML‑Dokument laden** können, benötigen wir eine Bibliothek, die sowohl HTML als auch Markdown versteht. Das Beispiel verwendet **Aspose.HTML für Python via .NET**, aber jede Bibliothek mit ähnlichen APIs (z. B. `html2text`, `pandoc`) funktioniert ebenfalls.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Wenn Sie eine reine Python‑Lösung bevorzugen, ersetzen Sie die Import‑Anweisungen in den nächsten Abschnitten durch `import html2text`. Die Kernkonzepte bleiben identisch.
@@ -292,14 +288,8 @@ Weitere Fragen? Hinterlassen Sie einen Kommentar, experimentieren Sie mit den `m
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

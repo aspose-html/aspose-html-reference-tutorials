@@ -24,10 +24,6 @@ title: Mengonversi HTML ke MHTML dengan Aspose.HTML – Panduan Lengkap Java
 url: /id/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke MHTML dengan Aspose.HTML – Panduan Lengkap Java
 
 Pernahkah Anda perlu **mengonversi HTML ke MHTML** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika mereka membutuhkan arsip satu‑file dari sebuah halaman web untuk penayangan offline atau penyisipan dalam email. Kabar baiknya? Dengan Aspose.HTML Anda dapat melakukannya dalam beberapa baris kode, dan tutorial ini akan menunjukkan secara tepat **cara mengonversi HTML** secara langsung.
@@ -146,8 +142,6 @@ public class HtmlToMhtml {
 
 > **Output yang diharapkan:** Setelah menjalankan program, Anda akan menemukan `sample.mhtml` di dalam folder `output`. Membukanya di browser (Chrome, Edge, atau Firefox) harus menampilkan halaman asli persis seperti saat Anda menyimpan HTML.
 
-![convert html to mhtml example diagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram showing the flow from HTML file to MHTML output")
-
 ---
 
 ## Cara Mengonversi HTML – Menyiapkan Lingkungan Anda
@@ -205,8 +199,3 @@ Anda kini memiliki resep lengkap yang siap produksi untuk **mengonversi HTML ke 
 Apa selanjutnya? Cobalah mengonversi halaman dinamis yang mengambil data via AJAX—cukup ambil HTML yang sudah dirender terlebih dahulu, lalu berikan ke konverter yang sama. Atau jelajahi format lain seperti PDF atau PNG dengan mengganti `ConversionFormat.MHTML` menjadi `ConversionFormat.PDF`. Kemungkinannya tak terbatas, dan logika inti yang sama akan sangat membantu Anda.
 
 Ada pertanyaan, atau menemukan trik cerdas? Tinggalkan komentar di bawah, bagikan pengalaman Anda, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

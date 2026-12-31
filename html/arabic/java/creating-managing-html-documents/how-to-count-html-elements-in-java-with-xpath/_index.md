@@ -54,10 +54,6 @@ title: كيفية عد عناصر HTML في جافا باستخدام XPath
 url: /ar/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عد عناصر HTML في جافا باستخدام XPath
 
 إذا كنت بحاجة إلى **how to count HTML elements** في صفحة ويب من تطبيق جافا، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. بحلول نهاية الجملتين الأوليين ستعرف بالضبط كيفية تحميل مستند HTML، واختيار العقد باستخدام XPath، واسترجاع قائمة العقد التي يمكنك عدّها.
@@ -208,8 +204,3 @@ Found 0 logo images.
 - [كيف تحلل HTML في جافا – تحميل، استعلام وعد العناصر](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [كيف تستعلم عن HTML في جافا – اختيار العناصر، تصفية حسب الخاصية، والحصول على النص](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [تحميل مستند HTML في جافا – دليل كامل مع XPath وCSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

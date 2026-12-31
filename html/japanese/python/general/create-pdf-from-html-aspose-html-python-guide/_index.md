@@ -47,10 +47,6 @@ title: HTMLからPDFを作成 – Aspose.HTML Python ガイド
 url: /ja/python/general/create-pdf-from-html-aspose-html-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から PDF を作成 – Aspose.HTML Python ガイド
 
 Python で **HTML から PDF を作成** したことがありますか？このチュートリアルでは、Aspose.HTML を使って **HTML から PDF を作成** する手順を詳しく解説します。サードパーティのサービスを探すことなく、HTML を PDF にエクスポートできます。
@@ -74,7 +70,7 @@ Python で **HTML から PDF を作成** したことがありますか？この
 まずは PyPI からライブラリを取得します。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 仮想環境（強く推奨）を使用している場合は、インストール前に環境をアクティブにしてください。これによりプロジェクトが整理され、他のパッケージと衝突しません。
@@ -241,8 +237,3 @@ Happy coding, and may your PDFs always render exactly as you imagined!
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 이미지를 더 선명하게 만들기 위한 안티앨리어싱 비활�
 url: /ko/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 안티앨리어싱을 비활성화하여 선명한 이미지 만들기 – 단계별 가이드
 
 HTML을 이미지로 렌더링할 때 **안티앨리어싱을 어떻게 비활성화** 할 수 있는지 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 아이콘이나 도식이 기본적으로 가장자리를 부드럽게 처리하면서 흐릿해지는 문제에 부딪힙니다. 좋은 소식은? 안티앨리어싱을 끄는 것은 한 줄 코드이며, 픽셀 단위로 정확히 맞춰야 하는 상황에서 **이미지 선명도를 즉시 개선**합니다.
@@ -216,14 +212,8 @@ Aspose.HTML 렌더링에서 **안티앨리어싱을 비활성화하는 방법**�
 
 ![how to disable antialiasing example](/images/disable-antialiasing.png "how to disable antialiasing example")
 
-
 ## 관련 튜토리얼
 
 - [Aspose를 사용한 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Java용 Aspose.HTML를 이용한 HTML5 및 Canvas 렌더링](/html/english/java/html5-canvas-rendering/)
 - [Java용 Aspose.HTML 사용 방법 - HTML5 Canvas 렌더링 마스터](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

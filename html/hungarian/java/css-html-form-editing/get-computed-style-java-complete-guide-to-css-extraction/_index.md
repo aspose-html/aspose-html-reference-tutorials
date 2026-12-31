@@ -32,10 +32,6 @@ title: Computed Style lekérése Java – Teljes útmutató a CSS kinyeréséhez
 url: /hu/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számított stílus Java – Teljes útmutató a CSS kinyeréséhez
 
 Valaha szükséged volt **get computed style java**-ra egy elemhez, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran elakadnak, amikor egy élő HTML oldalról próbálnak végső pixelértékeket kinyerni Java segítségével.  
@@ -200,7 +196,6 @@ Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj megjegyzést, vagy n
 
 ![Képernyőkép a konzol kimenetéről, amely a get computed style java eredményeket mutatja](images/computed-style-output.png "get computed style java kimenet")
 
-
 ## Mit érdemes legközelebb tanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -208,8 +203,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan kérdezzünk le HTML-t Java-ban – Teljes útmutató](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hogyan szerkesszük a HTML dokumentum fát Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

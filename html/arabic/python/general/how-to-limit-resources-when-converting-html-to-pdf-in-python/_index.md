@@ -34,10 +34,6 @@ title: كيفية تحديد حدود الموارد عند تحويل HTML إل
 url: /ar/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد حدود الموارد عند تحويل HTML إلى PDF في بايثون
 
 إذا كنت بحاجة إلى **كيفية تحديد حدود الموارد** أثناء تحويل HTML إلى PDF، فإن هذا الدليل يقدم حلاً كاملاً وجاهزًا للتنفيذ. من خلال تكوين معالجة الموارد، يمكنك منع جلب الروابط العميقة، وتنزيل الصور الكبيرة، أو تنفيذ السكريبتات بلا نهاية، مما يجعل التحويل سريعًا ومتوقعًا.
@@ -55,7 +51,7 @@ url: /ar/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-py
 ## الخطوة 1: تثبيت حزمة Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 حزمة `aspose-html` توفر الفئات المستخدمة في تحميل، تكوين، وحفظ المستندات. تثبيتها مرة واحدة يلبي جميع الاستيرادات اللاحقة.
@@ -138,7 +134,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [إنشاء مستند HTML بنص منسق وتصديره إلى PDF – دليل كامل](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل كامل للتلاعب](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

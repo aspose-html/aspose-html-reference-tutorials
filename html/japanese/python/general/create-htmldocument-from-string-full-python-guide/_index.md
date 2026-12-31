@@ -48,10 +48,6 @@ title: 文字列からHTMLDocumentを作成する – 完全Pythonガイド
 url: /ja/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字列からHTMLDocumentを作成 – 完全なPythonチュートリアル
 
 ファイルシステムに触れずに **create HTMLDocument from string** する方法を考えたことはありますか？多くの自動化スクリプトでは、生のHTMLを受け取ります – APIやテンプレートエンジンからかもしれません – そしてそれを実際のドキュメントのように扱う必要があります。良いニュースは、文字列から直接 `HTMLDocument` オブジェクトを生成し、**inline SVG in HTML** を埋め込み、そして一度の呼び出しで全て保存できることです。  
@@ -247,8 +243,3 @@ print(f"✅ HTMLDocument saved to {output_file.resolve()}")
 - [Java 用 Aspose.HTML で HTML ドキュメントをファイルに保存](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Java 用 Aspose.HTML で SVG ドキュメントを作成・管理](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Java 用 Aspose.HTML で文字列から HTML ドキュメントを作成](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

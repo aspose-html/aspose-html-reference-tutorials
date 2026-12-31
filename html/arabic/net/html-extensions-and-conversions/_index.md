@@ -7,12 +7,7 @@ weight: 20
 url: /ar/net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # امتدادات HTML والتحويلات
-
 
 هل أنت حريص على تعزيز مهارات تطوير الويب لديك وإطلاق العنان لقوة ملحقات HTML وتحويلاتها؟ لا داعي للبحث أكثر! في هذا الدليل الشامل، سنتعمق في عالم دروس ملحقات HTML وتحويلاتها باستخدام Aspose.HTML لـ .NET.
 
@@ -37,7 +32,6 @@ url: /ar/net/html-extensions-and-conversions/
 لا يعد Aspose.HTML for .NET مجرد مكتبة؛ بل إنه أداة تغيير قواعد اللعبة في عالم تطوير الويب. فهو يوفر مجموعة واسعة من الميزات والأ الأدوات التي تعمل على تبسيط المهام المتعلقة بـ HTML. وبحلول نهاية هذه الدروس التعليمية، سوف تكون مجهزًا بالمعرفة والمهارات اللازمة لتحقيق أقصى استفادة من إمكانات Aspose.HTML for .NET.
 
 ## دروس حول امتدادات HTML وتحويلاتها
-
 
 ### [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](./convert-html-to-pdf/)
 ### [إنشاء PDF من URL – دليل C# كامل](./create-pdf-from-url-complete-c-guide/)
@@ -254,9 +248,3 @@ url: /ar/net/html-extensions-and-conversions/
 في الختام، تعد امتدادات HTML وتحويلاتها عناصر أساسية لتطوير الويب الحديث. يعمل Aspose.HTML for .NET على تبسيط العملية وجعلها في متناول المطورين من جميع المستويات. باتباع دروسنا التعليمية، ستكون على الطريق الصحيح لتصبح مطور ويب ماهرًا يتمتع بمجموعة واسعة من المهارات.
 
 إذن، ما الذي تنتظره؟ لنبدأ هذه الرحلة المثيرة لاستكشاف امتدادات HTML وتحويلاتها باستخدام Aspose.HTML لـ .NET. لن تكون مشاريع تطوير الويب الخاصة بك كما كانت من قبل أبدًا!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF dari HTML – Panduan Lengkap C# dengan Antialiasing
 url: /id/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML – Tutorial Lengkap C#
 
 Pernah perlu **membuat PDF dari HTML** tetapi tidak yakin pustaka mana yang akan memberikan teks tajam dan grafik halus? Anda tidak sendirian. Banyak pengembang berjuang mengonversi halaman web menjadi PDF yang dapat dicetak sambil mempertahankan tata letak, font, dan kualitas gambar.  
@@ -300,10 +296,3 @@ Kami baru saja membahas cara **membuat PDF dari HTML** menggunakan Aspose.HTML, 
 Selanjutnya, Anda dapat menjelajahi **cara mengonversi HTML ke PDF** dengan header/footer khusus, atau menyelami **save HTML as PDF** sambil mempertahankan hyperlink. Kedua topik tersebut berkembang secara natural dari apa yang telah kami lakukan di sini, dan pustaka yang sama membuat ekstensi tersebut menjadi mudah.
 
 Ada pertanyaan lain? Tinggalkan komentar, bereksperimen dengan opsi‑opsi, dan selamat coding! 
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

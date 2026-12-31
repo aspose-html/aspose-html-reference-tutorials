@@ -23,10 +23,6 @@ title: HTML konvertálása PNG-re – Teljes C# útmutató ZIP exporttal
 url: /hu/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PNG‑re – Teljes C# útmutató ZIP exporttal
 
 Valaha szükséged volt **HTML konvertálásra PNG‑re**, de nem tudtad, melyik könyvtár tudja ezt megtenni fej nélküli böngésző használata nélkül? Nem vagy egyedül. Sok projektben—e‑mail bélyegképek, dokumentáció előnézetek vagy gyors‑nézet képek—egy weboldal statikus képpé alakítása valós igény.
@@ -227,8 +223,3 @@ Készen állsz a következő lépésre? Próbáld megváltoztatni a renderelés 
 Ha problémába ütköztél vagy van ötleted a bővítésre, írj egy megjegyzést alább. Boldog kódolást!
 
 ![convert html to png example](example.png "convert html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

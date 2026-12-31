@@ -51,10 +51,6 @@ title: Aspose HtmlDocument PDF mentése – Teljes Java útmutató
 url: /hu/java/conversion-html-to-other-formats/aspose-htmldocument-save-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HtmlDocument PDF mentése – Teljes Java útmutató
 
 Valaha szükséged volt **aspose htmldocument save pdf**-ra, de nem tudtad, hogyan kezeld a jelszóval védett oldalt? Nem vagy egyedül. Sok vállalati alkalmazásban le kell tölteni egy biztonságos HTML jelentést, és PDF‑be konvertálni archiválás vagy e‑mail küldés céljából, és kézzel ezt elvégezni fájdalmas.
@@ -260,8 +256,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML dokumentum mentése Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-document/)
 - [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑tól PDF‑ig Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

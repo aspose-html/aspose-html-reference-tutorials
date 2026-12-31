@@ -52,10 +52,6 @@ title: Převod lokálního HTML souboru do PDF – kompletní Java průvodce
 url: /cs/java/conversion-html-to-other-formats/convert-local-html-file-to-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod lokálního HTML souboru do PDF – Kompletní průvodce v Javě
 
 Už jste někdy potřebovali **převést lokální HTML soubor do PDF** v Java aplikaci, ale nevedeli jste, kde začít? Nejste v tom sami. Ať už vytváříte nástroj pro reportování, generátor faktur, nebo jen potřebujete archivovat webové stránky, převod statického HTML do upraveného PDF je běžná potřeba.  
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Převod HTML do PDF v Javě – Konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
 - [Nastavení velikosti stránky PDF – Převod HTML do PDF v Javě](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

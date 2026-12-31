@@ -34,10 +34,6 @@ title: วิธีจำกัดทรัพยากรที่ซ้อน�
 url: /th/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดทรัพยากรที่ซ้อนกันด้วย Aspose.HTML สำหรับ Python
 
 หากคุณต้องการ **จำกัดทรัพยากรที่ซ้อนกัน** ขณะโหลดหน้า HTML ขนาดใหญ่ คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ในการหยุดการทำซ้ำเชิงลึกโดยใช้ Aspose.HTML สำหรับ Python โดยการกำหนดค่า `ResourceHandlingOptions` คุณสามารถป้องกันไม่ให้ตัวพาร์สเซอร์ไล่ตามเฟรม, iframe หรือการนำเข้า CSS อย่างไม่สิ้นสุดซึ่งอาจทำให้การใช้หน่วยความจำพุ่งสูงขึ้น
@@ -49,7 +45,7 @@ url: /th/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 ก่อนเริ่มทำงาน โปรดตรวจสอบว่าคุณมี:
 
 * Python 3.8 หรือใหม่กว่า
-* แพคเกจ **Aspose.HTML for Python via .NET** (`aspose.html`) ติดตั้งแล้ว (`pip install aspose-html`)
+* แพคเกจ **Aspose.HTML for Python via .NET** (`aspose.html`) ติดตั้งแล้ว (`pip install aspose-html-net`)
 * ไฟล์ HTML ที่ต้องการโหลดในเครื่องของคุณ (เช่น `large_page.html`)
 * ความคุ้นเคยพื้นฐานกับการจัดการข้อยกเว้นใน Python
 
@@ -58,7 +54,7 @@ url: /th/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 ก่อนอื่น ให้ติดตั้งไลบรารีหากคุณยังไม่ได้ทำ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 จากนั้นนำเข้าคลาสที่คุณจะใช้ `ResourceHandlingOptions` เป็นคีย์สำคัญในการ **จำกัดทรัพยากรที่ซ้อนกัน** ส่วน `HTMLDocument` จะทำหน้าที่โหลดจริง
@@ -197,8 +193,3 @@ Applied nesting limit: 5
 คุณได้เรียนรู้วิธี **จำกัดทรัพยากรที่ซ้อนกัน** ขณะโหลด HTML ด้วย Aspose.HTML สำหรับ Python โดยการสร้างอ็อบเจ็กต์ `ResourceHandlingOptions` ตั้งค่า `max_handling_depth` และส่งผ่านไปยัง `HTMLDocument` คุณจะปกป้องแอปพลิเคชันจากการทำซ้ำที่ไม่สิ้นสุดในขณะยังคงจัดการทรัพยากรที่จำเป็นได้ ปรับค่าความลึกให้เหมาะกับความต้องการด้านประสิทธิภาพและความครบถ้วนของข้อมูล แล้วผสานเทคนิคนี้กับฟีเจอร์อื่นของ Aspose.HTML เพื่อสร้างไพป์ไลน์การประมวลผล HTML ที่ครบวงจร
 
 พร้อมที่จะประมวลผล HTML เพิ่มเติมหรือยัง? ลองทดลองใช้ `ResourceLoadingMode` เพื่อควบคุมวิธีการดึงรูปภาพและสคริปต์ หรือเชื่อมต่อเอกสารที่โหลดแล้วกับ API การแปลงเป็น PDF เพื่อสร้างรายงานอัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

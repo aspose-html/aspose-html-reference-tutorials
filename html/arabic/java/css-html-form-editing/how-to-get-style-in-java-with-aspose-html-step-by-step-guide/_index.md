@@ -23,10 +23,6 @@ title: كيفية الحصول على النمط في جافا باستخدام 
 url: /ar/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على النمط في Java باستخدام Aspose.HTML – دليل برمجة كامل
 
 هل تساءلت يومًا **كيفية الحصول على النمط** من عنصر DOM عندما تقوم بتحليل HTML على جانب الخادم؟ ربما تحاول قراءة لون زر لتطابق مواصفات العلامة التجارية، أو تحتاج إلى حجم الخط الدقيق لسلسلة تحويل PDF. باختصار، تحتاج إلى طريقة موثوقة **لاستخراج لون الخلفية** و**لاستخراج حجم الخط** من صفحة قد تجلب CSS الخاص بها من عدة ملفات خارجية.  
@@ -177,8 +173,3 @@ Button font size: 14px
 لا تتردد في تجربة خصائص CSS أخرى، استعلامات الوسائط، أو حتى سلاسل HTML ديناميكية (`new HTMLDocument("<html>…</html>")`). النمط نفسه يُطبق: تحميل → انتظار → اختيار → حساب → استخراج.
 
 هل لديك أسئلة حول حالة خاصة أو تريد معرفة كيفية التعامل مع متغيّرات CSS؟ اترك تعليقًا أدناه، وسأغوص في التفاصيل. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

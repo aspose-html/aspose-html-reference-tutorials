@@ -54,10 +54,6 @@ title: HTML को PNG में रेंडर करते समय एं�
 url: /hi/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में रेंडर करते समय एंटीएलियासिंग कैसे सक्षम करें
 
 यदि आपको वेब पेजों को बिटमैप फ़ाइलों में बदलते समय **एंटीएलियासिंग कैसे सक्षम करें** की आवश्यकता है, तो यह गाइड आपको सटीक कदम दिखाता है। ट्यूटोरियल के अंत तक आप **HTML को PNG में रेंडर** कर पाएँगे, बोल्ड‑और‑इटैलिक फ़ॉन्ट स्टाइल लागू कर पाएँगे, और किसी भी HTML दस्तावेज़ से उच्च‑गुणवत्ता वाली छवि बना पाएँगे।
@@ -239,8 +235,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

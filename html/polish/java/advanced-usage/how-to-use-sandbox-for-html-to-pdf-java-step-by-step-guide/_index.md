@@ -60,10 +60,6 @@ title: Jak krok po kroku utworzyć PDF z HTML Java przy użyciu sandboxu
 url: /pl/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć PDF z HTML w Javie przy użyciu sandbox krok po kroku
 
 Zastanawiałeś się kiedyś **jak używać sandbox**, gdy musisz przekształcić stronę HTML w PDF przy użyciu Javy? Nie jesteś jedyny — wielu programistów napotyka problem, gdy ich HTML zależy od skryptów lub konkretnego odcisku przeglądarki, a konwersja nie przypomina oryginału.  
@@ -263,11 +259,6 @@ Masz więcej pytań o przypadki brzegowe lub chcesz zobaczyć, jak osadzać czci
 **Testowano z:** Aspose.HTML for Java 4.0  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.converters.*;
@@ -348,11 +339,3 @@ public class SandboxExample {
 - [Konwertuj HTML do PDF Java – Konfigurowanie środowiska w Aspose.HTML](/html/java/configuring-environment/)
 - [Utwórz kompletny przewodnik Aspose Html Sandbox w Javie](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Jak używać Sandbox – ustaw User Agent, pobierz rozmiar widoku](/html/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

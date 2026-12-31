@@ -70,10 +70,6 @@ title: Jak spouštět skripty – execute JavaScript & extract data
 url: /cs/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spouštět skripty – spouštění JavaScriptu a extrahování dat
 
 Pokud potřebujete **spustit skripty**, které jsou vloženy do HTML stránky z čisté Java aplikace, jste na správném místě. Mnoho scénářů web‑scrapingu nebo automatizace selhává, protože data se zobrazí až po vykonání JavaScriptu na stránce. V tomto tutoriálu se naučíte kompletní, připravený pro produkci způsob, jak **spustit skripty**, poté **získat prvek podle id** a nakonec **extrahovat vnitřní text** pomocí Aspose.HTML pro Java. Také se podíváme na **jak spustit javascript** v jiných prostředích a proč **spustit javascript v Javě** může být průlomové pro headless automatizaci.
@@ -317,10 +313,3 @@ Nyní máte solidní, end‑to‑end recept na **jak spouštět skripty**, získ
 - [Povolení spouštění skriptů v Javě – kompletní průvodce Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Spuštění JavaScriptu v Javě – kompletní průvodce Aspose HTML](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Spuštění JavaScriptu v HTML s Aspose HTML pro Java – kompletní průvodce](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

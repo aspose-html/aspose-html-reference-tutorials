@@ -21,10 +21,6 @@ title: 如何使用 C# 保存 HTML 并将 HTML 写入文件
 url: /zh/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 保存 HTML 并将 HTML 写入文件
 
 Ever wondered **how to save html** from a string or a DOM object without pulling your hair out? You’re not the only one. In many desktop or server‑side projects we need to persist an HTML document, maybe tweak it, then hand it off to another system. The good news? The snippet below shows a clean, reusable way to **write html to file**, and it even walks you through turning that same markup into a PDF.
@@ -239,8 +235,3 @@ htmlDoc.Save("YOUR_DIRECTORY/out.html", new HTMLSaveOptions());
 尝试这些，你就拥有了任何文档自动化工作流的坚实基础。有什么问题或棘手的边缘情况？留下评论——祝编码愉快！
 
 ![how to save html illustration](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

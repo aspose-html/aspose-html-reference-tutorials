@@ -21,10 +21,6 @@ title: Java에서 SVG를 WebP로 변환 – 완전한 Aspose HTML 가이드
 url: /ko/java/conversion-html-to-various-image-formats/convert-svg-to-webp-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 SVG를 WebP로 변환 – 완전한 Aspose HTML 가이드
 
 SVG를 **WebP로 변환**해야 할 때가 있었지만 속도와 품질을 모두 제공하는 라이브러리를 찾지 못해 고민한 적이 있나요? 혼자가 아닙니다—많은 Java 개발자들이 웹에서 선명하고 가벼운 이미지를 제공하려다 이 문제에 부딪힙니다. 좋은 소식은 Aspose.HTML for Java가 전체 과정을 아주 쉽게 만들어 준다는 것입니다.
@@ -41,8 +37,6 @@ SVG를 **WebP로 변환**해야 할 때가 있었지만 속도와 품질을 모�
 이것만 있으면 됩니다—추가 이미지 처리 도구나 네이티브 바이너리를 컴파일할 필요가 없습니다. 시작해 봅시다.
 
 ---
-
-![SVG를 WebP로 변환 예시](https://example.com/placeholder.png "SVG를 WebP로 변환 예시")
 
 *위 이미지는 일반적인 SVG → WebP 변환 파이프라인을 보여줍니다.*
 
@@ -199,8 +193,3 @@ public class SvgBatchConverter {
 다음은? 다양한 `quality` 값을 실험해 보고, 무손실 모드를 활성화하거나 변환 단계를 Maven 빌드 플러그인에 통합해 자산을 항상 최신 상태로 유지해 보세요. 다른 형식(PNG, JPEG)으로 변환하려면 동일한 `Converter.convert` 오버로드를 사용하면 됩니다—출력 파일 확장자를 바꾸고 `ImageSaveOptions`를 적절히 조정하면 됩니다.
 
 엣지 케이스, 라이선스, 성능 튜닝 등에 대한 질문이 있나요? 댓글을 남기거나 Aspose.HTML Java API 문서를 확인해 보세요. 즐거운 코딩 되시고, 빠른 속도를 만끽하세요
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

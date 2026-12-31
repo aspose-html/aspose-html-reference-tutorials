@@ -55,10 +55,6 @@ title: Java ile Sayfa Başlığını Çıkar – Aspose.HTML Kullanarak Tam Kıl
 url: /tr/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Sayfa Başlığını Çıkarma – Aspose.HTML Kullanarak Tam Kılavuz
 
 Uzak bir siteden **extract page title** almanız gerektiğinde, uygulamanızın her bir gereksiz CSS dosyasını, scripti ya da resmi indirmesini istemediğiniz oldu mu? Yalnız değilsiniz. SEO denetimleri ya da içerik izleme gibi birçok otomasyon senaryosunda yalnızca bir sayfanın meta verileri, tam görsel renderı değil, önemlidir.  
@@ -237,14 +233,8 @@ Daha büyük bir tarayıcı oluşturmak mı istiyorsunuz? Bir iş parçacığı 
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

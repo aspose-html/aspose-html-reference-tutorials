@@ -23,10 +23,6 @@ title: Извлечение HTML из MHTML – Полное руковод�
 url: /ru/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение HTML из MHTML – Полное руководство по Java
 
 Когда‑нибудь вам нужно было **извлечь HTML из MHTML**, но вы не знали, с чего начать? Возможно, вы получили архивированное письмо (`.mht`) и хотите получить чистое тело для веб‑просмотра, или вы создаёте скрипт миграции, который преобразует устаревшие архивы в современные HTML‑страницы. В любом случае проблема одна: у вас есть однопоточный веб‑архив, и вам нужен сырой HTML‑разметка из него.
@@ -231,8 +227,3 @@ Files.writeString(
 - Скомбинировать это с **Apache POI**, чтобы внедрять очищенный HTML в документы Word или PDF.
 
 Есть вопросы по конкретному краевому случаю или хотите поделиться, как расширили скрипт? Оставляйте комментарий ниже — счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

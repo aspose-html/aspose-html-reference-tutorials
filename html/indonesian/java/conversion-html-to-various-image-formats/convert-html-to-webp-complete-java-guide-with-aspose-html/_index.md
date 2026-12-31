@@ -51,10 +51,6 @@ title: Cara menggunakan Aspose HTML Maven untuk mengonversi HTML ke WebP – pan
 url: /id/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan Aspose HTML Maven untuk mengonversi HTML ke WebP – panduan Java lengkap
 
 Jika Anda perlu **mengonversi HTML ke WebP** dalam aplikasi Java, cara paling dapat diandalkan adalah menggunakan **Aspose HTML Maven**. Perpustakaan ini menangani rendering HTML tanpa tampilan, penyematan font, dan enkoding WebP dengan hanya beberapa baris kode. Pada bagian berikut Anda akan melihat cara menambahkan artefak Maven, mengonfigurasi kualitas gambar, dan bahkan menghasilkan AVIF sebagai fallback modern—semua tanpa alat eksternal.
@@ -138,8 +134,6 @@ public class ImageConvertDemo {
 Menjalankan program akan membuat `output.webp` di samping file sumber Anda. Buka di browser modern apa pun dan Anda akan melihat snapshot pixel‑perfect dari HTML yang dirender. Karena WebP mengompresi lebih efisien daripada PNG, ukuran file biasanya 30‑50 % lebih kecil.
 
 ![Screenshot of a WebP image generated from HTML – convert html to webp](/images/webp-sample.png "convert html to webp")
-
-*(Teks alt gambar mencakup kata kunci utama untuk SEO.)*
 
 ## Bagaimana Anda dapat mengontrol kualitas gambar saat menyimpan HTML sebagai WebP?
 Berbagai proyek memiliki batasan bandwidth yang berbeda, sehingga Anda mungkin perlu bereksperimen dengan nilai kualitas antara 60 dan 95. Nilai yang lebih rendah secara dramatis mengurangi ukuran file dengan mengorbankan artefak visual; nilai yang lebih tinggi mempertahankan detail tetapi meningkatkan ukuran byte. Bereksperimenlah dengan nilai 60‑95 untuk menemukan kompromi terbaik bagi kasus penggunaan spesifik Anda, menguji baik kualitas visual maupun ukuran file.
@@ -303,20 +297,12 @@ J: Semua browser modern (Chrome, Edge, Firefox, Safari 14+) mendukung WebP sec
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-17  
+**Diuji Dengan:** Aspose.HTML 23.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 
 - [HTML ke Image Java – Mengonversi HTML ke TIFF dengan Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/java/configuring-environment/use-message-handlers/)
 - [svg ke png java – Mengonversi SVG ke Image dengan Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Como criar thread pool java para converter HTML em PDF
 url: /pt/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-how-to-create-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar pool de threads java para converter HTML em PDF
 
 Se você precisa **converter html para pdf** em um servidor que processa dezenas de documentos ao mesmo tempo, desejará uma solução que escale sem esgotar a memória. Este tutorial mostra como **criar pool de threads java** usando o `ExecutorService` padrão, alimentá‑lo com uma lista de arquivos HTML e encerrar o executor de forma limpa quando todas as conversões terminarem. Você também verá como o Aspose HTML for Java lida com conversão em massa de HTML‑para‑PDF com alta fidelidade.
@@ -293,11 +289,3 @@ All conversions completed.
 - [Converter Html para Pdf em Java com Pool de Threads Fixas Paralelo Guia](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Converter Html para Pdf com Pool de Threads Fixas Java Passo a Passo](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Criar Pool de Threads Fixas para Conversão Paralela de Html para Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

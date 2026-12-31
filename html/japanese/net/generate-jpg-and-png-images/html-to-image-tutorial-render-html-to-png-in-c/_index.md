@@ -22,10 +22,6 @@ title: HTMLから画像へのチュートリアル – C#でHTMLをPNGにレン�
 url: /ja/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を画像に変換するチュートリアル – C# で HTML を PNG にレンダリング
 
 HTML のスニペットをブラウザを開かずにきれいな PNG ファイルに変換したいと思ったことはありませんか？この **html to image tutorial** では、Aspose.HTML ライブラリを使用して **render html to png**、**save html as image**、さらには **save bitmap as png** を実現する手順を詳しく解説します。  
@@ -134,10 +130,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 プログラムを実行（`dotnet run`）すると、プロジェクトフォルダーに **hello.png** という名前のファイルが生成されます。開くと、白いキャンバス上に Arial 24pt で「Hello, world!」という大きな見出しが描画されています。
 
-![HTML を画像に変換するフロー図](https://example.com/diagram.png "HTML を画像に変換するフロー図"){: alt="HTML を画像に変換するフロー図"}
-
-*(画像の alt テキストは SEO 用の主要キーワードを含んでいます。)*
-
 ## Step 5: 出力の検証と一般的なエッジケースの対処
 
 ### クイック検証
@@ -245,8 +237,3 @@ class Program
 - **高度なスタイリング** – 外部 CSS、SVG、あるいは JavaScript 主導のアニメーションを組み込む（Aspose は限定的なスクリプトをサポート）。  
 
 `ImageRenderingOptions` をプロジェクトの要件に合わせて調整し、問題があれば遠慮なくコメントを残してください。コーディングを楽しみながら、HTML を鮮明な画像に変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

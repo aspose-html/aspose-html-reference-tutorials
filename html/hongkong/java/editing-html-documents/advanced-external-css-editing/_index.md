@@ -40,10 +40,6 @@ url: /zh-hant/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何編輯 CSS：使用 Aspose.HTML for Java 進行進階外部 CSS 編輯
 
 ## 簡介
@@ -178,11 +174,3 @@ A: 當然可以。根據執行時資料在 Java 中組合 CSS 字串，寫入檔
 - [在 Aspose.HTML for Java 中將 CSS 添加至 HTML 文件](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [如何在 Aspose.HTML for Java 中將 CSS（內嵌 CSS）添加至 HTML 文件](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [使用 Aspose.HTML for Java 的進階 CSS 擴充技術](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

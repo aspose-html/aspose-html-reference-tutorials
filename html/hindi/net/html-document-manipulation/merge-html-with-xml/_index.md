@@ -7,12 +7,7 @@ weight: 18
 url: /hi/net/html-document-manipulation/merge-html-with-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ .NET में HTML को XML के साथ मर्ज करें
-
 
 वेब डेवलपमेंट के गतिशील परिदृश्य में, आपके पास सही उपकरण होने से बहुत फ़र्क पड़ सकता है। .NET के लिए Aspose.HTML एक ऐसा उपकरण है जो डेवलपर्स को .NET फ़्रेमवर्क के भीतर HTML दस्तावेज़ों को सहजता से बनाने, हेरफेर करने और परिवर्तित करने की क्षमता प्रदान करता है। चाहे आप एक अनुभवी डेवलपर हों या अभी अपनी यात्रा शुरू कर रहे हों, यह व्यापक मार्गदर्शिका आपको पूर्वापेक्षाओं से लेकर उन्नत उपयोग तक, प्रत्येक उदाहरण को चरण-दर-चरण निर्देशों में विभाजित करते हुए, सभी चरणों से गुज़ारेगी। इस ट्यूटोरियल के अंत तक, आप .NET के लिए Aspose.HTML का उपयोग करने की कला में पारंगत हो जाएँगे।
 
@@ -132,9 +127,3 @@ A1: .NET के लिए Aspose.HTML एक शक्तिशाली ला�
 
  A5: Aspose.HTML समुदाय और सहायता फ़ोरम मदद पाने और अन्य उपयोगकर्ताओं से जुड़ने के लिए एक बेहतरीन जगह है। फ़ोरम पर जाएँ[यहाँ](https://forum.aspose.com/).
 एफ
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

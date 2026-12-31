@@ -35,10 +35,6 @@ title: Hur man begränsar resurser när man konverterar HTML till PDF i Python
 url: /sv/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man begränsar resurser vid konvertering av HTML till PDF i Python
 
 Om du behöver **begränsa resurser** under en HTML‑till‑PDF‑omvandling, ger den här guiden en komplett, färdig‑att‑köra lösning. Genom att konfigurera resurs‑hantering förhindrar du djupa länkhämtningar, stora bildnedladdningar eller oändlig skriptkörning, vilket gör konverteringen snabb och förutsägbar.
@@ -56,7 +52,7 @@ Att ha dessa förutsättningar installerade säkerställer att koden körs utan 
 ## Steg 1: Installera Aspose.HTML‑paketet
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html`‑paketet levererar klasserna som används för att läsa in, konfigurera och spara dokument. En installation räcker för alla senare importeringar.
@@ -139,7 +135,7 @@ När du anropar `save` skrivs PDF‑filen till disk. Denna rad demonstrerar **hu
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -192,17 +188,10 @@ Nästa steg är att utforska relaterade ämnen som **hur man konverterar HTML** 
 
 Känn dig fri att experimentera med olika djupvärden, kombinera detta tillvägagångssätt med headless‑webbläsare, eller integrera det i en webbtjänst som returnerar PDF‑filer på begäran. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

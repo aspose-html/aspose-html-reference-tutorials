@@ -24,10 +24,6 @@ title: Trình xử lý tài nguyên tùy chỉnh trong C# – Tải HTML và lư
 url: /vi/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình xử lý tài nguyên tùy chỉnh – Tải HTML từ URL và Lưu HTML dưới dạng ZIP
 
 Bạn đã bao giờ cần một **custom resource handler** để lấy một trang web trực tiếp, lưu trữ mọi hình ảnh, script và stylesheet, rồi đóng gói toàn bộ thành một file ZIP gọn gàng chưa? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá—như trình đọc offline, công cụ lưu trữ, hoặc bộ kiểm thử—bạn muốn **load HTML from URL**, nắm bắt mọi tài nguyên bên ngoài, và sau đó **save HTML as ZIP** mà không cần ghi ra đĩa.
@@ -212,8 +208,3 @@ Chúng ta vừa minh họa cách một **custom resource handler** có thể là
 Bước tiếp theo? Thử thay `MemoryStream` bằng một stream dựa trên file để xử lý các trang lớn, hoặc khám phá `HtmlSaveOptions` để tùy chỉnh bố cục đầu ra. Bạn cũng có thể khám phá khả năng chuyển đổi PDF của Aspose.HTML nếu muốn **download HTML with resources** dưới dạng PDF thay vì ZIP.
 
 Chúc lập trình vui vẻ, và mong các kho lưu trữ của bạn luôn gọn gàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

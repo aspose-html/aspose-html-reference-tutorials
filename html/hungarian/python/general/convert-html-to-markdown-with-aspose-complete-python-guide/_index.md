@@ -51,10 +51,6 @@ title: HTML konvertálása Markdown-re az Aspose segítségével – Teljes Pyth
 url: /hu/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown-re az Aspose – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **convert HTML to Markdown** anélkül, hogy saját elemzőt írnál? Nem vagy egyedül. Sok projektben—dokumentációgenerátorokban, statikus weboldal pipeline‑okban, sőt CI/CD szkriptekben—szükség lesz arra, hogy gazdag HTML oldalakat tiszta, GitLab‑flavored Markdown‑re alakíts gyorsan és megbízhatóan.
@@ -90,7 +86,7 @@ Mielőtt elkezdenénk, győződj meg róla, hogy a következőkkel rendelkezel:
 3. A **Aspose.HTML csomag** telepítve `pip`‑en keresztül.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ha jogosultsági hibákat kapsz, próbáld meg a `--user` kapcsolót, vagy használj virtuális környezetet.
@@ -318,8 +314,3 @@ Van kérdésed a **aspose html converter**‑rel kapcsolatban, vagy szeretnél m
 - [HTML konvertálása Markdown-re .NET‑ben az Aspose.HTML‑szel](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown‑ból HTML‑re Java - Konvertálás az Aspose.HTML‑szel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML konvertálása Markdown-re az Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: How to Limit Resources in Aspose HTML to PDF Conversion
 url: /python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Limit Resources in Aspose HTML to PDF Conversion
 
 Ever wondered **how to limit resources** when you convert HTML to PDF with Aspose? You're not alone—many developers hit a wall when a complex page pulls in endless styles, scripts, or images, and the conversion either hangs or blows up memory. The good news? You can tell Aspose exactly how deep to chase those external assets, keeping the process fast and predictable.
@@ -79,7 +75,7 @@ Before we dive in, make sure you have:
 
 - Python 3.8+ installed (the code uses the official Aspose.HTML for Python library).
 - An Aspose.HTML for Python license or a valid evaluation key.
-- The `aspose-html` package installed (`pip install aspose-html`).
+- The `aspose-html` package installed (`pip install aspose-html-net`).
 - A sample HTML file (`complex_page.html`) that references external CSS/JS/images—something that would normally cause deep resource recursion.
 
 That’s it—no heavyweight frameworks, no Docker magic. Just plain Python and Aspose.
@@ -89,7 +85,7 @@ That’s it—no heavyweight frameworks, no Docker magic. Just plain Python and 
 First up, grab the library from PyPI. Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv`) so your project’s dependencies stay tidy.
@@ -233,19 +229,10 @@ Ready for the next step? Try pairing this technique with **aspose html to pdf** 
 
 Got a tricky HTML page that still misbehaves? Drop a comment below, and we’ll troubleshoot together. Happy converting! 
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "how to limit resources")
-
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

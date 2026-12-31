@@ -52,10 +52,6 @@ title: Java में HTML को PDF में बदलते समय PDF �
 url: /hi/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में बदलते समय PDF पेज आकार कैसे सेट करें Java में
 
 क्या आपको कभी HTML स्रोत से **PDF कस्टम साइज** फ़ाइलें बनानी पड़ी हैं लेकिन आयाम या इमेज की शार्पनेस को नियंत्रित करने के बारे में पता नहीं था? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब डिफ़ॉल्ट A4 आउटपुट उनके इनवॉइस टेम्पलेट या मार्केटिंग फ़्लायर के लिए गलत दिखता है।  
@@ -187,8 +183,6 @@ public class ConvertWithOptions {
 ## दृश्य संदर्भ
 नीचे उत्पन्न PDF (A5 पोर्ट्रेट) का एक त्वरित स्क्रीनशॉट दिया गया है। SEO उद्देश्यों के लिए alt टेक्स्ट जानबूझकर मुख्य कीवर्ड शामिल करता है।
 
-![PDF कस्टम साइज बनाने का उदाहरण](https://example.com/images/create-pdf-custom-size.png "PDF कस्टम साइज बनाने का उदाहरण")
-
 ## सारांश: हमने क्या हासिल किया
 हमने **एक Java प्रोग्राम बनाया जो HTML को PDF में बदलता है**, स्पष्ट रूप से **कस्टम पेज साइज सेट करता है**, और **शार्पर आउटपुट के लिए DPI बढ़ाता है**। समाधान स्व-निहित है, केवल Aspose.HTML का उपयोग करता है, और इसे किसी भी Maven‑आधारित प्रोजेक्ट में डाला जा सकता है।
 
@@ -229,10 +223,3 @@ A: प्रोडक्शन के लिए एक कमर्शियल 
 - [HTML को PDF Java में बदलें – Aspose.HTML में पर्यावरण कॉन्फ़िगर करना](/html/java/configuring-environment/)
 - [HTML को PDF Java में बदलें - Aspose.HTML के साथ पेज मार्जिन सेट करना](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Aspose.HTML for Java के साथ Canvas को PDF में बदलें](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

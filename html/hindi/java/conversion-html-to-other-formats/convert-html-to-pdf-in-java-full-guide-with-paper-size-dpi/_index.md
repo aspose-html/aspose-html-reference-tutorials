@@ -73,10 +73,6 @@ title: Java में HTML‑to‑PDF के लिए PDF पेपर सा�
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑PDF में जावा के लिए PDF पेपर साइज और DPI सेट करें
 
 यदि आपको जावा एप्लिकेशन में **HTML को PDF में बदलना** है और पृष्ठ आयामों और छवि की स्पष्टता पर सटीक नियंत्रण चाहिए, तो आप सही जगह पर आए हैं। चाहे आप एक इनवॉइसिंग इंजन, एक रिपोर्टिंग माइक्रो‑सर्विस, या वेब डैशबोर्ड का प्रिंटेबल संस्करण बना रहे हों, PDF पेपर साइज और DPI सेट करने से यह सुनिश्चित होता है कि उत्पन्न दस्तावेज़ किसी भी प्रिंटर पर ठीक वैसा ही दिखे जैसा आप चाहते हैं।
@@ -252,9 +248,3 @@ public class ConvertWithOptions {
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

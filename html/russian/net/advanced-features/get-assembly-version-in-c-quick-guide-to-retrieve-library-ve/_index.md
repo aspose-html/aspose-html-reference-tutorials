@@ -22,10 +22,6 @@ title: Получить версию сборки в C# – Краткое ру
 url: /ru/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить версию сборки в C# – Краткое руководство
 
 Когда‑то вам нужно было **получить версию сборки** сторонней DLL, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой при отладке или логировании сведений о библиотеках. Хорошая новость в том, что .NET предоставляет удобный API рефлексии, который позволяет **узнать, как получить версию** без установки дополнительных пакетов.
@@ -238,8 +234,3 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 Имея эти фрагменты кода, вы теперь уверенно отвечаете на вопрос «**how to get version**» для любой .NET‑библиотеки, будь то Aspose.HTML, Newtonsoft.Json или ваш собственный плагин. Что дальше? Попробуйте логировать версию при старте приложения или создать небольшую диагностическую страницу, перечисляющую все загруженные сборки и их версии — это полезно для тикетов поддержки и аудитов соответствия.
 
 Счастливого кодинга, и помните: один быстрый вызов рефлексии часто всё, что нужно, чтобы **retrieve library version** и сделать ваше ПО прозрачным. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Converter HTML para MHTML com Aspose.HTML – Guia Completo de Java
 url: /pt/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para MHTML com Aspose.HTML – Guia Completo em Java
 
 Já precisou **converter HTML para MHTML** mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores se deparam com esse obstáculo quando precisam de um arquivo único que archive uma página da web para visualização offline ou incorporação em e‑mail. A boa notícia? Com Aspose.HTML você pode fazer isso em poucas linhas, e este tutorial mostrará exatamente **como converter HTML** em tempo real.
@@ -145,8 +141,6 @@ public class HtmlToMhtml {
 
 > **Saída esperada:** Após executar o programa, você encontrará `sample.mhtml` dentro da pasta `output`. Abrindo‑o em um navegador (Chrome, Edge ou Firefox) deve exibir a página original exatamente como estava quando você salvou o HTML.
 
-![diagrama de exemplo de conversão de html para mhtml](https://example.com/convert-html-to-mhtml-diagram.png "Diagrama mostrando o fluxo do arquivo HTML para a saída MHTML")
-
 ---
 
 ## Como converter HTML – Preparando seu ambiente
@@ -204,8 +198,3 @@ Agora você tem uma receita completa e pronta para produção para **converter H
 Qual o próximo passo? Tente converter uma página dinâmica que obtém dados via AJAX — basta buscar o HTML renderizado primeiro e então alimentá‑lo ao mesmo conversor. Ou explore outros formatos como PDF ou PNG trocando `ConversionFormat.MHTML` por `ConversionFormat.PDF`. As possibilidades são infinitas, e a mesma lógica central será útil em todas elas.
 
 Tem dúvidas ou descobriu um truque inteligente? Deixe um comentário abaixo, compartilhe sua experiência e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

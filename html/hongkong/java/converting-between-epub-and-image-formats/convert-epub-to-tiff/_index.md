@@ -8,10 +8,6 @@ url: /zh-hant/java/converting-between-epub-and-image-formats/convert-epub-to-tif
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 將 epub 圖像 轉換 為 TIFF
 
 在本教學中，您將學習 **如何使用 Aspose.HTML for Java 將 EPUB 檔案轉換為高品質的 TIFF 圖像**。無論您是要建置批次處理服務，或只需要單一檔案的轉換，以下步驟將帶您從環境設定到產生最終 TIFF 圖像的完整流程。完成後，您將擁有可直接嵌入 Java 專案的可重用程式碼片段。
@@ -123,10 +119,3 @@ A6: 轉換會將內容光柵化為 TIFF，因此向量圖形會以高解析度�
 **最後更新：** 2026-03-16  
 **測試環境：** Aspose.HTML for Java 24.0（撰寫時的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

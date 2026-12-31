@@ -24,10 +24,6 @@ title: PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Anleitung
 url: /de/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **PDF aus HTML** erstellen müssen, waren sich aber nicht sicher, welche Bibliothek Ihnen eine klare Typografie und volle Kontrolle über die Seitengrößen bietet? Sie sind nicht allein. In vielen Web‑zu‑Dokument‑Pipelines ist das größte Problem, das gerenderte PDF exakt wie die Browser‑Ansicht aussehen zu lassen – besonders unter Linux, wo Hinting die Textklarheit entscheidend beeinflussen kann.
@@ -187,8 +183,3 @@ Als Nächstes könnten Sie das Hinzufügen von Kopf‑/Fußzeilen über CSS `@pa
 Haben Sie eine Idee, die Sie ausprobieren möchten? Teilen Sie sie in den Kommentaren oder erstellen Sie einen Pull‑Request zum unten verlinkten GitHub‑Gist. Viel Spaß beim Coden und genießen Sie die klaren PDFs!
 
 ![Beispiel für PDF aus HTML erstellen](image.png "PDF aus HTML – gerenderte Ausgabe")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

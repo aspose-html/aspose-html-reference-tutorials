@@ -16,10 +16,6 @@ url: /cs/java/advanced-usage/html5-canvas-manipulation-using-code/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat plátno jako PDF pomocí Aspose.HTML pro Java
 
 V tomto tutoriálu se naučíte, jak **exportovat plátno jako PDF** pomocí Aspose.HTML pro Java, přeměnit kresby na Canvasu na straně klienta na vysoce kvalitní PDF dokumenty. Prvek **Canvas** v HTML5 poskytuje vývojářům výkonný kreslicí povrch přímo v prohlížeči a **Aspose.HTML pro Java** vám umožní převzít obsah plátna a **renderovat HTML do PDF** na straně serveru. Uvidíte, jak vytvořit prázdný HTML dokument, přidat plátno, kreslit tvary a text, použít gradientový štětec a nakonec exportovat plátno jako PDF soubor. Na konci budete schopni **exportovat plátno jako PDF** během několika řádků Java kódu.
@@ -194,10 +190,3 @@ A: Ano, můžete renderovat do paměťového proudu a poté poslat PDF bajty př
 **Poslední aktualizace:** 2026-04-05  
 **Testováno s:** Aspose.HTML pro Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

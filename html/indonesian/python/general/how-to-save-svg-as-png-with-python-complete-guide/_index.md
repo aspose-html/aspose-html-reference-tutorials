@@ -58,10 +58,6 @@ title: Cara menyimpan SVG sebagai PNG dengan Python – panduan lengkap
 url: /id/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan SVG sebagai PNG dengan Python – panduan lengkap
 
 Jika Anda perlu **menyimpan SVG** sebagai gambar raster, tutorial ini menunjukkan solusi siap‑jalankan. Anda akan belajar cara memuat file SVG vektor, secara opsional menyesuaikan pengaturan penyimpanan gambar, dan mengekspor hasilnya ke PNG hanya dalam tiga baris kode.
@@ -76,7 +72,7 @@ Sebelum memulai, pastikan Anda memiliki:
 * Paket `aspose.svg` (Aspose SVG resmi untuk Python via .NET). Instal dengan:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * File SVG yang valid di disk (misalnya `vector.svg`)
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [svg ke png java – Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Menampilkan dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Cara Menetapkan DPI Saat Mengonversi SVG ke PNG dengan Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

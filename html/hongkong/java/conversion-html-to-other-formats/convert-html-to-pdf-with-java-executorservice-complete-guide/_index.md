@@ -22,10 +22,6 @@ title: 將 HTML 轉換為 PDF（使用 Java ExecutorService）— 完整指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-executorservice-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java ExecutorService 轉換 HTML 為 PDF – 完整指南
 
 是否曾需要 **convert HTML to PDF**，但又擔心在有數十個檔案時的速度？你並不孤單。在許多批次處理流程中，單執行緒的做法會成為瓶頸，尤其當轉換函式庫本身是 I/O 密集型時。
@@ -296,8 +292,3 @@ try {
 - 將轉換器整合至 **REST API**，讓其他服務可按需觸發 PDF 產生。
 
 試著跑跑看，調整執行緒池大小，體驗批次轉換的加速效果。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

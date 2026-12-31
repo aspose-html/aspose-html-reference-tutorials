@@ -55,10 +55,6 @@ title: PNG létrehozása HTML-ből az Aspose.HTML segítségével – .NET útmu
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-net-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML‑ből Aspose.HTML segítségével – .NET útmutató
 
 Valaha is elgondolkodtál, hogyan **hozz létre PNG-t HTML‑ből** anélkül, hogy fej nélküli böngészőkkel küzdenél vagy parancssori eszközökkel bajlódnál? Nem vagy egyedül. Sok web‑központú alkalmazásban gyors pillanatképre van szükség egy oldalról – gondolj e‑mail bélyegképekre, PDF‑jelentésekre vagy közösségi média előnézetekre. A jó hír, hogy az Aspose.HTML a teljes folyamatot olyan egyszerűvé teszi, mint egy séta a parkban.
@@ -228,15 +224,8 @@ Az ilyen esetek ismerete segít, hogy a **convert html to image** folyamatod rob
 
 Az alábbiakban a végleges, önálló programot találod, amelyet egyszerűen beilleszthetsz a `Program.cs`‑be. Megjegyzéseket is tartalmaz, amelyek dokumentációként szolgálnak, így a jövőbeli te (vagy egy csapattag) könnyebben megérti a folyamatot.
 
-
-
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
 - [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [HTML konvertálása PNG‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Hogyan rendereljünk HTML‑t PNG‑ként az Aspose‑al – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

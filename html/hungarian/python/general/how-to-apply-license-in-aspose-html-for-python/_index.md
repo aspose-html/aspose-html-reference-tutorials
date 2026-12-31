@@ -52,10 +52,6 @@ title: Hogyan alkalmazz licencet az Aspose.HTML Pythonban
 url: /hu/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazz licencet az Aspose.HTML for Python-ban
 
 Ha **hogyan kell licencet alkalmazni** az Aspose.HTML for Python-ban, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Az első két mondat végére pontosan tudni fogja, hogyan állítsa be a licenc útvonalát, hogy a könyvtár a próbaverzió korlátozása nélkül működjön.
@@ -77,7 +73,7 @@ Ha már rendelkezik ezekkel az előfeltételekkel, egyenesen a megvalósításho
 Az Aspose.HTML for Python .NET‑alapú csomagként kerül terjesztésre, amelyet a `pip` segítségével telepíthet. Futtassa a következő parancsot a terminálban vagy a parancssorban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítő letölti a szükséges .NET futtatókörnyezet komponenseket, és elérhetővé teszi az `aspose.html` névteret a Python kódja számára. A csomag telepítése egyszeri lépés; ezt követően a **hogyan kell licencet alkalmazni** a szkriptjeiben koncentrálhat.
@@ -230,8 +226,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Metered licenc alkalmazása .NET-ben az Aspose.HTML segítségével](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Hogyan használja az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hogyan konvertáljon HTML‑t PDF‑re az Aspose HTML‑lel – Aszinkron Java útmutató](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

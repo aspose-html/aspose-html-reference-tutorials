@@ -23,10 +23,6 @@ title: Chuyển đổi HTML sang PDF trong Java – Đặt kích thước trang 
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Java – Đặt kích thước trang và lề
 
 Cần **chuyển đổi HTML sang PDF trong Java**? Gặp khó khăn với **đặt kích thước trang PDF** hoặc **thêm lề PDF**? Bạn không phải là người duy nhất. Trong nhiều dự án, PDF cuối cùng phải phù hợp với thương hiệu công ty, và điều đó đồng nghĩa với việc có kích thước trang chính xác và lề gọn gàng.  
@@ -189,8 +185,3 @@ Aspose.HTML cho phép bạn chèn các đoạn HTML hoạt động như header h
 ## Mẹo cho mã sẵn sàng sản xuất
 
 - **License the library** – the free
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

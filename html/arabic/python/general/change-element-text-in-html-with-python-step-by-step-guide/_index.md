@@ -50,10 +50,6 @@ title: تغيير نص العنصر في HTML باستخدام بايثون – 
 url: /ar/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير نص العنصر في HTML باستخدام Python – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تغيير نص العنصر** في مستند HTML، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Python. سواء كنت تقوم بإصلاح وسم `<title>` قديم أو تحديث أي عنصر آخر، ستتعلم كيفية **تحميل ملف HTML**، تعديل النص، و**تحديث عنوان HTML** (أو أي عنصر) بأمان.
@@ -221,8 +217,3 @@ doc.write(destination, encoding="utf-8")
 - [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [كيفية تحليل HTML باستخدام Java – التحميل، الاستعلام وعد العناصر](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

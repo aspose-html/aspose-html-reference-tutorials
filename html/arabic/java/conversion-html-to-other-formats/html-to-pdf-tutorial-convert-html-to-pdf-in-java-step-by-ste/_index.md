@@ -44,10 +44,6 @@ title: دليل تحويل HTML إلى PDF – تحويل HTML إلى PDF في J
 url: /ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل html إلى pdf – Convert HTML to PDF in Java
 
 هل تساءلت يومًا كيف يمكنك تحويل html إلى pdf دون الحاجة إلى أدوات سطر الأوامر أو حيل المتصفح؟ لست وحدك. في هذا **html to pdf tutorial** سنوضح لك طريقة نظيفة وبرمجية لتحويل أي ملف HTML إلى PDF منسق بشكل جميل باستخدام Aspose.HTML for Java.
@@ -75,8 +71,6 @@ url: /ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html
 * ملف HTML بسيط ترغب في تحويله (سنسميه `sample.html`).  
 
 هذا كل ما تحتاجه. لا Docker، لا Chrome بدون رأس، لا تمارين مع PDF‑box.
-
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
 
 ## الخطوة 1 – إضافة Aspose.HTML إلى مشروعك
 
@@ -258,8 +252,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 فيما يلي الفئة النهائية المكتوبة بـ Java التي تشمل الإعدادات الاختيارية وتفعيل الترخيص. انسخ‑الصق الكود في بيئتك التطويرية، عدّل المسارات حسب الحاجة، وشغّله—لا تحتاج إلى ملفات إضافية.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -267,8 +259,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak powiązać dane z dynamiczną tabelą HTML z kolumnami imienia i nazw
 url: /pl/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak powiązać dane z dynamiczną tabelą HTML z kolumnami imienia i nazwiska
 
 Jeśli potrzebujesz **jak powiązać dane** w tabeli, która rośnie wraz z każdym rekordem, ten przewodnik przedstawia pełne rozwiązanie. Zobaczysz, jak wygenerować dynamiczną tabelę HTML, wypełnić wiersze tabeli i wyświetlić imię oraz nazwisko każdej osoby bez pisania powtarzalnego kodu.
@@ -317,8 +313,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak włączyć JavaScript w Aspose HTML – Ładowanie HTML i pobieranie tekstu](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

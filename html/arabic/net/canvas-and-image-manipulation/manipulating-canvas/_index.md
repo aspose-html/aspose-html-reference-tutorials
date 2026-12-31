@@ -7,10 +7,6 @@ weight: 10
 url: /ar/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع Canvas في .NET باستخدام Aspose.HTML
 
 # برنامج تعليمي متعمق حول استخدام Aspose.HTML لـ .NET
@@ -137,10 +133,3 @@ using (var device = new XpsDevice("Your Output Directory\\canvas.xps"))
 ### س5: ما هي تنسيقات الملفات التي يمكنني تصدير مستندات HTML إليها باستخدام Aspose.HTML لـ .NET؟
 
 A5: يدعم Aspose.HTML for .NET التصدير إلى تنسيقات مختلفة، بما في ذلك XPS وPDF والمزيد. يمكنك تصفح الوثائق للحصول على معلومات مفصلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

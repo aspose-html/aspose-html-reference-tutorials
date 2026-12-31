@@ -25,10 +25,6 @@ title: Comment activer le lissage pour la conversion HTML‑vers‑PDF en C#
 url: /fr/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage pour HTML‑to‑PDF en C#
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** lorsque vous transformez une page HTML en PDF ? Vous n'êtes pas seul — de nombreux développeurs rencontrent le même problème lorsque le rendu apparaît dentelé, surtout sur des pipelines CI basés sur Linux. Bonne nouvelle ? Avec quelques lignes de code Aspose.Html, vous pouvez lisser ces bords, appliquer du style gras et obtenir un PDF propre sans effort.
@@ -187,8 +183,3 @@ Mais lorsque vous devez modifier un document à la volée—par exemple, en fonc
 Nous avons couvert **comment activer l'anticrénelage** lors du **render HTML PDF** en C#, démontré **comment appliquer du gras**, et parcouru **comment convertir du HTML** avec Aspose.Html. Le fragment de code complet ci‑dessus est prêt à être intégré dans n’importe quel projet .NET, et les variantes optionnelles vous offrent une base solide pour des scénarios plus complexes comme le streaming ou les builds Docker.
 
 Prochaines étapes ? Essayez de remplacer `PdfSaveOptions` par `PngSaveOptions` pour générer des captures d’écran haute résolution, ou expérimentez avec du CSS personnalisé pour piloter un branding dynamique. Si vous êtes curieux d’en savoir plus sur d’autres sorties
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

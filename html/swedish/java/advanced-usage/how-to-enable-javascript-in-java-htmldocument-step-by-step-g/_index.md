@@ -23,10 +23,6 @@ title: Hur du aktiverar JavaScript i Java HTMLDocument – Steg‑för‑steg‑
 url: /sv/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så aktiverar du JavaScript i Java HTMLDocument – Komplett guide
 
 Har du någonsin undrat **hur man aktiverar JavaScript** när du laddar en HTML‑fil från Java? Kanske bygger du en rapportgenerator, en web‑scraper eller en huvudlös förhandsgranskningsmotor och du behöver sidans klient‑sidiga logik att köras. De goda nyheterna? Med Aspose.HTML kan du förvandla det där “kanske” till ett bestämt “ja, det fungerar”.
@@ -43,8 +39,6 @@ I den här handledningen går vi igenom hur du laddar HTML med JavaScript‑stö
 - En favorit‑IDE (IntelliJ, Eclipse, VS Code…) – vad som helst som kan kompilera Java
 
 Ingen extern webbläsare, ingen Selenium, bara ren Java och Aspose.HTML.
-
-![hur man aktiverar JavaScript i Java HTMLDocument](placeholder.png)
 
 *Alt‑text: hur man aktiverar JavaScript i Java HTMLDocument*
 
@@ -238,8 +232,3 @@ Varje av dessa ämnen bygger direkt på **load html with javascript**‑grunden 
 ### Avslutande tankar
 
 Du har just lärt dig **hur man aktiverar JavaScript** i ett Java HTMLDocument, kört ett sid‑skript och hämtat resultatet tillbaka till din applikation. Det är ett enkelt mönster som låser upp mycket dold funktionalitet i annars statiska HTML‑filer. Känn dig fri att justera exemplet, experimentera med olika skript och integrera metoden i större projekt. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan állítsuk be a DPI-t az Aspose.HTML Sandboxban – Teljes Java ú
 url: /hu/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI-t az Aspose.HTML Sandboxban – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan állítsuk be a DPI-t** egy weboldal renderelésekor az Aspose.HTML segítségével? Nem vagy egyedül. Sok tesztelési helyzetben szükség van arra, hogy a layout egy adott képernyősűrűségnek megfelelő legyen – gondolj nyomtatásra kész PDF-ekre vagy nagy felbontású képernyőképekre. A jó hír, hogy az Aspose.HTML sandbox lehetővé teszi a DPI, a viewport méret és még a user‑agent karakterlánc egyetlen praktikus csomagban történő vezérlését.
@@ -216,8 +212,3 @@ Kísérletezz különböző DPI értékekkel, viewport kombinációkkal és user
 - **User‑Agent hamisítás** – fedezd fel, hogyan szolgáltatnak egyes oldalak alternatív markup‑ot az agent karakterlánc alapján.
 
 Van kérdésed vagy egy bonyolult eset? Írj egy megjegyzést, és együtt megoldjuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

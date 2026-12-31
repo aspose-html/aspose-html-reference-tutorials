@@ -65,10 +65,6 @@ title: Hogyan készítsünk PDF-et HTML-ből Java-ban – lépésről‑lépésr
 url: /hu/java/conversion-html-to-other-formats/how-to-create-pdf-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre PDF-et HTML-ből Java‑ban – lépésről‑lépésre útmutató
 
 Ha Java‑alkalmazásban **pdf-et kell létrehozni html‑ből**, ez az útmutató egy komplett, azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan **konvertálhatod a html‑t pdf‑be** egyetlen metódushívással, hogyan állíthatod be a konverziót, és hogyan kezelheted a tipikus szélsőséges eseteket.
@@ -301,8 +297,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [PDF létrehozása HTML‑ből Java‑ban – Teljes lépésről‑lépésre útmutató](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [html to pdf tutorial: HTML konvertálása PDF‑re Java‑ban egy sorban](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướn
 url: /vi/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình Xử Lý Tài Nguyên Tùy Chỉnh – Ghi lại Đầu ra HTML với Aspose HTML
 
 Bạn đã bao giờ cần một **trình xử lý tài nguyên tùy chỉnh** để chặn mọi tệp mà Aspose HTML ghi trong quá trình chuyển đổi chưa? Có thể bạn muốn đưa HTML, hình ảnh hoặc CSS trực tiếp vào bộ nhớ thay vì lưu vào đĩa. Đó là một kịch bản rất phổ biến khi bạn xây dựng một dịch vụ web phải ở trạng thái không trạng thái hoặc khi bạn chỉ muốn **lưu HTML vào stream** để xử lý sau.
@@ -280,8 +276,3 @@ Tiếp theo, bạn có thể khám phá:
 - **Stream trực tiếp tới phản hồi HTTP** trong ASP.NET Core để tải xuống ngay lập tức.
 
 Hãy thử những điều trên, và bạn sẽ thấy sức mạnh của một **trình xử lý tài nguyên tùy chỉnh** trong các kịch bản thực tế. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

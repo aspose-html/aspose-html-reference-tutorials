@@ -24,10 +24,6 @@ title: Vytvořte HTML ze stringu v C# – Kompletní průvodce s MemoryStream
 url: /cs/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML ze stringu v C# – Kompletní průvodce s Memory Stream
 
 Už jste někdy potřebovali **vytvořit HTML ze stringu** a mít vše v paměti, aniž byste se dotkli souborového systému? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když chtějí za běhu generovat dynamický markup – například pro e‑mailový šablonu nebo konverzi do PDF – a nechtějí mít dočasný soubor na disku.  
@@ -271,8 +267,3 @@ Ukázali jsme, jak **vytvořit HTML ze stringu** v C#, zachytit výsledek pomoc�
 Tento vzor je dostatečně flexibilní pro e‑mailové šablony, generování PDF nebo jakýkoli scénář, kde potřebujete HTML markup za běhu. Dále můžete zkoumat vkládání obrázků jako Base64, ladění `HtmlSaveOptions` pro minifikaci nebo předání řetězce do Aspose.PDF pro konverzi do PDF.
 
 Máte další otázky ohledně zacházení se zdroji, kódování nebo výkonu? Zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

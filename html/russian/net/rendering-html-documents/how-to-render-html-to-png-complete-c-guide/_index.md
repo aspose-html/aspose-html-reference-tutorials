@@ -22,10 +22,6 @@ title: Как преобразовать HTML в PNG – Полное руков
 url: /ru/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как отрендерить html в png – Полное руководство C#
 
 Когда‑нибудь задавались вопросом **как отрендерить html** в чёткое PNG‑изображение без борьбы с низкоуровневыми графическими API? Вы не одиноки. Нужна ли вам миниатюра для предпросмотра письма, снимок для набора тестов или статический ресурс для макета UI — преобразование HTML в растровое изображение является полезным приёмом в вашем арсенале.  
@@ -212,8 +208,3 @@ class RenderTextWithNewOptions
 Готовы к следующему вызову? Попробуйте рендерить многостраничные отчёты, поэкспериментируйте с различными шрифтами или переключите формат вывода на JPEG или BMP. Принцип остаётся тем же, так что расширять решение будет легко.
 
 Счастливого кодинга, и пусть ваши скриншоты всегда будут пиксельно‑идеальными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

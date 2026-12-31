@@ -46,10 +46,6 @@ title: Chuyển đổi HTML sang PDF bằng Python – Chuyển đổi HTML lớ
 url: /vi/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi html sang pdf python – hướng dẫn đầy đủ
 
 Nếu bạn cần **convert html to pdf python** cho một báo cáo web hoặc hoá đơn, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.HTML. Khi tài liệu nguồn chứa nhiều tài nguyên lồng nhau, bạn cũng sẽ học cách **convert large html to pdf** mà không làm cạn kiệt bộ nhớ hoặc gặp giới hạn đệ quy.
@@ -60,7 +56,7 @@ Trong các phần sau, bạn sẽ thấy toàn bộ script có thể chạy, hi�
 
 - Python 3.8 hoặc mới hơn đã được cài đặt  
 - Giấy phép Aspose.HTML for Python đang hoạt động (hoặc dùng bản dùng thử miễn phí)  
-- Gói `aspose-html` đã được cài đặt (`pip install aspose-html`)  
+- Gói `aspose-html` đã được cài đặt (`pip install aspose-html-net`)  
 - Thư mục chứa tệp HTML bạn muốn chuyển đổi (ví dụ, `big.html`)  
 
 Các yêu cầu này đảm bảo mã chạy trên Windows, macOS hoặc Linux mà không cần cấu hình bổ sung.
@@ -71,7 +67,7 @@ Các yêu cầu này đảm bảo mã chạy trên Windows, macOS hoặc Linux m
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Crea un font grassetto e corsivo in C# – guida passo passo
 url: /it/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un font grassetto corsivo in C# – guida passo‑passo
 
 Se hai bisogno di **creare un font grassetto corsivo** in C#, questa guida ti mostra esattamente come farlo. Vedrai un esempio completo e eseguibile che dimostra anche come **creare un font in C#** usando la classe standard .NET `Font`.
@@ -254,8 +250,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come combinare i font programmaticamente in C# – Guida passo‑passo](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Crea documento HTML con testo formattato ed esporta in PDF – Guida completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [converti docx in png – crea archivio zip tutorial C#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

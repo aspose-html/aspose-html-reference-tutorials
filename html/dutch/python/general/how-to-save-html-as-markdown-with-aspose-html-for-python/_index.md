@@ -51,10 +51,6 @@ title: Hoe HTML op te slaan als Markdown met Aspose.HTML voor Python
 url: /nl/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML op te slaan als Markdown met Aspose.HTML voor Python
 
 Als je **HTML wilt opslaan als Markdown** in een Python‑project, leidt deze gids je door het volledige proces. Aan het einde van de tutorial kun je **HTML naar Markdown converteren** met behulp van de Aspose.HTML‑bibliotheek zonder de interpreter te verlaten.
@@ -70,7 +66,7 @@ Voordat je begint, zorg ervoor dat je het volgende hebt:
 - Het `aspose-html`‑pakket geïnstalleerd via `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Installeer het pakket in een virtuele omgeving om versieconflicten met andere projecten te voorkomen.
@@ -252,7 +248,6 @@ Verken gerelateerde onderwerpen zoals **python html to markdown** batchverwerkin
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -260,8 +255,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown naar HTML Java – Converteren met Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

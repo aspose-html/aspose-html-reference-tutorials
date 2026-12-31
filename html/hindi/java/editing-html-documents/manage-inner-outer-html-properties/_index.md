@@ -58,10 +58,6 @@ url: /hi/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java का उपयोग करके HTML को स्ट्रिंग में परिवर्तित करें
 
 ## परिचय
@@ -191,18 +187,11 @@ A: `document.save("output.pdf")` या `document.save("output.png")` का उ
 ## निष्कर्ष
 आपने सीख लिया है कि Aspose.HTML for Java में **HTML को स्ट्रिंग में परिवर्तित** कैसे करें, `setInnerHTML` के साथ इनर HTML को मैनेज करें, और `getOuterHTML` का उपयोग करके आउटेर HTML प्राप्त करें। ये क्षमताएँ आपको डायनेमिक वेब कंटेंट बनाने, ईमेल जनरेट करने, या स्टोरेज से पहले HTML को प्री‑प्रोसेस करने की अनुमति देती हैं—सभी प्रोग्रामेटिक और प्रभावी तरीके से। अगला कदम, लाइब्रेरी की रूपांतरण सुविधाओं का अन्वेषण करें ताकि आप एक ही API कॉल से अपने HTML को PDFs, इमेजेज, या यहाँ तक कि Word दस्तावेज़ में बदल सकें।
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML for Java में स्ट्रिंग से HTML दस्तावेज़ बनाएं](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ संपादित करना](/html/java/editing-html-documents/)
 - [जावा में HTML को PDF में परिवर्तित करने की चरण-दर-चरण गाइड (पेज साइज के साथ)](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

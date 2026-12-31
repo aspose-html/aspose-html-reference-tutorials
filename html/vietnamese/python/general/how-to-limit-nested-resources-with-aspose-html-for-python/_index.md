@@ -37,10 +37,6 @@ title: Cách giới hạn tài nguyên lồng nhau với Aspose.HTML cho Python
 url: /vi/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên lồng nhau với Aspose.HTML cho Python
 
 Nếu bạn cần **giới hạn tài nguyên lồng nhau** khi tải một trang HTML lớn, hướng dẫn này sẽ chỉ cho bạn cách đáng tin cậy để dừng đệ quy sâu bằng Aspose.HTML cho Python. Bằng cách cấu hình `ResourceHandlingOptions` bạn có thể ngăn trình phân tích theo đuổi các frame, iframe hoặc import CSS vô hạn, những thứ nếu không sẽ làm tăng tiêu thụ bộ nhớ.
@@ -52,7 +48,7 @@ Bài học này bao gồm mọi thứ bạn cần biết: các import cần thi�
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.
-* Gói **Aspose.HTML for Python via .NET** (`aspose.html`) đã được cài (`pip install aspose-html`).
+* Gói **Aspose.HTML for Python via .NET** (`aspose.html`) đã được cài (`pip install aspose-html-net`).
 * Một bản sao cục bộ của tệp HTML bạn muốn tải (ví dụ: `large_page.html`).
 * Kiến thức cơ bản về xử lý ngoại lệ trong Python.
 
@@ -61,7 +57,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Đầu tiên, cài đặt thư viện nếu bạn chưa làm:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sau đó import các lớp bạn sẽ dùng. Lớp `ResourceHandlingOptions` là chìa khóa để **giới hạn tài nguyên lồng nhau**, trong khi `HTMLDocument` thực hiện việc tải thực tế.
@@ -200,8 +196,3 @@ Nếu tệp không tìm thấy hoặc có lỗi khác, script sẽ in ra thông 
 Bây giờ bạn đã biết cách **giới hạn tài nguyên lồng nhau** khi tải HTML với Aspose.HTML cho Python. Bằng cách tạo một đối tượng `ResourceHandlingOptions`, thiết lập `max_handling_depth`, và truyền nó vào `HTMLDocument`, bạn bảo vệ ứng dụng khỏi đệ quy không kiểm soát đồng thời vẫn xử lý được các tài nguyên cần thiết. Điều chỉnh độ sâu sao cho phù hợp với yêu cầu về hiệu năng và độ đầy đủ, và kết hợp kỹ thuật này với các tính năng khác của Aspose.HTML để xây dựng pipeline xử lý HTML toàn diện.
 
 Sẵn sàng xử lý thêm HTML? Hãy thử nghiệm với `ResourceLoadingMode` để kiểm soát cách hình ảnh và script được tải, hoặc nối tài liệu đã tải vào API chuyển đổi PDF để tự động tạo báo cáo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Kombinace tučného a kurzívy v HTML pomocí C# – Kompletní průvodce
 url: /cs/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinace tučného a kurzívního textu v HTML s C# – Kompletní průvodce
 
 Už jste někdy potřebovali **zkombinovat tučný a kurzívní** text v HTML úryvku, ale nebyli jste si jisti, jak to udělat programově? Nejste v tom sami — mnoho vývojářů narazí na tento problém při generování dynamických e‑mailů nebo reportů. Dobrou zprávou je, že s několika řádky C# a knihovnou Aspose.HTML můžete aplikovat kombinovaný styl tučné‑a‑kurzívní písmo na libovolný dokument a následně **uložit upravené HTML** pro pozdější použití.
@@ -40,8 +36,6 @@ V tomto tutoriálu projdeme celý proces: načtení malého HTML fragmentu, **ú
 - Textový editor nebo IDE (Visual Studio, VS Code, Rider — co vám vyhovuje)  
 
 Žádné další závislosti. Pokud už máte projekt, stačí přidat NuGet balíček a můžete začít.
-
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
 
 *Alternativní text obrázku: kombinace tučného a kurzívního*
 
@@ -192,8 +186,3 @@ Nyní víte, jak **kombinovat tučný a kurzívní** text v HTML dokumentu pomoc
 Co dál? Vyzkoušejte další hodnoty `WebFontStyle` — `Underline`, `StrikeThrough` nebo vlastní CSS třídy — a rozšiřte tak svůj stylovací nástrojový set. Můžete také prozkoumat funkce Aspose.HTML pro práci s obrázky nebo konverzi do PDF, abyste ze stejného stylovaného dokumentu během okamžiku vytvořili PDF.
 
 Máte otázky nebo obtížný okrajový případ? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,8 @@ schemas:
   - answer: Replace the `page_width` and `page_height` values with 612 × 792 points
       (8.5 × 11 in). The same `PDFSaveOptions` object works for any dimensions.
     question: What if I need a different page size, like Letter?
-  - answer: 'Yes. The library is pure Python and relies only on the underlying OS
-      for file I/O, so it’s cross‑platform. ## Conclusion We’ve just covered **how
-      to convert EPUB to PDF** using Python, demonstrated **how to set A4** dimensions,
-      and explored the nuances of **PDF page dimensions**. By following the fi'
+  - answer: Yes. The library is pure Python and relies only on the underlying OS for
+      file I/O, so it’s cross‑platform.
     question: Does this work on macOS and Linux?
   type: FAQPage
 tags:
@@ -64,10 +62,6 @@ tags:
 title: Конвертировать EPUB в PDF с помощью Python – полное пошаговое руководство
 url: /ru/python/general/convert-epub-to-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Конвертация EPUB в PDF на Python – Полное пошаговое руководство
 
@@ -87,7 +81,6 @@ url: /ru/python/general/convert-epub-to-pdf-in-python-complete-step-by-step-guid
 ![Конвертация EPUB в PDF — простая схема, показывающая входной EPUB, параметры конвертации и выходной PDF](convert-epub-to-pdf.png)
 
 *Текст альтернативного изображения: "Диаграмма, иллюстрирующая процесс конвертации EPUB в PDF с помощью Python"*
-
 
 ## Шаг 1: Установите и импортируйте необходимую библиотеку
 
@@ -271,8 +264,3 @@ A: Да. Библиотека написана полностью на Python и
 - [Пользовательский размер страницы PDF — указание параметров сохранения PDF для конвертации EPUB в PDF](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-options/)
 - [Как встраивать шрифты при конвертации EPUB в PDF на Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [Конвертация EPUB в PDF и изображения с помощью Aspose.HTML для Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

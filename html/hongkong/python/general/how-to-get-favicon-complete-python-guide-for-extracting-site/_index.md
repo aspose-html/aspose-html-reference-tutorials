@@ -47,10 +47,6 @@ title: 如何取得 Favicon – 完整的 Python 網站圖示提取指南
 url: /zh-hant/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何取得 Favicon – 完整的 Python 網站圖示擷取指南
 
 有沒有想過 **how to get favicon** 從任何網站，而不必手動挖掘頁面原始碼？你並不是唯一有此需求的人——開發者、SEO 專家，甚至設計師常常需要代表網站的那個小圖示。在本教學中，我們將示範一種乾淨、以 Python 為中心的方式，從 URL 載入 HTML，定位 `<link rel="icon">` 標籤，並抽取圖示 URL。完成後，你將能精確掌握 **how to get favicon** 於任何網域，並擁有可重複使用的腳本供專案使用。
@@ -270,8 +266,6 @@ response = requests.get(url, headers=headers, timeout=10)
 
 ![展示如何從網站取得 favicon 流程的圖示 – 載入 HTML、解析 link 標籤、抽取 href、可選下載](how-to-get-favicon-diagram.png "how to get favicon 流程圖")
 
-*圖片的 alt 文字包含主要關鍵字，符合圖像 SEO 的需求。*
-
 ## 結論  
 
 我們已一步步說明 **how to get favicon**：從 URL 載入 HTML、解析 `<link>` 標籤、抽取 href，並可選擇下載圖示檔案，最終得到可靠的圖示取得流程。
@@ -283,8 +277,3 @@ response = requests.get(url, headers=headers, timeout=10)
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

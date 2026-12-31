@@ -37,10 +37,6 @@ title: Python’da dosyadan HTML yükleme – adım adım rehber
 url: /tr/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyadan HTML Yükleme Python’da – adım adım rehber
 
 Python’da **dosyadan html yüklemek** istiyorsanız, bu rehber size tam olarak nasıl yapılacağını gösterir. Ayrıca **python kullanarak html dosyasını okuma**, url’den html yükleme ve **string’den htmldocument oluşturma** konularını da öğrenecek ve HTML içeriğinin herhangi bir kaynağını yönetebileceksiniz.
@@ -205,8 +201,3 @@ Artık `HTMLDocument` sınıfını kullanarak **Python’da dosyadan html yükle
 - [Aspose.HTML for Java’da URL’den HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for Java’da Akıştan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java’da HTML Belgesini Dosyaya Kaydetme](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

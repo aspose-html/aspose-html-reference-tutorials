@@ -25,10 +25,6 @@ title: Hướng dẫn chuyển epub sang pdf – Chuyển đổi eBook của b�
 url: /vi/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-your-ebooks-with-java-in-minute/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn chuyển epub sang pdf – Chuyển đổi eBook của bạn bằng Java
 
 Bạn đã bao giờ cần một **epub to pdf tutorial** vì trình đọc yêu thích chỉ hỗ trợ PDF? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải rào cản này khi cố gắng nhúng eBook vào các cổng thông tin web, ứng dụng di động hoặc nền tảng đào tạo doanh nghiệp. Tin tốt là gì? Chỉ với vài dòng Java và thư viện Aspose.HTML, bạn có thể biến bất kỳ EPUB nào thành một file PDF hoàn chỉnh—nhanh, ổn định và không cần sao chép‑dán thủ công.
@@ -272,8 +268,3 @@ Hãy nhớ: lời gọi `Converter.convert` là phần “cơ bắp” chính, n
 Nếu còn câu hỏi—ví dụ “Có thể thêm watermark không?” hoặc “Cách xử lý eBook có DRM?”—hãy khám phá tài liệu của Aspose hoặc để lại bình luận bên dưới. Chúc bạn chuyển đổi thành công!
 
 ![Diagram illustrating the epub to pdf conversion flow – primary step-by-step process](/images/epub-to-pdf-flow.png "epub to pdf tutorial diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

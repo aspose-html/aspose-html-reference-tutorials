@@ -9,10 +9,6 @@ url: /pt/java/converting-epub-to-pdf/convert-epub-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Converter EPUB para BMP com Aspose.HTML para Java
 
 ## Introdução
@@ -127,10 +123,3 @@ Aspose.HTML para Java suporta vários formatos, incluindo PDF, XPS e muitos form
 **Última atualização:** 2026-03-16  
 **Testado com:** Aspose.HTML para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: java から javascript を呼び出す – ホストオブジェクトを
 url: /ja/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript から Java を呼び出す – ホストオブジェクトを追加して Java で JavaScript を実行する
 
 Java アプリケーション内で **JavaScript から Java を呼び出す** 必要がありますか？ 動的な HTML レポートエンジンを構築している場合や、制御できるスクリプトに Java ロガーを公開したい場合に役立ちます。このチュートリアルでは、ホストオブジェクトの追加方法、Java で JavaScript を実行する方法、そして **JavaScript から Java にログを出力** する方法を Aspose.HTML を使って詳しく解説します。
@@ -312,11 +308,6 @@ A: 外部スクリプトはすべて信頼できない入力として扱うべ�
 **テスト環境:** Aspose.HTML for Java 23.10  
 **作者:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -330,11 +321,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Java でスクリプト実行を有効にする 完全 Aspose Html ガイド](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java で Javascript を実行する 完全ガイド](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Javascript をサンドボックス化する 完全 Aspose Html ガイド](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

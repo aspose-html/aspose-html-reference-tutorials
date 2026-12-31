@@ -54,10 +54,6 @@ title: Aspose HTML कनवर्टर का उपयोग करके HTM
 url: /hi/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाने के लिए Aspose HTML Converter का उपयोग कैसे करें
 
 यदि आपको Python प्रोजेक्ट में **HTML से PDF बनाना** है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप सीखेंगे कि HTML को PDF में कैसे बदलें, HTML को PDF के रूप में कैसे सहेजें, और Aspose HTML Converter लाइब्रेरी के साथ सामान्य किनारे के मामलों को कैसे संभालें।
@@ -77,7 +73,7 @@ url: /hi/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 Aspose HTML Converter को एक NuGet पैकेज के रूप में वितरित किया जाता है जो `pythonnet` ब्रिज के माध्यम से काम करता है। एक ही कमांड में `aspose.html` और `pythonnet` दोनों स्थापित करें:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 इस कमांड को चलाने से लाइब्रेरी डाउनलोड होती है, .NET रनटाइम रजिस्टर होता है, और `aspose.html` Python पैकेज उपलब्ध हो जाता है। यदि आपको अनुमति संबंधी त्रुटियां मिलें, तो `--user` जोड़ें या कमांड को वर्चुअल एन्वायरनमेंट में चलाएँ।
@@ -199,7 +195,7 @@ for filename in os.listdir(folder):
 * **Pro tip:** जब स्क्रिप्ट शेड्यूल्ड जॉब के रूप में चलती है तो हमेशा पूर्ण (absolute) पाथ उपयोग करें। यदि कार्यशील डायरेक्टरी बदलती है तो सापेक्ष पाथ टूट सकते हैं।  
 * **Pitfall:** यदि आप ऐसी HTML फ़ाइल बदलने की कोशिश करते हैं जो निजी नेटवर्क पर होस्टेड बाहरी संसाधनों (फ़ॉन्ट, इमेज) को संदर्भित करती है, तो स्क्रिप्ट को नेटवर्क एक्सेस न होने पर यह विफल होगी। उन संसाधनों को पहले डाउनलोड करें या उन्हें डेटा URI के रूप में एम्बेड करें।  
 * **Pro tip:** बड़े दस्तावेज़ों के लिए फ़ाइल आकार घटाने के लिए `pdf_options.optimize_output = True` सेट करें, बिना गुणवत्ता खोए।  
-* **Pitfall:** Aspose HTML का पुराना संस्करण उपयोग करने से रेंडरिंग में अंतर आ सकता है। लाइब्रेरी को `pip install -U aspose.html` से अद्यतित रखें।
+* **Pitfall:** Aspose HTML का पुराना संस्करण उपयोग करने से रेंडरिंग में अंतर आ सकता है। लाइब्रेरी को `pip install -U aspose-html-net` से अद्यतित रखें।
 
 ## निष्कर्ष
 
@@ -214,8 +210,3 @@ for filename in os.listdir(folder):
 - [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose का उपयोग कैसे करें – Java में HTML को PDF में बैच रूपांतरण](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

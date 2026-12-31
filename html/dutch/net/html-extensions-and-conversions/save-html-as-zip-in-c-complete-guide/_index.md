@@ -23,10 +23,6 @@ title: HTML opslaan als ZIP in C# – Complete gids
 url: /nl/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als ZIP in C# – Complete gids
 
 Heb je ooit **HTML als ZIP moeten opslaan** maar wist je niet welke .NET‑klassen je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze een webpagina willen bundelen met zijn assets voor offline gebruik of distributie. Het goede nieuws? Met de ingebouwde `System.IO.Compression.ZipArchive` kun je het in een handvol regels doen, en krijg je ook een nette manier om te bepalen hoe elke resource wordt geschreven.
@@ -242,8 +238,3 @@ class Program
 2. **Paralleliseer grote assets** – Als je tientallen megabytes aan afbeeldingen hebt, overweeg dan om `HandleResource`‑calls in een `Task`‑pool te queue'en en naar het archief te schrijven in parallel (maar nog steeds rekening houdend met de single‑writer‑aard van `ZipArchive`).  
 3. **Compressie verstandig gebruiken** – `ZipArchive` gebruikt standaard Deflate. Voor al gecomprimeerde bestanden (JPEG, PNG) kun je `entry.CompressionLevel = CompressionLevel.NoCompression` instellen om de operatie te versnellen.  
 4. **Beveiliging** – If the ZIP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Salvar HTML como ZIP em C# – guia passo a passo
 url: /pt/net/html-extensions-and-conversions/save-html-as-zip-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar HTML como ZIP em C# – guia passo a passo
 
 Se você precisa **salvar HTML como ZIP** em uma aplicação .NET, este guia mostra o fluxo completo de trabalho. Você aprenderá como **carregar uma string HTML**, implementar um **manipulador de recursos personalizado** e gerar um arquivo ZIP sem gravar arquivos intermediários no disco.
@@ -315,8 +311,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

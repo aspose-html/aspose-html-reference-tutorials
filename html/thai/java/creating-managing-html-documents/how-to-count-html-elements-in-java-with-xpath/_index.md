@@ -53,10 +53,6 @@ title: วิธีนับองค์ประกอบ HTML ใน Java ด�
 url: /th/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีนับองค์ประกอบ HTML ใน Java ด้วย XPath
 
 หากคุณต้องการ **วิธีนับองค์ประกอบ HTML** ในหน้าเว็บจากแอปพลิเคชัน Java คำแนะนำนี้จะให้วิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน ตั้งแต่ประโยคแรกสองประโยคคุณจะรู้วิธีโหลดเอกสาร HTML, **select nodes with XPath**, และดึง node list ที่คุณสามารถนับได้
@@ -203,8 +199,3 @@ Found 0 logo images.
 - [วิธีแยกวิเคราะห์ HTML ด้วย Java – โหลด, คิวรี & นับองค์ประกอบ](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [วิธีคิวรี HTML ใน Java – เลือกองค์ประกอบ, กรองตาม attribute, และดึงข้อความ](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [โหลดเอกสาร HTML ด้วย Java – คู่มือฉบับสมบูรณ์ด้วย XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

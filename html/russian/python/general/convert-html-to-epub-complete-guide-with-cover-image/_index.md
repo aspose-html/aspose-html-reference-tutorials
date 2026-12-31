@@ -43,10 +43,6 @@ title: Конвертировать HTML в EPUB – Полное руково�
 url: /ru/python/general/convert-html-to-epub-complete-guide-with-cover-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация HTML в EPUB – Полное руководство с изображением обложки
 
 Когда‑то задумывались, как **конвертировать HTML в EPUB** без поиска десятков инструментов? Вы не одиноки. Многие разработчики ищут надёжный способ превратить веб‑страницы или статические HTML‑файлы в аккуратные электронные книги, а также добавить красивую обложку, чтобы файл выглядел профессионально.  
@@ -221,17 +217,10 @@ aw.Converter.convert(master_doc, epub_opt, "YOUR_DIRECTORY/full_book.epub")
 
 ![Диаграмма, показывающая процесс конвертации HTML в EPUB, от исходного HTML к выходному EPUB с опциональной обложкой](convert-html-to-epub-workflow.png)
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to PDF and Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/english/java/conversion-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

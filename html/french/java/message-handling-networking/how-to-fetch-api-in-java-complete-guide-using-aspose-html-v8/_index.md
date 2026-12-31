@@ -26,10 +26,6 @@ title: Comment utiliser Fetch API en Java – Guide complet avec le moteur Aspos
 url: /fr/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment récupérer une API en Java – Guide complet utilisant le moteur V8 d’Aspose HTML
 
 Vous vous êtes déjà demandé **comment récupérer une API** depuis Java sans intégrer un client HTTP lourd ? Vous n'êtes pas le seul. De nombreux développeurs se tournent vers Apache HttpClient ou OkHttp, puis se retrouvent face à du code boilerplate et pensent : « Il doit bien exister une façon plus propre. »
@@ -194,8 +190,3 @@ La solution complète ne tient que sur quelques lignes, mais elle élimine le be
 N’hésitez pas à expérimenter—remplacez l’API factice par la vôtre, ajustez l’extraction du JSON, ou même rendez les données récupérées dans un modèle HTML en utilisant les fonctionnalités de manipulation du DOM d’Aspose HTML. Le ciel est la limite lorsque vous combinez la robustesse de Java avec la flexibilité de JavaScript.
 
 Bon codage, et profitez de la simplicité de la récupération d’APIs à la façon **comment récupérer une API** !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

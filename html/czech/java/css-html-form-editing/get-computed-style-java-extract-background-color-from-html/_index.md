@@ -24,10 +24,6 @@ title: Získání vypočteného stylu v Javě – Extrahování barvy pozadí z 
 url: /cs/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vypočteného stylu Java – Extrahování barvy pozadí z HTML
 
 Už jste někdy potřebovali **get computed style java** pro konkrétní prvek, ale nevedeli jste, kde začít? Nejste v tom sami – vývojáři často narazí na překážku, když se snaží přečíst konečné hodnoty CSS, které by prohlížeč použil. V tomto tutoriálu vás provedeme načtením HTML dokumentu java, vyhledáním cílového prvku a použitím Aspose.HTML k získání jeho vypočteného stylu, včetně těžko dosažitelné barvy pozadí.
@@ -201,8 +197,6 @@ Můžete řetězec rozdělit podle čárek, oříznout závorky a parsovat čís
 
 ## Vizuální reference
 
-![Získání vypočteného stylu java výstup v konzoli ukazující barvu pozadí](https://example.com/images/get-computed-style-java.png "Získání vypočteného stylu java výstup v konzoli ukazující barvu pozadí")
-
 *Snímek obrazovky výše ilustruje výstup v konzoli, když je barva pozadí úspěšně získána.*
 
 ---
@@ -218,8 +212,3 @@ Nyní, když máte základy, zvažte rozšíření příkladu:
 - Kombinovat se Selenium pro end‑to‑end UI testování, kde ověřujete vizuální vlastnosti.
 
 Možnosti jsou neomezené a vzorec zůstává stejný: načíst, najít, vypočítat, extrahovat. Šťastné programování a ať se vaše CSS vždy rozřeší přesně tak, jak očekáváte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

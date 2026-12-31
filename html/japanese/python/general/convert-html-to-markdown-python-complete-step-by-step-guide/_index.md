@@ -47,10 +47,6 @@ title: HTML を Markdown に変換する Python – 完全ステップバイス�
 url: /ja/python/general/convert-html-to-markdown-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換する Python – 完全ステップバイステップガイド
 
 HTML を **convert html to markdown python** したいけど、依存関係が山ほどあるライブラリは避けたい…そんな経験はありませんか？ 多くの開発者が、ウェブスクレイパや CMS の HTML 出力をそのまま静的サイトジェネレータに流し込もうとして壁にぶつかります。
@@ -69,14 +65,12 @@ HTML を **convert html to markdown python** したいけど、依存関係が�
 
 以上だけです。追加の pip パッケージや面倒なコマンドラインオプションは不要です。さあ、始めましょう。
 
-![convert html to markdown python example](https://example.com/image.png "convert html to markdown python example")
-
 ## convert html to markdown python – 環境設定
 
 まずは Aspose.HTML パッケージをインストールします。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストーラがコアバイナリと Python ラッパーを取得するので、スクリプトでライブラリをインポートできる状態になります。
@@ -250,8 +244,3 @@ Aspose.HTML for Python を使えば、**convert html to markdown python** が非
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML for .NET で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown を HTML に変換（Java） - Aspose.HTML で実装](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

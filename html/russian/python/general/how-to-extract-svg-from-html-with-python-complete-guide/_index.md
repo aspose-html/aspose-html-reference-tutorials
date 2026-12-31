@@ -45,10 +45,6 @@ title: Как извлечь SVG из HTML с помощью Python — Пол�
 url: /ru/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь SVG из HTML с помощью Python – Полное руководство
 
 Когда‑нибудь задавались вопросом, **как извлечь SVG** из запутанной HTML‑страницы, не теряя волосы? Вы не одиноки. Независимо от того, создаёте ли вы веб‑скрейпер, конвейер дизайна или просто нужно пакетно экспортировать иконки, знание **как извлечь SVG** — полезный приём, экономящий время и нервы.
@@ -62,7 +58,7 @@ url: /ru/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 Прежде чем погрузиться, убедитесь, что у вас есть:
 
 * Python 3.8+ (код использует f‑строки, так что минимум 3.6)
-* `pip install aspose-html` – коммерческая библиотека, обеспечивающая наш парсинг HTML
+* `pip install aspose-html-net` – коммерческая библиотека, обеспечивающая наш парсинг HTML
 * Папка с файлом `input.html`, содержащим SVG, которые нужно извлечь
 * Права записи в каталог вывода (мы назовём его `YOUR_DIRECTORY`)
 
@@ -268,8 +264,3 @@ print("\n✅ Extraction complete. Check the", OUTPUT_DIR, "folder for your SVGs.
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

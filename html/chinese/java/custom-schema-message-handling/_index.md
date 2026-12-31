@@ -37,10 +37,6 @@ url: /zh/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Java 过滤消息
 
 ## 介绍
@@ -124,15 +120,8 @@ A: 部署超出评估范围需要商业 Aspose.HTML for Java 许可证。
 **测试环境：** Aspose.HTML for Java 23.12 (latest)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.HTML for Java 创建自定义模式处理器](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java 中的数据处理与流管理](/html/java/data-handling-stream-management/)
 - [Aspose.HTML for Java 中的消息处理与网络](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

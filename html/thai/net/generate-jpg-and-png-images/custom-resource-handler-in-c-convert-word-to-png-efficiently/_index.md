@@ -45,10 +45,6 @@ title: ตัวจัดการทรัพยากรแบบกำหน�
 url: /th/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเอง – แปลง Word เป็น PNG พร้อมฟอนต์หนาและการ Hint ฟอนต์
 
 เคยสงสัยไหมว่า **ตัวจัดการทรัพยากรแบบกำหนดเอง** จะช่วยให้คุณแปลงไฟล์ .docx ไปเป็นภาพ PNG ที่คมชัดได้อย่างไร? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องควบคุมการสตรีมและการเรนเดอร์เอกสาร Word อย่างละเอียด โดยเฉพาะเมื่อต้องการ **ตั้งค่าฟอนต์หนา** หรือเปิด **การ Hint ฟอนต์** เพื่อให้ข้อความคมชัดยิ่งขึ้น
@@ -312,8 +308,3 @@ class MemoryDocumentHandler : ResourceHandler
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

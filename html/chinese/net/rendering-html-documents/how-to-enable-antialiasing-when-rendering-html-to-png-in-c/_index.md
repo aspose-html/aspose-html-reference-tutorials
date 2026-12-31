@@ -22,10 +22,6 @@ title: 如何在 C# 中将 HTML 渲染为 PNG 时启用抗锯齿
 url: /zh/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 HTML 渲染为 PNG 时启用抗锯齿
 
 是否曾经好奇 **如何在将网页转换为位图时启用抗锯齿**？这对于在 Linux 或 Windows 上尝试从 HTML 生成清晰截图的任何人来说，都是一个常见的绊脚石。在本指南中，我们将通过一个完整、可直接运行的示例，演示如何使用 Aspose.HTML 库将 HTML 渲染为带有平滑边缘和文字微调的 PNG。
@@ -157,8 +153,6 @@ htmlDoc.Body.AppendChild(p);
 
 运行程序后，你应在项目文件夹中看到名为 `hinted.png` 的文件。该图像尺寸为 800 × 200 px，包含句子 *“Hinted text looks sharper on Linux.”*，以干净、抗锯齿的样式渲染。将 `UseAntialiasing = false` 再次渲染对比，你会在对角线笔画和小字号上明显感受到差异。
 
-![How to enable antialiasing example](placeholder.png)
-
 *上图（占位）展示了开启抗锯齿和微调后获得的平滑边缘效果。*
 
 ## 结论
@@ -166,8 +160,3 @@ htmlDoc.Body.AppendChild(p);
 我们已经介绍了 **如何在 C# 中将 HTML 渲染为 PNG 时启用抗锯齿**，演示了 **render html to png**，展示了 **add paragraph to html** 的方法，并完整走了一遍 **create html document c#** 的流程。完整、可运行的示例证明，只需几行代码就能生成高质量图像，而额外的技巧则帮助你规避在不同平台上可能遇到的常见坑。
 
 准备好下一步了吗？尝试将段落替换为复杂表格，实验 SVG 图形，或提升 DPI 以获得打印级输出。相同的模式依旧适用——创建文档，配置渲染选项，然后渲染。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

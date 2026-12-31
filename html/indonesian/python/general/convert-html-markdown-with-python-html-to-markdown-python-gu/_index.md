@@ -34,10 +34,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -48,10 +46,6 @@ title: 'Konversi HTML ke Markdown dengan Python: panduan Python untuk mengubah H
   menjadi Markdown'
 url: /id/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mengonversi html markdown dengan Python: panduan html ke markdown python
 
@@ -66,12 +60,12 @@ Sebelum memulai, pastikan Anda memiliki:
 | Persyaratan | Mengapa penting |
 |-------------|-----------------|
 | Python 3.8+ | Aspose.HTML SDK menargetkan runtime Python modern. |
-| Paket `aspose-html` | Menyediakan `HTMLDocument`, `Converter`, dan `MarkdownSaveOptions`. Instal dengan `pip install aspose-html`. |
+| Paket `aspose-html` | Menyediakan `HTMLDocument`, `Converter`, dan `MarkdownSaveOptions`. Instal dengan `pip install aspose-html-net`. |
 | File HTML untuk dikonversi | Konten sumber yang akan Anda ubah menjadi Markdown. |
 | Izin menulis ke folder output | Diperlukan untuk menyimpan file `.md` yang dihasilkan. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tips pro:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga ketergantungan tetap terisolasi.
@@ -234,17 +228,10 @@ Siap mengotomatisasi dokumentasi Anda? Cobalah mengonversi seluruh folder berisi
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

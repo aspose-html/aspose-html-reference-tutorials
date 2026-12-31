@@ -35,10 +35,6 @@ title: كيفية تحويل HTML إلى PDF في بايثون باستخدام 
 url: /ar/python/general/how-to-convert-html-to-pdf-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **كيفية تحويل html إلى pdf** بسرعة، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعرف على كيفية **إنشاء pdf من ملف html**، **إنشاء pdf من كود html**، و**حفظ html كـ pdf بايثون** باستخدام واجهة برمجة التطبيقات البسيطة لـ Aspose.HTML.
@@ -54,7 +50,7 @@ url: /ar/python/general/how-to-convert-html-to-pdf-in-python-with-aspose-html/
 * حزمة `aspose.html` مثبتة:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 وجود هذه المتطلبات يضمن أن عملية التحويل ستعمل دون أخطاء وقت التشغيل.
@@ -188,8 +184,3 @@ python convert_html_to_pdf.py
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

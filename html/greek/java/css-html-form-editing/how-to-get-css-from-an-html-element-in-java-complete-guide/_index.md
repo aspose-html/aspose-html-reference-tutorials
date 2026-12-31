@@ -48,10 +48,6 @@ title: Πώς να Λάβετε CSS από ένα Στοιχείο HTML σε Jav
 url: /el/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε CSS από ένα Στοιχείο HTML σε Java – Πλήρης Οδηγός
 
 Το πώς να λάβετε CSS από ένα στοιχείο HTML είναι μια ερώτηση που αντιμετωπίζουν πολλοί προγραμματιστές Java όταν χρειάζεται να ελέγξουν τα στυλ προγραμματιστικά. Σε αυτό το tutorial θα περάσουμε από ένα συγκεκριμένο παράδειγμα που δείχνει **πώς να λάβετε CSS** χωρίς να ανοίξετε έναν περιηγητή, και θα δείτε το αποτέλεσμα να εκτυπώνεται απευθείας στην κονσόλα.
@@ -249,18 +245,12 @@ public class CssInspector {
                             return style.getPropertyValue('color');
                         })()
                         """;
-
+```
 
 ## Τι Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική Σας Διαδρομή;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [επιλογή στοιχείου με κλάση σε Java – Πλήρης Οδηγός](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Πώς να Προσθέσετε CSS – Inline CSS σε HTML Έγγραφα με Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Πώς να Επεξεργαστείτε CSS - Προχωρημένη Εξωτερική Επεξεργασία CSS με Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

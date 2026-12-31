@@ -20,10 +20,6 @@ title: 如何在 Java 中使用 Aspose.HTML 获取样式 – 步骤指南
 url: /zh/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.HTML 获取样式 – 完整编程教程
 
 有没有想过在服务器端解析 HTML 时 **如何获取样式**？也许你想读取按钮的颜色以符合品牌规范，或者需要精确的字体大小用于 PDF 渲染流水线。简而言之，你需要一种可靠的方法来 **提取背景颜色** 和 **提取字体大小**，即使页面的 CSS 来自多个外部文件。
@@ -174,8 +170,3 @@ Button font size: 14px
 欢迎尝试其他 CSS 属性、媒体查询，甚至动态 HTML 字符串（`new HTMLDocument("<html>…</html>")`）。相同的模式适用于所有场景：加载 → 等待 → 选择 → 计算 → 提取。
 
 如果对某个特定边缘情况有疑问，或想了解如何处理 CSS 变量，欢迎在下方留言，我会进一步展开说明。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Aspose HtmlDocument Lưu PDF – Hướng dẫn Java toàn diện
 url: /vi/java/conversion-html-to-other-formats/aspose-htmldocument-save-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HtmlDocument Lưu PDF – Hướng Dẫn Java Toàn Diện
 
 Bạn đã bao giờ cần **aspose htmldocument save pdf** nhưng không chắc làm thế nào để xử lý một trang được bảo vệ bằng mật khẩu? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, chúng ta phải tải xuống một báo cáo HTML bảo mật và chuyển nó thành PDF để lưu trữ hoặc gửi email, và làm việc này thủ công thật là phiền phức.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

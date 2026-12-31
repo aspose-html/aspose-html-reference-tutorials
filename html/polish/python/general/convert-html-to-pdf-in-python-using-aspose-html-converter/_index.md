@@ -67,10 +67,6 @@ title: Konwertuj HTML na PDF w Pythonie przy użyciu Aspose HTML Converter
 url: /pl/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj HTML do PDF w Pythonie przy użyciu Aspose HTML Converter
 
 Jeśli potrzebujesz **szybkiej konwersji HTML do PDF**, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu biblioteki Aspose.HTML dla Pythona. Niezależnie od tego, czy tworzysz usługę web‑service, która zamienia strony przesłane przez użytkowników w drukowalne PDF‑y, czy automatyzujesz generowanie raportów, poniższe kroki dostarczają kompletną, gotową do uruchomienia rozwiązanie.
@@ -85,7 +81,7 @@ Oprócz HTML, Aspose.HTML obsługuje także formaty e‑booków, więc zobaczysz
 * Przykładowe pliki HTML lub EPUB, które chcesz przekonwertować.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Wskazówka:** Zainstaluj pakiet w wirtualnym środowisku, aby utrzymać zależności odizolowane.
@@ -151,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 ### Oczekiwany wynik
 
 Po uruchomieniu skryptu, `output.pdf` będzie zawierał wierną reprezentację `input.html`. Otwórz go w dowolnym przeglądarce PDF, aby zweryfikować, że czcionki, obrazy i podziały stron odpowiadają oryginalnej stronie internetowej.
-
-![Diagram konwersji](https://example.com/conversion-diagram.png "Diagram pokazujący konwersję plików HTML i EPUB do PDF przy użyciu Aspose HTML Converter")
 
 *(Tekst alternatywny obrazu: Diagram pokazujący konwersję plików HTML i EPUB do PDF przy użyciu Aspose HTML Converter)*
 
@@ -337,8 +331,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

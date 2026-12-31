@@ -37,10 +37,6 @@ title: Python में फ़ाइल से HTML लोड करें – �
 url: /hi/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में फ़ाइल से HTML लोड करें – चरण‑द्वारा‑चरण गाइड
 
 यदि आपको **load html from file in Python** की आवश्यकता है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे करना है। आप यह भी सीखेंगे कि **read html file using python** कैसे किया जाता है, URL से HTML लोड करना, और **create htmldocument from string** ताकि आप HTML सामग्री के किसी भी स्रोत को संभाल सकें।
@@ -205,8 +201,3 @@ print("String heading:", string_doc.find("h2").text)
 - [Aspose.HTML for Java में URL से HTML दस्तावेज़ लोड करना](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for Java के साथ स्ट्रीम से HTML दस्तावेज़ लोड करना](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ को फ़ाइल में सहेजना](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

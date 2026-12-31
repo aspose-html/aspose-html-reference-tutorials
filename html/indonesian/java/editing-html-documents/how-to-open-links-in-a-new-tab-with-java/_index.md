@@ -35,10 +35,6 @@ title: Cara membuka tautan di tab baru dengan Java
 url: /id/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuka tautan di tab baru dengan Java
 
 Jika Anda perlu **membuka tautan di tab baru** dari file HTML statis, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan belajar **mem-parse HTML di Java**, **menemukan tautan eksternal**, **menambahkan target blank**, dan **menyimpan HTML yang telah dimodifikasi** tanpa meninggalkan IDE Anda.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

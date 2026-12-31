@@ -25,10 +25,6 @@ title: Πώς να αποδώσετε HTML σε PNG – Πλήρης οδηγό�
 url: /el/net/generate-jpg-and-png-images/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε HTML σε PNG – Πλήρης Οδηγός C#
 
 Σας έχει αναρωτηθεί ποτέ **πώς να αποδώσετε html** σε αρχείο εικόνας χωρίς να ανοίξετε πρόγραμμα περιήγησης; Δεν είστε ο μόνος—οι προγραμματιστές χρειάζονται συνεχώς να *μετατρέπουν html σε png* για μικρογραφίες email, προεπισκοπήσεις PDF ή αυτοματοποιημένες δοκιμές. Τα καλά νέα; Με το Aspose.Html μπορείτε να **αποδώσετε HTML σε PNG** σε λίγες γραμμές κώδικα, και επίσης θα μάθετε πώς να *αποδώσετε html ως εικόνα* για άλλες μορφές αργότερα.
@@ -208,8 +204,3 @@ htmlDoc.RenderToFile("output.bmp", renderingOptions); // BMP
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε διαφορετικούς συνδυασμούς `Width`/`Height`, προσθέστε διαφανές φόντο ή τυλίξτε τη λογική σε web API ώστε άλλες εφαρμογές να μπορούν να ζητούν στιγμιότυπα κατ’ απαίτηση. Ο ουρανός είναι το όριο, και έχετε μια στέρεη βάση για να χτίσετε πάνω της.
 
 Καλή προγραμματιστική! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo guardar HTML – Guía completa de Aspose HTMLDocument
 url: /es/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML – Guía completa de Aspose HTMLDocument
 
 ¿Alguna vez te has preguntado **cómo guardar html** de un sitio en vivo sin extraer el código fuente manualmente? No eres el único—los desarrolladores a menudo necesitan archivar una página, incrustarla en un correo electrónico o enviarla a otro servicio. En este tutorial recorreremos una solución limpia, de extremo a extremo, que **carga html desde url**, usa un **controlador de recursos personalizado** y, finalmente, **captura los recursos de la página web** en un flujo de memoria.
@@ -288,8 +284,3 @@ Ejecuta el programa y verás el comienzo del HTML capturado impreso en la consol
 ## Conclusión
 
 Ahora tienes un patrón sólido y listo para producción para **cómo guardar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

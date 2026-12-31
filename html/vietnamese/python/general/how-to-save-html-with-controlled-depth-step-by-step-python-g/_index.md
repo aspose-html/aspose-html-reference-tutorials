@@ -27,10 +27,6 @@ title: Cách lưu HTML với độ sâu được kiểm soát – Hướng dẫn
 url: /vi/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML Với Độ Sâu Kiểm Soát – Hướng Dẫn Python Từng Bước
 
 Việc lưu html có thể cảm thấy khó khăn khi bạn phải đối mặt với các trang lớn chứa hàng chục hình ảnh, script và stylesheet. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách tải một tài liệu HTML, cấu hình việc xử lý tài nguyên, và **cách giới hạn độ sâu** để quá trình không bao giờ rơi vào vòng đệ quy vô tận.
@@ -49,7 +45,7 @@ Không có phép màu, chỉ có mã rõ ràng mà bạn có thể sao chép‑d
 ### Yêu Cầu Trước
 
 * Python 3.8 hoặc mới hơn.  
-* Gói `aspose.html` (cài đặt bằng `pip install aspose-html`).  
+* Gói `aspose.html` (cài đặt bằng `pip install aspose-html-net`).  
 * Một tệp HTML mẫu (`bigpage.html`) đặt trong thư mục bạn có quyền ghi.  
 
 Nếu bạn thiếu bất kỳ mục nào trong số này, hãy cài đặt ngay—nếu không, các đoạn mã sẽ không chạy.
@@ -61,7 +57,7 @@ Nếu bạn thiếu bất kỳ mục nào trong số này, hãy cài đặt ngay
 Trước khi chúng ta có thể **load html document**, chúng ta cần những công cụ phù hợp. Thư viện Aspose.HTML cho Python cung cấp cho chúng ta một API sạch sẽ cho cả việc tải và lưu.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Lưu Tài Liệu HTML vào Tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

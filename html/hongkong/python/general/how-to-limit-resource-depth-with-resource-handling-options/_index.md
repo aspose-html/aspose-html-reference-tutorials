@@ -62,10 +62,6 @@ title: 如何使用資源處理選項限制資源深度
 url: /zh-hant/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何限制資源深度與 resource handling options
 
 如果您需要在處理大型 HTML 檔案時 **限制資源深度**，本指南將會精確說明如何操作。完成本教學後，您亦會了解如何 **套用 resource handling**，使儲存動作遵守深度限制，避免無止境的處理。
@@ -186,8 +182,3 @@ else:
 - [如何在 Aspose.HTML Python 中設定 max_handling_depth – 完整指南](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [在 Python 中建立 resource handling options 並載入 HTML 文件](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [如何以受控深度儲存 HTML – 步驟式 Python 教學](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

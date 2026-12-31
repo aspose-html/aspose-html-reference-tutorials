@@ -68,10 +68,6 @@ title: Konwertuj dokument Word do PDF – Przewodnik w jasnym tekście (C#)
 url: /pl/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie dokumentu Word do PDF – Przewodnik w jasnym języku (C#)
 
 Czy kiedykolwiek potrzebowałeś **convert Word document to PDF** i zastanawiałeś się, dlaczego otrzymany tekst czasami wygląda nieco rozmycie? Nie jesteś sam. W wielu projektach PDF wygląda dobrze na ekranie, ale traci ostrość na monitorach o wysokiej rozdzielczości DPI lub przy drukowaniu. Dobre wieści? Mała zmiana w opcjach renderowania może dramatycznie poprawić klarowność tekstu w PDF.
@@ -242,8 +238,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do PDF w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Konwertuj EPUB do PDF w .NET przy użyciu Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Konwertuj SVG do PDF w .NET przy użyciu Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Évaluer JavaScript en Java – Guide complet avec Aspose.HTML
 url: /fr/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Évaluer JavaScript en Java – Guide complet avec Aspose.HTML
 
 Vous avez déjà eu besoin d'**évaluer JavaScript en Java** mais vous ne saviez pas quelle API pouvait combler le fossé ? Vous n'êtes pas seul ; de nombreux développeurs Java rencontrent ce problème lorsqu'ils essaient de manipuler du HTML ou d'exécuter de la logique côté client sur le serveur. La bonne nouvelle ? Aspose.HTML vous fournit un moteur de script qui vous permet d'**exécuter JavaScript depuis Java**, de modifier le DOM et d'appeler des fonctions — le tout sans navigateur.
@@ -120,8 +116,6 @@ Enfin, nous démontrons **définir innerHTML JavaScript** en exécutant un extra
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Texte alternatif de l'image : exemple d'évaluation de javascript en java – montre une console Java affichant les résultats*
 
 ## Variations courantes et cas limites
@@ -210,8 +204,3 @@ Nous avons parcouru tout le cycle de vie de **l'évaluation de JavaScript en Jav
 N'hésitez pas à expérimenter — remplacez la fonction `add` par quelque chose de plus complexe, ou injectez des chaînes JSON dans le script et parsez-les de nouveau en Java. Les possibilités sont aussi ouvertes que la console d'un navigateur, mais avec la sécurité et les performances d'un processus Java côté serveur.
 
 Des questions ou un problème ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

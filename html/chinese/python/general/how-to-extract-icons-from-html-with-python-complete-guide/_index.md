@@ -28,10 +28,9 @@ schemas:
   - answer: Yes—just feed each URL into `requests.get(url, stream=True)` and write
       the content to a file. Remember to handle relative URLs with `urljoin`.
     question: Can I fetch the icons automatically?
-  - answer: 'Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
+  - answer: Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
       and pass the HTML string to BeautifulSoup. Just be mindful of robots.txt and
-      rate limits. --- ## Wrap‑Up We’ve covered **how to extract icons** from any
-      static HTML using Python, from reading the file to printing out each f'
+      rate limits.
     question: Does this work on remote pages?
   type: FAQPage
 tags:
@@ -42,10 +41,6 @@ tags:
 title: 使用 Python 从 HTML 中提取图标 – 完整指南
 url: /zh/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 Python 从 HTML 中提取图标 – 完整指南
 
@@ -64,8 +59,6 @@ url: /zh/python/general/how-to-extract-icons-from-html-with-python-complete-guid
 无需外部服务——只需标准库和流行的 **BeautifulSoup** 包。
 
 ---
-
-![展示 Python 脚本提取图标的截图 – 如何提取图标](https://example.com/images/extract-icons-python.png "如何提取图标")
 
 *图片 alt 文本：“使用 Python 脚本提取图标”*
 
@@ -250,8 +243,3 @@ Favicon URL: https://example.com/assets/apple-touch-icon.png
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

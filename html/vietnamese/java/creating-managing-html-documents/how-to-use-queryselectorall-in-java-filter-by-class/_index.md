@@ -22,10 +22,6 @@ title: Cách sử dụng querySelectorAll trong Java – Lọc theo lớp
 url: /vi/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng querySelectorAll trong Java – Lọc Theo Lớp
 
 Cách sử dụng querySelectorAll trong Java là chìa khóa khi bạn cần lấy các phần tử cụ thể từ một tài liệu HTML. Trong hướng dẫn này, chúng ta sẽ lọc các phần tử theo lớp, đọc giá trị thuộc tính và duyệt một NodeList để lấy giá sản phẩm từ trang danh mục.  
@@ -40,8 +36,6 @@ Bạn sẽ có một chương trình hoàn chỉnh, có thể chạy được, v
 * **Iterates the resulting NodeList** (`iterate nodelist java`).
 
 Không cần kinh nghiệm trước với Aspose.HTML—chỉ cần một môi trường Java cơ bản và một tệp HTML để thử nghiệm.
-
-![ví dụ cách sử dụng querySelectorAll trong Java](https://example.com/images/queryselectorall-java.png "cách sử dụng querySelectorAll trong Java")
 
 ---
 
@@ -211,8 +205,3 @@ Lưu file, biên dịch và chạy—xem các giá xuất hiện liên tục. �
 | *Is `querySelectorAll` case‑sensitive?* | Có—CSS selectors coi tên lớp và thuộc tính là phân biệt chữ hoa/thường trong HTML5. |
 | *How do I handle a huge HTML file?* | Aspose.HTML stream tài liệu, nhưng bạn cũng có thể giới hạn selector vào một subtree (`someElement.querySelectorAll(...)`). |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

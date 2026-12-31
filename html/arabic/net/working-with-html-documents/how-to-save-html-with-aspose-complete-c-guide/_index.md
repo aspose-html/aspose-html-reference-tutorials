@@ -22,10 +22,6 @@ title: كيفية حفظ HTML باستخدام Aspose – دليل C# الكام
 url: /ar/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML باستخدام Aspose – دليل C# كامل
 
 **How to save HTML** هو مهمة شائعة عندما تحتاج إلى أرشفة صفحة ويب، أو إمدادها إلى خدمة أخرى، أو ببساطة فحص مواردها دون اتصال. هل تساءلت يومًا كيف تحمل HTML من URL، وتستخدم Aspose، وتكتب HTML إلى تدفق دون التعامل مع ملفات مؤقتة؟ في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية يفعل ذلك بالضبط.
@@ -221,15 +217,8 @@ class Program
 
 ## توضيح بالصورة
 
-![مثال على كيفية حفظ html](https://example.com/placeholder-image.png)
-
 *نص بديل:* **how to save html example** – يوضح تدفق الذاكرة الذي يحتوي على HTML + الموارد.
 
 ## الخلاصة
 
 لقد عرضنا للتو **how to save HTML** باستخدام واجهة برمجة التطبيقات القوية لـ Aspose، وتناولنا تفاصيل **loading html from url**، وشرحنا **how to use Aspose** لمعالجة الموارد، وأظهرنا طريقة نظيفة لـ **write HTML to stream**. النهج خفيف الوزن، لا يتطلب ملفات مؤقتة، ويمكن تكييفه لوظائف السحابة، والمهام الخلفية،
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

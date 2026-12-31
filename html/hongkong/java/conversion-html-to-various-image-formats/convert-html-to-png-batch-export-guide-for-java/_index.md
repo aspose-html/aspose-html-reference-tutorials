@@ -46,19 +46,8 @@ schemas:
       approaches require managing external binaries and often lack fine‑grained DPI
       control. Aspose.HTML gives you a pure‑Java API, which simplifies deployment.
     question: Can I convert HTML to PNG without Aspose?
-  - answer: 'By default, the pool size equals `Runtime.getRuntime().availableProcessors()`.
+  - answer: By default, the pool size equals `Runtime.getRuntime().availableProcessors()`.
       That includes logical cores, so hyper‑threading is automatically leveraged.
-      ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-      - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-      - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)'
     question: Does the thread pool respect hyper‑threading?
   type: FAQPage
 tags:
@@ -68,10 +57,6 @@ tags:
 title: 將 HTML 轉換為 PNG – Java 批量匯出指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 轉換 HTML 為 PNG – 完整 Java 批次匯出教學
 
@@ -277,8 +262,3 @@ A: 可以，你可以使用 Selenium + headless Chrome 或 wkhtmltoimage，但�
 
 **Q: Does the thread pool respect hyper‑threading?**  
 A: 預設情況下，執行緒池大小等於 `Runtime.getRuntime().availableProcessors()`。此數值包含邏輯核心，故會自動利用超執行緒 (hyper‑threading)。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

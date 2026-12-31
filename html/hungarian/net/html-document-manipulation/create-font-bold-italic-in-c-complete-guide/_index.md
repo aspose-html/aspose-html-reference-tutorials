@@ -29,10 +29,6 @@ title: Betűtípus félkövér dőlt létrehozása C#‑ban – Teljes útmutat�
 url: /hu/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus félkövér dőlt létrehozása C#‑ban – Teljes útmutató
 
 Valaha szükséged volt **create font bold italic** létrehozására egy C# web‑renderelési projektben, de nem tudtad, melyik API‑t kell hívni? Nem vagy egyedül – sok fejlesztő találkozik ezzel a problémával, amikor először dolgozik az Aspose.Html‑lel. A jó hír, hogy **create font bold italic** csak két kódsorral megvalósítható, és megtanulod, hogyan **apply multiple font styles** és **set font size family** is.
@@ -175,9 +171,6 @@ Mi a következő? Próbáld ki a `Font` család cseréjét, kísérletezz a `Web
 
 Nyugodtan módosítsd a példát, illeszd be egy nagyobb web‑generálási folyamatba, vagy oszd meg saját módosításaidat a megjegyzésekben. Boldog kódolást! 
 
-![Képernyőfotó, amely a tutorial által létrehozott félkövér‑dőlt Arial szöveget mutatja – create font bold italic példa](https://example.com/images/create-font-bold-italic.png "create font bold italic példa")
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -185,8 +178,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan kombináljunk betűtípusokat programozott módon C#‑ban – Lépésről‑lépésre útmutató](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML‑ben Java‑hoz](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Hogyan ágyazzunk be betűtípust EPUB‑ból PDF‑be Java‑ban](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /hu/java/converting-between-epub-and-image-formats/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása JPG-re az Aspose.HTML for Java segítségével
 
 ## Gyors válaszok
@@ -126,15 +122,6 @@ V: A Java 8 és újabb verziók támogatottak; futtatható Java 11 LTS vagy 
 
 - [EPUB konvertálása PNG‑re az Aspose.HTML for Java segítségével](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [EPUB konvertálása képre az Aspose.HTML for Java segítségével – Egyéni oldalméret beállítása](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import java.io.FileInputStream;

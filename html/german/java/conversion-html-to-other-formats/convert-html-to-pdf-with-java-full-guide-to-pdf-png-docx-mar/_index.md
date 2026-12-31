@@ -26,10 +26,6 @@ title: HTML mit Java in PDF konvertieren – Vollständiger Leitfaden zu PDF, PN
 url: /de/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide-to-pdf-png-docx-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF konvertieren mit Java – Vollständige Anleitung für PDF, PNG, DOCX & Markdown
 
 Haben Sie schon einmal **HTML in PDF** aus einer Java‑Anwendung konvertieren müssen und wussten nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen genau hier auf ein Hindernis, wenn sie Reporting‑Tools oder E‑Mail‑Generatoren bauen. Die gute Nachricht? Mit Aspose.HTML für Java lässt sich das in einer einzigen Zeile erledigen, und die Bibliothek ermöglicht zudem **html‑to‑docx‑Konvertierung**, **html‑to‑markdown‑Konvertierung** und sogar **html‑to‑png‑Konvertierung**, wobei Sie **png‑Abmessungen** exakt nach Bedarf festlegen können.
@@ -230,8 +226,3 @@ Beim Ausführen des Programms sollten folgende Dateien im Ordner `output` erzeug
 ![Convert HTML to PDF example](/images/convert-html-to-pdf.png "Screenshot of PDF generated from HTML using Aspose.HTML")
 
 *Das obige Bild zeigt ein typisches PDF‑Ergebnis, das Sie nach dem Ausführen erhalten.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan futtassunk JavaScript-et Java-ban – teljes útmutató
 url: /hu/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk JavaScript‑et Java‑ban – teljes útmutató
 
 Ha **JavaScript‑et szeretnél futtatni Java‑ban** anélkül, hogy teljes böngészőt indítanál, jó helyen vagy. A szerver‑oldali HTML‑manipuláció, dinamikus e‑mail generálás és az automatizált tesztelés gyakran igényli a JavaScript végrehajtását egy Java folyamaton belül. Ez az útmutató végigvezet egy HTML‑dokumentum Java‑stílusú létrehozásán, egy könnyű script‑engine csatolásán, egy **modify html java** kódrészlet végrehajtásán, és végül a **get outer html java** eredmény lekérésén további felhasználáshoz.
@@ -356,11 +352,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

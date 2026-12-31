@@ -59,10 +59,6 @@ title: Как извлечь SVG из HTML — пошаговое руковод
 url: /ru/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь SVG из HTML – Полное руководство на Python
 
 Когда‑то задумывались **как извлечь SVG** из HTML‑страницы без ручного копирования разметки? Вы не одиноки. Многие разработчики вынуждены вытаскивать векторную графику из веб‑страниц для повторного использования в отчётах, системах дизайна или офлайн‑документации. Хорошая новость: несколько строк кода на Python и библиотека Aspose.HTML позволяют автоматизировать весь процесс — без перетаскивания мышью.
@@ -72,7 +68,7 @@ url: /ru/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ## Что понадобится
 
 - Python 3.8 или новее (скрипт использует подсказки типов, поэтому лучше взять свежий интерпретатор)
-- библиотека `aspose.html` для Python (`pip install aspose-html`)
+- библиотека `aspose.html` для Python (`pip install aspose-html-net`)
 - пример HTML‑файла, содержащего один или несколько тегов `<svg>` (назовём его `page_with_svgs.html`)
 - права записи в каталог, куда вы хотите сохранять извлечённые SVG
 
@@ -150,7 +146,7 @@ for index, svg_node in enumerate(svg_elements):
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path
@@ -262,17 +258,10 @@ for start in range(0, len(svg_nodes), batch_size):
 
 ![how to extract svg example](extracted_svgs_demo.png "how to extract svg – visual demo of extracted files")
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

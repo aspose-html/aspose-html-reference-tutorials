@@ -48,10 +48,6 @@ title: Cách bật Clear Type – Kích hoạt chế độ làm mịn trong .NET
 url: /vi/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật Clear Type – Bật chế độ Smoothing trong .NET
 
 Bạn có bao giờ tự hỏi **cách bật clear type** cho giao diện .NET của mình và làm cho văn bản trông sắc nét như dao cạo không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các nhãn trong ứng dụng của họ trông mờ trên màn hình DPI cao, và giải pháp lại đơn giản hơn bạn nghĩ. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết các bước để bật clear type **và** bật chế độ smoothing để đồ họa của bạn có độ hoàn thiện bóng bẩy.
@@ -205,8 +201,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Dưới đây là một đoạn mã dự án WinForms tự chứa mà bạn có thể dán vào một lớp form mới. Nó bao gồm tất cả các phần chúng ta đã thảo luận, từ các chỉ thị using đến phương thức `OnPaint`.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -214,8 +208,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách bật Antialiasing trong C# – Mượt các cạnh](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Cách bật Antialiasing khi chuyển DOCX sang PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

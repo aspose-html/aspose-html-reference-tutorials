@@ -22,10 +22,6 @@ title: C#'ta belgeyi PDF olarak kaydet – ZIP desteğiyle Tam Kılavuz
 url: /tr/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta belgeyi pdf olarak kaydet – ZIP desteğiyle Tam Kılavuz
 
 C# uygulamasından **save document as pdf** yapmanız gerektiğinde ama hangi sınıfları bir araya getirmeniz gerektiğinden emin olmadığınız oldu mu? Tek başınıza değilsiniz—geliştiriciler sürekli bellek içi verileri düzgün bir PDF dosyasına nasıl dönüştüreceklerini ve bazen bu dosyayı doğrudan bir ZIP arşivine nasıl koyacaklarını soruyor.
@@ -284,8 +280,3 @@ namespace PdfZipDemo
 **Beklenen sonuç:**  
 - `output.pdf` tek bir sayfa içerir ve selamlama metni vardır.  
 - `output.zip` içinde `Report.pdf` bulunur, aynı selamlamayı gösterir ancak
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

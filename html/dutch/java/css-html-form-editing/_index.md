@@ -7,10 +7,6 @@ weight: 21
 url: /nl/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS en HTML-formulierbewerking met Aspose.HTML voor Java
 
 ## Invoering
@@ -45,12 +41,6 @@ Leer hoe u HTML kunt laden, CSS-selectors kunt toepassen en kopteksten kunt extr
 
 ### [Computed Style ophalen in Java – Achtergrondkleur uit HTML extraheren](./get-computed-style-java-extract-background-color-from-html/)
 Leer hoe u met Aspose.HTML voor Java de berekende stijl van een element kunt ophalen en de achtergrondkleur uit HTML kunt extraheren.
-
-
-
-
-
-
 
 ### [Element berekende stijl ophalen in Java – Volledige stap‑voor‑stap gids](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Leer hoe u met Aspose.HTML voor Java de berekende stijl van een element kunt ophalen in een gedetailleerde stap‑voor‑stap gids.
@@ -128,9 +118,3 @@ Leer hoe u met Aspose.HTML voor Java de CSS‑stijlen van een HTML‑element kun
 
 ### [Hoe CSS lezen en achtergrondkleur uit een HTML‑bestand extraheren in Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Hoe CSS in Java te lezen en de achtergrondkleur van een element te extraheren. Leer een HTML‑bestand te parseren, de stijl van een element op te halen en de achtergrondkleur te lezen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

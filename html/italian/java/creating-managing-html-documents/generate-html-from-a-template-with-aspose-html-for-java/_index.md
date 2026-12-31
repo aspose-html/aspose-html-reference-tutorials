@@ -36,10 +36,6 @@ title: Genera HTML da un modello con Aspose.HTML per Java
 url: /it/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera HTML da un modello con Aspose.HTML per Java
 
 Se devi **generare HTML da un modello** in un'applicazione Java, questa guida ti mostra esattamente come farlo. Vedrai come **convertire il modello in HTML** caricando dati XML o JSON, popolando i segnaposto e salvando il file finale — tutto con Aspose.HTML per Java.
@@ -262,8 +258,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Generate New HTML Documents using Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

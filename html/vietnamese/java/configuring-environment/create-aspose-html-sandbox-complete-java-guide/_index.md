@@ -48,10 +48,6 @@ title: Cách tạo sandbox Aspose java – hướng dẫn đầy đủ
 url: /vi/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo sandbox Aspose java – hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo sandbox Aspose HTML** nhưng không chắc làm thế nào để giữ trang đã tải cách ly khỏi JVM chính của bạn? Có thể bạn đang xây dựng một trình thu thập web, một môi trường kiểm thử, hoặc chỉ muốn thử nghiệm các trang từ xa mà không gây ra các tác động phụ. Trong hướng dẫn này, chúng tôi sẽ đi qua từng bước, và cũng sẽ cho bạn thấy **cách lấy tiêu đề trang java** từ bên trong sandbox.  
@@ -252,11 +248,3 @@ Nếu bạn thay thế `https://example.com` bằng một URL khác, tiêu đề
 - [Cách sử dụng Sandbox cho Html sang Pdf Java - Hướng dẫn từng bước](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Tạo PDF từ HTML bằng Aspose.HTML for Java – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
 - [Kích hoạt thực thi script trong Java - Hướng dẫn đầy đủ Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

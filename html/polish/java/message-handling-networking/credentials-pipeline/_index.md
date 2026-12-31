@@ -76,10 +76,6 @@ url: /pl/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obsługiwać poświadczenia w Aspose.HTML dla Javy
 
 ## Wprowadzenie
@@ -188,20 +184,12 @@ Teraz wiesz **jak obsługiwać poświadczenia** w Aspose.HTML dla Javy, używaj�
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-12  
+**Testowano z:** Aspose.HTML for Java (latest release)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Ładuj dokumenty HTML z poświadczeniami w .NET przy użyciu Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Ładuj HTML przy użyciu URL w .NET z Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Ładuj dokumenty HTML asynchronicznie w .NET z Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

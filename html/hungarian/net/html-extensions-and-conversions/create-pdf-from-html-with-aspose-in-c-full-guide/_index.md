@@ -25,10 +25,6 @@ title: PDF létrehozása HTML-ből Aspose segítségével C#-ban – Teljes útm
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből Aspose segítségével C#-ban – Teljes útmutató
 
 Valaha is szükséged volt **PDF létrehozására HTML-ből**, de nem tudtad, melyik könyvtár adja a pixel‑tökéletes eredményt? Nem vagy egyedül. Sok fejlesztő ugyanabba a falba ütközik, amikor *HTML-t PDF‑re* szeretne konvertálni számlák, jelentések vagy e‑könyvek esetén.  
@@ -175,7 +171,3 @@ Most már egy teljes, production‑kész recepted van a **PDF létrehozására H
 Innen tovább felfedezheted a haladóbb forgatókönyveket: több HTML fájl egy PDF‑be egyesítése, könyvjelzők hozzáadása vagy a kimenet titkosítása. Ha érdekelnek az Aspose további funkciói, nézd meg a **html to pdf aspose** tutorialokat képek kezeléséről, vagy merülj el a **html to pdf c#** API‑referenciában egyedi oldalfejek és láblécek megvalósításához.
 
 Van egy ötleted, amit ki szeretnél próbálni? Írj egy megjegyzést, oszd meg a kódod, vagy dobj fel kérdéseket. Boldog kódolást, és
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

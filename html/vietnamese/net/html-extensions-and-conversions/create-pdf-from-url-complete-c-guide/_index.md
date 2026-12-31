@@ -23,10 +23,6 @@ title: Tạo PDF từ URL – Hướng dẫn C# đầy đủ
 url: /vi/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ URL – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF từ URL** nhưng không chắc nên chọn thư viện nào chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi họ muốn lưu trữ một trang web, tạo hoá đơn từ mẫu trực tuyến, hoặc chỉ đơn giản cung cấp nút “tải xuống dưới dạng PDF” trên trang của họ.
@@ -192,8 +188,3 @@ Bạn có thể thử nghiệm: thay đổi kích thước trang thành `Letter`
 - Sử dụng **Aspose.PDF** để hợp nhất nhiều PDF được tạo từ các URL khác nhau thành một báo cáo duy nhất.
 
 Có câu hỏi? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

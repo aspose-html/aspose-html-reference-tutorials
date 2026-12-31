@@ -36,10 +36,6 @@ title: تحميل HTML من ملف في بايثون – دليل خطوة بخ�
 url: /ar/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل HTML من ملف في بايثون – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **load html from file in Python**، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم أيضًا كيفية **read html file using python**، تحميل HTML من عنوان URL، و**create htmldocument from string** حتى تتمكن من التعامل مع أي مصدر لمحتوى HTML.
@@ -204,8 +200,3 @@ print("String heading:", string_doc.find("h2").text)
 - [تحميل مستندات HTML من URL في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [تحميل مستندات HTML من تدفق مع Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

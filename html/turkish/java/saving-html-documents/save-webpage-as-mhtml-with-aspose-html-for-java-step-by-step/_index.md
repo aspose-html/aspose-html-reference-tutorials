@@ -50,10 +50,6 @@ title: Aspose HTML for Java ile web sayfasını mhtml olarak kaydet – Adım Ad
 url: /tr/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # web sayfasını mhtml olarak kaydet – Tam Java Öğreticisi
 
 Hiç **web sayfasını mhtml olarak kaydet**meniz gerektiğinde, hangi kütüphanenin işi halleceğinden emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, canlı bir sitenin tek‑dosyalı anlık görüntüsünü istediklerinde—özellikle tüm resimler, CSS ve betikler bir arada paketlenmiş olduğunda—bir engelle karşılaşıyor.
@@ -238,17 +234,10 @@ Deneyin, seçenekleri özelleştirin ve kullanım senaryonuzda nasıl çalışt�
 
 ![web sayfasını mhtml olarak kaydetme örneği](images/save-webpage-as-mhtml.png "Bir MHTML dosyasının tarayıcıda açılmış hali")
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

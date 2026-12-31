@@ -24,10 +24,6 @@ title: Cách lấy style trong Java với Aspose.HTML – Hướng dẫn từng 
 url: /vi/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách lấy style trong Java với Aspose.HTML – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách lấy style** từ một phần tử DOM khi phân tích HTML phía máy chủ chưa? Có thể bạn đang muốn đọc màu sắc của một nút để phù hợp với tiêu chuẩn thương hiệu, hoặc bạn cần kích thước phông chữ chính xác cho quy trình render PDF. Nói tóm lại, bạn cần một cách đáng tin cậy để **trích xuất màu nền** và **trích xuất kích thước phông chữ** từ một trang có thể lấy CSS từ nhiều tệp bên ngoài.  
@@ -178,8 +174,3 @@ Chúng ta bắt đầu với câu hỏi **cách lấy style** từ môi trườn
 Hãy thoải mái thử nghiệm các thuộc tính CSS khác, media queries, hoặc thậm chí các chuỗi HTML động (`new HTMLDocument("<html>…</html>")`). Mẫu pattern vẫn giống: load → wait → select → compute → extract.
 
 Có câu hỏi về một trường hợp đặc biệt nào đó hoặc muốn xem cách xử lý biến CSS? Hãy để lại bình luận bên dưới, mình sẽ sẵn sàng giải đáp. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

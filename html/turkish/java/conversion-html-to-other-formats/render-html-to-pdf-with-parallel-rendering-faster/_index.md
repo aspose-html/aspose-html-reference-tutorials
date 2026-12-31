@@ -25,10 +25,6 @@ title: HTML'yi Paralel Rendering ile PDF'ye dönüştür – Daha Hızlı
 url: /tr/java/conversion-html-to-other-formats/render-html-to-pdf-with-parallel-rendering-faster/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paralel Rendering ile HTML'yi PDF'ye Dönüştür – Daha Hızlı
 
 Hiç **render html to pdf** yapmanız gerektiğinde dönüşümün çok yavaş olduğunu hissettiniz mi? Tek başınıza değilsiniz—birçok geliştirici büyük veya karmaşık HTML sayfalarıyla çalışırken aynı duvara çarpıyor. İyi haber? Aspose HTML for Java artık **parallel rendering engine** ile geliyor ve bu motor **rendering performance**'ı dramatik şekilde **improve** edebiliyor; tek bir kod satırıyla kullanılabilir.
@@ -248,8 +244,3 @@ Artık Aspose HTML for Java kullanarak **render html to pdf** için sağlam, u
 Bir sonraki adıma hazırsanız, aşağıdaki ilgili konuları incelemeyi düşünün:
 
 - **Convert HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

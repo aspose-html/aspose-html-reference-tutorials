@@ -30,10 +30,8 @@ schemas:
   - answer: Yes. The same `Converter` class can target `PdfSaveOptions`, `DocxSaveOptions`,
       and more—just swap the options object.
     question: Does Aspose support other output formats like PDF?
-  - answer: 'Markdown doesn’t have a native concept for CSS, but you can embed HTML
-      snippets inside the Markdown output using `md_opts.embed_css = True`. ## Conclusion
-      We’ve covered **how to use aspose** to perform a clean **convert html to markdown**
-      workflow in Python, demonstrated how to **save html as markdo'
+  - answer: Markdown doesn’t have a native concept for CSS, but you can embed HTML
+      snippets inside the Markdown output using `md_opts.embed_css = True`.
     question: What if I need to preserve CSS classes?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ title: Hur du använder Aspose för att konvertera HTML till Markdown i Python �
 url: /sv/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-comp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här använder du Aspose för att konvertera HTML till Markdown i Python – Komplett guide
 
 Har du någonsin funderat **hur du använder Aspose** när du behöver omvandla en webbsida till ren Markdown? Du är inte ensam. Att konvertera HTML till Markdown i Python kan kännas som att jaga ett rörligt mål—särskilt om du vill ha Git‑flavoured output eller behöver **spara html som markdown** för en static‑site generator.  
@@ -59,7 +53,7 @@ I den här handledningen går vi igenom ett praktiskt exempel som visar exakt **
 ## Vad du behöver
 
 - Python 3.8 eller nyare (koden fungerar även med 3.10+)  
-- `aspose.html`‑paketet – installera det via `pip install aspose-html`  
+- `aspose.html`‑paketet – installera det via `pip install aspose-html-net`  
 - En enkel HTML‑fil du vill omvandla (vi kallar den `sample.html`)  
 - En IDE eller textredigerare (VS Code, PyCharm, eller bara en vanlig `.py`‑fil)
 
@@ -217,8 +211,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 文字列からHTMLを作成し、Markdownにエクスポートする（P
 url: /ja/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字列からHTMLを作成し、Markdownにエクスポート (Python)
 
 文字列から**HTMLを作成**し、さらに**HTMLをMarkdownに変換**する必要がある場合、このガイドは全工程を案内します。リンクや段落など、どの機能を含めるかを制御しながらHTMLをMarkdownにエクスポートする方法を学べます。
@@ -70,7 +66,7 @@ HTMLをプログラムで操作することは、ウェブコンテンツのス�
 Aspose.HTML パッケージは以下でインストールできます:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** `python -c "import aspose.html"` を実行してインストールを確認してください。エラーが出なければパッケージは準備完了です。
@@ -264,8 +260,3 @@ test_markdown_file(output_path)
 - [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java向け Aspose.HTMLでHTMLをMarkdownに変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NETでAspose.HTMLを使用してHTMLをMarkdownに変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

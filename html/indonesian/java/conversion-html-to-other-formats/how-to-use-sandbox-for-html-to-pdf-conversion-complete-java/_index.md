@@ -54,10 +54,6 @@ title: Cara menggunakan sandbox untuk konversi HTML‑ke‑PDF – Panduan Java 
 url: /id/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan sandbox untuk konversi HTML‑to‑PDF – Panduan Java Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menggunakan sandbox** ketika Anda perlu mengubah halaman web menjadi PDF tanpa mengekspos aplikasi utama Anda ke skrip berisiko? Anda tidak sendirian. Banyak pengembang menemui kendala saat mencoba **mengonversi HTML ke PDF** dan khawatir tentang JavaScript berbahaya atau panggilan jaringan yang tidak terduga.  
@@ -157,8 +153,6 @@ Ganti `YOUR_DIRECTORY` dengan jalur absolut atau relatif tempat HTML Anda berada
 
 Setelah program selesai, Anda akan menemukan `responsive.pdf` di folder `output`. Buka dengan penampil PDF apa pun dan Anda akan melihat tata letak tepat dari `responsive.html` sebagaimana dirender pada layar virtual 1280 × 800 dengan faktor DPI tinggi 2.0. Semua gambar, font, dan kueri media CSS harus menghormati **ukuran viewport yang diatur** dan **user agent khusus** yang kami definisikan sebelumnya.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Teks alt gambar:* how to use sandbox – diagram of sandbox workflow
 
 ## Langkah 5 – Contoh Lengkap yang Berfungsi
@@ -241,8 +235,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menggunakan Aspose.HTML untuk Mengonfigurasi Font untuk HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Buat PDF dari HTML – Atur User Style Sheet di Aspose.HTML untuk Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

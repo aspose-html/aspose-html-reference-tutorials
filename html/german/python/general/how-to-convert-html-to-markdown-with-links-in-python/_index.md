@@ -50,10 +50,6 @@ title: Wie man HTML in Markdown mit Links in Python konvertiert
 url: /de/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML zu Markdown mit Links in Python konvertiert
 
 Wenn Sie **HTML schnell zu Markdown konvertieren** möchten, zeigt Ihnen diese Anleitung die genauen Schritte, um dies zu tun und dabei Hyperlinks und Absatzstruktur beizubehalten. Sie erfahren außerdem **wie man Links einbindet**, sodass das resultierende Markdown natürlich lesbar ist.  
@@ -71,7 +67,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 Sie können das Aspose.HTML‑Paket mit pip installieren:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), um Abhängigkeiten isoliert zu halten.
@@ -235,17 +231,10 @@ Nächste Schritte, die Sie erkunden könnten:
 
 Experimentieren Sie gern mit den Optionen, kombinieren Sie sie mit Nachbearbeitungsskripten und passen Sie den Workflow an die Bedürfnisse Ihres Projekts an. Viel Spaß beim Markdownen!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Use Aspose – Convert HTML to Markdown and Extract Links](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [How to Export Links: Convert HTML to Markdown with Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Convert HTML to Markdown with Aspose – Complete Python Guide](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

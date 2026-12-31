@@ -33,10 +33,6 @@ title: 대용량 HTML 페이지 로드를 위한 리소스 처리 옵션 만들�
 url: /ko/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대용량 HTML 페이지 로드를 위한 리소스 처리 옵션 만들기
 
 대용량 HTML 파일에 대해 **리소스 처리 옵션을 만들** 필요가 있다면, 이 가이드는 옵션을 설정하고 **대용량 HTML 페이지** 내용을 안전하게 로드하는 방법을 정확히 보여줍니다. 큰 페이지는 깊게 중첩된 스크립트, 이미지 또는 외부 리소스를 포함할 수 있어 파서가 무한히 재귀 호출될 위험이 있습니다. 자동 로드 깊이를 제한함으로써 메모리 사용량을 예측 가능하게 유지하고 시간 초과를 방지할 수 있습니다.
@@ -177,17 +173,10 @@ Root children count: 42
 
 다음으로는 XPath 쿼리, CSS 선택자, 스트리밍 파서와 같은 **HTML 문서 파싱** 기술을 탐색해 보세요. 이러한 기술은 거대한 파일을 다룰 때 메모리 압력을 더욱 낮출 수 있습니다. 다양한 깊이 값과 타임아웃 설정을 실험해 보며 워크로드에 최적화된 지점을 찾아보세요. 즐거운 파싱 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 동작 코드를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

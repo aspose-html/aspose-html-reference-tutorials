@@ -49,10 +49,6 @@ title: docx를 markdown으로 변환 – 전체 단계별 가이드
 url: /ko/python/general/convert-docx-to-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 markdown으로 변환 – 전체 단계별 가이드
 
 머리카락을 뽑지 않고 **docx를 markdown으로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 정적 사이트 생성기, 문서 파이프라인, 혹은 계약서의 가벼운 버전을 유지하기 위해 *word를 markdown으로 내보내기*가 필요합니다. 이 튜토리얼에서는 Aspose.Words for Python / .NET을 사용하여 **docx를 markdown으로 변환**하는 깔끔하고 재현 가능한 방법을 단계별로 살펴보고, 보통 사람들을 곤란하게 만드는 작은 함정들을 짚어보겠습니다.
@@ -298,8 +294,3 @@ Aspose.Words for Python을 사용해 **docx를 markdown으로 변환**하는 전
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

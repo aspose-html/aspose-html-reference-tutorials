@@ -22,10 +22,6 @@ title: โหลดเอกสาร HTML ด้วย Aspose.HTML – คู�
 url: /th/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสาร HTML ด้วย Aspose.HTML – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **โหลดเอกสาร HTML** ในแอป .NET แต่ไม่แน่ใจว่าจะเก็บทรัพยากรทุกอย่าง—CSS, รูปภาพ, แม้แต่ฟอนต์ที่ฝังไว้—ให้ตรงที่ต้องการหรือไม่? คุณไม่ได้อยู่คนเดียว ในบทแนะนำนี้เราจะเดินผ่านขั้นตอนการโหลดเอกสาร HTML, ใช้ **custom resource handler**, ฝังฟอนต์, รีวินด์สตรีมหน่วยความจำ, และสุดท้ายเรียก **aspose html save** เพื่อให้ผลลัพธ์พร้อมใช้งานต่อไป
@@ -219,8 +215,3 @@ Aspose.HTML รองรับ TrueType (`.ttf`) และ OpenType (`.otf`) ฟ
 - **สร้างเลเยอร์แคช** สำหรับทรัพยากรที่เข้าถึงบ่อย ลด I/O ในการบันทึกครั้งต่อไป
 
 ลองทดลอง, ทำให้เกิดข้อผิดพลาด, แล้วกลับมาที่คู่มือนี้เพื่อรีเฟรชความรู้ของคุณได้เสมอ ขอให้เขียนโค้ดอย่างสนุกและ HTML ของคุณแสดงผลตามที่คุณตั้งใจเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

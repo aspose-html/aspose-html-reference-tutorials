@@ -9,10 +9,6 @@ url: /hu/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose HTML mentési beállításokat EPUB‑ról XPS‑re
 
 Ebben az útmutatóban bemutatjuk, hogyan használhatók az Aspose HTML mentési beállítások egy EPUB dokumentum XPS‑re konvertálásához, teljes kontrollal az oldalméretek, a háttérszín és a licencelési szempontok felett. Akár kötegelt feldolgozási csővezetéket, akár egyszeri konverziós eszközt épít, ezek a lépések segítenek gyorsan megbízható eredményeket elérni.
@@ -139,10 +135,3 @@ A: Java Development Kit (JDK) 8+ és egy, az Aspose futtatókörnyezet által t�
 **Legutóbb frissítve:** 2026-03-29  
 **Tesztelve a következővel:** Aspose.HTML for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

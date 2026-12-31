@@ -23,10 +23,6 @@ title: Aspose を使って Java で XPath をクエリする方法 – ステッ
 url: /ja/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAsposeを使用したXPathクエリ – 完全ガイド
 
 Javaプログラム内で **XPathをクエリする方法** を、重たいDOMライブラリを導入せずに実現したいと考えたことはありませんか？ あなたは一人ではありません。多くの開発者が HTML ファイル java を読み込み、特定の要素を検索し、リンク数をカウントしたり NodeList java を反復処理したりする必要がありますが、すべてをクリーンで型安全な方法で行いたいと考えています。  
@@ -216,8 +212,3 @@ Aspose はドキュメント全体を一度だけパースし、DOM をキャッ
 次のステップは？ 他の属性（例: `data-id`）を抽出したり、セレクタを `<section>` 要素に切り替えたり、`position()` などの XPath 関数でページングを試したりしてみてください。同じパターンは小さなスニペットから本格的なウェブスクレイピングユーティリティまでスケールします。
 
 何か独自のアイデアがありますか？ コメントを残すか、GitHub でスニペットをフォークしてプルリクエストを送ってください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

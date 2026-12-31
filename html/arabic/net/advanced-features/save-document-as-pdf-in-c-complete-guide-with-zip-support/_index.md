@@ -22,10 +22,6 @@ title: حفظ المستند كملف PDF في C# – دليل شامل مع د�
 url: /ar/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المستند كملف PDF في C# – دليل كامل مع دعم ZIP
 
 هل احتجت يومًا إلى **save document as pdf** من تطبيق C# لكن لم تكن متأكدًا من الفئات التي يجب ربطها معًا؟ لست الوحيد—فالمطورون يسألون باستمرار كيف يحولون البيانات الموجودة في الذاكرة إلى ملف PDF مناسب، وأحيانًا يخزنون هذا الملف مباشرةً في أرشيف ZIP.
@@ -296,8 +292,3 @@ namespace PdfZipDemo
 **النتيجة المتوقعة:**  
 - `output.pdf` يحتوي على صفحة واحدة مع نص التحية.  
 - `output.zip` يحتوي على `Report.pdf`، الذي يظهر نفس التحية ولكن
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Konversi HTML ke PDF – Ukuran Halaman Kustom & Margin dalam Java
 url: /id/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF – Ukuran Halaman Kustom & Margin di Java
 
 Pernah membutuhkan **convert HTML to PDF** dan bertanya-tanya bagaimana mengontrol dimensi halaman? Dalam tutorial ini kami akan memandu Anda melalui solusi lengkap yang siap dijalankan yang menunjukkan cara **convert HTML to PDF** dengan *custom PDF page size*, cara **set PDF margins**, dan bahkan cara **set PDF page width** menggunakan Aspose.HTML untuk Java.  
@@ -178,10 +174,6 @@ Buka PDF yang dihasilkan di penampil apa pun (Adobe Reader, Chrome, atau pratinj
 * Margin seragam di sekitar konten.
 * CSS diterapkan seolah halaman dicetak (berkat `setMediaType("print")`).
 
-![Contoh output Convert HTML ke PDF](https://example.com/convert-html-to-pdf-output.png "contoh output convert html to pdf")
-
-*Teks alt gambar mencakup kata kunci utama untuk SEO.*
-
 ## Kasus Edge Umum & Cara Menanganinya
 
 | Masalah | Gejala | Solusi |
@@ -231,8 +223,3 @@ public class PdfConversionAdvanced {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

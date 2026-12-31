@@ -55,10 +55,6 @@ title: How to Limit Resources in Aspose.HTML Python
 url: /python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Limit Resources in Aspose.HTML Python
 
 Ever wondered **how to limit resources** while pulling in a gigantic HTML file? You’re not the only one. When a page nests dozens of images, scripts, and stylesheets, the default loader can chew through memory faster than a kid on a candy binge. The good news? Aspose.HTML gives you fine‑grained control, and this guide shows **how to limit resources** step by step.
@@ -74,7 +70,7 @@ Before we dive in, make sure you have:
 - The `aspose-html` package installed:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 If you’re using a virtual environment (highly recommended), activate it first—no sweat.
@@ -202,17 +198,10 @@ In this tutorial we covered **how to limit resources** when using Aspose.HTML fo
 
 Got more questions or a tricky page that still blows up your memory? Drop a comment, and we’ll troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

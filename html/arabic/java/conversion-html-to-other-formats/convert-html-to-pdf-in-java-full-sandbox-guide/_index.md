@@ -24,10 +24,6 @@ title: تحويل HTML إلى PDF في Java – دليل الساندبوكس ا
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في Java – دليل Sandbox كامل
 
 هل احتجت يومًا إلى **تحويل HTML إلى PDF** في Java لكنك لم تكن متأكدًا أي مكتبة ستوفر لك التوازن المناسب بين السرعة والدقة؟ لست وحدك. كثير من المطورين يواجهون مشاكل في العرض، إعدادات DPI، وسلسلة الـ user‑agent الغامضة دائمًا عندما يحاولون **إنشاء PDF من HTML**.
@@ -180,8 +176,3 @@ sandboxOptions.setUserAgent("Mozilla/5.0 (compatible; Googlebot/2.1; +http://www
 خذ الشيفرة، عدل المسارات، وابدأ في تحويل صفحات الويب الخاصة بك اليوم. هل تحتاج إلى معالجة عشرات الملفات؟ ضع المقتطف داخل حلقة، عدل `PdfSaveOptions`، وستحصل على خط أنابيب قابل للتوسع.
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، أو مشاركة كيفية تخصيصك للـ user‑agent لتوليد PDF موجه لـ SEO. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

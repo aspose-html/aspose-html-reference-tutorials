@@ -31,10 +31,9 @@ schemas:
   - answer: Wrap the conversion code in a loop that iterates over a list of file paths.
       Re‑use the same `resource_options` and `pdf_options` objects for efficiency.
     question: Can I convert multiple HTML files in a batch?
-  - answer: 'GroupDocs.Viewer renders the static HTML; it does **not** execute JavaScript.
+  - answer: GroupDocs.Viewer renders the static HTML; it does **not** execute JavaScript.
       For dynamic pages, render the page in a headless browser (e.g., Selenium) first,
-      then feed the resulting static HTML to the converter. ## Conclusion You now
-      have a complete, production‑ready method to **convert HTML to PDF'
+      then feed the resulting static HTML to the converter.
     question: What if the HTML uses JavaScript to modify the DOM?
   type: FAQPage
 tags:
@@ -44,10 +43,6 @@ tags:
 title: Python에서 HTML을 PDF로 변환하기 – 완전한 프로그래밍 가이드
 url: /ko/python/general/convert-html-to-pdf-in-python-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 HTML을 PDF로 변환하기 – 완전한 프로그래밍 가이드
 
@@ -204,8 +199,3 @@ A: GroupDocs.Viewer는 정적 HTML을 렌더링하며 JavaScript를 **실행하�
 - [Java에서 Aspose.HTML을 사용해 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java에서 Aspose.HTML 환경 구성 – HTML을 PDF로 변환](/html/english/java/configuring-environment/)
 - [Java에서 Aspose.HTML – 웹 요청 실행을 통한 HTML을 PDF로 변환](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

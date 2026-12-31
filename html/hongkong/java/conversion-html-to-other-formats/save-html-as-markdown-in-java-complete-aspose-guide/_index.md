@@ -60,10 +60,8 @@ schemas:
   - answer: 'Yes—wrap the logic inside a `for (File htmlFile : folder.listFiles(...))`
       loop and change the output filename accordingly.'
     question: Can I convert multiple files in a batch?
-  - answer: 'Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
-      flavors out of the box. ## Wrap‑Up We’ve shown you **how to save HTML as markdown**
-      using Aspose.HTML for Java, covered the *GitHub flavor* specifics, and highlighted
-      the little gotchas that can trip up a first‑time conversi'
+  - answer: Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
+      flavors out of the box.
     question: What if I need a different Markdown flavor (e.g., CommonMark)?
   type: FAQPage
 tags:
@@ -73,10 +71,6 @@ tags:
 title: 在 Java 中將 HTML 儲存為 Markdown – 完整 Aspose 指南
 url: /zh-hant/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 將 HTML 儲存為 Markdown（Java） – 完整 Aspose 指南
 
@@ -263,9 +257,6 @@ A: 使用 `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`。Aspose 內建支援�
 
 有想法或技巧想分享嗎？留下評論，或在 GitHub 上 fork 範例並提交 Pull Request。祝開發愉快！
 
-![Diagram showing HTML → Aspose.HTML → GitHub‑flavored Markdown](https://example.com/diagram.png "save html as markdown workflow")
-
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能，或探索其他實作方式：
@@ -273,8 +264,3 @@ A: 使用 `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`。Aspose 內建支援�
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

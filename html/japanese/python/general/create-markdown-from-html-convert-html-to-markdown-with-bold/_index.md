@@ -46,10 +46,6 @@ title: HTMLからMarkdownを作成 – 太字とリンク付きでHTMLをMarkdow
 url: /ja/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからMarkdownを作成 – HTMLをMarkdownに変換するクイックガイド
 
 HTMLから**markdownをすばやく作成**したいですか？このチュートリアルでは、**HTMLをmarkdownに変換**し、太字テキスト、リンク、リスト構造を保持する方法を学びます。静的サイトジェネレータを構築している場合でも、単発の変換が必要な場合でも、以下の手順で手間なく実現できます。
@@ -63,8 +59,6 @@ Aspose.Words for Python ライブラリを使用した完全な実行可能サ�
 - HTMLタグ（リスト、`<strong>`、`<a>`）の基本的な理解
 
 それだけです—余計なサービスや面倒なコマンドライン操作は不要です。準備はいいですか？さっそく始めましょう。
-
-![HTMLからMarkdownを作成するワークフロー](image-placeholder.png "HTMLからMarkdownを作成するワークフローを示す図")
 
 ## 手順 1: 文字列からHTMLドキュメントを作成
 
@@ -251,8 +245,3 @@ print(f"✅ Markdown successfully created at: {output_path}")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

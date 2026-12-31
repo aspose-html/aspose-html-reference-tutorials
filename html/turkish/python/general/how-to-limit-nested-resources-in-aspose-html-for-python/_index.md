@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -51,10 +51,6 @@ title: Aspose.HTML for Python'da iç içe kaynakları nasıl sınırlarsınız
 url: /tr/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python'da iç içe kaynakları sınırlama
 
 Aspose.HTML ile bir HTML belgesi yüklerken **iç içe kaynakları sınırlamanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Kaynak işleme derinliğini kontrol etmek, bir sayfa CSS, betikler veya görüntüler aracılığıyla kendisine başvurduğunda **sonsuz özyinelemeyi önler**.
@@ -71,7 +67,7 @@ Aşağıdaki bölümlerde, iç içe kaynakları sınırlamanın neden önemli ol
 ### Önkoşullar
 
 * Python 3.8 ve üzeri.
-* Aspose.HTML for Python yüklü (`pip install aspose-html`).
+* Aspose.HTML for Python yüklü (`pip install aspose-html-net`).
 * Bağlantılı kaynakların birden fazla seviyesini içeren yerel bir HTML dosyası (ör. CSS → @import → daha fazla CSS).
 
 ---
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose HTML'de Özel Kaynak İşleyici – Akışa Kaydetme Kılavuzu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [JavaScript'i Kum havuzunda Çalıştırma – Tam Aspose.HTML Kılavuzu](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

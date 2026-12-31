@@ -25,10 +25,6 @@ title: Hogyan alkalmazz stílust Java-ban az Aspose.HTML segítségével – Lé
 url: /hu/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet stílust lekérni Java-ban az Aspose.HTML segítségével – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan lehet stílust** lekérni egy DOM‑elemből, amikor a szerveroldalon HTML‑t dolgozol fel? Talán egy gomb színét szeretnéd kiolvasni, hogy megfeleljen a márka előírásainak, vagy pontos betűméretre van szükséged egy PDF‑renderelő csővezetékben. Röviden, megbízható módra van szükséged **háttérszín kinyeréséhez** és **betűméret kinyeréséhez** egy olyan oldalról, amely CSS‑ét több külső fájlból húzza be.
@@ -179,8 +175,3 @@ Elindultunk a **hogyan lehet stílust** kérdezni a szerveroldali Java környeze
 Nyugodtan kísérletezz más CSS‑tulajdonságokkal, média lekérdezésekkel vagy akár dinamikus HTML‑stringekkel (`new HTMLDocument("<html>…</html>")`). Ugyanaz a minta érvényes: load → wait → select → compute → extract.
 
 Van kérdésed egy konkrét szél‑esettel kapcsolatban, vagy szeretnéd látni, hogyan kell kezelni a CSS‑változókat? Írj egy megjegyzést alább, és szívesen mélyedek el benne. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

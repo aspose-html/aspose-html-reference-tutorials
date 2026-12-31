@@ -35,10 +35,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -48,10 +46,6 @@ tags:
 title: 'HTML markdown konvertálása Python segítségével: HTML → Markdown Python útmutató'
 url: /hu/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML markdown konvertálása Python segítségével: html to markdown python útmutató
 
@@ -64,12 +58,12 @@ A HTML Markdown-re konvertálása gyakori feladat, ha könnyű dokumentációra,
 | Követelmény | Miért fontos |
 |-------------|----------------|
 | Python 3.8+ | Az Aspose.HTML SDK a modern Python futtatókörnyezeteket célozza. |
-| `aspose-html` package | Biztosítja a `HTMLDocument`, `Converter` és `MarkdownSaveOptions` osztályokat. Telepítsd a `pip install aspose-html` paranccsal. |
+| `aspose-html` package | Biztosítja a `HTMLDocument`, `Converter` és `MarkdownSaveOptions` osztályokat. Telepítsd a `pip install aspose-html-net` paranccsal. |
 | An HTML file to convert | A forrás tartalom, amelyet Markdown-re alakítasz. |
 | Write permission to the output folder | Szükséges a generált `.md` fájl mentéséhez. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek elkülönüljenek.
@@ -205,17 +199,21 @@ Ha a **GIT** formázót használod, és a HTML táblázatot tartalmaz, a markdow
 
 ## Gyakran ismételt kérdések
 
-**K: Működik ez Python 2-vel?**  
-**V: Nem. Az Aspose.HTML for Python Python 3.8 vagy újabb verziót igényel.**
+**Működik ez Python 2-vel?**
 
-**K: Konvertálhatok több fájlt egyszerre?**  
-**V: Igen. Csomagold a `convert_html_to_markdown` függvényt egy ciklusba, amely egy `.html` fájlokból álló könyvtárat iterál.**
+**Nem. Az Aspose.HTML for Python Python 3.8 vagy újabb verziót igényel.**
 
-**K: Mi van, ha standard markdown-ra van szükségem a GFM helyett?**  
-**V: Állítsd `use_git_formatter=False`-ra vagy rendeld hozzá `options.formatter = options.Formatter.DEFAULT`.**
+**Konvertálhatok több fájlt egyszerre?**
 
-**K: A konverzió veszteségmentes?**  
-**V: A Markdown nem képes minden HTML funkciót (pl. komplex CSS) ábrázolni. A konverzió megőrzi a struktúrát és a szöveget, de a vizuális stílusok elveszhetnek.**
+**Igen. Csomagold a `convert_html_to_markdown` függvényt egy ciklusba, amely egy `.html` fájlokból álló könyvtárat iterál.**
+
+**Mi van, ha standard markdown-ra van szükségem a GFM helyett?**
+
+**Állítsd `use_git_formatter=False`-ra vagy rendeld hozzá `options.formatter = options.Formatter.DEFAULT`.**
+
+**A konverzió veszteségmentes?**
+
+**A Markdown nem képes minden HTML funkciót (pl. komplex CSS) ábrázolni. A konverzió megőrzi a struktúrát és a szöveget, de a vizuális stílusok elveszhetnek.**
 
 ## Legjobb gyakorlatok és teljesítmény tippek
 
@@ -232,7 +230,6 @@ Készen állsz a dokumentáció automatizálására? Próbáld meg egy egész HT
 
 ---
 
-
 ## Mit érdemes következőként megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -240,8 +237,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML konvertálása Markdown-re Aspose.HTML Java-hoz](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown-re .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown HTML-re Java - Konvertálás Aspose.HTML segítségével](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

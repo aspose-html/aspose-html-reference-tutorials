@@ -43,10 +43,6 @@ title: Cách tải giấy phép trong Aspose.HTML Python – Hướng dẫn chi 
 url: /vi/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải giấy phép trong Aspose.HTML Python – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách tải giấy phép** trong Aspose.HTML cho Python mà không phải lục lọi tài liệu vô tận chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, bước cấp phép cảm thấy như một hộp đen, nhưng một khi bạn nắm vững nó, mã của bạn có thể tận dụng đầy đủ các tính năng mạnh mẽ của Aspose như chuyển đổi HTML‑to‑PDF, chuyển đổi hình ảnh và render.
@@ -59,7 +55,7 @@ Trong tutorial này chúng ta sẽ hướng dẫn **cách tải giấy phép** b
 
 ## Những gì bạn cần
 
-- **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html-net`).  
 - Một **tệp giấy phép Aspose.HTML** hợp lệ (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (phiên bản bạn dùng cho dự án).  
 - Quyền truy cập để thiết lập biến môi trường trên hệ điều hành của bạn (Windows, macOS hoặc Linux).  
@@ -224,8 +220,3 @@ Có câu hỏi hay gặp vấn đề? Để lại bình luận bên dưới, ch�
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

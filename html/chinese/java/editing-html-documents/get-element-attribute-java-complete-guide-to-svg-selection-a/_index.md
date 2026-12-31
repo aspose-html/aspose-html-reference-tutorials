@@ -42,10 +42,6 @@ title: 获取元素属性（Java）——SVG 选择与 XPath 完全指南
 url: /zh/java/editing-html-documents/get-element-attribute-java-complete-guide-to-svg-selection-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取元素属性 Java – SVG 选择与 XPath 完整指南
 
 是否曾需要 **get element attribute java** 却不确定该使用哪个 API？你并不孤单——在 Java 中处理 SVG 往往像在没有地图的迷宫中徘徊。在本教程中，我们将通过一个实用的端到端示例，演示如何使用 Aspose.HTML **get element attribute java**，并展示如何在同一个示例中 **xpath select element id** 与 **select svg elements java**。
@@ -248,14 +244,8 @@ Second rect width: 200
 
 有疑问或想分享棘手的 SVG 案例？在下方留言，让我们一起讨论。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

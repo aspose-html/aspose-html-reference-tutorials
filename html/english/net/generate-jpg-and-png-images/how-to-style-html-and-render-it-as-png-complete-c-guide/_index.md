@@ -22,10 +22,6 @@ title: how to style html and render it as PNG – Complete C# Guide
 url: /net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to style html – Render HTML to PNG with C#
 
 Ever wondered **how to style html** and then turn that styled markup into a picture you can drop into a report or an email? You’re not alone. Many developers hit a wall when they need a quick PNG of a paragraph with a custom font, bold‑italic mix, and a precise size—without opening a browser.
@@ -139,8 +135,6 @@ When you open `styled.png` you’ll see **“Sample text”** rendered in **Aria
 
 ![how to style html example showing bold‑italic Arial text rendered as PNG](styled-html-example.png "how to style html")
 
-*Image alt text includes the primary keyword for SEO.*
-
 ## Common Pitfalls & Pro Tips
 
 | Issue | What Happens | How to Fix |
@@ -176,8 +170,3 @@ The same styling code works unchanged, proving how flexible the **how to style h
 - Explore batch processing: render a collection of HTML snippets into a gallery of PNGs.  
 
 Got questions about scaling this solution or integrating it into an ASP.NET Core API? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

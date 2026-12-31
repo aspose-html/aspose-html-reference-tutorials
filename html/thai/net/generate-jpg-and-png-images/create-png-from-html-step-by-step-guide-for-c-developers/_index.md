@@ -22,10 +22,6 @@ title: สร้าง PNG จาก HTML – คู่มือขั้นต�
 url: /th/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก HTML – การสอนการเรนเดอร์ C# อย่างครบถ้วน
 
 เคยต้องการ **สร้าง PNG จาก HTML** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่คมชัดและแอนติอาลีส? คุณไม่ได้อยู่คนเดียว ในหลาย ๆ pipeline จากเว็บไปยังภาพ จุดเจ็บปวดที่ใหญ่ที่สุดคือการทำให้ข้อความและกราฟิกดูคมชัดเท่าที่แสดงในเบราว์เซอร์  
@@ -231,8 +227,3 @@ A: ไม่ได้โดยตรง—แต่ละการเรีย�
 จากจุดนี้คุณอาจทดลองเพิ่ม DPI, พื้นหลังโปร่งใส, หรือประมวลผลหลาย HTML พร้อมกัน รูปแบบเดียวกันนี้ใช้ได้ทั้งการสร้างบริการ thumbnail, pipeline การสร้าง PDF, หรือเครื่องมือพรีวิวเว็บไซต์แบบสเตติก  
 
 ขอให้เรนเดอร์สนุกนะครับ และอย่าลังเลที่จะคอมเมนต์หากเจออุปสรรคใด ๆ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách truy vấn HTML trong Java – Chọn phần tử, lọc theo thu�
 url: /vi/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách truy vấn HTML trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách truy vấn HTML** khi cần lấy dữ liệu từ một trang tĩnh chưa? Có thể bạn đang xây dựng công cụ giám sát giá hoặc thu thập danh sách sản phẩm cho một danh mục. Trong bất kỳ trường hợp nào, bạn sẽ sớm nhận ra rằng việc chọn đúng các node và trích xuất văn bản của chúng là nhiệm vụ cốt lõi.  
@@ -203,8 +199,3 @@ Hãy chạy thử mã, điều chỉnh bộ chọn để phù hợp với markup
 ![ví dụ cách truy vấn html](/images/query-html-example.png "ví dụ cách truy vấn html")
 
 *Hình ảnh hiển thị đầu ra console của chương trình, minh họa các tiêu đề sản phẩm và giá đã trích xuất.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

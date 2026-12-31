@@ -50,10 +50,6 @@ title: How to Disable Antialiasing for Sharper Images – Step‑by‑Step Guide
 url: /net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Disable Antialiasing for Sharper Images – Step‑by‑Step Guide
 
 Ever wondered **how to disable antialiasing** when rendering HTML to an image? You’re not alone. Many developers hit a wall when their icons or schematics turn blurry because the renderer smooths every edge by default. The good news? Turning off antialiasing is a one‑liner, and it instantly **improve image sharpness** for those pixel‑perfect scenarios.
@@ -217,14 +213,8 @@ If you found this guide helpful, give it a thumbs‑up, share it with a teammate
 
 ![how to disable antialiasing example](/images/disable-antialiasing.png "how to disable antialiasing example")
 
-
 ## Related Tutorials
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 and Canvas Rendering with Aspose.HTML for Java](/html/english/java/html5-canvas-rendering/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

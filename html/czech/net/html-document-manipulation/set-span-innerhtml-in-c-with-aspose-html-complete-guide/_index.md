@@ -44,10 +44,6 @@ title: Nastavte innerHTML spanu v C# s Aspose.HTML – Kompletní průvodce
 url: /cs/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení innerHTML elementu span v C# s Aspose.HTML – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **nastavit innerHTML elementu span** při dynamickém vytváření HTML v C#? Možná generujete report, e‑mailový šablonu nebo rychlý UI úryvek a potřebujete, aby se text zobrazil tučně a kurzívou. Dobrá zpráva? S Aspose.HTML to zvládnete během několika řádků – bez zdlouhavého řetězení řetězců.
@@ -254,17 +250,10 @@ Máte další otázky ohledně Aspose.HTML nebo manipulace s HTML v .NET? Zanech
 
 ![Příklad nastavení innerHTML elementu span v C# Aspose.HTML](set-span-innerhtml.png "Příklad nastavení innerHTML elementu span v C# Aspose.HTML")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

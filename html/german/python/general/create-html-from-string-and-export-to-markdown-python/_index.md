@@ -56,10 +56,6 @@ title: HTML aus Zeichenkette erstellen und nach Markdown exportieren (Python)
 url: /de/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML aus Zeichenkette erstellen und nach Markdown exportieren (Python)
 
 Wenn Sie **HTML aus einer Zeichenkette erstellen** und dann **HTML in Markdown konvertieren** müssen, führt Sie diese Anleitung durch den gesamten Prozess. Sie lernen, wie Sie HTML nach Markdown exportieren, wobei Sie steuern können, welche Funktionen – wie Links und Absätze – enthalten sind.
@@ -75,7 +71,7 @@ Die programmgesteuerte Arbeit mit HTML ist üblich beim Scraping von Webinhalten
 Sie können das Aspose.HTML‑Paket installieren mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro Tipp:** Überprüfen Sie die Installation, indem Sie `python -c "import aspose.html"` ausführen; kein Fehler bedeutet, dass das Paket bereit ist.
@@ -269,8 +265,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML aus Zeichenkette in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen-Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML nach Markdown konvertieren in Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML nach Markdown konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

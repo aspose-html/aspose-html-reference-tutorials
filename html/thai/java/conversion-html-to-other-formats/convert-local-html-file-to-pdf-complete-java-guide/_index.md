@@ -52,10 +52,6 @@ title: แปลงไฟล์ HTML ในเครื่องเป็น PDF
 url: /th/java/conversion-html-to-other-formats/convert-local-html-file-to-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ HTML ในเครื่องเป็น PDF – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **แปลงไฟล์ HTML ในเครื่องเป็น PDF** ในแอปพลิเคชัน Java แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงาน, ตัวสร้างใบแจ้งหนี้, หรือแค่ต้องการเก็บบันทึกหน้าเว็บ, การแปลง HTML แบบคงที่ให้เป็น PDF ที่ดูดีเป็นความต้องการทั่วไป.  
@@ -222,8 +218,3 @@ Conversion completed: output.pdf
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [แปลง HTML เป็น PDF ด้วย Java – การตั้งค่าสภาพแวดล้อมใน Aspose.HTML](/html/english/java/configuring-environment/)
 - [ตั้งขนาดหน้า PDF - แปลง HTML เป็น PDF ด้วย Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

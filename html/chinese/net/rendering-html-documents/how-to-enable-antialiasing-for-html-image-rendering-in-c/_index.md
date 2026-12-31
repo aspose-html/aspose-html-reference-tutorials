@@ -33,10 +33,6 @@ title: 如何在 C# 中为 HTML 图像渲染启用抗锯齿
 url: /zh/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中启用 HTML 图像渲染的抗锯齿
 
 如果您需要在将网页内容转换为位图时**如何启用抗锯齿**，本教程为您提供完整的、可直接运行的解决方案。高质量图像渲染在生成缩略图、PDF 或必须在任何显示器上保持清晰的截图时非常重要。阅读完本指南后，您将能够将 HTML 渲染为图像，获得平滑的边缘且没有锯齿状伪影。
@@ -168,8 +164,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 下面是完整的程序，您可以将其复制到新的控制台应用项目中并立即运行。
 
-
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方案。每个资源均包含完整的可运行代码示例和逐步解释。
@@ -177,8 +171,3 @@ Horizontal DPI: 300, Vertical DPI: 300
 - [如何使用 C# 将 HTML 渲染为图像 – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML 转图像教程 – 在 C# 中将 HTML 渲染为 PNG](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 分步指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

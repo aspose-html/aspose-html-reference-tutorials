@@ -32,10 +32,6 @@ title: Εξαγωγή SVG από HTML – Πλήρης οδηγός για τη�
 url: /el/python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή SVG από HTML – Πλήρης Οδηγός για Εξαγωγή Αρχείου SVG
 
 Έχετε χρειαστεί ποτέ να **extract svg from html** αλλά δεν ήσασταν σίγουροι ποιες κλήσεις API σας δίνουν ένα καθαρό, αυτόνομο αρχείο; Δεν είστε μόνοι. Σε πολλά έργα web‑automation το SVG βρίσκεται κρυμμένο μέσα σε μια σελίδα, και η εξαγωγή του διατηρώντας το αρχικό στυλ είναι λίγο δύσκολη.  
@@ -160,8 +156,6 @@ for (var i = 0; i < svgElements.length; i++) {
 
 Παρακάτω βρίσκεται ολόκληρο το script, έτοιμο να τοποθετηθεί σε ένα παράθυρο ExtendScript Toolkit και να εκτελεστεί. Αντικαταστήστε το `YOUR_DIRECTORY` με το φάκελο που περιέχει το αρχείο HTML σας.
 
-
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -169,8 +163,3 @@ for (var i = 0; i < svgElements.length; i++) {
 - [Αποθήκευση Εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Πώς να Μετατρέψετε SVG σε XPS με το Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Δημιουργία PDF από SVG με Aspose.HTML για Java](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

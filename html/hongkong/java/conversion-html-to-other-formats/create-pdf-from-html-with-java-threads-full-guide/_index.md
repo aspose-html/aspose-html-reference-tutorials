@@ -22,10 +22,6 @@ title: 使用 Java 執行緒從 HTML 產生 PDF – 完整指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 執行緒從 HTML 建立 PDF – 完整指南
 
 有沒有曾經需要 **從 HTML 建立 PDF**，卻被單執行緒的轉換速度拖慢而卡住？你並不孤單。在許多網頁應用情境中，你可能有數十個 HTML 報告必須以閃電般的速度轉成 PDF，而單一的轉換執行緒根本不夠用。
@@ -288,8 +284,3 @@ public class ParallelPdfConverter {
 ## 結論
 
 我們剛剛展示了
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

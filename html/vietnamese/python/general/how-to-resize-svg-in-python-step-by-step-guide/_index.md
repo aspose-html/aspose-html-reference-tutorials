@@ -43,10 +43,6 @@ title: Cách Thay Đổi Kích Thước SVG trong Python – Hướng Dẫn Từ
 url: /vi/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thay Đổi Kích Thước SVG trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **how to resize SVG** mà không cần mở một trình chỉnh sửa đồ họa chưa? Có thể bạn có một logo cần rộng 200 px cho một banner web, hoặc bạn đang chuẩn bị hàng chục biểu tượng cho một ứng dụng di động. Tin tốt là gì? Bạn có thể thực hiện tất cả bằng Python—không cần Photoshop, không cần giao diện Inkscape, chỉ vài dòng mã.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

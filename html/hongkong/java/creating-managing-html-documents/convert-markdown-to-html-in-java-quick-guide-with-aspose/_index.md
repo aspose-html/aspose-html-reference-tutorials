@@ -22,10 +22,6 @@ title: 在 Java 中將 Markdown 轉換為 HTML – Aspose 快速指南
 url: /zh-hant/java/creating-managing-html-documents/convert-markdown-to-html-in-java-quick-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 Markdown 轉換為 HTML – Aspose 快速指南
 
 有沒有想過要 **將 markdown 轉換成 html** 卻不想抓狂？你並不孤單。許多開發者在需要把輕量的 `.md` 檔案變成瀏覽器可直接顯示的頁面時，都會卡在這一步，尤其是在 Java 生態系統中。  
@@ -46,8 +42,6 @@ url: /zh-hant/java/creating-managing-html-documents/convert-markdown-to-html-in-
 | IDE 或文字編輯器（IntelliJ、VS Code、Eclipse） | 用於編輯與執行程式碼。 |
 
 不需要外部服務、也不需要 Web API——純粹使用 Java。如果你已在使用 Maven，就已經準備好；若使用 Gradle，相關片段位於指南底部。
-
-![Convert markdown to html process diagram](https://example.com/markdown-to-html.png "Convert markdown to html")  
 
 *圖片說明：將 markdown 轉換為 html 的流程圖*
 
@@ -226,8 +220,4 @@ my-markdown-converter/
         <dependency>
             <groupId>com.aspose</groupId>
             <
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

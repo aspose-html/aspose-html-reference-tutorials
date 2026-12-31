@@ -65,10 +65,6 @@ title: Jak omezit hloubku zdroje pomocí možností správy zdrojů
 url: /cs/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit hloubku zdrojů pomocí možností zpracování zdrojů
 
 Pokud potřebujete **omezit hloubku zdrojů** při zpracování obrovského HTML souboru, tento návod vám ukáže, jak na to. Na konci tutoriálu také zjistíte, jak **použít zpracování zdrojů**, aby operace ukládání respektovala limit hloubky a zabránila nekontrolovanému zpracování.
@@ -189,8 +185,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

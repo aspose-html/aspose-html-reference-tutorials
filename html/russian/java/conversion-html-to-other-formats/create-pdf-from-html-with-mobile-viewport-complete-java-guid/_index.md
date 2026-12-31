@@ -25,10 +25,6 @@ title: Создание PDF из HTML с мобильным viewport – Пол
 url: /ru/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML с мобильным viewport – Полное руководство на Java
 
 Когда‑то вам нужно было **create PDF from HTML**, но результат выглядел как настольная страница на крошечном экране телефона? Вы не одиноки. При конвертации адаптивного сайта в PDF, viewport по умолчанию часто игнорирует мобильные брейкпоинты, оставляя вас с тесным беспорядком.  
@@ -240,8 +236,3 @@ A: Да. Используйте `PdfSaveOptions.setDpi(300)` перед конв
 Счастливого кодинга, и пусть ваши PDF всегда выглядят так же чётко на бумаге, как на экране телефона! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

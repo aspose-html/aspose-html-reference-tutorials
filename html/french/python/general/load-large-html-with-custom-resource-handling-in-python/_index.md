@@ -33,10 +33,6 @@ title: Charger un HTML volumineux avec une gestion personnalisée des ressources
 url: /fr/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger de gros fichiers HTML avec une gestion personnalisée des ressources en Python
 
 Si vous devez **charger de gros fichiers HTML** en Python, ce guide montre comment le faire avec Aspose.HTML. En utilisant la **gestion personnalisée des ressources**, vous pouvez limiter la profondeur des ressources imbriquées, garder la consommation de mémoire prévisible et éviter une récursion infinie lorsqu’une page référence de nombreux actifs externes.
@@ -56,7 +52,7 @@ Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8 ou une version plus récente installé.  
 * Une licence active d’Aspose.HTML pour Python (ou un essai gratuit).  
-* Le package `aspose.html` installé via `pip install aspose-html`.  
+* Le package `aspose.html` installé via `pip install aspose-html-net`.  
 * Un gros fichier HTML (par ex., `big.html`) que vous souhaitez tester.  
 
 Aucune bibliothèque tierce supplémentaire n’est requise.
@@ -230,8 +226,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Gestionnaire de ressources personnalisé dans Aspose HTML – Guide d’enregistrement vers un flux](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Comment zipper du HTML en C# – Charger le HTML & utiliser un gestionnaire personnalisé](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Charger du HTML via URL en .NET avec Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

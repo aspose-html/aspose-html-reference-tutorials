@@ -35,10 +35,6 @@ title: Como limitar recursos para HTML para PDF e Markdown
 url: /pt/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como limitar recursos para HTML para PDF e Markdown
 
 Se você precisa **como limitar recursos** durante uma conversão de HTML em grande escala, este guia mostra a solução completa. Ao configurar opções de manipulação de recursos, você evita buscas externas profundas, mantém o uso de memória baixo e ainda obtém saída precisa em PDF e Markdown.
@@ -186,8 +182,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Como Usar Aspose.HTML para Configurar Fontes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Como Converter HTML para MHTML com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

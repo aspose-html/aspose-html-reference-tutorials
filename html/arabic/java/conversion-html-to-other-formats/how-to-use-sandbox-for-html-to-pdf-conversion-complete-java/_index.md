@@ -52,10 +52,6 @@ title: كيفية استخدام الصندوق الرملي لتحويل HTML �
 url: /ar/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام الصندوق الرملي لتحويل HTML إلى PDF – دليل Java الكامل
 
 هل تساءلت يومًا **كيف تستخدم الصندوق الرملي** عندما تحتاج إلى تحويل صفحة ويب إلى PDF دون تعريض تطبيقك الرئيسي للبرمجيات الخطرة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **تحويل HTML إلى PDF** ويقلقون من جافا سكريبت الخبيثة أو المكالمات الشبكية غير المتوقعة.  
@@ -155,8 +151,6 @@ Conversion.convert(
 
 بعد انتهاء البرنامج، ستجد `responsive.pdf` في مجلد `output`. افتحه بأي عارض PDF ويجب أن ترى التخطيط الدقيق لـ `responsive.html` كما تم عرضه على شاشة افتراضية بحجم 1280 × 800 مع عامل DPI عالي بقيمة 2.0. يجب أن تحترم جميع الصور والخطوط واستعلامات وسائط CSS **حجم نافذة العرض المحدد** و**وكيل المستخدم المخصص** الذي عرفناه سابقًا.
 
-![مثال على استخدام الصندوق الرملي](https://example.com/images/sandbox-diagram.png "كيفية استخدام الصندوق الرملي")
-
 *نص بديل للصورة:* كيفية استخدام الصندوق الرملي – مخطط سير عمل الصندوق الرملي
 
 ## الخطوة 5 – مثال كامل يعمل
@@ -239,8 +233,3 @@ public class SandboxExample {
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/english/java/configuring-environment/configure-fonts/)
 - [إنشاء PDF من HTML – تعيين ورقة أنماط المستخدم في Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 如何编辑 SVG – 初学者完整的 Python 指南
 url: /zh/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何编辑 SVG – 初学者完整 Python 指南
 
 是否曾想过 **如何编辑 SVG** 而不打开图形编辑器？也许你需要即时重新着色图标，或为营销活动生成一批自定义徽标。好消息是，你可以直接用 Python 完成所有这些操作，甚至更多。在本教程中，我们将一步步演示如何加载 SVG、修改其填充颜色，并探索一些额外技巧，以实现强大的 python SVG 操作。
@@ -277,8 +273,3 @@ if __name__ == "__main__":
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

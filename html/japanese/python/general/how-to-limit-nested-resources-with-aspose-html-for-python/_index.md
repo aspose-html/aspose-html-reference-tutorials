@@ -33,10 +33,6 @@ title: Aspose.HTML for Pythonでネストされたリソースを制限する方
 url: /ja/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Pythonでネストされたリソースを制限する方法
 
 大きなHTMLページを読み込む際に**ネストされたリソースを制限**する必要がある場合、このガイドではAspose.HTML for Pythonを使用して深い再帰を停止する信頼できる方法を示します。`ResourceHandlingOptions` を設定することで、パーサーが無限にフレーム、iframe、CSSインポートを追いかけてメモリ使用量が爆発するのを防げます。
@@ -48,7 +44,7 @@ url: /ja/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8以降がインストールされていること。
-* **Aspose.HTML for Python via .NET** パッケージ（`aspose.html`）がインストールされていること（`pip install aspose-html`）。
+* **Aspose.HTML for Python via .NET** パッケージ（`aspose.html`）がインストールされていること（`pip install aspose-html-net`）。
 * 読み込むHTMLファイルのローカルコピー（例: `large_page.html`）。
 * Pythonの例外処理に関する基本的な知識。
 
@@ -57,7 +53,7 @@ url: /ja/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 まず、ライブラリがまだインストールされていない場合はインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 次に、使用するクラスをインポートします。`ResourceHandlingOptions` クラスは**ネストされたリソースを制限**する鍵となり、`HTMLDocument` が実際のロードを行います。
@@ -196,8 +192,3 @@ Applied nesting limit: 5
 これで、Aspose.HTML for Python を使用してHTMLをロードする際に**ネストされたリソースを制限**する方法が分かりました。`ResourceHandlingOptions` オブジェクトを作成し、`max_handling_depth` を設定して `HTMLDocument` に渡すことで、走り続ける再帰からアプリケーションを保護しつつ、必要なリソースは処理できます。パフォーマンスと完全性の要件に合わせて深さを調整し、他の Aspose.HTML 機能と組み合わせてフル機能のHTML処理パイプラインを構築してください。
 
 さらにHTMLを処理したいですか？`ResourceLoadingMode` を試して画像やスクリプトの取得方法を制御したり、ロードしたドキュメントをPDF変換 API にチェーンして自動レポート生成を行ったりしてみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

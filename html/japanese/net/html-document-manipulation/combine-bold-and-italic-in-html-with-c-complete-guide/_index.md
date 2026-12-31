@@ -20,10 +20,6 @@ title: C#でHTMLの太字と斜体を組み合わせる – 完全ガイド
 url: /ja/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML で太字と斜体を組み合わせる C# – 完全ガイド
 
 動的なメールやレポートを生成する際に、**太字と斜体を組み合わせ**た HTML スニペットをプログラムで作成したいと思ったことはありませんか？同じ問題に直面している開発者は多いです。Aspose.HTML ライブラリと数行の C# だけで、任意のドキュメントに太字‑斜体のフォントスタイルを適用し、**変更した HTML を保存**して後で使用できます。
@@ -37,8 +33,6 @@ url: /ja/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 - テキストエディタまたは IDE（Visual Studio、VS Code、Rider などお好みのもの）  
 
 他の依存関係は不要です。既存のプロジェクトがある場合は、NuGet パッケージを追加するだけで使用できます。
-
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
 
 *Image alt text: combine bold and italic*
 
@@ -189,8 +183,3 @@ class Program
 次は何をしますか？`WebFontStyle` の他の値（`Underline`、`StrikeThrough`、あるいはカスタム CSS クラス）を試して、スタイリングツールキットを拡張してみましょう。また、Aspose.HTML の画像処理や PDF 変換機能を利用して、同じスタイルのドキュメントをその場で PDF に変換することも可能です。
 
 質問や難しいケースがあればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

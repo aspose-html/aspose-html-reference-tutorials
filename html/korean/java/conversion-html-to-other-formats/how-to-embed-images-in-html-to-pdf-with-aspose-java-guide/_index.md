@@ -22,10 +22,6 @@ title: 'Aspose – Java 가이드: HTML을 PDF로 변환할 때 이미지 삽입
 url: /ko/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose – Java 가이드: HTML을 PDF로 변환하면서 이미지 삽입하기
 
 HTML을 Java에서 PDF로 변환할 때 **이미지를 어떻게 삽입할지** 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML이 JAR 내부 혹은 사설 서버에 있는 이미지를 참조할 때, 변환 결과가 빈 자리 표시자로 끝나는 문제에 직면합니다. 좋은 소식은? Aspose HTML for Java는 **커스텀 리소스 핸들러**를 연결할 수 있게 해 주어, 이미지, CSS, 스크립트를 원하는 방식대로 정확히 해결할 수 있습니다.
@@ -269,10 +265,3 @@ public class CustomResourceHandler {
 코딩을 즐기시고, 여러분의 PDF가 언제나 설계한 그대로 나오길 바랍니다!  
 
 ---  
-
-![how to embed images example](placeholder.png "PDF 변환 시 이미지 삽입 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

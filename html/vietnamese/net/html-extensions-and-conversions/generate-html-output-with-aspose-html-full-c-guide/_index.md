@@ -24,10 +24,6 @@ title: Tạo đầu ra HTML với Aspose.HTML – Hướng dẫn C# đầy đủ
 url: /vi/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Đầu Ra HTML với Aspose.HTML – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo đầu ra HTML** từ một mẫu mà không cần chạm vào hệ thống tệp? Bạn không phải là người duy nhất. Trong nhiều kịch bản phía máy chủ, bạn cần HTML dưới dạng luồng—có thể để nén lại, gửi qua HTTP, hoặc nhúng vào tài liệu khác.  
@@ -239,8 +235,3 @@ Các bước tiếp theo có thể bao gồm:
 * **Stream kết quả tới endpoint ASP.NET Core** để chuyển đổi PDF ngay trên fly.
 
 Hãy thử các gợi ý này, và bạn sẽ nhanh chóng thấy sức mạnh và tính linh hoạt của engine render Aspose.HTML. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

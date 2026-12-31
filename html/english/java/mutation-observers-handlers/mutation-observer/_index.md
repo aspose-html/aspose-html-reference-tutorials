@@ -57,10 +57,6 @@ schemas:
       for detailed API references, code samples, and best‑practice guides.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create HTML Document Java with Aspose.HTML – Advanced Mutation Observer
 
 ## Introduction
@@ -208,11 +204,3 @@ System.in.read();
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

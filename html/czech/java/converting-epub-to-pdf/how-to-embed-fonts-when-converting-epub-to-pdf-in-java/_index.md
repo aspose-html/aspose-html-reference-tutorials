@@ -22,10 +22,6 @@ title: Nastavte velikost stránky PDF a vložte písma při převodu EPUB do PDF
 url: /cs/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte velikost stránky PDF a vložte písma pro konverzi EPUB na PDF v Javě
 
 Pokud potřebujete **nastavit velikost stránky PDF** při **konverzi EPUB na PDF** a zajistit, aby výsledný dokument vypadal přesně jako zdroj, jste na správném místě. V tomto tutoriálu projdeme kompletním, připraveným pro produkci Java příkladem, který ukazuje, jak **vložit písma do PDF**, vybrat **vlastní velikost stránky PDF** a spustit konverzi pomocí Aspose.HTML. Na konci budete mít připravený program, který pokaždé vytvoří věrný PDF.
@@ -210,17 +206,8 @@ Další kroky? Vyzkoušejte různé formáty stránek jako **A4** nebo vlastní 
 
 Šťastné programování a ať vaše PDF vždy vypadají přesně tak, jak jste zamýšleli! 
 
-![Jak vložit písma při konverzi PDF](https://example.com/images/embed-fonts.png "Jak vložit písma při konverzi PDF")
-
 ---
 
 **Poslední aktualizace:** 2026-04-12  
 **Testováno s:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

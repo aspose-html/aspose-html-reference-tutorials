@@ -42,10 +42,6 @@ title: HTML‑से‑Markdown रूपांतरण में छविय�
 url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑Markdown रूपांतरण में छवियों को एम्बेड कैसे करें
 
 क्या आप कभी सोचते थे कि **छवियों को कैसे एम्बेड करें** जब आपको वेब पेज को साफ़ Markdown में बदलना हो? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उत्पन्न Markdown में चित्रों के बजाय टूटे हुए इमेज लिंक होते हैं।  
@@ -61,7 +57,7 @@ url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 - Python 3.8 या उससे नया स्थापित हो।  
-- एक सक्रिय Aspose.HTML for Python लाइसेंस (या मुफ्त ट्रायल)। आप पैकेज को `pip install aspose-html` के माध्यम से स्थापित कर सकते हैं।  
+- एक सक्रिय Aspose.HTML for Python लाइसेंस (या मुफ्त ट्रायल)। आप पैकेज को `pip install aspose-html-net` के माध्यम से स्थापित कर सकते हैं।  
 - एक नमूना HTML फ़ाइल जिसमें कम से कम एक `<img>` टैग हो (हम इसे `page-with-images.html` कहेंगे)।  
 - Python स्क्रिप्ट और वर्चुअल एन्वायरनमेंट की बुनियादी समझ।  
 
@@ -88,7 +84,7 @@ url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 पहले, यदि अभी तक नहीं किया है तो लाइब्रेरी स्थापित करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** निर्भरताओं को अलग रखने के लिए एक वर्चुअल एन्वायरनमेंट (`python -m venv .venv`) का उपयोग करें। यह अन्य प्रोजेक्ट्स के साथ संस्करण टकराव को रोकता है।
@@ -184,14 +180,14 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHandlingOptions
 
 def convert_html_to_markdown_with_images(html
-
+```
 
 ## अब आप आगे क्या सीखें?
 
@@ -200,8 +196,3 @@ def convert_html_to_markdown_with_images(html
 - [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML को PDF में बदलना Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

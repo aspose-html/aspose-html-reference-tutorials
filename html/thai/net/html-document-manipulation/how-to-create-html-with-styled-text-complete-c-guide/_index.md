@@ -22,10 +22,6 @@ title: วิธีสร้าง HTML พร้อมข้อความท�
 url: /th/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง HTML พร้อมข้อความที่มีสไตล์ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีสร้าง HTML** จาก C# โดยไม่ต้องต่อสตริงกันอย่างยุ่งยากหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการคุณต้องสร้างส่วนย่อยของ markup เพียงเล็กน้อย—อาจเป็นเนื้อหาอีเมลหรือรายงานแบบไดนามิก—พร้อมกับรักษาการจัดรูปแบบให้สะอาดและดูแลได้ง่าย ข่าวดีคือ? ด้วย Aspose.HTML คุณทำได้โดยโปรแกรมเมติก และคุณจะได้เห็นอย่างชัดเจน **วิธีกำหนดฟอนต์** การตั้งค่า, **สไตล์ข้อความหนาเอียง**, และ **เพิ่มองค์ประกอบพารากราฟ** โดยไม่ต้องออกจาก IDE ของคุณ.
@@ -207,8 +203,3 @@ A: คุณสามารถตั้งค่า `paragraph.ClassName = "myCl
 ![ภาพหน้าจอของ HTML ที่สร้างแสดงข้อความหนา‑เอียง – วิธีสร้าง html](/images/generated-html.png){alt="ภาพหน้าจอวิธีสร้าง html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF létrehozása HTML-ből Java‑ban – Párhuzamos kötegelt konverzi
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből – Párhuzamos kötegelt konverzió Java‑val
 
 Valaha szükséged volt **PDF létrehozása HTML‑ből**, de úgy érezted, hogy egyesével kell birkózni a tucatnyi fájllal? Nem vagy egyedül. Sok projektben—számlagenerátorok, statikus weboldal archiválók vagy automatizált jelentéscsővezetékek—egy halom HTML oldal PDF‑vé alakítása mindennapi feladat.  
@@ -234,8 +230,6 @@ Minden konverzió betölti a teljes HTML dokumentumot a memóriába. Ha óriási
 
 ## Vizuális áttekintés
 
-![HTML fájlok → ThreadPool → Aspose konverzió → PDF fájlok](https://example.com/diagram.png "PDF létrehozása HTML‑ből munkafolyamat")
-
 *Image alt text:* **PDF létrehozása HTML‑ből munkafolyamat**
 
 ---
@@ -249,8 +243,3 @@ Ne feledd, a fő gondolatok — **convert html to pdf**, **how to use thread
 Készen állsz a következő lépésre? Próbáld ki egyedi `PdfSaveOptions` beállításokkal, kísérletezz dinamikus könyvtár‑beolvasással, vagy integráld ezt a kódrészletet egy Spring Boot mikro‑szolgáltatásba, amely HTML feltöltéseket fogad REST‑en keresztül. A lehetőségek végtelenek, és most már van egy szilárd alapod a további fejlesztéshez.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig tökéletesen renderelve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

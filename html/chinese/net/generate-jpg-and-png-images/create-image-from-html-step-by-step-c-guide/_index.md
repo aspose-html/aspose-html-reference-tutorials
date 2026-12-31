@@ -20,10 +20,6 @@ title: 从HTML创建图像 – C# 步骤指南
 url: /zh/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建图像 – 完整 C# 教程
 
 是否曾经需要**从 HTML 创建图像**却不确定该使用哪个 API 调用？你并不孤单——很多开发者在需要为缩略图或 PDF 水印获取一段小字体 PNG 快照时都会卡在这一步。好消息是，使用 Aspose.Html 只需几行代码，你还可以学习如何**设置图像尺寸**、**将 HTML 渲染为 PNG**以及**启用字体微调**（font hinting）以获得晶莹剔透的效果。
@@ -236,8 +232,3 @@ class Program
 <img src="output/hinted.png" alt="create image from html example showing tiny text rendered with font hinting">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

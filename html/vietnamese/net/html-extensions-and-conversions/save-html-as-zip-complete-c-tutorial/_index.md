@@ -23,10 +23,6 @@ title: Lưu HTML dưới dạng ZIP – Hướng dẫn C# hoàn chỉnh
 url: /vi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML dưới dạng ZIP – Hướng dẫn C# hoàn chỉnh
 
 Bạn đã bao giờ tự hỏi làm sao **save HTML as ZIP** mà không cần dùng các công cụ bên thứ ba chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần lưu trữ một trang web đầy đủ — bao gồm hình ảnh, CSS và script — để có thể chuyển giao, lưu trữ hoặc phân tích sau này. Tin tốt là gì? Với Aspose.HTML bạn có thể thực hiện điều này một cách lập trình, và bí quyết nằm ở **custom resource handler** ghi mỗi tài nguyên được lấy trực tiếp vào một mục trong file ZIP.
@@ -216,8 +212,3 @@ Bạn đã có một phương pháp hoàn chỉnh để **save HTML as ZIP** b�
 Tiếp theo bạn muốn làm gì? Hãy thử thay `FileStream` bằng `MemoryStream` để trả về ZIP trực tiếp từ một endpoint API ASP.NET Core. Hoặc thử xử lý CSS đã trích xuất — có thể chạy minifier trước khi lưu archive. Các khả năng gần như vô hạn, và khái niệm cốt lõi vẫn không thay đổi: để Aspose.HTML tải, và để handler của bạn ghi.
 
 Nếu gặp bất kỳ vấn đề nào, kiểm tra output console để xem cảnh báo, và nhớ các mẹo ở trên. Chúc bạn lưu trữ thành công! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

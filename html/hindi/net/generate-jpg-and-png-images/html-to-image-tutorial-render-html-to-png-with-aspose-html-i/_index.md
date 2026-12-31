@@ -25,10 +25,6 @@ title: HTML से इमेज ट्यूटोरियल – Aspose.HTML �
 url: /hi/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image tutorial – Aspose.HTML के साथ HTML को PNG में रेंडर करें
 
 क्या आपको कभी ऐसा **html to image tutorial** चाहिए था जो अंत‑से‑अंत काम करे? शायद आपने एक रिपोर्टिंग डैशबोर्ड बनाया है और अब आप ईमेल के लिए एक स्थिर स्नैपशॉट चाहते हैं, या आप CMS के लिए थंबनेल जनरेट कर रहे हैं। किसी भी तरह, HTML को PNG में बदलना कोई जटिल विज्ञान नहीं है—पर सही कदम और थोड़ा कोड चाहिए।
@@ -231,8 +227,6 @@ Aspose.HTML का रेंडरिंग इंजन **JavaScript नही�
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *ऊपर की इमेज इस ट्यूटोरियल में वर्णित अंत‑से‑अंत प्रक्रिया को दर्शाती है।*
 
 ## Conclusion
@@ -242,8 +236,3 @@ Aspose.HTML का रेंडरिंग इंजन **JavaScript नही�
 **Next steps:** विभिन्न `TextOptions` (जैसे कस्टम वेब फ़ॉन्ट्स) के साथ प्रयोग करें, यदि आपको PDF आउटपुट भी चाहिए तो `PdfRenderingOptions` क्लास देखें, या इस लॉजिक को ASP.NET Core एंडपॉइंट में इंटीग्रेट करके ऑन‑द‑फ़्लाई स्क्रीनशॉट प्रदान करें। ये सभी विषय स्वाभाविक रूप से **render html to png** वर्कफ़्लो को विस्तारित करेंगे और Aspose.HTML में आपकी महारत को गहरा करेंगे।
 
 Happy coding, and may your images always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

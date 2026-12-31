@@ -22,10 +22,6 @@ title: Java'da EPUB'ten PDF'ye PDF Sayfa Boyutunu Ayarlama ve Yazı Tiplerini G�
 url: /tr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Sayfa Boyutunu Ayarlama ve EPUB'ten PDF'ye Java'da Yazı Tipi Gömme
 
 Eğer **PDF sayfa boyutunu ayarlamanız** ve **EPUB'ten PDF'ye dönüştürürken** ortaya çıkan belgenin kaynak dosyayla tam olarak aynı görünmesini garanti etmek istiyorsanız doğru yerdesiniz. Bu öğreticide, **pdf yazı tiplerini gömme**, **özel pdf sayfa boyutu** seçme ve Aspose.HTML ile dönüşümü çalıştırma konularını gösteren eksiksiz, üretime hazır bir Java örneği üzerinden adım adım ilerleyeceğiz. Sonunda, her seferinde doğru bir PDF üreten çalıştırılabilir bir programınız olacak.
@@ -208,17 +204,8 @@ Sonraki adımlar? **A4** gibi farklı sayfa formatlarını deneyin ya da özel 6
 
 İyi kodlamalar, ve PDF'leriniz her zaman istediğiniz gibi görünsün!
 
-![PDF dönüşümünde yazı tiplerini gömme nasıl yapılır](https://example.com/images/embed-fonts.png "PDF dönüşümünde yazı tiplerini gömme nasıl yapılır")
-
 ---
 
 **Son Güncelleme:** 2026-04-12  
 **Test Edilen Sürüm:** Aspose.HTML for Java 23.10  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

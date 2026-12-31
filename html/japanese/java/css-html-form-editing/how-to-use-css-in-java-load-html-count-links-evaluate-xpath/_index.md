@@ -48,10 +48,6 @@ title: JavaでCSSを使用する方法 – HTMLをロードし、リンク数を
 url: /ja/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでCSSを使用する方法 – HTMLをロードし、リンクをカウントし、XPathを評価する
 
 JavaでHTMLファイルを処理する際に **CSSセレクタの使い方** を考えたことはありませんか？ウェブクローラーやスクレイパーを作っているか、静的サイトの監査が必要なだけかもしれません。良いニュースは、ゼロからカスタムパーサーを書く必要はないということです。最新のライブラリを使えば、CSS4セレクタとXPath 3.1式を単一のすっきりしたワークフローで組み合わせることができます。
@@ -249,8 +245,6 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 このガイドが役立ったと思ったら、ぜひシェアしたり、リポジトリにスターを付けたり、コメントで独自のユースケースを共有してください。Happy coding!
 
-![CSS使用例図](https://example.com/diagram.png "CSS使用例")
-
 ---
 
 ## 次に学ぶべきことは？
@@ -260,8 +254,3 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 - [CSSの追加方法 – Aspose.HTML for JavaでHTMLドキュメントにインラインCSSを追加する](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSSの編集方法 - Aspose.HTML for Javaで高度な外部CSS編集](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [HTMLドキュメントツリーの編集方法 – Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

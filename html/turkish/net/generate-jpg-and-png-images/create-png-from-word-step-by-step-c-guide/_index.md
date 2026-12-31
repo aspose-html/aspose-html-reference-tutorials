@@ -24,10 +24,6 @@ title: Word'den PNG Oluştur – Adım Adım C# Rehberi
 url: /tr/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den PNG Oluşturma – Tam C# Öğreticisi
 
 Hiç **Word'den PNG oluşturma** ihtiyacı duydunuz ama hangi API'yi seçeceğinizden emin değildiniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir belge önizlemesi için küçük resim ya da bir e-posta için hızlı‑bakış görüntüsü gerektiğinde bu engelle karşılaşıyor.  
@@ -210,8 +206,3 @@ Bir sonraki meydan okumaya hazır mısınız? `.docx` dosyalarının bir klasör
 Kodlamaktan keyif alın, ve PNG'leriniz her zaman net kalsın! 
 
 ![create png from word example](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

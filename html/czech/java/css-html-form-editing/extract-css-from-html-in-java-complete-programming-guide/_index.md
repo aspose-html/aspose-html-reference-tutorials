@@ -29,10 +29,6 @@ title: Extrahování CSS z HTML v Javě – Kompletní programovací průvodce
 url: /cs/java/css-html-form-editing/extract-css-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování CSS z HTML v Javě – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli, jak **extrahovat CSS z HTML**, když vytváříte scraper založený na Javě nebo nástroj pro UI testování? Nejste sami — mnoho vývojářů narazí na problém při čtení vypočítaných stylů bez prohlížeče. Dobrá zpráva? S Aspose.HTML pro Javu můžete načíst HTML soubor, spustit **query selector Java** dotaz a okamžitě získat **get computed style Java** hodnoty. V tomto tutoriálu vás provedeme celým procesem, od parsování dokumentu až po vytištění jedné CSS vlastnosti.
@@ -208,8 +204,3 @@ Máte otázky nebo obtížný HTML úryvek, který se vám nedaří rozebrat? Za
 - [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

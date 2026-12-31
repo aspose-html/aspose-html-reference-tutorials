@@ -54,10 +54,6 @@ title: Java에서 계산된 스타일 가져오기 – 완전한 프로그래밍
 url: /ko/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java 가져오기 – 완전 프로그래밍 가이드
 
 HTML 파일 안의 요소에 대해 **how to get computed style java**가 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 웹 스크래퍼를 만들든, 테스트 도구를 만들든, 혹은 런타임에 CSS를 검증해야 하든, Java에서 계산된 스타일을 읽는 것은 건초 더미에서 바늘을 찾는 느낌일 수 있습니다.  
@@ -292,8 +288,3 @@ java -cp ".;path/to/aspose-html.jar" ComputedStyleExample
 - [Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가하기](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java에서 고급 외부 CSS 편집하기](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Aspose.HTML을 사용해 내부 CSS가 포함된 HTML 문서 Java 만들기](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

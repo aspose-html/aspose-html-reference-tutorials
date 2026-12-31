@@ -58,10 +58,6 @@ title: 创建 SVG 文档 – 添加圆形并保存为 SVG
 url: /zh/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 SVG 文档 – 添加圆形并保存为 SVG
 
 是否曾经需要从代码 **create SVG document**（创建 SVG 文档），但不确定从何开始？你并不孤单；许多开发者在首次接触矢量图形时都会遇到这种障碍。在本教程中，我们将通过一个小型、独立的示例，向你展示如何 **add circle to SVG**（向 SVG 添加圆形），然后 **save SVG file**（保存 SVG 文件），以便 **export graphic as SVG**（将图形导出为 SVG）用于网页或设计工具。
@@ -201,8 +197,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

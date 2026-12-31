@@ -54,10 +54,6 @@ title: Hoe PDF-paginaformaat in te stellen bij het converteren van HTML naar PDF
 url: /nl/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF-paginaformaat in te stellen bij het converteren van HTML naar PDF in Java
 
 Heb je ooit **PDF met aangepaste grootte** bestanden moeten maken vanuit een HTML-bron, maar wist je niet hoe je de afmetingen of beeldscherpte kon regelen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer de standaard A4-uitvoer er verkeerd uitziet voor hun factuursjablonen of marketingfolders.  
@@ -189,8 +185,6 @@ Compileer de klasse, voer deze uit, en open `output.pdf`. Je zou de HTML moeten 
 ## Visuele referentie
 Hieronder een snelle screenshot van de gegenereerde PDF (A5 portret). De alt‑tekst bevat opzettelijk het belangrijkste trefwoord voor SEO‑doeleinden.
 
-![Voorbeeld PDF met aangepaste grootte maken](https://example.com/images/create-pdf-custom-size.png "Voorbeeld PDF met aangepaste grootte maken")
-
 ## Samenvatting: wat we hebben bereikt
 We **hebben een Java‑programma gemaakt dat HTML naar PDF converteert**, expliciet **een aangepast paginaformaat instelt**, en **de DPI verhoogt** voor scherper resultaat. De oplossing is zelfstandig, gebruikt alleen Aspose.HTML, en kan in elk Maven‑gebaseerd project worden geplaatst.
 
@@ -231,11 +225,3 @@ A: Een commerciële Aspose.HTML‑licentie is vereist voor productie; een gratis
 - [HTML naar PDF Java converteren – Omgeving configureren in Aspose.HTML](/html/java/configuring-environment/)
 - [Hoe HTML naar PDF Java converteren - Pagina-marges instellen met Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Canvas naar PDF converteren met Aspose.HTML voor Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

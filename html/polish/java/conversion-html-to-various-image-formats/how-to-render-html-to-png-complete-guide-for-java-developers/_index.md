@@ -24,10 +24,6 @@ title: Jak renderować HTML do PNG – Kompletny przewodnik dla programistów Ja
 url: /pl/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderować HTML do PNG – Kompletny przewodnik dla programistów Java
 
 Zastanawiałeś się kiedyś **jak renderować HTML** i uzyskać idealny zrzut PNG bez otwierania przeglądarki? Nie jesteś sam. Wielu programistów potrzebuje **zrobić zrzut ekranu strony internetowej** do raportów, e‑maili lub testów automatycznych, ale uruchamianie pełnego stosu przeglądarki to przesada. W tym tutorialu przeprowadzimy Cię przez zwięzłe, kompleksowe rozwiązanie, które **konwertuje HTML do PNG**, **zapisuje HTML jako PNG**, a ostatecznie **generuje obraz z HTML** przy użyciu biblioteki Aspose.HTML.
@@ -154,10 +150,6 @@ public class JsExecution {
 
 Uruchomienie programu wygeneruje PNG wyglądający mniej więcej tak:
 
-![How to render html example screenshot](https://example.com/assets/render-html-example.png "how to render html screenshot")
-
-*Image alt text: “how to render html example screenshot”* – zauważ, że główne słowo kluczowe pojawia się w atrybucie alt, spełniając wymogi SEO dla obrazów.
-
 ## Typowe warianty i przypadki brzegowe
 
 ### Renderowanie złożonych stron
@@ -223,8 +215,3 @@ Przeszliśmy przez **jak renderować HTML** do obrazu PNG przy użyciu Aspose.HT
 Wypróbuj, eksperymentuj z różnym markupem i pozwól bibliotece wykonać ciężką pracę. Jeśli napotkasz trudności, zajrzyj do FAQ powyżej lub do oficjalnej dokumentacji Aspose — czeka na Ciebie mnóstwo opcji renderowania.
 
 Miłego kodowania i ciesz się wyraźnymi zrzutami ekranu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

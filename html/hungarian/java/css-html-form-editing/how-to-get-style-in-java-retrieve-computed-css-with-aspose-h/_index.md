@@ -26,10 +26,6 @@ title: Hogyan szerezhetünk stílust Java-ban – Számított CSS lekérése az 
 url: /hu/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapjunk stílust Java‑ban – Számított CSS lekérése az Aspose.HTML segítségével
 
 Gondolkodtál már azon, **how to get style** egy adott elemre HTML feldolgozása közben Java‑ban? Nem vagy egyedül. Sok fejlesztő akad el, amikor a pontosan renderelt CSS‑re van szüksége – például egy kiemelt div háttérszínére – anélkül, hogy böngészőt indítana.  
@@ -212,8 +208,3 @@ Mi a következő lépés? Próbáld ki más tulajdonságok lekérését, mint a 
 Boldog kódolást, és legyen a CSS‑kivonásod mindig pontos!
 
 ![Hogyan kapjunk stílust Java‑ban képernyőkép](/images/how-to-get-style-java.png "hogyan kapjunk stílust Java példája")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

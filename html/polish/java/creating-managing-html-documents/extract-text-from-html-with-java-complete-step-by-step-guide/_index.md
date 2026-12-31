@@ -23,10 +23,6 @@ title: Wyodrębnianie tekstu z HTML w Javie – Kompletny przewodnik krok po kro
 url: /pl/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z HTML – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **extract text from HTML**, ale nie wiedziałeś, którego API wybrać? Nie jesteś sam. Wielu programistów Java patrzy na ogromny `<div>` i zastanawia się, jak wyciągnąć tylko czytelne słowa, szczególnie gdy dokument jest podzielony na strony.  
@@ -205,8 +201,3 @@ Masz teraz solidny, gotowy do produkcji sposób na **extract text from HTML** pr
 Wypróbuj go, dostosuj ustawienia i pozwól, aby renderowany tekst płynął do Twojego kolejnego dużego projektu.  
 
 Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta Zip Arşivi Oluştur – HTML'yi Gömülü Görsellerle ZIP'e Dön�
 url: /tr/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Zip Arşivi Oluşturma – HTML'yi Gömülü Görsellerle ZIP'e Dönüştürme
 
 Hiç **zip arşivi oluşturma** ihtiyacı duydunuz mu bir HTML sayfasından, ancak HTML'i, stillerini ve render edilmiş bir anlık görüntüyü tek bir dosyada nasıl paketleyeceğinizden emin değildiniz? Yalnız değilsiniz. Birçok web‑den‑masaüstü senaryosunda, orijinal işaretlemenin **ve** bir önizleme görselinin bulunduğu, kendine yeter bir paket göndermek istersiniz—çevrim dışı belgeler, e‑posta ekleri veya taşınabilir demolar düşünün.
@@ -293,8 +289,3 @@ public class ZipHandler : IResourceHandler, IDisposable
 ```
 
 Ve `result.zip` HTML dosyasını, enjekte edilmiş CSS'i, orijinal varlıkları ve kalın‑altı çizili `<h1>`'i yansıtan bir `preview.png` içerir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

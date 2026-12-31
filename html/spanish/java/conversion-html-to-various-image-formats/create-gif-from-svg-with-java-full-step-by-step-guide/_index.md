@@ -22,10 +22,6 @@ title: Crear gif a partir de SVG con Java – Guía completa paso a paso
 url: /es/java/conversion-html-to-various-image-formats/create-gif-from-svg-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear gif a partir de svg con Java – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **create gif from svg** pero no estabas seguro de qué biblioteca podría mantener la animación intacta? No estás solo—muchos desarrolladores se topan con este obstáculo al pasar activos vectoriales a formatos rasterizados aptos para la web. La buena noticia es que Aspose.HTML hace que todo el proceso sea pan comido, y puedes hacerlo en solo unas pocas líneas de código Java. En este tutorial recorreremos la conversión de un SVG animado a un GIF, cubriendo todo desde la configuración del proyecto hasta el manejo de casos especiales, para que termines con un archivo **svg to animated gif** listo para usar.
@@ -197,10 +193,3 @@ Ahora tienes un método fiable y de extremo a extremo para **create gif from svg
 ¿Qué sigue? Prueba convertir un lote de íconos SVG en miniaturas GIF, experimenta con diferentes configuraciones de `ConversionOptions` o explora la exportación a otros formatos rasterizados como PNG o JPEG. Sea lo que sea que elijas, ahora cuentas con una base sólida para manejar transformaciones de vector a raster en Java.
 
 Si encontraste algún problema o tienes ideas para extensiones, no dudes en dejar un comentario abajo. ¡Feliz codificación y disfruta convirtiendo esos SVG animados en GIF listos para compartir!
-
-![create gif from svg example](https://example.com/images/create-gif-from-svg.png "Illustration of SVG animation being converted to GIF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Преобразование HTML в изображение с Aspose.HTM
 url: /ru/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг HTML в изображение с помощью Aspose.HTML – Полное руководство на C#
 
 Когда‑то задумывались, как **рендерить html в изображение** напрямую из .NET‑приложения? Вы не одиноки — многим разработчикам нужен быстрый способ превратить сложную веб‑страницу в PNG или JPEG для отчетов, миниатюр или превью в письмах. В этом руководстве мы пройдем полный, готовый к запуску пример, который не только рендерит HTML в изображение, но и показывает, **как конвертировать html в pdf**, упаковывает исходные ресурсы в ZIP и добавляет несколько советов по оптимизации производительности.
@@ -269,14 +265,8 @@ class ZipResourceHandler : ResourceHandler
 
 ## Что изучать дальше?
 
-
 Ниже представлены руководства, тесно связанные с темами, рассмотренными в этом пособии. Каждый ресурс включает полностью работающий код с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

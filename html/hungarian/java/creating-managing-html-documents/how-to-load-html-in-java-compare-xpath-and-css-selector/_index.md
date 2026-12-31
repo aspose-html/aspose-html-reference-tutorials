@@ -25,10 +25,6 @@ title: HTML betöltése Java-ban – XPath és CSS szelektor összehasonlítása
 url: /hu/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML-t Java-ban – XPath és CSS selector összehasonlítása
 
 Valaha szükséged volt **how to load html** betöltésére egy Java alkalmazásban, de nem tudtad, melyik lekérdezési módszert válaszd? Nem vagy egyedül – a legtöbb fejlesztő ezzel a problémával találkozik, amikor először foglalkozik HTML kaparással vagy DOM manipulációval. A jó hír? Az Aspose.HTML segítségével egyetlen sorban betölthetsz egy HTML fájlt, majd eldöntheted, hogy az XPath vagy egy CSS selector adja a legjobb eredményt.
@@ -176,8 +172,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

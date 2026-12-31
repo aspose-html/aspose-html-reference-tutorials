@@ -48,10 +48,8 @@ schemas:
   - answer: Absolutely. Wrap the conversion call in a loop, or use `multiprocessing`
       for parallelism. Just remember to respect licensing limits.
     question: Can I convert multiple files in a batch?
-  - answer: 'Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
-      into the PDF automatically, provided the font files are accessible. ## Conclusion
-      We’ve covered everything you need to know to **aspose html pdf** conversion
-      in Python—from installing the library, loading a license, and invokin'
+  - answer: Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
+      into the PDF automatically, provided the font files are accessible.
     question: What about fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -62,10 +60,6 @@ tags:
 title: Aspose 在 Python 中的 HTML 转 PDF 转换——一步步指南
 url: /zh/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose HTML PDF 转换（Python）——逐步指南
 
@@ -89,7 +83,7 @@ url: /zh/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 首先，需要获取库本身。官方包托管在 PyPI，只需一条简单的 `pip` 命令即可：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 在虚拟环境中运行该命令可以保持依赖整洁。如果忘记使用虚拟环境，后期可能会出现版本冲突。
@@ -295,8 +289,3 @@ A: Embed custom fonts in your CSS with `@font-face`. Aspose will embed them into
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

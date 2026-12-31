@@ -56,10 +56,6 @@ title: Convert HTML to Markdown with GitLab‑flavored output in Python
 url: /python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Markdown with GitLab‑flavored output in Python
 
 If you need to **convert HTML to markdown** quickly, this guide shows you a complete, ready‑to‑run solution. Whether you are documenting a large static site or exporting a single article, the example below handles massive pages, applies the GitLab‑flavored markdown syntax, and saves the result with a single call.
@@ -69,7 +65,7 @@ You’ll also learn **how to convert HTML** with fine‑grained control over res
 ## What you’ll need
 
 - Python 3.9 or newer  
-- `aspose-html` package (`pip install aspose-html`)  
+- `aspose-html` package (`pip install aspose-html-net`)  
 - A local HTML file (e.g., `large_page.html`) you want to transform  
 
 No additional build tools or external converters are required.
@@ -231,17 +227,10 @@ Next, you might explore:
 
 Feel free to experiment with the options and share your results in the comments. Happy converting!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

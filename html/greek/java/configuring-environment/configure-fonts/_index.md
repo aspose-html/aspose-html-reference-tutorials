@@ -15,10 +15,6 @@ url: /el/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java με Aspose.HTML
 
 ## Εισαγωγή
@@ -187,13 +183,6 @@ A: Επισκεφθείτε την επίσημη σελίδα [Aspose.HTML for 
 **Q: Πώς η προσωρινή άδεια Aspose επηρεάζει τη μετατροπή;**  
 A: Η προσωρινή άδεια αφαιρεί το όριο των 10 σελίδων και το υδατογράφημα που εμφανίζονται σε λειτουργία αξιολόγησης, επιτρέποντάς σας να δοκιμάσετε πλήρως τη **aspose html pdf conversion** ροή εργασίας.
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-04-05  
+**Δοκιμή με:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  

@@ -23,10 +23,6 @@ title: Créer un document HTML avec Aspose.HTML – Guide étape par étape
 url: /fr/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document HTML avec Aspose.HTML – Guide étape par étape
 
 Vous avez déjà eu besoin de **create html document** programmatically et vous êtes demandé pourquoi le résultat semble simple ? Vous n'êtes pas le seul. Dans de nombreux projets, nous devons générer des extraits à la volée — pensez aux modèles d'e‑mail, aux rapports dynamiques ou aux petits widgets UI. La bonne nouvelle, c'est qu'Aspose.HTML rend facile la **create html document**, la styliser, et l'insérer dans votre page sans écrire de chaînes brutes.
@@ -211,8 +207,3 @@ Vous savez maintenant comment **create html document** avec Aspose.HTML, **appen
 Prêt pour l'étape suivante ? Essayez de remplacer le `<span>` par un `<p>` avec plusieurs classes CSS, ou rendez le même DOM en PDF en utilisant `Document` → `PdfSaveOptions`. Les mêmes principes s'appliquent, et vous trouverez Aspose.HTML un partenaire fiable pour toute tâche de génération HTML côté serveur.
 
 Des questions, ou avez-vous découvert une astuce ingénieuse ? Laissez un commentaire ci‑dessous — bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,17 +57,11 @@ title: 如何使用 Aspose 进行 HTML 转 PDF 转换 – 完整指南
 url: /zh/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 将 HTML 转换为 PDF – 完整指南
 
 是否曾想过 **how to use Aspose** 在需要将庞大的 HTML 报告转换为精美 PDF 时该怎么做？你并不孤单。许多开发者在尝试 **convert HTML to PDF** 时会遇到内存爆炸的问题，尤其是源文件有几兆字节时。  
 
 在本教程中，我们将通过一个动手示例，向您展示如何 **how to use Aspose** 将 **save HTML as PDF**，开启流式处理，并验证输出是否正确。完成后，您将拥有一个可在任何 Python 项目中使用的可复用代码片段。
-
-![how to use aspose conversion flow](placeholder-image.png)
 
 ## 本指南涵盖内容
 
@@ -84,7 +78,7 @@ url: /zh/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | 需求 | 原因 |
 |------|------|
 | Python 3.8+ | Aspose.HTML 的 wheel 目标为 3.8 及以上。 |
-| `aspose.html` package (`pip install aspose-html`) | 执行核心功能的库。 |
+| `aspose.html` package (`pip install aspose-html-net`) | 执行核心功能的库。 |
 | A valid HTML file (`huge_report.html`) | 您将要转换的源文件。 |
 | Write permission to the output folder | 需要 **save HTML as PDF** 的写入权限。 |
 
@@ -95,7 +89,7 @@ url: /zh/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 首先，您需要在虚拟环境中安装库。打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安装完成后，导入您将使用的类：
@@ -278,8 +272,3 @@ options.pdf_security.user_password = "user456"
 - [如何使用 Aspose.HTML 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML 为 HTML‑to‑PDF（Java）配置字体](/html/english/java/configuring-environment/configure-fonts/)
 - [将 HTML 转换为 PDF – Aspose.HTML for Java 中的 Web 请求执行](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

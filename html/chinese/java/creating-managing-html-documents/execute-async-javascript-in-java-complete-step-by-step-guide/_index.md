@@ -22,10 +22,6 @@ title: 在 Java 中执行异步 JavaScript – 完整的逐步指南
 url: /zh/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中执行异步 JavaScript – 完整分步指南
 
 是否曾需要 **在 Java 应用中执行异步 JavaScript**，却不知从何入手？你并不孤单；许多开发者在尝试将服务器端 Java 与客户端脚本桥接时都会遇到这道墙。好消息是，使用 Aspose.HTML，你可以运行完整的 `fetch` 调用，读取本地 JSON 文件，并将结果返回到 Java 代码中——无需浏览器。
@@ -214,8 +210,6 @@ public class JsExecution {
 
 ## 效果概览  
 
-![execute async javascript result screenshot](https://example.com/placeholder.png "execute async javascript console output")
-
 *图片替代文字：* **执行异步 JavaScript 结果截图**，显示获取的标题。
 
 ---
@@ -233,8 +227,3 @@ public class JsExecution {
 所有这些扩展仍然围绕加载 HTML、读取 JSON、运行 JavaScript fetch 的核心思路展开——因此你已经为更深入的实验做好了准备。
 
 有疑问或遇到卡点？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Crea gestore di risorse personalizzato in C# per il caricamento HTML
 url: /it/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea gestore di risorse personalizzato in C# per il caricamento HTML
 
 Se hai bisogno di **create custom resource handler** per file HTML, questa guida ti mostra esattamente come fare. Imparerai a intercettare immagini, CSS e altre risorse durante il caricamento di un documento HTML, usando `HTMLLoadOptions` e uno stream basato su memoria.
@@ -295,8 +291,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea HTML da stringa in C# – Guida al gestore di risorse personalizzato](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Gestore di risorse personalizzato in C# – Tutorial per convertire HTML in ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

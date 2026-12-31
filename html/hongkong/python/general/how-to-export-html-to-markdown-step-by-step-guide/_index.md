@@ -29,7 +29,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -49,10 +49,9 @@ schemas:
   - answer: 'Add `MarkdownFeatures.HEADING` to the feature list. Example: `include_features=[MarkdownFeatures.LINK,
       MarkdownFeatures.PARAGRAPH, MarkdownFeatures.HEADING]`.'
     question: What if I need to keep headings (`<h1>`, `<h2>`) as well?
-  - answer: 'No. Inline styles are stripped because Markdown has no native styling.
+  - answer: No. Inline styles are stripped because Markdown has no native styling.
       If you need to preserve styling, consider converting to HTML first, then using
       a CSS‑in‑Markdown approach, but that goes beyond simple **html to markdown conversion**.
-      --- ## Conclusion We’ve just walked through **how to export h'
     question: Does the converter handle inline CSS?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: 如何將 HTML 匯出為 Markdown – 步驟指南
 url: /zh-hant/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何將 HTML 匯出為 Markdown – 完整 Python 教學
 
@@ -85,7 +80,7 @@ url: /zh-hant/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 - 已在機器上安裝 Python 3.8 或更新版本。
 - 具備基本的命令列操作知識。
-- `aspose.html`（或類似）套件，提供 `HTMLDocument`、`MarkdownSaveOptions` 與 `MarkdownFeatures`。如果尚未安裝，可使用 `pip install aspose-html` 進行安裝。
+- `aspose.html`（或類似）套件，提供 `HTMLDocument`、`MarkdownSaveOptions` 與 `MarkdownFeatures`。如果尚未安裝，可使用 `pip install aspose-html-net` 進行安裝。
 
 > **Pro tip:** 如果你使用虛擬環境（強烈建議），請在安裝套件前先啟用它，以保持相依性整潔。
 
@@ -97,7 +92,7 @@ url: /zh-hant/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -185,7 +180,7 @@ html_doc = HTMLDocument("YOUR_DIRECTORY/sample.html", encoding="utf-8")
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys
@@ -261,8 +256,3 @@ A: 不會。內嵌樣式會被移除，因為 Markdown 本身沒有原生樣式�
 - [使用 Aspose.HTML 在 .NET 中將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

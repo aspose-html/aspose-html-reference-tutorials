@@ -10,10 +10,6 @@ url: /hu/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámok hozzáadása Aspose.HTML Java‑val – Haladó használat
 
 A modern webfejlesztésben a HTML kimenet megjelenésének finomhangolása óriási különbséget jelenthet az olvashatóságban és a professzionalizmusban. **Az Aspose.HTML for Java-val könnyedén hozzáadhat oldalszámokat, beállíthat margókat, és vezérelheti a dokumentum elrendezését** – mindezt anélkül, hogy elhagyná a Java környezetet. Ebben az útmutatóban több haladó szcenárión keresztül vezetünk végig, a margók testreszabásától a DOM‑változások megfigyeléséig, a HTML5 Canvas manipulálásáig, az űrlapok automatikus kitöltéséig és a PDF/XPS oldalméretek beállításáig.
@@ -113,7 +109,6 @@ A: Nem. Egyetlen Aspose.HTML for Java licenc lefedi az összes kimeneti formátu
 
 ## Haladó Aspose.HTML Java oktatóanyagok
 
-
 ### [HTML oldal margók testreszabása Aspose.HTML‑vel](./css-extensions-adding-title-page-number/)
 Ismerje meg, hogyan testreszabhatja az oldal margókat, adhat hozzá oldalszámokat és címeket HTML dokumentumokhoz az Aspose.HTML for Java használatával.
 ### [DOM Mutation Observer Aspose.HTML for Java‑val](./dom-mutation-observer-observing-node-additions/)
@@ -187,12 +182,6 @@ Ismerje meg, hogyan futtathat JavaScript kódot Java környezetben az Aspose.HTM
 **Tesztelve a következővel:** Aspose.HTML for Java 24.11  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
 ### [HTML kinyerése MHTML‑ből – Teljes Java útmutató](./extract-html-from-mhtml-complete-java-guide/)
 Ismerje meg, hogyan nyerhet ki HTML‑t MHTML fájlokból Java‑val az Aspose.HTML segítségével.
 
@@ -202,12 +191,6 @@ Ismerje meg, hogyan nyerhet ki HTML‑t MHTML fájlokból Java‑val az Aspose.H
 **Tesztelve a következővel:** Aspose.HTML for Java 24.11  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
 ### [Java-ban JavaScript végrehajtása – Teljes útmutató a Java-ból történő JS futtatáshoz](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Tanulja meg, hogyan hívhat meg és futtathat JavaScript kódot közvetlenül Java alkalmazásból az Aspose.HTML for Java segítségével.
 
@@ -216,12 +199,6 @@ Tanulja meg, hogyan hívhat meg és futtathat JavaScript kódot közvetlenül Ja
 **Legutóbb frissítve:** 2025-11-29  
 **Tesztelve a következővel:** Aspose.HTML for Java 24.11  
 **Szerző:** Aspose  
-
-
-
-
-
-
 
 ### [Java-ban a szkript végrehajtás engedélyezése – Teljes Aspose.HTML útmutató](./enable-script-execution-in-java-complete-aspose-html-guide/)
 Ismerje meg, hogyan engedélyezheti a Java-ban a JavaScript futtatását az Aspose.HTML segítségével, és használja ki a teljes funkcionalitást.
@@ -236,10 +213,3 @@ Ismerje meg, hogyan futtathat JavaScript kódot Java alkalmazásokban az Aspose.
 **Legutóbb frissítve:** 2025-11-29  
 **Tesztelve a következővel:** Aspose.HTML for Java 24.11  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

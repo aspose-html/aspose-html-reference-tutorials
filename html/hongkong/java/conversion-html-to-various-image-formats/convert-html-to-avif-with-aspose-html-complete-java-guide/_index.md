@@ -42,10 +42,6 @@ title: 使用 Aspose.HTML 將 HTML 轉換為 AVIF – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-avif-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 將 HTML 轉換為 AVIF – 完整 Java 教學
 
 有沒有想過 **將 HTML 轉換為 AVIF**，卻不想與命令列工具或不明來源的函式庫糾纏？你並不是唯一有此困擾的人。在本教學中，我們將一步步示範如何使用功能強大的 Aspose.HTML for Java API **將 HTML 轉換為 AVIF**，同時也會討論更廣泛的 **aspose html convert image** 任務。
@@ -209,15 +205,8 @@ for (File html : htmlFiles) {
 
 祝開發順利，若有任何問題歡迎留言討論！ 🚀
 
-![convert html to avif diagram](placeholder-image.png){alt="將 HTML 轉換為 AVIF 圖示"}
-
 ## 接下來該學什麼？
 
 - [Convert HTML to WebP – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

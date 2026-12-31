@@ -60,10 +60,6 @@ title: Πώς να δημιουργήσετε PDF από HTML σε Python χρη
 url: /el/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF από HTML σε Python χρησιμοποιώντας το Aspose.HTML
 
 Αν χρειάζεστε **να δημιουργήσετε PDF από HTML** σε ένα έργο Python, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα με το Aspose.HTML. Θα λάβετε μια ολοκληρωμένη, μονο‑κλήση λύση που μετατρέπει ένα αρχείο HTML σε PDF χωρίς ενδιάμεσα αρχεία, απαντώντας στην κοινή ερώτηση *πώς να μετατρέψετε HTML σε PDF* με καθαρό, έτοιμο για παραγωγή τρόπο.
@@ -94,7 +90,7 @@ url: /el/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-htm
 Πρώτα, προσθέστε το επίσημο πακέτο Aspose.HTML από το PyPI. Η βιβλιοθήκη περιλαμβάνει την κλάση `Converter` που χρησιμοποιείται σε όλο το tutorial.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Γιατί αυτό το βήμα;** Η εγκατάσταση του πακέτου εξασφαλίζει ότι έχετε το πιο πρόσφατο, πλήρως εξοπλισμένο API που υποστηρίζει **python convert HTML to PDF** με υψηλή πιστότητα απόδοση CSS, SVG και JavaScript.
@@ -198,7 +194,7 @@ Converter.convert(str(html_path), str(pdf_path), settings)
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.
@@ -264,8 +260,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

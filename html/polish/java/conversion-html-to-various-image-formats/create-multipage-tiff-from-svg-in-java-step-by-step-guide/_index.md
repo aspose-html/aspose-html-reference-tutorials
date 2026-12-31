@@ -23,10 +23,6 @@ title: Tworzenie wielostronicowego TIFF z SVG w Javie – Przewodnik krok po kro
 url: /pl/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wielostronicowego TIFF z SVG w Javie – Przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć wielostronicowy TIFF** z pliku SVG, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy potrzebują drukowalnego, bezstratnego dokumentu rozciągającego się na kilka stron. W tym przewodniku przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które pokazuje **jak przekonwertować SVG na TIFF**, załadować dokument SVG w Javie oraz skonfigurować wyjście, aby **tworzyć wielostronicowe pliki TIFF** z kompresją LZW.
@@ -161,8 +157,3 @@ Pokazaliśmy, jak **tworzyć wielostronicowy TIFF** z SVG przy użyciu Javy i As
 Gotowy na kolejny wyzwanie? Spróbuj przekonwertować cały folder SVG do jednego wielostronicowego TIFF, poeksperymentuj z różnymi schematami kompresji lub wypróbuj wyjście PDF, zamieniając `TiffConversionOptions` na `PdfConversionOptions`. Te same zasady się stosują, więc łatwo rozwiniesz ten wzorzec na inne formaty.
 
 Masz pytania lub napotkałeś nietypowy przypadek SVG? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

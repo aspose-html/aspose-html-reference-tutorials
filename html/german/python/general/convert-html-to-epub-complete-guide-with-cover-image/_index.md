@@ -44,10 +44,6 @@ title: HTML in EPUB konvertieren – Komplettanleitung mit Cover‑Bild
 url: /de/python/general/convert-html-to-epub-complete-guide-with-cover-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in EPUB konvertieren – Vollständige Anleitung mit Cover-Bild
 
 Haben Sie sich jemals gefragt, wie man **HTML in EPUB** konvertiert, ohne ein Dutzend Werkzeuge zu durchsuchen? Sie sind nicht allein. Viele Entwickler benötigen eine zuverlässige Methode, um Webseiten oder statische HTML‑Dateien in ordentlich formatierte E‑Books zu verwandeln, und sie wollen auch ein ansprechendes Cover‑Bild, damit die Datei professionell aussieht.  
@@ -204,7 +200,6 @@ Viel Spaß beim Erstellen von E‑Books! 🚀
 
 ![Diagramm, das den Workflow der Konvertierung von HTML zu EPUB zeigt, von der Quell‑HTML bis zur EPUB‑Ausgabe mit optionalem Cover‑Bild](convert-html-to-epub-workflow.png)
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -212,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man EPUB mit Java in PDF konvertiert – Verwendung von Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [EPUB in PDF und Bilder konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose HTML Java – Tutorial zum Konvertieren von EPUB zu XPS](/html/english/java/conversion-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

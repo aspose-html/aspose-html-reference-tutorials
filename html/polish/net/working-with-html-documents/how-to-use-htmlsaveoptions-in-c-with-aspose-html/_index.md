@@ -60,10 +60,6 @@ title: Jak używać HtmlSaveOptions w C# z Aspose.HTML
 url: /pl/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać HtmlSaveOptions w C# z Aspose.HTML
 
 Jeśli potrzebujesz kontrolować sposób, w jaki Aspose.HTML zapisuje dokument HTML, **poznanie HtmlSaveOptions jest niezbędne**. Ten tutorial pokazuje krok po kroku, jak używać HtmlSaveOptions, aby włączyć pogrubione i kursywne style czcionek internetowych podczas zapisywania dokumentu.
@@ -298,17 +294,10 @@ Od tego momentu możesz eksplorować inne właściwości `HtmlSaveOptions`, taki
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak zapisać HTML przy użyciu Aspose.Html – Kompletny przewodnik C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Jak używać Aspose do renderowania HTML do PNG w C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

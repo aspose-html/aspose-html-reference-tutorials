@@ -7,12 +7,7 @@ weight: 10
 url: /ar/net/html-document-manipulation/load-html-doc-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستندات HTML بشكل غير متزامن في .NET باستخدام Aspose.HTML
-
 
 في المشهد الرقمي الحالي، يعد إنشاء مستندات HTML ومعالجتها متطلبًا أساسيًا للعديد من تطبيقات البرامج. يعد Aspose.HTML for .NET أداة قوية تتيح للمطورين العمل مع مستندات HTML دون عناء. في هذا الدليل التفصيلي، سنستكشف كيفية استيراد المساحات الأساسية اللازمة، وسنقدم أمثلة متعددة، ونقوم بتقسيم كل منها إلى خطوات يمكن إدارتها.
 
@@ -157,9 +152,3 @@ document.Navigate(dataDir + "input.html");
 ### س5: أين يمكنني الحصول على المساعدة والدعم لـ Aspose.HTML لـ .NET؟
 
  أ5: يمكنك العثور على مجتمع من المستخدمين والخبراء على[منتدى اسبوس](https://forum.aspose.com/) لطرح الأسئلة والحصول على الدعم.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

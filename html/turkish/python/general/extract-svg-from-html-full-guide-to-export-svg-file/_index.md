@@ -30,10 +30,6 @@ title: HTML'den SVG Çıkarma – SVG Dosyasını Dışa Aktarma İçin Tam Kıl
 url: /tr/python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den SVG Çıkarma – SVG Dosyasını Dışa Aktarma İçin Tam Kılavuz
 
 Hiç **extract svg from html** yapmanız gerektiğinde hangi API çağrılarının temiz, bağımsız bir dosya sunduğundan emin olamıyor muydunuz? Yalnız değilsiniz. Birçok web‑otomasyon projesinde SVG, bir sayfanın içinde gizli bir şekilde bulunur ve orijinal stilini koruyarak dışarı çıkarmak biraz kafa karıştırıcı olabilir.  
@@ -170,18 +166,10 @@ Bu küçük değişiklik, **export svg file** işlemini toplu olarak yapmanızı
 
 Aşağıda, ExtendScript Toolkit penceresine yapıştırıp çalıştırabileceğiniz tam script yer alıyor. `YOUR_DIRECTORY` kısmını HTML dosyanızın bulunduğu klasörle değiştirin.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece ek API özelliklerini kavrayabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Aspose.HTML for Java'da SVG Belgesini Kaydet](/html/english/java/saving-html-documents/save-svg-document/)
 - [Aspose.HTML for Java ile SVG'yi XPS'ye Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML for Java ile SVG'den PDF Oluştur](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

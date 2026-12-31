@@ -23,10 +23,6 @@ title: HTML konvertálása Markdown-re Java-ban – Az eredeti formázás megőr
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-preserve-original-formattin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown-re Java‑ban – Az eredeti formázás megőrzése
 
 Szükséged volt már **HTML‑t Markdown‑re konvertálni**, de aggódtál, hogy elvesznek a szóközök, táblázatok vagy beágyazott címkék? Nem vagy egyedül. Sok fejlesztő ütközik ebbe a problémába, amikor egy weboldal tartalmát egy tiszta, verzió‑kezelés‑barát formátumba akarja átvinni. A jó hír? Néhány Java‑sor és az Aspose HTML segítségével **markdown fájlt generálhatsz**, amely pontosan úgy néz ki, mint a forrás, a whitespace‑tel együtt.
@@ -199,8 +195,3 @@ A következő lépések lehetnek:
 - Ennek a megközelítésnek a kombinálása egy CI/CD lépéssel, amely automatikusan frissíti a dokumentációt, amikor a forrás HTML változik.
 
 Kísérletezz nyugodtan, és hagyj egy megjegyzést, ha elakadnál. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

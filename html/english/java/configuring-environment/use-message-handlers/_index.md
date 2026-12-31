@@ -14,10 +14,6 @@ keywords:
 - handle broken links java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PNG Conversion with Aspose.HTML Message Handlers in Java
 
 ## Introduction to HTML to PNG Conversion
@@ -157,10 +153,3 @@ A: The code works with Aspose.HTML for Java 22.10 and later.
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.HTML for Java 24.11  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

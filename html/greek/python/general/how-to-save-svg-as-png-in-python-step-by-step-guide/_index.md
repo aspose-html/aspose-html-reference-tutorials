@@ -52,10 +52,6 @@ title: Πώς να αποθηκεύσετε SVG ως PNG σε Python – οδη�
 url: /el/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε SVG ως PNG σε Python – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **αποθήκευση SVG ως PNG** γρήγορα, αυτός ο οδηγός σας παρέχει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να **μετατρέψετε SVG σε PNG**, να ορίσετε προαιρετικές παραμέτρους εξαγωγής και να εκτελέσετε το script σε οποιαδήποτε πλατφόρμα που υποστηρίζει Python.  
@@ -80,7 +76,7 @@ url: /el/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 Εγκαταστήστε τη βιβλιοθήκη με pip πριν ξεκινήσετε:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Συμβουλή:** Αν προτιμάτε μια ελαφρύτερη εξάρτηση, το `cairosvg` προσφέρει επίσης `svg2png`, αλλά το API που εμφανίζεται εδώ ταιριάζει με το αρχικό απόσπασμα και λειτουργεί τόσο για απλά όσο και για σύνθετα SVG.
@@ -238,17 +234,10 @@ Image size: (800, 600) (pixels), mode: RGB
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Convert SVG to PNG in Python – Complete Step‑by‑Step Guide](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

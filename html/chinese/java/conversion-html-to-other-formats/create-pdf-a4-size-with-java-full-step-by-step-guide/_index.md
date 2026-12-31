@@ -44,10 +44,8 @@ schemas:
   - answer: Set `conversionOptions.setPdfStandard(PdfStandard.PDF_A_1B);` before conversion.
       This ensures the output meets archival standards.
     question: What about PDF/A compliance?
-  - answer: 'Use `conversionOptions.getFontSettings().setEmbedFonts(true);`. This
-      guarantees that custom fonts appear the same on any machine. --- ## Wrap‑Up:
-      What We Achieved We’ve just **create pdf a4 size** from an HTML source using
-      a concise Java program. The tutorial covered: - Adding the Aspose.HTML depend'
+  - answer: Use `conversionOptions.getFontSettings().setEmbedFonts(true);`. This guarantees
+      that custom fonts appear the same on any machine.
     question: Is there a way to embed fonts?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: 使用 Java 创建 A4 大小 PDF – 完整分步指南
 url: /zh/java/conversion-html-to-other-formats/create-pdf-a4-size-with-java-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Java 创建 A4 大小 PDF – 完整分步指南
 
@@ -307,8 +301,3 @@ A: 使用 `conversionOptions.getFontSettings().setEmbedFonts(true);`。这样可
 - [在 Java 中将 HTML 转换为 PDF – 带页面尺寸设置的分步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [使用 Aspose.HTML for Java 调整 PDF 页面尺寸](/html/english/java/advanced-usage/adjust-pdf-page-size/)
 - [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

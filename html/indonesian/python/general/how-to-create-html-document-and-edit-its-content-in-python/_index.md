@@ -56,10 +56,6 @@ title: Cara membuat dokumen HTML dan mengedit isinya di Python
 url: /id/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen html dan mengedit isinya dengan Python
 
 Jika Anda perlu **create html document** dari awal dan mengubah elemennya secara programatis, panduan ini menunjukkan cara melakukannya. Anda akan melihat skrip singkat yang dapat dijalankan yang membuat file, memilih paragraf dengan selector CSS, memperbarui teks, dan menulis hasilnya kembali ke disk.
@@ -226,17 +222,10 @@ Anda kini tahu cara **create html document**, menggunakan kueri **select element
 
 Selanjutnya, jelajahi topik terkait seperti **how to edit html** menggunakan ekspresi XPath, menghasilkan halaman HTML lengkap dengan Jinja2, atau mengotomatisasi pemrosesan batch banyak file. Masing‑masing topik tersebut membangun di atas langkah‑langkah inti yang ditunjukkan di sini dan memperluas toolkit Anda untuk manipulasi HTML secara programatis.
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

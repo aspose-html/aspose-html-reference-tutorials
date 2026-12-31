@@ -51,10 +51,6 @@ title: String'den HTMLDocument Oluştur – Tam Python Rehberi
 url: /tr/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # String'den HTMLDocument Oluşturma – Tam Python Kılavuzu
 
 Dosya sistemine dokunmadan **create HTMLDocument from string** nasıl yapılacağını hiç merak ettiniz mi? Birçok otomasyon betiğinde ham HTML alırsınız – belki bir API'den ya da bir şablon motorundan – ve bunu gerçek bir belge gibi işlemelisiniz. İyi haber? Bu string'den doğrudan bir `HTMLDocument` nesnesi oluşturabilir, **inline SVG in HTML** gömebilir ve ardından her şeyi tek bir çağrı ile kaydedebilirsiniz.  
@@ -252,8 +248,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java için Aspose.HTML'de HTML Belgesini Dosyaya Kaydet](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Java için Aspose.HTML'de SVG Belgeleri Oluşturma ve Yönetme](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Java için Aspose.HTML'de String'den HTML Belgeleri Oluşturma](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,10 @@ schemas:
   - answer: Yes, but it’s unnecessary. The first successful call registers the license
       globally; subsequent calls simply overwrite the existing registration.
     question: Can I use `set_license` multiple times in the same process?
-  - answer: 'Include the license file in the deployment package and reference it with
+  - answer: Include the license file in the deployment package and reference it with
       an absolute path derived from the function’s temporary directory (`/tmp` on
       Lambda). Ensure the runtime has write permissions if you extract the file at
-      startup. ## Next steps Now that you’ve mastered the **set_license method a'
+      startup.
     question: What if I’m deploying to Azure Functions or AWS Lambda?
   type: FAQPage
 tags:
@@ -46,10 +46,6 @@ tags:
 title: set_license 메서드 Aspose HTML – Python에서 Aspose.HTML 활성화 방법
 url: /ko/python/general/set-license-method-aspose-html-how-to-activate-aspose-html-i/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # set_license method aspose html – Aspose.HTML을 Python에서 활성화
 
@@ -96,7 +92,7 @@ brew install --cask dotnet-sdk   # macOS
 sudo apt-get install dotnet-sdk-6.0   # Ubuntu
 
 # Install the Python wrapper
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Why this step?* The wrapper depends on the .NET runtime; without it, the `License` class cannot be instantiated, and you’ll receive a `PlatformNotSupportedException`.
@@ -285,8 +281,6 @@ Running the script prints “Aspose.HTML license applied.” followed by “PDF 
 **예상 결과:**  
 스크립트를 실행하면 “Aspose.HTML license applied.”가 출력되고 이어서 “PDF saved to hello_aspose.pdf”가 표시됩니다. PDF를 열면 “Evaluation” 워터마크 없이 제목과 본문이 정상적으로 표시됩니다.
 
-## Frequently asked questions (FAQ)
-
 ## 자주 묻는 질문 (FAQ)
 
 **Q: Do I need a separate license for each operating system?**  
@@ -343,8 +337,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
 - [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

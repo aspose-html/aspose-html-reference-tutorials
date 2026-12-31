@@ -33,10 +33,6 @@ title: Seletor CSS para botão não desativado – Guia de Análise HTML em Java
 url: /pt/java/css-html-form-editing/css-selector-not-disabled-button-java-html-parsing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # css selector not disabled button – Tutorial Completo de Análise de HTML em Java
 
 Já se perguntou como **css selector not disabled button** enquanto você está analisando um arquivo HTML em Java? Você não é o único coçando a cabeça sobre isso. Seja construindo um web‑scraper, testando componentes de UI, ou apenas precisando extrair dados de uma página estática, dominar tanto XPath quanto seletores CSS em Java é um verdadeiro aumento de produtividade.
@@ -186,8 +182,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como adicionar CSS – CSS inline a documentos HTML no Aspose.HTML para Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Como editar CSS - Edição avançada de CSS externo com Aspose.HTML para Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Criar documento html java com CSS interno usando Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링 – Aspose.HTML와 함께하는 완전 
 url: /ko/net/rendering-html-documents/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링 – Aspose.HTML 완전 가이드
 
 HTML을 PNG로 **렌더링**해야 할 때, 어느 라이브러리가 선명한 결과를 제공할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 보고서, 썸네일, 이메일 미리보기 등을 위해 실시간 웹페이지를 스냅샷하려 할 때 이 문제에 부딪힙니다.  
@@ -198,8 +194,3 @@ Aspose.HTML은 `@font-face`로 참조된 웹 폰트를 자동으로 로드합니
 - 여러 렌더링을 하나의 스프라이트 시트로 결합해 UI 에셋 파이프라인에 활용하세요.
 
 질문이 있거나 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

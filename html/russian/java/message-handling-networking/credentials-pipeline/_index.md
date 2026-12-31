@@ -76,10 +76,6 @@ url: /ru/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрабатывать учетные данные в Aspose.HTML для Java
 
 ## Введение
@@ -197,11 +193,3 @@ document.dispose();
 - [Загрузка HTML‑документов с учётными данными в .NET с Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Загрузка HTML по URL в .NET с Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Асинхронная загрузка HTML‑документов в .NET с Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

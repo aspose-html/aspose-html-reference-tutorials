@@ -51,10 +51,6 @@ title: Πώς να μετατρέψετε HTML σε PDF σε Python χρησιμ
 url: /el/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε HTML σε PDF σε Python χρησιμοποιώντας το Aspose.HTML
 
 Αν χρειάζεστε **γρήγορη και αξιόπιστη μετατροπή HTML σε PDF**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε Python. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε τα απλά βήματα για **να μετατρέψετε ένα έγγραφο HTML σε PDF** χωρίς να φύγετε από το περιβάλλον ανάπτυξής σας. Είτε δημιουργείτε μια υπηρεσία αναφορών είτε αυτοματοποιείτε τη δημιουργία τιμολογίων, η λύση λειτουργεί για οποιοδήποτε τοπικό αρχείο HTML.
@@ -102,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Το πακέτο περιλαμβάνει εγγενή δυαδικά αρχεία, επομένως η πρώτη εγκατάσταση μπορεί να διαρκέσει λίγα δευτερόλεπτα.*  
@@ -181,7 +177,7 @@ Converter.convert(input_path, output_path, options)
 |----------|-------|----------|
 | Οι εικόνες δεν εμφανίζονται | Σχετικές διαδρομές `src` που δείχνουν εκτός του φακέλου εργασίας | Χρησιμοποιήστε απόλυτες διαδρομές ή αντιγράψτε τα αρχεία στο ίδιο φάκελο με το HTML |
 | Τα στυλ CSS λείπουν | Η εξωτερική διεύθυνση του stylesheet μπλοκάρεται από firewall | Κατεβάστε το stylesheet τοπικά και αναφέρετέ το με σχετική διαδρομή |
-| Ο Converter ρίχνει `ImportError` | Το Aspose.HTML δεν είναι εγκατεστημένο στο τρέχον περιβάλλον | Εκτελέστε ξανά `pip install aspose-html` μέσα στο ενεργό εικονικό περιβάλλον |
+| Ο Converter ρίχνει `ImportError` | Το Aspose.HTML δεν είναι εγκατεστημένο στο τρέχον περιβάλλον | Εκτελέστε ξανά `pip install aspose-html-net` μέσα στο ενεργό εικονικό περιβάλλον |
 | Το PDF είναι μεγαλύτερο από το αναμενόμενο | Οι ενσωματωμένες γραμματοσειρές δεν έχουν υποσύνολο | Ορίστε `options.embed_fonts = False` αν χρειάζεστε μόνο τις τυπικές γραμματοσειρές |
 
 **Pro tip:** Όταν μετατρέπετε πολλά αρχεία σε batch, τυλίξτε την κλήση μετατροπής σε μπλοκ `try / except` για να καταγράφετε αποτυχίες χωρίς να διακόπτεται η όλη διαδικασία.
@@ -213,8 +209,6 @@ for html_file in html_files:
 
 Στη συνέχεια, εξερευνήστε συναφή θέματα όπως **μετατροπή εγγράφου HTML σε PDF με προσαρμοσμένες κεφαλίδες/υποσέλιδα**, **ενσωμάτωση PDF σε συνημμένα email**, ή **χρήση των δυνατοτήτων HTML‑to‑DOCX του Aspose.HTML**. Πειραματιστείτε με διαφορετικές διατάξεις CSS, μεγάλους πίνακες δεδομένων και δυναμικά διαγράμματα για να δείτε πώς ο μετατροπέας διατηρεί την πιστότητα σε ποικίλο περιεχόμενο. Καλή προγραμματιστική!
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="παράδειγμα μετατροπής html σε pdf"}
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
@@ -222,8 +216,3 @@ for html_file in html_files:
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Converter HTML para Markdown em Python – Guia Completo Passo a Passo
 url: /pt/python/general/convert-html-to-markdown-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # converter html para markdown python – Guia Completo Passo a Passo
 
 Já precisou **convert html to markdown python** mas não tinha certeza de qual biblioteca poderia fazer isso sem uma montanha de dependências? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao tentar encaminhar a saída HTML de um web scraper ou de um CMS diretamente para um gerador de site estático.
@@ -69,14 +65,12 @@ Também abordaremos alguns cenários “e se”, como personalizar a pasta de sa
 
 É só isso. Sem pacotes pip extras, sem flags complicados de linha de comando. Vamos começar.
 
-![exemplo de converter html para markdown python](https://example.com/image.png "exemplo de converter html para markdown python")
-
 ## converter html para markdown python – Configurando o Ambiente
 
 Primeiro de tudo: instale o pacote Aspose.HTML. Abra um terminal e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O instalador baixa os binários principais e o wrapper Python, de modo que você já pode importar a biblioteca no seu script.
@@ -250,8 +244,3 @@ Se você encontrou algum problema ou tem ideias para expandir este guia (por exe
 - [Converter HTML para Markdown em Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

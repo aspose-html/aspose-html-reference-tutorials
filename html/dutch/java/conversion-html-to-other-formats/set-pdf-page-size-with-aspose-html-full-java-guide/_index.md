@@ -25,10 +25,6 @@ title: PDF-paginagrootte instellen met Aspose HTML – Volledige Java-gids
 url: /nl/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-paginaformaat instellen met Aspose HTML – Volledige Java‑gids
 
 Heb je ooit **PDF-paginaformaat** moeten instellen bij het omzetten van een live webpagina naar een afdrukbaar document? Je bent niet de enige—ontwikkelaars worstelen voortdurend met marges, DPI en paginadimensies wanneer ze **webpagina naar PDF converteren** voor rapporten, facturen of archivering.  
@@ -205,8 +201,3 @@ Vanaf hier kun je experimenteren met het toevoegen van headers/footers, watermer
 Heb je meer vragen over **aspose html to pdf** of heb je hulp nodig bij een specifiek randgeval? Laat een reactie achter of raadpleeg de officiële Aspose‑documentatie voor diepere duiken. Veel programmeerplezier, en moge je PDF’s altijd exact renderen zoals je je voorstelt!  
 
 ![Set PDF page size illustration](set-pdf-page-size.png "Set PDF page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

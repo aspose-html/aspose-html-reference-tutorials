@@ -25,10 +25,6 @@ title: πώς να αναζητήσετε html – Οδηγός Java για τη
 url: /el/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αναζητήσετε html – Οδηγός Java για Εύρεση Κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναζητήσετε html** αρχεία από μια εφαρμογή Java; Σε αυτό το σεμινάριο θα σας καθοδηγήσουμε στη φόρτωση ενός εγγράφου HTML, στην αναζήτηση κειμένου σε HTML και στην εξαγωγή των θέσεων κάθε αντιστοίχισης — όλα με το Aspose HTML for Java. Είτε χρειάζεστε να βρείτε μια μόνο λέξη είτε να εκτελέσετε ένα ερώτημα **search text case insensitive**, τα παρακάτω βήματα καλύπτουν τις ανάγκες σας.
@@ -135,8 +131,3 @@ Found 3 occurrences:
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε τον σκληρά κωδικοποιημένο όρο με μια συμβολοσειρά που παρέχει ο χρήστης, ή συνδυάστε τα αποτελέσματα με μια ρουτίνα επισήμανσης που εισάγει ετικέτες `<mark>` πίσω στο DOM. Μπορείτε επίσης να εξερευνήσετε τη μέθοδο `replaceText` της βιβλιοθήκης για μαζικές ενημερώσεις — χρήσιμη για αυτοματοποίηση SEO ή εργασίες μετεγκατάστασης περιεχομένου.
 
 Αν σας άρεσε αυτός ο οδηγός, ρίξτε μια ματιά στα άλλα μας σεμινάρια σχετικά με θέματα **load html document java**, όπως η απόδοση HTML σε PDF ή η εξαγωγή εικόνων από μια σελίδα. Καλή προγραμματιστική, και εύχομαι οι αναζητήσεις σας πάντα να επιστρέφουν τα αναμενόμενα αποτελέσματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Tạo HTMLDocument từ Chuỗi – Hướng Dẫn Python Toàn Diện
 url: /vi/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTMLDocument từ Chuỗi – Hướng Dẫn Python Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo HTMLDocument từ string** mà không cần chạm tới hệ thống tệp trước không? Trong nhiều script tự động, bạn sẽ nhận được HTML thô – có thể từ một API hoặc một engine template – và cần xử lý nó như một tài liệu thực. Tin tốt là gì? Bạn có thể khởi tạo một đối tượng `HTMLDocument` trực tiếp từ chuỗi đó, nhúng một **inline SVG trong HTML**, và sau đó lưu mọi thứ chỉ bằng một lệnh.
@@ -252,8 +248,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Lưu tài liệu HTML vào tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Tạo và quản lý tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

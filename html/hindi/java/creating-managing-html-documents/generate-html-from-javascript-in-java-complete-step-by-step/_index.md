@@ -26,10 +26,6 @@ title: जावा में जावास्क्रिप्ट से HTM
 url: /hi/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate HTML from JavaScript – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **generate HTML from JavaScript** को शुद्ध Java वातावरण में चलाते हुए जेनरेट करने की ज़रूरत पड़ी है? शायद आप एक हेडलेस स्क्रैपर, एक PDF जेनरेटर बना रहे हैं, या बस बिना ब्राउज़र खोले एक स्निपेट का परीक्षण करना चाहते हैं। इस ट्यूटोरियल में हम ठीक यही करेंगे—Aspose.HTML for Java का उपयोग करके एक async स्क्रिप्ट चलाएँगे, JSON फ़ेच करेंगे, और फिर **save HTML document Java**‑स्टाइल में सहेजेंगे।  
@@ -246,8 +242,3 @@ Error: <error message>
 - इस फ्लो को एक वेब‑सर्विस में इंटीग्रेट करें जो प्री‑रेंडर्ड HTML स्नैपशॉट्स लौटाता है।
 
 इसे आज़माएँ, टाइमआउट को समायोजित करें, API एंडपॉइंट बदलें, या CSS जोड़ें—आपकी संभावनाएँ केवल आपकी कल्पना तक सीमित हैं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

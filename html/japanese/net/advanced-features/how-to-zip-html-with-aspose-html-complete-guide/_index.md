@@ -22,10 +22,6 @@ title: Aspose HTMLでHTMLをZIPする方法 – 完全ガイド
 url: /ja/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML を使用した HTML の ZIP 圧縮 – 完全ガイド
 
 HTML とそれが参照するすべての画像、CSS ファイル、スクリプトを **zip** したくなったことはありませんか？オフラインヘルプシステム用のダウンロードパッケージを作成しているか、静的サイトを単一ファイルとして配布したいだけかもしれません。どちらにせよ、**HTML を zip する方法** を学んでおくことは .NET 開発者のツールボックスにある便利なスキルです。
@@ -244,8 +240,3 @@ Aspose.HTML、**カスタム リソース ハンドラ**、そして .NET の `Z
 静的サイトの zip パッケージ作成、ドキュメントバンドルのエクスポート、オフラインバックアップの自動化など、数行の C# で実現できます。  
 
 何か独自のアイデアや工夫があればコメントで共有してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

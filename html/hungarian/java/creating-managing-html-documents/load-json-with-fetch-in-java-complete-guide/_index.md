@@ -53,10 +53,6 @@ title: JSON betöltése Fetch segítségével Java‑ban – Teljes útmutató
 url: /hu/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON betöltése fetch‑szel – Teljes Java útmutató
 
 Gondoltad már, hogyan **load JSON with fetch** miközben egy tiszta Java alkalmazáson belül maradsz? Nem vagy egyedül. Sok fejlesztő akad el, amikor modern REST végponthoz kell hívást indítania, de nem akar nehéz HTTP kliens könyvtárat belevinni. A jó hír? Kihasználhatod a böngésző‑szerű `HTMLDocument` osztály erejét, elindíthatsz egy JavaScript motorot, és hagyhatod, hogy a `fetch` végezze a nehéz munkát — mindezt Java‑ból.
@@ -269,8 +265,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan futtass JavaScript-et Java-ban – Teljes útmutató](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Hogyan kérdezz le HTML-t Java-ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

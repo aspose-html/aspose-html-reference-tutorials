@@ -73,10 +73,6 @@ title: 'Cómo funciona la conversión de html a pdf en Java: establecer el tama�
 url: /es/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PDF en Java – guía completa
 
 Si necesitas **html to pdf java** rápidamente y deseas un control total sobre el documento resultante, estás en el lugar correcto. En este tutorial verás cómo Aspose.HTML for Java te permite establecer el tamaño de página PDF, incrustar fuentes personalizadas, subir la DPI a 300 dpi, e incluso añadir protección con contraseña—todo con solo unas pocas líneas de código. Al final tendrás un fragmento reutilizable que encaja en cualquier compilación Maven o Gradle, y comprenderás el “por qué” de cada configuración para que puedas adaptarla a proyectos del mundo real.
@@ -260,7 +256,6 @@ Reutiliza una única instancia de `PdfSaveOptions` para evitar la creación inne
 
 ## Resumen visual
 
-![ejemplo de conversión de html a pdf](https://example.com/images/convert-html-to-pdf.png "ejemplo de conversión de html a pdf")
 [ejemplo de conversión de html a pdf](https://example.com/images/convert-html-to-pdf.png "ejemplo de conversión de html a pdf")
 
 *La imagen muestra una vista lado a lado del HTML original y el PDF generado.*
@@ -298,9 +293,3 @@ Ahora tienes una receta completa y lista para producción para la conversión **
 - [Convertir HTML a PDF Java – Configurando el entorno en Aspose.HTML](/html/java/configuring-environment/)
 - [Establecer tamaño de página PDF con Aspose Html Guía completa Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Añadir números de página con Aspose.HTML Java – Uso avanzado](/html/java/advanced-usage/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

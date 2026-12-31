@@ -25,10 +25,6 @@ title: Сохранить веб‑страницу в ZIP с помощью Asp
 url: /ru/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить веб‑страницу в ZIP с Aspose.HTML – Полный C#‑урок
 
 Нужно **сохранить веб‑страницу в zip** для офлайн‑архивирования, автоматического тестирования или просто отправки снимка сайта? Вы не одиноки. В этом руководстве мы пройдемся по тому, как **преобразовать URL в zip**, **экспортировать HTML в zip**, а также **скачать веб‑страницу как zip** с помощью нескольких чистых строк C#.  
@@ -211,8 +207,3 @@ Console.WriteLine("✅ Webpage saved as ZIP! Check 'result.zip' in your project 
 
 - **Повторно используйте `ZipHandler`** при обработке множества страниц в пакете; просто сбрасывайте базовый `MemoryStream` между запусками.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

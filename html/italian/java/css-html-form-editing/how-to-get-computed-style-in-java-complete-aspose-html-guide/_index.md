@@ -25,10 +25,6 @@ title: Come ottenere lo stile calcolato in Java – Guida completa ad Aspose.HTM
 url: /it/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ottenere lo stile calcolato in Java – Guida completa a Aspose.HTML
 
 Ti sei mai chiesto **come ottenere lo stile calcolato** per un nodo DOM quando lavori con Java? Forse stai creando un generatore di PDF, un web‑scraper, o hai semplicemente bisogno di convalidare l’aspetto finale di una pagina—qualunque sia il caso, avrai bisogno dei valori CSS esatti dopo che la cascata è stata eseguita.  
@@ -244,8 +240,3 @@ Successivamente, potresti voler esplorare:
 - Combinare Aspose.HTML con la conversione PDF per incorporare contenuti stilizzati direttamente nei PDF.
 
 Provalo, modifica il selettore, recupera diverse proprietà e osserva come i valori calcolati si adattano. Buon coding, e sentiti libero di lasciare un commento se incontri problemi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak załadować HTML w Javie – Przewodnik krok po kroku
 url: /pl/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować HTML w Javie – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak ładować HTML** w aplikacji Java, nie tracąc przy tym włosów? Nie jesteś jedyny. Większość programistów napotyka trudności, gdy muszą odczytać statyczną stronę, wyciągnąć kilka linków lub policzyć, ile obrazków się na niej znajduje. Dobra wiadomość? Dzięki Aspose.HTML możesz zrobić to wszystko — i jeszcze więcej — w zaledwie kilku linijkach kodu.
@@ -39,8 +35,6 @@ W tym tutorialu przejdziemy przez ładowanie pliku HTML, wybieranie elementów p
 - Przykładowy plik HTML (`sample.html`) umieszczony w folderze, do którego możesz odwołać się, np. `C:/myproject/resources/`.
 
 Jeśli czujesz się komfortowo w podstawowym IDE, takim jak IntelliJ IDEA lub Eclipse, jesteś gotowy. W przeciwnym razie wystarczy prosta komenda `javac`/`java` w wierszu poleceń.
-
-![how to load html example](placeholder.png){alt="jak załadować html"}
 
 ## Jak ładować HTML i uzyskać dostęp do jego zawartości
 
@@ -198,8 +192,3 @@ Omówiliśmy **jak ładować HTML** przy użyciu Aspose.HTML, pokazaliśmy **wyb
 Gotowy na kolejny krok? Spróbuj dodać procedurę, która przepisuje każdy atrybut `src`, aby wskazywał na CDN, lub zbuduj mały generator mapy witryny, który przechodzi przez DOM w głąb. Niebo jest granicą, gdy opanujesz podstawy.
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim, zostaw komentarz z własnym przypadkiem użycia lub odkryj inne funkcje manipulacji HTML od Aspose, takie jak konwersja do PDF czy generowanie zrzutów ekranu. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

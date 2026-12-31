@@ -57,10 +57,6 @@ title: How to embed images in HTML to Markdown conversion using Python
 url: /python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed images in HTML to Markdown conversion using Python
 
 If you need to **how to embed images** while converting an HTML file to Markdown, this tutorial gives you a complete, ready‑to‑run solution. Using Aspose.HTML for Python you can convert HTML to Markdown, embed every image as a Base64 string, and save the result with a single call.
@@ -69,12 +65,10 @@ Embedding images as Base64 eliminates external file dependencies, which is espec
 
 > **Prerequisites**  
 > • Python 3.8+ installed  
-> • `aspose.html` package (`pip install aspose-html`)  
+> • `aspose.html` package (`pip install aspose-html-net`)  
 > • A local HTML file (`sample.html`) that contains at least one `<img>` tag  
 
 By the end of this guide you will be able to run a script that produces `embedded_images.md`, a Markdown file with every image already embedded as a Base64 data URI.
-
-![How to embed images in HTML to Markdown conversion using Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot showing how to embed images in HTML to Markdown conversion using Python"}
 
 ## How to embed images in HTML to Markdown conversion
 
@@ -231,17 +225,10 @@ From here you can:
 
 Feel free to adapt the code for other languages supported by Aspose.HTML (C#, Java, etc.) or integrate it into a CI pipeline that generates documentation from HTML sources. Happy converting!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose.HTML를 사용하여 Java에서 HTML 요소 생성 방법
 url: /ko/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.HTML을 사용하여 HTML 요소 만들기
 
 Java 애플리케이션에서 **HTML 요소를 만들**어야 할 경우, 이 가이드는 완전하고 실행 가능한 솔루션을 보여줍니다. **단락을 추가**하고, 텍스트를 설정하고, Aspose.HTML을 사용하여 기존 HTML 파일의 **요소를 body에 추가**하는 방법을 확인할 수 있습니다.  
@@ -176,8 +172,3 @@ public class DomManipulation {
 - [Java로 새 HTML 요소 만들기 – 전체 Aspose.HTML 가이드](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [Java에서 body에 자식 추가 – 전체 Aspose.HTML 튜토리얼](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [DOM 변이 관찰자를 사용한 Aspose.HTML for Java에서 Body에 요소 추가](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

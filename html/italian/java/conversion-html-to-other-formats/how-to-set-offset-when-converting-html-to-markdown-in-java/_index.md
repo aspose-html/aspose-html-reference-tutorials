@@ -22,10 +22,6 @@ title: Come impostare l'offset durante la conversione da HTML a Markdown in Java
 url: /it/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare l'offset durante la conversione da HTML a Markdown in Java
 
 Ti sei mai chiesto **come impostare l'offset** in modo che i tuoi titoli siano allineati perfettamente dopo aver *convertito HTML in markdown*? Non sei solo. Molti sviluppatori incontrano un problema quando il Markdown generato inizia con `#` invece di `##`, soprattutto se l'HTML di origine utilizza già titoli di livello superiore. In questo tutorial percorreremo l'intero processo—caricamento di un file HTML, regolazione dell'offset del livello dei titoli, conversione e, infine, **salvataggio del file markdown**.
@@ -49,8 +45,6 @@ Se li hai già, ottimo—passiamo oltre. Altrimenti, aggiungi la seguente dipend
 ```
 
 > **Consiglio:** Aspose offre una licenza di prova gratuita; potrai sostituire la chiave commerciale in seguito senza modificare il codice.
-
-![Come impostare l'offset nella conversione da HTML a Markdown](https://example.com/placeholder-image.png "come impostare l'offset")
 
 ## Come impostare l'offset nel processo di conversione
 
@@ -178,8 +172,3 @@ Ognuno di questi argomenti estende naturalmente il flusso di lavoro *html to mar
 ### TL;DR
 
 Abbiamo coperto **come impostare l'offset** usando `MarkdownSaveOptions`, mostrato un esempio completo di *convert html to markdown* e illustrato come **salvare il file markdown** in modo sicuro. Seguendo questi passaggi potrai trasformare affidabilmente contenuti HTML in Markdown pulito e gerarchicamente corretto direttamente da Java. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

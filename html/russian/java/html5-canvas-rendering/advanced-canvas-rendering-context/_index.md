@@ -85,10 +85,6 @@ url: /ru/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать градиент на Canvas с помощью Aspose.HTML for Java
 
 ## Введение
@@ -233,15 +229,8 @@ document.renderTo(device);
 **Тестировано с:** Aspose.HTML for Java (последний релиз)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Конвертировать HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Создать PDF из Canvas с помощью Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Как использовать Aspose.HTML for Java — Мастерство рендеринга HTML5 Canvas](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

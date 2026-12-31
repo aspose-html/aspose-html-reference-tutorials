@@ -26,10 +26,6 @@ title: EPUB konvertálása PDF-re beágyazott betűtípusokkal Java-ban
 url: /hu/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása PDF-be beágyazott betűtípusokkal Java-ban
 
 Valaha szükséged volt **EPUB PDF‑re konvertálásra**, de aggódtál, hogy a kimeneti fájl elveszíti a gyönyörű tipográfiáját? Nem vagy egyedül. Sok fejlesztő szembesült ezzel a problémával, amikor a PDF általános betűtípusokra vált, és ezzel tönkreteszi az olvasási élményt.  
@@ -46,8 +42,6 @@ A útmutató végére egy kész‑használatra Java programod lesz, amely egy EP
 - Egy megfelelő IDE (IntelliJ IDEA, Eclipse vagy akár VS Code).  
 
 Ennyi. Ha már van Maven vagy Gradle projekted, csak add hozzá az Aspose.HTML függőséget, és már indulhat is.
-
-![EPUB konvertálása PDF-be beágyazott betűtípusokkal](image-placeholder.png "Illusztráció egy EPUB fájl PDF‑re konvertálásáról beágyazott betűtípusokkal")
 
 ## 1. lépés: Projekt beállítása és Aspose.HTML hozzáadása
 
@@ -204,8 +198,3 @@ Kísérletezz a fenti beállításokkal, és hamarosan magabiztosan fogod kezeln
 Végigvezettünk egy teljes, futtatható példán keresztül, amely **konvertálja az EPUB‑ot PDF‑re**, miközben **beágyazza a betűtípusokat PDF‑be**, **hogyan ágyazz be betűtípusokat PDF‑be**, **betűtípus alhalmazolás PDF‑ben**, és **font embedding PDF engedélyezése** – mindezt csak néhány Java sorral. A fő tanulság? Kapcsold be a `setEmbedFonts` és `setSubsetFonts` beállításokat a tipográfia megőrzéséhez és a fájlméretek ésszerűen tartásához.
 
 Próbáld ki a saját EPUB‑jaiddal, finomhangold a konvertálási beállításokat, és egy robusztus folyamatod lesz a gyönyörűen renderelt PDF‑ek minden alkalommal történő előállításához. Van kérdésed vagy egy nehéz EPUB, ami nem akar együttműködni? Hagyj megjegyzést lent – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

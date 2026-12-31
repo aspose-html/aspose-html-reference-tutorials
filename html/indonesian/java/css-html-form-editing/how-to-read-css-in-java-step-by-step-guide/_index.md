@@ -23,10 +23,6 @@ title: Cara Membaca CSS di Java – Panduan Langkah demi Langkah
 url: /id/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara membaca css di Java – Panduan Pemrograman Lengkap
 
 Pernah bertanya‑tanya **cara membaca css** dari file HTML saat menulis kode Java? Anda tidak sendirian—para pengembang sering menemui kebuntuan ketika mereka membutuhkan baik gaya mentah yang Anda tulis maupun nilai yang dihitung akhir setelah cascade dijalankan.  
@@ -52,8 +48,6 @@ Jika Anda belum menambahkan Aspose.HTML ke proyek Anda, letakkan dependensi Mave
 ```
 
 Sekarang, mari kita mulai.
-
-![tangkapan layar cara membaca css](https://example.com/placeholder.png "contoh cara membaca css di Java")
 
 ## Cara Membaca Nilai CSS di Java
 
@@ -221,8 +215,3 @@ Semua ide ini dibangun di atas konsep inti yang telah kita bahas: **load html do
 ---
 
 *Selamat coding! Jika Anda menemukan kejanggalan saat mencari tahu **cara membaca css**, tinggalkan komentar di bawah dan kami akan membantu memecahkannya bersama.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

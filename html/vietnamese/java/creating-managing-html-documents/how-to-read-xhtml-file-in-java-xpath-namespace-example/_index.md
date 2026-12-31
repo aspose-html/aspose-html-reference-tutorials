@@ -25,10 +25,6 @@ title: Cách Đọc Tệp XHTML trong Java – Ví dụ về Namespace XPath
 url: /vi/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Tệp XHTML trong Java – Ví dụ Namespace XPath
 
 Bạn đã bao giờ cần **đọc một tệp XHTML** và lấy ra mọi liên kết trong đó, nhưng namespace XML luôn gây rối cho bạn? Bạn không phải là người duy nhất. Trong công việc hàng ngày của tôi với việc thu thập dữ liệu web và xử lý tài liệu, gặp thuộc tính `xmlns` là một rào cản phổ biến—đặc biệt khi bạn chỉ muốn một danh sách nhanh các giá trị `href`.  
@@ -254,10 +250,3 @@ Từ đây bạn có thể mở rộng giải pháp—lưu các URL vào danh s�
 - **Thêm các bài kiểm tra đơn vị** bằng JUnit để xác minh biểu thức XPath của bạn trả về số lượng liên kết mong đợi.
 
 Chúc lập trình vui vẻ, và đừng để namespace làm chậm bạn!  
-
-![Sơ đồ mô tả cách chương trình Java đọc tệp XHTML, áp dụng XPath có nhận thức namespace và in các giá trị href – cách đọc tệp xhtml](https://example.com/images/xhtml-read-diagram.png "cách đọc tệp xhtml")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

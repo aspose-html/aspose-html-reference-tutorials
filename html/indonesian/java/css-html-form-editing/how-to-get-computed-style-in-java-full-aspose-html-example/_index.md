@@ -24,10 +24,6 @@ title: Cara Mendapatkan Gaya yang Dihitung di Java – Contoh Lengkap Aspose.HTM
 url: /id/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Computed Style di Java – Contoh Lengkap Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara mendapatkan computed style** dari sebuah elemen saat Anda mem-parsing HTML di sisi server? Anda tidak sendirian—banyak pengembang Java menghadapi masalah ini ketika mereka membutuhkan nilai CSS akhir yang dihitung oleh browser (seperti `color` yang tepat yang muncul di layar).  
@@ -192,8 +188,3 @@ Silakan bereksperimen: coba selector yang berbeda, ambil properti lain seperti `
 * Mengeksplorasi metode **DOM traversal** (`children`, `parentElement`) untuk kueri yang lebih kompleks.  
 
 Ada pertanyaan atau stylesheet rumit yang tidak dapat Anda pecahkan? Tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

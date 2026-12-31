@@ -22,10 +22,6 @@ title: HTML을 PNG로 렌더링하는 방법 – 완전한 Java 가이드
 url: /ko/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링하는 방법 – 완전한 Java 가이드
 
 브라우저를 띄우지 않고 **HTML을 렌더링하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 보고서, 썸네일, PDF 등에 사용할 웹 페이지를 PNG로 변환할 신뢰할 수 있는 방법을 필요로 합니다. 좋은 소식은 Aspose.HTML을 사용하면 이 작업이 아주 쉬워진다는 것입니다. 이 튜토리얼에서는 HTML 문서를 로드하고, 뷰포트 크기와 DPI를 설정한 뒤, 최종적으로 페이지를 PNG 이미지로 변환하는 전체 과정을 단계별로 안내합니다.
@@ -200,8 +196,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## 기대 결과 스크린샷
 
-![HTML 렌더링 결과](https://example.com/output-screenshot.png "렌더링된 PNG 파일의 스크린샷 – HTML 렌더링")
-
 *위 이미지는 간단한 HTML 페이지를 렌더링했을 때의 일반적인 출력 예시입니다.*
 
 ---
@@ -226,8 +220,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 - **성능 튜닝:** 다양한 DPI 값과 샌드박스 재사용을 실험해 대규모 작업의 속도를 최적화합니다.  
 
 궁금한 점이 있으면—예를 들어 “HTML에 JavaScript가 포함돼 있으면 어떻게 되나요?”—댓글로 남겨 주세요. 즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

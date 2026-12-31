@@ -32,10 +32,6 @@ title: HTML konvertálása PDF-be C#-ban – betűstílus programozott beállít
 url: /hu/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re C#-ban – betűstílus programozott beállítása
 
 Ha **HTML-t PDF-re kell konvertálni** egy .NET alkalmazásban, ez a bemutató egy teljes, termelés‑kész megoldáson keresztül vezet végig. Megmutatjuk, hogyan **állítható be a betűstílus programozottan**, hogyan javítható a képek megjelenítése, és hogyan engedélyezhető a szöveg hinting – mindezt anélkül, hogy elhagyná a C# kódját.
@@ -231,8 +227,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML dokumentum létrehozása formázott szöveggel és exportálása PDF-re – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [SVG konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Lấy CSS đã tính toán trong Java – Hướng dẫn đầy đủ Asp
 url: /vi/java/css-html-form-editing/get-computed-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy CSS đã tính toán trong Java – Hướng dẫn đầy đủ Aspose HTML
 
 Bạn đã bao giờ cần **get computed css** cho một phần tử DOM khi làm việc với Java chưa? Có thể bạn đang thu thập dữ liệu từ một trang, kiểm thử một thành phần UI, hoặc chỉ đơn giản tò mò về các kiểu cuối cùng sau quá trình cascade. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế cho thấy cách **find element by id**, **retrieve computed style**, và thậm chí **load html string java** với Aspose HTML—tất cả trong vài bước đơn giản.
@@ -200,8 +196,6 @@ Chạy đoạn mã này trên Java 17 với Aspose HTML 23.12 sẽ in ra c
 
 ## Sơ đồ – Tổng quan trực quan
 
-![Diagram showing get computed css process in Java](https://example.com/diagram-get-computed-css.png "Diagram showing get computed css process in Java")
-
 *Hình ảnh minh họa quy trình từ việc tải một chuỗi HTML đến việc trích xuất các giá trị CSS đã tính toán.*
 
 ## Kết luận
@@ -211,8 +205,3 @@ Trong hướng dẫn này, chúng tôi đã chỉ cho bạn cách **get computed
 Tiếp theo là gì? Hãy thử thay thế khối `<style>` nội tuyến bằng một stylesheet bên ngoài, thử nghiệm với media queries, hoặc tích hợp logic này vào một framework kiểm thử lớn hơn. Kỹ thuật này mở rộng một cách tuyệt vời, dù bạn đang xác thực các thành phần UI hay xây dựng một công cụ kiểm tra CSS nhẹ.
 
 Bạn cứ thoải mái để lại bình luận nếu gặp bất kỳ khó khăn nào, hoặc chia sẻ cách bạn đã mở rộng ví dụ trong các dự án của mình. Chúc lập trình vui vẻ, và tận hưởng sức mạnh của việc **get computed css** một cách lập trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

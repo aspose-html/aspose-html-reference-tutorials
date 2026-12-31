@@ -65,10 +65,6 @@ title: كيفية إنشاء thread pool java لتحويل HTML إلى PDF
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-how-to-create-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مجموعة خيوط Java لتحويل HTML إلى PDF
 
 إذا كنت بحاجة إلى **تحويل html إلى pdf** على خادم يعالج عشرات المستندات في آن واحد، فستحتاج إلى حل يتوسع دون استنزاف الذاكرة. يوضح هذا الدليل كيفية **إنشاء مجموعة خيوط java** باستخدام `ExecutorService` القياسي، وتغذيتها بقائمة من ملفات HTML، وإغلاق الـ executor بشكل نظيف بمجرد انتهاء كل عملية تحويل. ستشاهد أيضًا كيف يتعامل Aspose HTML for Java مع تحويل HTML إلى PDF على نطاق واسع بدقة عالية.
@@ -292,10 +288,3 @@ All conversions completed.
 - [دليل تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [تحويل Html إلى Pdf مع مجموعة خيوط ثابتة في Java خطوة بخطوة](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [إنشاء مجموعة خيوط ثابتة لتحويل Html إلى Pdf بشكل متوازي](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -70,10 +69,6 @@ title: Come impostare la licenza Aspose – Guida completa Python
 url: /it/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la licenza Aspose – Guida completa per Python
 
 Ti sei mai chiesto **come impostare la licenza Aspose** per il tuo progetto Python senza incorrere nei limiti di valutazione? Non sei l'unico. Molti sviluppatori si trovano di fronte a un ostacolo quando appare il primo messaggio di valutazione, e la soluzione è in realtà piuttosto semplice una volta conosciuti i passaggi giusti.
@@ -84,7 +79,7 @@ In questo tutorial vedremo tutto ciò che ti serve per far funzionare la tua **l
 
 Prima di immergerci, assicurati di avere:
 
-- **Aspose.HTML for Python via .NET** installato (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** installato (`pip install aspose-html-net`).
 - Un file di licenza **Aspose.HTML .NET** valido (`Aspose.HTML.Python.via.NET.lic`).
 - Runtime .NET compatibile con il pacchetto (tipicamente .NET 6+ su Windows, macOS o Linux).
 - Conoscenze di base di Python e un IDE o editor a tua scelta.
@@ -199,8 +194,3 @@ Happy coding, and may your PDFs stay watermark‑free!
 - [Applica licenza a consumo in .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑a‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Come impostare il timeout in Aspose.HTML per il servizio di runtime Java](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

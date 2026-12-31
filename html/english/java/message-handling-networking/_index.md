@@ -7,10 +7,6 @@ weight: 25
 url: /java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Message Handling and Networking in Aspose.HTML for Java
 
 ## Introduction
@@ -62,10 +58,3 @@ Learn how to set the Authorization header in Java to load HTML from a URL using 
 Learn how to set a custom user agent in Aspose.HTML for Java to load webpages within a sandbox environment.
 ### [Fetch API Data in Java with Aspose.HTML - Complete Guide](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Learn how to fetch API data in Java using Aspose.HTML with this complete, step-by-step guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환 – Aspose.HTML for Java에서 웹 요청 실행
 
 ## 소개
@@ -160,13 +156,6 @@ A: [purchase page](https://purchase.aspose.com/buy)에서 Aspose.HTML 라이선�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-02-23  
+**테스트 환경:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**작성자:** Aspose  

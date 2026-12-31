@@ -25,10 +25,6 @@ title: aspose html ke pdf di Java – Tambahkan Margin Halaman & PDF/A‑2b
 url: /id/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf di Java – Tambahkan Margin Halaman & PDF/A‑2b
 
 Pernah membutuhkan **aspose html to pdf** tetapi juga harus menjamin kepatuhan PDF/A‑2b tingkat arsip dan margin yang seragam? Anda tidak sendirian. Banyak pengembang mengalami hambatan yang sama saat mengubah konten web menjadi PDF yang stabil dalam jangka panjang.  
@@ -190,8 +186,6 @@ Sekarang Anda telah menguasai **aspose html to pdf** dengan margin khusus dan ke
 
 Masing‑masing hal ini dibangun di atas fondasi yang baru saja kami buat, memungkinkan Anda menyajikan dokumen yang kuat dan sesuai standar dari aplikasi Java apa pun.
 
-![contoh konversi aspose html ke pdf](https://example.com/images/aspose-html-to-pdf.png "contoh konversi aspose html ke pdf")
-
 *Tangkapan layar di atas menunjukkan contoh file PDF/A‑2b yang dihasilkan dari sumber HTML, lengkap dengan margin 20 pt.*
 
 ---
@@ -199,8 +193,3 @@ Masing‑masing hal ini dibangun di atas fondasi yang baru saja kami buat, memun
 ### Penutup
 
 Kami telah membahas solusi lengkap yang mandiri untuk **aspose html to pdf** di Java, mencakup **add page margins pdf**, **set pdf page margins**, dan **convert html to pdfa**. Anda kini memiliki kelas yang dapat dijalankan, pemahaman jelas mengapa setiap pengaturan penting, dan serangkaian tips praktik terbaik untuk menjaga kode Anda
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

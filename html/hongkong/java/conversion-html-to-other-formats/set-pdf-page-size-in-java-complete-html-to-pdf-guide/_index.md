@@ -22,10 +22,6 @@ title: 在 Java 中設定 PDF 頁面大小 – 完整 HTML 轉 PDF 指南
 url: /zh-hant/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中設定 PDF 頁面大小 – 完整的 HTML 轉 PDF 指南
 
 有沒有曾經在使用 Java 將 HTML 檔案轉成 PDF 時需要 **set PDF page size**？你並不是唯一遇到這個問題的人。大多數開發者都會碰到同樣的困擾：預設的頁面尺寸與瀏覽器中設計的版面不符，導致結果被壓縮或溢出。
@@ -226,8 +222,3 @@ license.setLicense("Aspose.Total.Java.lic");
 對 **html file to pdf** 轉換還有其他問題，或想了解如何嵌入字型嗎？歡迎留言，我們持續討論。祝開發愉快！
 
 ![顯示設定 PDF 頁面大小之轉換流程的圖示](/images/set-pdf-page-size.png "設定 PDF 頁面大小範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

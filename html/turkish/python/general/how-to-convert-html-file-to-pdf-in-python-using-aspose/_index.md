@@ -51,10 +51,6 @@ title: Python'da Aspose kullanarak HTML dosyasını PDF'ye dönüştürme
 url: /tr/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose kullanarak HTML dosyasını PDF'e dönüştürme
 
 HTML dosyasını PDF'e hızlı bir şekilde **HTML dosyasını PDF'e nasıl dönüştüreceğinizi** öğrenmeniz gerekiyorsa, bu öğretici hazır‑çalıştır çözümünü sunar. Kılavuzun sonunda Python'da HTML'den PDF oluşturabilecek, yerel HTML'yi PDF'e dönüştürebilecek ve Aspose.HTML'nin sunduğu temel seçenekleri anlayabileceksiniz.
@@ -68,14 +64,14 @@ SDK'yı kurma, birkaç satır kod yazma ve çıktıyı doğrulama adımlarını 
 - Dönüştürmek istediğiniz bir HTML dosyası (ör. `input.html`).
 - Geçerli bir Aspose.HTML lisansı (üretim için isteğe bağlı; ücretsiz değerlendirme testi için çalışır).
 
-> **Pro tip:** Bunu bir CI/CD boru hattında çalıştırmayı planlıyorsanız, bağımlılığın otomatik olarak izlenmesi için `pip install aspose-html` satırını `requirements.txt` dosyanıza ekleyin.
+> **Pro tip:** Bunu bir CI/CD boru hattında çalıştırmayı planlıyorsanız, bağımlılığın otomatik olarak izlenmesi için `pip install aspose-html-net` satırını `requirements.txt` dosyanıza ekleyin.
 
 ## Adım 1: Aspose.HTML Python paketini kurun
 
 Aspose, Windows, macOS ve Linux için yerel ikili dosyaları içeren saf‑Python bir paket sunar. Pip ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Komut, `aspose-html` tekerleğini ve gerekli tüm yerel DLL/so dosyalarını indirir. Kurulumdan sonra kütüphaneyi doğrudan betiğinizde içe aktarabilirsiniz.
@@ -217,8 +213,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.HTML ile HTML'yi PDF'e Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
 - [Aspose.HTML ile HTML'yi PDF'e Dönüştürme – Tam Adım‑Adım Kılavuz](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML'yi PDF'e Dönüştür – Kapsamlı Aspose.HTML Öğreticileri](/html/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

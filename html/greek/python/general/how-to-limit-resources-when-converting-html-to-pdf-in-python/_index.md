@@ -35,10 +35,6 @@ title: Πώς να περιορίσετε τους πόρους κατά τη μ
 url: /el/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε πόρους κατά τη μετατροπή HTML σε PDF με Python
 
 Αν χρειάζεστε **πώς να περιορίσετε πόρους** κατά τη διάρκεια μιας μετατροπής HTML‑σε‑PDF, αυτός ο οδηγός παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Με τη διαμόρφωση του χειρισμού πόρων αποτρέπετε την ανάκτηση βαθιών συνδέσμων, τη λήψη μεγάλων εικόνων ή την ατέρμονη εκτέλεση σεναρίων, κάτι που διατηρεί τη μετατροπή γρήγορη και προβλέψιμη.
@@ -56,7 +52,7 @@ url: /el/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-py
 ## Βήμα 1: Εγκατάσταση του πακέτου Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο `aspose-html` παρέχει τις κλάσεις που χρησιμοποιούνται για τη φόρτωση, τη διαμόρφωση και την αποθήκευση εγγράφων. Η εγκατάστασή του μία φορά ικανοποιεί όλες τις μετέπειτα εισαγωγές.
@@ -139,7 +135,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -199,8 +195,3 @@ if __name__ == "__main__":
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Δημιουργία Εγγράφου HTML με Στυλιζαμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

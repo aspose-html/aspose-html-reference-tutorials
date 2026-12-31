@@ -50,10 +50,6 @@ title: 'Учебник по преобразованию HTML в PDF: однос
 url: /ru/java/conversion-html-to-other-formats/html-to-pdf-tutorial-one-line-aspose-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML в PDF: Однострочный конвертер Aspose
 
 Когда‑нибудь задумывались, как превратить статическую HTML‑страницу в стильный PDF без написания сотни строк кода? Именно это решает данный **html to pdf tutorial**. Всего одной строкой Java вы можете **generate pdf from html** и получить готовый к распространению документ на диске.
@@ -226,8 +222,6 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 
 Откройте PDF — вы увидите отрендеренный HTML точно так, как вы его спроектировали.
 
-![Diagram illustrating the flow from HTML file to PDF output in the html to pdf tutorial](https://example.com/diagram.png "HTML to PDF tutorial diagram")
-
 *Текст alt‑изображения содержит основной ключевой запрос, что удовлетворяет требованиям SEO.*
 
 ## Заключение
@@ -245,8 +239,3 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

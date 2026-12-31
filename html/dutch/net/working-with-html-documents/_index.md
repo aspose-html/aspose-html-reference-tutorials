@@ -7,12 +7,7 @@ weight: 23
 url: /nl/net/working-with-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met HTML-documenten
-
 
 Bent u een webontwikkelaar die zich wil verdiepen in het maken en bewerken van HTML-documenten met behulp van .NET? Zoek niet verder! In deze uitgebreide tutorialserie verkennen we de kracht van Aspose.HTML en hoe het uw taken kan vereenvoudigen. Of u nu een beginner of een ervaren ontwikkelaar bent, u vindt waardevolle inzichten en praktische tips om uw vaardigheden te verbeteren.
 
@@ -78,10 +73,3 @@ Leer hoe u HTML-bestanden zipt in C#, stap voor stap met voorbeeldcode.
 ### [HTML opslaan in Zip – Complete C#‑gids voor in‑memory archieven](./save-html-to-zip-complete-c-guide-for-in-memory-archives/)
 ### [In‑memory HTML‑document maken met Aspose.HTML – Complete gids](./create-in-memory-html-document-with-aspose-html-complete-gui/)
 ### [Hoe HtmlSaveOptions te gebruiken in C# met Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

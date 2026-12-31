@@ -31,10 +31,6 @@ title: Создать экземпляр ResourceHandlingOptions для загр
 url: /ru/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание экземпляра ResourceHandlingOptions для загрузки HTML
 
 Вы когда‑нибудь задумывались, как **создать экземпляр ResourceHandlingOptions**, чтобы огромная HTML‑страница не вывела ваш парсер из строя? Вы не одиноки — большие документы с вложенными скриптами, фреймами или включениями могут быстро превратить простое сканирование в кошмар.  
@@ -171,8 +167,3 @@ if __name__ == "__main__":
 - [Создать HTML из строки в C# — руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Как сохранить HTML в C# — полное руководство с использованием пользовательского обработчика ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Создать Stream Provider в .NET с Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

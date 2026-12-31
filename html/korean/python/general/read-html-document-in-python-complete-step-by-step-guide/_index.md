@@ -35,10 +35,6 @@ title: Python에서 HTML 문서 읽기 – 완전한 단계별 가이드
 url: /ko/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML 문서 읽기 – 완전 단계별 가이드
 
 **Python에서 HTML 문서를 읽어야** 할 때, 이 튜토리얼은 정확한 방법을 보여줍니다. HTML 파일을 Python으로 파싱하거나, 웹사이트에서 HTML을 Python으로 가져오거나, 데이터를 추출하기 위해 Python에서 HTML을 로드하고 싶을 때, 아래 솔루션은 모든 일반적인 시나리오를 다룹니다.
@@ -258,17 +254,10 @@ python example.py
 
 이제 파일, URL, 원시 문자열에서 읽기를 지원하는 컴팩트한 `HTMLDocument` 클래스를 사용해 **Python에서 HTML 문서를 읽는 방법**을 알게 되었습니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 아래 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

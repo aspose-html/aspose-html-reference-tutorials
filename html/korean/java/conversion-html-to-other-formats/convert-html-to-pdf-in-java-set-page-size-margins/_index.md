@@ -22,10 +22,6 @@ title: Java에서 HTML을 PDF로 변환 – 페이지 크기 및 여백 설정
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 변환 – 페이지 크기 및 여백 설정
 
 **HTML을 PDF로 변환**하려고 하시나요? **PDF 페이지 크기 설정**이나 **PDF 여백 추가**에 어려움을 겪고 계신가요? 여러분만 그런 것이 아닙니다. 많은 프로젝트에서 최종 PDF는 기업 브랜드에 맞춰야 하며, 이는 정확한 페이지 치수와 깔끔한 여백을 의미합니다.  
@@ -188,8 +184,3 @@ Aspose.HTML은 `PdfPageTemplate` 클래스를 통해 헤더나 푸터 역할을 
 ## 프로덕션 수준 코드 작성 팁
 
 - **라이선스를 적용** – 무료
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

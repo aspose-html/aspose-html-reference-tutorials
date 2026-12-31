@@ -55,10 +55,8 @@ schemas:
   - answer: Absolutely. Use the overload that accepts `PdfSaveOptions` and set properties
       like `author`, `title`, or `subject`.
     question: Can I set PDF metadata (author, title)?
-  - answer: 'The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
-      Combine them with the `convert` call for secure PDFs. --- ## ## Next Steps and
-      Related Topics Now that you’ve learned how to **generate pdf from html** with
-      Aspose.HTML, you might want to explore: * **Batch conversion** – loop'
+  - answer: The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
+      Combine them with the `convert` call for secure PDFs.
     question: What about password‑protecting the PDF?
   type: FAQPage
 tags:
@@ -68,10 +66,6 @@ tags:
 title: Tutorial de HTML a PDF – Convierte archivos HTML a PDF con Aspose.HTML
 url: /es/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutorial HTML a PDF – Convertir archivos HTML a PDF con Aspose.HTML
 
@@ -105,7 +99,7 @@ Antes de sumergirnos en el código, asegúrate de tener lo siguiente:
 Puedes instalar la biblioteca con un solo comando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Si trabajas dentro de un entorno virtual (altamente recomendado), actívalo primero para mantener las dependencias ordenadas.
@@ -287,8 +281,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Crear PDF desde HTML usando Aspose.HTML para Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

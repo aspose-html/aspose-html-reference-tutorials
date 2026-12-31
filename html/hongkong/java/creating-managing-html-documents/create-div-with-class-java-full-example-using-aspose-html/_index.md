@@ -45,10 +45,6 @@ title: 建立 class 為 java 的 div – 使用 Aspose.HTML 的完整範例
 url: /zh-hant/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立具有 class java 的 div – 完整 Aspose.HTML 指南
 
 有沒有想過如何 **create div with class java** 而不必與字串串接糾纏？你並非唯一有此疑問的人。無論你是在建立儀表板卡片、可重用的小工具，或只是玩弄 HTML 產生，Aspose.HTML 的 Fluent API 都能讓工作如散步般輕鬆。
@@ -266,8 +262,3 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 - [在 Aspose.HTML for Java 中建立空的 HTML 文件](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [如何在 Aspose.HTML for Java 中為 HTML 文件加入 CSS – 內嵌 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [使用 DOM 變更觀察器在 Aspose.HTML for Java 中將元素附加至 Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

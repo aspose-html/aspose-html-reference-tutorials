@@ -21,10 +21,6 @@ title: 如何為 HTML 加樣式並渲染為 PNG – 完整 C# 指南
 url: /zh-hant/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何為 HTML 設計樣式 – 使用 C# 將 HTML 渲染為 PNG
 
 有沒有想過 **如何為 HTML 設計樣式**，然後把已套用樣式的標記轉換成一張可以直接放入報告或電郵的圖片？你並不孤單。許多開發者在需要快速產生一段使用自訂字型、粗斜體混合、且尺寸精確的 PNG 圖片時，常會卡住——而且不想開啟瀏覽器。
@@ -138,8 +134,6 @@ class Program
 
 ![如何為 HTML 設計樣式範例，顯示粗斜體 Arial 文字渲染為 PNG](styled-html-example.png "如何為 HTML 設計樣式")
 
-*圖片的 alt 文字包含主要關鍵字，有助於 SEO。*
-
 ## 常見問題與專業技巧
 
 | 問題 | 會發生什麼 | 解決方法 |
@@ -175,8 +169,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - 探索批次處理：將多個 HTML 片段渲染成 PNG 圖庫。  
 
 對於此解決方案的擴充或在 ASP.NET Core API 中整合有任何疑問嗎？歡迎留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

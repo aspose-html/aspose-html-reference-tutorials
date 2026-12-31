@@ -58,10 +58,6 @@ title: Μετατροπή προτύπου HTML με το Aspose – οδηγό�
 url: /el/java/conversion-html-to-other-formats/convert-html-template-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή προτύπου HTML με Aspose – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε να **μετατρέψετε πρότυπο HTML** σε ένα πλήρως γεμάτο αρχείο HTML, αυτό το tutorial σας δείχνει ακριβώς πώς. Φορτώνοντας δεδομένα XML και χρησιμοποιώντας το Aspose HTML Converter for Java, μπορείτε να αυτοματοποιήσετε τη δημιουργία HTML από XML χωρίς να γράψετε κώδικα προσαρμοσμένης διαχείρισης συμβολοσειρών.
@@ -277,8 +273,3 @@ public class PopulateTemplateFromXml {
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να Μετατρέψετε HTML σε MHTML με Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Πώς να Μετατρέψετε HTML σε JPEG Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

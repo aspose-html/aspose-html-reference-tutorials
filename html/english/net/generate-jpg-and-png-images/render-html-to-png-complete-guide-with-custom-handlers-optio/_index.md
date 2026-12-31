@@ -41,10 +41,6 @@ title: Render HTML to PNG – Complete Guide with Custom Handlers & Options
 url: /net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG – Complete Guide with Custom Handlers & Options
 
 Ever needed to **render HTML to PNG** but weren’t sure which API calls to fire? You’re not the only one—many developers hit that wall when building newsletters, thumbnails, or PDF‑like previews. The good news? With a few lines of C# you can **convert HTML to image** on the fly, and you even get to tweak *image rendering options* for razor‑sharp results.
@@ -278,14 +274,8 @@ We’ve covered everything you need to **render HTML to PNG** in C#: a custom re
 
 Give it a try, tweak the settings, and let the rendered images do the talking in your next email campaign, dashboard, or reporting tool. Got
 
-
 ## Related Tutorials
 
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

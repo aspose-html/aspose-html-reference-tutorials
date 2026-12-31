@@ -43,10 +43,6 @@ title: تعيين innerHTML للوسم span في C# باستخدام Aspose.HTML
 url: /ar/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين span innerHTML في C# باستخدام Aspose.HTML – دليل شامل
 
 هل تساءلت يومًا كيف **تعيين span innerHTML** أثناء إنشاء HTML في الوقت الفعلي باستخدام C#؟ ربما تقوم بإنشاء تقرير أو قالب بريد إلكتروني أو مقتطف واجهة مستخدم سريع وتحتاج إلى أن يظهر النص بخط عريض ومائل. الخبر السار؟ مع Aspose.HTML يمكنك القيام بذلك في بضع أسطر فقط—دون الحاجة إلى دمج السلاسل المعقدة.
@@ -258,8 +254,3 @@ spanElement.InnerHtml = "Line 1<br/>Line 2";
 - [إلحاق عنصر بـ Body باستخدام Aspose.HTML للـ Java مع مراقب تغيرات DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [كيفية تحرير HTML باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

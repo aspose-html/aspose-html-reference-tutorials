@@ -23,10 +23,6 @@ title: كيفية تشغيل جافاسكريبت وتحويل HTML إلى PNG �
 url: /ar/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل جافاسكريبت وتحويل html إلى png باستخدام aspose
 
 هل تساءلت يومًا **كيفية تشغيل جافاسكريبت** داخل بيئة Java صافية دون الحاجة إلى متصفح؟ ربما تحتاج إلى توليد رسومات ديناميكية على الخادم، أو تريد ببساطة اختبار قطعة شفرة تُعدِّل الـ DOM. في هذا الدرس سنُظهر لك ذلك بالضبط، وسنستعرض أيضًا **render html to png** باستخدام Aspose HTML for Java. في النهاية ستحصل على برنامج يعمل على حقن `<div>` عبر جافاسكريبت، يلتقط العنصر بواسطة الـ ID الخاص به، ويحفظ الصفحة النهائية كصورة PNG.
@@ -194,8 +190,3 @@ new java.io.File("output").mkdirs();
 | **`getElementById` returns null** | السكربت لم يُنفّذ أو هناك خطأ إملائي في الـ ID | راجع سلسلة جافاسكريبت، وتأكد من أنها بالضبط `<div id=\"msg\">…</div>` |
 | **PNG is empty** | المستند لم يُحمَّل بالكامل قبل التحويل | استدعِ `htmlDoc.waitForLoad()` (إذا استخدمت تحميلًا غير متزامن) أو تأكد من انتهاء جميع السكربتات قبل التحويل |
 | **FileNotFoundException for template** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

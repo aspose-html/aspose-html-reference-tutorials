@@ -24,10 +24,6 @@ title: C# में टेक्स्ट को बोल्ड इटैलि
 url: /hi/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टेक्स्ट को बोल्ड इटैलिक बनाना – HTML स्टाइलिंग के लिए त्वरित गाइड
 
 क्या आपको कभी C# एप्लिकेशन से HTML फ़ाइल में **टेक्स्ट को बोल्ड इटैलिक** बनाने की ज़रूरत पड़ी है? आप अकेले नहीं हैं; रिपोर्ट, ईमेल, या डायनेमिक वेब स्निपेट्स जनरेट करते समय यह एक सामान्य मांग है। अच्छी खबर? आप Aspose.HTML का उपयोग करके केवल कुछ लाइनों में इसे हासिल कर सकते हैं।
@@ -226,8 +222,3 @@ firstParagraph.Style.TextDecoration = TextDecoration.Underline;
 क्या C# में HTML मैनिपुलेशन के बारे में आपके और सवाल हैं? *load html document c#*, *use GetElementsByTagName*, या *set font style programmatically* जैसे संबंधित टॉपिक्स को एक्सप्लोर करने में संकोच न करें। कोडिंग का आनंद लें!
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

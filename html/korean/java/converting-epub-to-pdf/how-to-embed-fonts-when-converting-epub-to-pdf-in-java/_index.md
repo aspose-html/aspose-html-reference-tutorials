@@ -21,10 +21,6 @@ title: Java에서 EPUB을 PDF로 변환할 때 PDF 페이지 크기 설정 및 �
 url: /ko/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 페이지 크기 설정 및 EPUB을 PDF로 변환할 때 폰트 임베드
 
 PDF 페이지 크기를 **설정**하면서 **EPUB을 PDF로 변환**하고 결과 문서가 원본과 정확히 동일하게 보이도록 보장하고 싶다면, 여기가 바로 맞는 곳입니다. 이 튜토리얼에서는 **폰트 임베드** 방법, **맞춤 PDF 페이지 크기** 선택 방법, 그리고 Aspose.HTML을 사용한 변환 실행 방법을 보여주는 완전한 프로덕션‑레디 Java 예제를 단계별로 살펴봅니다. 끝까지 따라오면 매번 정확한 PDF를 생성하는 실행 가능한 프로그램을 얻게 됩니다.
@@ -211,17 +207,8 @@ A: 무료 평가 라이선스로 테스트는 가능하지만 워터마크가 �
 
 코딩 즐겁게 하시고, 여러분의 PDF가 언제나 의도한 대로 정확히 표시되길 바랍니다!
 
-![PDF 변환에서 폰트 임베드하는 방법](https://example.com/images/embed-fonts.png "PDF 변환에서 폰트 임베드하는 방법")
-
 ---
 
 **마지막 업데이트:** 2026-04-12  
 **테스트 환경:** Aspose.HTML for Java 23.10  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

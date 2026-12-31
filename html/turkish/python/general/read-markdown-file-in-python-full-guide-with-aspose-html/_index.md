@@ -51,10 +51,6 @@ title: Python'da markdown dosyasını okuyun – Aspose.HTML ile Tam Kılavuz
 url: /tr/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da markdown dosyasını oku – Aspose.HTML ile Tam Kılavuz
 
 Bir betikten **markdown dosyasını okuma** ve başlığı otomatik olarak çıkarma ihtiyacı hiç duydunuz mu? Tek başınıza değilsiniz. Statik site jeneratörü, dokümantasyon linter'ı ya da sadece hızlı bir yardımcı program oluşturuyor olun, ilk `<h1>` öğesini çıkarmak size çok fazla manuel işi tasarruf ettirebilir.
@@ -86,7 +82,7 @@ Hepsi bu—ağır çerçeveler yok, harici API'ler yok. Hadi başlayalım.
 İlk olarak: Aspose.HTML paketine ihtiyacınız var. PyPI üzerinden dağıtıldığı için tek bir `pip` komutu işinizi görecektir.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Sanal ortam (virtual environment) kullanıyorsanız (şiddetle tavsiye edilir), kurulum komutunu çalıştırmadan önce etkinleştirin. Bu, global Python ortamınızı düzenli tutar.
@@ -268,8 +264,3 @@ Bu, Python’da bir markdown dosyasından “**how to get h1**” ve **print hea
 - [Markdown to HTML Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose.HTML for Java kullanarak HTML'yi Markdown'a dönüştür](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML for Java ile HTML'yi Markdown'a Dönüştür](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

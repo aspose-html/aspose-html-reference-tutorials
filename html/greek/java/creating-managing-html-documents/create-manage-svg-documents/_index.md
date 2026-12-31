@@ -16,10 +16,6 @@ url: /el/java/creating-managing-html-documents/create-manage-svg-documents/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφα SVG με το Aspose.HTML για Java
 
 Τα Scalable Vector Graphics (SVG) σας παρέχουν καθαρά, ανεξάρτητα από την ανάλυση γραφικά που κλιμακώνονται σε οποιαδήποτε συσκευή. Σε αυτό το σεμινάριο θα μάθετε **πώς να δημιουργήσετε SVG** εικόνες προγραμματιστικά χρησιμοποιώντας το Aspose.HTML για Java, να ορίσετε το χρώμα γεμίσματος SVG, να δημιουργήσετε σχήματα δυναμικά και τελικά να εξάγετε το έγγραφο SVG ως αρχείο. Είτε δημιουργείτε ένα εργαλείο αναφορών, μια βιβλιοθήκη διαγραμμάτων, είτε απλώς χρειάζεστε διανυσματικά γραφικά άμεσα, αυτός ο οδηγός σας δείχνει κάθε βήμα.
@@ -135,10 +131,3 @@ document.save("output.svg");
 **Τελευταία ενημέρωση:** 2026-04-12  
 **Δοκιμή με:** Aspose.HTML for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

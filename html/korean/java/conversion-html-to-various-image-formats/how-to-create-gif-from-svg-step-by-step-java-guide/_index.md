@@ -22,10 +22,6 @@ title: SVG에서 GIF 만들기 – 단계별 Java 가이드
 url: /ko/java/conversion-html-to-various-image-formats/how-to-create-gif-from-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG에서 GIF 만들기 – 완전한 Java 튜토리얼
 
 Ever wondered **GIF 만드는 방법** directly from an SVG file without juggling third‑party tools? You're not alone. Many developers hit a wall when they need a lightweight animated GIF for web banners, email signatures, or UI assets, yet their source graphics live in scalable vector format. The good news? With Aspose.HTML for Java you can convert SVG to animated GIF, generate animated GIF, and even fine‑tune frame rates in just a handful of lines.
@@ -184,8 +180,3 @@ There you have it—a concise, end‑to‑end guide on **GIF 만드는 방법** 
 Ready for the next challenge? Try converting a batch of SVG icons into a single sprite‑sheet GIF, or experiment with different frame rates to see how motion perception changes. If you run into quirks—perhaps an unsupported SMIL attribute—drop a comment below; the community (and Aspose support) are quick to help.
 
 Happy coding, and enjoy turning those crisp vectors into lively GIFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

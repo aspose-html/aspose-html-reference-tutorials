@@ -65,10 +65,6 @@ url: /hu/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek kinyerése EPUB‑ból – Egyedi Stream Provider megadása az EPUB‑ról kép konverzióhoz
 
 Ebben az útmutatóban megtanulja, **hogyan kell képeket kinyerni EPUB** fájlokból a **Aspose.HTML for Java** segítségével egy egyedi stream provider használatával. Akár felhőalapú ebook előnézeti szolgáltatást épít, akár bélyegképeket kell generálnia egy digitális könyvtárhoz, a bemutatott megközelítés teljes irányítást ad a képkimenet felett anélkül, hogy a fájlrendszert érintené.
@@ -207,15 +203,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [EPUB konvertálása képpé Aspose.HTML for Java használatával – Egyedi oldalméret beállítása](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Hogyan konvertáljunk EPUB‑t képekké Aspose.HTML for Java‑val](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB PDF‑re – Egyedi Stream Provider megadása](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

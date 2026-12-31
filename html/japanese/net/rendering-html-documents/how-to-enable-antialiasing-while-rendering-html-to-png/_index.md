@@ -51,10 +51,6 @@ title: HTMLをPNGにレンダリングする際にアンチエイリアシング
 url: /ja/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG にレンダリングする際のアンチエイリアシングの有効化方法
 
 Web ページをビットマップ ファイルに変換する際に **アンチエイリアシングの有効化方法** が必要な場合、本ガイドでは正確な手順を示します。チュートリアルの最後までに、**HTML を PNG にレンダリング**し、太字と斜体のフォントスタイルを適用し、任意の HTML ドキュメントから高品質な画像を生成できるようになります。
@@ -236,8 +232,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [Aspose を使用した HTML の PNG へのレンダリング – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML を PNG にレンダリングする方法 – 完全ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [HTML を PNG に変換する際の DPI 設定方法 – 完全ガイド](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

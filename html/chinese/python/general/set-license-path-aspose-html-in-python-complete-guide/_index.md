@@ -31,10 +31,6 @@ title: 在 Python 中设置 aspose.html 许可证路径 – 完整指南
 url: /zh/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中设置 license 路径 aspose.html – 完整指南
 
 如果您需要为 Python 项目 **set license path aspose.html**，本指南将准确展示如何加载 Aspose.HTML 许可证文件。这样您即可避免评估模式限制，并解锁 **Aspose.HTML Python** SDK 的全部功能。
@@ -57,7 +53,7 @@ url: /zh/python/general/set-license-path-aspose-html-in-python-complete-guide/
 SDK 通过 PyPI 分发。请在终端或命令提示符中运行以下命令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 该命令会拉取最新的 **Aspose HTML SDK** 版本，其中包含后续教程中使用的 `License` 类。
@@ -179,7 +175,6 @@ License applied successfully – Aspose.HTML is fully functional.
 
 ![set license path aspose.html example diagram](license_path_diagram.png)
 
-
 ## What Should You Learn Next?
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源均包含完整可运行的代码示例和逐步解释。
@@ -187,8 +182,3 @@ License applied successfully – Aspose.HTML is fully functional.
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [使用 Aspose.HTML 在 .NET 中应用计量许可证](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [在 .NET 中使用 Aspose.HTML 的计量许可证](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

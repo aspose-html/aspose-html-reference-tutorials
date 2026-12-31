@@ -30,10 +30,6 @@ title: Python में HTML लोड करें – SVG इमेजेज �
 url: /hi/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML लोड करें – SVG इमेज निकालने के लिए पूर्ण गाइड
 
 क्या आपको कभी **Python में HTML लोड करने** की जरूरत पड़ी है सिर्फ एक पेज से सभी SVG ग्राफ़िक निकालने के लिए? आप अकेले नहीं हैं। चाहे आप वेब‑स्क्रैपर बना रहे हों, एसेट रिपोर्ट जेनरेट कर रहे हों, या बस यह जानने के लिए उत्सुक हों कि साइट कौन‑से आइकन उपयोग करती है, **SVG इमेज निकालना** आपको बहुत सारी मैन्युअल खोज से बचा सकता है।
@@ -242,8 +238,3 @@ Saved inline SVG #3 to inline_svg_3.svg
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML for Java के साथ SVG को XPS में कैसे बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 在 Java 中執行 JavaScript – 從 Java 執行 JS 的完整指南
 url: /zh-hant/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中執行 JavaScript – 完整的從 Java 執行 JS 指南
 
 在 Java 應用程式中執行客戶端 JavaScript 以前感覺像走鋼絲：一段行為不當的腳本可能會掛掉 JVM 或產生安全漏洞。使用 Aspose.HTML 的沙盒，您可以獲得受限的環境，限制執行時間、記憶體使用量與檔案系統存取。在本教學中，您將學會 **在 Java 中載入 HTML 檔案**、安全 **從 Java 呼叫 JavaScript**，以及取得結果——同時保持伺服器的穩定與安全。
@@ -258,11 +254,6 @@ A: 沙盒預設會停用外部網路呼叫。若需允許特定 URL，可相應�
 **測試環境：** Aspose.HTML 23.10 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
 ```javascript
 function add(a, b) { return a + b; }
 ```
@@ -272,11 +263,3 @@ function add(a, b) { return a + b; }
 - [建立 Aspose Html 沙盒完整 Java 指南](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [如何在 Aspose Html 載入 HTML 取得文字時啟用 Javascript](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [在 Java 中啟用腳本執行的完整 Aspose Html 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

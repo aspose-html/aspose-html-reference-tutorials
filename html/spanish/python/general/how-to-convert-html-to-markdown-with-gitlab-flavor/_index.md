@@ -54,10 +54,6 @@ title: Cómo convertir HTML a markdown con el sabor de GitLab
 url: /es/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir HTML a markdown con el formato de GitLab
 
 Si necesitas **convertir HTML a markdown**, esta guía te lleva paso a paso por una solución completa en Python usando la biblioteca Aspose.HTML. También mostraremos **cómo extraer enlaces de HTML** y generar un archivo **markdown con formato GitLab** en una sola pasada.
@@ -77,7 +73,7 @@ Antes de comenzar, asegúrate de tener:
 | Requisito | Razón |
 |-------------|--------|
 | Python ≥ 3.8 | Requerido para el paquete Python Aspose.HTML. |
-| `aspose.html` package | Proporciona `HTMLDocument`, `MarkdownSaveOptions` y `Converter`. Instálalo con `pip install aspose-html`. |
+| `aspose.html` package | Proporciona `HTMLDocument`, `MarkdownSaveOptions` y `Converter`. Instálalo con `pip install aspose-html-net`. |
 | An HTML source file (e.g., `article.html`) | El archivo que deseas convertir. |
 | Write permission to the output directory | El script creará `article.md`. |
 
@@ -86,7 +82,7 @@ Antes de comenzar, asegúrate de tener:
 ## Instalar el paquete Aspose.HTML para Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 El paquete incluye los binarios nativos para Windows, macOS y Linux, por lo que no se necesitan bibliotecas del sistema adicionales.
@@ -246,8 +242,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir markdown a html – Guía Java con salida PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

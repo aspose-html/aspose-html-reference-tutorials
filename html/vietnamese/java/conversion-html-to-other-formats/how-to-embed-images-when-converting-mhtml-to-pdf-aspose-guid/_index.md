@@ -24,10 +24,6 @@ title: Cách chèn hình ảnh khi chuyển đổi MHTML sang PDF – Hướng d
 url: /vi/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh khi chuyển đổi MHTML sang PDF – Hướng dẫn Aspose
 
 Bạn đã bao giờ tự hỏi **cách nhúng hình ảnh** trong quá trình chuyển đổi MHTML‑to‑PDF và giữ cho tệp kết quả gọn nhẹ không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi PDF của họ phình to vì mọi tài nguyên—phông chữ, script, thậm chí các biểu tượng nhỏ—đều được nhúng vào. Tin tốt? Với Aspose.HTML for Java bạn có thể chỉ định cho bộ chuyển đổi **chỉ nhúng các hình ảnh**, để lại mọi thứ khác dưới dạng tham chiếu bên ngoài. Thay đổi duy nhất này thường làm giảm kích thước PDF một cách đáng kể.
@@ -193,8 +189,3 @@ Từ đây bạn có thể:
 Dù bạn đang xây dựng dịch vụ báo cáo, một pipeline email‑to‑PDF, hay chỉ đơn giản là dọn dẹp các trang web đã lưu, việc kiểm soát những gì được nhúng là một công cụ then chốt cho hiệu năng và chi phí. Hãy thử, điều chỉnh các tùy chọn, và để các PDF của bạn luôn gọn nhẹ nhất có thể.
 
 *Chúc lập trình vui vẻ!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

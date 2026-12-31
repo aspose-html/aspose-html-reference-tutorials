@@ -23,10 +23,6 @@ title: Hur man aktiverar kantutjämning – Rendera HTML till PNG i C#
 url: /sv/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning – Rendera HTML till PNG i C#
 
 Har du någonsin undrat **hur man aktiverar kantutjämning** när du omvandlar en webbsida till en bild? Du är inte ensam—utvecklare ber ständigt om skarpare skärmdumpar, särskilt när resultatet är en PNG som ska visas på hög‑DPI‑skärmar. Den goda nyheten är att med Aspose.Html kan du slå på ett enda flagga och få mjuka kanter utan extra bildbehandlingsknep.
@@ -190,8 +186,3 @@ Vi har gått igenom allt du behöver veta för att **hur man aktiverar kantutjä
 Om du är redo för nästa utmaning, prova **konvertera html till bild** i bulk, experimentera med olika utdataformat, eller integrera denna kod i ett web‑API som levererar skärmdumpar på begäran. Samma principer gäller, och kantutjämningsväxeln kommer hålla dina visuella element professionella varje gång.
 
 Lycka till med kodandet, och må dina pixlar alltid vara mjuka!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

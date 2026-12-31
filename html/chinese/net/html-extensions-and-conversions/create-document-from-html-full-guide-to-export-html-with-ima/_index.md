@@ -57,10 +57,6 @@ title: 从HTML创建文档 – 完整指南：导出带图片的HTML并保存为
 url: /zh/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建文档 – 完整教程
 
 是否曾经需要**从 HTML 创建文档**但不确定如何将图像一起保存？你并不孤单。在许多网页转文档的场景中，图像会丢失，导致页面破碎，根本不像原始页面。  
@@ -295,7 +291,6 @@ class Program
 
 祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 功能并探索替代实现方式：
@@ -303,8 +298,3 @@ class Program
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

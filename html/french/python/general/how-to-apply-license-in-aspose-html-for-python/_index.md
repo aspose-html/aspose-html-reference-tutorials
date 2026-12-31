@@ -51,10 +51,6 @@ title: Comment appliquer la licence dans Aspose.HTML pour Python
 url: /fr/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer une licence dans Aspere.HTML pour Python
 
 Si vous avez besoin de **comment appliquer une licence** dans Aspose.HTML pour Python, ce guide vous fournit une solution complète, prête à l’emploi. Au terme des deux premières phrases, vous saurez exactement comment définir le chemin de la licence afin que la bibliothèque fonctionne sans les limitations du mode d’essai.
@@ -78,7 +74,7 @@ Si vous avez déjà ces prérequis, vous pouvez passer directement à l’implé
 Aspose.HTML pour Python est distribué sous forme de package basé sur .NET que vous installez via `pip`. Exécutez la commande suivante dans votre terminal ou invite de commandes :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 L’installateur récupère les composants d’exécution .NET nécessaires et rend l’espace de noms `aspose.html` disponible pour votre code Python. L’installation du package est une étape unique ; après cela, vous pouvez vous concentrer sur **comment appliquer une licence** dans vos scripts.
@@ -233,8 +229,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF with Aspose HTML – Async Java Guide](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

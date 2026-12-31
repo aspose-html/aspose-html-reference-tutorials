@@ -47,10 +47,6 @@ title: 如何完成 Aspose HTML 的 Python 许可教程
 url: /zh/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML 许可教程 – 在 Python 中激活许可证
 
 如果您在寻找 **aspose html licensing tutorial**，那么您来对地方了。本指南将逐步演示在 .NET 运行时上使用 Python 时如何加载和激活 Aspose.HTML 许可证。文章结束时，您将拥有一个完整授权的环境，并能快速验证许可证是否正确应用。
@@ -63,7 +59,7 @@ url: /zh/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-p
 
 * 有效的 Aspose.HTML 许可证文件 (`Aspose.HTML.Python.via.NET.lic`).  
 * 已在具备 .NET 运行时的机器上安装 Python 3.8 或更高版本（本教程假设 .NET 6+）。  
-* 通过 `pip install aspose-html` 安装的 `aspose.html` 包。  
+* 通过 `pip install aspose-html-net` 安装的 `aspose.html` 包。  
 * 基本了解 Python 的 import 和异常处理。
 
 > **专业提示：** 将许可证文件放在源代码控制目录之外，以避免密钥意外泄露。
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证（韩文）](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证（瑞典文）](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

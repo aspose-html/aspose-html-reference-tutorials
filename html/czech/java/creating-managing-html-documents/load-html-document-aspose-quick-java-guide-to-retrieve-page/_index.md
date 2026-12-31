@@ -24,10 +24,6 @@ title: Načíst HTML dokument Aspose – Rychlý Java průvodce získáním náz
 url: /cs/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load html document aspose – Java tutoriál pro získání názvu stránky
 
 Už jste někdy potřebovali **load html document aspose** v Java aplikaci, ale nebyli jste si jisti, zda se spustí vložené skripty? Nejste v tom sami. Mnoho vývojářů narazí na problém, když zjistí, že pouhé načtení HTML souboru nespustí jeho JavaScript, což zanechá DOM v nedokončeném stavu.  
@@ -196,8 +192,3 @@ Prošli jsme celým procesem **load html document aspose**, nechali vestavěný 
 Jste připraveni na další krok? Zkuste načíst stránku, která získává data z API, nebo experimentujte s `document.querySelectorAll` pro sběr seznamů elementů. Stejný vzor platí – načíst, nechat Aspose vykonat, pak číst.
 
 Šťastné kódování a neváhejte zanechat komentář, pokud narazíte na problém. Vaše zpětná vazba pomáhá udržet tento návod aktuální a užitečný pro celou komunitu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

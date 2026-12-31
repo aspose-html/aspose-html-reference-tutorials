@@ -24,10 +24,6 @@ title: HTML दस्तावेज़ C# बनाएं – बोल्ड �
 url: /hi/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML document C# – Render to PNG with Bold Italic Font
 
 क्या आपने कभी सोचा है कि **create HTML document C#** कैसे बनाएं और तुरंत उसका PNG प्राप्त करें? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें ईमेल थंबनेल, रिपोर्टिंग डैशबोर्ड, या सिर्फ त्वरित प्रीव्यू के लिए **render HTML to PNG** चाहिए।  
@@ -161,8 +157,3 @@ class FontStyleDemo
 अब आगे क्या? `<div>` को पूरी‑तरह की HTML पेज से बदलें, हाई‑रेज़ोल्यूशन आउटपुट के लिए विभिन्न `DpiX/DpiY` मानों के साथ प्रयोग करें, या कोड को एक ASP.NET एंडपॉइंट में इंटीग्रेट करें जो ऑन‑द‑फ़्लाई PNG रिटर्न करता है। संभावनाएँ लगभग असीमित हैं।
 
 यदि आपको कोई समस्या आती है या आपके पास एक्सटेंशन के आइडिया हैं, तो नीचे टिप्पणी करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

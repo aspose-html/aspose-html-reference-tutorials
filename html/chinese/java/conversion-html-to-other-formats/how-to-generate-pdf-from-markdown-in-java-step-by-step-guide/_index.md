@@ -51,10 +51,6 @@ title: 如何在 Java 中从 markdown 创建 pdf – 完整教程
 url: /zh/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中从 markdown 创建 pdf – 完整教程
 
 如果您需要在不使用第三方工具的情况下**create pdf from markdown**，那么您来对地方了。许多 Java 开发者会收到 markdown 格式的文档、报告或 README 文件，并且必须向利益相关者交付精美的 PDF。Aspose.HTML for Java 使此转换变得无缝：它解析 markdown，渲染干净的 HTML，然后生成带有可选 front‑matter 派生的标题页的 PDF——全部使用纯 Java 代码。
@@ -301,7 +297,6 @@ PDF generated – output/sample-document.pdf
 
 *祝编码愉快！*
 
-![如何生成 pdf 示例](https://example.com/images/pdf-generation-diagram.png "展示 markdown → HTML → PDF 流程的图示")
 [如何生成 pdf 示例](https://example.com/images/pdf-generation-diagram.png "展示 markdown → HTML → PDF 流程的图示")
 
 ## 常见问题
@@ -321,19 +316,12 @@ PDF generated – output/sample-document.pdf
 **Q:** 能否嵌入服务器上未安装的字体？  
 **A:** 可以——使用 `PdfSaveOptions.setEmbedFonts(true)` 并通过 `setFontFolderPath` 提供字体文件路径。
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**最后更新：** 2026-09-14  
+**测试环境：** Aspose.HTML for Java 23.10  
+**作者：** Aspose
 
 ## 相关教程
 
 - [Markdown 转 HTML Java - 使用 Aspose.HTML 转换](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [如何将 HTML 转换为 PDF Java – 使用 Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [将 HTML 转为 PDF Java – 在 Aspose.HTML 中配置环境](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

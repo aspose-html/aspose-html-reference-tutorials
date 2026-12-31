@@ -25,10 +25,6 @@ title: Hogyan használjuk a ZipArchive-t – HTML és erőforrások mentése ZIP
 url: /hu/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a ZipArchive – HTML és erőforrások mentése ZIP fájlba
 
 Gondoltad már valaha, **hogyan használjuk a ZipArchive‑t** egy HTML oldal képekkel, CSS‑sel és egyéb erőforrásokkal együtt csomagolni? Nem vagy egyedül. Sok fejlesztő akad el, amikor önálló HTML csomagot kell szállítani, különösen ha az oldal külső erőforrásokra hivatkozik. A jó hír? Néhány C# és Aspose.HTML sorral **HTML‑t ZIP‑be konvertálhatsz**, **HTML‑t ZIP‑be menthetsz**, és még **HTML‑képeket tömöríthetsz** anélkül, hogy elhagynád az IDE‑t.
@@ -272,8 +268,3 @@ A következő lépéseket érdemes felfedezni:
 - **Integráció ASP.NET Core‑dal** a zip közvetlen stream‑eléséhez a kliens böngészőjébe (`FileStreamResult`).
 
 További kérdésed van a HTML zip‑elésével, betűtípusok kezelésével vagy a képméret optimalizálásával kapcsolatban? Írj kommentet vagy jelöld meg a Stack Overflow‑en. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

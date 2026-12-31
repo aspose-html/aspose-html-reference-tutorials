@@ -45,10 +45,6 @@ title: Chuyển đổi EPUB sang DOCX trong Java – Hướng dẫn chi tiết t
 url: /vi/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi EPUB sang DOCX trong Java – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi EPUB** sang tài liệu Word có thể chỉnh sửa mà không mất bố cục gốc? Bạn không đơn độc. Trong hướng dẫn này, chúng tôi sẽ đi qua quy trình **chuyển đổi EPUB sang DOCX** bằng Aspose.HTML cho Java, đồng thời chỉ cho bạn cách **thêm ngắt trang docx** để mỗi chương bắt đầu trên một trang mới. Khi hoàn thành, bạn sẽ có một chương trình Java sẵn sàng chạy, biến bất kỳ e‑book nào thành file Word hoàn chỉnh—lý tưởng cho việc chỉnh sửa, xuất bản hoặc lưu trữ.
@@ -63,8 +59,6 @@ Chúng tôi sẽ bao phủ mọi thứ bạn cần: phụ thuộc Maven cần th
 - Một IDE hoặc trình soạn thảo văn bản (IntelliJ IDEA, Eclipse, VS Code… bất kỳ đều được).
 
 Đó là tất cả. Không cần công cụ PDF nặng, không cần tự động hoá Office, và không gặp rắc rối về giấy phép—Aspose.HTML cho Java sẽ lo phần “nặng” cho bạn.
-
-![convert epub to docx example](https://example.com/convert-epub-to-docx.png "Screenshot of Java code converting EPUB to DOCX")
 
 *Alt text: ví dụ chuyển đổi epub sang docx hiển thị mã Java và tệp đầu ra.*
 
@@ -222,8 +216,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – Convert EPUB to XPS Tutorial](/html/english/java/converting-epub-to-xps/)
 - [Convert EPUB to Images Using Aspose HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

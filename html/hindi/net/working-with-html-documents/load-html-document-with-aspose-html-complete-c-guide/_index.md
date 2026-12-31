@@ -24,10 +24,6 @@ title: Aspose.HTML के साथ HTML दस्तावेज़ लोड �
 url: /hi/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML दस्तावेज़ लोड करें – पूर्ण C# गाइड
 
 क्या आपको कभी .NET एप्लिकेशन में **HTML दस्तावेज़ लोड** करने की जरूरत पड़ी है लेकिन यह नहीं पता था कि सभी संसाधनों—CSS, इमेजेज, यहाँ तक कि एम्बेडेड फ़ॉन्ट्स—को ठीक उसी जगह कैसे रखें जहाँ आपको चाहिए? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम एक HTML दस्तावेज़ लोड करने, **कस्टम रिसोर्स हैंडलर** का उपयोग करने, फ़ॉन्ट्स एम्बेड करने, मेमोरी स्ट्रीम को रीवाइंड करने, और अंत में **aspose html save** को कॉल करने की प्रक्रिया को समझेंगे ताकि आउटपुट डाउनस्ट्रीम उपयोग के लिए तैयार हो सके।
@@ -221,8 +217,3 @@ Aspose.HTML TrueType (`.ttf`) और OpenType (`.otf`) को सपोर्ट
 - अक्सर एक्सेस किए जाने वाले रिसोर्सेज़ के लिए **कैशिंग लेयर** लागू करें, जिससे बाद के सेव में I/O कम हो।
 
 इसे आज़माएँ, नई चीज़ें ट्राय करें, और फिर इस गाइड पर वापस आएँ जब भी रिफ्रेश की ज़रूरत पड़े। कोडिंग का आनंद लें, और आपका HTML हमेशा वही रेंडर हो जैसा आप चाहते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

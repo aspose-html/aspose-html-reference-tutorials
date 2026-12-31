@@ -23,10 +23,6 @@ title: كيفية استخدام ExecutorService للتحويل المتوازي
 url: /ar/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام ExecutorService لتحويل دفعة من HTML إلى PNG بشكل متوازي
 
 هل تساءلت يومًا **كيف تستخدم ExecutorService** عندما يكون لديك مجلد مليء بصفحات HTML تحتاج إلى أن تتحول إلى صور PNG؟ لست الوحيد—فالكثير من المطورين يواجهون هذه المشكلة عندما يتعطل خط أنابيب التقارير الويب الخاص بهم بسبب حلقة تحويل أحادية الخيط.  
@@ -221,10 +217,3 @@ All conversions completed.
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال `Converter.convert` بتصدير PDF من Aspose لـ **convert html to pdf**، أو دمج هذه المنطق في خدمة ميكروية Spring Boot تقبل طلبات الرفع والتحويل. الفكرة الأساسية—استخدام `ExecutorService` لـ **run parallel tasks**—تظل هي نفسها، وستجدها مفيدة عبر عدد لا يحصى من سيناريوهات معالجة الدفعات.
 
 برمجة سعيدة، ولتظل خيوطك دائمًا حية! 
-
-![مخطط كيفية استخدام executorservice](placeholder.png "مخطط يوضح سير عمل مجموعة الخيوط لتحويل HTML إلى PNG بشكل متوازي")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

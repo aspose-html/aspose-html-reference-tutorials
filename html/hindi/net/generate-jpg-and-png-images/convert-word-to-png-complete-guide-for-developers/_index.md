@@ -24,10 +24,6 @@ title: वर्ड को PNG में बदलें – डेवलपर�
 url: /hi/net/generate-jpg-and-png-images/convert-word-to-png-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PNG में बदलें – डेवलपर्स के लिए पूर्ण गाइड
 
 क्या आपको कभी **convert Word to PNG** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन-सा API कॉल इस काम को करता है? आप अकेले नहीं हैं—कई डेवलपर्स को दस्तावेज़‑पूर्वावलोकन फीचर बनाते समय यह समस्या आती है। अच्छी खबर यह है कि कुछ ही C# लाइनों के साथ आप `.docx` को सीधे एक bitmap में रेंडर कर सकते हैं, उसके आयाम नियंत्रित कर सकते हैं, और स्मूद फिनिश के लिए antialiasing चालू कर सकते हैं।
@@ -179,8 +175,3 @@ renderOptions.BackgroundColor = System.Drawing.Color.Transparent;
 विभिन्न चौड़ाइयों, ऊँचाइयों और antialiasing सेटिंग्स के साथ प्रयोग करने में संकोच न करें ताकि आपके एप्लिकेशन के लिए सबसे अच्छा दिखे। यदि आपको कोई समस्या आती है, तो Aspose.Words डॉक्यूमेंटेशन एक भरोसेमंद साथी है, लेकिन ऊपर दिया गया कोड अधिकांश परिदृश्यों में तुरंत काम करना चाहिए।
 
 कोडिंग का आनंद लें, और उन Word फ़ाइलों को साफ़ PNG में बदलने का मज़ा लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: HTML을 마크다운으로 변환 – 기능 필터링으로 HTML을 마�
 url: /ko/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – 기능 필터링으로 HTML을 Markdown으로 저장
 
 HTML을 **Markdown으로 변환**하면서 불필요한 태그를 모두 가져오지 않을 수 있을까 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 정적 사이트 생성기, 문서 파이프라인, 혹은 빠른 메모 작성을 위해 웹 페이지의 깔끔하고 가벼운 Markdown 버전을 필요로 합니다. 좋은 소식은, 몇 줄의 코드만으로 **HTML을 markdown으로 저장**하면서 필요한 요소만 정확히 골라낼 수 있다는 것입니다.
@@ -63,7 +59,7 @@ HTML을 **Markdown으로 변환**하면서 불필요한 태그를 모두 가져�
 시작하기 전에 다음이 준비되어 있어야 합니다:
 
 - Python 3.9+ (예제는 Aspose.HTML for Python 라이브러리를 사용하지만, 개념은 유사한 API에 모두 적용됩니다)
-- `aspose.html` 패키지 설치 (`pip install aspose-html`)
+- `aspose.html` 패키지 설치 (`pip install aspose-html-net`)
 - 샘플 HTML 파일(`sample.html`이라고 부르겠습니다)을 참조 가능한 폴더에 배치
 - 원하는 텍스트 편집기 또는 IDE
 
@@ -232,8 +228,3 @@ batch_convert("YOUR_DIRECTORY/html_files", "YOUR_DIRECTORY/markdown_output")
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML를 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Aspose.HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hur man aktiverar kantutjämning vid rendering av HTML till PNG
 url: /sv/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning vid rendering av HTML till PNG
 
 Om du behöver **how to enable antialiasing** när du konverterar webbsidor till bitmap-filer, visar den här guiden dig de exakta stegen. I slutet av handledningen kommer du att kunna **render HTML to PNG**, tillämpa fet‑och‑kursiv teckensnittsstilar och skapa en högkvalitativ bild från vilket HTML-dokument som helst.
@@ -236,8 +232,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Hur man renderar HTML till PNG – Komplett steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [Hur man ställer in DPI vid konvertering av HTML till PNG – Komplett guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

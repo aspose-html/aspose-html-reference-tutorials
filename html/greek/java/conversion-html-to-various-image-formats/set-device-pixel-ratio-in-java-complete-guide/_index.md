@@ -26,10 +26,6 @@ title: Ορισμός του λόγου εικονοστοιχείων συσκ�
 url: /el/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Αναλογίας Pixel Συσκευής σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **ορίσετε την αναλογία pixel της συσκευής** κατά την απόδοση μιας ιστοσελίδας από τη Java; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται να προσομοιώσουν οθόνες κινητών υψηλής ανάλυσης (high‑DPI) ώστε τα στιγμιότυπα να είναι καθαρά, ειδικά όταν αργότερα **αποθηκεύουν html ως εικόνα** για αναφορές ή διαφημιστικό υλικό. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό παράδειγμα που κάνει ακριβώς αυτό—ενώ θα σας δείξουμε επίσης πώς να **ορίσετε προσαρμοσμένο user agent**, **get page title java**, και **convert html to png** χρησιμοποιώντας το Aspose.HTML.
@@ -212,8 +208,3 @@ public class SandboxDemo {
 Αν βρήκατε χρήσιμο αυτόν τον οδηγό, εξερευνήστε σχετικά θέματα όπως **δημιουργία PDF με Aspose.HTML**, **εναλλακτικές λύσεις headless Chrome**, ή **μαζική απόδοση πολλαπλών URLs**. Καλό coding, και οι στιγμιότυπές σας να είναι πάντα razor‑sharp!
 
 ![ορισμός αναλογίας pixel συσκευής σε Java sandbox](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

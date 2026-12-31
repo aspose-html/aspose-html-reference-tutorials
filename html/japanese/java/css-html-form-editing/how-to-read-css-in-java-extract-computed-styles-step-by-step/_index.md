@@ -20,10 +20,6 @@ title: JavaでCSSを読み取る方法 – 計算済みスタイルをステッ�
 url: /ja/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでCSSを読む方法 – 計算されたスタイルをステップバイステップで抽出
 
 HTML ファイルから **CSS を読む** 方法を Java コードを書きながら考えたことはありませんか？ハイライトされた段落の背景色を取得したい、あるいはユーザー定義のスタイルに適応するテーマエンジンを構築したい、というケースがあるかもしれません。要するに、**select element by class** で要素を選択し、計算されたスタイルを取得し、さらに **extract CSS properties** して後続処理に利用したいということです。  
@@ -221,8 +217,3 @@ public class CssExtractionTutorial {
 質問や面白いユースケースがあればコメントで共有してください。Happy coding!
 
 ![Diagram showing how Java reads CSS, selects an element by class, and extracts computed style – how to read css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

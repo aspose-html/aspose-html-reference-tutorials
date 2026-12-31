@@ -35,10 +35,6 @@ title: Mengonversi HTML ke PDF dengan Python – panduan lengkap dengan ekspor M
 url: /id/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF di Python – panduan lengkap dengan ekspor Markdown
 
 Jika Anda perlu **convert HTML to PDF in Python**, tutorial ini menunjukkan solusi siap‑jalankan. Anda juga akan menemukan cara **save HTML as PDF** dan **export HTML to Markdown** menggunakan library Aspose.HTML, sehingga Anda dapat menghasilkan laporan PDF dan dokumentasi yang dikontrol versi dari satu file sumber.
@@ -48,7 +44,7 @@ Kami akan membahas setiap langkah yang diperlukan—dari melisensikan library hi
 ## Prasyarat
 
 * Python 3.8 atau yang lebih baru terinstal.
-* Paket `aspose.html` (`pip install aspose-html`) – ini adalah SDK resmi Aspose.HTML untuk Python via .NET.
+* Paket `aspose.html` (`pip install aspose-html-net`) – ini adalah SDK resmi Aspose.HTML untuk Python via .NET.
 * File lisensi Aspose.HTML yang valid (opsional untuk mode evaluasi).  
 * File HTML (`large_page.html`) yang ingin Anda konversi.
 
@@ -60,7 +56,7 @@ Pertama, instal SDK dan impor kelas yang diperlukan. Pernyataan impor menarik se
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Mengonversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
 - [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Mengonversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

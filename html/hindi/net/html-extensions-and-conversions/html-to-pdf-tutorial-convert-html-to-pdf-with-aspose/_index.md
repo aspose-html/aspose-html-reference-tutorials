@@ -24,10 +24,6 @@ title: HTML से PDF ट्यूटोरियल – Aspose के सा�
 url: /hi/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF ट्यूटोरियल – Aspose के साथ HTML को PDF में बदलें
 
 क्या आपने कभी सोचा है कि एक गड़बड़ वेब पेज को बिना सिर खुजलाए एक साफ़ PDF फ़ाइल में कैसे बदला जाए? आप अकेले नहीं हैं। इस **html to pdf tutorial** में हम आपको बिल्कुल दिखाएंगे कि Aspose HTML for .NET का उपयोग करके **render html as pdf** कैसे किया जाता है, जिसमें JavaScript निष्पादन और antialiasing शामिल है ताकि परिणाम पेशेवर दिखे।
@@ -176,8 +172,6 @@ class Program
 
 **Expected output:** `output.pdf` नाम की फ़ाइल `input.html` के बगल में स्थित है। इसे खोलें, और आपको मूल पेज का एक सटीक PDF प्रतिनिधित्व दिखेगा, जिसमें कोई भी JavaScript‑जनित कंटेंट शामिल होगा।
 
-![HTML से PDF ट्यूटोरियल आउटपुट प्रीव्यू](https://example.com/preview.png "HTML से PDF ट्यूटोरियल – रेंडर किया गया PDF परिणाम")
-
 *छवि वैकल्पिक पाठ:* **html to pdf tutorial** प्रीव्यू जो रेंडर किए गए PDF पेज को दिखा रहा है।
 
 ## निष्कर्ष  
@@ -187,8 +181,3 @@ class Program
 अगला क्या? कनवर्टर को स्थानीय फ़ाइल के बजाय एक URL दें, प्रिंट के लिए CSS मीडिया क्वेरीज़ के साथ प्रयोग करें, या कोड को ASP.NET Core एंडपॉइंट में एकीकृत करें ताकि उपयोगकर्ता तुरंत PDF डाउनलोड कर सकें। Aspose की लचीलापन को रेंडरिंग पाइपलाइन की ठोस समझ के साथ मिलाकर आप असीम संभावनाएँ प्राप्त कर सकते हैं।
 
 एज केस, लाइसेंसिंग, या प्रदर्शन के बारे में प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

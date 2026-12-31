@@ -57,10 +57,6 @@ title: Hoe HTML te zippen – Complete gids voor het exporteren van webpagina’
 url: /nl/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML zippen – Complete gids voor het exporteren van webpagina's als ZIP
 
 Heb je je ooit afgevraagd **hoe je HTML**‑bestanden kunt zippen zonder handmatig elk asset te downloaden? Je bent niet de enige. Of je nu een webpagina moet archiveren voor compliance, een offline back‑up wilt maken, of een statische site als één pakket wilt leveren, het beheersen van de workflow “hoe HTML zippen” bespaart je tijd en hoofdpijn.
@@ -272,14 +268,8 @@ Voel je vrij om te experimenteren, de `ZipResourceHandler` aan je naamgevingscon
 
 ![Diagram die het zippen van html proces toont](/images/how-to-zip-html-diagram.png "diagram van het zippen van html proces diagram")
 
-
 ## Gerelateerde tutorials
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

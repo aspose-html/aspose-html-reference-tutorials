@@ -24,10 +24,6 @@ title: device pixel ratio instellen in Java – Gids voor mobiele simulatie
 url: /nl/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # stel apparaat pixelverhouding in Java – Mobiele simulatiegids
 
 Heb je ooit moeten **set device pixel ratio** in Java om te zien hoe een pagina eruitziet op een retina‑gereed telefoon? Je bent niet de enige. Met Aspose.HTML kun je een sandbox opzetten, **set custom user agent**, en zelfs **retrieve element background** kleuren—alles zonder je IDE te verlaten.
@@ -134,8 +130,6 @@ Als de pagina een donkere header voor mobiel gebruikt, zal de output dat weerspi
 
 ## Visueel overzicht
 
-![Diagram showing how set device pixel ratio, custom user agent, and viewport combine inside Aspose.HTML sandbox to simulate a mobile device](https://example.com/images/sandbox-diagram.png)
-
 *De alt‑tekst van de afbeelding bevat het primaire zoekwoord, wat zowel zoek‑crawlers als schermlezers helpt.*
 
 ## Veelvoorkomende valkuilen en hoe ze te vermijden
@@ -160,8 +154,3 @@ Je hebt zojuist geleerd hoe je **set device pixel ratio** in Java kunt gebruiken
 Voel je vrij om de viewport‑dimensies aan te passen, een andere URL te proberen, of te experimenteren met andere CSS‑eigenschappen zoals `font-size` of `margin`. Hetzelfde patroon werkt voor elk element dat je wilt inspecteren, waardoor deze aanpak een veelzijdig hulpmiddel is in je web‑testgereedschapskist.
 
 Als je deze gids nuttig vond, overweeg dan om hem te delen met teamgenoten of het Aspose.HTML‑repository op GitHub een ster te geven. Veel plezier met coderen, en moge je pixel‑perfecte tests altijd slagen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

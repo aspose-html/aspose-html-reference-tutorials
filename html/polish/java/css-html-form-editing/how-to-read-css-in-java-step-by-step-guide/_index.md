@@ -24,10 +24,6 @@ title: Jak odczytać CSS w Javie – Przewodnik krok po kroku
 url: /pl/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak odczytać css w Javie – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak odczytać css** z pliku HTML podczas pisania kodu w Javie? Nie jesteś jedyny — programiści często napotykają problem, gdy potrzebują zarówno surowego stylu, który napisali, jak i ostatecznej wyliczonej wartości po zastosowaniu kaskady.  
@@ -53,8 +49,6 @@ Jeśli jeszcze nie dodałeś Aspose.HTML do swojego projektu, wstaw następując
 ```
 
 Teraz zanurzmy się.
-
-![zrzut ekranu jak odczytać css](https://example.com/placeholder.png "przykład jak odczytać css w Javie")
 
 ## Jak odczytać wartości CSS w Javie
 
@@ -222,8 +216,3 @@ Wszystkie te pomysły opierają się na podstawowych koncepcjach, które omówil
 ---
 
 *Szczęśliwego kodowania! Jeśli napotkasz jakiekolwiek problemy podczas rozwiązywania **how to read css**, zostaw komentarz poniżej, a pomożemy rozwiązać je razem.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

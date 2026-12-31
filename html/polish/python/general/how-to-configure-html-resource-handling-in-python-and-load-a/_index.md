@@ -33,10 +33,6 @@ title: Jak skonfigurować obsługę zasobów HTML w Pythonie i załadować dokum
 url: /pl/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skonfigurować obsługę zasobów HTML w Pythonie i wczytać dokument HTML
 
 Jeśli potrzebujesz **skonfigurować obsługę zasobów HTML** podczas pracy z plikami HTML w Pythonie, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się także, jak najlepiej **wczytać dokument HTML w Pythonie** przy użyciu biblioteki Aspose.HTML for Python, aby przetwarzać zagnieżdżone zasoby bezpiecznie i wydajnie.
@@ -48,7 +44,7 @@ Przetwarzanie HTML często wymaga zewnętrznych zasobów, takich jak obrazy, CSS
 Zanim rozpoczniesz, upewnij się, że masz:
 
 - Python 3.8 lub nowszy zainstalowany.
-- Pakiet `aspose.html` (instalacja za pomocą `pip install aspose-html`).
+- Pakiet `aspose.html` (instalacja za pomocą `pip install aspose-html-net`).
 - Plik wejściowy HTML znajdujący się w znanej lokalizacji (np. `YOUR_DIRECTORY/input.html`).
 
 Te wymagania zapewniają, że kod będzie działał bez dodatkowej konfiguracji.
@@ -171,7 +167,7 @@ Te warianty pozwalają precyzyjnie dostroić **konfigurację obsługi zasobów H
 
 ## Lista kontrolna rozwiązywania problemów
 
-- **ImportError** – Sprawdź, czy `aspose-html` jest zainstalowany (`pip install aspose-html`).
+- **ImportError** – Sprawdź, czy `aspose-html` jest zainstalowany (`pip install aspose-html-net`).
 - **FileNotFoundError** – Upewnij się, że `input_path` wskazuje istniejący plik.
 - **Nieoczekiwana utrata zasobów** – Jeśli zasoby znikają, zwiększ `max_handling_depth` lub włącz konkretne flagi `handle_*`.
 - **Obawy o wydajność** – Obniż głębokość lub wyłącz niepotrzebne obsługi (np. JavaScript), aby przyspieszyć przetwarzanie.
@@ -191,8 +187,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak renderować HTML – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Tworzenie dokumentu HTML przy użyciu Aspose.HTML – Przewodnik krok po kroku](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Tworzenie HTML ze stringa w C# – Przewodnik po własnym obsługiwaczu zasobów](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Hur du anropar Java från JavaScript async fetch och JS engine"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man anropar Java från JavaScript async fetch och JS-motor
 
@@ -308,8 +305,3 @@ Lycka till med kodningen!
 - [Anropa Java från Javascript – Lägg till host‑objekt och kör Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Hur man kör Javascript i Java – Komplett guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Aktivera skriptkörning i Java – Komplett Aspose HTML‑guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML दस्तावेज़ स्ट्रिंग बनाएं
 url: /hi/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ स्ट्रिंग बनाएं और फ़ाइल में रेंडर करें – C# गाइड
 
 क्या आपको कभी तुरंत **create html document string** बनाने की ज़रूरत पड़ी है और यह सोचते हैं कि इससे वास्तविक फ़ाइल कैसे प्राप्त की जाए? आप अकेले नहीं हैं। कई वेब‑ऑटोमेशन या रिपोर्ट‑जनरेशन परिदृश्यों में आप एक छोटा HTML स्निपेट से शुरू करते हैं, फिर आपको **render html to file** करने की आवश्यकता होती है ताकि ब्राउज़र, ईमेल क्लाइंट या डाउनस्ट्रीम सेवाएँ इसे उपयोग कर सकें।  
@@ -271,8 +267,3 @@ Verification passed – heading is present.
 ## निष्कर्ष
 
 अब आप जानते हैं **how to create html document string**, इसे Aspose.HTML को फीड करना, और **render html to file** करना जबकि CSS और इमेज़ को संरक्षित रखना। ट्यूटोरियल ने सब कुछ कवर किया है ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Java'da NodeList Üzerinde Yineleme – Tam Kılavuz
 url: /tr/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NodeList Java Üzerinde Döngü – Tam Kılavuz
 
 Link URL'lerini çıkarmak için **NodeList Java üzerinde döngü** yapmanız mı gerekiyor? Bu öğreticide, tam da bunu yapan gerçek bir örnek üzerinden size adım adım rehberlik edeceğiz. İster bir tarayıcı (crawler) oluşturuyor olun, bir veri‑göç (data‑migration) betiği yazıyor olun, ister sadece birkaç bağlantı etiketini (anchor tag) kazımak (scrape) isteyin, aşağıdaki adımlar ham bir HTML dosyasından `href` değerlerinin bir listesine saniyeler içinde ulaşmanızı sağlayacak.
@@ -130,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Görsel Özet
 
-![NodeList Java Üzerinde Döngü diyagramı, yükleme, namespace kaydı, querySelectorAll ve iterasyon adımlarını gösterir](https://example.com/iterate-nodelist-java.png "NodeList Java Üzerinde Döngü")
-
 *Alt metin, SEO'yu karşılamak için ana anahtar kelimeyi içerir.*
 
 ---
@@ -143,8 +137,3 @@ Artık **NodeList Java üzerinde döngü** yapmayı, özel bir namespace ile **h
 Sırada ne var? Seçiciyi diğer öğelerle (`x|div`, `x|span[data-id]`) değiştirin ya da toplanan URL'leri bir CSV dosyasına dışa aktarın. Ayrıca, paralel olarak onlarca dosya işliyorsanız, asenkron yüklemeyi de deneyebilirsiniz.
 
 Bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin ve iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

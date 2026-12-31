@@ -36,10 +36,6 @@ title: C#'de Aspose.HTML kullanarak HTML'yi ZIP paketi olarak nasıl kaydedilir
 url: /tr/net/html-extensions-and-conversions/how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML kullanarak C#'ta HTML'yi ZIP paketi olarak kaydetme
 
 HTML'yi resimleri, CSS ve JavaScript'iyle birlikte çevrim dışı kullanım için kaydetmeniz gerekiyorsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm sunar. Makalenin sonunda **convert html to zip**, **save html as zip**, ve **export html** işlemlerini dosya sistemine dokunmadan bellekten gerçekleştirebileceksiniz.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C#'ta HTML'yi ZIP'e sıkma – HTML'yi ZIP'e kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML'yi ZIP olarak kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C#'ta HTML'yi ZIP'e kaydet – Tam Bellek İçi Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

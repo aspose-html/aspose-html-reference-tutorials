@@ -46,10 +46,9 @@ schemas:
   - answer: The fallback to `<body>` (shown in the code) covers that case. You can
       also look for `<div class="chapter">` if the publisher uses custom markup.
     question: What if the EPUB has no `<section>` tags?
-  - answer: 'No. Alternatives include `zipfile` + manual HTML parsing, or `pypub`
-      for a higher‑level API. `ebooklib` is popular because it abstracts the ZIP handling
-      and gives you item types out of the box. --- ## Conclusion You now know how
-      to **get text from EPUB** files using Python, whether you need just the'
+  - answer: No. Alternatives include `zipfile` + manual HTML parsing, or `pypub` for
+      a higher‑level API. `ebooklib` is popular because it abstracts the ZIP handling
+      and gives you item types out of the box.
     question: Is `ebooklib` the only library?
   type: FAQPage
 tags:
@@ -59,10 +58,6 @@ tags:
 title: Obtenha Texto de EPUB em Python – Guia Completo
 url: /pt/python/general/get-text-from-epub-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Obter Texto de EPUB em Python – Guia Completo
 
@@ -253,8 +248,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como Converter EPUB para PDF com Java – Usando Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Converter EPUB para Imagens Usando Aspose HTML para Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Converter EPUB para PDF e Imagens com Aspose.HTML para Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

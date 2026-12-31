@@ -24,10 +24,6 @@ title: Définir la taille de page PDF et incorporer les polices pour la conversi
 url: /fr/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la taille de page PDF et incorporer les polices pour EPUB en PDF en Java
 
 Si vous devez **définir la taille de page PDF** tout en **convertissant EPUB en PDF** et garantir que le document résultant ressemble exactement à la source, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons un exemple complet, prêt pour la production en Java, qui montre comment **incorporer les polices pdf**, choisir une **taille de page pdf personnalisée**, et exécuter la conversion avec Aspose.HTML. À la fin, vous disposerez d’un programme prêt à l’emploi qui produit un PDF fidèle à chaque fois.
@@ -214,17 +210,8 @@ Prochaines étapes ? Essayez différents formats de page comme **A4** ou une t
 
 Bon codage, et que vos PDFs ressemblent toujours exactement à ce que vous avez prévu ! 
 
-![Comment incorporer les polices lors de la conversion PDF](https://example.com/images/embed-fonts.png "Comment incorporer les polices lors de la conversion PDF")
-
 ---
 
 **Dernière mise à jour :** 2026-04-12  
 **Testé avec :** Aspose.HTML pour Java 23.10  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

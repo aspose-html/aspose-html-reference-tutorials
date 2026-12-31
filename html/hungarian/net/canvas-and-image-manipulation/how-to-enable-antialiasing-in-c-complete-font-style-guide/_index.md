@@ -24,10 +24,6 @@ title: Hogyan engedélyezzük az antialiasingot C#‑ban – Teljes betűstílus
 url: /hu/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan engedélyezzük az antialiasingot C#‑ban – Teljes betűstílus útmutató
 
 Valaha is elgondolkodtál **hogyan engedélyezzük az antialiasingot**, amikor szöveget rajzolunk egy .NET alkalmazásban? Nem vagy egyedül. A legtöbb fejlesztő szembesül a problémával, amikor a felhasználói felületük recésnek tűnik a nagy DPI‑s képernyőkön, és a megoldás gyakran néhány tulajdonság átkapcsolásában rejlik. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan kapcsoljuk be az antialiasingot, **hogyan alkalmazzunk félkövér stílust**, és még **hogyan használjunk hintinget**, hogy az alacsony felbontású kijelzők is élesek maradjanak. A végére **programozottan beállíthatod a betűstílust** és **több betűstílust kombinálhatsz** gond nélkül.
@@ -253,8 +249,3 @@ Mi a következő? Érdemes lehet:
 - **Felhasználó‑vezérelt UI** hozzáadása (checkboxok az antialiasing/hintinghez), hogy valós időben lásd a hatást.
 
 Nyugodtan módosítsd a `TextOptions` osztályt, cseréld ki a betűtípusokat, vagy integráld ezt a logikát egy WPF vagy WinUI alkalmazásba. Az elvek változatlanok: állítsd be a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Come impostare la licenza Aspose in Python – Guida rapida passo passo
 url: /it/python/general/how-to-set-aspose-license-in-python-quick-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la licenza Aspose in Python – Guida completa
 
 Impostare la licenza Aspose in Python è un ostacolo comune quando si inizia ad automatizzare le conversioni da HTML a PDF. Se ti è mai capitato di vedere un criptico errore “License not found”, non sei solo. In questo tutorial percorreremo passo passo le istruzioni esatte per applicare la tua licenza Aspose.HTML, verificare che funzioni e risolvere i problemi più frequenti—senza congetture.
@@ -197,18 +193,9 @@ Se incontri difficoltà, rivedi la sezione **Attivazione della licenza Aspose** 
 
 ---
 
-![Diagramma che mostra il flusso di applicazione di una licenza Aspose in Python – come impostare la licenza aspose](https://example.com/images/aspose-license-flow.png "come impostare la licenza aspose in Python esempio")
-
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

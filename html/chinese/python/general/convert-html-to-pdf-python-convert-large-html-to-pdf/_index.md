@@ -43,10 +43,6 @@ title: 将HTML转换为PDF（Python）— 将大型HTML转换为PDF
 url: /zh/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to pdf python – 完整指南
 
 如果您需要为网页报告或发票 **convert html to pdf python**，本指南将向您展示如何使用 Aspose.HTML 完成此操作。当源文档包含大量嵌套资源时，您还将学习如何 **convert large html to pdf**，而不会耗尽内存或触发递归限制。
@@ -59,7 +55,7 @@ url: /zh/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 - 已安装 Python 3.8 或更高版本  
 - 有效的 Aspose.HTML for Python 许可证（或免费试用）  
-- 已安装 `aspose-html` 包（`pip install aspose-html`）  
+- 已安装 `aspose-html` 包（`pip install aspose-html-net`）  
 - 包含您要转换的 HTML 文件的文件夹（例如 `big.html`）  
 
 这些要求确保代码能够在 Windows、macOS 或 Linux 上运行，无需额外配置。
@@ -70,7 +66,7 @@ url: /zh/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -263,8 +259,3 @@ if __name__ == "__main__":
 - [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

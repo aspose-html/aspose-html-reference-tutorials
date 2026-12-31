@@ -32,10 +32,6 @@ title: C# में HTML को PDF में बदलें – प्रो�
 url: /hi/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PDF में बदलें – फ़ॉन्ट शैली को प्रोग्रामेटिकली सेट करें
 
 यदि आपको .NET एप्लिकेशन में **HTML को PDF में बदलने** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, प्रोडक्शन‑रेडी समाधान के माध्यम से ले जाता है। आप देखेंगे कि **फ़ॉन्ट शैली को प्रोग्रामेटिकली कैसे सेट करें**, इमेज रेंडरिंग को कैसे सुधारें, और टेक्स्ट हिन्टिंग को कैसे सक्षम करें—बिना अपने C# कोड से बाहर निकले।
@@ -233,8 +229,3 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 - [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [स्टाइल्ड टेक्स्ट के साथ HTML दस्तावेज़ बनाएं और PDF में एक्सपोर्ट करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [.NET में Aspose.HTML के साथ SVG को PDF में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hogyan engedélyezzük az antialiasingot – HTML renderelése PNG-be C#-
 url: /hu/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot – HTML renderelése PNG-be C#-ban
 
 Gondolkodtál már azon, **hogyan engedélyezzük az antialiasingot**, amikor egy weboldalt képpé alakítod? Nem vagy egyedül – a fejlesztők folyamatosan élesebb képernyőképeket kérnek, különösen, ha a kimenet egy PNG, amelyet nagy DPI-s kijelzőkön fognak megjeleníteni. A jó hír, hogy az Aspose.Html segítségével egyetlen jelzőt átkapcsolva sima éleket kaphatsz anélkül, hogy extra képfeldolgozási trükkökre lenne szükség.
@@ -190,8 +186,3 @@ Mindezt lefedtük, amit tudnod kell a **hogyan engedélyezzük az antialiasingot
 Ha készen állsz a következő kihívásra, próbáld ki a **convert html to image** tömegesen, kísérletezz különböző kimeneti formátumokkal, vagy integráld ezt a kódot egy web‑API‑ba, amely igény szerint szolgáltat képernyőképeket. Ugyanazok az elvek érvényesek, és az antialiasing kapcsoló minden alkalommal professzionális megjelenést biztosít.
 
 Boldog kódolást, és legyenek a pixeleid mindig simák!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

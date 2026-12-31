@@ -60,10 +60,6 @@ title: C# में कस्टम रिसोर्स हैंडलर –
 url: /hi/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम रिसोर्स हैंडलर – HTML का ZIP कैसे बनाएं
 
 क्या आपने कभी सोचा है कि **कस्टम रिसोर्स हैंडलर** बनाकर HTML दस्तावेज़ को एक साफ़ ZIP फ़ाइल में कैसे बदला जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें HTML पेज को उसके CSS, इमेज़ और स्क्रिप्ट्स के साथ ऑफ़लाइन उपयोग के लिए बंडल करना पड़ता है। अच्छी खबर? Aspose.HTML के साथ आप यह काम कुछ ही लाइनों के C# कोड में कर सकते हैं—और आपको यह पूरी स्वतंत्रता मिलती है कि प्रत्येक रिसोर्स कहाँ रखा जाए।
@@ -305,8 +301,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

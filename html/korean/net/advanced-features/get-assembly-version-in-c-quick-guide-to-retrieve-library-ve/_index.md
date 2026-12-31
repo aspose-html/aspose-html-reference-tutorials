@@ -22,10 +22,6 @@ title: C#에서 어셈블리 버전 가져오기 – 라이브러리 버전을 �
 url: /ko/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 어셈블리 버전 가져오기 – 빠른 가이드
 
 타사 DLL의 **assembly version**을 가져와야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 디버깅이나 라이브러리 정보를 로깅할 때 이 문제에 부딪히곤 합니다. 좋은 소식은 .NET에 깔끔한 리플렉션 API가 내장되어 있어 **버전 가져오는 방법**을 별도 패키지 없이도 손쉽게 구현할 수 있다는 점입니다.
@@ -238,8 +234,3 @@ C#에서 **assembly version**을 가져오는 전체 과정을 살펴보았습�
 이 스니펫들을 활용하면 Aspose.HTML, Newtonsoft.Json, 혹은 직접 만든 커스텀 플러그인 등 어떤 .NET 라이브러리든 **how to get version** 질문에 자신 있게 답할 수 있습니다. 다음 단계로는 애플리케이션 시작 시 버전을 로깅하거나, 로드된 모든 어셈블리와 버전을 나열하는 진단 페이지를 만들어 보세요—지원 티켓이나 컴플라이언스 감사에 큰 도움이 될 것입니다.
 
 즐거운 코딩 되세요, 그리고 빠른 리플렉션 호출 하나로 **retrieve library version**을 확인해 소프트웨어 투명성을 유지하세요. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

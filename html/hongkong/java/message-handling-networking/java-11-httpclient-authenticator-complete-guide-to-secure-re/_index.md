@@ -22,10 +22,6 @@ title: Java 11 HTTP 客戶端驗證器 – 安全請求完整指南
 url: /zh-hant/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – 安全請求完整指南
 
 是否曾需要一個 **java 11 httpclient authenticator** 來從受保護的 API 抓取資料？你並不孤單。許多開發者在簡單的 GET 請求因伺服器要求 Basic Auth 而變成 401 時卡住了。在本教學中，我們將示範 **how to set basic auth java**，使用隨 Java 11 附帶的現代 `HttpClient`，並將其與 Aspose.HTML 結合，讓你輕鬆載入遠端 HTML 文件。
@@ -218,8 +214,3 @@ return new PasswordAuthentication(user, token.toCharArray());
 - 為 OAuth 保護的端點實作 token 重新整理機制。
 
 試試看，調整憑證，感受 Java 11 程式碼與安全服務的無縫對接。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

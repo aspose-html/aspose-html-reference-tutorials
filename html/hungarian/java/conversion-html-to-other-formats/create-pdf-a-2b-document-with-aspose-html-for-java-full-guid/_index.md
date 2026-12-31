@@ -47,10 +47,6 @@ title: PDF/A-2b dokumentum létrehozása az Aspose HTML for Java-val – Teljes 
 url: /hu/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/A-2b dokumentum létrehozása Aspose HTML for Java segítségével – Teljes útmutató
 
 Szükséged volt már **PDF/A-2b dokumentum** létrehozására egy HTML számlából, de nem tudtad, melyik könyvtár biztosítja a megfelelőséget az archiválási szabványokkal? Nem vagy egyedül. Sok szabályozott iparágban – legyen szó pénzügyekről, egészségügyről vagy jogi területekről – a PDF/A‑2b megfelelés nem opcionális; szigorú követelmény.
@@ -225,8 +221,6 @@ Ha a kimenet `PASS`‑t ír, akkor sikeresen **PDF/A‑2b dokumentumot** hoztál
 
 Az alábbi *egyetlen* Java fájlt lefordíthatod és futtathatod. Cseréld ki a `YOUR_DIRECTORY`‑t a géped abszolút elérési útjára.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -234,8 +228,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java-ban](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [PDF létrehozása HTML‑ből az Aspose.HTML for Java segítségével – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

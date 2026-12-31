@@ -24,10 +24,6 @@ title: DOCX exportálása PNG‑ként – Teljes C# útmutató
 url: /hu/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx exportálása png‑ként – Teljes C# útmutató
 
 Valaha szükséged volt **docx exportálására png‑ként**, de nem tudtad, melyik API‑hívást kellene használni? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor gyors pillanatképet kell készíteni egy Word‑fájlról bélyegképekhez, e‑mail előnézetekhez vagy archiváláshoz.  
@@ -235,8 +231,3 @@ Próbáld ki, finomítsd a méreteket vagy a DPI‑t, és hamarosan mesterévé 
 
 *Képes példa (csak illusztráció):*  
 ![Export docx png példája](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

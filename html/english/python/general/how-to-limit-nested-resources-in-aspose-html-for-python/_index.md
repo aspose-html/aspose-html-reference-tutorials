@@ -28,7 +28,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -50,10 +50,6 @@ title: How to limit nested resources in Aspose.HTML for Python
 url: /python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to limit nested resources in Aspose.HTML for Python
 
 If you need to **limit nested resources** while loading an HTML document with Aspose.HTML, this guide shows you exactly how to do it. Controlling the depth of resource handling also **prevents infinite recursion** when a page references itself through CSS, scripts, or images.
@@ -70,7 +66,7 @@ In the following sections you’ll learn why limiting nested resources matters, 
 ### Prerequisites
 
 * Python 3.8 or newer.
-* Aspose.HTML for Python installed (`pip install aspose-html`).
+* Aspose.HTML for Python installed (`pip install aspose-html-net`).
 * A local HTML file that includes multiple levels of linked resources (e.g., CSS → @import → more CSS).
 
 ---
@@ -226,17 +222,10 @@ Feel free to experiment with different depth values and share your findings in t
 
 ![Diagram illustrating limit nested resources setting in Aspose.HTML](limit_nested_resources.png "limit nested resources diagram")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

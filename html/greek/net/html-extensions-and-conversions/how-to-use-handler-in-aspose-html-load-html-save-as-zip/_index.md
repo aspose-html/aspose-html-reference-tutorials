@@ -26,10 +26,6 @@ title: Πώς να χρησιμοποιήσετε το handler στο Aspose.HTM
 url: /el/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε handler στο Aspose.HTML – Φόρτωση HTML, Αποθήκευση ως ZIP
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε handler** όταν φορτώνετε μια ιστοσελίδα στην .NET εφαρμογή σας; Ίσως έχετε δοκιμάσει το `HtmlDocument.Open` και έχετε λάβει το HTML, αλλά οι εικόνες, τα CSS και οι γραμματοσειρές εξαφανίστηκαν. Αυτό είναι ένα συχνό πρόβλημα — οι πόροι χάνονται εκτός αν πείτε στο Aspose.HTML τι πρέπει να κάνει με αυτούς.
@@ -179,8 +175,3 @@ public override Stream HandleResource(ResourceInfo info)
 - **Εξερευνήστε άλλες δυνατότητες του Aspose.HTML:** Μετατροπή σε PDF, χειρισμός DOM, ή headless rendering.
 
 Έχετε ερωτήσεις για συγκεκριμένη περίπτωση χρήσης — ίσως χρειάζεστε διατήρηση JavaScript ή χειρισμό σελίδων με προστασία authentication; Αφήστε ένα σχόλιο παρακάτω· θα χαρώ να εμβαθύνω. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách đặt DPI khi chuyển HTML sang PNG
 url: /vi/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt DPI Khi Chuyển Đổi HTML sang PNG
 
 Bạn đã bao giờ tự hỏi **cách đặt DPI** cho một hình ảnh raster mà bạn tạo ra từ một trang web chưa? Có thể bạn đang xây dựng một công cụ báo cáo, một dịch vụ tạo thumbnail, hoặc một quy trình tạo tài sản sẵn in — bất kỳ kịch bản nào trong số này thường bắt đầu bằng một tài liệu HTML cần chuyển thành PNG độ phân giải cao.  
@@ -60,8 +56,6 @@ Tin tốt là Aspose.HTML for Java giúp việc **convert HTML to PNG** trở n�
 ---
 
 ## Cách Đặt DPI cho Chuyển Đổi HTML sang PNG
-
-![Sơ đồ hiển thị cài đặt DPI trong mã – cách đặt dpi khi chuyển đổi HTML sang PNG](https://example.com/images/dpi-setting.png)
 
 Bước **cơ bản** kiểm soát độ sắc nét của hình ảnh là thuộc tính `Resolution` của `ImageSaveOptions`. Dưới đây chúng tôi sẽ chia quy trình thành các bước nhỏ.
 
@@ -201,8 +195,3 @@ Chúng tôi đã trình bày **cách đặt DPI** khi bạn **convert HTML to PN
 Bước tiếp theo? Hãy thử đổi định dạng PNG sang JPEG để xem cách nén tương tác với DPI, hoặc thử nghiệm xử lý hàng loạt để **convert HTML to PNG** ở quy mô lớn. Bạn cũng có thể khám phá việc thêm watermark hoặc siêu dữ liệu tùy chỉnh — cả hai đều được hỗ trợ bởi API phong phú của Aspose.HTML.
 
 Có tình huống khó khăn mà chưa được đề cập? Hãy để lại bình luận, chúng tôi sẽ cùng bạn giải quyết. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

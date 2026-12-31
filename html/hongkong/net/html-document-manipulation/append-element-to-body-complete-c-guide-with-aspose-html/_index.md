@@ -22,10 +22,6 @@ title: 將元素附加至 Body – 完整 C# 指南與 Aspose.HTML
 url: /zh-hant/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將元素附加到 Body – 完整 C# 教學指南（使用 Aspose.HTML）
 
 有沒有曾經需要從 C# **append element to body** HTML 文件，卻發現範例總是半吊子？你並不孤單。在許多快速入門的程式碼片段中，你會看到加入段落，但樣式細節——例如將文字 **set font weight bold** 或使用 **set font family arial**——都被省略了。  
@@ -260,8 +256,3 @@ paragraph.SetAttribute("data-id", "12345");
 <img src="append-element-to-body.png" alt="append element to body 範例" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

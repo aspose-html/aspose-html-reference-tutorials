@@ -20,10 +20,6 @@ title: 在 C# 中获取程序集版本 – 快速指南：检索库版本
 url: /zh/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中获取程序集版本 – 快速指南
 
 是否曾需要 **获取第三方 DLL 的程序集版本**，却不知从何入手？你并不孤单；许多开发者在调试或记录库信息时都会碰到这个难题。好消息是 .NET 自带了简洁的反射 API，帮助你 **如何获取版本**，无需额外的包。
@@ -225,8 +221,6 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="获取程序集版本工作流"}
 
-*图片的 alt 文本包含主要关键词，满足 SEO 要求。*
-
 ---
 
 ## 结论
@@ -236,8 +230,3 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 掌握这些代码片段后，你可以自信地回答任何 “**如何获取版本**” 的问题，无论是 Aspose.HTML、Newtonsoft.Json，还是你自己编写的插件。下一步可以尝试在应用启动时记录版本，或构建一个小型诊断页面，列出所有已加载程序集及其版本——这对支持工单和合规审计非常有帮助。
 
 祝编码愉快，记住：一次快速的反射调用往往就能 **检索库版本**，让你的软件更加透明。 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

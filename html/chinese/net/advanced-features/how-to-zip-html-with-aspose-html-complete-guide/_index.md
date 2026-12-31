@@ -22,10 +22,6 @@ title: 如何使用 Aspose HTML 压缩 HTML – 完整指南
 url: /zh/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose HTML 压缩 HTML – 完整指南
 
 是否曾经需要将 **HTML** 与其引用的每个图像、CSS 文件和脚本一起 **压缩**？也许你正在为离线帮助系统构建下载包，或者只想将静态站点打包成单个文件。无论哪种情况，学习 **如何压缩 HTML** 都是 .NET 开发者工具箱中的一项实用技能。
@@ -228,8 +224,3 @@ writer.WriteLine("This ZIP contains an offline HTML site.");
 现在，你可以自信地为静态站点创建 zip 包、导出文档集合，甚至自动化离线备份——只需几行 C# 代码。
 
 有想法想分享吗？留下评论，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

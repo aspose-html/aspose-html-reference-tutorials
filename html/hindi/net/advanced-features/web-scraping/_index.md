@@ -7,12 +7,7 @@ weight: 13
 url: /hi/net/advanced-features/web-scraping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ .NET में वेब स्क्रैपिंग
-
 
 आज के डिजिटल युग में, HTML दस्तावेज़ों से जानकारी को हेरफेर करना और निकालना डेवलपर्स के लिए एक सामान्य कार्य है। .NET के लिए Aspose.HTML एक शक्तिशाली उपकरण है जो .NET अनुप्रयोगों में HTML प्रसंस्करण और हेरफेर को सरल बनाता है। इस ट्यूटोरियल में, हम .NET के लिए Aspose.HTML के विभिन्न पहलुओं का पता लगाएंगे, जिसमें पूर्वापेक्षाएँ, नामस्थान और चरण-दर-चरण उदाहरण शामिल हैं जो आपको इसकी पूरी क्षमता का दोहन करने में मदद करेंगे।
 
@@ -210,9 +205,3 @@ A1: .NET के लिए Aspose.HTML एक निःशुल्क परी�
 ### प्रश्न 5. क्या Aspose.HTML for .NET नवीनतम .NET संस्करणों के साथ संगत है?
 
 A5: .NET के लिए Aspose.HTML को नवीनतम .NET संस्करणों और प्रौद्योगिकियों के साथ संगतता सुनिश्चित करने के लिए नियमित रूप से अपडेट किया जाता है।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: 如何在 Aspose.HTML 中使用 hinting 提升文字清晰度
 url: /zh-hant/net/rendering-html-documents/how-to-improve-text-clarity-in-aspose-html-with-hinting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML 中透過 hinting 改善文字清晰度
 
 如果您在使用 Aspose.HTML 轉換 HTML 時需要提升文字清晰度，本指南將提供完整解決方案。啟用 hinting 後，字形會更銳利，特別是在非 Windows 平台上，預設渲染往往會顯得模糊。
@@ -286,8 +282,3 @@ namespace TextClarityDemo
 - [如何使用 Aspose 完整指南將 HTML 轉換為 PNG](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose 渲染 HTML 為 PNG 的逐步教學](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [建立具樣式文字的 HTML 文件並匯出為 PDF 的完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tworzenie PDF z HTML w C# – Pełny przewodnik krok po kroku
 url: /pl/net/html-extensions-and-conversions/create-pdf-from-html-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z HTML w C# – Pełny przewodnik krok po kroku
 
 Potrzebujesz **utworzyć PDF z HTML w C#**? Nie jesteś sam — wielu programistów napotyka ten problem, gdy muszą przekształcić dynamiczne strony internetowe w drukowalne faktury, raporty lub e‑booki. Dobrą wiadomością jest to, że z Aspose.HTML możesz **konwertować HTML do PDF** w zaledwie kilku linijkach, a także dowiesz się, jak **zapisać HTML jako PDF** z pełną kontrolą nad opcjami renderowania.
@@ -151,8 +147,6 @@ dotnet run
 
 Jeśli wszystko zostało poprawnie skonfigurowane, zobaczysz komunikat potwierdzający w konsoli, a nowy **output.pdf** pojawi się w tym samym folderze.
 
-![Create PDF from HTML example](https://example.com/create-pdf-from-html.png "Utworzenie PDF z HTML w C#")
-
 *Tekst alternatywny obrazu: "przykład tworzenia pdf z html, zrzut ekranu pokazujący plik output.pdf"*  
 
 > **Uwaga:** Jeśli otrzymasz `FileNotFoundException`, sprawdź ponownie separatory ścieżek (`\` vs `/`) oraz to, czy **YOUR_DIRECTORY** rzeczywiście istnieje. Ścieżki względne mogą być trudne, gdy katalog roboczy nie jest katalogiem głównym projektu.
@@ -241,8 +235,3 @@ Co dalej? Wypróbuj funkcje **html to pdf c#**, takie jak:
 Wszystko to opiera się na tej samej bazie, więc jesteś gotowy, aby podjąć się każdego wyzwania związanego z generowaniem PDF‑ów, które napotkasz.
 
 Szczęśliwego kodowania i niech Twoje PDF‑y zawsze renderują się dokładnie tak, jak tego oczekujesz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

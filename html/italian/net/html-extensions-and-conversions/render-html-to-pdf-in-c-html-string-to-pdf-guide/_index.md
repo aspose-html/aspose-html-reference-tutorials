@@ -31,10 +31,6 @@ title: Render HTML in PDF in C# – guida per convertire una stringa HTML in PDF
 url: /it/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire HTML in PDF in C# – Guida Completa
 
 Hai mai avuto bisogno di **render HTML to PDF** da una stringa ma non volevi toccare il file system? Non sei l'unico. In molti scenari di micro‑servizi o server‑less devi produrre un PDF **senza mai creare un file fisico**, ed è qui che un **custom resource handler** diventa un salvavita.
@@ -289,8 +285,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come salvare HTML in C# – Guida completa usando un Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Converti HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Converti SVG in PDF in .NET con Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

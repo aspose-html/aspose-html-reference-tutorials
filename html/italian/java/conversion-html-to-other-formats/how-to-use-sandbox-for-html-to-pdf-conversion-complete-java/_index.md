@@ -55,10 +55,6 @@ title: come utilizzare la sandbox per la conversione da HTML a PDF – Guida com
 url: /it/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come usare sandbox per la conversione HTML‑to‑PDF – Guida completa Java
 
 Ti sei mai chiesto **come usare sandbox** quando devi trasformare una pagina web in PDF senza esporre la tua applicazione principale a script rischiosi? Non sei solo. Molti sviluppatori si trovano in difficoltà quando cercano di **convertire HTML in PDF** e temono JavaScript maligni o chiamate di rete inaspettate.  
@@ -158,8 +154,6 @@ Sostituisci `YOUR_DIRECTORY` con il percorso assoluto o relativo dove si trova i
 
 Al termine del programma, troverai `responsive.pdf` nella cartella `output`. Aprilo con qualsiasi visualizzatore PDF e dovresti vedere esattamente il layout di `responsive.html` così come renderizzato su uno schermo virtuale 1280 × 800 con un fattore DPI alto di 2.0. Tutte le immagini, i font e le media query CSS dovrebbero rispettare la **dimensione del viewport impostata** e il **user agent personalizzato** definiti in precedenza.
 
-![esempio di utilizzo sandbox diagramma](https://example.com/images/sandbox-diagram.png "come usare sandbox")
-
 *Testo alternativo immagine:* esempio di utilizzo sandbox – diagramma del flusso sandbox
 
 ## Passo 5 – Esempio completo funzionante
@@ -242,8 +236,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

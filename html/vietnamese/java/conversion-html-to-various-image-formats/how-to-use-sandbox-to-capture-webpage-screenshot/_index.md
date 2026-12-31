@@ -24,10 +24,6 @@ title: Cách sử dụng Sandbox để chụp ảnh màn hình trang web
 url: /vi/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Sandbox Để Chụp Ảnh Màn Hình Trang Web
 
 Cách sử dụng sandbox để chụp ảnh màn hình trang web là một nhu cầu thường gặp khi bạn cần một bản xem trước pixel‑perfect của một trang đáp ứng. Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **lưu HTML dưới dạng PNG** bằng Aspose.HTML for Java, bao gồm mọi thứ từ *chuyển đổi html sang ảnh* đến *chuyển đổi html sang png* trong một ví dụ duy nhất, có thể tái tạo.
@@ -197,8 +193,3 @@ Bây giờ bạn đã biết **cách sử dụng sandbox** để chụp ảnh m�
 Tiếp theo bạn muốn làm gì? Hãy thử thay đổi đầu ra PNG thành PDF, thử các tỷ lệ pixel khác nhau để mô phỏng màn hình Retina, hoặc tự động xử lý hàng chục URL đồng thời. Kỹ thuật sandbox này cũng có thể được tái sử dụng cho **chuyển đổi html sang png** trong các pipeline CI, kiểm thử hồi quy hình ảnh, hoặc tạo thumbnail cho hệ thống quản lý nội dung.
 
 Hãy để lại bình luận nếu bạn gặp bất kỳ khó khăn nào, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

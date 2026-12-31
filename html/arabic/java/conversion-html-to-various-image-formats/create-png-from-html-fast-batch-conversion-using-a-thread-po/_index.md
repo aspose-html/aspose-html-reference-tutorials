@@ -22,10 +22,6 @@ title: إنشاء PNG من HTML – تحويل دفعي سريع باستخدا�
 url: /ar/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PNG من HTML – تحويل دفعي سريع باستخدام مجموعة الخيوط
 
 هل احتجت يوماً إلى **إنشاء PNG من HTML** لكن شعرت أن العملية بطيئة بشكل مؤلم؟ لست وحدك—غالباً ما يواجه المطورون صعوبة عندما يكون لديهم العشرات من الصفحات لت rasterize. الخبر السار هو أنه ببضع أسطر من Java ومكتبة Aspose.HTML القوية، يمكنك **تحويل HTML إلى PNG** بشكل متوازي، مما يسرّع **عملية التحويل** بشكل كبير و**تحويل ملفات HTML دفعةً واحدة** دون الحاجة إلى كتابة محرك معالجة صور مخصص.
@@ -227,8 +223,3 @@ Aspose.HTML يحل عناوين URL النسبية طالما أن المجلد 
 برمجة سعيدة، ولتكن تحويلاتك دائمًا تنتهي قبل أن يبرد قهوتك! 
 
 ![create png from html illustration](image.png "مخطط يوضح خط أنابيب التحويل المتوازي لإنشاء PNG من HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

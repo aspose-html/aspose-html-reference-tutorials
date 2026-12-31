@@ -49,10 +49,6 @@ title: Python에서 HTML을 Markdown으로 변환하고 링크를 추출하는 �
 url: /ko/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환하고 Python에서 링크 추출하는 방법
 
 HTML을 **Markdown으로 변환**해야 한다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. HTML에서 링크를 추출하고, GitLab‑flavored Markdown 포맷터를 선택하며, 몇 줄의 코드만으로 결과를 저장하는 방법을 보여드립니다.
@@ -68,7 +64,7 @@ HTML을 **Markdown으로 변환**해야 한다면, 이 튜토리얼은 완전하
 다음 명령으로 라이브러리를 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경을 사용하면 의존성을 격리할 수 있습니다.
@@ -237,8 +233,3 @@ Happy coding!
 - [Convert HTML to Markdown Python – extract links & paragraphs](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Convert HTML to Markdown in Python – GitLab Flavored Guide](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

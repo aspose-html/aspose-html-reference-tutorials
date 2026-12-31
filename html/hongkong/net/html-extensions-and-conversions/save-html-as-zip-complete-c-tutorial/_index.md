@@ -19,10 +19,6 @@ title: 將 HTML 儲存為 ZIP – 完整 C# 教學
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML as ZIP – 完整 C# 教學
 
 有沒有想過 **將 HTML 儲存為 ZIP** 而不需要使用第三方工具？你並不孤單。許多開發者需要將完整的網頁（包括圖片、CSS 與腳本）封存起來，以便傳送、儲存或日後分析。好消息是：使用 Aspose.HTML，你可以以程式方式完成，而關鍵就在於 **自訂資源處理程式**，它會把每個取得的資源直接寫入 ZIP 條目。
@@ -212,8 +208,3 @@ using (var zip = ZipFile.OpenRead(zipPath))
 接下來可以嘗試把 `FileStream` 換成 `MemoryStream`，直接從 ASP.NET Core API 端點回傳 ZIP；或在提取的 CSS 上執行壓縮工具再寫入壓縮檔。可能性幾乎無限，而核心概念始終如一：讓 Aspose.HTML 下載資源，讓你的處理程式寫入檔案。
 
 如果遇到任何問題，請檢查主控台輸出中的警告，並參考上述技巧。祝你封存順利！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

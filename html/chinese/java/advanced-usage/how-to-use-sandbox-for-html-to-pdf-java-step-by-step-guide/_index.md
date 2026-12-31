@@ -58,10 +58,6 @@ title: 如何使用 sandbox 逐步从 HTML Java 创建 PDF
 url: /zh/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用沙盒逐步将 HTML 转换为 PDF（Java）
 
 是否曾经好奇在需要使用 Java 将 HTML 页面转换为 PDF 时 **如何使用沙盒**？你并不是唯一遇到这种情况的开发者——当 HTML 依赖脚本或特定的浏览器指纹时，转换往往与原始页面相差甚远。
@@ -259,14 +255,9 @@ A: 是的，生产部署需要有效的 Aspose.HTML 许可证；提供免费试�
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.HTML for Java 4.0  
-**Author:** Aspose  
-
-
-
-
-
+**最后更新：** 2026-11-05  
+**测试环境：** Aspose.HTML for Java 4.0  
+**作者：** Aspose  
 
 ```java
 import com.aspose.html.*;
@@ -348,11 +339,3 @@ public class SandboxExample {
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Create Aspose Html Sandbox Complete Java Guide](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How To Use Sandbox Set User Agent Get Viewport Size](/html/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

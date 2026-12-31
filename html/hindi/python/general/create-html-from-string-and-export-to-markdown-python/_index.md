@@ -55,10 +55,6 @@ title: स्ट्रिंग से HTML बनाएं और इसे म
 url: /hi/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रिंग से HTML बनाएं और Markdown में निर्यात करें (Python)
 
 यदि आपको **स्ट्रिंग से HTML बनाना** है और फिर **HTML को Markdown में बदलना** है, तो यह गाइड पूरी प्रक्रिया को समझाता है। आप सीखेंगे कि कैसे HTML को Markdown में निर्यात किया जाए जबकि लिंक और पैराग्राफ़ जैसी सुविधाओं को नियंत्रित किया जा सके।
@@ -74,7 +70,7 @@ HTML के साथ प्रोग्रामेटिक रूप से �
 आप Aspose.HTML पैकेज को इस प्रकार इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** इंस्टॉलेशन की पुष्टि `python -c "import aspose.html"` चलाकर करें; यदि कोई त्रुटि नहीं आती तो पैकेज तैयार है।
@@ -261,7 +257,6 @@ test_markdown_file(output_path)
 
 कोड को अन्य भाषाओं या फ्रेमवर्क के लिए अनुकूलित करने में संकोच न करें—अधिकांश आधुनिक HTML‑to‑Markdown लाइब्रेरी समान API प्रदान करती हैं। हैप्पी कोडिंग!
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -269,8 +264,3 @@ test_markdown_file(output_path)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

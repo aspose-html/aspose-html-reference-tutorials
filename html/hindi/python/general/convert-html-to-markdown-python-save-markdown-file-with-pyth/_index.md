@@ -46,10 +46,6 @@ title: HTML को Markdown में परिवर्तित करें P
 url: /hi/python/general/convert-html-to-markdown-python-save-markdown-file-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to markdown python – पूर्ण मार्गदर्शन
 
 क्या आपने कभी सोचा है **how to convert html to markdown python** बिना सिर खुजलाए? आप अकेले नहीं हैं। कई डेवलपर्स को HTML का एक हिस्सा—शायद एक ब्लॉग पोस्ट, एक ईमेल टेम्पलेट, या एक स्क्रैप्ड पेज—लेना पड़ता है और उसे साफ़ Markdown में बदलना पड़ता है स्थैतिक साइट जेनरेटर या डॉक्यूमेंटेशन पाइपलाइन के लिए।  
@@ -59,7 +55,7 @@ url: /hi/python/general/convert-html-to-markdown-python-save-markdown-file-with-
 ## आवश्यकताएँ
 
 * Python 3.8 या नया स्थापित हो।
-* `aspose-html` पैकेज (`pip install aspose-html`) – यह वह लाइब्रेरी है जो वास्तव में भारी काम करती है।
+* `aspose-html` पैकेज (`pip install aspose-html-net`) – यह वह लाइब्रेरी है जो वास्तव में भारी काम करती है।
 * एक लिखने योग्य फ़ोल्डर जहाँ उत्पन्न Markdown फ़ाइल रहेगी (हम इसे `YOUR_DIRECTORY` कहेंगे)。
 
 यदि आपके पास ये सब हैं, तो बढ़िया—आगे बढ़ते हैं।
@@ -136,8 +132,6 @@ This is **bold** text.
 यह Aspose.HTML का उपयोग करके **convert html to markdown python** का क्लासिक परिणाम है।
 
 ---
-
-![डायग्राम जो HTML इनपुट से Markdown आउटपुट तक के प्रवाह को दिखाता है – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python उदाहरण")
 
 *ऊपर की चित्रण परिवर्तन पाइपलाइन को दृश्य रूप में प्रस्तुत करती है।*
 
@@ -260,8 +254,3 @@ python convert_html_to_markdown.py
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Java में Markdown को HTML में बदलें - Aspose.HTML के साथ कन्वर्ट करें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

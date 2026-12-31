@@ -23,10 +23,6 @@ title: Aspose.HTML로 HTML을 압축하는 방법 – 완전 가이드
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML를 사용한 HTML 압축 방법 – 완전 가이드
 
 외부 리소스(이미지, CSS, JavaScript 등)를 포함한 **HTML 파일을 어떻게 압축할지** 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 프로젝트에서 페이지 레이아웃을 그대로 유지하면서 하나의 패키지로 배포해야 할 때가 있습니다. HTML과 그 자산들을 함께 ZIP으로 압축하는 것이 가장 깔끔한 해결책이죠.
@@ -272,8 +268,3 @@ class Program
 ---  
 
 ![how to zip html example](/images/how-to-zip-html.png "Illustration showing how to zip html with Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

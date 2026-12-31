@@ -73,10 +73,6 @@ title: Készíts magas felbontású PNG-t HTML-ből – Teljes Java útmutató
 url: /hu/java/conversion-html-to-various-image-formats/create-high-resolution-png-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Készítsen nagy felbontású PNG-t HTML‑ből – Teljes Java útmutató
 
 Gondolta már, hogyan **hozhat létre nagy felbontású png** képeket közvetlenül egy HTML‑fájlból anélkül, hogy elveszítené a tisztaságot? Nem egyedül van ezzel. Legyen szó számlák generálásáról, galéria bélyegképekről vagy nyomtatható anyagokról, egy éles PNG nagy különbséget jelenthet.
@@ -277,22 +273,14 @@ Miután már tudja, **hogyan állítsa be a png felbontását**, és megbízhat�
 * **Webszolgáltatás integrálása** – tegye a konverziót REST‑végpontra, ahol az ügyfelek HTML‑t tölthetnek fel, és helyben kapnak egy nagy felbontású PNG‑t.  
 * **PDF generálás felfedezése** – az Aspose.HTML ugyanazzal a DPI‑vezérléssel **convert html to pdf** is képes, ami nyomtatható jelentésekhez hasznos.
 
-Ezek a témák természetesen magukban foglalják a másodlagos kulcsszavakat – **convert html to png**, **export html as png**, és **how to set png resolution** – így az SEO lendületet megtartva bővítheti tudását.
-
 ---
 
 ## Összegzés
 
 Most már mindent tud, ami ahhoz szükséges, hogy **high resolution png** fájlokat hozzon létre HTML‑ből Java‑val. A megfelelő `ImageSaveOptions` beállításával, a `Converter.convert` meghívásával és az eredmény ellenőrzésével biztosíthatja a kívánt minőséget.
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

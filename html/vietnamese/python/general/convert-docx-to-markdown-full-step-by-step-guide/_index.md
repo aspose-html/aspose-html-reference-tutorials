@@ -51,10 +51,6 @@ title: Chuyển đổi docx sang markdown – Hướng dẫn chi tiết từng b
 url: /vi/python/general/convert-docx-to-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi docx sang markdown – Hướng dẫn đầy đủ từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **convert docx to markdown** mà không phải rối bời? Bạn không đơn độc. Nhiều nhà phát triển cần *export word to markdown* cho các trình tạo site tĩnh, quy trình tài liệu, hoặc chỉ để giữ một phiên bản nhẹ của hợp đồng. Trong hướng dẫn này, chúng tôi sẽ trình bày một cách sạch sẽ, có thể tái tạo để **convert docx to markdown** bằng Aspose.Words cho Python / .NET, và sẽ đề cập đến những chi tiết nhỏ thường làm người dùng gặp rắc rối.
@@ -300,8 +296,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [convert docx to png – tạo archive zip tutorial c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

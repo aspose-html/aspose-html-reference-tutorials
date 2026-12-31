@@ -35,10 +35,6 @@ title: วิธีเปิดลิงก์ในแท็บใหม่ด�
 url: /th/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดลิงก์ในแท็บใหม่ด้วย Java
 
 หากคุณต้องการ **เปิดลิงก์ในแท็บใหม่** จากไฟล์ HTML แบบสแตติก คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้การ **parse HTML in Java**, **find external links**, **add target blank**, และ **save modified HTML** โดยไม่ต้องออกจาก IDE ของคุณ.  
@@ -224,8 +220,3 @@ public class LinkUpdater {
 - [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: HTML読み込みのためのC#カスタムリソースハンドラを作�
 url: /ja/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML 読み込み用カスタムリソースハンドラを作成する
 
 HTML ファイル用に **カスタムリソースハンドラを作成** する必要がある場合、このガイドで手順をすべて示します。`HTMLLoadOptions` とメモリベースのストリームを使用して、HTML ドキュメントの読み込み中に画像、CSS、その他のアセットをインターセプトする方法を学びます。
@@ -289,8 +285,3 @@ All resources processed.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: วิธีจำกัดทรัพยากรในการแป�
 url: /th/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดทรัพยากรในการแปลง Aspose HTML เป็น PDF
 
 เคยสงสัย **วิธีจำกัดทรัพยากร** เมื่อคุณแปลง HTML เป็น PDF ด้วย Aspose หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อหน้าเว็บที่ซับซ้อนดึงสไตล์, สคริปต์ หรือรูปภาพจำนวนมากเข้ามา ทำให้การแปลงหยุดทำงานหรือใช้หน่วยความจำจนเต็ม ข่าวดีคือ คุณสามารถบอก Aspose ว่าจะลึกแค่ไหนในการตามหาแอสเซ็ตภายนอก ทำให้กระบวนการเร็วและคาดเดาได้
@@ -76,7 +72,7 @@ url: /th/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 
 - ติดตั้ง Python 3.8+ (โค้ดใช้ไลบรารี Aspose.HTML สำหรับ Python อย่างเป็นทางการ).
 - ใบอนุญาต Aspose.HTML สำหรับ Python หรือคีย์ประเมินผลที่ใช้งานได้.
-- ติดตั้งแพคเกจ `aspose-html` (`pip install aspose-html`).
+- ติดตั้งแพคเกจ `aspose-html` (`pip install aspose-html-net`).
 - ไฟล์ HTML ตัวอย่าง (`complex_page.html`) ที่อ้างอิง CSS/JS/รูปภาพภายนอก—ซึ่งโดยปกติจะทำให้เกิดการเรียกซ้ำทรัพยากรลึก.
 
 แค่นั้น—ไม่มีเฟรมเวิร์กหนัก, ไม่มี Docker แสนมหัศจรรย์. เพียง Python ธรรมดาและ Aspose.
@@ -86,7 +82,7 @@ url: /th/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 เริ่มต้นด้วยการดึงไลบรารีจาก PyPI. เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv venv`) เพื่อให้การพึ่งพาของโครงการของคุณเป็นระเบียบ.
@@ -230,16 +226,8 @@ else:
 
 มีหน้า HTML ที่ซับซ้อนและยังทำงานไม่ถูกต้อง? แสดงความคิดเห็นด้านล่าง, แล้วเราจะช่วยแก้ไขร่วมกัน. ขอให้แปลงสำเร็จ! 
 
-![แผนภาพแสดงวิธีจำกัดทรัพยากรระหว่างการแปลง Aspose HTML เป็น PDF](https://example.com/limit-resources-diagram.png "วิธีจำกัดทรัพยากร")
-
-
 ## สิ่งที่คุณควรเรียนต่อ
 
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนโดยละเอียดพร้อมการตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

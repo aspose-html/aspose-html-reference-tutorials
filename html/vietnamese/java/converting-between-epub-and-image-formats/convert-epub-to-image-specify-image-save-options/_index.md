@@ -73,10 +73,6 @@ url: /vi/java/converting-between-epub-and-image-formats/convert-epub-to-image-sp
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển EPUB sang hình ảnh với kích thước trang tùy chỉnh
 
 Trong xuất bản kỹ thuật số hiện đại, việc chuyển một tệp EPUB thành hình ảnh chất lượng cao mang lại sự linh hoạt cho ảnh thu nhỏ, bản xem trước và tài sản tiếp thị. **Aspose.HTML for Java** giúp quá trình chuyển đổi này trở nên đơn giản, và bạn có thể kiểm soát chính xác đầu ra bằng cách đặt kích thước trang tùy chỉnh cho hình ảnh. Hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình — từ thiết lập môi trường đến việc render JPEG hoặc PNG cuối cùng — đồng thời giải thích lý do mỗi thiết lập quan trọng.
@@ -106,7 +102,6 @@ Trước khi bắt đầu **chuyển EPUB sang hình ảnh**, hãy chắc chắn
 Để làm việc với Aspose.HTML for Java, nhập các namespace cần thiết:
 
 ```java
-```java
 // Import the required Aspose.HTML for Java packages
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.rendering.PageSetup;
@@ -117,23 +112,19 @@ import com.aspose.html.drawing.Color;
 import com.aspose.html.converters.Converter;
 import java.io.FileInputStream;
 ```
-```
 
 ## Hướng dẫn từng bước
 
 ### Bước 1: mở tệp EPUB hiện có để đọc
 
 ```java
-```java
 try (FileInputStream fileInputStream = new FileInputStream("input.epub")) {
-```
 ```
 
 Ở đây chúng ta mở EPUB nguồn. Thay `"input.epub"` bằng đường dẫn tới tệp e‑book của bạn.
 
 ### Bước 2: khởi tạo ImageSaveOptions với các thiết lập tùy chỉnh (đặt kích thước trang tùy chỉnh và thay đổi màu nền)
 
-```java
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Jpeg);
 PageSetup pageSetup = new PageSetup();
@@ -147,20 +138,17 @@ pageSetup.setAnyPage(anyPage);
 options.setPageSetup(pageSetup);
 options.setBackgroundColor(Color.getAliceBlue());
 ```
-```
 
 `ImageSaveOptions` là lớp điều khiển cách các trang EPUB được render thành hình ảnh. Trong khối này chúng ta **đặt kích thước trang tùy chỉnh** thành 3000 × 1000 pixel và thay đổi nền thành AliceBlue. Bạn có thể điều chỉnh đối tượng `Size` hoặc `Color` để phù hợp với thương hiệu (ví dụ, `Color.getWhite()` cho nền trắng thuần).
 
 ### Bước 3: chuyển EPUB sang hình ảnh
 
 ```java
-```java
 Converter.convertEPUB(
     fileInputStream,
     options,
     "output.jpg"
 );
-```
 ```
 
 Dòng này thực hiện chuyển đổi thực tế. Tệp đầu ra (`"output.jpg"`) sẽ chứa hình ảnh đã render với kích thước và nền bạn đã chỉ định. Bạn cũng có thể đổi phần mở rộng thành `.png` nếu muốn **java convert epub png**. Thư viện hỗ trợ cả JPEG và PNG, mang lại sự linh hoạt cho các quy trình xử lý tiếp theo.
@@ -223,11 +211,3 @@ Sau khi hoàn thành hướng dẫn này, bạn đã biết cách **chuyển EPU
 - [Cách chuyển các trang EPUB thành hình ảnh với Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)  
 - [Chuyển EPUB sang BMP và các định dạng hình ảnh khác – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)  
 - [Đặt màu nền cho hình ảnh khi chuyển EPUB sang hình ảnh](/html/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

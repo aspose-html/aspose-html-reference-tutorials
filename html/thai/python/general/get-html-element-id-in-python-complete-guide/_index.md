@@ -56,10 +56,6 @@ title: รับ ID ขององค์ประกอบ HTML ใน Python �
 url: /th/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับ ID ขององค์ประกอบ HTML ใน Python – คู่มือฉบับเต็ม
 
 เคยต้องการ **get HTML element ID in Python** แต่ไม่แน่ใจว่าจะโหลดไบต์ดิบเป็นเอกสารอย่างไร? ในบทแนะนำนี้เราจะแสดงวิธี **convert bytes to HTML**, **retrieve element by ID**, และ **display HTML element** ด้วยไลบรารี Aspose.HTML  
@@ -74,7 +70,7 @@ url: /th/python/general/get-html-element-id-in-python-complete-guide/
 
 **Prerequisites**  
 - Python 3.8+ ติดตั้งบนเครื่องของคุณ.  
-- แพ็กเกจ `aspose-html` (ติดตั้งด้วย `pip install aspose-html`).  
+- แพ็กเกจ `aspose-html` (ติดตั้งด้วย `pip install aspose-html-net`).  
 - ความเข้าใจพื้นฐานเกี่ยวกับโครงสร้าง HTML—ไม่มีอะไรซับซ้อน เพียงแท็กและ ID.
 
 หากคุณคุ้นเคยกับเทอร์มินัลและสามารถรัน `pip` ได้ คุณก็พร้อมแล้ว. ไปกันเลย.
@@ -250,8 +246,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [เพิ่มองค์ประกอบลงใน Body ด้วย Aspose.HTML สำหรับ Java โดยใช้ DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Πώς να αποθηκεύσετε HTML ως ZIP – Πλήρης οδ�
 url: /el/net/html-extensions-and-conversions/how-to-save-html-as-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε HTML ως ZIP – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε html** σε ένα ενιαίο, φορητό πακέτο; Ίσως χρειάζεται να διανείμετε μια ιστοσελίδα με όλα τα περιουσιακά της στοιχεία, ή να αρχειοθετήσετε παραγόμενες αναφορές χωρίς να διασκορπίζετε αρχεία. Σε κάθε περίπτωση, η λύση είναι πιο απλή από ό,τι νομίζετε όταν χρησιμοποιείτε το Aspose.HTML.
@@ -287,8 +283,3 @@ class Program
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός Χρήσης Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Πώς να Συμπιέσετε HTML σε C# – Αποθήκευση HTML σε Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Αποθήκευση HTML ως ZIP – Πλήρες Σεμινάριο C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

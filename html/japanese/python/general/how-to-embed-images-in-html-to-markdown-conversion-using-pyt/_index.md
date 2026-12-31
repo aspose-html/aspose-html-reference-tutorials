@@ -55,10 +55,6 @@ title: Python を使用した HTML から Markdown への変換で画像を埋�
 url: /ja/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換する際の画像埋め込み方法（Python）
 
 HTML ファイルを Markdown に変換する際に画像を埋め込む必要がある場合、このチュートリアルは完全な、すぐに実行できるソリューションを提供します。Aspose.HTML for Python を使用すると、HTML を Markdown に変換し、すべての画像を Base64 文字列として埋め込み、1 回の呼び出しで結果を保存できます。
@@ -67,12 +63,10 @@ HTML ファイルを Markdown に変換する際に画像を埋め込む必要�
 
 > **Prerequisites**  
 > • Python 3.8+ がインストールされていること  
-> • `aspose.html` パッケージ（`pip install aspose-html`）  
+> • `aspose.html` パッケージ（`pip install aspose-html-net`）  
 > • 少なくとも 1 つの `<img>` タグを含むローカル HTML ファイル（`sample.html`）  
 
 このガイドの最後まで読むと、`embedded_images.md` という、すべての画像が Base64 データ URI として埋め込まれた Markdown ファイルを生成するスクリプトを実行できるようになります。
-
-![HTML を Markdown に変換する際の画像埋め込み方法（Python）](https://example.com/placeholder-image.png){.align-center width=600 alt="HTML を Markdown に変換する際の画像埋め込み方法を示すスクリーンショット（Python）"}
 
 ## HTML を Markdown に変換する際の画像埋め込み方法
 
@@ -236,8 +230,3 @@ Aspose.HTML がサポートする他の言語（C#、Java など）向けにコ�
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

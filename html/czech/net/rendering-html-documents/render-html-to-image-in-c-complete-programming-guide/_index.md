@@ -44,10 +44,6 @@ title: Vykreslení HTML do obrázku v C# – Kompletní programovací průvodce
 url: /cs/net/rendering-html-documents/render-html-to-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do obrázku v C# – Kompletní programovací průvodce
 
 Už jste se někdy ptali, jak **renderovat HTML do obrázku** přímo z aplikace v C#? Nejste jediní. Ať už potřebujete miniaturu pro náhled e‑mailu, snímek dynamické zprávy, nebo jen rychlý PNG stylovaného odstavce, převod HTML na PNG je překvapivě snadný s Aspose.HTML. V tomto průvodci vás provedeme vytvořením HTML dokumentu v C#, aplikací tučného‑kurzívy písma programově a nakonec **uložením HTML jako PNG**—vše během několika řádků kódu.
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: HTML'yi Markdown'a Dönüştür – Görsel Gömme ile Tam Kılavuz
 url: /tr/python/general/convert-html-to-markdown-complete-guide-with-image-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'a Dönüştür – Görsel Gömme ile Tam Kılavuz
 
 Hiç **HTML'yi markdown'a nasıl dönüştüreceğinizi** merak ettiniz mi ve değerli satır içi resimleri kaybetmeden? Tek başınıza değilsiniz. İster eski bir CMS'den içerik çekiyor olun, ister bir blogu çevrim dışı okumak için kazıyorsanız, HTML'yi temiz markdown'a dönüştürmek yaygın bir görevdir ve özellikle resimler söz konusu olduğunda biraz uğraştırıcı olabilir.
@@ -196,14 +192,8 @@ Kodlamanın tadını çıkarın, markdown dosyanız her daim düzenli ve kendi i
 
 ## Sonra Ne Öğrenmelisin?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
 - [Aspose.HTML for Java'da HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML ile .NET'te HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown'dan HTML'ye Java - Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

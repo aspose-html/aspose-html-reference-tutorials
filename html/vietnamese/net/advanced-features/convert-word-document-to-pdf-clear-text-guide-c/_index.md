@@ -68,10 +68,6 @@ title: Chuyển đổi tài liệu Word sang PDF – Hướng dẫn rõ ràng (C
 url: /vi/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Tài Liệu Word Sang PDF – Hướng Dẫn Văn Bản Rõ Ràng (C#)
 
 Bạn đã bao giờ cần **chuyển đổi tài liệu Word sang PDF** và thắc mắc tại sao văn bản trong PDF đôi khi trông hơi mờ không? Bạn không phải là người duy nhất. Trong nhiều dự án, PDF hiển thị ổn trên màn hình nhưng mất độ sắc nét trên màn hình DPI cao hoặc khi in. Tin tốt? Một thay đổi nhỏ trong các tùy chọn render có thể cải thiện đáng kể độ rõ của văn bản trong PDF.
@@ -239,14 +235,8 @@ Có câu hỏi hay tình huống khó khăn? Để lại bình luận bên dư�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

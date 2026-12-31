@@ -23,10 +23,6 @@ title: java html vers pdf – Guide de conversion PDF/A‑2b
 url: /fr/java/conversion-html-to-other-formats/java-html-to-pdf-pdf-a-2b-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – Guide de conversion PDF/A‑2b
 
 Vous avez déjà eu besoin de **java html to pdf** mais vous n'étiez pas sûr de comment obtenir un fichier PDF/A de qualité archivistique immédiatement ? Vous n'êtes pas le seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils ont besoin d'un PDF qui survivra pendant des décennies sans perdre en fidélité.  
@@ -185,8 +181,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **jav
 Testez-le avec vos propres ressources HTML, ajustez le CSS, ou intégrez le code dans une chaîne de génération de documents plus vaste. Le ciel est la limite, et avec Aspose.HTML vous êtes équipé pour relever tout défi PDF/A qui se présentera.
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

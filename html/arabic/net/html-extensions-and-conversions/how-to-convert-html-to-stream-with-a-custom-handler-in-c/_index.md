@@ -58,10 +58,6 @@ title: كيفية تحويل HTML إلى تدفق باستخدام معالج م
 url: /ar/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى تدفق باستخدام معالج مخصص في C#
 
 إذا كنت بحاجة إلى **تحويل HTML إلى تدفق** في تطبيق .NET، فإن هذا الدليل يوضح حلاً كاملاً وجاهزًا للتنفيذ. سترى لماذا يُعد *معالج الموارد المخصص* الطريقة الموصى بها لالتقاط مخرجات HTML المُولدة مباشرةً إلى `MemoryStream`، وستحصل على الشيفرة الدقيقة التي يمكنك لصقها في مشروعك اليوم.
@@ -291,8 +287,3 @@ Response.ContentType = "text/html";
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

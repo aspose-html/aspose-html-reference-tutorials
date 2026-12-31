@@ -22,10 +22,6 @@ title: ดึง HTML จาก MHTML – คู่มือ Java ฉบับ�
 url: /th/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึง HTML จาก MHTML – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **extract HTML from MHTML** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? บางทีคุณอาจได้รับอีเมลที่เก็บเป็นไฟล์ (`.mht`) และต้องการเนื้อหาที่สะอาดสำหรับการแสดงตัวอย่างบนเว็บ, หรือคุณกำลังสร้างสคริปต์การย้ายข้อมูลที่แปลงไฟล์เก่าให้เป็นหน้า HTML สมัยใหม่ ไม่ว่ากรณีใด ปัญหาก็เหมือนกัน: คุณมีเว็บอาร์ไคฟ์แบบไฟล์เดียวและต้องการดึงมาร์กอัป HTML ดิบออกจากมัน
@@ -212,8 +208,3 @@ Files.writeString(
 - ผสานกับ **Apache POI** เพื่อฝัง HTML ที่ทำความสะอาดแล้วลงในเอกสาร Word หรือ PDF
 
 มีคำถามเกี่ยวกับกรณีขอบเฉพาะหรืออยากแชร์วิธีที่คุณขยายสคริปต์? แสดงความคิดเห็นด้านล่าง—ขอให้เขียนโค้ดสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

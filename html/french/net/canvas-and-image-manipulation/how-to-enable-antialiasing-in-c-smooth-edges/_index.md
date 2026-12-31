@@ -24,10 +24,6 @@ title: Comment activer l'anticrénelage en C# – Bords lisses
 url: /fr/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage en C# – Bords lisses
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** dans une routine de dessin C# ? Vous n'êtes pas le seul—les développeurs luttent constamment contre les lignes dentelées et le texte flou, surtout lors du rendu de graphiques riches en UI. La bonne nouvelle, c’est qu’un petit nombre d’ajustements de propriétés peut transformer ces bords rugueux en visuels soyeux, et vous bénéficierez également d’une amélioration notable de la qualité de **améliorer le rendu du texte**.
@@ -220,8 +216,3 @@ Prêt pour l’étape suivante ? Essayez d’expérimenter avec différentes �
 Bon codage, et profitez de ces visuels d’une douceur beurrée ! 
 
 ![Capture d’écran de antialias_demo.png montrant des bords lisses et du texte clair – comment activer l'anticrénelage]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

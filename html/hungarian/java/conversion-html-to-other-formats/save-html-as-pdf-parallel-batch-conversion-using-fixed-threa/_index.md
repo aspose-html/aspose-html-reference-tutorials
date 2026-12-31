@@ -27,10 +27,6 @@ title: HTML mentése PDF-ként – Párhuzamos kötegelt konvertálás fix szál
 url: /hu/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html mentése pdf‑ként – Párhuzamos kötegelt konverzió rögzített szálkészlettel Java
 
 Valaha is szükséged volt **html mentése pdf‑ként**, de a egy‑szálas megközelítés fájdalmasan lassúnak bizonyult? Nem vagy egyedül – a fejlesztők gyakran ütköznek akadályba, amikor tucatnyi oldalt konvertálnak egymás után. A jó hír, hogy **html konvertálása pdf‑be** párhuzamosan is megoldható, így a CPU végzi a nehéz munkát, miközben egy kávét kortyolgatsz.
@@ -223,8 +219,3 @@ Most megtanultad, hogyan **save html as pdf** hatékonyan, az HTML‑t PDF‑be 
 Következő lépések? Próbáld meg a programnak egy könyvtár beolvasást adni (`Files.list(Paths.get("YOUR_DIRECTORY"))`), hogy automatizáld a felfedezést, vagy kísérletezz a `PdfSaveOptions`‑szel a tömörítés és metaadatok finomhangolásához. Ezt a logikát be is illesztheted egy Spring Boot REST végpontra, így a szolgáltatásod egy igény szerinti HTML‑PDF API‑vá válik.
 
 Nyugodtan módosítsd a kódot, adj hozzá naplózást, vagy cseréld le az Aspose.HTML‑t egy másik könyvtárra – az alapgondolat ugyanaz: szerezz be egy újrahasználható dokumentumot, futtasd a konverziókat párhuzamosan, és mindig tisztítsd meg az executor‑t. Boldog kódolást, és élvezd a sebesség növekedést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να συμπιέσετε HTML με το Aspose.HTML – Πλήρ�
 url: /el/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συμπιέσετε HTML σε ZIP με Aspose.HTML – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να συμπιέσετε HTML** αρχεία που περιέχουν εξωτερικούς πόρους όπως εικόνες, CSS ή JavaScript; Δεν είστε μόνοι. Σε πολλά έργα χρειάζεται να αποστέλλουμε ένα ενιαίο πακέτο που διατηρεί τη διάταξη της σελίδας, και η συμπίεση του HTML μαζί με τα περιουσιακά του στοιχεία είναι η πιο κομψή λύση.  
@@ -256,8 +252,3 @@ class Program
 ---  
 
 ![παράδειγμα συμπίεσης html](/images/how-to-zip-html.png "Εικονογράφηση που δείχνει πώς να συμπιέσετε html με Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

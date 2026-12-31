@@ -22,10 +22,6 @@ title: 'Render HTML Java: Convert Long Page to PNG'
 url: /java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML Java – Convert Long Page to PNG
 
 Ever needed to **render HTML Java** and end up with a crisp PNG file, but the page you’re dealing with stretches on forever? It’s a common snag when you have a long report, an invoice list, or a scrolling blog post that you want to snapshot for email or archival purposes.  
@@ -219,8 +215,3 @@ A: The renderer scales the content to fit the specified width, preserving aspect
 ## Wrap‑Up
 
 We’ve just **rendered HTML Java** to a PNG image, sliced a long page into a manageable chunk, and covered the most common tweaks you might need. Whether you’re generating thumbnails for a CMS
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

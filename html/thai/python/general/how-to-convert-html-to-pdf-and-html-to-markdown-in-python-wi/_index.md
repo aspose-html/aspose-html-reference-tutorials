@@ -56,10 +56,6 @@ title: วิธีแปลง HTML เป็น PDF และ HTML เป็�
 url: /th/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-python-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น PDF และ HTML เป็น Markdown ใน Python ด้วย Aspose.HTML
 
 หากคุณต้องการ **แปลง HTML เป็น PDF** อย่างรวดเร็ว คู่มือนี้จะแสดงวิธีการแบบบรรทัดเดียวที่สะอาดโดยใช้ Aspose.HTML สำหรับ Python พร้อมกันนี้คุณจะได้เห็นวิธี **แปลง HTML เป็น Markdown** (html to markdown python) โดยไม่มีลายน้ำเหลืออยู่ เมื่อจบบทเรียนคุณจะมีสคริปต์ที่ใช้ซ้ำได้ซึ่งจัดการความลึกของทรัพยากร, ลบลายน้ำ Aspose เริ่มต้น, และให้คุณเลือกเอาต์พุตเป็น PDF หรือ Markdown เพียงไม่กี่บรรทัดของโค้ด
@@ -88,7 +84,7 @@ url: /th/python/general/how-to-convert-html-to-pdf-and-html-to-markdown-in-pytho
 คุณสามารถติดตั้ง SDK ด้วย pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---
@@ -277,8 +273,3 @@ Conversion completed: PDF and Markdown files generated.
 
 - [Convert HTML to PDF in Python – complete guide with Markdown export](/html/english/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/)
 - [Convert HTML to PDF in Python using Aspose HTML Converter](/html/english/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

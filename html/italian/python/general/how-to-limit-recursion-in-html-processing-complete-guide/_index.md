@@ -56,10 +56,6 @@ title: Come limitare la ricorsione nell'elaborazione HTML – Guida completa
 url: /it/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare la ricorsione nell'elaborazione HTML – Guida completa
 
 Ti sei mai chiesto **come limitare la ricorsione** quando stai analizzando un enorme file HTML? Probabilmente hai incontrato un errore di stack‑overflow o il tuo script si blocca indefinitamente perché una risorsa continua a caricare altre risorse. In breve, una profondità di ricorsione non controllata può trasformare una semplice trasformazione in un incubo.  
@@ -93,7 +89,7 @@ Prima di immergerci, assicurati di avere:
 | Un grande file HTML (`big_document.html`) da pulire | Dimostra il limite di ricorsione in azione |
 | Permessi di scrittura sulla cartella di output | Necessario per `doc.save(...)` |
 
-Se manca qualcuno di questi, installa la libreria con `pip install aspose.html` (o il pacchetto appropriato) e sarai pronto.
+Se manca qualcuno di questi, installa la libreria con `pip install aspose-html-net` (o il pacchetto appropriato) e sarai pronto.
 
 ---
 
@@ -254,8 +250,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 
 - [Come comprimere HTML in C# – Salva HTML in Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Come renderizzare HTML come PNG – Guida completa C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

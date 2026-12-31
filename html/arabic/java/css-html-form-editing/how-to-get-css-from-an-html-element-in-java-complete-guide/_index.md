@@ -46,10 +46,6 @@ title: كيفية الحصول على CSS من عنصر HTML في Java – دل�
 url: /ar/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على CSS من عنصر HTML في جافا – دليل كامل
 
 كيفية الحصول على CSS من عنصر HTML هو سؤال يواجهه العديد من مطوري جافا عندما يحتاجون إلى فحص الأنماط برمجياً. في هذا الدرس سنستعرض مثالاً عملياً يُظهر **كيفية الحصول على CSS** دون فتح المتصفح، وسترى النتيجة تُطبع مباشرةً في وحدة التحكم.
@@ -198,8 +194,6 @@ public class CssInspector {
 
 بجمع كل شيء معًا، إليك البرنامج الكامل الجاهز للتنفيذ. الصق الكود في ملف باسم `CssInspector.java`، أضف تبعية `jsoup`، وتأكد من أن JavaFX موجود على مسار الوحدة (أو استخدم JDK يتضمنه).
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -207,8 +201,3 @@ public class CssInspector {
 - [اختيار عنصر حسب الفئة في جافا – دليل كامل خطوة بخطوة](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [كيفية إضافة CSS – CSS مضمن إلى مستندات HTML في Aspose.HTML لجافا](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [كيفية تحرير CSS - تحرير CSS خارجي متقدم باستخدام Aspose.HTML لجافا](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Analizar HTML con Java: Extraer propiedad CSS y obtener el tamaño de fu
 url: /es/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analizar HTML con Java – Guía completa para extraer propiedades CSS y obtener el tamaño de fuente
 
 ¿Alguna vez te has preguntado cómo **parse HTML with Java** y extraer el estilo exacto de un elemento? No eres el único. Muchos desarrolladores se topan con un obstáculo cuando necesitan leer el color de un párrafo o su font‑size directamente del markup, especialmente cuando la página usa hojas de estilo externas o reglas inline.
@@ -250,8 +246,3 @@ Cada una de estas extensiones se basa en la técnica central que cubrimos—así
 ## Conclusión
 
 Hemos recorrido un ejemplo completo y ejecutable que muestra cómo **parse HTML with Java**, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

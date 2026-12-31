@@ -25,10 +25,6 @@ title: Εκτέλεση JavaScript σε Java – Εκτέλεση JS από HTML
 url: /el/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση JavaScript σε Java – Εκτέλεση JS από HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **execute JavaScript in Java** χωρίς να ανοίξετε έναν περιηγητή; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να εκτελέσουν ένα μικρό script που βρίσκεται μέσα σε ένα αρχείο HTML—ίσως για να υπολογίσουν μια τιμή, να επικυρώσουν δεδομένα, ή απλώς να πάρουν μια μεταβλητή στη λογική Java τους.  
@@ -254,8 +250,3 @@ Expression result: 134.0
 - Να συνδυάσετε αυτήν την τεχνική με Selenium για headless UI testing όπου χρειάζεται να ελέγξετε υπολογισμένες τιμές.
 
 Δοκιμάστε το, προσαρμόστε τα αποσπάσματα, και αφήστε τη μηχανή JavaScript να κάνει το βαρέως έργο ενώ ο κώδικας Java παραμένει καθαρός και τύπου‑ασφαλής. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Как включить ClearType – включить режим сгл
 url: /ru/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить Clear Type – включить режим сглаживания в .NET
 
 Когда‑то задумывались **как включить Clear Type** для пользовательского интерфейса .NET и сделать текст предельно чётким? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда подписи в их приложениях выглядят размыто на экранах с высоким DPI, а решение оказывается удивительно простым. В этом руководстве мы пройдём по точным шагам, чтобы включить Clear Type **и** режим сглаживания, чтобы ваша графика выглядела отполированной.
@@ -207,8 +203,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Ниже самостоятельный фрагмент проекта WinForms, который можно вставить в новый класс формы. Он включает все обсуждённые части, от директив `using` до метода `OnPaint`.
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -216,8 +210,3 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 - [Как включить анти‑алиас в C# — гладкие края](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Как включить анти‑алиас при конвертации DOCX в PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Как отрендерить HTML в PNG — полное руководство C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 'Tutorial htmlsaveoptions: Simpan & Ekspor HTML Secara Streaming'
 url: /id/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial htmlsaveoptions – Simpan & Ekspor HTML Streaming
 
 Pernah bertanya-tanya bagaimana cara **htmlsaveoptions tutorial** melewati file HTML besar tanpa menghabiskan memori? Anda bukan satu-satunya. Ketika Anda perlu mengekspor HTML secara streaming, pemanggilan `save()` biasa dapat terhambat pada halaman berukuran gigabyte.  
@@ -62,7 +58,7 @@ Sebelum kita melanjutkan, pastikan Anda memiliki:
 - Paket `aspose.html` (atau pustaka apa pun yang menyediakan `HTMLSaveOptions`, `HTMLDocument`, dan `ResourceHandlingOptions`). Instal dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - File HTML besar yang ingin Anda proses (contoh menggunakan `input.html` dalam folder bernama `YOUR_DIRECTORY`).  
@@ -208,8 +204,6 @@ Anda seharusnya melihat pesan ✅ setelah operasi selesai.
 
 ## Gambaran Visual
 
-![diagram tutorial htmlsaveoptions](https://example.com/diagram.png "diagram tutorial htmlsaveoptions")
-
 *Teks alt:* **diagram tutorial htmlsaveoptions** – menggambarkan alur dari memuat file HTML besar, menerapkan penanganan sumber daya, dan operasi penyimpanan streaming.
 
 ---
@@ -242,17 +236,10 @@ Cobalah pada laporan besar berikutnya, dump situs statis, atau pipeline web‑sc
 
 Selamat coding! 🚀
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Simpan HTML sebagai ZIP – Tutorial C# Lengkap](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Cara Zip HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Cara Simpan HTML di C# – Panduan Lengkap Menggunakan Penangkap Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

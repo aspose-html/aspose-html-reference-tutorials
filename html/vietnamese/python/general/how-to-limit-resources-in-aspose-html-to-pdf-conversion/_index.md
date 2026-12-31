@@ -62,10 +62,6 @@ title: Cách giới hạn tài nguyên trong chuyển đổi HTML sang PDF bằn
 url: /vi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên trong chuyển đổi Aspose HTML sang PDF
 
 Bạn đã bao giờ tự hỏi **cách giới hạn tài nguyên** khi chuyển đổi HTML sang PDF bằng Aspose chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi một trang phức tạp kéo về vô số style, script hoặc hình ảnh, và quá trình chuyển đổi either bị treo hoặc tiêu tốn quá nhiều bộ nhớ. Tin tốt là gì? Bạn có thể chỉ định cho Aspose độ sâu tối đa để truy cập các tài nguyên bên ngoài, giúp quá trình diễn ra nhanh chóng và dự đoán được.
@@ -80,7 +76,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8+ được cài đặt (mã sử dụng thư viện chính thức Aspose.HTML cho Python).
 - Giấy phép Aspose.HTML cho Python hoặc một key đánh giá hợp lệ.
-- Gói `aspose-html` đã được cài (`pip install aspose-html`).
+- Gói `aspose-html` đã được cài (`pip install aspose-html-net`).
 - Một file HTML mẫu (`complex_page.html`) tham chiếu tới CSS/JS/hình ảnh bên ngoài—điều mà thường gây ra đệ quy tài nguyên sâu.
 
 Đó là tất cả—không cần framework nặng, không cần Docker. Chỉ cần Python thuần và Aspose.
@@ -90,7 +86,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 Đầu tiên, lấy thư viện từ PyPI. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để các phụ thuộc của dự án luôn gọn gàng.
@@ -231,8 +227,6 @@ Sẵn sàng bước tiếp? Hãy thử kết hợp kỹ thuật này với các 
 
 Có trang HTML khó tính vẫn gây lỗi? Để lại bình luận bên dưới, chúng tôi sẽ cùng bạn khắc phục. Chúc bạn chuyển đổi thành công!
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "cách giới hạn tài nguyên")
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -240,8 +234,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

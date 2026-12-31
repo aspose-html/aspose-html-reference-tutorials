@@ -7,12 +7,7 @@ weight: 20
 url: /net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Extensions and Conversions
-
 
 Are you eager to enhance your web development skills and unlock the power of HTML extensions and conversions? Look no further! In this comprehensive guide, we'll delve into the world of HTML extensions and conversions tutorials using Aspose.HTML for .NET.
 
@@ -64,7 +59,6 @@ htmlDoc.Save("output.pdf", pdfOptions);
 Aspose.HTML for .NET is not just a library; it's a game‑changer in the world of web development. It offers an extensive range of features and tools that streamline your HTML‑related tasks. By the end of these tutorials, you'll be equipped with the knowledge and skills to maximize the potential of Aspose.HTML for .NET.
 
 ## HTML extensions and conversions tutorials
-
 
 ### [Convert HTML to PDF in .NET with Aspose.HTML](./convert-html-to-pdf/)
 ### [How to convert HTML to PDF in C# using Aspose.HTML](./how-to-convert-html-to-pdf-in-c-using-aspose-html/)
@@ -318,10 +312,3 @@ Save HTML as zip with Aspose.HTML in C#. Learn to generate zip from HTML and exp
 In conclusion, HTML extensions and conversions are essential elements of modern web development. Aspose.HTML for .NET simplifies the process and makes it accessible to developers of all levels. By following our tutorials, you'll be well on your way to becoming a proficient web developer with a broad skill set.
 
 So, what are you waiting for? Let's embark on this exciting journey to explore HTML extensions and conversions using Aspose.HTML for .NET. Your web development projects will never be the same!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

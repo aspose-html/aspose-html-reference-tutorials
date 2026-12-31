@@ -32,10 +32,6 @@ title: Hämta elementets displayvärde i Java – Aspose HTML Sandbox‑guide
 url: /sv/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta elementets display‑värde i Java – Aspose HTML Sandbox‑guide
 
 Har du någonsin undrat hur man **get element display value** från en levande HTML‑sida medan man låtsas vara på en telefon? Du är inte ensam. I många test‑ eller automationsscenario behöver du veta om en navigationsmeny är dold, visad eller växlad av CSS‑media‑queries. Denna handledning går igenom exakt det—med Aspose.HTML för Java:s sandbox‑funktion för att ladda ett HTML‑dokument, konfigurera en mobil‑liknande user agent, fråga ett element med en selector, och slutligen läsa dess beräknade stil.
@@ -231,8 +227,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

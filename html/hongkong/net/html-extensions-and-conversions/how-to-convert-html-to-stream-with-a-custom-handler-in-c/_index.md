@@ -56,10 +56,6 @@ title: 如何在 C# 中使用自訂處理程式將 HTML 轉換為串流
 url: /zh-hant/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自訂處理程式將 HTML 轉換為串流
 
 如果您需要在 .NET 應用程式中 **將 HTML 轉換為串流**，本指南提供完整、可直接執行的解決方案。您將了解為何 *自訂資源處理程式* 是捕獲產生的 HTML 輸出直接寫入 `MemoryStream` 的推薦方式，並取得可直接貼到專案中的完整程式碼。
@@ -287,8 +283,3 @@ Response.ContentType = "text/html";
 - [Aspose HTML 中的自訂資源處理程式 – 儲存至串流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML 儲存選項：在 C# 中將 HTML 儲存為串流](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [如何在 C# 中使用自訂資源處理程式儲存 HTML](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

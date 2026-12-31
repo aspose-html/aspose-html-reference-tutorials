@@ -23,10 +23,6 @@ title: Spustit JavaScript – spustit JS v HTML a přidat elementy
 url: /cs/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spuštění JavaScriptu v Javě – Spusťte JS v HTML a přidejte elementy
 
 Už jste se někdy zamýšleli, jak **spustit JavaScript Java** bez spouštění prohlížeče? Možná máte HTML zprávu, kterou potřebujete během běhu upravit, nebo chcete programově přidat tag `<p>` z vašeho Java backendu. Dobrá zpráva je, že nepotřebujete těžký engine jako Node.js – Aspose.HTML vám poskytuje lehký `ScriptEngine`, který spouští JavaScript přímo proti `HTMLDocument`.  
@@ -199,8 +195,6 @@ Pokud potřebujete výpočty layoutu CSS nebo skutečné vykreslení, stále bud
 
 ## Vizualizace
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *Image alt text:* *execute javascript java diagram ilustrující kroky pro spuštění JavaScriptu na HTML a připojení elementu do těla.*
 
 ## Závěr
@@ -210,8 +204,3 @@ Právě jsme ukázali, jak **execute JavaScript Java** kód, který **run javasc
 Jste-li připraveni dál experimentovat, zkuste načíst vzdálenou URL, manipulovat s CSS třídami nebo dokonce vyhodnotit celý externí skriptový soubor. Stejný vzor – load → bind → evaluate → verify – vám poslouží u každého úkolu zaměřeného na DOM‑centrickou automatizaci.
 
 Máte další otázky ohledně **run js from java** nebo potřebujete pomoc s rozšířením tohoto přístupu? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

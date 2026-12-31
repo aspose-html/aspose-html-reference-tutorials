@@ -43,10 +43,6 @@ title: Como Redimensionar SVG em Python – Guia Passo a Passo
 url: /pt/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Redimensionar SVG em Python – Tutorial Completo
 
 Já se perguntou **como redimensionar SVG** sem abrir um editor gráfico? Talvez você tenha um logotipo que precise ter 200 px de largura para um banner web, ou esteja preparando dezenas de ícones para um aplicativo móvel. A boa notícia? Você pode fazer tudo em Python — sem Photoshop, sem interface do Inkscape, apenas algumas linhas de código.
@@ -244,8 +240,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Converter SVG em imagem com Aspose.HTML no .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Converter SVG em PDF com Aspose.HTML no .NET](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Renderizar documento SVG como PNG com Aspose.HTML no .NET](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

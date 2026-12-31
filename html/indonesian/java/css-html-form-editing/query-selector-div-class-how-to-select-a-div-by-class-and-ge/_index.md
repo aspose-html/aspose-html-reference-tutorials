@@ -25,10 +25,6 @@ title: query selector div class – Cara Memilih div Berdasarkan Kelas dan Menda
 url: /id/java/css-html-form-editing/query-selector-div-class-how-to-select-a-div-by-class-and-ge/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # query selector div class – Panduan Lengkap Java
 
 Pernah bertanya‑tanya bagaimana cara **query selector div class** di Java tanpa membuat rambut Anda rontok? Anda bukan satu‑satunya. Banyak pengembang menemui kebuntuan ketika mereka perlu *select element by class* dan kemudian membaca nilai CSS akhir seperti warna teks. Kabar baiknya? Dengan Aspose.HTML untuk Java seluruh proses menjadi sangat mudah.
@@ -244,8 +240,3 @@ Contoh lengkap yang dapat dijalankan memperlihatkan kode tepat yang Anda perluka
 Menguasai pola **query selector div class** membuka banyak kemampuan ketika Anda perlu memeriksa atau mengubah HTML secara programatis. Baik Anda membangun crawler, alat pengujian UI, atau generator email dinamis, kemampuan untuk **get element computed style** dan **retrieve text color** (atau properti apa pun) memberi Anda kontrol detail tanpa harus menggunakan browser.
 
 Jalankan kode, ubah CSS, dan saksikan konsol menampilkan warna tepat yang digunakan halaman web Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

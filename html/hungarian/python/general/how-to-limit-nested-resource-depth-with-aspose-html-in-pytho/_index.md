@@ -66,16 +66,12 @@ title: Hogyan korlátozhatja a beágyazott erőforrások mélységét az Aspose.
 url: /hu/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozhatja a beágyazott erőforrások mélységét az Aspose.HTML használatával Pythonban
 
 ## Előfeltételek
 
 - Python 3.8 vagy újabb telepítve  
-- Az `aspose.html` csomag (`pip install aspose-html`)  
+- Az `aspose.html` csomag (`pip install aspose-html-net`)  
 - Alapvető ismeretek az Aspose.HTML konverziós munkafolyamatáról  
 
 Ezek az egyetlen függőségek a lenti példákhoz.
@@ -196,7 +192,6 @@ Készen áll a további felfedezésre? Próbálja meg kombinálni a mélységkor
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![Képernyőfelvétel, amely a beágyazott erőforrások mélységkorlát beállítását mutatja Pythonban](placeholder.png "beágyazott erőforrások mélységkorlát beállítása")
 
 ## Mit érdemes legközelebb megtanulni?
 
@@ -205,8 +200,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Egyéni erőforráskezelő az Aspose HTML‑ben – Mentés streambe útmutató](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [HTML mentése C#‑ben – Teljes útmutató egy egyéni erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Üzenetkezelés és hálózatkezelés az Aspose.HTML‑ben Java számára](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

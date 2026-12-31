@@ -24,10 +24,6 @@ title: C#'te HTML'den PNG Oluşturma – Adım Adım Rehber
 url: /tr/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PNG Oluşturma C# – Tam Programlama Öğreticisi
 
 Hiç **HTML'den PNG oluşturma** ihtiyacı duydunuz mu ve nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, bir web sayfasını e‑posta, rapor veya küçük resim için bitmap'e dönüştürmeye çalıştığında bu engelle karşılaşıyor. İyi haber şu ki, Aspose.HTML ile sadece birkaç satır kodla HTML'yi PNG'ye render edebiliyorsunuz ve ayrıca **HTML'yi görüntüye dönüştürme** yeteneğini yüksek kaliteli antialiasing ve metin ipucu (text hinting) ile elde edebiliyorsunuz.
@@ -52,8 +48,6 @@ dotnet add package Aspose.HTML
 ```
 
 Hepsi bu—ekstra yerel ikili dosyalar veya sistem‑geneli kurulumlar gerekmez.
-
-![Resulting PNG image that was created from HTML – create png from html](placeholder.png "Resulting PNG image that was created from HTML – create png from html")
 
 *(alt metin: “HTML'den oluşturulan sonuç PNG görüntüsü – create png from html”)*
 
@@ -189,8 +183,3 @@ Sırada ne var? Tanıttığımız ikincil anahtar kelimelerle denemeler yapın:
 - **Save HTML as PNG** sırasında şeffaflığı koruyarak üst üste bindirme grafikleri oluşturun.
 
 Bu varyasyonların her biri aynı temel koda dayanır, böylece hızlıca uyarlayabilirsiniz. Dış kaynakların yüklenmemesi veya bellek dalgalanmaları gibi sorunlarla karşılaşırsanız, yukarıdaki kenar‑durum tablosuna geri dönün. İyi render'lamalar ve PNG'lerinizin her zaman piksel‑kusursuz olmasını dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

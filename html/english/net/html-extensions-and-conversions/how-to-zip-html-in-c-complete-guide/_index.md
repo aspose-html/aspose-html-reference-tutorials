@@ -23,10 +23,6 @@ title: How to Zip HTML in C# – Complete Guide
 url: /net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML in C# – Complete Guide
 
 Ever wondered **how to zip html** files directly from your .NET application without pulling the files onto disk first? Maybe you’ve built a web‑reporting tool that spits out a bunch of HTML pages, CSS, and images, and you need a tidy package to send to a client. The good news is you can do it in a few lines of C# code, and you don’t have to resort to external command‑line tools.
@@ -241,8 +237,3 @@ class Program
 2. **Serve ZIP over HTTP:** Replace `FileStream` with a `MemoryStream`, then write `memoryStream.ToArray()` to an ASP.NET Core `FileResult` with `application/zip` content type.
 
 3. **Add a manifest file:** Before closing the archive, create
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

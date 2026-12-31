@@ -25,10 +25,6 @@ title: Java’da CSS Nasıl Alınır – Aspose.HTML ile Hesaplanan Stili Getirm
 url: /tr/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da CSS Nasıl Alınır – Aspose.HTML ile Hesaplanmış Stili Getirme
 
 Ever wondered **CSS nasıl alınır** from an HTML document while writing Java code? You're not the only one. Many developers hit a wall when they need to read a style attribute that’s been computed by the browser engine, especially when the original CSS lives in an external stylesheet.  
@@ -267,8 +263,6 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 
 ## Görsel Özet
 
-![Java’da CSS Nasıl Alınır – HTML yükleme, window erişimi, eleman getirme ve stil çıkarma diyagramı](placeholder-image.png "Java’da CSS Nasıl Alınır – HTML yükleme, window erişimi, eleman getirme ve stil çıkarma diyagramı")
-
 *Alt metin:* *Java’da CSS Nasıl Alınır – hesaplanmış stili getirme adımlarını gösteren diyagram.*
 
 ---
@@ -284,8 +278,3 @@ Next, you might explore:
 * **Bu yaklaşımı daha büyük bir web‑scraping hattına entegre etme**.
 
 Deneyin, kırın ve ardından yeniden oluşturun—yaparak öğrenmek ustalığa ulaşmanın en hızlı yoludur. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın; iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

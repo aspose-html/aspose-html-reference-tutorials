@@ -22,10 +22,6 @@ title: Trích xuất các phần tử HTML trong Java – Hướng dẫn đầy 
 url: /vi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất các phần tử HTML trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách trích xuất các phần tử html** từ một chương trình Java mà không làm rối mình không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần lấy dữ liệu từ một danh mục tĩnh hoặc thu thập dữ liệu từ một trang đơn giản, và các thủ thuật DOM thường cảm thấy cồng kềnh.  
@@ -56,8 +52,6 @@ Aspose.HTML cung cấp một **API duy nhất, được tài liệu hoá tốt**
 - Áp dụng CSS selector, bao gồm **chọn nhiều lớp css**.  
 - **Đếm các phần tử java** một cách lập trình.  
 - Mẹo, cạm bẫy và các biến thể cho các kịch bản thực tế.  
-
-![cách truy vấn html ví dụ](https://example.com/images/query-html.png "Ảnh chụp màn hình cho thấy cách truy vấn html bằng Java")
 
 ## Cách truy vấn HTML – Tải tài liệu
 
@@ -250,8 +244,3 @@ Có selector khó khăn hoặc trường hợp đặc biệt mà bạn không gi
 **Cập nhật lần cuối:** 2026-04-23  
 **Kiểm tra với:** Aspose.HTML for Java 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

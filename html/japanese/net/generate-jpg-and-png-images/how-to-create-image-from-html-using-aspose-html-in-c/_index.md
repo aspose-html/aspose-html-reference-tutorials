@@ -33,10 +33,6 @@ title: C#でAspose.HTMLを使用してHTMLから画像を作成する方法
 url: /ja/net/generate-jpg-and-png-images/how-to-create-image-from-html-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.HTML を使用して HTML から画像を作成する方法
 
 .NET アプリケーションで **HTML から画像を作成** したい場合、本ガイドでは Aspose.HTML を使った正確な手順を示します。**HTML を画像にレンダリング** し、出力形式として PNG を選択し、画像のサイズを制御して期待通りの結果を得る方法を学びます。
@@ -219,8 +215,3 @@ foreach (var htmlFile in Directory.GetFiles(inputFolder, "*.html"))
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML から画像へのチュートリアル – C# で HTML を PNG にレンダリング](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Aspose.Html で HTML から PNG を作成する – ステップバイステップガイド](/html/english/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

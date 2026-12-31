@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งานการแอนตี้เ�
 url: /th/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน antialiasing ใน C# – คู่มือสไตล์ฟอนต์เต็ม
 
 เคยสงสัยไหมว่า **how to enable antialiasing** อย่างไรเมื่อวาดข้อความในแอป .NET? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาส่วนใหญ่เจออาการขอบหยักบนหน้าจอ DPI สูง, และวิธีแก้มักซ่อนอยู่ในคุณสมบัติบางอย่าง ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อเปิด antialiasing, **how to apply bold**, และแม้กระทั่ง **how to use hinting** เพื่อให้หน้าจอความละเอียดต่ำดูคมชัด สุดท้ายคุณจะสามารถ **set font style programmatically** และรวม **multiple font styles** ได้โดยไม่ต้องลำบาก.
@@ -251,8 +247,3 @@ public class FullStyleDemo : Form
 - เพิ่ม **UI ที่ผู้ใช้ควบคุม** (เช็คบ็อกซ์สำหรับ antialiasing/hinting) เพื่อดูผลกระทบแบบเรียลไทม์.
 
 Feel free to tweak the `TextOptions` class, swap fonts, or integrate this logic into a WPF or WinUI app. The principles stay the same: set the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

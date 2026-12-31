@@ -23,10 +23,6 @@ title: Java ile HTML'den Metin Çıkarma – Tam Adım Adım Kılavuz
 url: /tr/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Metin Çıkarma – Tam Adım‑Adım Kılavuz
 
 HTML'den **metin çıkarmak** gerektiğinde ama hangi API'yi seçeceğinizden emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok Java geliştiricisi dev bir `<div>`e bakıp, özellikle belge sayfalı olduğunda sadece okunabilir kelimeleri nasıl alacaklarını merak ediyor.  
@@ -231,8 +227,3 @@ Artık Java kullanarak **HTML'den metin çıkarma** için sağlam, üretim‑haz
 Deneyin, ayarları ince ayarlayın ve işlenmiş metnin bir sonraki büyük projenize akmasını izleyin.  
 
 İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

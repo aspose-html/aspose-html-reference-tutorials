@@ -50,10 +50,6 @@ title: Cách sử dụng CSS trong Java – Tải HTML, Đếm liên kết và �
 url: /vi/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng CSS trong Java – Tải HTML, Đếm Liên Kết & Đánh Giá XPath
 
 Bạn đã bao giờ tự hỏi **cách sử dụng CSS** selector khi xử lý một tệp HTML trong Java chưa? Có thể bạn đang xây dựng một web‑crawler, một scraper, hoặc chỉ cần kiểm tra một trang tĩnh. Tin tốt là gì? Bạn không cần phải viết một parser tùy chỉnh từ đầu—các thư viện hiện đại cho phép bạn kết hợp selector CSS4 với biểu thức XPath 3.1 trong một quy trình gọn gàng.
@@ -261,21 +257,12 @@ Bạn đã sẵn sàng thử nghiệm? Hãy thay selector CSS bằng `section ar
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, star repository, hoặc để lại bình luận với các trường hợp sử dụng của bạn. Chúc lập trình vui vẻ!
 
-![ví dụ cách sử dụng css diagram](https://example.com/diagram.png "ví dụ cách sử dụng css diagram")
-
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã nguồn đầy đủ, ví dụ làm việc thực tế và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Thêm CSS – CSS Nội Tuyến vào Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cách Chỉnh Sửa CSS - Chỉnh Sửa CSS Ngoại Viên Nâng Cao với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

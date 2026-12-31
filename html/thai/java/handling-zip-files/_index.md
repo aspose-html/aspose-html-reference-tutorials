@@ -39,10 +39,6 @@ url: /th/java/handling-zip-files/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบไฟล์จาก zip ด้วย Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -123,15 +119,8 @@ A: การดำเนินการทำในหน่วยความ�
 **ทดสอบด้วย:** Aspose.HTML for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ZIP Archive Message Handler ใน Aspose.HTML สำหรับ Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Read ZIP Entry Java – ZIP Handler ใน Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Convert ZIP to PDF ด้วย Aspose.HTML สำหรับ Java](/html/java/message-handling-networking/zip-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

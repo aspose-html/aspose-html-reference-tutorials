@@ -65,10 +65,6 @@ title: Load html string in C# – complete guide with custom handler
 url: /net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load html string in C# – complete guide with custom handler
 
 If you need to **load html string** in a C# application, this tutorial shows you exactly how to do it and how to **create custom handler** for resource management. You’ll also learn **how to save htmldocument** using **custom resource handling** so that every image, CSS file, or script is written exactly where you want.
@@ -317,17 +313,10 @@ This guide showed you how to **load html string** into an `HTMLDocument`, **crea
 
 Feel free to experiment with different storage strategies, and share your findings in the comments or on your favorite developer community. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

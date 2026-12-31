@@ -10,10 +10,6 @@ url: /vi/java/conversion-html-to-various-image-formats/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang Các Định dạng Hình ảnh Khác nhau - Hướng dẫn
 
 Bạn có đang muốn **convert HTML to GIF** và các định dạng hình ảnh khác như BMP, JPEG, PNG và TIFF không? Với **Aspose.HTML for Java**, bạn có thể chuyển đổi tài liệu HTML thành các hình ảnh chất lượng cao chỉ với vài dòng mã. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn qua toàn bộ quy trình, giải thích lý do bạn có thể cần mỗi định dạng, và cung cấp các ví dụ thực tế mà bạn có thể sao chép vào dự án của mình.
@@ -219,10 +215,3 @@ A: Aspose cung cấp cả giấy phép vĩnh viễn và giấy phép thuê bao; 
 **Cập nhật lần cuối:** 2025-12-19  
 **Kiểm tra với:** Aspose.HTML for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hur man använder CSS i Java – Ladda HTML, räkna länkar och utvärder
 url: /sv/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du CSS i Java – Ladda HTML, räkna länkar och utvärdera XPath
 
 Har du någonsin undrat **hur man använder CSS**‑selektorer när man bearbetar en HTML‑fil i Java? Kanske bygger du en web‑crawler, en scraper, eller bara behöver granska en statisk webbplats. Den goda nyheten? Du behöver inte skriva en egen parser från grunden – moderna bibliotek låter dig kombinera CSS4‑selektorer med XPath 3.1‑uttryck i ett enda, snyggt arbetsflöde.
@@ -259,10 +255,7 @@ Redo att experimentera? Prova att byta CSS‑selektorn till `section article[dat
 
 Om du fann den här guiden hjälpsam, dela gärna den, ge stjärna till repot, eller lämna en kommentar med dina egna användningsfall. Lycka till med kodandet!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
-
 
 ## Vad bör du lära dig härnäst?
 
@@ -271,8 +264,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Hur man redigerar HTML‑dokumentträd i Aspose.HTML för Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

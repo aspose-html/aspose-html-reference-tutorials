@@ -34,10 +34,6 @@ title: HTML을 PDF 및 Markdown으로 변환할 때 리소스를 제한하는 �
 url: /ko/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF 및 Markdown으로 변환할 때 리소스 제한 방법
 
 대규모 HTML 변환 중에 **리소스 제한 방법**이 필요하다면, 이 가이드는 완전한 솔루션을 보여줍니다. 리소스 처리 옵션을 구성하면 외부 요청을 깊게 따라가는 것을 방지하고 메모리 사용량을 낮추면서도 정확한 PDF와 Markdown 출력을 얻을 수 있습니다.
@@ -185,8 +181,3 @@ else:
 - [Java에서 Aspose.HTML을 사용하여 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java용 HTML‑to‑PDF에서 폰트를 구성하기 위해 Aspose.HTML 사용 방법](/html/english/java/configuring-environment/configure-fonts/)
 - [Java용 Aspose.HTML으로 HTML을 MHTML로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

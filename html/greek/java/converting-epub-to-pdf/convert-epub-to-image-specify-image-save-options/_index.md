@@ -10,10 +10,6 @@ url: /el/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Χρώματος Φόντου Εικόνας για Μετατροπή EPUB σε Εικόνα
 
 Στα σύγχρονα web και ροές εργασίας εγγράφων, **Aspose.HTML for Java** σας παρέχει τη δυνατότητα να μετατρέπετε e‑books όπως το EPUB σε raster εικόνες, διατηρώντας πλήρη έλεγχο πάνω στην οπτική έξοδο. Χρησιμοποιώντας την επιλογή **set image background color** μαζί με ένα **custom page size**, μπορείτε να δημιουργήσετε εικόνες που ταιριάζουν απόλυτα με τα UI components, τις διατάξεις εκτύπωσης ή οποιαδήποτε απαιτούμενη επεξεργασία downstream. Σε αυτόν τον οδηγό θα περάσουμε από τη διαδικασία από τα προαπαιτούμενα μέχρι την τελική μετατροπή—ώστε να μπορείτε να **convert EPUB to image** με σιγουριά.
@@ -126,16 +122,14 @@ Converter.convertEPUB(fileInputStream, options, Resources.output("output.jpg"));
 ### 5. Είναι το Aspose.HTML for Java κατάλληλο τόσο για αρχάριους όσο και για έμπειρους προγραμματιστές;
 Απολύτως! Οι αρχάριοι μπορούν να ξεκινήσουν με απλά παραδείγματα, ενώ οι προχωρημένοι χρήστες μπορούν να αξιοποιήσουν ολόκληρο το API για σύνθετες ροές εργασίας.
 
-**Πρόσθετες Ερωτήσεις & Απαντήσεις**
+### 6. Μπορώ να μετατρέψω πολλές σελίδες EPUB σε ξεχωριστές εικόνες;
+Ναι. Χρησιμοποιήστε έναν βρόχο πάνω στους δείκτες σελίδων, προσαρμόστε το `options.setPageSetup(pageSetup)` για κάθε σελίδα και καλέστε επανειλημμένα το `Converter.convertEPUB`.
 
-**Q: Μπορώ να μετατρέψω πολλές σελίδες EPUB σε ξεχωριστές εικόνες;**  
-A: Ναι. Χρησιμοποιήστε έναν βρόχο πάνω στους δείκτες σελίδων, προσαρμόστε το `options.setPageSetup(pageSetup)` για κάθε σελίδα και καλέστε επανειλημμένα το `Converter.convertEPUB`.
+### 7. Πώς αλλάζω την ποιότητα της εικόνας για έξοδο JPEG;
+Ορίστε `options.setQuality(90)` (τιμή 0‑100) πριν την κλήση της μετατροπής.
 
-**Q: Πώς αλλάζω την ποιότητα της εικόνας για έξοδο JPEG;**  
-A: Ορίστε `options.setQuality(90)` (τιμή 0‑100) πριν την κλήση της μετατροπής.
-
-**Q: Υποστηρίζει η βιβλιοθήκη διαφανή φόντα;**  
-A: Για έξοδο PNG, μπορείτε να χρησιμοποιήσετε `options.setBackgroundColor(Color.getTransparent())`.
+### 8. Υποστηρίζει η βιβλιοθήκη διαφανή φόντα;
+Για έξοδο PNG, μπορείτε να χρησιμοποιήσετε `options.setBackgroundColor(Color.getTransparent())`.
 
 ## Σχετικά Θέματα που Μπορείτε να Εξερευνήσετε
 - **How to convert EPUB to PNG** – αλλάξτε σε `ImageFormat.Png` και προαιρετικά ορίστε διαφανές φόντο.  
@@ -153,10 +147,3 @@ A: Για έξοδο PNG, μπορείτε να χρησιμοποιήσετε `
 **Τελευταία Ενημέρωση:** 2026-03-24  
 **Δοκιμή Με:** Aspose.HTML for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose HTML を使用して PDF にフォントを埋め込む方法 – 
 url: /ja/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML を使用した PDF へのフォント埋め込み方法 – 完全ガイド
 
 レイアウトを崩さずに **PDF にフォントを埋め込む方法** を知りたくありませんか？ 同じ疑問を抱く開発者は多く、信頼性の高いアーカイブ対応 PDF が必要なときに頻繁に質問されます。良いニュースは、Aspose.HTML を使えば驚くほど簡単に実現でき、**epub を pdf に変換** しながら同時に埋め込むことが可能です。
@@ -189,8 +185,3 @@ Aspose.HTML を使って PDF/A‑3 文書に **フォントを埋め込む方法
 - 同じパターンを使って他の **aspose html conversion** タスクにも応用
 
 次のステップに進む準備はできましたか？ EPUB のバッチ変換に挑戦したり、カスタム透かしを追加したり、PDF/A‑2 準拠に変更したりしてみましょう。Aspose.HTML API は柔軟性が高く、これらすべてに対応できます。ぜひお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

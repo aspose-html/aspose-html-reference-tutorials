@@ -32,10 +32,6 @@ title: 创建资源处理选项以加载大型HTML页面
 url: /zh/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建资源处理选项以加载大型 HTML 页面
 
 如果您需要 **创建资源处理选项** 来处理巨大的 HTML 文件，本指南将逐步演示如何正确配置这些选项，并安全地 **加载大型 HTML 页面** 内容。大型页面通常包含深度嵌套的脚本、图片或外部资源，这些资源可能导致解析器无限递归。通过限制自动加载深度，您可以让内存使用保持可预测，避免超时。
@@ -183,8 +179,3 @@ Root children count: 42
 - [如何渲染 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /zh-hant/java/creating-managing-html-documents/create-manage-svg-documents/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Java 建立 SVG 文件
 
 Scalable Vector Graphics (SVG) 為您提供清晰、解析度無關的圖形，能在任何裝置上自動縮放。在本教學中，您將學習 **如何建立 SVG** 圖像的程式化產生方式，使用 Aspose.HTML for Java 設定 SVG 填色、動態產生形狀，最後將 SVG 文件匯出為檔案。無論您是建立報表工具、圖表函式庫，或只是需要即時的向量圖形，本指南都會一步步帶您完成。
@@ -135,10 +131,3 @@ SVG 代表可縮放向量圖形（Scalable Vector Graphics），是一種基於 
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

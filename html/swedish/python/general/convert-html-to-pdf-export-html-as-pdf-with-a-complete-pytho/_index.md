@@ -44,10 +44,6 @@ title: Konvertera HTML till PDF – Exportera HTML som PDF med en komplett Pytho
 url: /sv/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till PDF – Exportera HTML som PDF med en komplett Python‑guide
 
 Har du någonsin undrat **hur man konverterar HTML** till en snygg PDF utan att kämpa med kommandoradsverktyg? Du är inte ensam. Oavsett om du behöver arkivera en webbartikel, generera fakturor från en mall eller paketera en rapport till en kund, så är *convert html to pdf* en uppgift som dyker upp oftare än du tror.
@@ -72,7 +68,7 @@ Inga tunga ramverk, inga externa tjänster – bara ren Python‑kod.
 Det enklaste sättet att *convert html to pdf* i Python är med paketet **Aspose.HTML for Python via .NET**. Det hanterar CSS, JavaScript och även externa resurser som bilder.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Om du sitter bakom en företagsproxy, lägg till `--proxy http://your-proxy:port` i kommandot.
@@ -152,8 +148,6 @@ Om allt går smidigt ser du en grön bock i konsolen och en ny PDF i `YOUR_DIREC
 * Bilder visas korrekt, hämtade från mappen `pdf_resources`
 * Layout identisk med den ursprungliga HTML‑sidan (inklusive marginaler, sidhuvuden och sidfötter)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Result of converting HTML to PDF using Python")
-
 *Alt text:* *convert html to pdf result example* – visar PDF‑utdata bredvid den ursprungliga HTML‑koden.
 
 ---
@@ -224,8 +218,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

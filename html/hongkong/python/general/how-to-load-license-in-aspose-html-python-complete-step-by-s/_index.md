@@ -39,10 +39,6 @@ title: 如何在 Aspose.HTML Python 中載入授權 – 完整逐步指南
 url: /zh-hant/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML Python 中載入授權 – 完整步驟指南
 
 有沒有想過 **如何在 Aspose.HTML for Python 中載入授權**，卻不想在大量文件中搜尋？你並不孤單。在許多專案中，授權步驟彷彿是個黑箱，但只要掌握它，你的程式碼就能完整發揮 Aspose 強大的 HTML 轉 PDF、影像轉換與渲染功能。
@@ -55,7 +51,7 @@ url: /zh-hant/python/general/how-to-load-license-in-aspose-html-python-complete-
 
 ## 需要的條件
 
-- **Aspose.HTML for Python via .NET** 已安裝 (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** 已安裝 (`pip install aspose-html-net`).  
 - 有效的 **Aspose.HTML 授權檔案** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+（與你的專案使用的版本相同）。  
 - 能在作業系統上設定環境變數（Windows、macOS 或 Linux）。  
@@ -229,14 +225,8 @@ License validation error: System.IO.FileNotFoundException: Could not find file '
 
 ![如何在 Aspose.HTML Python 中載入授權示意圖](image.png "如何在 Aspose.HTML Python 中載入授權範例")
 
-
 ## 相關教學
 
 - [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [在 .NET 中使用 Aspose.HTML 以 URL 載入 HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

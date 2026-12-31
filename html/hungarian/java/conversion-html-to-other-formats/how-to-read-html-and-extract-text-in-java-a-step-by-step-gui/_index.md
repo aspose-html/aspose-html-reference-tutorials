@@ -52,10 +52,6 @@ title: HTML beolvasása és szöveg kinyerése Java-ban – lépésről lépésr
 url: /hu/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk HTML-t és nyerjünk ki szöveget Java‑ban – lépésről‑lépésre útmutató
 
 Ha **how to read html**‑ra van szükséged egy helyi fájlból, ez az útmutató teljes megoldást nyújt. Megtanulod, hogyan tölts be egy HTML dokumentumot, nyerd ki a sima szöveget, és opcionálisan konvertáld a HTML‑t szöveggé finomhangolt vezérléssel. A tutorial végére futtathatod a példakódot, és láthatod a kinyert szöveget a konzolon.
@@ -308,8 +304,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

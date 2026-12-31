@@ -63,10 +63,6 @@ title: Jak utworzyć PDF z szablonu w Javie przy użyciu Aspose.HTML
 url: /pl/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć PDF z szablonu w Javie przy użyciu Aspose.HTML
 
 Jeśli potrzebujesz **create PDF from template** szybko i niezawodnie, jesteś we właściwym miejscu. W wielu scenariuszach korporacyjnych programiści muszą konwertować dynamiczne strony HTML na dokumenty PDF w dużej skali, a robienie tego bez dobrze zaprojektowanego potoku może stać się wąskim gardłem wydajności. Ten samouczek pokazuje, jak generować PDF z HTML przy użyciu Aspose.HTML dla Javy, wykorzystać wielokrotnego użytku pulę dokumentów oraz uruchamiać konwersje przez stały pulę wątków dla maksymalnej przepustowości. Po zakończeniu przewodnika będziesz mieć kompletny, gotowy do produkcji przykład kodu, który możesz wkleić do dowolnej usługi Java.
@@ -286,10 +282,3 @@ Ten wzorzec skaluje się od prostych narzędzi wiersza poleceń po usługi webow
 - [Utwórz PDF z HTML – Ustaw arkusz stylów użytkownika w Aspose.HTML dla Javy](/html/java/configuring-environment/set-user-style-sheet/)
 - [Utwórz stałą pulę wątków do równoległej konwersji HTML do PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Dostosuj rozmiar strony PDF przy użyciu Aspose.HTML dla Javy](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

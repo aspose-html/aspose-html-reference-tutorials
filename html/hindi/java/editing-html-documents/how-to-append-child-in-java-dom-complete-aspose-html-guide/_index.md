@@ -25,10 +25,6 @@ title: Java DOM में चाइल्ड को कैसे जोड़े
 url: /hi/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा DOM में चाइल्ड जोड़ना – पूर्ण Aspose.HTML गाइड
 
 क्या आपने कभी **how to append child** नोड्स को जावा के माध्यम से HTML दस्तावेज़ में जोड़ने के बारे में सोचा है? शायद आप एक स्थिर पेज को देख रहे थे और सोचा, “मुझे पूरी फ़ाइल को फिर से लिखे बिना एक नया `<div>` डालना है।” आप अकेले नहीं हैं। इस ट्यूटोरियल में हम एक वास्तविक परिदृश्य पर चलेंगे जहाँ हम **add div element** जोड़ते हैं, उसकी सामग्री को **set inner html** से बदलते हैं, उसे **set element class** देते हैं, और जब उसकी आवश्यकता नहीं रहती तो **remove element by id** भी करते हैं।
@@ -168,8 +164,6 @@ public class DomManipulationTutorial {
 
 ## दृश्य अवलोकन
 
-![चाइल्ड जोड़ने का उदाहरण](https://example.com/append-child-diagram.png "डायग्राम जो दिखाता है कि नया div बॉडी में कैसे जोड़ा जाता है और पुरानी एलिमेंट को बदलता है"){: alt="चाइल्ड जोड़ने का उदाहरण"}
-
 ऊपर दिया गया चित्र प्रत्येक कोड सेक्शन को परिणामी DOM ट्री से मैप करता है, जिससे यह स्पष्ट होता है कि नोड कहाँ इन्सर्ट, रिप्लेस या रिमूव हुए हैं।
 
 ## सामान्य प्रश्न एवं किनारी मामलों
@@ -210,8 +204,3 @@ public class DomManipulationTutorial {
 ---
 
 कोडिंग का आनंद लें! यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ें, या अपने प्रोजेक्ट में इस उदाहरण को कैसे कस्टमाइज़ किया, साझा करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

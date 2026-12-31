@@ -53,10 +53,6 @@ title: Imposta Larghezza e Altezza dell'Immagine durante la Conversione da Word 
 url: /it/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta Larghezza e Altezza dell'Immagine Durante la Conversione da Word a PNG – Guida Completa
 
 Ti sei mai chiesto come **impostare larghezza e altezza dell'immagine** mentre **converti Word in PNG**? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando l'esportazione predefinita produce un'immagine sfocata o con dimensioni errate, e poi passano ore a cercare una soluzione che funzioni davvero.
@@ -255,8 +251,3 @@ namespace WordToPngDemo
 - [Come Abilitare l'Antialiasing Quando si Converte DOCX in PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [converti docx in png – crea archivio zip tutorial c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Come Usare Aspose per Renderizzare HTML in PNG – Guida Passo‑Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

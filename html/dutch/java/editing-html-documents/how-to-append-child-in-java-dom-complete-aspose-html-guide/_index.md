@@ -25,10 +25,6 @@ title: Hoe een kind toevoegen in Java DOM – Complete Aspose.HTML-gids
 url: /nl/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een kind toevoegen in Java DOM – Complete Aspose.HTML‑gids
 
 Heb je je ooit afgevraagd **hoe je een kind**‑knooppunt kunt toevoegen aan een HTML‑document met Java? Misschien sta je naar een statische pagina te staren en denk je: “Ik moet een nieuw `<div>` injecteren zonder het hele bestand opnieuw te schrijven.” Je bent niet de enige. In deze tutorial lopen we een real‑world scenario door waarin we **een div‑element toevoegen**, de inhoud wijzigen met **set inner html**, een **set element class** toepassen, en zelfs **remove element by id** uitvoeren wanneer het niet meer nodig is.
@@ -168,8 +164,6 @@ Let op hoe de `<div class="greeting">` zowel verschijnt als vervanging voor `#ol
 
 ## Visueel overzicht
 
-![voorbeeld van hoe een kind toe te voegen](https://example.com/append-child-diagram.png "Diagram dat laat zien hoe een nieuw div‑element wordt toegevoegd aan de body en een oud element vervangt"){: alt="voorbeeld van hoe een kind toe te voegen"}
-
 De illustratie hierboven koppelt elk code‑segment aan de resulterende DOM‑boom, waardoor het makkelijker wordt te zien waar knooppunten worden ingevoegd, vervangen of verwijderd.
 
 ## Veelgestelde vragen & randgevallen
@@ -210,8 +204,3 @@ Als je meer wilt weten over geavanceerde DOM‑trucs — zoals ouders traverse
 ---
 
 Happy coding! Laat gerust een reactie achter als je ergens vastloopt, of deel hoe je het voorbeeld hebt aangepast voor je eigen projecten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

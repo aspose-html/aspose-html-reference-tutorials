@@ -24,10 +24,6 @@ title: Come creare HTML con testo formattato – Guida completa a C#
 url: /it/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare HTML con testo formattato – Guida completa C#
 
 Ti sei mai chiesto **come creare HTML** da C# senza lottare con la concatenazione di stringhe? Non sei solo. In molti progetti è necessario generare un piccolo frammento di markup — magari il corpo di un'email o un report dinamico — mantenendo lo stile pulito e gestibile. La buona notizia? Con Aspose.HTML puoi farlo programmaticamente, e vedrai esattamente **come applicare il font** alle impostazioni, **formattare il testo in grassetto e corsivo**, e **aggiungere un elemento paragrafo** senza uscire dal tuo IDE.
@@ -235,8 +231,3 @@ Provalo, modifica la famiglia di font, gioca con altri flag `WebFontStyle` e oss
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="screenshot di come creare html"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

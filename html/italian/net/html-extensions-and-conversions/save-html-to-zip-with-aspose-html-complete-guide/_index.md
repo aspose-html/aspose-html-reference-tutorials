@@ -37,10 +37,6 @@ title: Salva HTML in ZIP con Aspose.HTML – guida completa
 url: /it/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva HTML in ZIP con Aspose.HTML – guida completa
 
 Se hai bisogno di **salvare HTML in ZIP** rapidamente, questo tutorial ti mostra esattamente come farlo con Aspose.HTML per .NET. Entro la fine delle prime due frasi comprenderai come un **custom resource handler** ti consenta di controllare dove finisce ogni risorsa, permettendoti di **convertire HTML in ZIP**, **salvare HTML come ZIP** o **creare ZIP da HTML** con poche righe di codice.
@@ -251,8 +247,6 @@ Ora l'archivio contiene anche `README.txt`, dimostrando come **create zip from h
 
 Di seguito trovi un programma console a file unico che puoi copiare, incollare ed eseguire. Include tutti i componenti discussi sopra.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -260,8 +254,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

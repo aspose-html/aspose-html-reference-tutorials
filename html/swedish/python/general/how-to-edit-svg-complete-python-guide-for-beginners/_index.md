@@ -57,10 +57,6 @@ title: Hur man redigerar SVG – Komplett Python‑guide för nybörjare
 url: /sv/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så redigerar du SVG – Komplett Python‑guide för nybörjare
 
 Har du någonsin funderat på **hur man redigerar SVG** utan att öppna ett grafikprogram? Kanske behöver du byta färg på en ikon i farten eller generera en mängd anpassade logotyper för en marknadsföringskampanj. Den goda nyheten är att du kan göra allt detta – och mer – direkt från Python. I den här handledningen går vi igenom hur du laddar en SVG, ändrar dess fyllningsfärg och utforskar några extra knep för robust python SVG manipulation.
@@ -278,8 +274,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Đặt Chiều Rộng và Chiều Cao Hình Ảnh Khi Chuyển Đổi Wor
 url: /vi/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Chiều Rộng Chiều Cao Hình Ảnh Khi Chuyển Đổi Word sang PNG – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi cách **đặt chiều rộng chiều cao hình ảnh** khi **chuyển đổi Word sang PNG** chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi xuất mặc định cho ra hình mờ hoặc kích thước không đúng, và họ phải mất hàng giờ tìm kiếm một giải pháp thực sự hoạt động.
@@ -255,8 +251,3 @@ namespace WordToPngDemo
 - [Cách Bật Khử Răng Cưa Khi Chuyển Đổi DOCX sang PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [chuyển đổi docx sang png – tạo tệp zip c# hướng dẫn](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

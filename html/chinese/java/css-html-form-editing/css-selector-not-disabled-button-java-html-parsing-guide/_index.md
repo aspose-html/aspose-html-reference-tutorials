@@ -30,10 +30,6 @@ title: CSS 选择器未禁用按钮 – Java HTML 解析指南
 url: /zh/java/css-html-form-editing/css-selector-not-disabled-button-java-html-parsing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # css selector not disabled button – 完整的 Java HTML 解析教程
 
 有没有想过在解析 Java 中的 HTML 文件时如何 **css selector not disabled button**？你并不是唯一为此抓耳挠腮的人。无论是构建网页爬虫、测试 UI 组件，还是仅仅需要从静态页面提取数据，掌握 Java 中的 XPath 和 CSS 选择器都能显著提升生产力。
@@ -185,8 +181,3 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 - [如何在 Aspose.HTML for Java 中为 HTML 文档添加内联 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何编辑 CSS – 使用 Aspose.HTML for Java 进行高级外部 CSS 编辑](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

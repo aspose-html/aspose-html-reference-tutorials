@@ -34,10 +34,6 @@ title: Cómo cargar HTML en Python usando Aspose.HTML
 url: /es/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar HTML en Python usando Aspose.HTML
 
 Si necesitas **cómo cargar html** en una aplicación Python, esta guía te muestra los pasos exactos con Aspose.HTML. Ya sea que estés analizando una página web, extrayendo datos o simplemente mostrando contenido, verás cómo leer un archivo HTML que Python pueda procesar y cómo crear un objeto `HTMLDocument` a partir de él.
@@ -57,7 +53,7 @@ No se requieren bibliotecas adicionales; Aspose.HTML maneja la codificación, el
 Antes de que puedas **cargar archivo html python**, instala el paquete oficial desde PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Usa un entorno virtual (`python -m venv .venv`) para mantener las dependencias aisladas.
@@ -216,8 +212,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [cómo usar handler en Aspose.HTML – Cargar HTML, Guardar como ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [Cómo habilitar JavaScript en Aspose HTML – Cargar HTML y obtener texto](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

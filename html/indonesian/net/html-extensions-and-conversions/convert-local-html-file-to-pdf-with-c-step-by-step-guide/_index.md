@@ -28,10 +28,6 @@ title: Mengonversi file HTML lokal ke PDF dengan C# – Panduan Langkah demi Lan
 url: /id/net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengonversi file html lokal ke pdf dengan C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **mengonversi file html lokal ke pdf** tetapi tidak yakin pustaka mana yang dapat mempertahankan gaya Anda? Anda bukan satu‑satunya—para pengembang terus‑menerus menangani kebutuhan HTML‑to‑PDF, terutama saat membuat faktur atau laporan secara dinamis.
@@ -247,8 +243,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

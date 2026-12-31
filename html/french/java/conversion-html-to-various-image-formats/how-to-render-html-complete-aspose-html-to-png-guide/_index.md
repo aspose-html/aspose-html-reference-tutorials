@@ -30,10 +30,6 @@ title: Comment rendre le HTML – Guide complet Aspose HTML vers PNG
 url: /fr/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre du HTML – Guide complet Aspose HTML vers PNG
 
 Vous vous êtes déjà demandé **comment rendre du HTML** en une image nette sans perdre la tête ? Vous n'êtes pas le seul. Que vous ayez besoin d'une vignette pour un robot d'exploration, d'une capture hors ligne pour un rapport, ou simplement d'un moyen rapide de transformer une page massive en PNG, la bibliothèque Aspose.HTML for Java rend cela étonnamment simple.
@@ -48,8 +44,6 @@ Dans ce tutoriel, nous parcourrons les étapes exactes pour **convertir HTML en 
 - Votre IDE préféré ou un simple éditeur de texte + outils de construction en ligne de commande
 
 Aucune bibliothèque native supplémentaire, pas de Chrome headless, seulement Aspose qui fait le travail lourd.
-
-![Diagramme illustrant comment rendre du HTML en PNG avec Aspose HTML pour Java](https://example.com/diagram.png "Diagramme de flux pour rendre du HTML en PNG")
 
 *Texte alternatif de l’image : Diagramme montrant comment rendre du HTML en PNG avec Aspose HTML pour Java*
 
@@ -153,8 +147,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [Convertir HTML en PNG avec Aspose.HTML pour Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

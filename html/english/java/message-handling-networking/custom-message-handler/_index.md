@@ -51,10 +51,6 @@ schemas:
     answer: You can seek support from the Aspose community on their forum [Aspose.HTML community forum](https://forum.aspose.com/c/html/29).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add custom handler java with Aspose.HTML
 
 ## Introduction
@@ -173,10 +169,3 @@ By following these steps you now know **how to add custom handler java** in Aspo
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Environment Configuration in .NET with Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

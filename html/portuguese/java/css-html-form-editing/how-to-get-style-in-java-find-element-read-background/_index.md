@@ -23,10 +23,6 @@ title: Como obter estilo em Java – Encontrar elemento e ler o plano de fundo
 url: /pt/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Obter Estilo em Java – Guia Completo
 
 Já se perguntou **como obter estilo** de um elemento DOM ao trabalhar com Java? Talvez você esteja construindo um web‑scraper, um gerador de PDF ou apenas precise verificar a aparência de uma página. Nesse caso, você chegou ao lugar certo. Este tutorial mostra **como obter estilo** usando Aspose.HTML, desde o carregamento do arquivo HTML até a leitura da cor de fundo de um `<div>` específico.
@@ -190,8 +186,3 @@ Você deverá ver a cor de fundo computada impressa no console, confirmando que 
 - **Múltiplos arquivos CSS** – Aspose.HTML carrega automaticamente folhas de estilo externas referenciadas via tags `<link>`. Apenas certifique‑se de que os caminhos `href` sejam acessíveis a partir do sistema de arquivos ou URL.
 - **Inline vs. Externo** – Atributos `style` inline têm prioridade maior, mas o estilo computado já considera a cascata, portanto não é necessário lógica extra.
 - **Manipulação de transparência** – Se o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

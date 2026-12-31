@@ -47,10 +47,6 @@ title: Seleziona l'elemento HTML per classe in Java – Guida completa
 url: /it/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selezionare un elemento HTML per classe in Java – Guida completa
 
 Ti è mai capitato di dover **selezionare un elemento HTML per classe in Java** ma non sapevi da dove cominciare? Non sei l’unico: molti sviluppatori incontrano questo ostacolo quando costruiscono scraper, testano componenti UI o generano report da pagine statiche. In questo tutorial caricheremo un file HTML, analizzeremo il documento e **estrarremo la proprietà CSS color** di un elemento target, il tutto usando puro codice Java.
@@ -299,17 +295,10 @@ Computed color: rgb(34, 34, 34)
 
 - **URL relativi:** `link.absUrl("href")` risolve automaticamente i percorsi relativi in base alla posizione del documento—non dimenticarlo, altrimenti potresti recuperare il file sbagliato.
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Caricare documenti HTML da file in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Come modificare l’albero di un documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Come aggiungere CSS – CSS inline a documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

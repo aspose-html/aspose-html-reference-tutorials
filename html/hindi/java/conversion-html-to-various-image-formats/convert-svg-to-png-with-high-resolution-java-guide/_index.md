@@ -23,10 +23,6 @@ title: उच्च रिज़ॉल्यूशन के साथ SVG क�
 url: /hi/java/conversion-html-to-various-image-formats/convert-svg-to-png-with-high-resolution-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG को PNG में बदलें – हाई‑रेज़ोल्यूशन जावा ट्यूटोरियल
 
 क्या आपको कभी **SVG को PNG में बदलने** की ज़रूरत पड़ी है लेकिन आउटपुट धुंधला दिखता है या बैकग्राउंड पारदर्शी रहता है? आप अकेले नहीं हैं। कई वेब‑ऐप्स और रिपोर्टिंग टूल्स में PNG को 300 DPI पर तेज़ होना चाहिए और एक ठोस सफ़ेद बैकग्राउंड होना चाहिए, नहीं तो प्रिंटेड मीडिया पर इमेज फीकी दिखेगी।  
@@ -180,8 +176,3 @@ SVG has been rendered to a high‑resolution PNG.
 अगला कदम, आप **विभिन्न कलर डेप्थ के साथ SVG को PNG में सेव** करने या **Spring Boot REST एंडपॉइंट में SVG को PNG में रेंडर** करने की खोज कर सकते हैं। दोनों परिदृश्य समान `ImageSaveOptions` पैटर्न का उपयोग करते हैं, इसलिए आप इन एक्सटेंशन के लिए पहले से तैयार हैं।
 
 क्या आपको स्केलिंग, परफ़ॉर्मेंस, या अन्य इमेज लाइब्रेरीज़ के साथ इंटीग्रेशन के बारे में सवाल हैं? टिप्पणी करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

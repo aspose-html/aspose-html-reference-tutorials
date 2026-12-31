@@ -22,10 +22,6 @@ title: How to Render HTML to PNG in C# – Complete Guide
 url: /net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render HTML to PNG in C# – Complete Guide
 
 **How to render html** is a frequent question whenever a developer needs a static picture of a web page. In this tutorial we’ll walk through **how to render html** to a PNG file using the Aspose.Html library, and you’ll also discover how to **convert html to image**, **set output image size**, and handle text hinting for sharper results.  
@@ -204,8 +200,3 @@ Feel free to experiment with different sizes, color depths, or even SVG output. 
 Happy coding, and enjoy turning HTML into crisp images!  
 
 ![How to render html example output](output.png "how to render html example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

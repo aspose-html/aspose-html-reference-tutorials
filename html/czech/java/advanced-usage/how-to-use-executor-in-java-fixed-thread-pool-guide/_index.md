@@ -29,10 +29,6 @@ title: Jak používat Executor v Javě – Průvodce fixním vláknovým poolem
 url: /cs/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Executor v Javě – Průvodce pevnou vláknovou zásobou
 
 Už jste se někdy zamýšleli **jak používat executor** k spuštění mnoha úkolů najednou, aniž byste přetížili paměť? Nejste v tom sami. V mnoha reálných aplikacích budete potřebovat procházet složku souborů HTML, vytáhnout text těla a udělat to rychle – přesně tohle řeší tento tutoriál.
@@ -261,8 +257,3 @@ Neváhejte upravit cestu k adresáři, přidat více souborů nebo integrovat te
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

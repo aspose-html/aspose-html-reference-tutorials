@@ -23,10 +23,6 @@ title: Rendere HTML come immagine in C# – Guida completa alla programmazione
 url: /it/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML come Immagine in C# – Guida Completa alla Programmazione
 
 Ti è mai capitato di dover **render html as image** ma non sapevi quale libreria scegliere? Non sei l'unico: molti sviluppatori si trovano di fronte a questo ostacolo quando hanno bisogno di una miniatura di una pagina web, di un'anteprima PDF o di un banner email generato al volo.  
@@ -277,8 +273,3 @@ Ti abbiamo appena mostrato come **render html as image** usando Aspose.HTML, cop
 - Gioca con `ImageRenderingOptions.BackgroundColor` per generare immagini con sfondi personalizzati.  
 
 Se incontri stranezze—come font mancanti o risorse esterne—riferisciti alla sezione “Common Questions” o lascia un commento qui sotto. Buon rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

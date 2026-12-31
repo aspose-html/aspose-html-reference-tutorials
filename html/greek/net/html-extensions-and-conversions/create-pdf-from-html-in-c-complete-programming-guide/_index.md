@@ -53,10 +53,6 @@ title: Δημιουργία PDF από HTML σε C# – Πλήρης Οδηγό�
 url: /el/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **create PDF from HTML** χωρίς να παλεύετε με μια δεκάδα εργαλείων γραμμής εντολών; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζεται να μετατρέψουν μια δυναμική ιστοσελίδα σε εκτυπώσιμη αναφορά, ένα τιμολόγιο ή ένα λήξιμο φυλλάδιο.
@@ -229,8 +225,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 Αφού εκτελέσετε το παράδειγμα, ανοίξτε το `output.pdf` με οποιονδήποτε προβολέα PDF. Θα πρέπει να δείτε μια ακριβή απόδοση του `input.html`—τιτλοί, παράγραφοι και εικόνες (αν υπάρχουν) όλα τοποθετημένα σε σελίδες A4. Το μέγεθος του αρχείου κυμαίνεται συνήθως από 50 KB για απλό κείμενο έως μερικές εκατοντάδες kilobytes για σελίδες με πολλές εικόνες.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Το παραπάνω στιγμιότυπο δείχνει μια απλή σελίδα HTML που μετατράπηκε σε καθαρό PDF.*
 
 ## Σύνοψη & Επόμενα
@@ -240,8 +234,3 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 - [Δημιουργία PDF από HTML – Οδηγός Βήμα‑βήμα C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Δημιουργία Εγγράφου HTML με Στυλιζαρισμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Jak ograniczyć rekurencję w przetwarzaniu HTML – kompletny przewodnik
 url: /pl/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć rekurencję w przetwarzaniu HTML – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak ograniczyć rekurencję**, analizując ogromny plik HTML? Prawdopodobnie natknąłeś się na błąd przepełnienia stosu lub Twój skrypt po prostu zawiesza się na zawsze, ponieważ zasób wciąż wciąga kolejne zasoby. Krótko mówiąc, niekontrolowana głębokość rekurencji może zamienić prostą transformację w koszmar.  
@@ -93,7 +89,7 @@ Zanim przejdziemy dalej, upewnij się, że masz:
 | Duży plik HTML (`big_document.html`), który chcesz oczyścić | Demonstruje działanie limitu rekurencji |
 | Uprawnienia do zapisu w folderze wyjściowym | Potrzebne do `doc.save(...)` |
 
-Jeśli czegoś brakuje, zainstaluj bibliotekę poleceniem `pip install aspose.html` (lub odpowiednim pakietem) i będziesz gotowy do działania.
+Jeśli czegoś brakuje, zainstaluj bibliotekę poleceniem `pip install aspose-html-net` (lub odpowiednim pakietem) i będziesz gotowy do działania.
 
 ---
 
@@ -254,8 +250,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

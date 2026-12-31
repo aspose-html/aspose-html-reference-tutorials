@@ -51,10 +51,6 @@ title: สร้างฟอนต์หนาและเอียงใน C# 
 url: /th/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างฟอนต์หนาและเอียงใน C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างฟอนต์หนาและเอียง** ใน C# คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมดอย่างชัดเจน คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งยังสาธิตวิธี **สร้างฟอนต์ใน C#** ด้วยคลาสมาตรฐานของ .NET `Font`
@@ -251,8 +247,3 @@ class Program
 - [วิธีการรวมฟอนต์โดยโปรแกรมใน C# – คู่มือขั้นตอนโดยละเอียด](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [สร้างเอกสาร HTML พร้อมข้อความสไตล์และส่งออกเป็น PDF – คู่มือเต็ม](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [แปลง docx เป็น png – สร้างไฟล์ zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

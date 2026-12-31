@@ -23,10 +23,6 @@ title: Converti HTML in PDF – Guida completa per salvare PDF su Azure Blob
 url: /it/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti HTML in PDF – Guida completa per salvare PDF su Azure Blob
 
 Hai mai avuto bisogno di **convertire HTML in PDF** e poi inserire il PDF direttamente nello storage Azure Blob? Non sei l'unico. Molti sviluppatori incontrano questo stesso ostacolo quando costruiscono pipeline di reporting, generatori di fatture o esportatori di siti statici. La buona notizia? Con Aspose HTML Cloud puoi farlo in poche righe di Java—senza librerie PDF locali.
@@ -161,8 +157,6 @@ Se la dimensione è zero, ricontrolla il percorso HTML di origine e le `PdfSaveO
 * **Contenitori multipli** – Puoi leggere da un contenitore e scrivere in un altro passando nomi di contenitore diversi a `AzureBlobSource` e `AzureBlobTarget`.
 * **Distribuzione serverless** – Questo codice si adatta perfettamente a una Azure Function. Basta esporre i nomi dei contenitori e la stringa di connessione come variabili d'ambiente, e far scattare la funzione al caricamento di un nuovo blob HTML.
 
-![converti html in pdf usando Aspose e Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "converti html in pdf usando Aspose e Azure Blob")
-
 *Testo alternativo dell'immagine:* **converti html in pdf usando Aspose e Azure Blob**
 
 ---
@@ -174,8 +168,3 @@ Ora hai a disposizione un modello completo, pronto per la produzione, per **conv
 Cosa fare dopo? Prova a sostituire `PdfSaveOptions` con `ImageSaveOptions` per generare PNG invece di PDF, oppure collega la funzione a un trigger Azure Event Grid così ogni nuovo file HTML viene convertito automaticamente. Il cielo è il limite quando combini lo storage cloud con la conversione on‑demand.
 
 Buon coding, e sentiti libero di lasciare un commento se incontri problemi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

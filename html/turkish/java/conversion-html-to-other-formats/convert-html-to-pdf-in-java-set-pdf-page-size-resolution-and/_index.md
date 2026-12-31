@@ -49,10 +49,6 @@ tags:
 title: Java’da HTML'yi PDF'ye Dönüştür – pdf page size ve resolution ayarlayın
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Java'da PDF'ye Dönüştür – pdf sayfa boyutunu ve çözünürlüğünü ayarlayın
 
 Java'da **HTML'yi PDF'ye dönüştürmeyi** ve aynı zamanda **pdf sayfa boyutunu** ayarlayıp DPI kontrol etmeyi hiç merak ettiniz mi? Yalnız değilsiniz. Faturalar, raporlar veya e‑kitaplar gibi yazdırılabilir PDF'ler için kesin sayfa boyutları, kenar boşlukları veya görüntü çözünürlüğü gerektiğinde birçok geliştirici bir engelle karşılaşıyor.
@@ -263,9 +259,9 @@ C: Kesinlikle – kütüphane Java 11 için derlenmiştir ancak Java 17 ve J
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested with:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen Versiyon:** Aspose.HTML 23.10 for Java  
+**Yazar:** Aspose  
 
 ```java
 import com.aspose.html.converters.*;
@@ -301,11 +297,3 @@ public class ConvertWithOptions {
 - [HTML'yi Java'da PDF'ye Dönüştür - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Aspose.HTML for Java ile PDF Sayfa Boyutunu Ayarlama](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [HTML'yi Java'da PDF'ye Dönüştür – Aspose.HTML for Java Kullanarak](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

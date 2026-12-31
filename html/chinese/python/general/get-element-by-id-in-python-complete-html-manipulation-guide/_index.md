@@ -50,10 +50,6 @@ title: 在 Python 中通过 ID 获取元素 – 完整的 HTML 操作指南
 url: /zh/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中通过 id 获取元素 – 完整的 HTML 操作指南
 
 是否曾在编写快速 Python 脚本时需要 **get element by id** 从 HTML 页面中获取元素？你并不孤单——大多数开发者在开始爬取站点或调整本地报告时都会遇到这个难题。好消息是，只需几行代码，你就可以读取元素的文本、改变其背景颜色，甚至设置新属性，全部在编辑器中完成。
@@ -275,8 +271,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.HTML for Java 编辑 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [如何在 Java 中查询 HTML – 完整教程](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [如何将 HTML 转换为 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

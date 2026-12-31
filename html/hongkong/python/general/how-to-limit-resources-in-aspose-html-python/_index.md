@@ -53,10 +53,6 @@ title: 如何在 Aspose.HTML Python 中限制資源
 url: /zh-hant/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML Python 中限制資源
 
 有沒有想過 **如何限制資源**，在載入巨大的 HTML 檔案時？你並不是唯一有這個疑問的人。當一個頁面內嵌了數十張圖片、腳本與樣式表時，預設的載入器會像小孩吃糖果般快速耗盡記憶體。好消息是？Aspose.HTML 為你提供精細的控制，而本指南將一步步說明 **如何限制資源**。
@@ -72,7 +68,7 @@ url: /zh-hant/python/general/how-to-limit-resources-in-aspose-html-python/
 - 已安裝 `aspose-html` 套件：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 如果你使用虛擬環境（強烈建議），請先啟動它——沒問題。
@@ -205,8 +201,3 @@ print(f"Loaded pages: {len(doc.pages)}")
 - [如何設定逾時 – 管理 Aspose.HTML for Java 的網路逾時](/html/english/java/message-handling-networking/network-timeout/)
 - [如何在 Aspose.HTML for Java 執行服務中設定逾時](/html/english/java/configuring-environment/configure-runtime-service/)
 - [如何在 Aspose.HTML for Java 中設定字元集](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

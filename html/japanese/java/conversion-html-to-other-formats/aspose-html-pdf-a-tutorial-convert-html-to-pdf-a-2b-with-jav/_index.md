@@ -49,10 +49,6 @@ title: Aspose.HTML を使用して Java で HTML から PDF/A を作成する方
 url: /ja/java/conversion-html-to-other-formats/aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML PDF/A チュートリアル – JavaでHTMLをPDF/A‑2bに変換
 
 プレーンなHTMLの請求書を、アーカイブチェックに合格するPDF/A‑2bファイルに変換する方法を考えたことがありますか？ あなただけではありません。この **aspose html pdfa tutorial** では、環境設定からコンプライアンスの検証まで、必要な手順をすべて、すぐに実行できるJavaコードとともに解説します。**PDF/A の作成方法** は、長期的な文書保存の共通要件であり、本ガイドでは本番環境でも使える方法を示します。
@@ -317,10 +313,3 @@ A: はい。Aspose.HTML は純粋な Java で、Docker ベースの Linux イメ
 - [HTML を PDF に変換（Java） – Aspose.HTML の環境設定](/html/java/configuring-environment/)
 - [HTML を PDF に変換（Java） – Aspose.HTML for Java を使用](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML を PDF に変換（Java） - Aspose.HTML でページ余白を設定](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

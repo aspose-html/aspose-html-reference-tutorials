@@ -21,10 +21,6 @@ title: C#でテキストを太字・イタリックにする – HTMLスタイ�
 url: /ja/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でテキストを太字イタリックにする – HTMLスタイリングクイックガイド
 
 C# アプリケーションから HTML ファイル内のテキストを **太字イタリック** にしたことがありますか？ あなただけではありません。レポート、メール、動的なウェブスニペットを生成する際によくある要望です。良いニュースは、Aspose.HTML を使えば数行のコードで実現できることです。
@@ -220,8 +216,3 @@ C# における HTML 操作でさらに質問がありますか？ *load html do
 ---
 
 ![make text bold italic example](image.png "スタイル適用後、段落が太字イタリックで表示されているスクリーンショット")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

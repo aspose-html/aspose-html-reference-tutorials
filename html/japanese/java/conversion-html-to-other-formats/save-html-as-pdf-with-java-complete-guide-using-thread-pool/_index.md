@@ -62,10 +62,6 @@ title: Aspose.HTML を使用した Java で template から PDF を作成する�
 url: /ja/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.HTML を使用してテンプレートから PDF を作成する方法
 
 テンプレートから **PDF を作成** する必要があり、かつ迅速かつ確実に行いたい場合は、ここが適切な場所です。多くのエンタープライズシナリオでは、開発者は動的な HTML ページを大量に PDF ドキュメントへ変換する必要があり、設計が不十分なパイプラインで行うとパフォーマンスのボトルネックになり得ます。本チュートリアルでは、Aspose.HTML for Java を使用して HTML から PDF を生成し、再利用可能なドキュメントプールを活用し、固定スレッドプールで変換を実行して最大スループットを実現する方法を示します。ガイドの最後までに、任意の Java サービスに組み込める完全な本番環境向けコードサンプルが手に入ります。
@@ -298,10 +294,3 @@ This pattern scales from simple command‑line utilities to high‑throughput we
 - [HTML から PDF を作成 – Aspose.HTML for Java でユーザースタイルシートを設定する](/html/java/configuring-environment/set-user-style-sheet/)
 - [並列 HTML から PDF 変換のための固定スレッドプールの作成](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Aspose.HTML for Java で PDF ページサイズを調整する](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Как преобразовать HTML в байты в C# с помощ�
 url: /ru/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать HTML в массив байтов в C# с помощью Aspose.Html
 
 Если вам необходимо **преобразовать HTML в массив байтов** в .NET‑приложении, это руководство проведёт вас через весь процесс. Вы увидите, как **сохранить HTML как поток**, подключить **пользовательский обработчик ресурсов** и, наконец, получить массив байтов, который можно хранить, передавать или встраивать в другое место.
@@ -249,8 +245,3 @@ Byte array written to output.html (10234 bytes)
 - [Пользовательский обработчик ресурсов в C# – Учебник по преобразованию HTML в ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Как сохранить HTML в C# – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Как отрендерить HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

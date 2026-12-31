@@ -56,10 +56,6 @@ title: Jak omezit rekurzi při zpracování HTML – kompletní průvodce
 url: /cs/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit rekurzi při zpracování HTML – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak omezit rekurzi**, když parsujete obrovský HTML soubor? Pravděpodobně jste narazili na chybu přetečení zásobníku nebo váš skript prostě zůstal viset, protože zdroj neustále načítá další zdroje. Stručně řečeno, nekontrolovaná hloubka rekurze může proměnit jednoduchou transformaci v noční můru.  
@@ -93,7 +89,7 @@ Než se pustíme dál, ujistěte se, že máte:
 | Velký HTML soubor (`big_document.html`), který chcete vyčistit | Ukazuje limit rekurze v praxi |
 | Oprávnění k zápisu do výstupní složky | Potřebné pro `doc.save(...)` |
 
-Pokud něco chybí, nainstalujte knihovnu pomocí `pip install aspose.html` (nebo příslušného balíčku) a budete připraveni.
+Pokud něco chybí, nainstalujte knihovnu pomocí `pip install aspose-html-net` (nebo příslušného balíčku) a budete připraveni.
 
 ---
 
@@ -248,16 +244,9 @@ Klidně experimentujte s různými hodnotami hloubky, kombinujte limit s omezen�
 
 Máte další otázky ohledně limitů rekurze, zpracování zdrojů nebo alternativních knihoven? Zanechte komentář a pojďme konverzaci posunout dál. Šťastné kódování!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

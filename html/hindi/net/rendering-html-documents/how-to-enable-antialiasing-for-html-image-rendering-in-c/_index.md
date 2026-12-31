@@ -36,10 +36,6 @@ title: C# में HTML इमेज रेंडरिंग के लिए 
 url: /hi/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML इमेज रेंडरिंग के लिए एंटीएलियासिंग कैसे सक्षम करें
 
 यदि आपको वेब कंटेंट को बिटमैप में बदलते समय **एंटीएलियासिंग कैसे सक्षम करें** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान प्रदान करता है। उच्च‑गुणवत्ता वाली इमेज रेंडरिंग महत्वपूर्ण है जब आप थंबनेल, PDF या स्क्रीनशॉट बनाते हैं जिन्हें किसी भी डिस्प्ले पर स्पष्ट दिखना चाहिए। इस गाइड के अंत तक आप HTML को इमेज में रेंडर कर पाएँगे, जिसमें स्मूद एजेज़ और कोई जैग्ड आर्टिफैक्ट नहीं होगा।
@@ -171,8 +167,6 @@ Horizontal DPI: 300, Vertical DPI: 300
 
 नीचे पूरा प्रोग्राम दिया गया है जिसे आप नई कंसोल‑ऐप प्रोजेक्ट में कॉपी करके तुरंत चला सकते हैं।
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
@@ -180,8 +174,3 @@ Horizontal DPI: 300, Vertical DPI: 300
 - [C# के साथ HTML को इमेज में रेंडर कैसे करें – पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML से इमेज ट्यूटोरियल – C# में HTML को PNG में रेंडर करें](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Aspose का उपयोग करके HTML को PNG में रेंडर कैसे करें – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

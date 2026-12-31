@@ -23,10 +23,6 @@ title: Simpan HTML sebagai ZIP di C# – Panduan Lengkap
 url: /id/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan HTML sebagai ZIP di C# – Panduan Lengkap
 
 Pernah membutuhkan untuk **save HTML as ZIP** tetapi tidak yakin kelas .NET mana yang harus digunakan? Anda bukan satu-satunya—banyak pengembang mengalami kendala ini ketika mereka ingin menggabungkan halaman web beserta asetnya untuk penggunaan offline atau distribusi. Kabar baik? Dengan `System.IO.Compression.ZipArchive` bawaan, Anda dapat melakukannya dalam beberapa baris kode, dan Anda juga akan mendapatkan cara yang bersih untuk mengontrol bagaimana setiap sumber daya ditulis.
@@ -224,8 +220,3 @@ class Program
 2. **Parallelize large assets** – Jika Anda memiliki puluhan megabyte gambar, pertimbangkan untuk mengantri panggilan `HandleResource` pada pool `Task` dan menulis ke arsip secara bersamaan (tetap menghormati sifat single‑writer dari `ZipArchive`).  
 3. **Compress wisely** – `ZipArchive` menggunakan Deflate secara default. Untuk file yang sudah terkompresi (JPEG, PNG), Anda dapat mengatur `entry.CompressionLevel = CompressionLevel.NoCompression` untuk mempercepat operasi.  
 4. **Security** – Jika ZIP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

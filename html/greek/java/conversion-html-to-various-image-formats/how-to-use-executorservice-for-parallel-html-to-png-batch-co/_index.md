@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε το ExecutorService για π
 url: /el/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το ExecutorService για Παράλληλη Batch Μετατροπή HTML‑σε‑PNG
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το ExecutorService** όταν έχετε έναν φάκελο γεμάτο σελίδες HTML που πρέπει να μετατραπούν σε εικόνες PNG; Δεν είστε ο μόνος—πολλοί προγραμματιστές συναντούν αυτό το πρόβλημα όταν η διαδικασία web‑reporting τους κολλάει σε έναν μονονηματικό βρόχο μετατροπής.  
@@ -223,10 +219,3 @@ All conversions completed.
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αντικαταστήσετε το `Converter.convert` με την εξαγωγή PDF του Aspose για **convert html to pdf**, ή ενσωματώστε αυτή τη λογική σε ένα microservice Spring Boot που δέχεται αιτήματα upload‑and‑convert. Η βασική ιδέα—η χρήση του `ExecutorService` για **run parallel tasks**—παραμένει η ίδια, και θα τη βρείτε χρήσιμη σε αμέτρητα σενάρια batch‑processing.
 
 Καλό κώδικα, και οι νήματά σας να παραμένουν πάντα ζωντανά! 
-
-![how to use executorservice diagram](placeholder.png "Diagram illustrating the thread pool workflow for parallel HTML‑to‑PNG conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Python के साथ HTML को Markdown में बदलें �
 url: /hi/python/general/convert-html-to-markdown-with-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to markdown with Python – Complete Step‑by‑Step Guide
 
 क्या आपको कभी **convert html to markdown** करने की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी पूरी‑पेज URL को मेमोरी ओवरफ़्लो किए बिना संभाल सकती है? आप अकेले नहीं हैं। Python इकोसिस्टम में कुछ पार्सर हैं, फिर भी अधिकांश तब अटक जाते हैं जब स्रोत में नेस्टेड एसेट्स या रिमोट इमेजेज होते हैं।  
@@ -82,7 +78,7 @@ url: /hi/python/general/convert-html-to-markdown-with-python-complete-step-by-st
 पैकेज को pip से इंस्टॉल करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** यदि आप प्रॉक्सी के पीछे हैं, तो pip चलाने से पहले `HTTPS_PROXY` एनवायरनमेंट वैरिएबल सेट करें।
@@ -245,17 +241,10 @@ For more details, visit [our documentation](https://example.com/docs).
 
 कोई सवाल है, या कोई चतुर ट्रिक मिली? नीचे कमेंट करें, और बातचीत जारी रखें। Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लैनेशन शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

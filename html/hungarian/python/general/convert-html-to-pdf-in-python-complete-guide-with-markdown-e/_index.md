@@ -35,10 +35,6 @@ title: HTML konvertálása PDF-be Pythonban – teljes útmutató Markdown expor
 url: /hu/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re Pythonban – teljes útmutató Markdown exporttal
 
 Ha **HTML-t PDF-re kell konvertálni Pythonban**, ez a tutorial egy azonnal futtatható megoldást mutat be. Megtudhatod, hogyan **mentheted el a HTML-t PDF-ként** és **exportálhatod a HTML-t Markdown-be** az Aspose.HTML könyvtár segítségével, így egyetlen forrásfájlból generálhatsz PDF jelentéseket és verziókezelésű dokumentációt is.
@@ -48,7 +44,7 @@ Végigvezetünk minden szükséges lépésen – a könyvtár licencelésétől 
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* A `aspose.html` csomag (`pip install aspose-html`) – ez a hivatalos Aspose.HTML SDK Pythonhoz a .NET-en keresztül.
+* A `aspose.html` csomag (`pip install aspose-html-net`) – ez a hivatalos Aspose.HTML SDK Pythonhoz a .NET-en keresztül.
 * Egy érvényes Aspose.HTML licencfájl (opcionális értékelő módban).
 * Egy HTML fájl (`large_page.html`), amelyet konvertálni szeretnél.
 
@@ -60,7 +56,7 @@ Először telepítsd az SDK-t és importáld a szükséges osztályokat. Az impo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -236,8 +232,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML konvertálása PDF-re Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
 - [HTML konvertálása PDF-re .NET‑ben Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML konvertálása Markdown-be Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

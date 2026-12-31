@@ -69,10 +69,6 @@ title: 스크립트 실행 방법 – JavaScript 실행 및 데이터 추출
 url: /ko/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스크립트 실행 방법 – JavaScript 실행 및 데이터 추출
 
 HTML 페이지에 포함된 스크립트를 순수 Java 애플리케이션에서 실행해야 한다면, 올바른 곳에 오신 것입니다. 많은 웹 스크래핑 또는 자동화 시나리오가 페이지의 JavaScript가 실행된 후에야 데이터가 나타나기 때문에 실패합니다. 이 튜토리얼에서는 Aspose.HTML for Java를 사용하여 **스크립트 실행**, **ID로 요소 가져오기**, 그리고 **내부 텍스트 추출**을 완전하고 프로덕션 준비된 방법으로 배우게 됩니다. 또한 다른 환경에서 **JavaScript 실행 방법**을 다루고, **Java에서 JavaScript 실행**이 헤드리스 자동화에 어떻게 게임 체인저가 될 수 있는지도 살펴봅니다.
@@ -343,10 +339,3 @@ A: `.lic` 파일을 클래스패스에 두거나 API 사용 전에 `License lice
 - [Java에서 스크립트 실행 활성화 완전 Aspose HTML 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java에서 JavaScript 실행 완전 Aspose HTML 가이드](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Aspose HTML for Java와 함께 HTML에서 JavaScript 실행 전체 가이드](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man HTML erstellt – Elemente anhängen und Text formatieren
 url: /de/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML erstellt – Elemente anhängen und Text formatieren
 
 Haben Sie sich jemals gefragt, **wie man HTML** aus C# erstellt, ohne auf einen String‑Builder zurückzugreifen? Sie sind nicht allein. In vielen Web‑Automatisierungs‑ oder E‑Mail‑Generierungsszenarien benötigt man einen sauberen, DOM‑basierten Ansatz, der es ermöglicht, ein Element an den Body anzuhängen, es zu stylen und alles typensicher zu halten.  
@@ -220,8 +216,3 @@ Wenn Ihnen dieses Muster vertraut ist, können Sie es erweitern, um komplette Se
 - **Export‑Optionen:** Das `HTMLDocument` direkt an Aspose.PDF oder Aspose.Words übergeben, um PDFs oder DOCX‑Dateien ohne Zwischenspeicher‑String zu erzeugen.
 
 Probieren Sie es aus, brechen Sie Dinge und reparieren Sie sie anschließend – das ist der schnellste Weg, DOM‑Programmierung in C# zu verinnerlichen. Fragen oder ein anderer Anwendungsfall? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

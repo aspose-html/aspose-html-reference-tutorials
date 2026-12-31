@@ -52,10 +52,6 @@ title: C# 中的自訂資源處理程式 – 將網頁渲染為圖像
 url: /zh-hant/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的自訂資源處理程式 – 將網頁渲染為圖像
 
 有沒有想過如何透過 **custom resource handler** 取得任何網站的完美螢幕截圖？你並不是唯一有此疑問的人。以程式方式捕捉網頁螢幕截圖常常像在追逐移動的目標，特別是當你必須把圖片與字型正確保存到指定位置時。
@@ -70,8 +66,6 @@ url: /zh-hant/net/generate-jpg-and-png-images/custom-resource-handler-in-c-rende
 - 一個渲染器可以寫入檔案的輸出資料夾（可以手動建立，也可以讓程式自行建立）
 
 就這樣。沒有額外服務、沒有無頭瀏覽器，純粹的 .NET 程式碼。
-
-![自訂資源處理程式儲存已渲染資源](https://example.com/assets/custom-resource-handler.png "自訂資源處理程式")
 
 ## 步驟 1：建立 **Custom Resource Handler**
 
@@ -239,8 +233,3 @@ class Program
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [從字串建立 HTML – 自訂資源處理程式指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [如何將 HTML 渲染為 PNG – 完整 C# 教學](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

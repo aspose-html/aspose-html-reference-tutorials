@@ -22,10 +22,6 @@ title: كيفية تمكين JavaScript في Aspose HTML إلى PDF (Java)
 url: /ar/java/conversion-html-to-other-formats/how-to-enable-javascript-in-aspose-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين JavaScript في Aspose HTML إلى PDF (Java)
 
 هل تساءلت يومًا **كيف يتم تمكين javascript** أثناء تحويل صفحة ويب إلى PDF باستخدام Java؟ ربما لديك لوحة تحكم تُنشئ الجداول في الوقت الفعلي، أو نموذج يتحقق من صحة نفسه باستخدام سكريبتات من جانب العميل. بدون دعم JavaScript، سيقوم المحول ببساطة بإخراج HTML الخام وستفقد كل ذلك المحتوى الديناميكي.  
@@ -205,8 +201,3 @@ public class HtmlToPdfWithJs {
 هل أنت مستعد للتحدي التالي؟ جرّب تحويل موقع متعدد الصفحات، استكشف ميزات أمان PDF، أو دمج التحويل في خدمة microservice باستخدام Spring Boot. المبادئ نفسها—تمكين JavaScript، إدارة المهلات، والتعامل مع الموارد—تنطبق على جميع هذه السيناريوهات.
 
 برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تخيلتها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

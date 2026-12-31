@@ -31,10 +31,6 @@ title: シンプルなスクリプトでHTMLからMarkdownを作成する方法
 url: /ja/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シンプルスクリプトで HTML から Markdown を作成する方法
 
 HTML から **markdown を作成** したい場合、このガイドは完全に実行可能なソリューションを提供します。静的サイトのドキュメント作成、ブログ記事の移行、コンテンツパイプラインの自動化など、どのようなシーンでも **html を markdown に変換** する方法をたった 3 行のコードで確認できます。
@@ -46,7 +42,7 @@ HTML から **markdown を作成** したい場合、このガイドは完全に
 開始する前に、以下が揃っていることを確認してください。
 
 * Python 3.8+ がインストール済み（スクリプトは `aspose.html` パッケージを使用しますが、同様の API を持つ任意のライブラリでも可）。
-* `aspose.html` パッケージがインストール済み：`pip install aspose-html`。
+* `aspose.html` パッケージがインストール済み：`pip install aspose-html-net`。
 * 変換したい HTML ファイル（例：`article.html`）が参照可能なフォルダーにあること。
 
 > **プロのコツ:** 仮想環境を使いたい場合は `python -m venv venv` で作成し、パッケージをインストールする前に有効化してください。
@@ -60,7 +56,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 これにより **html to markdown script** が他のプロジェクトと干渉しないよう、分離された環境が作られます。インストールが完了したら、変換コードを書き始める準備が整いました。
@@ -190,8 +186,3 @@ for filename in os.listdir(input_dir):
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

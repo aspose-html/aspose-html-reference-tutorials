@@ -98,10 +98,6 @@ url: /hu/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML űrlap beküldése Java – Szerkesztés, Beküldés és Az űrlap beküldésének ellenőrzése az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -272,19 +268,12 @@ A: A `result.isSuccess()` `false` értéket ad; a HTTP státuszkódot a `result.
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 24.10 (legújabb a kiadás időpontjában)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-09  
+**Tesztelve:** Aspose.HTML for Java 24.10 (legújabb a kiadás időpontjában)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Check Form Submission - HTML Form Editing and Submission with Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automate Aspose HTML Form Filling with Aspose.HTML for Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS and HTML Form Editing with Aspose.HTML for Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

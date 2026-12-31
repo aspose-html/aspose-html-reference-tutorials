@@ -56,10 +56,6 @@ title: Aspose.HTML를 사용하여 Python에서 HTML 파일 로드하는 방법
 url: /ko/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.HTML으로 HTML 파일 로드하는 방법
 
 Python에서 **load HTML file python**을 로드하고 DOM을 작업해야 한다면, 이 튜토리얼은 전체 워크플로를 보여줍니다. Aspose.HTML 라이브러리를 가져오고, HTML 파일을 로드하고, 요소를 추가하여 DOM을 조작하고, 마지막으로 **convert HTML to PDF**를 수행하는 방법을 명확하고 실행 가능한 코드와 함께 확인할 수 있습니다.
@@ -76,7 +72,7 @@ Python에서 HTML을 다루는 경우 종종 문자열 파싱에 머무릅니다
 ## 단계 1: Python용 Aspose.HTML 설치
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 패키지는 이 가이드 전체에서 사용되는 `aspose.html` 네임스페이스를 포함합니다. 한 번 설치하면 **load html file python** 기능을 모든 프로젝트에서 사용할 수 있게 됩니다.
@@ -197,8 +193,3 @@ HTML loaded, element appended, and PDF saved as output.pdf
 - [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

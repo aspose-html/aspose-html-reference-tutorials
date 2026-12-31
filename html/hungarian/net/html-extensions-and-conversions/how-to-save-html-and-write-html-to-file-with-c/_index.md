@@ -23,10 +23,6 @@ title: Hogyan mentse el a HTML-t és írja fájlba C#‑tel
 url: /hu/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése és HTML fájlba írása C#-ben
 
 Gondoltad már, **hogyan lehet HTML-t** menteni egy karakterláncból vagy egy DOM objektumból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok asztali vagy szerver‑oldali projektben meg kell őriznünk egy HTML dokumentumot, esetleg módosítanunk, majd átadnunk egy másik rendszernek. A jó hír? Az alábbi kódrészlet egy tiszta, újrahasználható módot mutat be a **HTML fájlba írására**, és még azt is végigvezet, hogyan alakítható ugyanaz a jelölés PDF‑vé.
@@ -241,8 +237,3 @@ Következő lépésként érdemes lehet:
 Próbáld ki őket, és szilárd alapot kapsz bármilyen dokumentum‑automatizálási munkafolyamathoz. Van kérdésed vagy egy nehéz edge case? Hagyj megjegyzést – jó kódolást!  
 
 ![how to save html illustration](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

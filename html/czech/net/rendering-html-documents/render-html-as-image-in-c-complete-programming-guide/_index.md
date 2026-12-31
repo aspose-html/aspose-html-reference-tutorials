@@ -23,10 +23,6 @@ title: Vykreslit HTML jako obrázek v C# – Kompletní programovací průvodce
 url: /cs/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení HTML jako obrázku v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **render html as image**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste jediní — mnoho vývojářů narazí na tento problém, když potřebují miniaturu webové stránky, náhled PDF nebo banner e‑mailu generovaný za běhu.  
@@ -277,8 +273,3 @@ Právě jsme vám ukázali, jak **render html as image** pomocí Aspose.HTML, po
 - Pohrávejte si s `ImageRenderingOptions.BackgroundColor` pro generování obrázků s vlastním pozadím.  
 
 Pokud narazíte na jakékoli problémy — například chybějící fonty nebo externí zdroje — vrátíte se k sekci „Časté otázky“ nebo zanechte komentář níže. Šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

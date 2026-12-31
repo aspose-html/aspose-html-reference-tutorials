@@ -66,10 +66,6 @@ title: HTML string betöltése C#‑ban – teljes útmutató egyedi kezelővel
 url: /hu/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML karakterlánc betöltése C#‑ban – teljes útmutató egyedi kezelővel
 
 Ha **HTML karakterláncot** kell betöltenie egy C# alkalmazásba, ez a bemutató pontosan megmutatja, hogyan teheti meg, és hogyan **hozhat létre egyedi kezelőt** az erőforrás‑kezeléshez. Emellett megtanulja, **hogyan mentse el a htmldocument‑ot** **egyedi erőforráskezeléssel**, hogy minden kép, CSS‑fájl vagy szkript pontosan oda kerüljön, ahová szeretné.
@@ -325,8 +321,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan mentse el a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML létrehozása karakterláncból C#‑ban – Egyedi erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Hogyan zip‑elje a HTML-t C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

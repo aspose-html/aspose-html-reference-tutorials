@@ -14,10 +14,6 @@ url: /vi/java/creating-managing-html-documents/create-html-documents-async/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html maven dependency – Tạo tài liệu HTML bất đồng bộ trong Java
 
 ## Giới thiệu
@@ -140,10 +136,3 @@ A: Chắc chắn. Xây dựng DOM báo cáo của bạn, lắng nghe trạng th�
 **Cập nhật lần cuối:** 2026-04-08  
 **Đã kiểm tra với:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

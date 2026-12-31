@@ -44,10 +44,6 @@ title: 'Tutoriel htmlsaveoptions : Enregistrement et exportation HTML en flux'
 url: /fr/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel htmlsaveoptions – Enregistrement et export HTML en flux
 
 Vous êtes‑vous déjà demandé comment **htmlsaveoptions tutorial** traverser d'énormes fichiers HTML sans exploser la mémoire ? Vous n'êtes pas le seul. Lorsque vous devez exporter du HTML en mode flux, l'appel habituel `save()` peut se bloquer sur des pages de plusieurs gigaoctets.  
@@ -62,7 +58,7 @@ Avant de commencer, assurez‑vous d'avoir :
 - Le package `aspose.html` (ou toute bibliothèque qui fournit `HTMLSaveOptions`, `HTMLDocument` et `ResourceHandlingOptions`). Installez‑le avec :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Un grand fichier HTML que vous souhaitez traiter (l’exemple utilise `input.html` dans un dossier nommé `YOUR_DIRECTORY`).  
@@ -196,8 +192,6 @@ Vous devriez voir le ✅ message une fois l’opération terminée.
 
 ## Vue d’ensemble visuelle
 
-![diagramme du tutoriel htmlsaveoptions](https://example.com/diagram.png "tutoriel htmlsaveoptions")
-
 *Texte alternatif :* **diagramme du tutoriel htmlsaveoptions** – illustre le flux depuis le chargement d’un gros fichier HTML, l’application de la gestion des ressources, jusqu’à l’enregistrement en streaming.
 
 ## Pourquoi cette approche est recommandée
@@ -224,17 +218,10 @@ Essayez‑le sur votre prochain gros rapport, dump de site statique ou pipeline 
 
 Bon codage ! 🚀
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Enregistrer HTML en ZIP – Tutoriel complet C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Comment zipper du HTML en C# – Enregistrer HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

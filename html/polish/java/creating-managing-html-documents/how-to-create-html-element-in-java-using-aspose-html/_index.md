@@ -33,10 +33,6 @@ title: Jak utworzyć element HTML w Javie przy użyciu Aspose.HTML
 url: /pl/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć element HTML w Javie przy użyciu Aspose.HTML
 
 Jeśli potrzebujesz **utworzyć element HTML** w aplikacji Java, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak **dodać akapit**, ustawić jego tekst oraz **dołączyć element do body** istniejącego pliku HTML przy użyciu Aspose.HTML.  
@@ -176,8 +172,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz nowy element html w Javie – Pełny przewodnik Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [dołącz dziecko do body w Javie – Pełny samouczek Aspose.HTML](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [Dołącz element do body przy użyciu Aspose.HTML dla Java z obserwatorem mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

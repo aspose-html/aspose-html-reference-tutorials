@@ -42,10 +42,6 @@ title: 在 C# 中将 HTML 渲染为图像 – 完整编程指南
 url: /zh/net/rendering-html-documents/render-html-to-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为图像 – 完整编程指南
 
 有没有想过如何直接在 C# 应用程序中 **render HTML to image**？你并不是唯一的提问者。无论是需要为电子邮件预览生成缩略图、获取动态报告的快照，还是仅仅想快速得到一个带样式段落的 PNG，将 HTML 转换为 PNG 用 Aspose.HTML 都出奇地简单。在本指南中，我们将演示如何在 C# 中创建 HTML 文档、以编程方式应用粗体‑斜体字体样式，最后 **save HTML as PNG**——只需几行代码即可完成。
@@ -235,8 +231,3 @@ foreach (var item in dataCollection)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

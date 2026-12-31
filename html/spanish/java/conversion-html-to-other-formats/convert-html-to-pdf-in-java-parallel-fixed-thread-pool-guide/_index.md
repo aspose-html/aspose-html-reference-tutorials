@@ -50,10 +50,6 @@ title: Convertir html a pdf java con un fixed thread pool
 url: /es/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir html a pdf java con un pool de hilos fijo
 
 Si necesitas **convertir html a pdf java** y tu script actual de un solo hilo se detiene con decenas de archivos, estás en el lugar correcto. En muchas aplicaciones centradas en la web generamos un lote de informes HTML que deben archivarse, enviarse por correo electrónico o almacenarse como PDFs para cumplimiento. Al aprovechar un **fixed thread pool java**, puedes **procesar archivos en paralelo**, reduciendo drásticamente el tiempo de conversión mientras mantienes predecible el uso de memoria.
@@ -88,6 +84,7 @@ Un **fixed thread pool java** crea un número fijo de hilos de trabajo que se re
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## ¿Cómo mejora la velocidad de conversión un fixed thread pool?
 Un fixed thread pool limita los hilos activos a un número conocido, permitiendo que el SO programe el tiempo de CPU de manera eficiente. Cada hilo procesa una conversión, por lo que varios archivos se ejecutan concurrentemente sin sobrecargar la CPU. En un servidor de 8 núcleos, establecer el tamaño del pool en ocho puede reducir el tiempo total de procesamiento hasta en un 80 % frente a un bucle de un solo hilo.
@@ -164,7 +161,7 @@ if (!finished) {
 - **Descubrimiento dinámico:** Reemplaza el array estático con `Files.list(Paths.get("YOUR_DIRECTORY"))` y filtra por `*.html`.
 
 ## Ejemplo completo y ejecutable
-A continuación se muestra el programa completo que puedes pegar en un IDE y ejecutar de inmediato. Todos los marcadores de posición (`CODE_BLOCK_PLACEHOLDER_X_END`) corresponden a los fragmentos mostrados en los pasos anteriores.
+A continuación se muestra el programa completo que puedes pegar en un IDE y ejecutar de inmediato.
 
 ```java
 import com.aspose.html.*;
@@ -244,8 +241,6 @@ Cada una de estas extensiones se basa en los conceptos centrales que acabas de d
 
 ---
 
-![Diagrama de un pool de hilos fijo manejando múltiples tareas de HTML‑to‑PDF en paralelo](image-placeholder.png "diagrama de pool de hilos fijo java")
-
 *Texto alternativo de la imagen:* “diagrama de pool de hilos fijo java que muestra tareas paralelas de convertir html a pdf”
 
 ## Preguntas frecuentes
@@ -274,10 +269,3 @@ Cada una de estas extensiones se basa en los conceptos centrales que acabas de d
 - [Crear pool de hilos fijo para conversión paralela de HTML a PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Tutorial de pool de hilos Java: convertir varios archivos HTML a PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose HTML a PDF en Java: guía rápida paso a paso](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

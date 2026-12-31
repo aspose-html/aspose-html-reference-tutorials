@@ -22,10 +22,6 @@ title: สร้าง PNG จาก Word – คู่มือ C# ทีละ
 url: /th/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก Word – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PNG จาก Word** แต่ไม่แน่ใจว่าจะเลือก API ไหนใช่ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการสร้างภาพย่อสำหรับการแสดงตัวอย่างเอกสารหรือภาพพรีวิวสำหรับอีเมล  
@@ -204,8 +200,3 @@ HTML renderer รองรับคุณลักษณะส่วนใหญ
 ขอให้เขียนโค้ดสนุกและ PNG ของคุณคมชัดเสมอ!
 
 ![create png from word example](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

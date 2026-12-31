@@ -24,10 +24,6 @@ title: Vytvořte HTML dokument a renderujte HTML do PNG – Kompletní průvodce
 url: /cs/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu a renderování HTML do PNG – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **create html document** programově a pak jej převést na obrázek, který můžete vložit do zprávy? Nejste v tom sami. V mnoha řídicích panelech, e‑mailových zpravodajích nebo automatizovaných testovacích pipelinech vývojáři musí **render html to png** za běhu.  
@@ -226,8 +222,3 @@ Od semene můžete dále zkoumat:
 Vyzkoušejte to, upravte rozměry, změňte značkování a uvidíte, jak snadné je převést libovolný HTML úryvek na ostrý PNG obrázek. Pokud narazíte na problémy, podívejte se znovu na tabulku „Časté otázky“ nebo zanechte komentář — šťastné kódování!  
 
 ![vytvořený html dokument renderovaný jako PNG](images/create-html-doc.png "vytvořit html dokument")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

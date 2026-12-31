@@ -21,10 +21,6 @@ title: Aspose.Html के साथ HTML को कैसे सहेजें 
 url: /hi/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html के साथ HTML कैसे सहेजें – चरण‑दर‑चरण गाइड
 
 क्या आप कभी **how to save html** को C# एप्लिकेशन से बिना सिर दर्द के सहेजने के बारे में सोचते हैं? आप अकेले नहीं हैं। कई डेवलपर्स को तुरंत एक पेज जनरेट करना पड़ता है—शायद एक इनवॉइस, एक रिपोर्ट, या एक डायनामिक ईमेल टेम्पलेट—और फिर उस पेज को डिस्क पर लिखना होता है। अच्छी खबर यह है कि Aspose.Html पूरी प्रक्रिया को आश्चर्यजनक रूप से आसान बना देता है।
@@ -226,10 +222,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 प्रयोग करने के लिए तैयार हैं? मार्कअप को बदलकर एक CSS ब्लॉक जोड़ें, या हैंडलर को इस तरह ट्यून करें कि रिसोर्सेज़ `assets` नामक सब‑फ़ोल्डर में लिखे। Aspose.Html की लचीलापन आपको वही कोर लॉजिक ईमेल टेम्प्लेट्स से लेकर पूर्ण‑स्केल रिपोर्ट जेनरेटर तक किसी भी चीज़ में अनुकूलित करने की अनुमति देता है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे थंब्स‑अप दें, अपने सहयोगी के साथ शेयर करें, या अपनी खुद की वैरिएशन के साथ कमेंट छोड़ें। कोडिंग का आनंद लें!
-
-![डायग्राम जो HTML स्ट्रिंग → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (how to save html फ्लो डायग्राम) के प्रवाह को दर्शाता है](image-placeholder.png "how to save html फ्लो डायग्राम")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

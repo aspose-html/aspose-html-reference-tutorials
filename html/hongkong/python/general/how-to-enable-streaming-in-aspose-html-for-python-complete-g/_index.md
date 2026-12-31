@@ -28,10 +28,6 @@ title: 如何在 Aspose HTML for Python 中啟用串流 – 完整指南
 url: /zh-hant/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML for Python 中啟用串流 – 完整指南
 
 有沒有想過在 Python 中處理大型 HTML 檔案時 **如何啟用串流**？在許多實務專案中，當你嘗試載入或儲存龐大的頁面時，記憶體限制會立刻出現，而串流正是拯救此問題的利器。  
@@ -41,19 +37,17 @@ url: /zh-hant/python/general/how-to-enable-streaming-in-aspose-html-for-python-c
 ## 前置條件
 
 - Python 3.8+（建議使用最新的 3.x 版本）  
-- `aspose.html` 套件已安裝（`pip install aspose-html`）  
+- `aspose.html` 套件已安裝（`pip install aspose-html-net`）  
 - 足夠的磁碟空間以存放輸入與輸出檔案  
 
 如果你已具備上述條件，讓我們開始吧。
-
-![Diagram showing streaming workflow – how to enable streaming in Aspose HTML Python example](https://example.com/placeholder.png "how to enable streaming in Aspose HTML Python example")
 
 ## 步驟 1：安裝與匯入 Aspose.HTML
 
 在執行任何程式碼之前，你需要先安裝此函式庫。打開終端機並輸入：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 接著匯入我們將會使用的類別：
@@ -159,8 +153,3 @@ save_opts.resource_handling_options = resource_opts
 - [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
 - [在 Aspose.HTML for Java 中將 HTML 文件儲存至檔案](/html/english/java/saving-html-documents/save-html-to-file/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

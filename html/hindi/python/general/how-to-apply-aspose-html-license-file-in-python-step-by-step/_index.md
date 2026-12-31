@@ -60,10 +60,6 @@ title: Python में Aspose.HTML लाइसेंस फ़ाइल कै
 url: /hi/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML लाइसेंस फ़ाइल कैसे लागू करें – चरण‑दर‑चरण गाइड
 
 यदि आपको **Aspose.HTML लाइसेंस फ़ाइल लागू** करनी है, तो यह गाइड आपको आवश्यक सटीक कोड दिखाता है। चाहे आप वेब‑स्क्रैपिंग टूल बना रहे हों या HTML रिपोर्ट जेनरेट कर रहे हों, लाइसेंस को सही ढंग से लोड करने से मूल्यांकन वॉटरमार्क के बिना पूरी फीचर सेट अनलॉक हो जाती है।
@@ -73,7 +69,7 @@ url: /hi/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-
 ## पूर्वापेक्षाएँ
 
 * Python 3.8 या उससे नया स्थापित हो।
-* **Aspose.HTML for Python via .NET** पैकेज (`aspose-html`) `pip install aspose-html` द्वारा स्थापित हो।
+* **Aspose.HTML for Python via .NET** पैकेज (`aspose-html`) `pip install aspose-html-net` द्वारा स्थापित हो।
 * एक वैध लाइसेंस फ़ाइल (`Aspose.HTML.Python.via.NET.lic`) ऐसी जगह रखी हो जहाँ आपका कोड पढ़ सके।
 * वह .NET रनटाइम जो Aspose.HTML संस्करण से मेल खाता हो (पैकेज इंस्टॉलर आमतौर पर इसे संभालता है)।
 
@@ -227,8 +223,3 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 - [Aspose.HTML के साथ .NET में मीटर लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML का उपयोग करके .NET में मीटर लाइसेंस लागू करना](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [.NET में Aspose.HTML के साथ मीटर लाइसेंस का उपयोग करें](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

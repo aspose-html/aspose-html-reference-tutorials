@@ -22,10 +22,6 @@ title: สร้างเอกสาร HTML ด้วย C# – แปลง�
 url: /th/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML ด้วย C# – แปลงเป็น PNG พร้อมฟอนต์หนาเอียง
 
 เคยสงสัยไหมว่าจะ **สร้างเอกสาร HTML ด้วย C#** แล้วได้ไฟล์ PNG ทันทีอย่างไร? คุณไม่ได้เป็นคนเดียวที่เจอปัญหาเมื่อต้อง **แปลง HTML เป็น PNG** สำหรับรูปย่ออีเมล, แดชบอร์ดรายงาน, หรือเพียงแค่การพรีวิวอย่างรวดเร็ว  
@@ -159,8 +155,3 @@ class FontStyleDemo
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยน `<div>` เป็นหน้า HTML เต็มรูปแบบ, ทดลองค่า `DpiX/DpiY` ต่าง ๆ เพื่อได้ผลลัพธ์ความละเอียดสูง, หรือเชื่อมโค้ดนี้กับ endpoint ของ ASP.NET ที่ส่ง PNG กลับแบบเรียลไทม์ ความเป็นไปได้แทบไม่มีที่สิ้นสุด
 
 หากเจออุปสรรคหรือมีไอเดียเพิ่มเติม แสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

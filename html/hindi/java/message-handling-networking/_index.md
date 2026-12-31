@@ -7,10 +7,6 @@ weight: 25
 url: /hi/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.HTML में संदेश प्रबंधन और नेटवर्किंग
 
 ## परिचय
@@ -58,10 +54,3 @@ Aspose HTML V8 इंजन का उपयोग करके जावा �
 ### [Java में कस्टम यूज़र एजेंट सेट करें – सैंडबॉक्स में वेबपेज लोड करने का ट्यूटोरियल](./set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/)
 Java में कस्टम यूज़र एजेंट सेट करके सैंडबॉक्स में वेबपेज लोड करने की प्रक्रिया सीखें।
 ### [Java में Aspose.HTML के साथ API डेटा प्राप्त करें - पूर्ण गाइड](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

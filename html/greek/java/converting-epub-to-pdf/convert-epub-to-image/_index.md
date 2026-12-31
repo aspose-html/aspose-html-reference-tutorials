@@ -56,10 +56,6 @@ url: /el/java/converting-epub-to-pdf/convert-epub-to-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή EPUB σε PNG χρησιμοποιώντας το Aspose HTML for Java
 
 ## Εισαγωγή
@@ -163,20 +159,12 @@ Converter.convertEPUB(
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2026-05-19  
+**Δοκιμή με:** Aspose.HTML for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [epub to pdf java - Μετατροπή EPUB σε PDF με Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [μετατροπή εικόνας epub σε TIFF με Aspose.HTML for Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
 - [Μετατροπή EPUB σε BMP και άλλες εικόνες – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

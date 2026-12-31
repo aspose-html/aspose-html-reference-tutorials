@@ -51,10 +51,6 @@ title: 從 HTML 建立 PDF – 完整逐步指南
 url: /zh-hant/python/general/create-pdf-from-html-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PDF – 完整步驟指南
 
 是否曾經需要 **從 HTML 建立 PDF**，卻擔心圖片斷裂或一直逾時？你並不孤單。在許多 Web‑to‑PDF 流程中，缺少 CSS 檔案或失效的圖片連結會導致整個轉換失敗，讓本來簡單的任務變成噩夢。
@@ -201,8 +197,3 @@ Converter.convert_html(html_doc, pdf_save_options, "YOUR_DIRECTORY/output.pdf")
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

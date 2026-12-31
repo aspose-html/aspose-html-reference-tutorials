@@ -46,10 +46,6 @@ title: كيفية وضع JavaScript في sandbox – دليل Aspose.HTML الك
 url: /ar/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عزل JavaScript – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا **كيفية عزل JavaScript** بحيث لا تتمكن السكريبتات الخبيثة من اختراق نظامك؟ لست وحدك. في العديد من خطوط أنابيب أتمتة الويب أو معالجة HTML تحتاج إلى السماح للصفحة بتنفيذ سكريبتاتها الخاصة، ومع ذلك يجب أن تبقي هذه السكريبتات محصورة—بدون استدعاءات شبكة، بدون حلقات لا نهائية، وبدون مفاجآت في حجم الشاشة. يوضح لك هذا الدليل ذلك بالضبط، كما يجيب على السؤال المتعلق **كيفية تشغيل JavaScript في sandbox** باستخدام مكتبة Aspose.HTML للغة Java.
@@ -93,7 +89,6 @@ url: /ar/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guid
 `HtmlLoadOptions` هي فئة تخزن الإعدادات المستخدمة عند تحميل مستند HTML.  
 الطريقتان `setScreenWidth` و `setScreenHeight` تحددان أبعاد مساحة العرض للصفحة المعزولة.  
 فئة `Sandbox` هي حاوية الأمان في Aspose.HTML التي تعزل JavaScript، وتحدّ من المؤقتات، وتمنع الموارد الخارجية.
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -115,19 +110,16 @@ public class SandboxJsDemo {
         // ③ Attach the sandbox to the load options
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## الخطوة 2: تحميل مستند HTML داخل العزل
 
 الآن بعد أن أصبح العزل جاهزًا، يمكنك تحميل ملف HTML الخاص بك. سيقوم Aspose.HTML بتحليل العلامات، وتشغيل محرك JavaScript خفيف الوزن، وتنفيذ السكريبتات مع احترام قواعد العزل.
 
 `HTMLDocument` تمثّل مستند HTML في الذاكرة يمكن التلاعب به عبر واجهة برمجة تطبيقات DOM.
-```text
 ```java
         // ④ Load the HTML file using the sandboxed options
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## الخطوة 3: التفاعل مع DOM المعالج
@@ -135,20 +127,16 @@ public class SandboxJsDemo {
 بعد تشغيل السكريبتات، يعكس الـ DOM أي تغييرات أجرتها الصفحة—تحديثات العنوان، تغييرات في الـ DOM، أو حتى توليد علامات جديدة. يمكنك الآن استعلام المستند كما تفعل في المتصفح.
 
 الكائن `document` الذي يقدمه العزل يتبع واجهة برمجة تطبيقات W3C DOM القياسية، مما يتيح `getElementById`، `querySelectorAll`، وغيرها من الطرق المألوفة.
-```text
 ```java
         // ⑤ Access the DOM after script execution (e.g., read the page title)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
 ```
-```
 
 الناتج النموذجي:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 إذا عدّلت صفحتك عناصر أخرى، يمكنك استعراضها باستخدام `document.getElementById`، `document.querySelectorAll`، إلخ، كل ذلك بأمان داخل العزل.
@@ -158,7 +146,6 @@ Title after script execution: Welcome to My Dynamic Page
 غالبًا ما ترغب في حفظ العلامات المحوّلة للمعالجة لاحقًا—ربما للتحويل إلى PDF أو لتحليل SEO. يجعلك Aspose.HTML تقوم بذلك بسطر واحد.
 
 طريقة `save` تكتب الـ DOM الموجود في الذاكرة إلى ملف مع الحفاظ على الترميز الأصلي ونهايات الأسطر.
-```text
 ```java
         // ⑥ Save the processed DOM to a new file
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -167,7 +154,6 @@ Title after script execution: Welcome to My Dynamic Page
     }
 }
 ```
-```
 
 عند فتح `output.html` ستلاحظ نفس بنية `input.html`، لكن مع أي تغييرات ناتجة عن JavaScript مدمجة مسبقًا. لا حاجة لمتصفح حي.
 
@@ -175,20 +161,16 @@ Title after script execution: Welcome to My Dynamic Page
 
 قم بترجمة وتنفيذ الفئة:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 يجب أن ترى سطرين في وحدة التحكم:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 افتح `output.html` في أي محرر نصوص؛ ستلاحظ أن وسم `<title>` تم تحديثه، وأي تعديلات على الـ DOM (مثل `<div>` المضافة) موجودة.
@@ -204,10 +186,8 @@ Processed HTML saved to: YOUR_DIRECTORY/output.html
 يمكن للسكريبتات الطويلة أن تعطل خط الأنابيب الخاص بك. يتيح لك `Sandbox` في Aspose.HTML أيضًا ضبط مهلة زمنية:
 
 `setExecutionTimeout` يحدد الحد الأقصى للوقت (بالملي ثانية) الذي قد يعمل فيه السكريبت قبل إيقافه.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milliseconds
-```
 ```
 
 عند انتهاء المهلة، يوقف المحرك السكريبت ويرمي استثناء `TimeoutException`. يمكنك التقاطه لتسجيل الخطأ أو اتخاذ إجراء احتياطي.
@@ -263,8 +243,3 @@ sandbox.setExecutionTimeout(5000); // milliseconds
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

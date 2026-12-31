@@ -25,10 +25,6 @@ title: Hogyan használjuk a Sandboxot a weboldal képernyőképeinek rögzítés
 url: /hu/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a Sandboxot weboldal képernyőképként való rögzítéshez
 
 A sandbox használata weboldal képernyőképként való rögzítésére gyakori követelmény, amikor pixel‑pontos előnézetre van szükség egy reszponzív oldalról. Ebben az útmutatóban megmutatjuk, hogyan **menthetünk HTML-t PNG‑ként** az Aspose.HTML for Java segítségével, lefedve mindent a *html to image conversion*-től a *html to png conversion*-ig egyetlen, reprodukálható példában.
@@ -196,8 +192,3 @@ Most már tudod, **hogyan használjuk a sandboxot** weboldal képernyőkép rög
 Mi a következő? Próbáld meg a PNG kimenetet PDF‑re cserélni, kísérletezz különböző device pixel ratio‑kkal a Retina kijelzők utánzásához, vagy automatizáld több tucat URL kötegelt feldolgozását. Ugyanaz a sandbox technika felhasználható **html to png conversion**-hez CI pipeline‑okban, vizuális regressziós tesztelésben, vagy bélyegképek generálásához egy tartalomkezelő rendszerben.
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

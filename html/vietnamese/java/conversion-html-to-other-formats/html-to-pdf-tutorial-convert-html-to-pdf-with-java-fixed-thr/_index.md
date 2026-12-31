@@ -25,10 +25,6 @@ title: Hướng dẫn html sang pdf – Chuyển đổi HTML sang PDF bằng Jav
 url: /vi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn html to pdf – Chuyển đổi song song với Java Fixed Thread Pool
 
 Bạn đã bao giờ tự hỏi làm sao để chuyển đổi hàng chục trang HTML thành PDF mà không làm quá tải CPU? Trong một **html to pdf tutorial** bạn sẽ nhanh chóng phát hiện rằng một vòng lặp đơn giản có thể trở thành cơn ác mộng về hiệu năng, đặc biệt khi mỗi lần chuyển đổi đều chạm tới đĩa và engine của Aspose.
@@ -243,8 +239,3 @@ Trong **html to pdf tutorial** này, chúng ta đã trình bày một cách sạ
 Bạn giờ đã có một đoạn mã có thể tái sử dụng, hiểu biết về **aspose pdf save options**, và lộ trình mở rộng giải pháp cho các batch lớn hơn. Hãy thử thay đổi kích thước pool, tinh chỉnh `PdfSaveOptions`, hoặc tích hợp logic này vào một dịch vụ web—thách thức tạo PDF tiếp theo của bạn chỉ còn vài dòng code.
 
 *Chúc bạn chuyển đổi thành công, và đừng ngại chia sẻ các tweak của mình trong phần bình luận!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

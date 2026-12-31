@@ -52,10 +52,6 @@ title: Java में CSS का उपयोग कैसे करें – H
 url: /hi/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में CSS का उपयोग कैसे करें – HTML लोड करें, लिंक गिनें और XPath का मूल्यांकन करें
 
 क्या आपने कभी सोचा है **CSS का उपयोग कैसे करें** चयनकर्ताओं को Java में HTML फ़ाइल प्रोसेस करते समय? शायद आप एक वेब‑क्रॉलर, स्क्रैपर बना रहे हैं, या सिर्फ़ एक स्थैतिक साइट का ऑडिट करना चाहते हैं। अच्छी खबर? आपको शून्य से कस्टम पार्सर लिखने की ज़रूरत नहीं—आधुनिक लाइब्रेरीज़ आपको CSS4 चयनकर्ताओं को XPath 3.1 अभिव्यक्तियों के साथ एक ही, साफ़ वर्कफ़्लो में मिलाने देती हैं।
@@ -263,10 +259,7 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 यदि यह गाइड आपके काम आया, तो इसे शेयर करें, रिपॉज़िटरी को स्टार दें, या अपने उपयोग‑केस के साथ टिप्पणी छोड़ें। हैप्पी कोडिंग!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
-
 
 ## अगला आप क्या सीखें?
 
@@ -275,8 +268,3 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 - [Aspose.HTML for Java में HTML दस्तावेज़ों में इनलाइन CSS कैसे जोड़ें](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java में उन्नत बाहरी CSS संपादन कैसे करें](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

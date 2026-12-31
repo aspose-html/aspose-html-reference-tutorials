@@ -13,10 +13,6 @@ url: /ar/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من الكود باستخدام Aspose.HTML للـ Java وحفظه
 
 ## مقدمة
@@ -99,21 +95,20 @@ Aspose.HTML للـ Java هي مكتبة تسهّل إنشاء وتعديل وت�
 ### أين يمكنني الحصول على الدعم لـ Aspose.HTML؟
 يمكنك العثور على الدعم عبر [Aspose forum](https://forum.aspose.com/c/html/29).
 
-## الأسئلة المتكررة
-**Q: كيف يختلف هذا عن كتابة ملف HTML يدويًا؟**  
-A: يتيح لك استخدام Aspose.HTML إنشاء HTML برمجيًا، وهو أمر أساسي للمحتوى الديناميكي، أو المعالجة الدفعية، أو التكامل مع مصادر بيانات أخرى.
+### كيف يختلف هذا عن كتابة ملف HTML يدويًا؟
+يتيح لك استخدام Aspose.HTML إنشاء HTML برمجيًا، وهو أمر أساسي للمحتوى الديناميكي، أو المعالجة الدفعية، أو التكامل مع مصادر بيانات أخرى.
 
-**Q: هل يمكنني إضافة CSS أو JavaScript إلى المستند المُنشأ؟**  
-A: نعم، ما عليك سوى تضمين وسوم `<style>` أو `<script>` داخل السلسلة قبل إنشاء `HTMLDocument`.
+### هل يمكنني إضافة CSS أو JavaScript إلى المستند المُنشأ؟
+نعم، ما عليك سوى تضمين وسوم `<style>` أو `<script>` داخل السلسلة قبل إنشاء `HTMLDocument`.
 
-**Q: هل يمكن تحويل HTML إلى PDF أو صورة بعد الإنشاء؟**  
-A: توفر Aspose.HTML واجهات برمجة تطبيقات للتحويل تتيح لك تحويل نفس المستند إلى PDF أو PNG أو JPEG وغيرها من الصيغ.
+### هل يمكن تحويل HTML إلى PDF أو صورة بعد الإنشاء؟
+توفر Aspose.HTML واجهات برمجة تطبيقات للتحويل تتيح لك تحويل نفس المستند إلى PDF أو PNG أو JPEG وغيرها من الصيغ.
 
-**Q: ما إصدارات Java المدعومة؟**  
-A: تعمل المكتبة مع Java 8 والإصدارات الأحدث.
+### ما إصدارات Java المدعومة؟
+تعمل المكتبة مع Java 8 والإصدارات الأحدث.
 
-**Q: هل يجب إغلاق المستند يدويًا؟**  
-A: تُنفّذ `HTMLDocument` الواجهة `AutoCloseable`، لذا يمكنك استخدامها في كتلة try‑with‑resources، لكن استدعاء `document.dispose()` آمن أيضًا.
+### هل يجب إغلاق المستند يدويًا؟
+تُنفّذ `HTMLDocument` الواجهة `AutoCloseable`، لذا يمكنك استخدامها في كتلة try‑with‑resources، لكن استدعاء `document.dispose()` آمن أيضًا.
 
 ## الخلاصة
 أنت الآن تعرف كيف **إنشاء HTML من الكود**، **إنشاء HTML من سلسلة نصية**، و**حفظ ملف HTML باستخدام Java** باستخدام Aspose.HTML. تفتح هذه التقنية الباب أمام إنشاء تقارير تلقائية، إنشاء قوالب بريد إلكتروني، وأي سيناريو يتطلب إنتاج HTML في الوقت الفعلي. لا تتردد في تجربة تعليمات أكثر تعقيدًا، تنسيقات CSS، أو حتى تحويل النتيجة إلى PDF للتوزيع دون اتصال.
@@ -123,10 +118,3 @@ A: تُنفّذ `HTMLDocument` الواجهة `AutoCloseable`، لذا يمكن�
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.HTML for Java 23.12 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

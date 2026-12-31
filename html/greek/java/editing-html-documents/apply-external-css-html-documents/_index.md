@@ -82,10 +82,6 @@ url: /el/java/editing-html-documents/apply-external-css-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML και Προσθήκη CSS με Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -253,8 +249,3 @@ A: Μπορείτε να έχετε πρόσβαση σε υποστήριξη �
 - [Δημιουργία PDF από HTML – Ορισμός Φύλλου Στυλ Χρήστη στο Aspose.HTML για Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Πώς να Προσθέσετε CSS – Inline CSS σε Έγγραφα HTML στο Aspose.HTML για Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Πώς να Επεξεργαστείτε CSS – Προχωρημένη Εξωτερική Επεξεργασία CSS με Aspose.HTML για Java](/html/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

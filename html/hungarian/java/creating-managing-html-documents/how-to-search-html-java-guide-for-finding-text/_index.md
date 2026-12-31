@@ -27,10 +27,6 @@ title: Hogyan keresünk HTML-ben – Java útmutató a szöveg megtalálásához
 url: /hu/java/creating-managing-html-documents/how-to-search-html-java-guide-for-finding-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan keressünk html – Java útmutató a szöveg megtalálásához
 
 Gondoltad már, **hogyan keressünk html** fájlokat egy Java alkalmazásból? Ebben az útmutatóban végigvezetünk egy HTML dokumentum betöltésén, a szöveg keresésén HTML-ben, és az egyes egyezések pozícióinak kinyerésén – mindezt az Aspose HTML for Java segítségével. Akár egyetlen szót kell megtalálnod, akár egy **search text case insensitive** lekérdezést szeretnél futtatni, az alábbi lépések mindent lefednek.
@@ -137,8 +133,3 @@ Most már tudod, **how to search html** használva az Aspose HTML for Java‑t
 Mi a következő? Próbáld megcserélni a kódba írt kifejezést egy felhasználó által megadott stringgel, vagy kombináld az eredményeket egy kiemelési rutinnal, amely `<mark>` tageket injektál vissza a DOM‑ba. Továbbá felfedezheted a könyvtár `replaceText` metódusát, amely tömeges frissítéseket végez – hasznos SEO automatizáláshoz vagy tartalom migrációs feladatokhoz.
 
 Ha tetszett ez az útmutató, nézd meg a többi **load html document java**‑hoz kapcsolódó tutorialunkat, például a HTML PDF‑be renderelését vagy képek kinyerését egy oldalról. Boldog kódolást, és legyenek a kereséseid mindig a várt eredményeket hozóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

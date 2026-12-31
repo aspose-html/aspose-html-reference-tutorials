@@ -46,10 +46,6 @@ title: 如何将HTML转换为Markdown并保存Markdown文件
 url: /zh/python/general/how-to-convert-html-to-markdown-and-save-the-markdown-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 HTML 转换为 Markdown 并保存 Markdown 文件
 
 如果您需要**将 HTML 转换为 Markdown**，本指南将向您展示如何使用简洁的 Python 脚本完成此操作。您还将学习如何**保存 Markdown 文件**以及在单一步骤中**将 HTML 导出为 Markdown**。
@@ -185,7 +181,6 @@ print("Conversion verified.")
 
 ---
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于其中演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方法。
@@ -193,8 +188,3 @@ print("Conversion verified.")
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [将 markdown 转换为 html – Java 指南（含 PDF 输出）](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

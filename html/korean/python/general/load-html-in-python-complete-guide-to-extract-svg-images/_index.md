@@ -28,10 +28,6 @@ title: Python에서 HTML 로드하기 – SVG 이미지 추출 완전 가이드
 url: /ko/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML in Python – Complete Guide to Extract SVG Images
 
 HTML을 **Python에서 로드**해서 페이지에 있는 모든 SVG 그래픽을 추출하고 싶으신가요? 혼자가 아닙니다. 웹 스크래퍼를 만들든, 자산 보고서를 생성하든, 혹은 사이트에서 사용하는 아이콘이 궁금하든, **SVG 이미지 추출** 방법을 알면 수작업을 크게 줄일 수 있습니다.
@@ -240,8 +236,3 @@ Saved inline SVG #3 to inline_svg_3.svg
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

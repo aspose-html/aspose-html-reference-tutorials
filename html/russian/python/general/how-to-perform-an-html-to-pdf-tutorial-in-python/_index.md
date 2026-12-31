@@ -51,10 +51,6 @@ title: Как выполнить руководство по конвертац�
 url: /ru/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить руководство html to pdf на Python
 
 Если вам нужно **html to pdf tutorial**, это руководство покажет, как **save html as pdf**, **convert html to pdf** и **export html to pdf** с помощью Python. Вы также узнаете, как настроить параметры **resource handling pdf**, чтобы преобразование оставалось быстрым и надёжным.
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 - [Преобразовать HTML в PDF на Java – установить размер страницы PDF, разрешение и сохранить HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML в PDF Руководство: Преобразовать веб‑страницы в PDF с помощью Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Преобразовать HTML в PDF на Java в одну строку](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

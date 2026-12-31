@@ -23,10 +23,6 @@ title: Como Compactar HTML em C# – Tutorial de Manipulador de Recursos Persona
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML em C# – Tutorial de Manipulador de Recursos Personalizado
 
 Já se perguntou **como compactar HTML** diretamente do seu aplicativo .NET sem tocar no sistema de arquivos? Você não está sozinho. Muitos desenvolvedores precisam empacotar um documento HTML junto com seus recursos — imagens, CSS, scripts — em um único arquivo ZIP para fácil transporte ou armazenamento.  
@@ -231,8 +227,3 @@ Agora você tem uma receita sólida de **como compactar HTML** que utiliza um **
 Pronto para o próximo passo? Tente estender o manipulador para comprimir ainda mais a saída com `System.IO.Compression.GZipStream`, ou integrá‑lo a um controlador ASP.NET Core que retorne o ZIP diretamente ao navegador. O céu é o limite, e agora você tem a base para construir.
 
 Feliz codificação! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

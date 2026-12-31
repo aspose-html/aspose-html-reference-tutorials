@@ -50,10 +50,6 @@ title: 리소스 처리 옵션을 만들고 Python에서 HTML 문서를 로드�
 url: /ko/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML 문서를 로드하고 리소스 처리 옵션 만들기
 
 HTML 가져오기를 위해 **리소스 처리 옵션을 생성**해야 하는 경우, 이 가이드는 정확한 방법을 보여줍니다. 소규모 페이지든 *대용량 HTML 페이지*이든 외부 자산을 많이 불러오는 경우에도, 아래 단계들을 통해 깊이를 제어하고 순환 참조를 방지하며 메모리 사용량을 예측 가능하게 유지할 수 있습니다.
@@ -65,7 +61,7 @@ HTML 가져오기를 위해 **리소스 처리 옵션을 생성**해야 하는 �
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8 이상 설치
-- `aspose-html` 패키지 (`pip install aspose-html` 로 설치)
+- `aspose-html` 패키지 (`pip install aspose-html-net` 로 설치)
 - 테스트할 로컬 HTML 파일 (예: `big_page.html`)
 - Python 및 HTML 리소스 로딩에 대한 기본 지식
 
@@ -222,14 +218,8 @@ Fetched 8 external resources (max depth = 3).
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

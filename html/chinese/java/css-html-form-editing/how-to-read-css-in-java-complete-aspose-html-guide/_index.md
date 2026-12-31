@@ -64,10 +64,6 @@ title: 如何在 Java 中读取 CSS – 完整的 Aspose.HTML 指南
 url: /zh/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中读取 CSS – 完整 Aspose.HTML 指南
 
 是否曾经好奇在编写 Java 代码时，**如何读取 CSS** 从 HTML 文件中？你并不孤单。许多开发者在需要以编程方式检查样式时会遇到瓶颈，尤其是当他们处理遗留页面或生成动态 PDF 时。
@@ -81,8 +77,6 @@ url: /zh/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html
 - 一个简单的 HTML 文件（我们称之为 `sample.html`），其中至少包含一个你想要检查的带有 class 或 id 的元素。  
 
 就是这样——无需重量级浏览器，无需 Selenium，仅使用纯 Java。
-
-![展示 Java IDE 加载 HTML 文件的截图 – 如何读取 CSS](https://example.com/images/java-read-css.png "Java 示例：如何读取 CSS")
 
 ## 在 Java 中读取 CSS – 步骤详解
 
@@ -229,8 +223,3 @@ public class ComputedStyleExample {
 - [如何在 Aspose.HTML for Java 中添加 CSS – 将内联 CSS 添加到 HTML 文档](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何编辑 CSS - 使用 Aspose.HTML for Java 进行高级外部 CSS 编辑](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [如何在 Java 中查询 HTML – 完整教程](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

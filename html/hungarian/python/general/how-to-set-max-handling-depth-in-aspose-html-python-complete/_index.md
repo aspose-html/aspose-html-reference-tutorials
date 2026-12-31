@@ -60,10 +60,6 @@ title: Hogyan állítsuk be a max_handling_depth értéket az Aspose.HTML Python
 url: /hu/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a max_handling_depth értéket az Aspose.HTML Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan állítsuk be a max_handling_depth** értéket egy hatalmas HTML fájl betöltésekor az Aspose.HTML segítségével Pythonban? Nem vagy egyedül. Nagy oldalak mélyen egymásba ágyazott erőforrásokat tartalmazhatnak – gondolj végtelen iframe‑ekre, stílusimportokra vagy szkript‑generált fragmentumokra –, amelyek miatt a parser örökké foroghat vagy túl sok memóriát fogyaszthat.
@@ -82,7 +78,7 @@ Előzetes tapasztalat az Aspose.HTML‑ről nem szükséges – csak egy alap Py
 ## Előfeltételek
 
 1. Python 3.8 vagy újabb telepítve a gépeden.  
-2. Az Aspose.HTML for Python via .NET csomag (`aspose-html`) telepítve (`pip install aspose-html`).  
+2. Az Aspose.HTML for Python via .NET csomag (`aspose-html`) telepítve (`pip install aspose-html-net`).  
 3. Egy minta HTML fájl (pl. `big_page.html`), amely beágyazott erőforrásokat tartalmaz, amelyeket szabályozni szeretnél.  
 
 Ha már mindez megvan, nagyszerű – vágjunk bele.
@@ -270,8 +266,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

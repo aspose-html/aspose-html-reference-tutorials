@@ -52,10 +52,6 @@ title: Πώς να λάβετε την έκδοση του jar σε Java – γ�
 url: /el/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση έκδοσης βιβλιοθήκης σε Java – γρήγορος οδηγός για εμφάνιση έκδοσης βιβλιοθήκης
 
 Έχετε ποτέ χρειαστεί να **get library version** ενώ εντοπίζετε σφάλματα σε μια εφαρμογή Java και δεν ήξερες πού να κοιτάξεις; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν η κατασκευή φαίνεται «μυστική». Τα καλά νέα είναι ότι η ανάκτηση της έκδοσης είναι παιχνιδάκι — μόνο μια κλήση, και μπορείτε να **show library version** απευθείας στην κονσόλα. Σε αυτόν τον οδηγό θα καλύψουμε επίσης πώς να **print library version java** για το Aspose.HTML, ώστε να μην αναρωτιέστε ποτέ ποιο jar εκτελείτε πραγματικά.
@@ -203,15 +199,6 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ## Συχνές ερωτήσεις
 
-- **Does this work with Maven/Gradle?**  
-  Απολύτως. Απλώς προσθέστε την εξάρτηση Aspose.HTML στο `pom.xml` ή `build.gradle`, και ο ίδιος κώδικας λειτουργεί χωρίς χειροκίνητη ρύθμιση classpath.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Εξάγετε το `com.aspose.html` από το module που περιέχει το JAR, τότε η κλήση παραμένει αμετάβλητη.
-- **Can I retrieve the version of my own library?**  
-  Ναι — δημιουργήστε μια καταχώρηση `META-INF/MANIFEST.MF` με `Implementation-Version` και εκθέστε την μέσω ενός παρόμοιου στατικού βοηθού.
-
-## Συχνές ερωτήσεις
-
 **Q: Will this approach work on Java 8?**  
 A: Ναι, το βοηθητικό `Version` είναι συμβατό με Java 8 και νεότερα runtimes.
 
@@ -226,6 +213,15 @@ A: Η κλήση διαβάζει μια μόνο καταχώρηση manifest 
 
 **Q: How often should I check the version in production?**  
 A: Συνήθως μία φορά κατά την εκκίνηση της εφαρμογής ή κατά ένα endpoint ελέγχου υγείας· επαναλαμβανόμενοι έλεγχοι δεν προσθέτουν μετρήσιμο φόρτο.
+
+**Q: Does this work with Maven/Gradle?**  
+A: Απολύτως. Απλώς προσθέστε την εξάρτηση Aspose.HTML στο `pom.xml` ή `build.gradle`, και ο ίδιος κώδικας λειτουργεί χωρίς χειροκίνητη ρύθμιση classpath.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Εξάγετε το `com.aspose.html` από το module που περιέχει το JAR, τότε η κλήση παραμένει αμετάβλητη.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Ναι — δημιουργήστε μια καταχώρηση `META-INF/MANIFEST.MF` με `Implementation-Version` και εκθέστε την μέσω ενός παρόμοιου στατικού βοηθού.
 
 ## Συμπέρασμα
 
@@ -256,10 +252,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Λήψη έκδοσης βιβλιοθήκης σε Java – γρήγορος οδηγός για εμφάνιση έκδοσης](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Ανάγνωση αρχείου ZIP σε Java – Εγχειρίδιο Aspose.HTML Message Handler](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Ανάγνωση καταχώρησης ZIP σε Java – Διαχειριστής ZIP στο Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Hoe een HTML-document op te slaan met resourcebeperkingen – Complete Py
 url: /nl/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een HTML‑document op te slaan – Complete Python‑gids
 
 Heb je je ooit afgevraagd **hoe je een html‑document kunt opslaan** terwijl je de grootte van de gekoppelde bronnen onder controle houdt? Misschien heb je een enorme website gecrawld, maar de geëxporteerde HTML zwelt op omdat elk CSS‑ en JavaScript‑bestand weer meer bestanden binnenhaalt, en die weer meer. Kortom, je hebt een manier nodig om de saver te vertellen: “stop met graven na een paar niveaus.”
@@ -85,7 +81,7 @@ In deze tutorial lopen we een praktische, end‑to‑end oplossing door die laat
 ### Vereisten
 
 - Python 3.8 of nieuwer geïnstalleerd.  
-- Aspose.HTML voor Python‑pakket (`pip install aspose-html`).  
+- Aspose.HTML voor Python‑pakket (`pip install aspose-html-net`).  
 - Een lokale kopie van het HTML‑bestand dat je wilt verwerken (bijv. `big_site.html`).  
 - Basiskennis van Python‑scripting (geen geavanceerde kennis vereist).
 
@@ -228,7 +224,7 @@ Open het gegenereerde bestand in een browser – je merkt dat externe CSS/JS voo
 | **Circulaire imports** | CSS A importeert B, die weer A importeert, wat een oneindige lus veroorzaakt. | Aspose.HTML detecteert cycli, maar een lage `max_handling_depth` (bijv. 2) voorkomt uit de hand lopende verwerking. |
 | **Enorme ingesloten afbeeldingen** | Als je later `opts.embed_images = True` inschakelt, vergroten grote afbeeldingen de bestandsgrootte. | Formatteer of comprimeer afbeeldingen vóór het insluiten, of houd ze extern. |
 | **Onjuiste pad‑scheidingstekens** | Windows‑backslashes (`\`) zonder raw strings veroorzaken escape‑character‑bugs. | Gebruik raw strings (`r"C:\pad\bestand.html"`) of forward slashes (`/`). |
-| **Versiemismatch** | Oudere Aspose.HTML‑versies missen `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html`. |
+| **Versiemismatch** | Oudere Aspose.HTML‑versies missen `max_handling_depth`. | Upgrade via `pip install --upgrade aspose-html-net`. |
 
 ### Wanneer `max_handling_depth` verhogen
 
@@ -258,17 +254,10 @@ Probeer het: pas de diepte aan, experimenteer met het insluiten van afbeeldingen
 
 Heb je vragen of een use‑case waar je vastloopt? Laat een reactie achter, en laten we samen een oplossing vinden. Happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

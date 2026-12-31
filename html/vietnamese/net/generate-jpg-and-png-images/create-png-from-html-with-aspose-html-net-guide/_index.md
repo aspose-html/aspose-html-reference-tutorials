@@ -55,10 +55,6 @@ title: Tạo PNG từ HTML bằng Aspose.HTML – Hướng dẫn .NET
 url: /vi/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-net-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML với Aspose.HTML – Hướng dẫn .NET
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo PNG từ HTML** mà không phải vật lộn với các trình duyệt headless hay công cụ dòng lệnh? Bạn không phải là người duy nhất. Trong nhiều ứng dụng web‑centric, bạn cần một ảnh chụp nhanh của trang — ví dụ như ảnh thu nhỏ email, báo cáo PDF, hoặc preview cho mạng xã hội. Tin tốt là Aspose.HTML khiến toàn bộ quá trình trở nên đơn giản như đi dạo trong công viên.
@@ -244,8 +240,6 @@ Biết trước các trường hợp này giúp pipeline **convert html to image
 
 Dưới đây là chương trình cuối cùng, tự chứa, bạn có thể sao chép‑dán vào `Program.cs`. Nó bao gồm các comment hoạt động như tài liệu, giúp bạn (hoặc đồng nghiệp) dễ dàng hiểu luồng xử lý trong tương lai.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -253,8 +247,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

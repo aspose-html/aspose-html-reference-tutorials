@@ -45,10 +45,6 @@ title: 埋め込みJavaScriptを使用したHTMLドキュメントの作成 – 
 url: /ja/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLドキュメントを埋め込みJavaScriptで作成 – Java例
 
 Javaコードから **HTMLドキュメント** を作成し、内部にJavaScriptを埋め込む方法が必要だったことはありませんか？このガイドでは、ステップバイステップでその方法を示し、最終的なカウンタ値を出力する動作するスクリプトエンジンの例を完成させます。  
@@ -304,7 +300,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
-
+```
 
 ## 次に学ぶべきことは？
 
@@ -313,8 +309,3 @@ public class HtmlJsDemo {
 - [Aspose.HTML for Javaで空のHTMLドキュメントを作成](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Javaで文字列からHTMLドキュメントを作成](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for JavaでHTMLドキュメントを保存](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

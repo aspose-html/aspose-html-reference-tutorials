@@ -23,10 +23,6 @@ title: Tutorial HTML ke PDF – Konversi HTML ke PDF dengan Aspose
 url: /id/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial HTML ke PDF – Mengonversi HTML ke PDF dengan Aspose
 
 Pernah bertanya-tanya bagaimana cara mengubah halaman web yang berantakan menjadi file PDF yang bersih tanpa membuat rambut Anda rontok? Anda tidak sendirian. Dalam **tutorial html ke pdf** ini kami akan menunjukkan secara tepat cara **render html sebagai pdf** menggunakan Aspose HTML untuk .NET, lengkap dengan eksekusi JavaScript dan antialiasing sehingga hasilnya terlihat profesional.
@@ -175,8 +171,6 @@ class Program
 
 **Output yang diharapkan:** Sebuah file bernama `output.pdf` yang berada di samping `input.html`. Buka file tersebut, dan Anda akan melihat representasi PDF yang akurat dari halaman asli, lengkap dengan konten yang dihasilkan oleh JavaScript.
 
-![Pratinjau output tutorial HTML ke PDF](https://example.com/preview.png "Tutorial HTML ke PDF – hasil PDF yang dirender")
-
 *Teks alt gambar:* **html to pdf tutorial** pratinjau yang menampilkan halaman PDF yang dirender.
 
 ## Kesimpulan  
@@ -186,8 +180,3 @@ Dalam **html to pdf tutorial** ini kami membahas seluruh siklus hidup mengubah f
 Apa selanjutnya? Coba beri konverter URL alih-alih file lokal, bereksperimen dengan query media CSS untuk cetak, atau integrasikan kode ke dalam endpoint ASP.NET Core sehingga pengguna dapat mengunduh PDF secara langsung. Tidak ada batasan ketika Anda menggabungkan fleksibilitas Aspose dengan pemahaman yang kuat tentang pipeline rendering.
 
 Ada pertanyaan tentang kasus tepi, lisensi, atau performa? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

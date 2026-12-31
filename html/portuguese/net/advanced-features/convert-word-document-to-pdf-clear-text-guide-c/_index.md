@@ -67,10 +67,6 @@ title: Converter documento Word para PDF – Guia de texto claro (C#)
 url: /pt/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Documento Word para PDF – Guia de Texto Claro (C#)
 
 Já precisou **converter documento Word para PDF** e se perguntou por que o texto resultante às vezes parece um pouco borrado? Você não está sozinho. Em muitos projetos o PDF parece bom na tela, mas perde nitidez em monitores de alta DPI ou ao imprimir. A boa notícia? Um pequeno ajuste nas opções de renderização pode melhorar drasticamente a clareza do texto no PDF.
@@ -243,8 +239,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

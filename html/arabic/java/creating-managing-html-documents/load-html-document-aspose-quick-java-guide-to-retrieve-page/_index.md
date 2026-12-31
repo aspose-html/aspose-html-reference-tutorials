@@ -23,10 +23,6 @@ title: تحميل مستند HTML Aspose – دليل جافا السريع لا
 url: /ar/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load html document aspose – دليل Java لاسترجاع عنوان الصفحة
 
 هل احتجت إلى **load html document aspose** في تطبيق Java لكن لم تكن متأكدًا مما إذا كانت السكريبتات المدمجة ستعمل؟ أنت لست الوحيد. يواجه العديد من المطورين مشكلة عندما يكتشفون أن مجرد قراءة ملف HTML لا ينفذ JavaScript الخاص به، مما يترك الـ DOM في حالة غير مكتملة.  
@@ -199,8 +195,3 @@ System.out.println("Heading: " + heading);
 هل أنت مستعد للخطوة التالية؟ جرّب تحميل صفحة تستخرج بيانات من API، أو جرب `document.querySelectorAll` لجمع قوائم العناصر. النمط نفسه يُطبق—حمّل، دع Aspose ينفّذ، ثم اقرأ.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي مشكلة. ملاحظاتك تساعد في إبقاء هذا الدليل محدثًا ومفيدًا للمجتمع بأكمله!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

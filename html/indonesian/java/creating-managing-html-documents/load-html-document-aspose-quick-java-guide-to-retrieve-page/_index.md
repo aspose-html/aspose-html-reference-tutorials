@@ -24,10 +24,6 @@ title: Muat dokumen HTML Aspose – Panduan Cepat Java untuk Mengambil Judul Hal
 url: /id/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load html document aspose – Tutorial Java untuk Pengambilan Judul Halaman
 
 Pernah membutuhkan **load html document aspose** dalam aplikasi Java tetapi tidak yakin apakah skrip yang disematkan akan dijalankan? Anda bukan satu-satunya. Banyak pengembang menemui kebuntuan ketika mereka menemukan bahwa hanya membaca file HTML tidak mengeksekusi JavaScript-nya, meninggalkan DOM dalam keadaan belum selesai.  
@@ -200,8 +196,3 @@ Kami telah melewati seluruh proses **load html document aspose**, membiarkan mes
 Siap untuk langkah selanjutnya? Coba muat halaman yang mengambil data dari API, atau bereksperimen dengan `document.querySelectorAll` untuk mengumpulkan daftar elemen. Pola yang sama berlaku—muat, biarkan Aspose mengeksekusi, lalu baca.
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendala. Masukan Anda membantu menjaga panduan ini tetap segar dan berguna bagi seluruh komunitas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

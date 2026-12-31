@@ -24,10 +24,6 @@ title: Hogyan zipeljük a HTML-t az Aspose HTML-lel – Teljes útmutató
 url: /hu/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljuk ZIP-be a HTML-t az Aspose HTML‑lel – Teljes útmutató
 
 Szükséged volt már **HTML ZIP‑be csomagolására** minden képpel, CSS‑fájllal és szkripttel, amire hivatkozik? Lehet, hogy egy offline súgórendszer letöltési csomagját építed, vagy egyszerűen csak egy statikus weboldalt szeretnél egyetlen fájlként szállítani. Bármelyik esetben is, a **HTML ZIP‑be csomagolásának** megtanulása hasznos képesség egy .NET fejlesztő eszköztárában.
@@ -246,8 +242,3 @@ Most már tudod, **hogyan zip‑be csomagoljuk a HTML‑t** az Aspose.HTML, egy 
 Most már magabiztosan készíthetsz zip csomagokat statikus oldalakhoz, dokumentációs köteghez, vagy akár offline biztonsági mentésekhez – mindezt néhány C# sorral.
 
 Van valami saját trükköd? Írd meg a megjegyzésben, és jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

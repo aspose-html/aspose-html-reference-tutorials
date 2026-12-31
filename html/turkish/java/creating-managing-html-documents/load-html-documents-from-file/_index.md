@@ -16,10 +16,6 @@ url: /tr/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.HTML ile HTML Dosyalarını Yükleme
 
 ## Giriş
@@ -104,31 +100,23 @@ Destek için [Aspose forumunu](https://forum.aspose.com/c/html/29) ziyaret edebi
 ### Aspose.HTML için lisans nasıl satın alınır?  
 Lisansı [Aspose satın alma sayfasından](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-## Sıkça Sorulan Sorular
-**Q: Bir HTML dosyası yerine HTML dizesi yükleyebilir miyim?**  
-A: Evet, `HTMLDocument`'i HTML işaretlemesini içeren bir `String` veya `InputStream` ile başlatabilirsiniz.
+### Bir HTML dosyası yerine HTML dizesi yükleyebilir miyim?
+Evet, `HTMLDocument`'i HTML işaretlemesini içeren bir `String` veya `InputStream` ile başlatabilirsiniz.
 
-**Q: Aspose.HTML CSS ve JavaScript çalıştırmayı destekliyor mu?**  
-A: Düzen hesaplamaları için CSS'i tamamen ayrıştırır, ancak JavaScript'i çalıştırmaz. Script çalıştırma gerekiyorsa başsız bir tarayıcı kullanın.
+### Aspose.HTML CSS ve JavaScript çalıştırmayı destekliyor mu?
+Düzen hesaplamaları için CSS'i tamamen ayrıştırır, ancak JavaScript'i çalıştırmaz. Script çalıştırma gerekiyorsa başsız bir tarayıcı kullanın.
 
-**Q: Yüklenen HTML'i PDF'e nasıl dönüştürebilirim?**  
-A: Yüklemeden sonra, PDF dosyası oluşturmak için `document.save()` yöntemiyle birlikte `com.aspose.html.rendering.pdf.PdfSaveOptions` kullanın.
+### Yüklenen HTML'i PDF'e nasıl dönüştürebilirim?
+Yüklemeden sonra, PDF dosyası oluşturmak için `document.save()` yöntemiyle birlikte `com.aspose.html.rendering.pdf.PdfSaveOptions` kullanın.
 
-**Q: Yüklemeden sonra DOM'u değiştirmek mümkün mü?**  
-A: Kesinlikle. `HTMLDocument` nesnesi üzerinde `getElementById`, `createElement` ve `appendChild` gibi standart DOM yöntemlerini kullanabilirsiniz.
+### Yüklemeden sonra DOM'u değiştirmek mümkün mü?
+Kesinlikle. `HTMLDocument` nesnesi üzerinde `getElementById`, `createElement` ve `appendChild` gibi standart DOM yöntemlerini kullanabilirsiniz.
 
-**Q: Büyük HTML dosyaları için bellekle ilgili hangi hususlar var?**  
-A: Çok büyük dosyalar için belgeyi akış modunda yüklemeyi veya JVM yığın boyutunu artırmayı düşünün.
+### Büyük HTML dosyaları için bellekle ilgili hangi hususlar var?
+Çok büyük dosyalar için belgeyi akış modunda yüklemeyi veya JVM yığın boyutunu artırmayı düşünün.
 
 ---
 
 **Son Güncelleme:** 2026-05-04  
 **Test Edilen Sürüm:** Aspose.HTML for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

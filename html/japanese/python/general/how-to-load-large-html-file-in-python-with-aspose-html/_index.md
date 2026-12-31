@@ -57,10 +57,6 @@ title: Aspose.HTML を使用して Python で大きな HTML ファイルを読�
 url: /ja/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLを使用して大きなHTMLファイルをロードする方法
 
 Pythonで**大きなHTMLファイルをロード**する必要がある場合、Aspose.HTMLは高速でメモリ効率の良い方法でドキュメントを解析・処理できます。このチュートリアルでは、SDKのインストールからリソース処理の設定までの完全なワークフローを示し、**安全な解析のために最大深度を設定する方法**が分かります。
@@ -88,7 +84,7 @@ Pythonで**大きなHTMLファイルをロード**する必要がある場合、
 ターミナルを開いて次を実行します：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには、**PythonでHTMLドキュメントをロード**するスクリプトに必要な `HTMLDocument` クラスと `ResourceHandlingOptions` 型が含まれています。
@@ -232,7 +228,7 @@ python load_large_html_file.py
 | **メモリ不足エラー** – HTMLファイルが数百メガバイトを超える場合 | Aspose.HTML が DOM 全体をメモリにロードするため | `max_handling_depth` を使用して深いリソース取得を停止し、大きなアセットは別途ストリーミングすることを検討してください |
 | **外部画像やCSSが欠落** | 深さ制限が低すぎてリソースが無視されるため | 必要なリソースがある場合は `max_handling_depth` を `2` または `3` に増やしてください |
 | **ファイルパスが正しくない** | 相対パスが現在の作業ディレクトリに対して解決されるため | 絶対パスを使用するか、`os.path.abspath` で正規化してください |
-| **サポートされていないHTML5機能** | 古い Aspose.HTML バージョンは最新仕様を完全にサポートしていない可能性があります | 最新の SDK にアップグレードしてください（`pip install --upgrade aspose-html`） |
+| **サポートされていないHTML5機能** | 古い Aspose.HTML バージョンは最新仕様を完全にサポートしていない可能性があります | 最新の SDK にアップグレードしてください（`pip install --upgrade aspose-html-net`） |
 
 **プロのコツ:** バッチで多数の大きなファイルを処理する場合、`ResourceHandlingOptions` のインスタンスを1つだけ再利用して、繰り返しの割り当てを避けましょう。
 
@@ -266,8 +262,3 @@ python load_large_html_file.py
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

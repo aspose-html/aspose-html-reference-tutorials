@@ -51,10 +51,6 @@ title: Thực thi JavaScript trong Java – Hướng dẫn đầy đủ để ch
 url: /vi/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực thi JavaScript trong Java – hướng dẫn đầy đủ để chạy JS từ Java
 
 Việc chạy JavaScript phía client trong một ứng dụng Java trước đây giống như đi trên dây: một script không đúng có thể làm treo JVM hoặc gây lỗ hổng bảo mật. Với sandbox của Aspose.HTML, bạn có được môi trường cô lập giới hạn thời gian thực thi, sử dụng bộ nhớ và truy cập hệ thống tập tin. Trong hướng dẫn này, bạn sẽ học cách **tải một tệp HTML trong Java**, an toàn **gọi JavaScript từ Java**, và lấy kết quả — tất cả trong khi giữ cho máy chủ của bạn ổn định và bảo mật.
@@ -268,10 +264,3 @@ function add(a, b) { return a + b; }
 - [Tạo Hướng dẫn Java đầy đủ về Aspose Html Sandbox](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Cách bật JavaScript trong Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Bật thực thi script trong Java - Hướng dẫn Aspose Html đầy đủ](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

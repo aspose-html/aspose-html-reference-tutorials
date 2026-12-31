@@ -20,10 +20,6 @@ title: 單一檔案 HTML – 使用 C# 將網頁儲存為單一 HTML 檔案
 url: /zh-hant/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – 在 C# 中將網頁儲存為單一 HTML 檔案
 
 有沒有需要過 **single file html**，可以直接放入電郵或嵌入報告，而不必追蹤外部資源？你並非唯一遇到這個問題的人。大多數瀏覽器會把頁面拆成 HTML、CSS、圖片和字型，導致分享變得麻煩。幸好，使用 Aspose.Html，你可以從 URL 載入頁面，將所有 CSS 與圖片內嵌，並將結果寫入單一檔案——只需幾行 C# 程式碼。
@@ -222,8 +218,3 @@ namespace SingleFileHtmlDemo
 - 若需要非 HTML 的存檔格式，可探索 Aspose.Html 的 PDF 或影像轉換功能。
 
 祝開發順利，盡情體驗真正 **single file html** 的簡潔吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

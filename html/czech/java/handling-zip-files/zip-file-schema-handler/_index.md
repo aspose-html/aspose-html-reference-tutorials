@@ -61,10 +61,6 @@ url: /cs/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení položky ZIP v Javě – ZIP Handler v Aspose.HTML
 
 ## Úvod
@@ -196,15 +192,8 @@ A: Implementujte HTTP range požadavky kontrolou hlavičky `Range` a odesílán�
 **Q: Lze tento handler bezpečně použít v multithreaded prostředí?**  
 A: Ano, pokud každý požadavek vytvoří vlastní instanci `ZipFile` (jak je ukázáno). Vyhněte se sdílení mutable stavu mezi vlákny.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [ZIP Archive Message Handler v Aspose.HTML pro Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Jak vytvořit vlastní schema handler s Aspose.HTML pro Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Vlastní Schema Filter a Message Handling v Aspose.HTML pro Java](/html/java/custom-schema-message-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

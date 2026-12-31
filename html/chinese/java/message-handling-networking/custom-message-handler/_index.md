@@ -57,10 +57,6 @@ url: /zh/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML 中添加自定义 Java 处理程序
 
 ## 介绍
@@ -179,9 +175,3 @@ HTMLDocument document = new HTMLDocument(documentPath, configuration);
 - [使用 URL 加载 .NET 中的 HTML（Aspose.HTML）](/html/net/html-document-manipulation/load-html-using-url/)
 - [.NET 中的环境配置（Aspose.HTML）](/html/net/advanced-features/environment-configuration/)
 - [.NET 中创建流提供程序（Aspose.HTML）](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

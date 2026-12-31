@@ -23,10 +23,6 @@ title: HTML 转 PDF 教程 – 使用 Aspose.HTML Java 将 HTML 转换为 PDF
 url: /zh/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf 教程 – 使用 Aspose.HTML Java 将 HTML 转换为 PDF
 
 是否曾经需要**html to pdf tutorial**，因为客户要求可下载的发票，或者你想将网页存档为 PDF？你并不孤单。在许多实际项目中，我们必须**generate pdf from html**，实时生成 PDF，正确完成可以节省时间并避免后期的麻烦。  
@@ -227,8 +223,3 @@ pdfOptions.getFontSettings().setFontFolder("path/to/custom/fonts");
 ---
 
 ![Diagram of the html to pdf conversion flow](/images/html-to-pdf-conversion.png "html to pdf tutorial diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

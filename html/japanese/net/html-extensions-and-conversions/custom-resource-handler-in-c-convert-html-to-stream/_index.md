@@ -27,10 +27,6 @@ title: C# のカスタムリソースハンドラ – HTML をストリームに
 url: /ja/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# のカスタムリソースハンドラ – HTML をストリームに変換
 
 Ever wondered how to **custom resource handler** your way through HTML conversion while keeping everything in memory? You're not alone. Many developers hit a wall when they need to *convert HTML to stream* without touching the file system, especially in cloud‑native or sandboxed environments.
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [文字列から HTML を作成する C# – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Aspose.HTML で HTML を PDF に変換 – 完全操作ガイド](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

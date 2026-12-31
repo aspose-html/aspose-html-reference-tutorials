@@ -60,10 +60,6 @@ title: Word에서 JPEG 만들기 – 완전 C# 가이드
 url: /ko/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 JPEG 만들기 – 완전한 C# 가이드
 
 Word에서 **JPEG 만들기**가 필요했지만 어떤 API를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 웹사이트에 문서 미리보기를 삽입하거나 이메일 캠페인용 썸네일을 생성하려 할 때 이 문제에 부딪힙니다.  
@@ -286,8 +282,3 @@ JPEG 대신 PNG를 사용하거나 해상도를 조정하고, 모든 페이지�
 - [docx를 png로 변환 – zip 아카이브 만들기 C# 튜토리얼](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [DOCX를 PNG/JPG로 변환할 때 안티앨리어싱 활성화 방법](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Aspose.HTML을 사용한 .NET에서 HTML을 JPEG로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

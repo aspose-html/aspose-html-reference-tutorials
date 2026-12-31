@@ -24,10 +24,6 @@ title: Niestandardowy obsługiwacz zasobów w C# – Samouczek konwersji HTML do
 url: /pl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy obsługiwacz zasobów – Konwersja HTML do ZIP w C#
 
 Zastanawiałeś się kiedyś, jak **custom resource handler** przekształcić surowy HTML bezpośrednio w plik ZIP? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą spakować stronę HTML wraz z jej zasobami, nie zapełniając dysku plikami tymczasowymi. Dobra wiadomość? Dzięki Aspose.HTML możesz zrobić to wszystko w pamięci, a sztuczka polega na niestandardowym obsługiwaczu zasobów.
@@ -221,10 +217,3 @@ Wzorzec skaluje się: zamień pamięciowy `MemoryStream` na strumień chmury (bl
 Gotowy na kolejny krok? Spróbuj osadzić CSS i obrazy w HTML, eksperymentuj z ładowaniem zdalnych zasobów lub zintegrować ten przepływ w Azure Function, która zwraca ZIP na żądanie. Szczęśliwego kodowania!
 
 *Obraz ilustrujący przepływ pracy niestandardowego obsługiwacza zasobów, zamieniającego HTML w plik ZIP.*
-
-![przepływ pracy niestandardowego obsługiwacza zasobów](https://example.com/placeholder-image.png "przepływ pracy niestandardowego obsługiwacza zasobów")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

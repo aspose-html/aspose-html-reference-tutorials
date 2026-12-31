@@ -65,10 +65,6 @@ url: /cs/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování obrázků z EPUB – Specifikace vlastního poskytovatele streamu pro konverzi EPUB na obrázek
 
 V tomto tutoriálu se naučíte **jak extrahovat obrázky z EPUB** souborů pomocí **Aspose.HTML for Java** s vlastním poskytovatelem streamu. Ať už vytváříte cloudovou službu pro náhled e‑knih nebo potřebujete generovat náhledy pro digitální knihovnu, tento přístup vám poskytuje plnou kontrolu nad výstupem obrázků, aniž byste museli zasahovat do souborového systému.
@@ -207,15 +203,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Převod EPUB na obrázek pomocí Aspose.HTML for Java – Nastavení vlastní velikosti stránky](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Jak převést EPUB na obrázky pomocí Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB na PDF – Specifikace vlastního poskytovatele streamu](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

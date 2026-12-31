@@ -23,10 +23,6 @@ title: 'جافاسكريبت setTimeout async: تشغيل جافاسكريبت �
 url: /ar/java/creating-managing-html-documents/javascript-settimeout-async-run-javascript-in-java-and-updat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript settimeout async – تشغيل JavaScript في Java وتحديث HTML
 
 هل تساءلت يومًا كيف يعمل **javascript settimeout async** عندما تحتاج إلى إيقاف مؤقت لسكريبت داخل صفحة مستضافة بـ Java؟ لست وحدك. يواجه العديد من المطورين صعوبة عند محاولة *run javascript in java* بينما يرغبون أيضًا في **load html document java** ثم **update page content javascript** بعد تأخير محاكى.  
@@ -211,8 +207,3 @@ try (ScriptEngine scriptEngine = new ScriptEngine()) {
 إذا وجدت هذا الدرس مفيدًا، شاركه، اترك تعليقًا، أو غص في وثائق Aspose.HTML لمزيد من التخصيص. برمجة سعيدة، ولتُحلّ سكريبتاتك غير المتزامنة دائمًا في الوقت المناسب!  
 
 ![Illustration of javascript settimeout async flow in Java](/images/js-settimeout-async-java.png "javascript settimeout async diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

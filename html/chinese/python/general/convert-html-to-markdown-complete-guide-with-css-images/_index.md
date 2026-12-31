@@ -42,10 +42,6 @@ title: 将HTML转换为Markdown – 包含CSS和图片的完整指南
 url: /zh/python/general/convert-html-to-markdown-complete-guide-with-css-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown – 包含 CSS 与图片的完整指南
 
 是否曾经需要**将 HTML 转换为 Markdown**，但又担心会失去 CSS 样式或嵌入的图片？你并不是唯一遇到这种情况的人。许多开发者在尝试将网页内容迁移到用于静态站点生成器、文档或版本控制笔记的轻量级 Markdown 文件时，都会遇到这个难题。
@@ -60,7 +56,7 @@ url: /zh/python/general/convert-html-to-markdown-complete-guide-with-css-images/
 - **Aspose.HTML for Python via .NET**（或任何提供 `HTMLDocument`、`MarkdownSaveOptions` 等的类似库）。使用以下方式安装：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 需要转换的 HTML 文件，最好包含外部 CSS 和图片引用，例如 `sample_with_images.html`。  
@@ -171,8 +167,3 @@ Converter.convert_html(doc, options, "YOUR_DIRECTORY/with_resources.md")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: เรนเดอร์ HTML เป็นภาพด้วย Aspose.HT
 url: /th/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็นภาพด้วย Aspose.HTML – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **แปลง HTML เป็นภาพ** แต่ไม่แน่ใจว่าการตั้งค่าใดจะทำให้ข้อความคมชัดบนทุกแพลตฟอร์มหรือไม่? คุณไม่ได้เป็นคนเดียว ในคู่มือนี้เราจะอธิบายการสร้าง image options, การตั้งค่า text rendering, และแม้แต่ **วิธีปิดการ hinting** เพื่อให้ผลลัพธ์ตรงกับการออกแบบพิกเซล‑พอร์เฟ็กต์
@@ -274,8 +270,3 @@ HtmlRenderer.Render(url, device);
 - [วิธีแปลง HTML เป็น PNG ด้วย Aspose – คู่มือฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [วิธีใช้ Aspose เพื่อแปลง HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [วิธีแปลง HTML เป็น PNG – คู่มือ C# ฉบับสมบูรณ์](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

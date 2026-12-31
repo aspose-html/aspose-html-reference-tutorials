@@ -79,10 +79,6 @@ title: 使用 Aspose HTML 在 Java 中将动态 HTML 转换为 PDF
 url: /zh/java/conversion-html-to-other-formats/convert-dynamic-html-pdf-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose HTML 将动态 HTML 转换为 PDF
 
 是否曾需要**将动态 HTML 转换为 PDF**，但你处理的页面依赖 JavaScript 来构建表格、图表或菜单？你并不孤单。在许多实际项目中，收到的 HTML 并非静态——脚本运行，DOM 节点出现，页面才呈现出预期的样子。
@@ -313,11 +309,3 @@ mvn compile exec:java -Dexec.mainClass=RunJsBeforeConversion
 - [在 Aspose.HTML 中配置环境的 Java HTML 转 PDF](/html/java/configuring-environment/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML 设置页面边距将 HTML 转换为 PDF（Java）](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

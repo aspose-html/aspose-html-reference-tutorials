@@ -24,10 +24,6 @@ title: Eseguire JavaScript in Java – Guida completa per aggiungere elementi al
 url: /it/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eseguire JavaScript in Java – Guida completa per aggiungere elementi al body
 
 Hai mai avuto bisogno di **eseguire JavaScript in Java** ma non sapevi come collegare i due mondi? Non sei l'unico. Molti sviluppatori Java si trovano in difficoltà quando vogliono effettuare **manipolazione del DOM con JavaScript** senza avviare un browser completo. La buona notizia? Con Aspose.HTML puoi eseguire uno script, **aggiungere un elemento al body**, e salvare il markup modificato—tutto da puro codice Java.
@@ -200,8 +196,3 @@ Se sei interessato a **eseguire JavaScript da Java** per test o rendering lato s
 ---
 
 *Buon coding! Sentiti libero di lasciare un commento se incontri problemi o vuoi condividere come hai esteso questo esempio.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

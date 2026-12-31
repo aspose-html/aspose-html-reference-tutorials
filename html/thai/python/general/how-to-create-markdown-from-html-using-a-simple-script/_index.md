@@ -33,10 +33,6 @@ title: วิธีสร้าง Markdown จาก HTML ด้วยสคร
 url: /th/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง markdown จาก html ด้วยสคริปต์ง่าย ๆ
 
 หากคุณต้องการ **สร้าง markdown จาก html** คู่มือนี้จะให้วิธีแก้ที่ครบถ้วนและพร้อมใช้งาน ไม่ว่าคุณจะกำลังทำเอกสารสำหรับเว็บไซต์แบบสแตติก, ย้ายบล็อกโพสต์, หรืออัตโนมัติขั้นตอนการจัดการเนื้อหา คุณจะได้เห็นวิธีแปลง html ไปเป็น markdown เพียงสามบรรทัดของโค้ด
@@ -48,7 +44,7 @@ url: /th/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ก่อนเริ่มทำงาน ให้ตรวจสอบว่าคุณมี:
 
 * Python 3.8+ ติดตั้งอยู่ (สคริปต์ใช้แพ็กเกจ `aspose.html` แต่ไลบรารีใด ๆ ที่มี API คล้ายกันก็ใช้งานได้)
-* แพ็กเกจ `aspose.html` ติดตั้งแล้ว: `pip install aspose-html`
+* แพ็กเกจ `aspose.html` ติดตั้งแล้ว: `pip install aspose-html-net`
 * ไฟล์ HTML ที่ต้องการแปลง เช่น `article.html` อยู่ในโฟลเดอร์ที่คุณอ้างอิงได้
 
 > **Pro tip:** หากคุณต้องการใช้ virtual environment ให้สร้างด้วยคำสั่ง `python -m venv venv` แล้วเปิดใช้งานก่อนติดตั้งแพ็กเกจ
@@ -62,7 +58,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 การทำเช่นนี้จะสร้างสภาพแวดล้อมแยกจากโครงการอื่น ๆ เพื่อให้ **สคริปต์ html to markdown** ไม่ขัดแย้งกับโปรเจกต์อื่น หลังจากติดตั้งเสร็จ คุณพร้อมที่จะเขียนโค้ดแปลงแล้ว
@@ -192,8 +188,3 @@ for filename in os.listdir(input_dir):
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [แปลง markdown เป็น html – คำแนะนำ Java พร้อมผลลัพธ์ PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Java로 SVG를 AVIF로 변환하기 – 완전 단계별 가이드
 url: /ko/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 SVG를 AVIF로 변환 – 완전 단계별 가이드
 
 SVG를 AVIF로 **convert SVG to AVIF** 해야 하는데 어떤 Java 라이브러리를 사용해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 웹에서 선명하고 최신 이미지을 제공하려다 이 장벽에 부딪히곤 합니다. 좋은 소식은? Aspose.HTML for Java를 사용하면 몇 줄의 코드만으로 SVG 벡터 그래픽을 작은 AVIF 파일로 변환할 수 있습니다.
@@ -232,8 +228,6 @@ public class SvgToAvif {
 
 > **Note:** 이 클래스는 두 변환을 순차적으로 수행하며 같은 `logo.avif` 파일을 덮어씁니다. 실제 스크립트에서는 `logo_lossy.avif`와 `logo_lossless.avif`처럼 다른 파일명으로 저장하는 것이 일반적입니다.
 
-![SVG를 AVIF로 변환하는 워크플로우 다이어그램](https://example.com/convert-svg-to-avif.png "SVG 소스부터 AVIF 출력까지의 변환 과정을 보여주는 다이어그램")
-
 *Alt text: “SVG 소스, Aspose.HTML 변환 단계, AVIF 출력 과정을 나타낸 워크플로우 다이어그램.”*
 
 ## 흔히 묻는 질문 및 예외 상황
@@ -273,8 +267,3 @@ Aspose.HTML는 SVG 위치를 기준으로 상대 URL을 해석하려 시도합�
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Convert html to webp – Complete Java Guide with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

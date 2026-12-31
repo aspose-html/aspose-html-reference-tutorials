@@ -24,10 +24,6 @@ title: Δημιουργία PDF από Markdown – Γρήγορος Οδηγό�
 url: /el/java/conversion-html-to-other-formats/create-pdf-from-markdown-quick-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από Markdown – Γρήγορος Οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε PDF από markdown** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα κάνει τη βαριά δουλειά; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν θέλουν να παραδώσουν ωραία μορφοποιημένα PDF απευθείας από τα `.md` αρχεία τους. Τα καλά νέα; Με το Aspose.HTML για Java μπορείτε να **μετατρέψετε markdown σε PDF** με μόνο τρεις γραμμές κώδικα.  
@@ -41,8 +37,6 @@ url: /el/java/conversion-html-to-other-formats/create-pdf-from-markdown-quick-ja
 * Ένα απλό αρχείο markdown (`input.md`) που θέλετε να μετατρέψετε σε PDF  
 
 Αυτό είναι όλο. Χωρίς βαριά πλαίσια, χωρίς web servers. Μόνο έναν επεξεργαστή κειμένου και ένα τερματικό.
-
-![Παράδειγμα Δημιουργίας PDF από Markdown](https://example.com/create-pdf-from-markdown.png "δημιουργία pdf από markdown")
 
 ## Βήμα 1 – Προσθήκη του Aspose.HTML στο Έργο σας
 
@@ -205,8 +199,3 @@ pdfOptions.addWatermarkText("Confidential", new Font("Arial", FontStyle.BOLD), C
 Τώρα που έχετε κατακτήσει τα βασικά, σκεφτείτε να εξερευνήσετε άλλα χαρακτηριστικά του Aspose—όπως συγχώνευση πολλαπλών PDF, προσθήκη ψηφιακών υπογραφών, ή μετατροπή προτύπων HTML που ενσωματώνουν αποσπάσματα markdown. Ο ουρανός είναι το όριο, και ο κώδικας που μόλις γράψατε είναι μια σταθερή βάση για οποιοδήποτε pipeline αυτοματοποίησης εγγράφων.  
 
 Έχετε περισσότερες ερωτήσεις σχετικά με τη **μετατροπή markdown σε pdf** ή χρειάζεστε βοήθεια με συγκεκριμένο σενάριο; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

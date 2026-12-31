@@ -23,10 +23,6 @@ title: Load HTML Document with Aspose.HTML – Complete C# Guide
 url: /net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML Document with Aspose.HTML – Complete C# Guide
 
 Ever needed to **load HTML document** in a .NET app but weren’t sure how to keep every resource—CSS, images, even embedded fonts—right where you need them? You’re not alone. In this tutorial we’ll walk through loading an HTML document, using a **custom resource handler**, embedding fonts, rewinding a memory stream, and finally calling **aspose html save** so the output is ready for downstream consumption.
@@ -220,8 +216,3 @@ We’ve shown how to **load html document** using Aspose.HTML, configure a **cus
 - **Implement a caching layer** for frequently accessed resources, reducing I/O on subsequent saves.
 
 Feel free to experiment, break things, and then come back to this guide for a quick refresher. Happy coding, and may your HTML always render exactly as you intended!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

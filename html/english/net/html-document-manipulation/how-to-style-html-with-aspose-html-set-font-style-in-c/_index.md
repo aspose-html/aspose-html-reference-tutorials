@@ -22,10 +22,6 @@ title: How to style HTML with Aspose.Html – Set Font Style in C#
 url: /net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to style HTML with Aspose.Html – Set Font Style in C#
 
 Ever wondered **how to style HTML** programmatically without touching a CSS file? Maybe you’re building a reporting engine that spits out HTML on the fly, or you need to enforce a corporate look‑and‑feel across dozens of generated pages. Either way, you’ll want a reliable way to **load HTML document**, tweak its appearance, and save the result—all from C#.
@@ -150,10 +146,6 @@ htmlDoc.Save(outputPath);
 
 Open `styled.html` in any browser. You should see every piece of text rendered **bold and italic** (unless overridden by more specific CSS). If you added a rule for `h1`, only those headings will show the combined style.
 
-![how to style html example](https://example.com/placeholder.png "how to style html example")
-
-*Image alt text includes the primary keyword for SEO.*
-
 ---
 
 ## Full Working Example
@@ -246,8 +238,3 @@ We’ve covered **how to style HTML** using Aspose.Html in C#. Starting from loa
 Feel free to experiment—maybe you’ll add a corporate logo, inject a watermark, or switch to a different typeface. The possibilities are endless, and the API makes it all a piece of cake.
 
 Got a question or a cool use‑case? Drop a comment below, and let’s keep the conversation rolling. Happy styling!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

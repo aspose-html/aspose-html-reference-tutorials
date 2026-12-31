@@ -21,10 +21,6 @@ title: HTMLをPNGにレンダリングする方法 – Java開発者向け完全
 url: /ja/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG にレンダリングする方法 – Java 開発者向け完全ガイド
 
 **HTML をレンダリング**して、ブラウザを開かずに完璧な PNG スナップショットを取得したいと思ったことはありませんか？ あなただけではありません。多くの開発者がレポート、メール、または自動テストのために**ウェブページのスクリーンショット**を取得する必要がありますが、フルブラウザスタックを起動するのはオーバーキルです。このチュートリアルでは、Aspose.HTML ライブラリを使用して **HTML を PNG に変換**し、**HTML を PNG として保存**し、最終的に **HTML から画像を生成**する簡潔なエンドツーエンドのソリューションを解説します。
@@ -151,10 +147,6 @@ public class JsExecution {
 
 プログラムを実行すると、概ね以下のような PNG が生成されます。
 
-![HTML をレンダリングした例のスクリーンショット](https://example.com/assets/render-html-example.png "HTML をレンダリングしたスクリーンショット")
-
-*Image alt text: “HTML をレンダリングした例のスクリーンショット”* – 主要キーワードが alt 属性に含まれているため、画像の SEO が向上します。
-
 ## Common Variations & Edge Cases
 
 ### Rendering Complex Pages
@@ -220,8 +212,3 @@ renderOptions.setPageSize(htmlDocument.getDocumentElement().getScrollWidth(),
 ぜひ試してみて、さまざまなマークアップで実験し、ライブラリに重い処理を任せてください。問題が発生したら上記 FAQ を確認するか、Aspose の公式ドキュメントを参照してください—レンダリングオプションは無限に広がっています。
 
 Happy coding, and enjoy those crisp screenshots!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

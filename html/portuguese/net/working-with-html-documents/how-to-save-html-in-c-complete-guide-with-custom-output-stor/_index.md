@@ -54,10 +54,6 @@ title: Como salvar HTML em C# – Guia completo com armazenamento de saída pers
 url: /pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar HTML em C# – Guia Completo com Armazenamento de Saída Personalizado
 
 Já se perguntou **como salvar HTML** de uma aplicação C# sem acabar com arquivos soltos ou streams bloqueados? Você não está sozinho. Em muitos projetos — pense em modelos de e‑mail, geração de relatórios on‑the‑fly ou um pequeno CMS — você precisa transformar uma string ou arquivo HTML em uma saída limpa e portátil. A boa notícia? Aspose.HTML torna isso indolor e, com um `ResourceHandler` personalizado, você tem controle total sobre onde o resultado será armazenado.
@@ -238,7 +234,6 @@ Sinta‑se livre para experimentar — troque o armazenamento, ajuste o DOM ou e
 
 *Feliz codificação! Se encontrar alguma peculiaridade ou tiver ideias para expandir esse padrão, deixe um comentário abaixo. Vamos descobrir juntos a melhor forma de **como salvar HTML**.*
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -246,8 +241,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

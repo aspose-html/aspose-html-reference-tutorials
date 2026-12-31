@@ -38,10 +38,6 @@ url: /tr/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java Kullanarak Mesajları Nasıl Filtre Edebilirsiniz
 
 ## Giriş
@@ -123,15 +119,8 @@ C: Değerlendirme dışı dağıtımlar için ticari bir Aspose.HTML for Java li
 **Test Edilen Versiyon:** Aspose.HTML for Java 23.12 (en son)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.HTML for Java’da özel şema işleyicisi nasıl oluşturulur](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java’da Veri İşleme ve Akış Yönetimi](/html/java/data-handling-stream-management/)
 - [Aspose.HTML for Java’da Mesaj İşleme ve Ağ](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

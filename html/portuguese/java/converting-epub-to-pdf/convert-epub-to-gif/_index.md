@@ -9,10 +9,6 @@ url: /pt/java/converting-epub-to-pdf/convert-epub-to-gif/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter EPUB para GIF com Aspose.HTML para Java
 
 Nos fluxos de trabalho digitais atuais, poder **converter EPUB para GIF** rapidamente pode simplificar o compartilhamento de conteúdo, arquivamento e apresentações visuais. Seja para obter uma pré‑visualização leve de um livro EPUB ou para incorporar uma página como imagem animada, o Aspose.HTML para Java torna a conversão simples e confiável. Neste guia, percorreremos todo o processo passo a passo, desde a configuração do ambiente até a geração do arquivo GIF final.
@@ -126,10 +122,3 @@ Agora você tem um método completo e pronto para produção de **converter EPUB
 **Última atualização:** 2026-03-16  
 **Testado com:** Aspose.HTML for Java (latest version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

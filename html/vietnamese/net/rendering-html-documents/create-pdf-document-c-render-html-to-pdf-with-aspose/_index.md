@@ -23,10 +23,6 @@ title: Tạo tài liệu PDF C# – Chuyển đổi HTML sang PDF với Aspose
 url: /vi/net/rendering-html-documents/create-pdf-document-c-render-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF C# – Render HTML sang PDF với Aspose
 
 Bạn đã bao giờ cần **create PDF document C#** từ một chuỗi HTML động và tự hỏi tại sao văn bản lại mờ trên Linux? Bạn không phải là người duy nhất bối rối. Tin tốt là Aspose HTML giúp bạn dễ dàng **render HTML to PDF**, và với một vài tùy chọn bổ sung, bạn có thể có các glyph sắc nét ngay cả trên các máy chủ không giao diện.
@@ -224,8 +220,3 @@ Bây giờ bạn có nền tảng vững chắc cho bất kỳ kịch bản nào
 - Kết hợp việc chuyển đổi này với hàng đợi công việc nền (ví dụ: Hangfire) để tạo PDF theo yêu cầu.
 
 Chúc lập trình vui vẻ, và mong các PDF của bạn luôn sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

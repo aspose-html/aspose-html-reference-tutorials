@@ -22,10 +22,6 @@ title: HTMLからPDFを作成 – C#ステップバイステップガイド
 url: /ja/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から PDF を作成 – C# ステップバイステップガイド
 
 **HTML から PDF を作成**したいけど、どのライブラリがきれいなタイポグラフィとページサイズの完全な制御を提供してくれるか分からない…という経験はありませんか？ 多くの Web‑to‑Document パイプラインで最大の悩みは、生成された PDF がブラウザ表示とまったく同じになることです。特に Linux ではヒンティングがテキストの鮮明さに大きく影響します。  
@@ -185,8 +181,3 @@ Aspose.HTML for .NET を使って **HTML から PDF を作成**する方法を�
 試してみたアイデアや質問があればコメントで共有してください。また、GitHub の Gist（下記リンク）へのプルリクエストも歓迎します。コーディングを楽しみながら、鮮明な PDF を手に入れましょう！
 
 ![HTML から PDF を作成した例](image.png "HTML から PDF – レンダリング結果")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

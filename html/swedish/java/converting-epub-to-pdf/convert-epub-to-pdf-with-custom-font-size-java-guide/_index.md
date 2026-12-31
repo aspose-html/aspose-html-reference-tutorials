@@ -24,10 +24,6 @@ title: Konvertera EPUB till PDF med anpassad teckenstorlek – Java‑guide
 url: /sv/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera EPUB till PDF med anpassad teckenstorlek – Java‑guide
 
 Har du någonsin behövt **convert epub to pdf** men den resulterande PDF-filen ser liten ut på en skärm? Det är ett vanligt klagomål—EPUB-filer levereras ofta med mycket små standardteckensnitt, och konverteringsbiblioteken behåller bara det. Den goda nyheten är att du kan ingripa innan konverteringen sker, injicera en CSS‑regel och tvinga en större basteckenstorlek. I den här guiden går vi igenom de exakta stegen, visar dig den kompletta Java‑koden och förklarar *varför* varje del är viktig, så att du får en PDF som faktiskt är läsbar.
@@ -177,8 +173,6 @@ A: Lägg koden i en loop, ändra in‑/ut‑sökvägarna per iteration, och åte
 
 ## 🎨 Visuell översikt
 
-![Konvertera EPUB till PDF med större basteckenstorlek – Java‑illustration](https://example.com/convert-epub-to-pdf-diagram.png "konvertera epub to pdf")
-
 *Diagrammet visar flödet: ladda EPUB → injicera CSS → konvertera → PDF med ökad teckenstorlek.*
 
 ---
@@ -199,8 +193,3 @@ Experimentera med olika `font-size`‑värden, kombinera `line-height`‑justeri
 Vi har just visat dig ett rent, helhetsgrepp för att **convert epub to pdf** samtidigt som du styr det visuella utseendet via CSS. Genom att ladda EPUB som ett `HTMLDocument`, injicera ett `<style>`‑element för att **set base font size**, och sedan anropa `Converter.convertEpubToPdf`, får du en PDF som respekterar dina typografipreferenser. Mönstret är återanvändbart, fungerar med vilken Aspose.HTML‑stödd version som helst, och kan utökas för att täcka marginaler, färger eller till och med vattenstämplar.
 
 Prova det med din egen EPUB‑samling, justera `font-size` tills det känns rätt, och gå sedan vidare till mer avancerad styling. Lycka till med kodandet, och må dina PDF‑filer alltid vara läsbara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /tr/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB'ten Görüntüleri Çıkarma – EPUB'ten Görüntü Dönüştürme İçin Özel Akış Sağlayıcı Belirleme
 
 Bu öğreticide, **Aspose.HTML for Java** ile özel bir akış sağlayıcı kullanarak **EPUB dosyalarından görüntüleri nasıl çıkaracağınızı** öğreneceksiniz. Bulut tabanlı bir e-kitap önizleme hizmeti oluşturuyor ya da dijital bir kütüphane için küçük resimler üretmeniz gerekiyorsa, burada gösterilen yaklaşım dosya sistemine dokunmadan görüntü çıktısı üzerinde tam kontrol sağlar.
@@ -207,15 +203,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.HTML for Java Kullanarak EPUB'u Görüntüye Dönüştür – Özel Sayfa Boyutu Ayarla](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Aspose.HTML for Java ile EPUB'u Görüntülere Nasıl Dönüştürülür](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB'tan PDF'ye – Özel Akış Sağlayıcı Belirleme](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

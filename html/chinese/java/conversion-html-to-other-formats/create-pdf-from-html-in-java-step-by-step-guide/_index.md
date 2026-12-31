@@ -20,10 +20,6 @@ title: 使用 Java 将 HTML 转换为 PDF – 步骤指南
 url: /zh/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将 HTML 转换为 PDF – 完整指南
 
 是否曾需要 **从 HTML 创建 PDF**，却不确定哪个库能胜任？你并不孤单。无论是构建报表生成器、发票服务，还是仅仅想归档网页，将 HTML 转为 PDF 文件都是 Java 开发者常遇到的难题。
@@ -234,8 +230,3 @@ Converter.convert(htmlStream, pdfFilePath, pdfOptions);
 <img src="https://example.com/assets/create-pdf-from-html.png" alt="Create PDF from HTML example diagram" width="600"/>
 
 *图片：转换管道的可视化概览——从 HTML 源到 PDF 输出。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

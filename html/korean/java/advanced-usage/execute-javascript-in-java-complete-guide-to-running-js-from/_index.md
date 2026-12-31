@@ -50,10 +50,6 @@ title: Java에서 JavaScript 실행 – Java에서 JS 실행을 위한 완전 �
 url: /ko/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 실행 – Java에서 JS 실행을 위한 완전 가이드
 
 Running client‑side JavaScript inside a Java application used to feel like walking a tightrope: one mis‑behaving script could hang the JVM or expose security holes. With Aspose.HTML’s sandbox you get a contained environment that limits execution time, memory usage, and filesystem access. In this tutorial you’ll learn how to **load an HTML file in Java**, safely **call JavaScript from Java**, and retrieve the result—all while keeping your server stable and secure.
@@ -254,14 +250,9 @@ A: 샌드박스는 기본적으로 외부 네트워크 호출을 차단합니다
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
-
-
-
-
-
+**마지막 업데이트:** 2026-08-22  
+**테스트 환경:** Aspose.HTML 23.10 for Java  
+**작성자:** Aspose  
 
 ```javascript
 function add(a, b) { return a + b; }
@@ -272,11 +263,3 @@ function add(a, b) { return a + b; }
 - [Aspose Html 샌드박스 완전 Java 가이드 만들기](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Aspose Html 로드 HTML에서 텍스트 가져오기 시 JavaScript 활성화 방법](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Java에서 스크립트 실행 활성화 완전 Aspose Html 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML C# – Render HTML sang PNG
 url: /vi/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML C# – Render HTML thành PNG
 
 Bạn đã bao giờ cần **create HTML document C#** và ngay lập tức chuyển nó thành hình ảnh PNG chưa? Có thể bạn đang xây dựng một công cụ báo cáo cần xem trước dạng thumbnail, hoặc bạn chỉ muốn một cách nhanh chóng để tạo đồ họa từ markup. Dù sao, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy mà **creates an HTML document C#**, style một đoạn văn, và **renders HTML to PNG** với Aspose.HTML.
@@ -45,8 +41,6 @@ Chúng tôi cũng sẽ rải thêm các từ khóa bạn có thể đang tìm—
 - Quyền ghi vào thư mục nơi PNG sẽ được lưu
 
 Đó là tất cả—không có dịch vụ phụ trợ, không có API đám mây, chỉ một thư viện duy nhất và vài dòng C#.
-
-![Ví dụ tạo tài liệu HTML C#](https://example.com/placeholder.png "ví dụ tạo tài liệu html c#")
 
 *(Văn bản thay thế hình ảnh: create html document c# example – hiển thị một đoạn văn đơn giản được render dưới dạng PNG)*
 
@@ -212,8 +206,3 @@ Mỗi ý tưởng này đều dựa trên nguyên tắc cốt lõi—**create HT
 Bạn giờ đã biết cách **create HTML document C#**, định dạng các phần tử, và **render HTML to PNG** bằng Aspose.HTML. Toàn bộ mã ở trên bao phủ toàn bộ quy trình **convert HTML to image**, từ tạo tài liệu đến lưu tệp PNG. Hãy thoải mái thử nghiệm với phông chữ, màu sắc và điều chỉnh bố cục—sau cùng, giới hạn duy nhất là trí tưởng tượng của bạn.
 
 Chúc lập trình vui vẻ, và mong các ảnh chụp màn hình của bạn luôn sắc nét pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

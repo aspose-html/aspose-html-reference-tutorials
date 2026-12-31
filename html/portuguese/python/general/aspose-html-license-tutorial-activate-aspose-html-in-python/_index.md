@@ -54,10 +54,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: Tutorial de Licença Aspose HTML – Ative Aspose.HTML em Python
 url: /pt/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutorial de Licença Aspose HTML – Ative Aspose.HTML em Python
 
@@ -96,7 +90,7 @@ Antes de mergulharmos, certifique‑se de que você tem:
 2. O pacote **Aspose.HTML for Python via .NET** instalado. Você pode obtê‑lo com:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Um **arquivo de licença Aspose.HTML válido** (`license.lic`). Se ainda não tem, solicite‑o no portal da Aspose.
@@ -253,17 +247,10 @@ Qual o próximo passo? Experimente carregar um documento HTML real com `HtmlDocu
 
 Tem mais dúvidas sobre **licenciamento Aspose.HTML** ou precisa de ajuda para integrar com um framework web? Deixe um comentário, e feliz codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Aplicar Licença Medida em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Como Definir Timeout no Aspose.HTML para Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Criar Arquivo HTML Java & Configurar Serviço de Rede (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: تنفيذ جافاسكريبت جافا – تشغيل JS على HTML و
 url: /ar/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ JavaScript Java – تشغيل JS على HTML وإضافة عناصر
 
 هل تساءلت يومًا كيف **تنفيذ JavaScript Java** دون تشغيل متصفح؟ ربما لديك تقرير HTML تحتاج إلى تعديلّه في الوقت الفعلي، أو تريد ببساطة إضافة وسم `<p>` من الخلفية في Java. الخبر السار هو أنك لا تحتاج إلى محرك ثقيل مثل Node.js—Aspose.HTML يوفّر لك `ScriptEngine` خفيف الوزن يشغّل JavaScript مباشرةً على `HTMLDocument`.  
@@ -199,8 +195,6 @@ try {
 
 ## نظرة بصرية
 
-![مخطط تنفيذ JavaScript Java workflow diagram](https://example.com/execute-js-java.png "مخطط تنفيذ JavaScript Java يوضح تحميل المستند → محرك السكربت → تعديل DOM → الإخراج")
-
 *نص بديل للصورة:* *مخطط execute javascript java يوضح الخطوات لتشغيل JavaScript على HTML وإضافة عنصر إلى الـ body.*
 
 ## الخلاصة
@@ -210,8 +204,3 @@ try {
 إذا كنت مستعدًا للاستكشاف أكثر، جرّب تحميل URL بعيد، تعديل فئات CSS، أو حتى تقييم ملف سكربت خارجي كامل. النمط نفسه—تحميل → ربط → تقييم → تحقق—سيخدمك جيدًا لأي مهمة أتمتة مركزة على الـ DOM.
 
 هل لديك المزيد من الأسئلة حول **run js from java** أو تحتاج مساعدة في توسيع هذا النهج؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

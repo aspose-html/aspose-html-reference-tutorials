@@ -66,10 +66,6 @@ title: Aspose.HTML for Python ile kaynak seçeneklerini nasıl kullanılır
 url: /tr/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python ile kaynak seçeneklerini nasıl kullanılır
 
 Aspose.HTML for Python ile **kaynakları nasıl kullanılır** işleme seçeneklerini merak ediyorsanız, bu öğretici size eksiksiz, doğrudan çalıştırılabilir bir çözüm sunar. `ResourceHandlingOptions` nasıl yapılandırılır, maksimum işleme derinliği nasıl sınırlanır ve büyük bir HTML sayfası belleği tüketmeden nasıl yüklenir öğrenebileceksiniz.
@@ -86,7 +82,7 @@ Aspose.HTML for Python kütüphanesi ve standart bir Python 3 ortamı dışın
 ## Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm kurulu.
-* Aspose.HTML for Python paketi (`aspose-html`) kurulu (`pip install aspose-html`).
+* Aspose.HTML for Python paketi (`aspose-html`) kurulu (`pip install aspose-html-net`).
 * İç içe kaynaklar içeren bir örnek HTML dosyası (ör. `bigpage.html`).
 * Python sözdizimi ve nesne‑yönelimli programlamaya temel aşinalık.
 
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

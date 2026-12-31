@@ -7,10 +7,6 @@ weight: 10
 url: /sv/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulera Canvas i .NET med Aspose.HTML
 
 # En djupgående handledning om hur du använder Aspose.HTML för .NET
@@ -137,10 +133,3 @@ S2: Ja, Aspose.HTML för .NET kan användas i olika miljöer, inklusive Windows 
 ### F5: Vilka filformat kan jag exportera HTML-dokument till med Aspose.HTML för .NET?
 
 S5: Aspose.HTML för .NET stöder export till olika format, inklusive XPS, PDF och mer. Utforska dokumentationen för detaljerad information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

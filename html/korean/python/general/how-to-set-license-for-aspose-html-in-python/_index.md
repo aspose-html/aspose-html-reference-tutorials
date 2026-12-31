@@ -56,10 +56,6 @@ title: Python에서 Aspose.HTML 라이선스 설정 방법
 url: /ko/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.HTML 라이선스 설정 방법
 
 Python을 사용하여 Aspose.HTML의 **라이선스 설정 방법**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 단계별로 진행하면 생성된 모든 HTML 또는 PDF 출력에 표시되는 **평가 워터마크 제거**도 할 수 있습니다.
@@ -79,7 +75,7 @@ Python을 사용하여 Aspose.HTML의 **라이선스 설정 방법**이 필요�
 첫 번째 작업은 Python용 공식 Aspose.HTML 라이브러리를 설치하는 것입니다. 이 패키지는 .NET 기반 래퍼로 배포되며, 설치 명령을 통해 필요한 바이너리를 가져옵니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 명령을 실행하면 `aspose.html` 모듈이 환경에 추가되어 라이선스 클래스를 가져올 수 있게 됩니다.
@@ -181,7 +177,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 - [Aspose.HTML으로 .NET에서 메터드 라이선스 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.Html로 HTML 저장하기 – 완전한 C# 가이드](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

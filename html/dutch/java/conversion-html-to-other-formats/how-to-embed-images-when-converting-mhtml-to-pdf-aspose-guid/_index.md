@@ -26,10 +26,6 @@ title: Hoe afbeeldingen in te sluiten bij het converteren van MHTML naar PDF –
 url: /nl/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen in te sluiten bij het converteren van MHTML naar PDF – Aspose‑gids
 
 Heb je je ooit afgevraagd **hoe je afbeeldingen kunt insluiten** tijdens een MHTML‑naar‑PDF-conversie en het resulterende bestand slank houdt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun PDF’s opzwellen omdat elke bron—lettertypen, scripts, zelfs kleine pictogrammen—wordt ingebed. Het goede nieuws? Met Aspose.HTML voor Java kun je de converter instrueren om **alleen de afbeeldingen** in te sluiten, terwijl alles andere als externe referenties blijft. Die ene aanpassing verkleint de PDF‑grootte vaak drastisch.
@@ -195,8 +191,3 @@ Vanaf hier kun je:
 Of je nu een rapportageservice bouwt, een e‑mail‑naar‑PDF‑pipeline, of gewoon gearchiveerde webpagina’s opruimt, het beheersen van wat er wordt ingesloten is een belangrijke hefboom voor prestaties en kosten. Probeer het, pas de opties aan, en laat je PDF’s zo slank mogelijk blijven.
 
 *Veel plezier met coderen!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Nagy DPI renderelés Java-ban – Weboldalak képernyőképeinek készít
 url: /hu/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Magas DPI renderelés – Weboldal képernyőképek készítése Java-ban
 
 Valaha is szükséged volt **magas dpi renderelésre** egy weboldal képernyőképéhez, de nem tudtad, hogyan utánozd a retina kijelzőt Java-ban? Nem vagy egyedül. Sok fejlesztő szembesül a problémával, amikor a kimenet elmosódottnak tűnik a nagy felbontású monitorokon, különösen akkor, amikor HTML‑t képpé konvertál Java‑val.  
@@ -233,10 +229,3 @@ A: A magasabb arányok megsokszorozzák a pixel számot, így egy 2× DPI‑s k�
 Nyugodtan kísérletezz – cseréld ki az URL‑t, módosítsd a DPI‑t, vagy válts más kimeneti formátumra. Ugyanez a minta használható bélyegképek, PDF‑készítés vagy akár képek gépi tanulási csővezetékekbe való betáplálásához is.  
 
 Van még kérdésed? Írj egy megjegyzést, és jó kódolást kívánunk!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

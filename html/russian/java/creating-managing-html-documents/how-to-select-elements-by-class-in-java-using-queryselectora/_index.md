@@ -36,10 +36,8 @@ schemas:
       Libraries such as **HTMLUnit** or **jodd-lagarto** provide similar methods.
       The pattern shown here—load, select with CSS, iterate—remains the same.
     question: Can I use `querySelectorAll` without jsoup?
-  - answer: 'After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
-      and then write the document back to disk with `Files.writeString`. ## Conclusion
-      You now know how to **select elements by class**, **read HTML from file**, **find
-      external links**, and **iterate a NodeList in Java** using `qu'
+  - answer: After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
+      and then write the document back to disk with `Files.writeString`.
     question: What if I need to modify the links instead of just printing them?
   type: FAQPage
 tags:
@@ -49,10 +47,6 @@ tags:
 title: Как выбрать элементы по классу в Java с помощью querySelectorAll
 url: /ru/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как выбрать элементы по классу в Java с помощью querySelectorAll
 
@@ -246,8 +240,3 @@ External link: https://openai.com
 - [Как выполнять запросы к HTML в Java — Выбирать элементы, фильтровать по атрибуту и получать текст](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Итерация NodeList в Java — Чтение HTML и получение src изображений](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

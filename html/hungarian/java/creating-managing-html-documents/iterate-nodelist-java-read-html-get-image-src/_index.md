@@ -24,10 +24,6 @@ title: NodeList iterálása Java – HTML olvasása és kép src lekérése
 url: /hu/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate NodeList Java – Read HTML & Get Image src
 
 Szükséged volt már arra, hogy **iterate nodelist java** segítségével képek URL-jeit kinyerd egy HTML oldalról? Nem vagy egyedül – sok Java fejlesztő ütközik ebbe a problémába, amikor webtartalmat szeretne kaparni vagy feldolgozni. A jó hír? Néhány Aspose.HTML sorral betöltheted a HTML dokumentumot, elemezheted, és villámgyorsan kinyerheted minden `<img>` `src` attribútumát.
@@ -53,8 +49,6 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következők rendelkezésedr
 - Egy IDE vagy szövegszerkesztő – IntelliJ IDEA, VS Code, Eclipse – bármi, ami kényelmes.
 
 Ennyi. Nincs szükség extra parserre, Seleniumra, csak tiszta Java és Aspose.HTML.
-
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
 
 *Image alt text: iterate nodelist java example* → *Kép alternatív szövege: iterate nodelist java példa*
 
@@ -221,8 +215,3 @@ Mindez ugyanarra az alapproblémára épül: letöltés, elemzés, kinyerés. Mi
 Próbáld ki – cseréld le az XPath lekérdezést `//a/@href`‑re, ha linkeket szeretnél, vagy módosítsd a fájl útvonalát egy élő weboldalra (ne feledd előbb leletölteni a HTML‑t). A minta változatlan marad, a lehetőségek pedig szinte végtelenek.
 
 Ha bármilyen problémába ütköztél, vagy ötleted van a tutorial bővítésére, hagyj egy megjegyzést alul. Boldog kódolást, és élvezd a NodeList‑ek iterálását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

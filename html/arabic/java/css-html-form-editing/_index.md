@@ -7,10 +7,6 @@ weight: 21
 url: /ar/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير نماذج CSS وHTML باستخدام Aspose.HTML لـ Java
 
 ## مقدمة
@@ -45,12 +41,6 @@ url: /ar/java/css-html-form-editing/
 
 ### [الحصول على النمط المحسوب في Java – استخراج لون الخلفية من HTML](./get-computed-style-java-extract-background-color-from-html/)
 تعلم كيفية استخراج لون الخلفية من عناصر HTML باستخدام أسلوب GetComputedStyle في Aspose.HTML for Java.
-
-
-
-
-
-
 
 ### [الحصول على نمط العنصر المحسوب في Java – دليل خطوة بخطوة كامل](./get-element-computed-style-in-java-full-step-by-step-guide/)
 دليل شامل يوضح كيفية استخراج النمط المحسوب لعنصر HTML في Java باستخدام Aspose.HTML خطوة بخطوة.
@@ -115,10 +105,3 @@ url: /ar/java/css-html-form-editing/
 
 ### [كيفية قراءة CSS واستخراج لون الخلفية من ملف HTML باستخدام Java](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 كيفية قراءة CSS في جافا واستخراج لون الخلفية من عنصر. تعلم تحليل ملف HTML، الحصول على نمط العنصر، وقراءة لون الخلفية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

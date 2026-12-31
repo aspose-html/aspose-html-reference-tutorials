@@ -33,10 +33,6 @@ title: Pobieranie obliczonego stylu w Javie – Kompletny przewodnik po wyodręb
 url: /pl/java/css-html-form-editing/get-computed-style-java-complete-guide-to-css-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie stylu obliczonego w Javie – Kompletny przewodnik po ekstrakcji CSS
 
 Czy kiedykolwiek potrzebowałeś **get computed style java** dla elementu, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny — programiści często napotykają trudności, próbując pobrać ostateczne wartości w pikselach z żywej strony HTML przy użyciu Javy.  
@@ -226,8 +222,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak zapytać HTML w Javie – Kompletny tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

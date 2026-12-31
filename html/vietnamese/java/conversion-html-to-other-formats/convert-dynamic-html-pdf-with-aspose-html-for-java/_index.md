@@ -81,10 +81,6 @@ title: Chuyển đổi dynamic HTML sang PDF trong Java với Aspose HTML
 url: /vi/java/conversion-html-to-other-formats/convert-dynamic-html-pdf-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML động sang PDF trong Java với Aspose HTML
 
 Bạn đã bao giờ cần **chuyển đổi HTML động sang PDF** nhưng trang bạn đang xử lý phụ thuộc vào JavaScript để xây dựng bảng, biểu đồ hoặc menu? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, HTML bạn nhận được không phải là tĩnh – các script chạy, các nút DOM xuất hiện, và chỉ khi đó trang mới hiển thị như bạn mong đợi.  
@@ -323,11 +319,3 @@ mvn compile exec:java -Dexec.mainClass=RunJsBeforeConversion
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

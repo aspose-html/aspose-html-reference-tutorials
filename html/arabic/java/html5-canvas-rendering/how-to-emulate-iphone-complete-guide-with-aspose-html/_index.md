@@ -22,10 +22,6 @@ title: كيفية محاكاة iPhone – دليل كامل مع Aspose.HTML
 url: /ar/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية محاكاة iPhone – دليل كامل باستخدام Aspose.HTML
 
 هل تساءلت يومًا **كيف تحاكي iPhone** عند اختبار صفحة ويب محليًا؟ ربما تكون تقوم بتصحيح تخطيط استجابة والمتصفح على سطح المكتب لا يفي بالغرض. الخبر السار هو أنك لا تحتاج إلى جهاز فعلي—`DocumentSandbox` في Aspose.HTML يتيح لك تقليد شاشة iPhone، ووكيل المستخدم (User‑Agent)، ونسبة بكسل الجهاز (DPR) ببضع أسطر من جافا.
@@ -42,8 +38,6 @@ url: /ar/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 لا تحتاج إلى مكتبات خارجية بخلاف Aspose.HTML، والكود يعمل على أي بيئة Java 17+.
 
 ---
-
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
 
 ## كيفية محاكاة iPhone باستخدام Aspose.HTML Sandbox
 
@@ -161,8 +155,3 @@ Sandbox configured with DPR=2 and iPhone user-agent.
 جرّبه—غيّر أبعاد الشاشة، العب بواجهات وكيل المستخدم المختلفة، وشاهد كيف تتفاعل صفحاتك. عندما تتقن هذه الإعدادات، يصبح تصحيح تصاميم الاستجابة أمرًا سهلًا، وستوفر ساعات طويلة من البحث عن أخطاء على الأجهزة الفعلية.
 
 هل لديك أسئلة أو تريد مشاركة تعديلاتك؟ اترك تعليقًا أدناه، وتمنياتنا لك بمحاكاة ممتعة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

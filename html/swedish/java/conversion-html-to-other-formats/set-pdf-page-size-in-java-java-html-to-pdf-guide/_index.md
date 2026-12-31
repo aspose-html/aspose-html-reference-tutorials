@@ -24,10 +24,6 @@ title: Ställ in PDF‑sidstorlek i Java – Java HTML till PDF‑guide
 url: /sv/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in PDF-sidstorlek i Java – Java HTML till PDF‑guide
 
 Har du någonsin behövt **ställa in PDF-sidstorlek** från Java men varit osäker på vilken API‑anrop du ska använda? Du är inte ensam. I många projekt ser den färdiga PDF‑filen ihopklämd eller utdragen ut eftersom standardsidmåtten inte matchar den ursprungliga HTML‑layouten.
@@ -218,10 +214,3 @@ Redo för nästa steg? Prova att byta **A4**‑storleken mot **letter**, experim
 - **Set A4 Page Size** – Fördjupa dig i anpassade siddimensioner för fakturor eller kvitton.  
 
 Om du stöter på problem, lämna en kommentar nedan. Lycka till med kodandet, och njut av dina perfekt dimensionerade PDF‑filer! 
-
-![Exempel på att sätta PDF‑sidstorlek](https://example.com/images/set-pdf-page-size.png "sätt pdf sidstorlek")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

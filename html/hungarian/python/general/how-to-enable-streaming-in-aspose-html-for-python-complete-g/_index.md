@@ -31,10 +31,6 @@ title: Hogyan engedélyezzük a streaminget az Aspose HTML for Pythonban – Tel
 url: /hu/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a streaminget az Aspose HTML for Python‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan engedélyezzük a streaminget**, amikor nagy HTML‑fájlokkal dolgozol Pythonban? Sok valós projektben már az első nagy oldal betöltésekor vagy mentésekor memóriahatáron ütközöl, és ekkor jön a streaming, hogy megmentse a helyzetet.  
@@ -44,19 +40,17 @@ Ebben az útmutatóban lépésről‑lépésre végigvezetünk a **HTML dokument
 ## Előfeltételek
 
 - Python 3.8+ (az aktuális 3.x sorozat ajánlott)  
-- `aspose.html` csomag telepítve (`pip install aspose-html`)  
+- `aspose.html` csomag telepítve (`pip install aspose-html-net`)  
 - Mérsékelt mennyiségű lemezterület a bemeneti és kimeneti fájlokhoz  
 
 Ha ezek megvannak, vágjunk bele.
-
-![Diagram a streaming munkafolyamatáról – hogyan engedélyezzük a streaminget az Aspose HTML Python példában](https://example.com/placeholder.png "hogyan engedélyezzük a streaminget az Aspose HTML Python példában")
 
 ## 1. lépés: Aspose.HTML telepítése és importálása
 
 Mielőtt bármilyen kód futna, szükséged van a könyvtárra. Nyiss egy terminált és írd be:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ezután importáld a használandó osztályokat:
@@ -160,8 +154,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML dokumentum mentése Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-document/)
 - [HTML dokumentum mentése fájlba Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Hogyan szerkesszük a HTML dokumentum fát Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Cách tải HTML trong Python – Hướng dẫn từng bước
 url: /vi/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải HTML trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tải HTML** trong một script Python mà không làm rối mình chưa? Bạn không phải là người duy nhất. Cho dù bạn đang thu thập dữ liệu từ một trang tin tức, xử lý một báo cáo cục bộ, hay chỉ cần lấy tiêu đề từ một mẫu email, việc thành thạo nghệ thuật tải HTML là kỹ năng không thể thiếu đối với bất kỳ nhà phát triển nào.
@@ -203,8 +199,6 @@ Chỉ cần truy cập chúng như một từ điển: `header['class']` hoặc 
 
 ## Tóm tắt hình ảnh
 
-![ví dụ cách tải html](https://example.com/placeholder-image.png "ví dụ cách tải html")
-
 *Văn bản thay thế:* ví dụ cách tải html – một sơ đồ cho thấy luồng từ việc đọc tệp đến trích xuất văn bản.
 
 ## Tóm tắt lại
@@ -229,8 +223,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tải tài liệu HTML từ tệp trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cách truy vấn HTML trong Java – Hướng dẫn đầy đủ](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cách chỉnh sửa HTML bằng Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

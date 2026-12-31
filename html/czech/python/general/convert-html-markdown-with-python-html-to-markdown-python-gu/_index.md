@@ -33,10 +33,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -47,10 +45,6 @@ title: 'Převod HTML markdownu pomocí Pythonu: průvodce převodem HTML na mark
   Pythonu'
 url: /cs/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Převod html markdown pomocí Pythonu: průvodce html na markdown v Pythonu
 
@@ -63,12 +57,12 @@ Převod HTML na Markdown je běžný úkol, když chcete lehkou dokumentaci, obs
 | Požadavek | Proč je to důležité |
 |-------------|----------------|
 | Python 3.8+ | SDK Aspose.HTML cílí na moderní Python runtimey. |
-| `aspose-html` package | Poskytuje `HTMLDocument`, `Converter` a `MarkdownSaveOptions`. Nainstalujte jej pomocí `pip install aspose-html`. |
+| `aspose-html` package | Poskytuje `HTMLDocument`, `Converter` a `MarkdownSaveOptions`. Nainstalujte jej pomocí `pip install aspose-html-net`. |
 | An HTML file to convert | Zdrojový obsah, který převedete na Markdown. |
 | Write permission to the output folder | Vyžadováno pro uložení vygenerovaného souboru `.md`. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`) pro izolaci závislostí.
@@ -238,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Créer un PDF à partir de HTML – Guide complet Aspose HTML vers PDF
 url: /fr/python/general/create-pdf-from-html-complete-aspose-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML – Guide complet Aspose HTML vers PDF
 
 Vous avez déjà eu besoin de **créer un PDF à partir de HTML** sans savoir quelle bibliothèque choisir, sans des millions de dépendances ? Vous n'êtes pas seul. Dans de nombreux scénarios d’applications web – factures, rapports ou instantanés de sites statiques – vous voudrez **enregistrer du HTML en PDF** à la volée, et le convertisseur HTML d’Aspose rend cela très simple.
@@ -69,7 +65,7 @@ Avant de commencer, assurez‑vous d’avoir :
 > Astuce : si vous êtes sous Windows, installez d’abord le paquet **pythonnet** ; il assure la liaison entre Python et la bibliothèque .NET sous‑jacente utilisée par Aspose.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Maintenant que les prérequis sont réglés, passons à la pratique.
@@ -273,8 +269,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

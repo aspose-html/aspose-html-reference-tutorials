@@ -22,10 +22,6 @@ title: كيفية عرض HTML – دليل كامل مع معالج موارد �
 url: /ar/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى صورة – دليل كامل مع معالج موارد مخصص
 
 هل تساءلت يومًا **عن كيفية تحويل HTML** إلى صورة نقطية دون الحاجة إلى تشغيل محرك متصفح بنفسك؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى لقطة سريعة لصفحة ديناميكية لاستخدامها في رسائل البريد الإلكتروني أو التقارير أو المصغرات. الخبر السار؟ مع Aspose.HTML يمكنك تحويل أي سلسلة HTML إلى صورة—بدون واجهة مستخدم، بدون Chrome بدون رأس، فقط كود C# نقي.
@@ -144,8 +140,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 ستحصل على ملف `demo.png` يبدو تقريبًا هكذا:
 
-![مثال على إخراج render html](https://example.com/assets/render-html-output.png "مثال على إخراج render html")
-
 *النص البديل:* **مثال على إخراج render html** – صورة نقطية صغيرة تُظهر مقتطف HTML المصوّر.
 
 ---
@@ -221,8 +215,3 @@ pdf.Save("output.pdf");
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال إخراج PNG بـ JPEG، جرب أحجام صفحات مختلفة، أو اربط المعالج بطبقة تخزين مؤقتة بحيث تكون عمليات التصوير المتكررة فورية. السماء هي الحد عندما تتحكم في كل مورد بنفسك.
 
 هل لديك أسئلة أو حالة استخدام مميزة تريد مشاركتها؟ اترك تعليقًا أدناه، ورسمًا سعيدًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /hi/net/rendering-html-documents/render-epub-as-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ .NET में EPUB को XPS के रूप में प्रस्तुत करें
-
 
 ## परिचय
 
@@ -104,11 +99,3 @@ using (var renderer = new EpubRenderer())
 ### 5. क्या मैं व्यावसायिक परियोजनाओं में .NET के लिए Aspose.HTML का उपयोग कर सकता हूँ?
 
  हां, आप लाइसेंस खरीदकर व्यावसायिक परियोजनाओं में .NET के लिए Aspose.HTML का उपयोग कर सकते हैं[यहाँ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

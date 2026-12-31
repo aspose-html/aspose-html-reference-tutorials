@@ -50,10 +50,6 @@ title: Favicon Nasıl Alınır – Site Simgelerini Çıkarma İçin Tam Python 
 url: /tr/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Favicon Nasıl Alınır – Site Simgelerini Çıkarma İçin Tam Python Rehberi
 
 Hiç **how to get favicon**'ı manuel olarak sayfa kaynağını incelemeden herhangi bir web sitesinden almayı merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, SEO uzmanları ve hatta tasarımcılar genellikle bir siteyi temsil eden küçük ikona ihtiyaç duyar. Bu öğreticide, bir URL'den HTML'yi yüklemek, `<link rel="icon">` etiketlerini bulmak ve simge URL'lerini çıkarmak için temiz, Python‑odaklı bir yol göstereceğiz. Sonunda, herhangi bir alan adı için **how to get favicon**'ı tam olarak bilecek ve projelerinizde kullanabileceğiniz yeniden kullanılabilir bir betiğe sahip olacaksınız.
@@ -269,8 +265,6 @@ Bu küçük değişiklik, daha katı alanlarda “how to get favicon” sorununu
 
 ![Bir web sitesinden favicon alma akışını gösteren diyagram – HTML yükleme, link etiketlerini ayrıştırma, href çıkarma, isteğe bağlı indirme](how-to-get-favicon-diagram.png "favicon alma akış diyagramı")
 
-*Görselin alt metni birincil anahtar kelimeyi içerir, görseller için SEO'yu karşılar.*
-
 ## Sonuç  
 
 **how to get favicon**'ı adım adım ele aldık: bir URL'den HTML yükleme,
@@ -282,8 +276,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyici Kullanarak Tam Rehber](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose.HTML for Java Kullanarak HTML Nasıl Düzenlenir](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [HTML'yi PDF'ye Java ile Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

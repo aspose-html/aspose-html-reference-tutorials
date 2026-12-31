@@ -25,10 +25,6 @@ title: Hogyan engedélyezzük az antialiasingot HTML‑PDF konvertáláshoz C#�
 url: /hu/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot HTML‑to‑PDF konvertálásnál C#‑ban
 
 Gondolkodtál már azon, **hogyan engedélyezheted az antialiasingot**, amikor egy HTML oldalt PDF‑vé alakítasz? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor a kimenet szaggatottnak tűnik, különösen Linux‑alapú CI csővezetékeknél. A jó hír? Néhány sor Aspose.Html kóddal kisimíthatod ezeket a széleket, alkalmazhatsz félkövér stílust, és könnyedén tiszta PDF‑et kaphatsz.
@@ -185,8 +181,3 @@ De ha futás közben kell módosítanod egy dokumentumot – például a felhasz
 Áttekintettük, **hogyan engedélyezzük az antialiasingot**, amikor **HTML PDF‑et renderelünk** C#‑ban, bemutattuk, **hogyan alkalmazzunk félkövér** stílust, és végigvittük, **hogyan konvertáljunk HTML‑t** az Aspose.Html segítségével. A fenti teljes kódrészlet készen áll bármely .NET projektbe való beillesztésre, és a opcionális variációk szilárd alapot nyújtanak összetettebb forgatókönyvekhez, mint a streaming vagy Docker‑alapú buildek.
 
 Következő lépések? Próbáld megcserélni a `PdfSaveOptions`‑t `PngSaveOptions`‑ra, hogy nagy felbontású képernyőképeket generálj, vagy kísérletezz egyedi CSS‑szel a dinamikus márkázás érdekében. Ha érdekelnek a többi kimenet
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

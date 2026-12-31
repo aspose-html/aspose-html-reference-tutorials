@@ -24,10 +24,6 @@ title: HTML oldal mentése PNG-ként Java-ban – Teljes útmutató
 url: /hu/java/conversion-html-to-various-image-formats/save-html-page-as-png-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML oldal mentése PNG-ként Java-ban – Teljes útmutató
 
 Valaha szükséged volt **HTML oldal mentése PNG**-ként, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor gyors képernyőképet kell készíteni egy weboldalról jelentésekhez, bélyegképekhez vagy teszteléshez. Ebben az útmutatóban végigvezetünk a **HTML PNG-re renderelése** folyamatán az Aspose.HTML for Java használatával, és megmutatjuk, hogyan **állítsd be a viewport méretet Java**-ban, hogy a kimenet pontosan úgy nézzen ki, ahogy elvárod.
@@ -223,10 +219,3 @@ Ebben az útmutatóban bemutattuk, hogyan **mentheted el az HTML oldalt PNG‑k�
 - Fedezd fel a többi export formátumot, például JPEG vagy PDF, a `SaveFormat.PNG` helyettesítésével `SaveFormat.JPEG`‑re vagy `SaveFormat.PDF`‑re.
 
 Nyugodtan módosítsd a kódot, oszd meg az eredményeidet, vagy tegyél fel kérdéseket a megjegyzésekben. Boldog renderelést!  
-
-![A renderelt HTML PNG‑ként mentett képernyőképe](https://example.com/placeholder.png "html oldal mentése png példaként")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

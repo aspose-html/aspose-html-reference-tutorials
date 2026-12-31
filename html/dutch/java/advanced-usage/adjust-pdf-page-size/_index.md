@@ -57,10 +57,6 @@ url: /nl/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-paginaformaat aanpassen met Aspose.HTML voor Java
 
 Het genereren van PDF's vanuit HTML is een veelvoorkomende behoefte voor facturen, rapporten, e‑books en compliance‑documenten. Wanneer je **pdf-paginaformaat aanpast** zorg je ervoor dat de uiteindelijke PDF overeenkomt met de lay-out die je in HTML hebt ontworpen, waardoor bijgesneden inhoud of ongewenste witruimte wordt voorkomen. In deze tutorial leer je hoe je HTML naar PDF rendert, aangepaste pdf-afmetingen instelt en regelt of de pagina automatisch wordt uitgebreid tot het breedste element. We lopen een volledig, hands‑on voorbeeld door met Aspose.HTML voor Java, zodat je vol vertrouwen PDF-pagina-afmetingen kunt wijzigen in je eigen projecten.
@@ -227,9 +223,9 @@ Je weet nu hoe je **pdf-paginaformaat kunt aanpassen**, **html naar pdf kunt ren
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-28  
+**Getest met:** Aspose.HTML for Java (latest)  
+**Auteur:** Aspose  
 **Gerelateerde bronnen:** [API Reference](https://reference.aspose.com/html/java/) | [Download Free Trial](https://releases.aspose.com/html/java/)
 
 ## Gerelateerde tutorials
@@ -237,10 +233,3 @@ Je weet nu hoe je **pdf-paginaformaat kunt aanpassen**, **html naar pdf kunt ren
 - [PDF-paginaformaat instellen met Aspose Html volledige Java-gids](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [HTML naar PDF converteren in Java – PDF-paginaformaat, resolutie en](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML naar XPS converteren en XPS-paginaformaat aanpassen met Aspose.HTML voor Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

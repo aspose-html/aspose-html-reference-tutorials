@@ -24,10 +24,6 @@ title: HTML'yi Görüntü Olarak Render Et – HTML'yi JPEG'e Dönüştürme Tam
 url: /tr/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Görüntü Olarak Render Et – Tam C# Öğreticisi
 
 Hiç **render HTML as image** yapmanız gerekti ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, bir web‑sayfa snippet'ini e‑posta küçük resimleri, PDF'ler veya raporlama panoları için JPEG'e dönüştürmek istediğinde bir duvara çarpar. İyi haber? Aspose.HTML ile sadece birkaç C# satırıyla **render HTML as image** yapabilirsiniz ve ayrıca **convert HTML to JPEG**, **save HTML as JPG**, ve **generate image from HTML document** nasıl yapılacağını IDE'nizden çıkmadan öğrenebileceksiniz.
@@ -217,8 +213,3 @@ Aspose.HTML for .NET kullanarak **render HTML as image** yapmanız için gereken
 Sonraki adımlar? Çıktı formatını PNG'ye değiştirmeyi deneyin, farklı DPI ayarlarıyla oynayın veya kodu bir ASP.NET Core uç noktasına entegre edin, böylece web uygulamanız anında JPEG önizlemeleri dönebilir. Olanaklar sınırsızdır ve yeni edindiğiniz bilgiyle harekete geçmeye hazırsınız.
 
 Kodlamaktan keyif alın ve görüntüleriniz her zaman net render olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

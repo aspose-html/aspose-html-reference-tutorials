@@ -52,10 +52,6 @@ title: สร้าง PDF จาก HTML ด้วย C# – คู่มือ
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ด้วย C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะ **สร้าง PDF จาก HTML** อย่างไรโดยไม่ต้องต่อสู้กับเครื่องมือบรรทัดคำสั่งหลายสิบตัว? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อจำเป็นต้องแปลงหน้าเว็บแบบไดนามิกให้เป็นรายงานที่พิมพ์ได้ ใบแจ้งหนี้ หรือโบรชัวร์ที่ดาวน์โหลดได้
@@ -228,8 +224,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 หลังจากรันตัวอย่าง เปิดไฟล์ `output.pdf` ด้วยโปรแกรมดู PDF ใดก็ได้ คุณควรเห็นการเรนเดอร์ที่ตรงกับ `input.html`—หัวเรื่อง, ย่อหน้า, และรูปภาพ (ถ้ามี) ทั้งหมดจัดบนหน้า A4 ขนาดไฟล์โดยทั่วไปอยู่ระหว่าง 50 KB สำหรับข้อความธรรมดา ถึงหลายร้อยกิโลไบต์สำหรับหน้าที่มีรูปภาพมาก
 
-![ตัวอย่างผลลัพธ์การสร้าง PDF จาก HTML](https://example.com/assets/create-pdf-from-html.png "ตัวอย่างผลลัพธ์การสร้าง PDF จาก HTML")
-
 *ภาพหน้าจอด้านบนแสดงหน้า HTML ง่าย ๆ ที่แปลงเป็น PDF ที่เรียบง่าย*
 
 ## สรุป & ขั้นตอนต่อไป
@@ -241,8 +235,3 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 - [สร้าง PDF จาก HTML – คู่มือ C# ขั้นตอนโดยขั้นตอน](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [สร้างเอกสาร HTML พร้อมข้อความจัดรูปแบบและส่งออกเป็น PDF – คู่มือเต็ม](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

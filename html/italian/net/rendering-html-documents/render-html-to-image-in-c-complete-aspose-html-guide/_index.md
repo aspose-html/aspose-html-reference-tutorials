@@ -68,10 +68,6 @@ title: Renderizza HTML in immagine in C# – Guida completa ad Aspose.HTML
 url: /it/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizzare HTML in Immagine in C# – Guida Completa ad Aspose.HTML
 
 Hai mai avuto bisogno di **renderizzare HTML in immagine** ma non eri sicuro quale libreria ti offrisse risultati pixel‑perfect? Non sei solo—molti sviluppatori si imbattono in questo ostacolo quando cercano di trasformare una pagina web live in un PNG per report, miniature o anteprime email.
@@ -201,8 +197,6 @@ Dopo aver eseguito il programma, troverai `rendered_page.png` nella cartella `ou
 
 ![Screenshot of the rendered PNG file showing the output of render html to image process](/images/rendered_page_example.png "render html to image example")
 
-*(Il testo alternativo utilizza la parola chiave principale per SEO.)*
-
 ## Domande Frequenti & Casi Limite
 
 - **E se la pagina contiene JavaScript?**  
@@ -240,8 +234,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come Usare Aspose per Renderizzare HTML in PNG – Guida Passo‑Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Come Renderizzare HTML in PNG con Aspose – Guida Completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Renderizzare HTML come PNG in .NET con Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

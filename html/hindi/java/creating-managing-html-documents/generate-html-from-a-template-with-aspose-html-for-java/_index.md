@@ -36,10 +36,6 @@ title: Aspose.HTML for Java के साथ टेम्पलेट से HTM
 url: /hi/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java के साथ टेम्पलेट से HTML जनरेट करें
 
 यदि आपको Java एप्लिकेशन में **टेम्पलेट से HTML जनरेट** करने की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक दिखाएगा कि इसे कैसे करें। आप देखेंगे कि कैसे **टेम्पलेट को HTML में बदलें** XML या JSON डेटा लोड करके, प्लेसहोल्डर भरें, और अंतिम फ़ाइल सहेजें—सभी Aspose.HTML for Java के साथ।
@@ -260,8 +256,3 @@ HTML generation complete. Check populated.html.
 - [Aspose.HTML for Java का उपयोग करके नया HTML दस्तावेज़ जनरेट करें](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [Aspose.HTML for Java – Java में HTML को PDF में कैसे बदलें](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java – Java में HTML को JPEG में कैसे बदलें](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

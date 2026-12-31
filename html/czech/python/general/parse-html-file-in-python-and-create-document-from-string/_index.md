@@ -54,10 +54,6 @@ title: Zpracovat HTML soubor v Pythonu a vytvořit dokument ze řetězce
 url: /cs/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyzovat HTML soubor v Pythonu a vytvořit dokument ze řetězce
 
 Pokud potřebujete **parse HTML file in Python**, tento průvodce vám přesně ukáže, jak přečíst lokální HTML soubor, načíst HTML dokument ze souboru a také **create HTML document from string**. Ať už scrapujete data, testujete šablony nebo generujete dynamický obsah, níže uvedené kroky vám poskytnou kompletní, spustitelné řešení.
@@ -212,8 +208,6 @@ Nyní můžete zavolat `safe_load_html("index.html")` a získat stejný objekt `
 
 Níže je samostatný skript, který demonstruje každý krok. Uložte jej jako `html_demo.py` a spusťte `python html_demo.py`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -221,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

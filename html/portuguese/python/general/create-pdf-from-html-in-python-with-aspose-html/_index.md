@@ -48,10 +48,6 @@ title: Criar PDF a partir de HTML em Python com Aspose.HTML
 url: /pt/python/general/create-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de HTML em Python com Aspose.HTML
 
 Se você precisa **criar PDF a partir de HTML** em um projeto Python, este guia o conduz por todo o processo. Seja gerando faturas, relatórios ou documentação estática, você verá uma solução completa, pronta para produção, que converte um arquivo HTML em um arquivo PDF em apenas algumas linhas de código.
@@ -84,7 +80,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 
 # Install the Aspose.HTML package
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O pacote `aspose-html` inclui os binários nativos necessários para a conversão **html to pdf python**, portanto não são necessárias bibliotecas de sistema adicionais.
@@ -273,7 +269,7 @@ doc.base_url = f"file:///{os.path.abspath('YOUR_DIRECTORY')}/"
 # 3. Configure PDF options (optional but recommended)
 # --------------------------------------------------------------
 pdf_options
-
+```
 
 ## O que você deve aprender a seguir?
 
@@ -282,8 +278,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar PDF a partir de HTML em Java – Guia Completo Passo a Passo](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [Criar PDF a partir de HTML – Guia C# Passo a Passo](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Como Converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

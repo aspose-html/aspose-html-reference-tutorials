@@ -20,10 +20,6 @@ title: スタイル付きテキストでHTMLドキュメントを作成しPDFに
 url: /ja/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スタイル付きテキストのHTMLドキュメントを作成しPDFへエクスポート
 
 C#コードから離れることなく、**create HTML document**をその場で作成してPDFに変換する必要がありますか？レポートエンジンや請求書ジェネレータ、あるいはユーザー向けのクイックプレビューを作っているかもしれません。良いニュースは、Aspose.HTMLを数行で使用すれば、フォントファミリー、フォントサイズ、さらには太字・斜体のスタイルまでフルコントロールできることです。
@@ -184,8 +180,3 @@ C# で **create HTML document** を行い、**set font family**、**set font siz
 - アーカイブ向け文書が必要な場合は PDF/A 準拠を検討する。  
 
 フォントやサイズ、色を自由に調整してください。プログラムで生成できるものに制限はありません。コーディングを楽しんで、作成した PDF が常に思い通りにレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

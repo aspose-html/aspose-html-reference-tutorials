@@ -47,10 +47,8 @@ schemas:
   - answer: Absolutely. Wrap the `convert_html_to_markdown` call in a loop that iterates
       over `os.listdir()` and filters for `.html` extensions.
     question: Can I convert a whole folder of HTML files at once?
-  - answer: 'Set `resource_opts.embed_images = False`. The converter will emit standard
-      markdown image links pointing to the original files. ## Wrap‑Up We’ve just covered
-      **how to convert HTML to markdown** using Aspose.HTML for Python, and we’ve
-      shown the exact steps to **embed images in markdown** so your docu'
+  - answer: Set `resource_opts.embed_images = False`. The converter will emit standard
+      markdown image links pointing to the original files.
     question: What if I need to keep the original image files instead of embedding
       them?
   type: FAQPage
@@ -62,10 +60,6 @@ tags:
 title: 將 HTML 轉換為 Markdown – 完整程式設計指南
 url: /zh-hant/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 將 HTML 轉換為 Markdown – 完整程式指南
 
@@ -83,7 +77,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-complete-programming-guide
 如果你已備妥上述項目，太好了。若尚未安裝，請在終端機執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 這條指令會取得 **Aspose.HTML for Python via .NET** 函式庫，負責在背後執行繁重的轉換工作。
@@ -269,14 +263,8 @@ A: 將 `resource_opts.embed_images = False`。轉換器會產生指向原始檔�
 
 ![將 HTML 轉換為 Markdown 範例](/images/convert-html-to-markdown.png "顯示嵌入圖片結果的螢幕截圖")
 
-
 ## 相關教學
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

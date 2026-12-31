@@ -64,10 +64,6 @@ title: How to limit resource depth with resource handling options
 url: /python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to limit resource depth with resource handling options
 
 If you need to **limit resource depth** while processing a massive HTML file, this guide shows you exactly how to do it. By the end of the tutorial you’ll also know how to **apply resource handling** so the save operation respects the depth limit and avoids runaway processing.
@@ -181,17 +177,10 @@ These extensions let you build a complete HTML optimization pipeline for large-s
 
 You have learned how to **limit resource depth** and **apply resource handling** when saving a large HTML document with Python. By configuring `ResourceHandlingOptions` and attaching them to `SaveOptions`, you gain fine‑grained control over how many nested resources are processed, leading to faster saves and smaller output files. Experiment with different depth values and additional `SaveOptions` to tailor the behavior to your project’s needs.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

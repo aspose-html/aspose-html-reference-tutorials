@@ -24,10 +24,6 @@ title: Como habilitar antialiasing em C# – bordas suaves
 url: /pt/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Habilitar Antialiasing em C# – Bordas Suaves
 
 Já se perguntou **como habilitar antialiasing** em uma rotina de desenho em C#? Você não está sozinho—desenvolvedores lutam constantemente contra linhas serrilhadas e texto borrado, especialmente ao renderizar gráficos ricos em UI. A boa notícia é que alguns ajustes de propriedades podem transformar essas bordas ásperas em visuais sedosos, e você também obterá um aumento perceptível na **qualidade de renderização de texto**.
@@ -220,8 +216,3 @@ Pronto para o próximo passo? Experimente variar larguras de caneta, fontes pers
 Feliz codificação, e aproveite esses visuais buttery‑smooth! 
 
 ![Captura de tela de antialias_demo.png mostrando bordas suaves e texto claro – como habilitar antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

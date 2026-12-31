@@ -59,10 +59,6 @@ title: Python में Aspose.HTML के साथ बड़े HTML फ़ा
 url: /hi/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML के साथ बड़े HTML फ़ाइल को लोड कैसे करें
 
 यदि आपको Python में **बड़े HTML फ़ाइल को लोड** करने की आवश्यकता है, तो Aspose.HTML आपको दस्तावेज़ को पार्स और प्रोसेस करने का तेज़, मेमोरी‑कुशल तरीका प्रदान करता है। यह ट्यूटोरियल पूर्ण वर्कफ़्लो दिखाता है, SDK को इंस्टॉल करने से लेकर रिसोर्स हैंडलिंग को कॉन्फ़िगर करने तक, ताकि आप सुरक्षित पार्सिंग के लिए **max depth सेट करने का तरीका** जान सकें।
@@ -90,7 +86,7 @@ url: /hi/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package contains the `HTMLDocument` class and the `ResourceHandlingOptions` type needed to **load html document python** scripts.
@@ -234,7 +230,7 @@ python load_large_html_file.py
 | **Out‑of‑memory errors** जब HTML फ़ाइल कई सौ मेगाबाइट से अधिक हो जाती है | Aspose.HTML पूरे DOM को मेमोरी में लोड करता है | `max_handling_depth` का उपयोग करके गहरी रिसोर्स फ़ेचिंग को रोकें, और बड़े एसेट्स को अलग से स्ट्रीम करने पर विचार करें |
 | **Missing external images or CSS** | डेप्थ लिमिट बहुत कम है, इसलिए रिसोर्सेज़ अनदेखी हो जाती हैं | यदि आपको ये रिसोर्सेज़ चाहिए तो `max_handling_depth` को `2` या `3` तक बढ़ाएँ |
 | **Incorrect file path** | रिलेटिव पाथ्स वर्तमान कार्यशील डायरेक्टरी के विरुद्ध हल होते हैं | एब्सोल्यूट पाथ्स या `os.path.abspath` का उपयोग करके सामान्य बनाएं |
-| **Unsupported HTML5 features** | पुराने Aspose.HTML संस्करण नवीनतम स्पेसिफिकेशन्स को पूरी तरह सपोर्ट नहीं कर सकते | नवीनतम SDK में अपग्रेड करें (`pip install --upgrade aspose-html`) |
+| **Unsupported HTML5 features** | पुराने Aspose.HTML संस्करण नवीनतम स्पेसिफिकेशन्स को पूरी तरह सपोर्ट नहीं कर सकते | नवीनतम SDK में अपग्रेड करें (`pip install --upgrade aspose-html-net`) |
 
 **Pro tip:** जब आप बैच में कई बड़ी फ़ाइलों को प्रोसेस कर रहे हों, तो दोहराए गए अलोकेशन से बचने के लिए एक ही `ResourceHandlingOptions` इंस्टेंस को पुन: उपयोग करें।
 
@@ -268,8 +264,3 @@ python load_large_html_file.py
 - [Aspose.HTML for Java में फ़ाइल से HTML दस्तावेज़ लोड करें](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को हैंडल करें](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [टाइमआउट सेट करें – Aspose.HTML for Java में नेटवर्क टाइमआउट प्रबंधित करें](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: EPUB को PDF में बदलते समय फ़ॉन्ट �
 url: /hi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB को PDF में बदलते समय फ़ॉन्ट एम्बेड कैसे करें – Java गाइड
 
 क्या आपने कभी सोचा है **how to embed fonts** जब आपको एक EPUB फ़ाइल को एक परिष्कृत PDF में बदलना हो? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब परिणामी PDF डिफ़ॉल्ट सिस्टम फ़ॉन्ट की गड़बड़ी जैसा दिखता है, न कि मूल ई‑बुक की सुंदर टाइपोग्राफी।
@@ -185,8 +181,6 @@ public class ConvertEpubToPdf {
 
 ## Visual summary
 
-![EPUB को PDF में बदलते समय फ़ॉन्ट एम्बेड करने की प्रक्रिया दर्शाता आरेख](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *उपरोक्त छवि प्रवाह दिखाती है: EPUB → HTMLDocument → PdfSaveOptions (embed fonts + margins) → Converter → PDF.*
 
 ---
@@ -202,8 +196,3 @@ public class ConvertEpubToPdf {
 - विशिष्ट पेज साइज के अनुसार विभिन्न मार्जिन मानों के साथ प्रयोग करना (`set pdf margins` लक्ष्य प्रिंटर के अनुसार)।  
 
 कोड को अपनी पसंद के अनुसार बदलें, विभिन्न फ़ॉन्ट्स आज़माएँ, या इसे अन्य Aspose सुविधाओं जैसे PDF एन्क्रिप्शन के साथ संयोजित करें। कोडिंग का आनंद लें, और आपके PDFs हमेशा परिपूर्ण टाइपोग्राफी बनाए रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

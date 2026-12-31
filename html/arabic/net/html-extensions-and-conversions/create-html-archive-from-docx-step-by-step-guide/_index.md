@@ -22,10 +22,6 @@ title: إنشاء أرشيف HTML من DOCX – دليل خطوة بخطوة
 url: /ar/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أرشيف HTML من DOCX – دليل C# الكامل
 
 هل احتجت يومًا إلى **إنشاء أرشيف HTML من DOCX** لكنك لم تكن متأكدًا من كيفية تجميع الملفات الناتجة في حزمة واحدة؟ لست وحدك. سواءً كنت تبني ميزة معاينة ويب أو تصدر مستندات للاستخدام دون اتصال، فإن تحويل ملف Word إلى ملف ZIP HTML مستقل هو طلب شائع.  
@@ -185,8 +181,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![Diagram illustrating the flow from DOCX to HTML archive to ZIP file](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *نص بديل للصورة: "مخطط يوضح كيفية إنشاء أرشيف HTML من DOCX وتوليد ملف ZIP من مستند Word."*
 
 ---
@@ -198,8 +192,3 @@ styles.css   (auto‑generated stylesheet)
 الآن يمكنك دمج هذا المقتطف في تطبيقات أكبر—واجهات برمجة تطبيقات الويب، خدمات الخلفية، أو حتى أدوات سطح المكتب. بعد ذلك، جرّب تعديل CSS مخصص، تضمين الخطوط، أو إضافة ملف JSON Manifest لتكاملات أكثر غنى.  
 
 إذا واجهت أي صعوبات أو كان لديك أفكار لتوسعات، اترك تعليقًا أدناه. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

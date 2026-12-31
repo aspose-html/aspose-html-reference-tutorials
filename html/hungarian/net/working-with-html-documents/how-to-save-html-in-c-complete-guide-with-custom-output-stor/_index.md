@@ -55,10 +55,6 @@ title: HTML mentése C#‑ban – Teljes útmutató egyedi kimeneti tárolással
 url: /hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t C#-ban – Teljes útmutató egyedi kimeneti tárolóval
 
 Gondolkodott már azon, **hogyan mentse el a HTML-t** egy C# alkalmazásból anélkül, hogy felesleges fájlok vagy zárolt adatfolyamok keletkeznének? Nem csak Ön. Sok projektben – legyen szó e‑mail sablonokról, futás‑közbeni jelentésgenerálásról vagy egy apró CMS‑ről – szükség van arra, hogy egy HTML‑stringet vagy fájlt tiszta, hordozható kimenetté alakítsunk. A jó hír? Az Aspose.HTML gond nélkül megoldja, és egy egyedi `ResourceHandler`‑rel teljes irányítást kapunk arról, hová kerül a végeredmény.
@@ -246,8 +242,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

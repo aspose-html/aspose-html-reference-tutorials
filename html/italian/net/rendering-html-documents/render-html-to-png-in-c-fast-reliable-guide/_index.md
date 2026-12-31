@@ -24,10 +24,6 @@ title: Renderizza HTML in PNG con C# – Guida veloce e affidabile
 url: /it/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG – Tutorial Completo in C#
 
 Hai mai dovuto **renderizzare HTML in PNG** senza sapere quale libreria ti garantisse risultati pixel‑perfect? Non sei solo. Molti sviluppatori lottano con la conversione di una pagina web in un’immagine statica—soprattutto quando il risultato serve per report, miniature o anteprime email.  
@@ -233,8 +229,6 @@ namespace HtmlToPngDemo
 
 Esegui `dotnet run` e osserva la console confermare il successo. Apri `output.png`—dovresti vedere la rappresentazione visiva esatta di `input.html`.
 
-![render html to png example](https://example.com/render-html-to-png.png "Example of render html to png output")
-
 *Testo alternativo dell'immagine:* **esempio di render html in png** – mostra il PNG generato da un file HTML.
 
 ## Domande Frequenti
@@ -257,8 +251,3 @@ Ora puoi **salvare HTML come PNG**, effettuare **conversione da HTML a immagine*
 Pronto per la prossima sfida? Prova a esportare in JPEG con compressione personalizzata, o sperimenta impostazioni DPI dinamiche per grafiche pronte alla stampa. La stessa API scala a questi scenari, così sei pronto a potenziare il tuo toolbox di rendering immagini.
 
 Buon coding, e che i tuoi PNG siano sempre nitidi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

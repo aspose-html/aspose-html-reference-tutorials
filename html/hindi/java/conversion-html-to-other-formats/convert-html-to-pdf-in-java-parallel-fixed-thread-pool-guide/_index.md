@@ -51,10 +51,6 @@ title: फ़िक्स्ड थ्रेड पूल के साथ ज�
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्थिर थ्रेड पूल के साथ जावा में HTML को PDF में बदलें
 
 यदि आपको **convert html to pdf java** की आवश्यकता है और आपका वर्तमान सिंगल‑थ्रेडेड स्क्रिप्ट दर्जनों फ़ाइलों पर रुक जाता है, तो आप सही जगह पर हैं। कई वेब‑केंद्रित अनुप्रयोगों में हम HTML रिपोर्टों का एक बैच बनाते हैं जिन्हें अनुपालन के लिए आर्काइव, ईमेल या PDF के रूप में संग्रहीत करना आवश्यक होता है। **fixed thread pool java** का उपयोग करके, आप **process files in parallel** कर सकते हैं, जिससे रूपांतरण समय में नाटकीय कमी आती है जबकि मेमोरी उपयोग पूर्वानुमेय रहता है।
@@ -89,6 +85,7 @@ url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## स्थिर थ्रेड पूल रूपांतरण गति को कैसे सुधारता है?
 एक स्थिर थ्रेड पूल सक्रिय थ्रेड्स को एक ज्ञात संख्या तक सीमित करता है, जिससे OS CPU समय को कुशलता से शेड्यूल कर सकता है। प्रत्येक थ्रेड एक रूपांतरण को प्रोसेस करता है, इसलिए कई फ़ाइलें एक साथ चलती हैं बिना CPU को ओवरलोड किए। 8‑कोर सर्वर पर, पूल आकार को आठ सेट करने से कुल प्रोसेसिंग समय को एकल‑थ्रेडेड लूप की तुलना में 80 % तक घटाया जा सकता है।
@@ -165,7 +162,7 @@ if (!finished) {
 - **Dynamic discovery:** स्थैतिक एरे को `Files.list(Paths.get("YOUR_DIRECTORY"))` से बदलें और `*.html` के लिए फ़िल्टर करें।
 
 ## पूर्ण, चलाने योग्य उदाहरण
-नीचे पूर्ण प्रोग्राम है जिसे आप IDE में पेस्ट करके तुरंत चला सकते हैं। सभी प्लेसहोल्डर (`CODE_BLOCK_PLACEHOLDER_X_END`) पिछले चरणों में दिखाए गए स्निपेट्स से मेल खाते हैं।
+
 
 ```java
 import com.aspose.html.*;
@@ -242,8 +239,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 इनमें से प्रत्येक विस्तार उन मूल अवधारणाओं पर आधारित है जिन्हें आपने अभी सीखा है: **fixed thread pool java**, **process files in parallel**, और **generate pdf from html**।
 
-![एक स्थिर थ्रेड पूल कई HTML‑to‑PDF कार्यों को समानांतर में संभालते हुए का आरेख](image-placeholder.png "स्थिर थ्रेड पूल जावा आरेख")
-
 *Image alt text:* “स्थिर थ्रेड पूल जावा आरेख जो समानांतर रूप से HTML को PDF में बदलने के कार्य दिखाता है”
 
 ## अक्सर पूछे जाने वाले प्रश्न
@@ -272,10 +267,3 @@ A: आप प्रत्येक टास्क के भीतर एक `A
 - [समानांतर HTML से PDF रूपांतरण के लिए स्थिर थ्रेड पूल बनाएं](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [जावा थ्रेड पूल ट्यूटोरियल: कई HTML फ़ाइलों को PDF में बदलें](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [जावा में Aspose HTML से PDF: त्वरित चरण-दर-चरण गाइड](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

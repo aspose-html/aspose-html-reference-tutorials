@@ -82,10 +82,6 @@ title: Cách chuyển đổi HTML sang PDF trong Java và đọc màu nền
 url: /vi/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang PDF trong Java và đọc màu nền
 
 Nếu bạn cần **chuyển đổi HTML sang PDF trong Java** đồng thời kiểm tra các giá trị CSS một cách lập trình, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách tải một tệp HTML bằng Aspose.HTML, mô phỏng DPI thiết bị cụ thể, xác định kích thước màn hình ảo, và cuối cùng đọc màu nền đã tính toán của bất kỳ phần tử nào—hoàn hảo cho việc tạo PDF, tự động chụp màn hình, hoặc kiểm thử UI. Khi kết thúc, bạn sẽ có một đoạn mã Java sẵn sàng chạy để in ra giá trị màu nền chính xác.
@@ -125,8 +121,7 @@ Tải HTML của bạn bằng `HtmlLoadOptions`, cấu hình DPI và kích thư�
 Lớp `HtmlLoadOptions` là đối tượng cấu hình của Aspose.HTML, xác định kích thước màn hình ảo, DPI thiết bị và các hành vi tải khác.  
 `Size` đại diện cho chiều rộng và chiều cao tính bằng pixel CSS cho màn hình ảo.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +136,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Tại sao điều này quan trọng:**  
 Kích thước màn hình ảo 1280 × 720 px mô phỏng màn hình laptop tiêu chuẩn, đảm bảo bố cục đáp ứng được render đúng. Đặt `deviceDpi` thành 300 dpi tạo ra đầu ra độ nét cao phù hợp cho PDF sẵn sàng in.
@@ -150,11 +144,9 @@ Kích thước màn hình ảo 1280 × 720 px mô phỏng màn hình lapto
 
 Lớp `Document` đại diện cho một tài liệu HTML duy nhất trong bộ nhớ.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Nếu không tìm thấy tệp, Aspose sẽ ném `FileNotFoundException`. Trong mã sản xuất, bạn nên bắt ngoại lệ này và tùy chọn quay lại một chuỗi HTML nội tuyến.
@@ -163,13 +155,11 @@ Nếu không tìm thấy tệp, Aspose sẽ ném `FileNotFoundException`. Trong 
 
 Bạn có thể thay đổi DPI hoặc kích thước màn hình trước lần render đầu tiên, nhưng bất kỳ thay đổi nào sau khi `Document` được tạo đều yêu cầu tải lại tài liệu vì các cài đặt trở nên bất biến.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Đối với PDF siêu độ phân giải cao, tăng DPI lên 600 dpi; đối với ảnh xem trước trên web, 96 dpi là đủ.
@@ -179,8 +169,7 @@ Bạn có thể thay đổi DPI hoặc kích thước màn hình trước lần 
 `Element.getComputedStyle()` trả về một đối tượng `ComputedStyle` chứa các giá trị CSS cuối cùng, đã được giải quyết theo cascade cho phần tử.  
 `Element` đại diện cho một phần tử HTML trong DOM và cung cấp các phương thức để truy cập kiểu đã tính toán của nó.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +179,18 @@ Bạn có thể thay đổi DPI hoặc kích thước màn hình trước lần 
     }
 }
 ```
-```
 
 Khi `responsive.html` chứa `body { background: #ff5722; }`, console sẽ in ra biểu diễn RGBA của màu đó.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Bước 5: render tài liệu thành PDF
 
 Cuối cùng, chuyển đổi tài liệu HTML trong bộ nhớ sang PDF bằng lớp `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +218,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 PDF đầu ra sẽ giữ nguyên màu nền chính xác, bố cục và đồ họa độ phân giải cao được định nghĩa bởi cài đặt DPI.
@@ -268,11 +252,6 @@ A: Có, giấy phép thương mại của Aspose.HTML loại bỏ giới hạn �
 **Kiểm tra với:** Aspose.HTML for Java 23.9  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -282,11 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [Cách chuyển đổi HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Chuyển đổi Html sang Pdf trong Java Đặt kích thước trang PDF và độ phân giải](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

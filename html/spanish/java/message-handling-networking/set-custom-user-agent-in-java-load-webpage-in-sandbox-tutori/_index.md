@@ -26,10 +26,6 @@ title: Configurar agente de usuario personalizado en Java – Tutorial para carg
 url: /es/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer agente de usuario personalizado en Java – Cargar página web en sandbox
 
 ¿Alguna vez necesitaste **set custom user agent in Java** pero no estabas seguro de cómo hacer que el sitio objetivo piense que eres un navegador móvil? No eres el único. Muchos sitios sirven HTML diferente o incluso bloquean solicitudes a menos que el encabezado *User‑Agent* resulte familiar. ¿La buena noticia? Con Aspose.HTML puedes **set custom user agent** dentro de un sandbox, cargar la página y trabajar con el DOM exactamente como si un dispositivo real lo hubiera renderizado.
@@ -44,8 +40,6 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra cómo
 - Acceso a Internet para la URL de ejemplo (`https://example.com`)
 
 Eso es todo—sin servidores adicionales, sin navegadores sin cabeza, solo unas pocas líneas de Java limpio.
-
-![Ejemplo de agente de usuario personalizado](https://example.com/image.png "set custom user agent in Java sandbox")
 
 ## Paso 1: Configurar el sandbox – el lugar donde **set custom user agent**
 
@@ -192,8 +186,3 @@ A continuación, considera ampliar el ejemplo para extraer elementos específico
 Siéntete libre de experimentar con diferentes cadenas de dispositivo, tamaños de pantalla o incluso encabezados personalizados. Cuanto más juegues, mejor comprenderás cómo reaccionan los servidores a varios agentes—una habilidad crucial para la automatización web, pruebas y extracción de datos.
 
 ¡Feliz codificación, y que tus solicitudes siempre sean bien recibidas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

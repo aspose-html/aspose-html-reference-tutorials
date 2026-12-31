@@ -56,10 +56,6 @@ title: Πώς να αποκτήσετε το υπολογισμένο στυλ J
 url: /el/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε το Υπολογισμένο Στυλ Java – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε το υπολογισμένο στυλ java** για ένα στοιχείο μέσα σε ένα αρχείο HTML; Δεν είστε μόνοι. Είτε δημιουργείτε έναν web‑scraper, ένα εργαλείο δοκιμών, είτε απλώς χρειάζεστε να επαληθεύσετε το CSS σε χρόνο εκτέλεσης, η ανάγνωση του υπολογισμένου στυλ από τη Java μπορεί να μοιάζει με το να ψάχνετε για μια βελόνα σε άχυρο.  
@@ -294,8 +290,3 @@ java -cp ".;path/to/aspose-html.jar" ComputedStyleExample
 - [Πώς να Προσθέσετε CSS – Inline CSS σε Έγγραφα HTML με Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Πώς να Επεξεργαστείτε CSS - Προχωρημένη Εξωτερική Επεξεργασία CSS με Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Δημιουργία εγγράφου html java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

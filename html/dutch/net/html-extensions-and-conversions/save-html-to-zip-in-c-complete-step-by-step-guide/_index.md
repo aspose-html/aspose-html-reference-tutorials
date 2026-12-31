@@ -23,10 +23,6 @@ title: HTML opslaan als ZIP in C# – Complete stapsgewijze gids
 url: /nl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan naar ZIP in C# – Complete stapsgewijze gids
 
 Heb je ooit **HTML naar ZIP opslaan** moeten, maar wist je niet welke klassen je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze een enkel archief willen dat een HTML-pagina bevat samen met elke afbeelding, CSS of script waarnaar het verwijst.  
@@ -268,8 +264,3 @@ Vergeet niet elke HTML‑file een unieke naam te geven binnen de zip (`info.File
 ---
 
 ## Conclusie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

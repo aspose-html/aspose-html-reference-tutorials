@@ -23,10 +23,6 @@ title: تحويل HTML إلى PNG في جافا – إضافة رمز Bearer و�
 url: /ar/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PNG في Java – دليل شامل
 
 هل احتجت يومًا إلى **تحويل HTML إلى PNG** في Java أثناء التعامل مع نقطة نهاية مؤمنة؟ باستخدام Aspose.HTML يمكنك تحميل صفحة محمية، **إضافة رمز حامل (bearer token)**، و**حفظ HTML كـ PNG**—كل ذلك في بضع أسطر.  
@@ -163,8 +159,3 @@ Converter.convertHtmlToPng(document, outputImagePath);
 لا تتردد في تعديل خريطة الرؤوس، استبدال موفر الرمز، أو دمج الكود في خدمة مصغرة أكبر. الاحتمالات لا حصر لها، والنمط الأساسي—**استخدام رؤوس مخصصة، تحميل المستند، التحويل إلى PNG**—يبقى ثابتًا.
 
 برمجة سعيدة، ولتكن لقطاتك دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

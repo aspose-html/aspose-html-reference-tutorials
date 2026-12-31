@@ -7,10 +7,6 @@ weight: 13
 url: /hu/net/rendering-html-documents/render-mhtml-as-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendelje meg az MHTML-t XPS-ként .NET-ben az Aspose.HTML-lel
 
 ## Bevezetés
@@ -106,9 +102,3 @@ Támogatást és segítséget kérhet az Aspose.HTML közösségtől a webhelyen
 
 ### Vásárolhatok ideiglenes licencet az Aspose.HTML for .NET számára?
  Igen, a vásárlási oldalon szerezhet be ideiglenes licencet[itt](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

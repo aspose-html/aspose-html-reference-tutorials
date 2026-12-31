@@ -82,10 +82,6 @@ title: Jak převést HTML na PDF v Javě a načíst barvu pozadí
 url: /cs/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF v Javě a načíst barvu pozadí
 
 Pokud potřebujete **převést HTML na PDF v Javě** a zároveň programově kontrolovat hodnoty CSS, jste na správném místě. Tento tutoriál vám ukáže, jak načíst HTML soubor pomocí Aspose.HTML, emulovat konkrétní DPI zařízení, definovat virtuální velikost obrazovky a nakonec načíst vypočtenou barvu pozadí libovolného elementu — ideální pro generování PDF, automatizaci screenshotů nebo testování UI. Na konci budete mít připravený Java úryvek, který vytiskne přesnou hodnotu barvy pozadí.
@@ -125,8 +121,7 @@ Nastavení virtuální velikosti obrazovky umožňuje mediální dotazy (např. 
 Třída `HtmlLoadOptions` je konfigurační objekt Aspose.HTML, který specifikuje virtuální rozměry obrazovky, DPI zařízení a další chování načítání.  
 `Size` představuje šířku a výšku v CSS pixelech pro virtuální obrazovku.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +136,6 @@ public class SandboxDemo {
         // setDeviceDpi – typické DPI desktopu (96 je výchozí pro většinu monitorů)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Proč je to důležité:**  
 Virtuální velikost obrazovky 1280 × 720 px emuluje typický laptopový displej, což zajišťuje správné vykreslení responzivních rozvržení. Nastavení `deviceDpi` na 300 dpi poskytuje výstup ve vysokém rozlišení vhodný pro tiskové PDF.
@@ -150,11 +144,9 @@ Virtuální velikost obrazovky 1280 × 720 px emuluje typický laptopový 
 
 Třída `Document` představuje jeden HTML dokument v paměti.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Načtěte HTML soubor s možnostmi, které jsme právě nastavili.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Pokud soubor nelze najít, Aspose vyhodí `FileNotFoundException`. V produkčním kódu byste měli tuto výjimku zachytit a případně přejít na vložený HTML řetězec.
@@ -163,13 +155,11 @@ Pokud soubor nelze najít, Aspose vyhodí `FileNotFoundException`. V produkční
 
 Můžete upravit DPI nebo velikost obrazovky před prvním vykreslením, ale jakákoli změna po vytvoření `Document` vyžaduje opětovné načtení dokumentu, protože nastavení se stane neměnným.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Upravit DPI pro vykreslení ve vysokém rozlišení (volitelné).
         loadOptions.setDeviceDpi(300);   // 300 DPI je běžné pro tiskové obrázky
         // 4️⃣ Změnit velikost obrazovky pro test mobilního rozvržení.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Pro ultra‑vysoké rozlišení PDF zvyšte DPI na 600 dpi; pro webové náhledy stačí 96 dpi.
@@ -179,8 +169,7 @@ Pro ultra‑vysoké rozlišení PDF zvyšte DPI na 600 dpi; pro webové náhle
 `Element.getComputedStyle()` vrací objekt `ComputedStyle`, který obsahuje finální, cascade‑rozřešené hodnoty CSS pro daný element.  
 `Element` představuje HTML element v DOM a poskytuje metody pro přístup k jeho vypočtenému stylu.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Získat element <body>.
         Element bodyElement = document.getBody();
 
@@ -190,22 +179,18 @@ Pro ultra‑vysoké rozlišení PDF zvyšte DPI na 600 dpi; pro webové náhle
     }
 }
 ```
-```
 
 Když `responsive.html` obsahuje `body { background: #ff5722; }`, konzole vypíše RGBA reprezentaci této barvy.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Krok 5: vykreslete dokument do PDF
 
 Nakonec převěďte HTML dokument v paměti do PDF pomocí třídy `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +218,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 Výstupní PDF zachová přesnou barvu pozadí, rozvržení a grafiku ve vysokém rozlišení definovanou nastavením DPI.
@@ -268,11 +252,6 @@ A: Ano, komerční licence Aspose.HTML odstraňuje evaluační limity a umožňu
 **Testováno s:** Aspose.HTML pro Javu 23.9  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```
 Computed background color: rgba(255,255,255,1)
 ```
@@ -282,11 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [Jak převést HTML na PDF v Javě – nastavit okraje stránky s Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Převést HTML na PDF v Javě – nastavit velikost stránky PDF a rozlišení](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Převést HTML na PDF v Javě – konfigurace prostředí v Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

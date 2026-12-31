@@ -70,10 +70,6 @@ url: /zh-hant/java/editing-html-documents/advanced-html-document-tree-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 從 HTML 產生 PDF
 
 ## 介紹
@@ -238,11 +234,3 @@ A: 您可從 [Aspose purchase page](https://purchase.aspose.com/temporary-licens
 - [將 HTML 轉換為 PDF Java – 在 Aspose.HTML 中設定環境](/html/java/configuring-environment/)
 - [在 Aspose.HTML for Java 中建立 PDF 從 HTML – 設定使用者樣式表](/html/java/configuring-environment/set-user-style-sheet/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/java/editing-html-documents/edit-html-document-tree/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

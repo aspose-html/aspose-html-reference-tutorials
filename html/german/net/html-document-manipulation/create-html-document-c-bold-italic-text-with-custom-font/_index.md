@@ -26,10 +26,6 @@ title: HTML-Dokument mit C# erstellen – Fettdruck und Kursiv mit benutzerdefin
 url: /de/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument in C# – Fettdruck und Kursiv mit benutzerdefinierter Schrift
 
 Haben Sie jemals **HTML-Dokument in C# erstellen** müssen und sich gefragt, wie man den Text sowohl fett *als auch* kursiv macht, ohne sich mit unübersichtlichen String‑Verkettungen herumzuschlagen? Sie sind nicht allein – die meisten Entwickler stoßen auf dieses Problem, wenn sie zum ersten Mal HTML aus Code heraus stylen wollen. Die gute Nachricht ist, dass Sie mit Aspose.Html in wenigen Zeilen eine vollwertige HTML‑Datei erzeugen können und dann **Text fett und kursiv machen** können, indem Sie einen benutzerdefinierten Schriftstil anwenden.
@@ -166,8 +162,3 @@ Die Verwendung einer Klasse hält Ihr HTML sauberer, besonders wenn Sie Dutzende
 | Annahme, dass `FirstChild` immer ein `<p>` ist | Validieren Sie mit `if (htmlDoc.Body.FirstChild is HTMLParagraphElement paragraph) { … }` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

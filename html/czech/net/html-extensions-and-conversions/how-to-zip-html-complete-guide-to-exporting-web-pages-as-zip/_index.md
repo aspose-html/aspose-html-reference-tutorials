@@ -56,10 +56,6 @@ title: Jak zipovat HTML – Kompletní průvodce exportem webových stránek do 
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML – Kompletní průvodce exportem webových stránek jako ZIP
 
 Už jste se někdy zamýšleli, **jak zkomprimovat HTML** soubory, aniž byste ručně stahovali každý zdroj? Nejste v tom sami. Ať už potřebujete archivovat webovou stránku pro soulad s předpisy, vytvořit offline zálohu nebo nasadit statický web jako jeden balíček, zvládnutí postupu „jak zkomprimovat html“ vám ušetří čas i starosti.
@@ -274,8 +270,3 @@ Neváhejte experimentovat, přizpůsobit `ZipResourceHandler` vašim pojmenovac�
 - [Jak zkomprimovat HTML v C# – Uložit HTML do Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Uložit HTML jako ZIP – Kompletní C# tutoriál](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Uložit HTML do ZIP v C# – Kompletní příklad v paměti](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

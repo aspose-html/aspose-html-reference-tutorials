@@ -34,10 +34,6 @@ title: Cách tạo HTML bằng lập trình – hướng dẫn toàn diện
 url: /vi/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo HTML bằng chương trình – hướng dẫn đầy đủ
 
 Nếu bạn cần **cách tạo html** từ đầu, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn cũng sẽ khám phá **cách thêm body**, **cách chèn đoạn văn**, **cách đặt văn bản**, và **cách thêm phần tử con** bằng thư viện chuẩn của Python. Khi kết thúc, bạn sẽ có một tài liệu HTML hoàn chỉnh có thể lưu vào đĩa hoặc nhúng vào phản hồi web.
@@ -196,8 +192,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

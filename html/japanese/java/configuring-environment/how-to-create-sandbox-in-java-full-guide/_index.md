@@ -47,10 +47,6 @@ title: サンドボックス Java の作成方法 – 完全ガイド
 url: /ja/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでサンドボックスを作成する方法 – 完全ガイド
 
 Ever wondered **how to create sandbox java** for rendering untrusted web content in Java? You're not alone. Many developers need a safe pocket where HTML can be rendered without risking the host system, and the Aspose.HTML Sandbox makes that a piece of cake. In this tutorial we’ll walk through setting the screen size, disabling network access, loading an HTML document, and finally rendering it—all inside a sandboxed environment.
@@ -240,11 +236,3 @@ A: はい、Aspose.HTML の本番環境での使用には有効なライセン�
 - [HTMLからPDFへのサンドボックス使用方法（Java）ステップバイステップガイド](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Aspose HTMLサンドボックス作成 完全Javaガイド](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Javaでサンドボックスを作成する完全ガイド](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

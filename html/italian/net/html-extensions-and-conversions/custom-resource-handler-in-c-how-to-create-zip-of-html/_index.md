@@ -60,10 +60,6 @@ title: Gestore di risorse personalizzato in C# – Come creare un file ZIP di HT
 url: /it/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestore di Risorse Personalizzato in C# – Come Creare un ZIP di HTML
 
 Ti sei mai chiesto come creare un **gestore di risorse personalizzato** che trasformi un documento HTML in un pratico file ZIP? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando devono raggruppare una pagina HTML insieme a CSS, immagini e script per l'uso offline. La buona notizia? Con Aspose.HTML puoi farlo in poche righe di codice C# — e hai il pieno controllo su dove finisce ogni risorsa.
@@ -299,14 +295,8 @@ Abbiamo appena coperto tutto ciò che ti serve per **custom resource handler** l
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

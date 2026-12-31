@@ -25,10 +25,6 @@ title: NodeList bejárása Java – Teljes útmutató
 url: /hu/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NodeList Java iterálása – Teljes útmutató
 
 Szükséged van **NodeList Java iterálására**, hogy kinyerd a hivatkozások URL-jeit? Ebben a tutorialban egy valós példán keresztül mutatjuk be, hogyan lehet ezt megvalósítani. Akár egy crawler‑t, adat‑migrációs szkriptet építesz, vagy csak néhány anchor elemet szeretnél kigyűjteni, az alábbi lépések segítségével egy nyers HTML fájlból néhány másodperc alatt listává alakíthatod a `href` értékeket.
@@ -130,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![Iterate over NodeList Java diagram showing loading, namespace registration, querySelectorAll, and iteration steps](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO érdekében.*
 
 ---
@@ -143,8 +137,3 @@ Most már tudod, hogyan **NodeList Java iterálásával**, **how to queryselecto
 Mi a következő? Próbáld ki a selector cseréjét más elemekre (`x|div`, `x|span[data-id]`), vagy exportáld az összegyűjtött URL‑eket CSV fájlba. Kísérletezhetsz aszinkron betöltéssel is, ha egyszerre több tucat fájlt dolgozol fel.
 
 Nyugodtan hagyj kommentet, ha elakadsz, és jó kódolást! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

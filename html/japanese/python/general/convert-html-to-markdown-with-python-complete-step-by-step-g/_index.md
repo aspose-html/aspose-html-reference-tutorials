@@ -46,10 +46,6 @@ title: PythonでHTMLをMarkdownに変換する – 完全ステップバイス�
 url: /ja/python/general/convert-html-to-markdown-with-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換する Python – 完全ステップバイステップガイド
 
 HTML を **Markdown に変換**したいけど、メモリを大量に消費せずにページ全体の URL を処理できるライブラリがどれか分からない、という経験はありませんか？ あなたは一人ではありません。Python のエコシステムにはいくつかのパーサーがありますが、ほとんどはソースに入れ子になったアセットやリモート画像が含まれると失敗します。
@@ -80,7 +76,7 @@ HTML を **Markdown に変換**したいけど、メモリを大量に消費せ�
 pip でパッケージをインストールします：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** プロキシ環境下では、pip 実行前に `HTTPS_PROXY` 環境変数を設定してください。
@@ -233,8 +229,6 @@ For more details, visit [our documentation](https://example.com/docs).
 * **CI/CD への統合** – GitHub Actions に組み込み、プッシュごとにサイトから Markdown ドキュメントを自動生成。  
 * **エラーロギング** – 変換呼び出しを `try/except` で囲み、失敗した URL をファイルに記録して後でレビュー。
 
-これらのアイデアはすべて **HTML URL を Markdown に変換** と **Python で HTML を Markdown に変換** という二次キーワードを自然に含み、チュートリアルの SEO 効果を高めつつ無理なく実装できます。
-
 ## 結論
 
 Python で **HTML を Markdown に変換**する完全なプロダクション向け手順を示し、Aspose.HTML を使った **HTML URL を Markdown に変換** と **Python で HTML を Markdown に変換** の流れを段階的に解説しました。コードはそのまま動作し、オプションの意味も理解できたはずです。ぜひ自分のページで試し、デモ URL を社内 Wiki に置き換えて機能リストを調整し、Markdown が生成される様子を確認してください。問題が出たら `ResourceHandlingOptions` の設定を見直すのが鍵です。
@@ -248,8 +242,3 @@ Python で **HTML を Markdown に変換**する完全なプロダクション�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

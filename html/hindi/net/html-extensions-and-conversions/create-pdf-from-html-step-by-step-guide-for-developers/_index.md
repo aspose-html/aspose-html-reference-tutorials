@@ -24,10 +24,6 @@ title: HTML से PDF बनाएं – डेवलपर्स के ल�
 url: /hi/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपको **HTML से PDF बनाना** पड़ा है लेकिन सही API कॉल्स का पता नहीं था? आप अकेले नहीं हैं। चाहे आप एक रिपोर्टिंग डैशबोर्ड, इनवॉइस जेनरेटर, या स्टैटिक साइट एक्सपोर्टर बना रहे हों, HTML को PDF में बदलना आधुनिक वेब‑सेंटरिक ऐप्स के लिए अक्सर आवश्यक होता है।
@@ -199,8 +195,3 @@ using (var pdfReader = new PdfReader(outputPath))
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई अजीब समस्या मिले, तो नीचे कमेंट करें या लाइब्रेरी के GitHub इश्यूज़ पेज़ देखें। कम्युनिटी अक्सर ऐसे ट्यूनिंग शेयर करती है जो **html to pdf conversion** को और भी स्मूद बनाते हैं।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

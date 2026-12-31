@@ -23,10 +23,6 @@ title: Jak osadzić obrazy w HTML w PDF przy użyciu Aspose – przewodnik Java
 url: /pl/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak osadzić obrazy w HTML do PDF przy użyciu Aspose – przewodnik Java
 
 Zastanawiałeś się kiedyś **jak osadzić obrazy** podczas konwersji HTML do PDF w Javie? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy ich HTML odwołuje się do obrazów znajdujących się wewnątrz pliku JAR lub na prywatnym serwerze, a konwersja kończy się pustymi miejscami. Dobra wiadomość? Aspose HTML for Java pozwala podłączyć **custom resource handler**, dzięki czemu każdy obraz, CSS czy skrypt może być rozwiązany dokładnie tak, jak potrzebujesz.
@@ -270,10 +266,3 @@ Jeśli czujesz się komfortowo z tą konfiguracją, kolejne logiczne kroki to:
 Miłego kodowania i niech Twoje PDF‑y zawsze wyglądają dokładnie tak, jak je zaprojektowałeś!  
 
 ---  
-
-![how to embed images example](placeholder.png "jak osadzić obrazy w konwersji PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

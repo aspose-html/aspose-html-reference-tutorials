@@ -49,10 +49,6 @@ title: 取得頁面標題 java – 設定 Java sandbox 中的 device pixel ratio
 url: /zh-hant/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得頁面標題 Java – 在 Java 沙盒教學中設定裝置像素比
 
 曾經需要在 Java 中測試響應式網站時 **set device pixel ratio** 嗎？你並不是唯一遇到這個問題的人。許多開發者會遇到這樣的情況：頁面在桌面上看起來完美，卻在高 DPI 手機上崩潰。好消息是？使用 Aspose.HTML 的沙盒，你可以直接在 Java 程式碼中模擬 iPhone X（或任何裝置）——無需瀏覽器。
@@ -218,8 +214,6 @@ A: 每個 `Sandbox` 實例都是獨立的，但若在多執行緒間共享同一
 
 ## 視覺概覽
 
-![顯示在行動沙盒中設定裝置像素比的圖示](https://example.com/images/sandbox-diagram.png "設定裝置像素比圖示")
-
 [顯示在行動沙盒中設定裝置像素比的圖示](https://example.com/images/sandbox-diagram.png "設定裝置像素比圖示")
 
 *上圖說明了從配置 `SandboxOptions`（包括 **set screen width height** 與 **set device pixel ratio**）到載入 URL 並擷取標題的整體流程。*
@@ -243,10 +237,3 @@ A: 每個 `Sandbox` 實例都是獨立的，但若在多執行緒間共享同一
 - [取得 HTML 標題 Java 在沙盒中使用螢幕寬度渲染頁面](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [建立 Aspose Html 沙盒完整 Java 指南](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [在 Java 中設定裝置像素比完整指南](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

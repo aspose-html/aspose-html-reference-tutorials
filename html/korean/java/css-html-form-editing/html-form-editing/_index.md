@@ -95,10 +95,6 @@ url: /ko/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 양식 제출 Java – 편집, 제출 및 Aspose.HTML for Java를 사용한 양식 제출 확인
 
 ## 소개
@@ -267,19 +263,12 @@ A: `result.isSuccess()`가 `false`를 반환합니다; `result.getStatusCode()`�
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 24.10 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-09  
+**테스트 환경:** Aspose.HTML for Java 24.10 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [양식 제출 확인 - Aspose.HTML for Java를 사용한 HTML 양식 편집 및 제출](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose HTML 양식 자동 채우기 - Aspose.HTML for Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS 및 HTML 양식 편집 - Aspose.HTML for Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

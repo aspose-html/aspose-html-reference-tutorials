@@ -19,10 +19,6 @@ title: C#'de HTML'yi ZIP Olarak Kaydet – Tam Adım Adım Rehber
 url: /tr/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP olarak kaydet – Tam Adım‑Adım Kılavuz
 
 Hiç **HTML'yi ZIP olarak kaydet**meniz gerekti, ama hangi API çağrısının işe yarayacağını bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, bir HTML sayfasını CSS'i, görüntüleri ve diğer varlıklarıyla tek bir arşive paketlemeye çalışırken bir engelle karşılaşıyor. İyi haber? Aspose.HTML for .NET ile sadece birkaç satır kodla **HTML'yi ZIP'e dönüştürebilirsiniz**—manuel dosya sistemi işlemlerine gerek kalmadan.
@@ -229,8 +225,3 @@ Deneyin—kendi HTML dosyalarınızı `Resources` klasörüne koyun, konsol uygu
 - Bir klasördeki birden fazla HTML dosyasının toplu dönüşümünü otomatikleştirmek.
 
 Sorularınız mı var ya da tuhaf bir kenar durumuyla mı karşılaştınız? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

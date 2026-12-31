@@ -32,10 +32,9 @@ schemas:
   - answer: Absolutely. Aspose.HTML is a pure‑Java library; it does not require a
       display server or browser engine.
     question: Does this approach work on headless servers?
-  - answer: 'Selenium drives a real browser, which is heavyweight and harder to sandbox.
+  - answer: Selenium drives a real browser, which is heavyweight and harder to sandbox.
       Aspose.HTML renders HTML directly in memory, giving you deterministic performance
-      and easier security controls like **disable external images**. --- ## Conclusion
-      You now have a solid, end‑to‑end recipe for **disabling exter'
+      and easier security controls like **disable external images**.
     question: How does this differ from using Selenium or Puppeteer?
   type: FAQPage
 tags:
@@ -45,10 +44,6 @@ tags:
 title: Java로 웹페이지를 PNG로 렌더링할 때 외부 이미지 비활성화
 url: /ko/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java에서 웹페이지를 PNG로 렌더링할 때 외부 이미지 비활성화하기
 
@@ -244,8 +239,3 @@ A: Selenium은 실제 브라우저를 구동하므로 무겁고 샌드박싱이 
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [CSS 편집 방법 - Aspose.HTML for Java를 이용한 고급 외부 CSS 편집](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

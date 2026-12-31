@@ -50,10 +50,6 @@ title: Cómo convertir SVG a PNG en Java con Aspose HTML
 url: /es/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir SVG a PNG en Java con Aspose HTML
 
 Si necesitas **convertir SVG a PNG** rápidamente mientras mantienes los bordes nítidos del vector, estás en el lugar correcto. En muchos proyectos web y móviles, los íconos SVG son perfectos para la escalabilidad, pero los sistemas posteriores a menudo requieren formatos de mapa de bits como PNG o JPEG para correo electrónico, PDFs o navegadores heredados. Aspose.HTML para Java hace que esta transformación sea muy sencilla, permitiéndote controlar **ajustes de calidad JPEG**, redimensionar al vuelo y procesar por lotes hojas de sprites completas.
@@ -264,29 +260,34 @@ Una licencia de evaluación gratuita funciona para desarrollo y pruebas. Para de
 
 ## Preguntas frecuentes
 
-**Q: Can I use this code in a Spring Boot application?**  
+**Q: Can I use this code in a Spring Boot application?**
+
 **Q: ¿Puedo usar este código en una aplicación Spring Boot?**  
-**A:** Yes. The same `Converter` calls work inside any Java runtime, including Spring Boot services or command‑line tools.  
+Yes. The same `Converter` calls work inside any Java runtime, including Spring Boot services or command‑line tools.  
 **A:** Sí. Las mismas llamadas a `Converter` funcionan en cualquier entorno Java, incluidas los servicios Spring Boot o herramientas de línea de comandos.
 
-**Q: Does Aspose.HTML support SVG animation?**  
+**Q: Does Aspose.HTML support SVG animation?**
+
 **Q: ¿Aspose.HTML soporta animación SVG?**  
-**A:** The library rasterizes the first frame of animated SVGs; it does not output animated PNG or GIF directly.  
+The library rasterizes the first frame of animated SVGs; it does not output animated PNG or GIF directly.  
 **A:** La biblioteca rasteriza el primer fotograma de SVG animados; no genera PNG o GIF animados directamente.
 
-**Q: What is the maximum SVG size Aspose.HTML can handle?**  
+**Q: What is the maximum SVG size Aspose.HTML can handle?**
+
 **Q: ¿Cuál es el tamaño máximo de SVG que Aspose.HTML puede manejar?**  
-**A:** It can process SVGs up to 10 MB and 5000 × 5000 px without running out of memory, thanks to its streaming architecture.  
+It can process SVGs up to 10 MB and 5000 × 5000 px without running out of memory, thanks to its streaming architecture.  
 **A:** Puede procesar SVGs de hasta 10 MB y 5000 × 5000 px sin quedarse sin memoria, gracias a su arquitectura de transmisión.
 
-**Q: How do I change the background color of the generated PNG?**  
+**Q: How do I change the background color of the generated PNG?**
+
 **Q: ¿Cómo cambio el color de fondo del PNG generado?**  
-**A:** Set `ImageSaveOptions.setBackgroundColor(java.awt.Color.WHITE)` before calling the save method.  
+Set `ImageSaveOptions.setBackgroundColor(java.awt.Color.WHITE)` before calling the save method.  
 **A:** Configura `ImageSaveOptions.setBackgroundColor(java.awt.Color.WHITE)` antes de llamar al método de guardado.
 
-**Q: Is there a way to embed metadata (e.g., author) into the PNG?**  
+**Q: Is there a way to embed metadata (e.g., author) into the PNG?**
+
 **Q: ¿Hay forma de incrustar metadatos (p. ej., autor) en el PNG?**  
-**A:** Yes, use `PngOptions.setMetadata(...)` to attach custom key‑value pairs.  
+Yes, use `PngOptions.setMetadata(...)` to attach custom key‑value pairs.  
 **A:** Sí, usa `PngOptions.setMetadata(...)` para adjuntar pares clave‑valor personalizados.
 
 ---
@@ -306,9 +307,6 @@ Hemos cubierto **cómo convertir SVG a PNG** (y JPEG) usando la biblioteca **Asp
 ---
 
 ![Illustration of SVG to PNG conversion process – how to convert svg](image.png "ilustración de cómo convertir svg")
-
-
-
 
 ---
 
@@ -363,11 +361,3 @@ java -cp ".:libs/*" SvgToPngAndJpeg
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/java/configuring-environment/use-message-handlers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

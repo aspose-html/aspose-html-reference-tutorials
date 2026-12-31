@@ -24,10 +24,6 @@ title: Como deixar o título em negrito com CSS e C# – Guia completo passo a p
 url: /pt/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como deixar o título em negrito – Guia completo para CSS & C#
 
 Já se perguntou **como deixar o título em negrito** em uma página web sem ter que vasculhar documentos intermináveis? Você não está sozinho. A maioria dos desenvolvedores se depara com esse problema quando precisam de um ajuste visual rápido, especialmente quando estão combinando HTML, CSS e um pouco de C# para controlar a interface.
@@ -287,8 +283,3 @@ Negrito e itálico são pistas visuais, não semânticas. Para leitores de tela,
 ## Conclusão
 
 Cobrimos tudo o que você precisa saber sobre **como deixar o título em negrito** e **como aplicar itálico**, além do truque para **aplicar negrito e itálico** juntos e **definir o peso da fonte do título** programaticamente a partir de C#. Usando uma pequena página HTML, um host WinForms WebView2 e algumas chamadas `ExecuteScriptAsync`,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

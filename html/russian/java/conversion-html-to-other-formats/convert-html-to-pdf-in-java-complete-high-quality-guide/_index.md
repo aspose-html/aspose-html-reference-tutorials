@@ -50,10 +50,6 @@ title: Преобразование HTML в PDF на Java – полное ру
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-high-quality-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF на Java – Полное руководство высокого качества
 
 Когда‑нибудь вам нужно было **преобразовать HTML в PDF**, но вы беспокоитесь, что результат будет размытым или шрифт будет отсутствовать? Вы не одиноки. Независимо от того, превращаете ли вы веб‑отчет в печатный счёт или архивируете пост блога для соответствия требованиям, получение чёткого, профессионального PDF имеет значение.
@@ -232,8 +228,3 @@ public class PdfConversionExample {
 - [Как конвертировать HTML в PDF Java — установить поля страницы с Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Как использовать Aspose.HTML для настройки шрифтов при конвертации HTML‑в‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Создать PDF из HTML — установить пользовательскую таблицу стилей в Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

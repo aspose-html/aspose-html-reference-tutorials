@@ -47,10 +47,6 @@ title: HTML-Element nach Klasse in Java auswählen – Vollständige Anleitung
 url: /de/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑Element nach Klasse in Java auswählen – Komplett‑Anleitung
 
 Haben Sie schon einmal **ein HTML‑Element nach Klasse in Java auswählen** müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – vielen Entwicklern begegnet dieses Problem beim Erstellen von Scrapers, beim Testen von UI‑Komponenten oder beim Generieren von Berichten aus statischen Seiten. In diesem Walkthrough laden wir eine HTML‑Datei, parsen das Dokument und **extrahieren die CSS‑Farbeigenschaft** eines Ziel‑Elements – alles mit reinem Java‑Code.
@@ -301,14 +297,8 @@ Computed color: rgb(34, 34, 34)
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#로 HTML에서 굵게와 기울임을 결합하기 – 완전 가이드
 url: /ko/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 굵게와 기울임을 결합하기 – C# 완전 가이드
 
 동적으로 이메일이나 보고서를 생성할 때 **굵게와 기울임을 결합**해야 하는 상황을 겪어본 적 있나요? 혼자만 그런 것이 아닙니다—많은 개발자들이 이 문제에 부딪히곤 합니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose.HTML 라이브러리만 있으면 문서에 굵게‑기울임 폰트 스타일을 적용하고 **수정된 HTML을 저장**할 수 있다는 점입니다.
@@ -38,8 +34,6 @@ url: /ko/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 - 텍스트 편집기 또는 IDE (Visual Studio, VS Code, Rider 등)  
 
 다른 의존성은 없습니다. 이미 프로젝트가 있다면 NuGet 패키지만 추가하면 바로 시작할 수 있습니다.
-
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
 
 *Image alt text: combine bold and italic*
 
@@ -190,8 +184,3 @@ class Program
 다음 단계는 무엇인가요? `WebFontStyle`의 다른 값—`Underline`, `StrikeThrough` 혹은 사용자 정의 CSS 클래스—을 실험해 보며 스타일링 툴킷을 확장해 보세요. 또한 Aspose.HTML의 이미지 처리나 PDF 변환 기능을 활용해 같은 스타일 문서를 즉시 PDF로 변환하는 방법도 탐구해 볼 수 있습니다.
 
 궁금한 점이나 까다로운 사례가 있나요? 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

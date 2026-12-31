@@ -25,10 +25,6 @@ title: Java'da Hesaplanmış Stili Nasıl Alırsınız – Tam Aspose.HTML Örne
 url: /tr/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Hesaplanmış Stili Nasıl Alırsınız – Tam Aspose.HTML Örneği
 
 Sunucu tarafında HTML ayrıştırırken bir öğenin **hesaplanmış stilini nasıl alacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok Java geliştiricisi, son, tarayıcı‑hesaplamalı CSS değerlerine (ekranda görünen tam `color` gibi) ihtiyaç duyduklarında bu engelle karşılaşıyor.  
@@ -191,8 +187,3 @@ Denemekten çekinmeyin: farklı seçiciler deneyin, `font-size` veya `margin` gi
 * Daha karmaşık sorgular için **DOM traversal** yöntemlerini (`children`, `parentElement`) keşfedin.  
 
 Sorularınız mı var ya da çözemediğiniz karmaşık bir stil sayfası mı var? Aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

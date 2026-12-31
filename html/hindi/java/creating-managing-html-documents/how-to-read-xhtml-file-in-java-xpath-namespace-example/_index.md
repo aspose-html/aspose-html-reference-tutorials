@@ -24,10 +24,6 @@ title: जावा में XHTML फ़ाइल कैसे पढ़ें
 url: /hi/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में XHTML फ़ाइल पढ़ना – XPath नेमस्पेस उदाहरण
 
 क्या आपको कभी **XHTML फ़ाइल पढ़नी** और उससे हर लिंक निकालनी पड़ी, लेकिन XML नेमस्पेस आपको परेशान कर रहा था? आप अकेले नहीं हैं। वेब‑स्क्रैपिंग और दस्तावेज़ प्रोसेसिंग के अपने दैनिक काम में, `xmlns` एट्रिब्यूट से टकराना एक सामान्य बाधा है—विशेषकर जब आप सिर्फ `href` मानों की तेज़ सूची चाहते हैं।  
@@ -235,10 +231,3 @@ System.out.println(resolved);
 - **JUnit** का उपयोग करके यूनिट टेस्ट जोड़ें ताकि यह सत्यापित हो सके कि आपका XPath अभिव्यक्ति अपेक्षित लिंक संख्या लौटाता है।  
 
 कोडिंग का आनंद लें, और नेमस्पेस आपको धीमा न होने दें!  
-
-![डायग्राम जो दिखाता है कि Java प्रोग्राम कैसे XHTML फ़ाइल पढ़ता है, नेमस्पेस‑अवेयर XPath लागू करता है, और href मान प्रिंट करता है – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "XHTML फ़ाइल कैसे पढ़ें")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

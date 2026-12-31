@@ -52,10 +52,6 @@ title: How to save SVG as PNG in Python – step‑by‑step guide
 url: /python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save SVG as PNG in Python – step‑by‑step guide
 
 If you need to **save SVG as PNG** quickly, this guide gives you a complete, runnable solution. You’ll see how to **convert SVG to PNG**, set optional export parameters, and run the script on any platform that supports Python.  
@@ -80,7 +76,7 @@ The tutorial covers everything from installing the required library to verifying
 Install the library with pip before you start:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** If you prefer a lighter dependency, `cairosvg` also offers `svg2png`, but the API shown here matches the original snippet and works for both simple and complex SVGs.
@@ -238,17 +234,10 @@ By mastering the **save svg as png** workflow, you can automate asset pipelines,
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Convert SVG to PNG in Python – Complete Step‑by‑Step Guide](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

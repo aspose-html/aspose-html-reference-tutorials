@@ -58,10 +58,6 @@ title: Anpassad resurshanterare i C# – Hur man skapar ZIP av HTML
 url: /sv/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassad resurs‑hanterare i C# – Hur man skapar ZIP av HTML
 
 Har du någonsin undrat hur man skapar en **custom resource handler** som förvandlar ett HTML‑dokument till en prydlig ZIP‑fil? Du är inte ensam. Många utvecklare stöter på problem när de måste paketera en HTML‑sida tillsammans med dess CSS, bilder och skript för offline‑användning. Den goda nyheten? Med Aspose.HTML kan du göra det på bara några rader C#‑kod – och du får full kontroll över var varje resurs hamnar.
@@ -282,8 +278,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man sparar HTML i C# – Komplett guide med en anpassad resurs‑hanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Skapa HTML från sträng i C# – Guide för anpassad resurs‑hanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Hur man zippar HTML i C# – Spara HTML till ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

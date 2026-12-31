@@ -61,10 +61,6 @@ title: Hoe een HTML-sjabloon om te zetten naar een definitieve pagina met Java e
 url: /nl/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑template converteren met Java – volledige programmeergids
 
 Als je een **HTML‑template** moet omzetten naar een kant‑klaar pagina, laat deze gids je precies zien hoe. Je ziet hoe je JSON‑gegevens in Java laadt, deze samenvoegt met een HTML‑bestand, en uiteindelijk **het geconverteerde HTML‑bestand** opslaat op schijf. De aanpak werkt voor e‑mailinhoud, rapporten of elke dynamische webinhoud die je on‑the‑fly genereert.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

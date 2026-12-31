@@ -20,10 +20,6 @@ title: استخراج النص من HTML في جافا – دليل برمجي �
 url: /ar/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من HTML في جافا – دليل برمجة كامل
 
 هل احتجت يومًا إلى **extract text from HTML** لكن لم تكن متأكدًا أي مكتبة ستعطيك نتيجة نظيفة وموثوقة؟ لست وحدك—معظم مطوري جافا يبدأون بالبحث في جوجل عن “extract text from html” وينتهي بهم الأمر بالتعامل مع تعبيرات regex هشة أو متصفحات ثقيلة.  
@@ -216,8 +212,3 @@ Products containing "Pro":
 استخراج النص من HTML لا يجب أن يكون مهمة شاقة. من خلال **loading the HTML document Java** باستخدام Aspose.HTML والاستفادة من XPath، ستحصل على حل مختصر وقابل للصيانة يتوسع من مقتطف صغير إلى استخراج بيانات على مستوى المؤسسة. جرّبه، عدّل XPath ليناسب بنية HTML الخاصة بك، وسترى مدى السرعة التي يمكنك بها تحويل صفحات الويب الفوضوية إلى بيانات نظيفة قابلة للاستخدام.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

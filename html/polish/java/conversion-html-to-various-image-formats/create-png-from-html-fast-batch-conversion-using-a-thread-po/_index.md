@@ -23,10 +23,6 @@ title: Utwórz PNG z HTML – szybka konwersja wsadowa przy użyciu puli wątkó
 url: /pl/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PNG z HTML – Szybka konwersja wsadowa przy użyciu puli wątków
 
 Czy kiedykolwiek potrzebowałeś **utworzyć PNG z HTML**, ale proces wydawał się bolesnie wolny? Nie jesteś jedyny — programiści często napotykają problem, gdy mają dziesiątki stron do rasteryzacji. Dobre wieści są takie, że przy kilku linijkach Javy i potężnej bibliotece Aspose.HTML możesz **konwertować HTML na PNG** równolegle, dramatycznie **przyspieszyć konwersję** i **konwertować pliki HTML wsadowo** bez pisania własnego silnika przetwarzania obrazów.
@@ -228,8 +224,3 @@ Gotowy na kolejny krok? Spróbuj dodać interfejs wiersza poleceń, aby użytkow
 Szczęśliwego kodowania i niech Twoje konwersje zawsze kończą się, zanim kawa ostygnie! 
 
 ![create png from html illustration](image.png "Diagram showing parallel conversion pipeline for creating PNG from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

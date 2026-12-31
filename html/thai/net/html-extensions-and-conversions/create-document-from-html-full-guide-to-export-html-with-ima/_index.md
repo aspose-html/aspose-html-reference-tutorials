@@ -59,10 +59,6 @@ title: สร้างเอกสารจาก HTML – คู่มือเ
 url: /th/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสารจาก HTML – การสอนแบบครบถ้วน
 
 เคยต้องการ **create document from HTML** แต่ไม่แน่ใจว่าจะทำให้รูปภาพอยู่ด้วยกันอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การแปลงเว็บเป็นเอกสาร รูปภาพมักหายไป ทำให้หน้าเว็บเสียหายและไม่เหมือนต้นฉบับเลย  
@@ -304,8 +300,3 @@ Happy coding!
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

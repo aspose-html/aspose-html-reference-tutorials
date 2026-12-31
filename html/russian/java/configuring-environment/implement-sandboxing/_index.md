@@ -81,10 +81,6 @@ url: /ru/java/configuring-environment/implement-sandboxing/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF из HTML с помощью Aspose.HTML для Java – Песочница
 
 ## Введение
@@ -226,20 +222,12 @@ A: Конечно — Aspose.HTML для Java также поддерживае�
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-23  
+**Тестировано с:** Aspose.HTML for Java 24.12 (latest)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Конвертация HTML в PDF Java — настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Конвертация HTML в PDF — выполнение веб‑запросов в Aspose.HTML для Java](/html/java/message-handling-networking/web-request-execution/)
 - [Создание PDF из HTML — установка пользовательской таблицы стилей в Aspose.HTML для Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

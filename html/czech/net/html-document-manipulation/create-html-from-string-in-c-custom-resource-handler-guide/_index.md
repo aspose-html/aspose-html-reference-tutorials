@@ -23,10 +23,6 @@ title: Vytvořte HTML ze řetězce v C# – Průvodce vlastním handlerem zdroj�
 url: /cs/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML ze řetězce v C# – Průvodce vlastním manipulátorem zdrojů
 
 Už jste někdy potřebovali **create html from string** v .NET aplikaci, ale nebyli jste si jisti, jak zachytit výstup bez zápisu do dočasného souboru? Nejste v tom sami. V mnoha automatizačních scénářích budete chtít **convert html to string**, přenést jej přímo do paměťového bufferu a možná **output html console** pro ladění.  
@@ -42,8 +38,6 @@ V tomto průvodci projdeme kompletním, end‑to‑end řešením, které použ�
 - Rychlý způsob, jak **output html console** pro rychlé ověření.  
 
 Žádné externí služby, žádný souborový I/O, jen čistý C# kód, který můžete vložit do libovolné konzolové nebo ASP.NET aplikace.
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *Image alt text: Příklad vytvoření HTML ze řetězce zobrazující úryvek kódu a výstup do konzole.*
 
@@ -235,8 +229,3 @@ Probrali jsme celý životní cyklus převodu surového HTML úryvku na tisknute
 Vyzkoušejte to ve svém dalším mikroservisu, jednotkovém testu nebo rychlém skriptu. Vzor je škálovatelný, výkonný a udržuje kódovou základnu přehlednou.  
 
 Pokud jste narazili na problémy nebo máte nápady na rozšíření, zanechte komentář níže. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

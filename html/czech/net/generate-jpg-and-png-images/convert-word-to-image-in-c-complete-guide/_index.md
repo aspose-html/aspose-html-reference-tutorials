@@ -23,10 +23,6 @@ title: Převod Wordu na obrázek v C# – kompletní průvodce
 url: /cs/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word to Image in C# – Complete Guide
 
 Už jste někdy potřebovali **převést Word na obrázek**, ale nebyli jste si jisti, které API volání použít? Nejste v tom sami; mnoho vývojářů narazí na tento problém při generování náhledových miniatur dokumentů. Dobrá zpráva? Několika řádky C# můžete vykreslit stránku DOCX do ostrého PNG, povolit hintování glyfů pro ostřejší text a použít antialiasing pro vyhlazení hran. Tento tutoriál ukazuje přesně *jak vykreslit docx* soubory, *jak použít hinting* a *aplikovat antialiasing na obrázek*, takže můžete *exportovat word page png* bez problémů.
@@ -200,8 +196,3 @@ Právě jste se naučili kompletní, produkčně připravený způsob, jak **con
 Vyzkoušejte to ve svém dalším projektu – ať už budujete systém pro správu dokumentů, preview službu nebo reporting dashboard, tento vzor vám ušetří nespočet hodin UI práce. Máte otázky nebo chcete sdílet, jak jste pipeline přizpůsobili? Zanechte komentář níže; rád pomohu.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

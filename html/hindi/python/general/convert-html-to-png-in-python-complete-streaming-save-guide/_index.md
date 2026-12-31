@@ -29,10 +29,6 @@ title: Python में HTML को PNG में बदलें – पूर�
 url: /hi/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML को PNG में बदलें – पूर्ण Streaming Save गाइड
 
 क्या आपने कभी **Python में HTML को PNG में कैसे बदलें** इस बारे में सोचा है, बिना डिस्क पर अस्थायी फ़ाइल बनाए? इस ट्यूटोरियल में हम आपको **HTML को PNG में बदलने** के सटीक चरणों से परिचित कराएँगे, जिसमें streaming‑save फ़ीचर का उपयोग किया गया है, ताकि आप **PNG को फ़ाइल में लिखें** जल्दी और साफ़‑सुथरे तरीके से कर सकें। चाहे आप एक बड़े रिपोर्ट पेज को इमेज में बदल रहे हों या वेब प्रीव्यू के लिए थंबनेल चाहिए, यह तकनीक किसी भी आकार के HTML दस्तावेज़ के लिए काम करती है।
@@ -56,7 +52,7 @@ url: /hi/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 **HTML को PNG में बदलने** से पहले हमें एक ऐसी लाइब्रेरी चाहिए जो HTML रेंडरिंग को समझे और रास्टर इमेज आउटपुट दे सके। इस उदाहरण में हम **Aspose.HTML for Python via .NET** का उपयोग करेंगे, जो `Converter` क्लास के साथ बिल्ट‑इन streaming सपोर्ट प्रदान करता है।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** यदि आप सीमित वातावरण (जैसे AWS Lambda) में हैं, तो एक हल्की Docker इमेज का उपयोग करने पर विचार करें जिसमें पहले से ही नेटिव डिपेंडेंसीज़ हों। यह बाद में रनटाइम एरर्स से बचाता है।
@@ -218,8 +214,3 @@ file YOUR_DIRECTORY/huge-page.png
 - [Aspose का उपयोग करके HTML को PNG में रेंडर करने का चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML to PNG Java - Aspose.HTML के साथ HTML को PNG में बदलें](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose के साथ HTML को PNG में रेंडर करने का पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

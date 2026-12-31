@@ -22,10 +22,6 @@ title: วิธีดึงสไตล์ใน Java – ค้นหาอง
 url: /th/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึงสไตล์ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to get style** ขององค์ประกอบ DOM เมื่อคุณทำงานกับ Java หรือไม่? บางทีคุณอาจกำลังสร้างเว็บ‑สคราเปอร์, ตัวสร้าง PDF, หรือแค่ต้องการตรวจสอบรูปลักษณ์ของหน้าเว็บ ในกรณีนั้นคุณมาถูกที่แล้ว บทแนะนำนี้จะแสดงให้คุณเห็น **how to get style** ด้วย Aspose.HTML ตั้งแต่การโหลดไฟล์ HTML ไปจนถึงการอ่านสีพื้นหลังของ `<div>` เฉพาะ
@@ -187,8 +183,3 @@ java -cp ".:path/to/aspose-html.jar" ComputedStyleDemo
 - **Multiple CSS files** – Aspose.HTML จะโหลดไฟล์สไตล์ชีตภายนอกที่อ้างอิงผ่านแท็ก `<link>` โดยอัตโนมัติ เพียงตรวจสอบว่าเส้นทาง `href` สามารถเข้าถึงได้จากระบบไฟล์หรือ URL  
 - **Inline vs. External** – แอตทริบิวต์ `style` แบบอินไลน์มีความสำคัญสูงกว่า แต่สไตล์ที่คำนวณแล้วได้พิจารณาการ cascade แล้วอยู่แล้ว ดังนั้นคุณไม่จำเป็นต้องเขียนตรรกะเพิ่มเติม  
 - **Transparency handling** – If the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Konwertowanie HTML do PDF w Javie – Przewodnik po równoległej puli w�
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do PDF w Javie – Przewodnik po równoległym puli wątków  
 
 Zastanawiałeś się kiedyś, jak **konwertować HTML do PDF** bez blokowania interfejsu użytkownika lub czekania, aż każdy plik zakończy się kolejno? Nie jesteś sam. W wielu scenariuszach korporacyjnych mamy dziesiątki raportów, faktur lub stron marketingowych, które muszą jednocześnie stać się PDF‑ami, a wykonywanie tego sekwencyjnie po prostu nie jest wydajne.  
@@ -288,8 +284,3 @@ Masz teraz sprawdzony przepis na **konwertowanie HTML do PDF** w Javie przy uży
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konwertowanie HTML do PDF w Javie – konfigurowanie środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
 - [Konwertowanie HTML do PDF w Javie – przewodnik krok po kroku z ustawieniami rozmiaru strony](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

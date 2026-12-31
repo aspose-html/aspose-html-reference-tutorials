@@ -35,10 +35,6 @@ url: /ar/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية مراقبة DOM باستخدام مراقبي التحولات والمعالجات في Aspose.HTML للـ Java
 
 ## مقدمة
@@ -112,15 +108,8 @@ weight: 23
 **تم الاختبار مع:** Aspose.HTML for Java 24.10  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إضافة عنصر إلى الـ Body باستخدام Aspose.HTML للـ Java مع مراقب تحولات DOM](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [مراقب التحولات المتقدم مع Aspose.HTML للـ Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [استخدام Credential Handler في Aspose.HTML للـ Java](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

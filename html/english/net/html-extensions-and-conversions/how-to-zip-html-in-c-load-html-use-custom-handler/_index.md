@@ -23,10 +23,6 @@ title: How to Zip HTML in C# – Load HTML & Use Custom Handler
 url: /net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML in C# – Full End‑to‑End Guide
 
 Ever wondered **how to zip HTML** while still being able to edit the original file and even render it as an image? Maybe you’re building a reporting tool that needs to bundle a web page with its assets, or you simply want to ship a static site as a single archive. Either way, you’ve landed in the right spot.
@@ -241,10 +237,3 @@ We’ve covered **how to zip HTML** in C# from start to finish: loading an HTML 
 Next steps? Try compressing multiple pages into one archive, or generate PDFs instead of PNGs using the library’s PDF rendering options. You might also explore encrypting the ZIP or adding a manifest file for versioning.
 
 Happy coding, and enjoy the simplicity of bundling web content with C#! 
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

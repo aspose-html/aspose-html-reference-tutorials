@@ -53,10 +53,6 @@ title: C#에서 HTML 저장하기 – 맞춤형 출력 저장을 포함한 완�
 url: /ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 저장하기 – 맞춤형 출력 저장소를 활용한 완전 가이드
 
 C# 애플리케이션에서 **HTML을 저장**하면서 파일이 남거나 스트림이 잠기는 상황을 겪어본 적 있나요? 여러분만 그런 것이 아닙니다. 이메일 템플릿, 실시간 보고서 생성, 혹은 작은 CMS와 같은 많은 프로젝트에서 HTML 문자열이나 파일을 깔끔하고 휴대 가능한 출력물로 변환해야 합니다. 좋은 소식은? Aspose.HTML을 사용하면 손쉽게 처리할 수 있으며, 맞춤형 `ResourceHandler`를 통해 결과가 저장되는 위치를 완전히 제어할 수 있습니다.
@@ -244,8 +240,3 @@ HTMLDocument doc = new HTMLDocument(new MemoryStream(System.Text.Encoding.UTF8.G
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ url: /zh-hant/java/creating-managing-html-documents/load-html-documents-from-fil
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.HTML 載入 HTML 檔案
 
 ## 介紹
@@ -102,31 +98,23 @@ Aspose.HTML for Java 是一套功能強大的函式庫，用於程式化操作 H
 ### 如何購買 Aspose.HTML 的授權？  
 請前往 [Aspose 購買頁面](https://purchase.aspose.com/buy) 取得授權。
 
-## Frequently Asked Questions
-**Q: 可以載入 HTML 字串而非檔案嗎？**  
-A: 可以，您可以使用 `HTMLDocument` 並傳入 `String` 或包含 HTML 標記的 `InputStream`。
+### 可以載入 HTML 字串而非檔案嗎？
+可以，您可以使用 `HTMLDocument` 並傳入 `String` 或包含 HTML 標記的 `InputStream`。
 
-**Q: Aspose.HTML 是否支援 CSS 與 JavaScript 執行？**  
-A: 它會完整解析 CSS 以進行版面計算，但不會執行 JavaScript。如需執行腳本，請使用無頭瀏覽器。
+### Aspose.HTML 是否支援 CSS 與 JavaScript 執行？
+它會完整解析 CSS 以進行版面計算，但不會執行 JavaScript。如需執行腳本，請使用無頭瀏覽器。
 
-**Q: 如何將載入的 HTML 轉換為 PDF？**  
-A: 載入後，使用 `com.aspose.html.rendering.pdf.PdfSaveOptions` 搭配 `document.save()` 方法即可產生 PDF 檔案。
+### 如何將載入的 HTML 轉換為 PDF？
+載入後，使用 `com.aspose.html.rendering.pdf.PdfSaveOptions` 搭配 `document.save()` 方法即可產生 PDF 檔案。
 
-**Q: 載入後可以修改 DOM 嗎？**  
-A: 當然可以。您可以在 `HTMLDocument` 物件上使用標準的 DOM 方法，如 `getElementById`、`createElement`、`appendChild` 等。
+### 載入後可以修改 DOM 嗎？
+當然可以。您可以在 `HTMLDocument` 物件上使用標準的 DOM 方法，如 `getElementById`、`createElement`、`appendChild` 等。
 
-**Q: 大型 HTML 檔案的記憶體考量為何？**  
-A: 對於非常大的檔案，建議使用串流模式載入文件，或調整 JVM 的堆積大小。
+### 大型 HTML 檔案的記憶體考量為何？
+對於非常大的檔案，建議使用串流模式載入文件，或調整 JVM 的堆積大小。
 
 ---
 
 **最後更新：** 2026-05-04  
 **測試環境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

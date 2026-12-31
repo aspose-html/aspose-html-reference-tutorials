@@ -30,10 +30,8 @@ schemas:
   - answer: Yes. The same `Converter` class can target `PdfSaveOptions`, `DocxSaveOptions`,
       and more—just swap the options object.
     question: Does Aspose support other output formats like PDF?
-  - answer: 'Markdown doesn’t have a native concept for CSS, but you can embed HTML
-      snippets inside the Markdown output using `md_opts.embed_css = True`. ## Conclusion
-      We’ve covered **how to use aspose** to perform a clean **convert html to markdown**
-      workflow in Python, demonstrated how to **save html as markdo'
+  - answer: Markdown doesn’t have a native concept for CSS, but you can embed HTML
+      snippets inside the Markdown output using `md_opts.embed_css = True`.
     question: What if I need to preserve CSS classes?
   type: FAQPage
 tags:
@@ -45,10 +43,6 @@ title: Jak použít Aspose k převodu HTML na Markdown v Pythonu – Kompletní 
 url: /cs/python/general/how-to-use-aspose-to-convert-html-to-markdown-in-python-comp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose k převodu HTML na Markdown v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak použít Aspose**, když potřebujete převést webovou stránku na čistý Markdown? Nejste v tom sami. Převod HTML na Markdown v Pythonu může připomínat honbu za pohyblivým cílem—obzvláště pokud chcete výstup ve stylu Git nebo potřebujete **save html as markdown** pro generátor statických stránek.  
@@ -58,7 +52,7 @@ V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje **j
 ## Co budete potřebovat
 
 - Python 3.8 nebo novější (kód funguje také s 3.10+)  
-- balíček `aspose.html` – nainstalujte jej pomocí `pip install aspose-html`  
+- balíček `aspose.html` – nainstalujte jej pomocí `pip install aspose-html-net`  
 - jednoduchý HTML soubor, který chcete převést (nazveme ho `sample.html`)  
 - IDE nebo textový editor (VS Code, PyCharm nebo i prostý `.py` soubor)
 
@@ -216,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

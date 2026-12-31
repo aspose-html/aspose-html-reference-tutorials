@@ -24,10 +24,6 @@ title: top level await példa – Await késleltetés használata JavaScriptben
 url: /hu/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # top level await példa – await delay használata JavaScriptben
 
 Gondolkodtál már azon, hogyan lehet megállítani egy modul végrehajtását anélkül, hogy mindent egy async IIFE‑be csomagolnál? Erre pontosan a **top level await példa** szolgál. Ebben az útmutatóban egy apró weboldalon keresztül mutatjuk be, hogyan használjuk az `await delay javascript`‑et a munka elhalasztásához, majd hogyan hozunk létre egy `increment counter class`‑t, amely a **public class fields javascript**‑et használja. A végére egy teljes, másol‑és‑beilleszthető kódrészletet kapsz, amely bármely modern böngészőben fut.
@@ -164,8 +160,3 @@ A: A számláló maga számára nem, de a statikus blokk kényelmes módja annak
 Innen tovább kísérletezhetsz összetettebb async folyamatokkal, kicserélheted a késleltetést egy valódi API‑hívásra, vagy bővítheted az osztályt további metódusokkal. Ne feledd, a modern JavaScript lehetővé teszi, hogy a modulokat elsőrendű async entitásként kezeld – extra csomagolók nélkül.
 
 Boldog kódolást, és nyugodtan oszd meg a saját változataidat a kommentekben. Ha hasznosnak találtad ezt az útmutatót, oszd meg egy kollégáddal, aki még küzd az async mintákkal!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

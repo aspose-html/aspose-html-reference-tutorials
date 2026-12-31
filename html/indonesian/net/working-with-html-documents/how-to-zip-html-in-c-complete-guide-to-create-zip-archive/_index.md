@@ -25,10 +25,6 @@ title: Cara Mengompres HTML dengan C# – Panduan Lengkap Membuat Arsip ZIP
 url: /id/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meng‑zip HTML di C# – Panduan Lengkap Membuat Arsip ZIP
 
 Pernah bertanya‑tanya **cara meng‑zip HTML** langsung dari aplikasi C# Anda tanpa harus mengekstraknya terlebih dahulu? Anda bukan satu‑satunya. Banyak pengembang mengalami kebuntuan ketika harus mengirimkan sebuah halaman HTML beserta gambar, CSS, dan skripnya sebagai satu paket portabel. Kabar baik? Dengan beberapa baris kode Anda dapat melakukannya—**cara meng‑zip HTML** menjadi sangat mudah.
@@ -243,8 +239,3 @@ J: `ZipArchive` bawaan tidak mendukung enkripsi. Untuk itu Anda memerlukan pusta
 Anda kini memiliki jawaban lengkap dan siap produksi untuk **cara meng‑zip HTML** di C#. Dengan memanfaatkan `ResourceHandler` kustom, Anda dapat **c# create zip archive**, **save html as zip**, dan mencapai **kompresi zip optimal** tanpa pernah menulis ke sistem berkas lebih dari sekali. Pola ini cukup fleksibel untuk menangani situs multi‑halaman, pengecualian selektif, dan skema penamaan khusus—cukup sesuaikan logika handler.
 
 Siap untuk langkah selanjutnya
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

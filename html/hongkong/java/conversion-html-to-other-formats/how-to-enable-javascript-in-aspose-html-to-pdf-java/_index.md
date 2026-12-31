@@ -21,10 +21,6 @@ title: 如何在 Aspose HTML 轉 PDF（Java）中啟用 JavaScript
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-enable-javascript-in-aspose-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML 轉 PDF (Java) 中啟用 JavaScript
 
 你是否曾想過 **如何在使用 Java 將網頁轉成 PDF 時啟用 JavaScript**？也許你有一個即時生成表格的儀表板，或是一個使用客戶端腳本自行驗證的表單。若沒有 JavaScript 支援，轉換器只會直接輸出原始 HTML，導致所有動態內容遺失。
@@ -204,8 +200,3 @@ A: 你可以將自訂的 `ConsoleListener` 附加到轉換選項，以捕捉腳�
 準備好迎接下一個挑戰了嗎？試著轉換多頁網站、探索 PDF 安全功能，或將轉換整合至 Spring Boot 微服務中。啟用 JavaScript、管理逾時與資源處理的相同原則，皆可套用於這些情境。
 
 祝開發順利，願你的 PDF 永遠如你所想般完美呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

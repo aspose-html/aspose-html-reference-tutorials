@@ -65,10 +65,6 @@ title: Kaynak işleme seçenekleriyle kaynak derinliğini sınırlama
 url: /tr/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaynak derinliğini sınırlama ve kaynak işleme seçeneklerini uygulama
 
 Eğer büyük bir HTML dosyasını işlerken **kaynak derinliğini sınırlamanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Eğitim sonunda **kaynak işleme** uygulayarak kaydetme işleminin derinlik sınırına saygı göstermesini ve kontrol dışı işleme yol açmamasını da öğreneceksiniz.
@@ -182,17 +178,10 @@ Bu eklemeler, büyük ölçekli belge iş akışları için tam bir HTML optimiz
 
 Python ile büyük bir HTML belgesini kaydederken **kaynak derinliğini sınırlamayı** ve **kaynak işleme uygulamayı** öğrendiniz. `ResourceHandlingOptions` yapılandırıp bunları `SaveOptions`’a ekleyerek, işlenecek iç içe geçmiş kaynak sayısı üzerinde ince ayar yapabilir, daha hızlı kaydetmeler ve daha küçük çıktı dosyaları elde edebilirsiniz. Farklı derinlik değerleri ve ek `SaveOptions` ile deneyler yaparak davranışı projenizin ihtiyaçlarına göre özelleştirin.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Uruchamianie JavaScript w Javie – Kompletny przewodnik po uruchamianiu 
 url: /pl/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonywanie JavaScript w Javie – kompletny przewodnik po uruchamianiu JS z Javy
 
 Uruchamianie JavaScript po stronie klienta w aplikacji Java kiedyś przypominało chodzenie po linie: jeden nieposłuszny skrypt mógł zawiesić JVM lub ujawnić luki bezpieczeństwa. Dzięki sandboxowi Aspose.HTML otrzymujesz odizolowane środowisko, które ogranicza czas wykonywania, zużycie pamięci i dostęp do systemu plików. W tym samouczku nauczysz się **wczytywać plik HTML w Javie**, bezpiecznie **wywoływać JavaScript z Javy** i pobierać wynik — wszystko przy zachowaniu stabilności i bezpieczeństwa serwera.
@@ -270,11 +266,3 @@ function add(a, b) { return a + b; }
 - [Utwórz kompletny przewodnik po Aspose Html Sandbox w Javie](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Jak włączyć JavaScript w Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Włącz wykonywanie skryptów w Javie – kompletny przewodnik Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

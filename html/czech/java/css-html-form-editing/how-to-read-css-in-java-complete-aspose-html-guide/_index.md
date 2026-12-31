@@ -66,10 +66,6 @@ title: Jak číst CSS v Javě – Kompletní průvodce Aspose.HTML
 url: /cs/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst CSS v Javě – Kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli **jak číst CSS** z HTML souboru při psaní Java kódu? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují programově kontrolovat styly, zejména pokud pracují se staršími stránkami nebo generují dynamické PDF.
@@ -83,8 +79,6 @@ V tomto průvodci vás provedeme načtením HTML dokumentu v Javě, použitím *
 - Jednoduchý HTML soubor (nazveme ho `sample.html`), který obsahuje alespoň jeden prvek s třídou nebo id, který chcete zkontrolovat.  
 
 To je vše — žádné těžké prohlížeče, žádný Selenium, jen čistá Java.
-
-![Screenshot showing a Java IDE loading an HTML file – how to read css](https://example.com/images/java-read-css.png "how to read css in Java example")
 
 ## Jak číst CSS v Javě – Krok za krokem
 
@@ -231,8 +225,3 @@ Každé z těchto rozšíření staví na stejných základních konceptech, kte
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak upravit CSS – Pokročilé externí úpravy CSS s Aspose.HTML pro Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

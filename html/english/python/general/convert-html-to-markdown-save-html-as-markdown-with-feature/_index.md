@@ -48,10 +48,6 @@ title: Convert HTML to Markdown – Save HTML as Markdown with Feature Filtering
 url: /python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Markdown – Save HTML as Markdown with Feature Filtering
 
 Ever wondered how to **convert HTML to Markdown** without pulling in every stray tag? You’re not the only one. Many developers need a clean, lightweight Markdown version of a web page—maybe for static site generators, documentation pipelines, or quick note‑taking. The good news? With a few lines of code you can **save HTML as markdown**, cherry‑picking exactly the elements you care about.
@@ -63,7 +59,7 @@ In this tutorial we’ll walk through the entire process: loading an HTML file, 
 Before we dive in, make sure you have:
 
 - Python 3.9+ (the example uses the Aspose.HTML for Python library, but the concepts apply to any similar API)
-- `aspose.html` package installed (`pip install aspose-html`)
+- `aspose.html` package installed (`pip install aspose-html-net`)
 - A sample HTML file (we’ll call it `sample.html`) placed in a folder you can reference
 - A text editor or IDE of your choice
 
@@ -225,17 +221,10 @@ We’ve covered everything you need to **convert html to markdown** and **save h
 
 Got questions about *how to convert html* in a specific scenario? Drop a comment below, and let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

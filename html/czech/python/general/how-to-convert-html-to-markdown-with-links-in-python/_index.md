@@ -50,10 +50,6 @@ title: Jak převést HTML na Markdown s odkazy v Pythonu
 url: /cs/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na Markdown s odkazy v Pythonu
 
 Pokud potřebujete **převést HTML na Markdown** rychle, tento průvodce vám ukáže přesné kroky, jak to provést při zachování hypertextových odkazů a struktury odstavců. Také se dozvíte **jak zahrnout odkazy**, aby výsledný markdown zněl přirozeně.  
@@ -69,7 +65,7 @@ V následujících sekcích pokryjeme vše od instalace knihovny po zpracování
 Balíček Aspose.HTML můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolovány.
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat Aspose – Převést HTML na Markdown a extrahovat odkazy](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [Jak exportovat odkazy: Převést HTML na Markdown s Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Převést HTML na Markdown s Aspose – Kompletní průvodce pro Python](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

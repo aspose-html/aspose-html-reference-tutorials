@@ -65,10 +65,6 @@ title: 将 Word 文档转换为 PDF – 清晰文本指南（C#）
 url: /zh/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Word 文档转换为 PDF – 清晰文本指南 (C#)
 
 是否曾经需要**将 Word 文档转换为 PDF**，却惊讶于生成的文本有时看起来有点模糊？你并不孤单。在许多项目中，PDF 在屏幕上看起来还可以，但在高 DPI 显示器或打印时会失去锐度。好消息是，只需在渲染选项中做一个小调整，就能显著提升 PDF 文本的清晰度。
@@ -234,7 +230,6 @@ namespace WordToPdfClearText
 
 还有其他问题或棘手场景？在下方留言，让我们一起排查。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -242,8 +237,3 @@ namespace WordToPdfClearText
 - [使用 Aspose.HTML 将 HTML 转换为 PDF (.NET)](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [使用 Aspose.HTML 将 EPUB 转换为 PDF (.NET)](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [使用 Aspose.HTML 将 SVG 转换为 PDF (.NET)](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

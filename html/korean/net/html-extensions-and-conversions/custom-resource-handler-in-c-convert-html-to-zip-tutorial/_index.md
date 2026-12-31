@@ -23,10 +23,6 @@ title: C# 사용자 정의 리소스 핸들러 – HTML을 ZIP으로 변환하�
 url: /ko/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 리소스 핸들러 – C#에서 HTML을 ZIP으로 변환
 
 원시 HTML을 바로 ZIP 파일로 변환하는 **custom resource handler**가 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 임시 파일을 디스크에 남기지 않고 HTML 페이지와 그 자산들을 번들링해야 할 때 벽에 부딪힙니다. 좋은 소식은? Aspose.HTML을 사용하면 모든 작업을 메모리에서 수행할 수 있으며, 핵심은 사용자 정의 리소스 핸들러에 있습니다.
@@ -220,10 +216,3 @@ public class HtmlZipController : ControllerBase
 다음 단계가 준비되셨나요? HTML에 CSS와 이미지를 삽입해 보고, 원격 리소스 로딩을 실험하거나, 이 흐름을 Azure Function에 통합해 요청 시 ZIP을 반환하도록 해보세요. 즐거운 코딩 되세요!
 
 --- 
-
-![사용자 정의 리소스 핸들러 워크플로](https://example.com/placeholder-image.png "사용자 정의 리소스 핸들러 워크플로")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

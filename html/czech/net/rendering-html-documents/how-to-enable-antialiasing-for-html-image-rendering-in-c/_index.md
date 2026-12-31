@@ -37,10 +37,6 @@ title: Jak povolit antialiasing při vykreslování HTML obrázku v C#
 url: /cs/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing pro vykreslování HTML obrázků v C#
 
 Pokud potřebujete **how to enable antialiasing** při převodu webového obsahu na bitmapu, tento tutoriál vám poskytne kompletní, připravené řešení. Vysoká kvalita vykreslování obrázků je důležitá, když generujete miniatury, PDF nebo snímky obrazovky, které musí vypadat ostře na jakémkoli displeji. Na konci tohoto průvodce budete schopni renderovat HTML do obrázku s hladkými hranami a bez zubatých artefaktů.
@@ -227,7 +223,7 @@ class Program
         using var bitmap = new Bitmap(outputPath);
         Console.WriteLine($"Width: {bitmap.Width}px, Height: {bitmap.Height}px");
         Console.Write
-
+```
 
 ## Co byste se měli naučit dál?
 
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak renderovat HTML do obrázku v C# – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML na obrázek – Návod – Renderování HTML do PNG v C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

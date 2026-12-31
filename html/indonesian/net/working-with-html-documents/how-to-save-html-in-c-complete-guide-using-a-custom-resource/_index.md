@@ -26,10 +26,6 @@ title: Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber
 url: /id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler
 
 Pernah bertanya-tanya **cara menyimpan HTML** tanpa menyentuh sistem file? Mungkin Anda sedang membangun layanan cloud‑native yang perlu menghasilkan halaman HTML secara dinamis, meng‑zip‑nya, atau mengirimkannya langsung kembali ke klien. Dalam kasus itu, pendekatan hanya‑memori adalah tepat untuk Anda.  
@@ -259,8 +255,3 @@ Pendekatan ini ringan, ramah pengujian, dan sangat cocok untuk arsitektur cloud�
 - Men-stream hasil langsung ke respons HTTP di ASP.NET Core.
 
 Cobalah, sesuaikan handler sesuai kebutuhan, dan biarkan keajaiban memori menyederhanakan pipeline pemrosesan HTML Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

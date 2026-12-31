@@ -53,10 +53,6 @@ tags:
 title: Run JavaScript Asynchronously in Java with CompletableFuture using Aspose HTML
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to run javascript in java with CompletableFuture
 
 Running JavaScript inside a Java application used to mean blocking the UI thread or spawning an external Node process. Today you can **run javascript in java** safely and asynchronously with just a few lines of code. In this tutorial you’ll see how to create a sandboxed `ScriptEngine`, add a non‑blocking delay, and bridge the JavaScript promise to a Java `CompletableFuture`. By the end you’ll have a copy‑and‑paste template that works in any Java project, from desktop tools to micro‑services.
@@ -155,7 +151,6 @@ Now we attach a callback with `thenAccept` to print the result, and we block the
 > **Why we call `get()`:** In a real application you’d probably continue processing elsewhere. Here we block to keep the example self‑contained.
 
 ## Visual overview
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
@@ -231,13 +226,6 @@ A: Yes. Use `scriptEngine.put("myObject", javaObject)` before evaluation; the ob
 
 ## Related Tutorials
 
-[Run JavaScript Asynchronously in Java with CompletableFuture using Aspose HTML]({{< relref "how-to-run-javascript-asynchronously-using-completablefuture" >}})
-[Enable Script Execution in Java – Complete Aspose.HTML Guide]({{< relref "enable-script-execution-in-java-complete-aspose-html-guide" >}})
-[Execute JavaScript in Java – Complete guide to running JS from Java]({{< relref "execute-javascript-in-java-complete-guide-to-running-js-from" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+[Run JavaScript Asynchronously in Java with CompletableFuture using Aspose HTML](./)
+[Enable Script Execution in Java – Complete Aspose.HTML Guide](../enable-script-execution-in-java-complete-aspose-html-guide/)
+[Execute JavaScript in Java – Complete guide to running JS from Java](../execute-javascript-in-java-complete-guide-to-running-js-from/)

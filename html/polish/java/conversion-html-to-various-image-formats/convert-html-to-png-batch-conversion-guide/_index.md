@@ -65,10 +65,6 @@ title: Konwertuj html na png – Przewodnik konwersji wsadowej
 url: /pl/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja html do png – Przewodnik po konwersji wsadowej
 
 Kiedykolwiek potrzebowałeś **convert html to png**, ale miałeś tylko kilka plików w pobliżu? Nie jesteś jedyny — programiści często napotykają ten sam problem przy tworzeniu miniatur, podglądów e‑maili lub automatycznych raportów. Dobra wiadomość jest taka, że przy kilku linijkach Javy i bibliotece Aspose.HTML możesz **save html as png** hurtowo, bez ręcznego klikania.
@@ -76,8 +72,6 @@ Kiedykolwiek potrzebowałeś **convert html to png**, ale miałeś tylko kilka p
 W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które **how to batch convert** dziesiątki stron w ciągu kilku sekund. Po zakończeniu będziesz wiedział, jak **convert multiple html files**, gdzie trafiają pliki PNG oraz co dostosować, jeśli Twoje strony zawierają zewnętrzne zasoby. Bez zbędnych wstępów, tylko praktyczne kroki, które możesz skopiować‑wkleić do własnego projektu.
 
 ---
-
-![Diagram przedstawiający przepływ z folderu HTML → konwertera wsadowego Java → folderu wyjściowego PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "przepływ convert html to png")
 
 *Tekst alternatywny obrazu: diagram ilustrujący, jak convert html to png przy użyciu procesu wsadowego Java.*
 
@@ -296,10 +290,3 @@ Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na dalsze ulepszenia �
 - [Przewodnik po konwersji wsadowej Convert Html To Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Kompletny przewodnik Java Convert Html To Webp z Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Przewodnik po konwersji Convert Html To Pdf w Javie równolegle z stałą pulą wątków](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

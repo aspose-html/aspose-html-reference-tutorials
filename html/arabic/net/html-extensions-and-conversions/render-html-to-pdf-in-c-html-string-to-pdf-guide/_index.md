@@ -30,10 +30,6 @@ title: تحويل HTML إلى PDF في C# – دليل تحويل سلسلة HTM
 url: /ar/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في C# – دليل شامل
 
 هل احتجت يومًا إلى **تحويل HTML إلى PDF** من سلسلة نصية دون الحاجة إلى التعامل مع نظام الملفات؟ لست وحدك. في العديد من سيناريوهات الميكرو‑سيرفيس أو الخوادم‑اللامتناهية (server‑less) عليك إنتاج PDF **دون إنشاء ملف فعلي**، وهنا يصبح **معالج الموارد المخصص** منقذًا.
@@ -270,8 +266,3 @@ Debug PDF saved as debug_output.pdf
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [تحويل SVG إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

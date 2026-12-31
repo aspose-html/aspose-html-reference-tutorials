@@ -49,10 +49,8 @@ schemas:
   - answer: Absolutely. Wrap the `convert_html_to_markdown` call in a loop that iterates
       over `os.listdir()` and filters for `.html` extensions.
     question: Can I convert a whole folder of HTML files at once?
-  - answer: 'Set `resource_opts.embed_images = False`. The converter will emit standard
-      markdown image links pointing to the original files. ## Wrap‑Up We’ve just covered
-      **how to convert HTML to markdown** using Aspose.HTML for Python, and we’ve
-      shown the exact steps to **embed images in markdown** so your docu'
+  - answer: Set `resource_opts.embed_images = False`. The converter will emit standard
+      markdown image links pointing to the original files.
     question: What if I need to keep the original image files instead of embedding
       them?
   type: FAQPage
@@ -64,10 +62,6 @@ tags:
 title: Konvertera HTML till Markdown – Komplett programmeringsguide
 url: /sv/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Konvertera HTML till Markdown – Komplett programmeringsguide
 
@@ -85,7 +79,7 @@ Den goda nyheten? Med några rader Python och Aspose.HTML kan du omvandla vilken
 Om du redan har dem, bra. Om inte, öppna din terminal och kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Det enda kommandot hämtar **Aspose.HTML for Python via .NET**‑biblioteket, som sköter det tunga arbetet bakom kulisserna.
@@ -276,8 +270,3 @@ Prova det, justera alternativen efter ditt projekt, och låt de inbäddade bilde
 - [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

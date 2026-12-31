@@ -20,10 +20,6 @@ title: JavaスレッドでHTMLからPDFを作成する – 完全ガイド
 url: /ja/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java スレッドで HTML から PDF を作成 – 完全ガイド
 
 Ever needed to **create PDF from HTML** but felt stuck watching a single‑threaded conversion crawl? You're not alone. In many web‑app scenarios you have dozens of HTML reports that must become PDFs at lightning speed, and a single conversion thread just won’t cut it.
@@ -288,8 +284,3 @@ public class ParallelPdfConverter {
 > **Tip:** `YOUR_DIRECTORY` を HTML ファイルが存在する絶対パスまたは相対パスに置き換えてください。実際のライブラリを使用する場合は、`Converter.convertHtmlToPdf` を適宜編集すれば完了です。
 
 ## 結論
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

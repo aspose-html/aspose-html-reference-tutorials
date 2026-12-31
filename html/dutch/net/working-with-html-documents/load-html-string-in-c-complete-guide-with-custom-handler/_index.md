@@ -65,10 +65,6 @@ title: HTML-string laden in C# – volledige gids met aangepaste handler
 url: /nl/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-string laden in C# – volledige gids met aangepaste handler
 
 Als je een **html-string** moet laden in een C#-applicatie, laat deze tutorial je precies zien hoe je dat doet en hoe je een **aangepaste handler** maakt voor resource‑beheer. Je leert ook **hoe je een htmldocument opslaat** met **aangepaste resource‑afhandeling**, zodat elke afbeelding, CSS‑bestand of script precies wordt weggeschreven waar je wilt.
@@ -324,8 +320,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

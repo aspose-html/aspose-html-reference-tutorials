@@ -24,10 +24,6 @@ title: Hogyan kapcsoljuk be az antialiasingot a DOCX PNG/JPG formátumba konvert
 url: /hu/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot a DOCX PNG/JPG formátumba konvertálásakor
 
 Gondolkodtál már azon, **hogyan engedélyezzük az antialiasingot**, hogy a konvertált DOCX képek élesek legyenek ahelyett, hogy szaggatottak? Nem vagy egyedül. Sok fejlesztő akad el, amikor Word dokumentumot kell PNG vagy JPG formátumba alakítani, és a vonalak és szöveg elmosódott szélekkel végződik. A jó hír? Néhány C# sorral a durva kimenetet pixel‑tökéletes grafikává alakíthatod—harmadik fél képszerkesztői nélkül.
@@ -253,8 +249,3 @@ class Program
 ## Összegzés
 
 Áttekintettük, **hogyan engedélyezzük az antialiasingot**, amikor **DOCX-et PNG vagy JPG formátumba konvertálunk**, végigmentünk a pontos lépéseken a **convert docx to png**, **convert docx to jpg** esetén, és még a **how to render docx** témakörre is kitértünk egyedi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

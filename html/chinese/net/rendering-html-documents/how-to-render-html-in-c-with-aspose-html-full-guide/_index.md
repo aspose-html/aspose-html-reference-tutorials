@@ -53,10 +53,6 @@ title: 如何在 C# 中使用 Aspose.Html 渲染 HTML – 完整指南
 url: /zh/net/rendering-html-documents/how-to-render-html-in-c-with-aspose-html-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Html 渲染 HTML – 完整指南
 
 如果您需要在 .NET 应用程序中 **how to render html**，本教程将向您展示完整的工作流程。您将看到如何处理 HTML CSS、如何保存 HTML、将 HTML 转换为流，以及如何使用 Aspose.Html 库在 C# 中加载 HTML 文档。
@@ -286,8 +282,6 @@ namespace HtmlRenderDemo
 
 **预期输出**（为简洁起见已截断）：
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源都提供了完整的可运行代码示例和逐步解释。
@@ -295,8 +289,3 @@ namespace HtmlRenderDemo
 - [如何使用 Aspose.Html 保存 HTML – 完整 C# 指南](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [如何使用 Aspose 在 C# 中将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية ضغط HTML بصيغة Zip في C# – دليل معالج ا�
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML في C# – دليل معالج الموارد المخصص
 
 هل تساءلت يومًا **كيفية ضغط HTML** مباشرةً من تطبيق .NET الخاص بك دون لمس نظام الملفات؟ لست وحدك. يحتاج العديد من المطورين إلى تجميع مستند HTML مع موارده—الصور، CSS، السكريبتات—في ملف ZIP واحد لتسهيل النقل أو التخزين.  
@@ -230,8 +226,3 @@ ZIP created – 1234 bytes
 هل أنت مستعد للخطوة التالية؟ جرّب توسيع المعالج لضغط الناتج أكثر باستخدام `System.IO.Compression.GZipStream`، أو دمجه في وحدة تحكم ASP.NET Core تُعيد الـ ZIP مباشرةً إلى المتصفح. السماء هي الحد، والآن لديك الأساس للبناء عليه.
 
 برمجة سعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

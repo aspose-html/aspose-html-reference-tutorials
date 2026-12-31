@@ -53,10 +53,6 @@ title: Πώς να δημιουργήσετε πίνακα από δεδομέν
 url: /el/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πίνακα από δεδομένα με HTML και Handlebars
 
 Αν χρειάζεστε **δημιουργία πίνακα από δεδομένα** σε μια ιστοσελίδα, αυτό το tutorial σας δείχνει ακριβώς πώς. Χρησιμοποιώντας έναν απλό βρόχο Handlebars μπορείτε **να γεμίσετε τον πίνακα από JSON**, να δημιουργήσετε **επαναλαμβανόμενες γραμμές πίνακα**, και να καταλήξετε σε έναν πλήρως **δυναμικό HTML πίνακα** που ενημερώνεται κάθε φορά που αλλάζει η πηγή.
@@ -378,8 +374,3 @@ fetch('/api/persons')
 - [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
 - [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

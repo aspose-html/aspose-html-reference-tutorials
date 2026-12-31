@@ -26,17 +26,11 @@ title: Java’da HTML Sorgulama – Görsel URL’lerini Çıkarma
 url: /tr/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Sorgulama – Görüntü URL’lerini Çıkarma
 
 Hiç **Java’da HTML nasıl sorgulanır** diye merak ettiniz mi ve bir sayfadaki tüm resimleri çekmek istediniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli HTML dosyalarını okumak, resimleri kazımak ve ardından URL’lerle bir şeyler yapmak zorunda kalıyor. Bu öğreticide, **Java’da HTML nasıl sorgulanır** gösteren pratik bir örnek üzerinden ilerleyecek, Java tarzında bir HTML dosyasını okuyacak ve Java‑civarıyla resim URL’lerini elde edeceğiz.
 
 Aspose.HTML for Java'ı kullanacağız, ancak kavramlar—XPath, CSS seçicileri ve bir `NodeList` üzerinde yineleme—herhangi bir DOM kütüphanesine uygulanabilir. Bu rehberin sonunda **görselleri nasıl çıkaracağınızı** rahatça yapabilecek, **NodeList Java üzerinde nasıl yineleme yapılacağını** bilecek ve projenize ekleyebileceğiniz hazır‑kod parçacığına sahip olacaksınız.
-
-![Java’da HTML sorgulama örneği](https://example.com/placeholder.png "Java’da HTML sorgulama")
 
 ---
 
@@ -187,8 +181,3 @@ Bu rehberde, Java’da **HTML nasıl sorgulanır** konusunu baştan sona ele ald
 Kodu kendi kazıma ihtiyaçlarınıza göre uyarlamaktan çekinmeyin—ister başka öznitelikler çekmek, `<a>` etiketlerini işlemek, ister URL’leri bir indiriciye beslemek olsun. Desen aynı kalır: yükle, sorgula, yinele ve uygula.
 
 Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

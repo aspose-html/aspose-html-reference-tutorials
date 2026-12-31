@@ -54,10 +54,6 @@ title: Betűk beágyazása PDF-be – Teljes Java útmutató az Aspose HTML hasz
 url: /hu/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása PDF-be – Teljes Java útmutató az Aspose HTML használatával
 
 Szüksége van **betűtípusok beágyazására PDF-be** HTML Java-val történő konvertálásakor? Jó helyen jár. Akár számlákat, jelentéseket vagy marketing szórólapokat generál, a hiányzó betűtípusok egy kifinomult dokumentumot összezavart szöveggé változtathatnak a címzett gépén. Ebben az útmutatóban végigvezetünk egy tiszta, vég‑ponttól‑vég‑pontig **aspose convert html to pdf** munkafolyamaton, amely garantálja, hogy a betűtípusok ott maradjanak, ahol elhelyeztük.
@@ -218,15 +214,8 @@ Ugyanez a **aspose convert html to pdf** logika érvényes; a betűtípusok beá
 
 ## Teljes működő példa (Minden kód egy helyen)
 
-
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan használja az Aspose.HTML‑t a betűtípusok konfigurálásához HTML‑to‑PDF Java esetén](/html/english/java/configuring-environment/configure-fonts/)
 - [Hogyan konvertáljon HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hogyan ágyazzon be betűtípusokat EPUB‑ról PDF‑re konvertáláskor Java‑ban](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

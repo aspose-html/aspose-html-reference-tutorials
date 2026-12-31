@@ -48,11 +48,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Hur man kör JavaScript i Java med CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man kör javascript i java med CompletableFuture
 
@@ -152,7 +149,6 @@ Nu fäster vi en callback med `thenAccept` för att skriva ut resultatet, och vi
 > **Varför vi anropar `get()`:** I en riktig applikation skulle du sannolikt fortsätta bearbeta någon annanstans. Här blockerar vi för att hålla exemplet självständigt.
 
 ## Visuell översikt
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
@@ -231,11 +227,3 @@ A: Ja. Använd `scriptEngine.put("myObject", javaObject)` före utvärdering; ob
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

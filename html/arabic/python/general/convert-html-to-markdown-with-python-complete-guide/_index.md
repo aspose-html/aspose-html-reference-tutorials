@@ -54,10 +54,8 @@ schemas:
     question: Can I convert multiple HTML files in one go?
   - answer: Swap `MarkdownSaveOptions.Formatter.GIT` with `MarkdownSaveOptions.Formatter.GITHUB`.
     question: What if I need GitHub flavored markdown instead?
-  - answer: 'Aspose offers a 30‑day evaluation license. For production you’ll need
-      a paid license, but the API itself is stable and well‑documented. --- ## Conclusion
-      We’ve just shown you how to **convert HTML to markdown** in Python, leveraging
-      a robust **python html markdown library** and configuring it for **'
+  - answer: Aspose offers a 30‑day evaluation license. For production you’ll need
+      a paid license, but the API itself is stable and well‑documented.
     question: Is there a free tier for Aspose.HTML?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: تحويل HTML إلى Markdown باستخدام بايثون – دليل شامل
 url: /ar/python/general/convert-html-to-markdown-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل HTML إلى Markdown باستخدام Python – دليل شامل
 
@@ -103,7 +97,7 @@ url: /ar/python/general/convert-html-to-markdown-with-python-complete-guide/
 أولًا، تحتاج إلى **مكتبة python html markdown** التي تقوم بعملية التحويل. الحزمة موزعة عبر `pip` وتغلف محرك Aspose.HTML القوي على .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **لماذا هذه الخطوة مهمة:** بدون المكتبة، سيتعين عليك كتابة محلل HTML خاص بك، وهو أمر عرضة للأخطاء ويستغرق وقتًا طويلاً. Aspose يتعامل مع الحالات الخاصة مثل الجداول المتداخلة، الأنماط المضمنة، والعلامات غير الصحيحة مباشرةً.
@@ -310,8 +304,3 @@ python convert_html_to_md.py YOUR_DIRECTORY/input.html YOUR_DIRECTORY/output.md
 - [Markdown إلى HTML Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

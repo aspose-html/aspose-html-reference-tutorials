@@ -23,10 +23,6 @@ title: Save HTML to ZIP in C# – Complete Step‑by‑Step Guide
 url: /net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML to ZIP in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **save HTML to ZIP** but weren’t sure which classes to juggle? You’re not alone—many developers hit the same wall when they want a single archive that contains an HTML page together with every image, CSS, or script it references.  
@@ -268,8 +264,3 @@ Remember to give each HTML file a distinct name inside the zip (`info.FileName` 
 ---
 
 ## Conclusion
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Как применить лицензию Aspose HTML в Python
 url: /ru/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить лицензию Aspose HTML в Python
 
 Если вам нужно **применить лицензию Aspose HTML** в проекте на Python, это руководство покажет вам точно, как это сделать. Вы увидите полностью готовый, исполняемый скрипт, который активирует лицензию Aspose.HTML for .NET, и узнаете, почему каждая строка важна.
@@ -78,7 +74,7 @@ url: /ru/python/general/how-to-apply-aspose-html-license-in-python/
 Перед началом убедитесь, что у вас есть:
 
 - Python 3.8 или новее, установленный в системе.
-- Пакет **Aspose.HTML for .NET**, установленный через `pip install aspose-html`.
+- Пакет **Aspose.HTML for .NET**, установленный через `pip install aspose-html-net`.
 - Действительный файл лицензии Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).
 - Базовое знакомство с системой импорта в Python.
 
@@ -251,17 +247,10 @@ Aspose HTML license applied – ready for use.
 
 Не стесняйтесь адаптировать фрагмент, делиться опытом в комментариях или открывать issue, если столкнётесь с особенностями. Приятного кодинга!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [How to Set Aspose License – Complete Python Guide](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [Configure Aspose HTML Licensing in Python – Complete Guide](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: come interrogare l'HTML in Java – caricare HTML, selettore CSS ed estra
 url: /it/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come interrogare html in Java – Tutorial completo
 
 Ti sei mai chiesto **come interrogare html** da un file locale usando Java puro? Forse stai creando un monitor di prezzi, un scraper di contenuti, o hai semplicemente bisogno di estrarre i titoli dei capitoli da un e‑book. Nella mia esperienza l'ostacolo più grande non è la libreria—è capire la giusta combinazione di caricamento, selezione ed estrazione dei dati senza impazzire.  
@@ -168,10 +164,6 @@ Se i conteggi sono zero, ricontrolla la sintassi del selettore e il contenuto HT
 
 ## Bonus: Panoramica visiva (Immagine)
 
-![diagramma di come interrogare html che mostra caricamento → selettore CSS → estrazione XPath](https://example.com/images/query-html-diagram.png "diagramma di come interrogare html")
-
-*Il testo alternativo include la parola chiave principale, soddisfacendo la SEO per le immagini.*
-
 ## Conclusione
 
 Abbiamo appena coperto **how to query html** in Java usando Aspose.HTML—da **load html java**, passando per un **css selector java**, fino a **how to extract headings** con XPath, e infine **select by data attribute**. L'esempio completo viene eseguito in pochi secondi, stampa i conteggi e elenca anche ogni titolo così puoi verificare i risultati immediatamente.
@@ -185,8 +177,3 @@ Se ti è piaciuto questo walkthrough, prova i prossimi passi:
 * **Combine with Selenium** per pagine dinamiche che richiedono l'esecuzione di JavaScript.
 
 Buon coding, e che le tue query HTML restituiscano sempre i dati di cui hai bisogno!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

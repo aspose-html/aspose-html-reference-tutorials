@@ -24,10 +24,6 @@ title: Lưu HTML thành Markdown trong Java – Hướng dẫn chi tiết từng
 url: /vi/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML dưới dạng Markdown trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu HTML dưới dạng markdown** mà không phải rối bời? Bạn không phải là người duy nhất. Nhiều nhà phát triển Java gặp khó khăn khi họ cần *export html to markdown* cho các trình tạo trang tĩnh hoặc quy trình tài liệu.  
@@ -178,8 +174,3 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **lưu HTML dưới d�
 Sẵn sàng tiến xa hơn? Hãy thử chuyển đổi một thư mục các trang, thử nghiệm các cờ `MarkdownSaveOptions` khác, hoặc tích hợp quy trình vào pipeline CI/CD. Dù bạn chọn gì, bạn đã có một nền tảng vững chắc, đáng tin cậy để xuất HTML sang markdown trong bất kỳ dự án Java nào.
 
 Chúc lập trình vui vẻ, và hy vọng Markdown của bạn luôn sạch sẽ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

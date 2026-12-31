@@ -24,10 +24,6 @@ title: Crear documento HTML con Java – Obtener JSON y generar contenido
 url: /es/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento HTML – Tutorial completo de Java
 
 ¿Alguna vez necesitaste **crear documento HTML** sobre la marcha pero no sabías cómo incorporar datos remotos? No estás solo. En muchos proyectos querrás obtener JSON con JavaScript, inyectar el resultado en una página y luego guardar el marcado final como un archivo estático. Esta guía te muestra exactamente cómo hacerlo usando Aspose.HTML para Java.
@@ -220,8 +216,3 @@ Ahora sabes cómo **create HTML document** programáticamente en Java, **fetch J
 A continuación, intenta extender el script para iterar sobre un arreglo de objetos, añadir estilos CSS o generar múltiples páginas usando la misma técnica. También puedes reemplazar la URL de `fetch` por tu propia API para convertir datos dinámicos en instantáneas estáticas—ideal para renderizado previo amigable con SEO.
 
 ¡Feliz codificación, y no dudes en compartir tus experimentos en los comentarios!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

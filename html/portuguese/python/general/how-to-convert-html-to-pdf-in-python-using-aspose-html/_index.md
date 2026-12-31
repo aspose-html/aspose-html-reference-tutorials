@@ -51,10 +51,6 @@ title: Como converter HTML para PDF em Python usando Aspose.HTML
 url: /pt/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter HTML para PDF em Python usando Aspose.HTML
 
 Se você precisa **converter HTML para PDF** de forma rápida e confiável, este guia mostra exatamente como fazer isso em Python. Ao final das duas primeiras frases, você conhecerá os passos simples para **converter um documento HTML em PDF** sem sair do seu ambiente de desenvolvimento. Seja construindo um serviço de relatórios ou automatizando a geração de faturas, a solução funciona para qualquer arquivo HTML local.
@@ -100,7 +96,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Abra um terminal e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *O pacote inclui binários nativos, portanto a primeira instalação pode levar alguns segundos.*  
@@ -179,7 +175,7 @@ Converter.convert(input_path, output_path, options)
 |----------|-------|----------|
 | Imagens não aparecem | Caminhos `src` relativos apontam fora da pasta de trabalho | Use caminhos absolutos ou copie os recursos para o mesmo diretório do arquivo HTML |
 | Estilos CSS ausentes | URL da folha de estilo externa bloqueada por firewall | Baixe a folha de estilo localmente e referencie‑a com um caminho relativo |
-| Converter lança `ImportError` | Aspose.HTML não está instalado no ambiente atual | Re‑execute `pip install aspose-html` dentro do ambiente virtual ativo |
+| Converter lança `ImportError` | Aspose.HTML não está instalado no ambiente atual | Re‑execute `pip install aspose-html-net` dentro do ambiente virtual ativo |
 | PDF maior que o esperado | Fontes incorporadas não são subconjuntadas | Defina `options.embed_fonts = False` se você precisar apenas de fontes padrão |
 
 **Dica profissional:** Ao converter muitos arquivos em lote, envolva a chamada de conversão em um bloco `try / except` para registrar falhas sem interromper todo o processo.
@@ -211,8 +207,6 @@ Agora você tem uma solução completa e pronta para produção para **converter
 
 Em seguida, explore tópicos relacionados, como **converter documento HTML para PDF com cabeçalhos/rodapés personalizados**, **incorporar PDFs em anexos de e‑mail**, ou **usar os recursos de HTML‑para‑DOCX do Aspose.HTML**. Experimente diferentes layouts CSS, tabelas de dados extensas e gráficos dinâmicos para ver como o conversor preserva a fidelidade em diversos tipos de conteúdo. Boa codificação!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="exemplo de conversão de html para pdf"}
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -220,8 +214,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Converter HTML para PDF com Aspose.HTML – Guia Completo de Manipulação](/html/english/)
 - [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

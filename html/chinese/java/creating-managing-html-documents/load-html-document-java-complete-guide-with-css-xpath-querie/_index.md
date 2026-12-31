@@ -43,10 +43,6 @@ title: 在 Java 中加载 HTML 文档 – 完整指南，包含 CSS 与 XPath �
 url: /zh/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 HTML 文档 Java – 使用 CSS 与 XPath 查询的完整指南
 
 是否曾经需要 **load HTML document java**，但不确定哪个 API 能同时提供 CSS 选择器的强大功能和 XPath 的灵活性？你并不孤单。在许多项目中——爬虫、报告生成器或简单的内容验证器——获取一个可以查询的 DOM 往往是第一道大障碍。
@@ -254,7 +250,6 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 
 ![加载 HTML 文档 Java 示例](/images/load-html-document-java.png "加载 HTML 文档 Java 图示")
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案。每篇资源都提供完整可运行的代码示例以及逐步解释。
@@ -262,8 +257,3 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 - [在 Aspose.HTML for Java 中从 URL 加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [在 Aspose.HTML for Java 中从流加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

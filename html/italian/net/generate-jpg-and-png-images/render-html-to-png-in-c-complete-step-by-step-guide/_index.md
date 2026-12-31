@@ -24,10 +24,6 @@ title: Renderizzare HTML in PNG con C# – Guida completa passo passo
 url: /it/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG in C# – Guida Completa Passo‑per‑Passo
 
 Hai mai avuto bisogno di **render HTML to PNG** ma non sapevi quale libreria scegliere? Non sei solo—molti sviluppatori si trovano di fronte a questo ostacolo quando vogliono generare miniature, anteprime email o PDF da una pagina web live. La buona notizia? Con Aspose.HTML puoi convertire una pagina web in un'immagine con poche righe di codice, e ottieni anche un controllo dettagliato su colore di sfondo, dimensioni dell'immagine e rendering del testo.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Dopo aver eseguito il programma, apri `output/page.png`. Dovresti vedere un'istantanea fedele di `https://example.com` a 1024 × 768 pixel, con uno sfondo bianco solido. Se l'immagine appare sfocata, aumenta le dimensioni o abilita una DPI più alta tramite `renderingOptions.DpiX`/`DpiY`.
 
-![esempio di render html to png](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "output del render html to png")
-
 *Alt text: render html to png output*
 
 ---
@@ -187,8 +181,3 @@ Ora hai una ricetta solida e pronta per la produzione per **render HTML to PNG**
 Provala: modifica le dimensioni, prova un URL diverso, o genera un JPEG invece. Lo stesso schema funziona per PDF, SVG o anche TIFF multi‑pagina—basta sostituire la classe del renderer.
 
 Se incontri problemi o vuoi esplorare scenari avanzati come l'esecuzione di JavaScript headless, consulta la documentazione ufficiale di Aspose o lascia un commento qui sotto. Buon rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

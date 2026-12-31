@@ -28,10 +28,6 @@ title: Využijte všechny jádra CPU pro paralelní dávkovou konverzi HTML na P
 url: /cs/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použijte všechna jádra CPU pro paralelní dávkovou konverzi HTML‑na‑PDF
 
 Už jste se někdy zamýšleli, jak převést HTML na PDF bleskovou rychlostí, aniž byste museli psát vlastní thread pool? Trik spočívá v **použití všech jader CPU**, která vaše zařízení nabízí. V tomto tutoriálu vás provedeme konverzí více HTML souborů do PDF paralelně pomocí Aspose.HTML pro Java. Na konci budete mít připravený program, který dávkově převádí HTML soubory a plně využívá váš hardware.
@@ -183,8 +179,3 @@ Nyní máte kompaktní Java program, který **dávkově převádí HTML na PDF**
 Pokud narazíte na nějaké potíže, zanechte komentář níže. Šťastnou konverzi!
 
 ![Diagram ilustrující paralelní dávkovou konverzi, která používá všechna jádra CPU](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

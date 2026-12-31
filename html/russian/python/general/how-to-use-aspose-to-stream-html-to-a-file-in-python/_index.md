@@ -51,10 +51,6 @@ title: Как использовать Aspose для потоковой пере
 url: /ru/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose для потоковой передачи HTML в файл на Python
 
 Если вам нужно **how to use aspose** для работы с большими HTML‑файлами, потоковая передача вывода — самый экономичный по памяти подход. В этом руководстве вы увидите, как потоково передавать HTML в файл, преобразовать потоковый HTML в сохранённый документ и избежать загрузки всей разметки в ОЗУ. Вы пройдёте полный, исполняемый пример, использующий Aspose.HTML для Python. Руководство охватывает установку SDK, настройку `SaveOptions` для потоковой передачи и сохранение результата с минимальными накладными расходами. К концу вы сможете **save HTML streaming** в любой среде, где память ограничена.
@@ -87,7 +83,7 @@ url: /ru/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 Выполните следующую команду в терминале:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Пакет содержит классы `HTMLDocument` и `SaveOptions`, которые вам понадобятся. После установки вы можете проверить версию с помощью:
@@ -194,8 +190,3 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 - [Как включить потоковую передачу в Aspose HTML для Python – Полное руководство](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [Как использовать SaveOptions в Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [Как загрузить лицензию в Aspose.HTML Python – Полное пошаговое руководство](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

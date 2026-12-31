@@ -20,10 +20,6 @@ title: 在 C# 中将 HTML 渲染为 PNG – 完整的逐步指南
 url: /zh/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为 PNG – 完整分步指南
 
 是否曾需要 **将 HTML 渲染为 PNG**，却不确定该选哪个库？你并不孤单——许多开发者在想要从实时网页生成缩略图、邮件预览或 PDF 时都会遇到这个难题。好消息是，使用 Aspose.HTML 只需几行代码即可将网页转换为图像，并且还能细粒度控制背景颜色、图像尺寸和文字渲染。
@@ -147,8 +143,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 运行程序后，打开 `output/page.png`。你应该能看到 `https://example.com` 在 1024 × 768 像素下的忠实快照，背景为纯白。如果图像模糊，请增大尺寸或通过 `renderingOptions.DpiX`/`DpiY` 启用更高 DPI。
 
-![渲染 HTML 为 PNG 示例](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "渲染 HTML 为 PNG 输出")
-
 *Alt text: 渲染 HTML 为 PNG 输出*
 
 ---
@@ -183,8 +177,3 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 动手试一试：调整尺寸、换个 URL，或改为输出 JPEG。相同的模式同样适用于 PDF、SVG，甚至多页 TIFF——只需更换渲染器类即可。
 
 如果遇到任何问题，或想探索诸如无头 JavaScript 执行等高级场景，请查阅 Aspose 官方文档或在下方留言。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

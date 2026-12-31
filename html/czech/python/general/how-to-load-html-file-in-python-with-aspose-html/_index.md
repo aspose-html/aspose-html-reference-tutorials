@@ -56,10 +56,6 @@ title: Jak načíst HTML soubor v Pythonu s Aspose.HTML
 url: /cs/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML soubor v Pythonu s Aspose.HTML
 
 Pokud potřebujete **load HTML file python** a pracovat s jeho DOM, tento tutoriál vám ukáže kompletní workflow. Uvidíte, jak importovat knihovnu Aspose.HTML, načíst HTML soubor, manipulovat s DOM přidáváním elementů a nakonec **convert HTML to PDF**—vše s jasným, spustitelným kódem.
@@ -76,7 +72,7 @@ Práce s HTML v Pythonu často končí u parsování řetězců. Použitím Aspo
 ## Krok 1: Instalace Aspose.HTML pro Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje jmenný prostor `aspose.html`, který se používá v celém tomto průvodci. Jednorázová instalace zpřístupní funkci **load html file python** v jakémkoli projektu.
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

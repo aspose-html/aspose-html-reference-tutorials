@@ -49,10 +49,6 @@ title: Cara menyelesaikan tutorial lisensi Aspose HTML di Python
 url: /id/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyelesaikan tutorial lisensi aspose html di Python
 
 Jika Anda mencari **aspose html licensing tutorial**, panduan ini akan memandu Anda melalui setiap langkah yang diperlukan untuk membuka seluruh kemampuan Aspose.HTML di lingkungan Python. Anda akan belajar cara mengimpor kelas yang tepat, menunjuk ke **file lisensi Aspose.HTML .NET** Anda, dan memverifikasi bahwa perpustakaan telah dilisensikan dengan benar.
@@ -75,7 +71,7 @@ Sebelum memulai proses pelisensian, pastikan Anda memiliki:
 Langkah pertama adalah menambahkan perpustakaan Aspose.HTML ke lingkungan Python Anda. Gunakan `pip` untuk menginstal paket yang membungkus assembly .NET:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket `aspose-html` berisi kelas **Aspose.HTML Python license** dan secara otomatis memuat runtime .NET yang diperlukan. Setelah instalasi Anda dapat mengimpor perpustakaan tanpa konfigurasi tambahan.
@@ -201,8 +197,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Menggunakan Template HTML di .NET dengan Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
 - [Muat HTML Menggunakan Server Remote di .NET dengan Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

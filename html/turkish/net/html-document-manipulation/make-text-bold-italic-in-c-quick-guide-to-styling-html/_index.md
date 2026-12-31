@@ -24,10 +24,6 @@ title: C#'ta Metni Kalın ve İtalik Yap – HTML Stil Verme İçin Hızlı Rehb
 url: /tr/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Metni Kalın İtalik Yap – HTML Stil Verme Hızlı Kılavuzu
 
 Bir C# uygulamasından bir HTML dosyasında **metni kalın italik** yapmanız gerektiğinde hiç oldu mu? Yalnız değilsiniz; raporlar, e-postalar veya dinamik web snippet'leri oluştururken sıkça sorulan bir istektir. İyi haber? Bunu sadece birkaç satırla Aspose.HTML kullanarak başarabilirsiniz.
@@ -223,8 +219,3 @@ HTML manipülasyonu hakkında daha fazla sorunuz mu var? *load html document c#*
 ---
 
 ![metni kalın italik örneği](image.png "Stili uyguladıktan sonra bir paragrafın kalın ve italik olarak render edildiğini gösteren ekran görüntüsü")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

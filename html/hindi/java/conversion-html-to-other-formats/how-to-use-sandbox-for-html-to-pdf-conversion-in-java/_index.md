@@ -22,10 +22,6 @@ title: जावा में HTML‑से‑PDF रूपांतरण क�
 url: /hi/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML‑to‑PDF रूपांतरण के लिए सैंडबॉक्स का उपयोग कैसे करें
 
 क्या आपने कभी **how to use sandbox** के बारे में सोचा है जब आप वेब पेज को PDF फ़ाइलों में बदलते हैं? आप अकेले नहीं हैं—कई जावा डेवलपर्स को CSS @media नियमों द्वारा सेट किए गए आयामों को अनदेखा करने या रिमोट साइट द्वारा डिफ़ॉल्ट user‑agent को ब्लॉक करने की समस्या आती है। अच्छी खबर? एक सैंडबॉक्स आपको एक नियंत्रित वातावरण देता है जहाँ आप स्क्रीन आकार, DPI, और यहाँ तक कि टाइम ज़ोन भी निर्धारित कर सकते हैं, जिससे उत्पन्न PDF बिल्कुल वही दिखेगा जिसकी आप उम्मीद करते हैं।
@@ -188,8 +184,6 @@ public class SandboxTutorial {
 
 ## Visual Overview
 
-![HTML‑to‑PDF रूपांतरण के लिए सैंडबॉक्स उपयोग को दर्शाने वाला आरेख](https://example.com/placeholder.png "सैंडबॉक्स उपयोग आरेख")
-
 *छवि में प्रवाह दिखाया गया है: Java code → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---
@@ -200,8 +194,3 @@ public class SandboxTutorial {
 - **Convert HTML to PDF** को सुरक्षित रूप से, होस्ट OS के साइड‑इफ़ेक्ट्स के बिना।  
 - **Generate PDF from HTML** को एक कस्टम **set user agent** स्ट्रिंग के साथ, उन साइटों के लिए जो कंटेंट को गेट करती हैं।  
 - Missing fonts, Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

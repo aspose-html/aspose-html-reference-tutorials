@@ -21,10 +21,6 @@ title: تشغيل خيوط متعددة في جافا – استخدام try wit
 url: /ar/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل عدة خيوط في جافا – استخدم try‑with‑resources في جافا
 
 هل تساءلت يوماً كيف **تشغيل عدة خيوط جافا** دون أن تتعارض مع بعضها البعض؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما يحاولون مشاركة كائن قابل للتغيير عبر الخيوط. الخبر السار؟ هناك طريقة حديثة ونظيفة للقيام بذلك، وتبدأ بعبارة `try‑with‑resources`.
@@ -249,8 +245,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - إضافة معالجة أخطاء أكثر تعقيداً أو منطق إعادة المحاولة للعمليات غير المستقرة.
 
 جرّبه، عدّل عدد العمال، وشاهد مخرجات وحدة التحكم تبقى مرتبة—no
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

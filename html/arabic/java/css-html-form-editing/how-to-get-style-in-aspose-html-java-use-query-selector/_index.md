@@ -22,10 +22,6 @@ title: كيفية الحصول على النمط في Aspose HTML Java – اس�
 url: /ar/java/css-html-form-editing/how-to-get-style-in-aspose-html-java-use-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على النمط في Aspose HTML Java – استخدام محدد الاستعلام
 
 هل تساءلت يومًا **كيفية الحصول على النمط** من عنصر HTML عندما تعمل مع Aspose HTML for Java؟ لست وحدك. يواجه العديد من المطورين صعوبة في قراءة قواعد CSS الدقيقة التي يستخدمها العنصر، خاصةً عندما تمزج الصفحة بين الأنماط المضمنة، والملفات الخارجية، والافتراضيات الخاصة بالمتصفح.  
@@ -236,8 +232,3 @@ Specified font‑size: 1.2em
 بعد ذلك، جرّب استخراج خصائص أخرى مثل `background-color` أو `border-width`، أو جرب HTML ديناميكي يُنشأ في الوقت الفعلي. إذا كنت مهتمًا بمهام تنسيق أوسع، استكشف “get computed style” للعنصر الزائف (`::before`, `::after`)—Aspose HTML يدعم ذلك أيضًا.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

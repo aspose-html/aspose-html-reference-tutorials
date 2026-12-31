@@ -22,10 +22,6 @@ title: HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드
 url: /ko/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드  
 
 Ever needed to **create PNG from HTML** but weren’t sure which library to pick? You’re not alone. Many developers hit the same wall when they want a pixel‑perfect snapshot of a web page for reports, emails, or thumbnails.  
@@ -243,8 +239,3 @@ Aspose.Html은 문서의 기본 경로를 기준으로 상대 URL을 자동으�
 * 렌더링 후 워터마크나 오버레이 추가.  
 
 시도해 보고 옵션을 조정해 보세요. 라이브러리가 무거운 작업을 처리합니다. 문제가 발생하면 댓글을 남겨 주세요—즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

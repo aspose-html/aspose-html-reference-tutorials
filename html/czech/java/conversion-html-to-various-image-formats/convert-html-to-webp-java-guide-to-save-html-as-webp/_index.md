@@ -22,10 +22,6 @@ title: Převod HTML na WebP – Java průvodce ukládáním HTML jako WebP
 url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-webp-java-guide-to-save-html-as-webp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na WebP – Java průvodce pro uložení HTML jako WebP
 
 Potřebujete **převést HTML na WebP** pro rychlejší načítání stránek? Jste na správném místě. V tomto tutoriálu vám ukážeme přesně, jak **uložit HTML jako WebP** pomocí několika řádků Java kódu, bez potřeby nejasných příkazových řádků.
@@ -180,8 +176,3 @@ Právě jste se naučili, jak **převést HTML na WebP** pomocí Javy a Aspose.H
 Co dál? Vyzkoušejte experimentovat s různými formáty obrázků (PNG, JPEG) výměnou `ImageFormat.WEBP` za jinou hodnotu enumu, nebo integrujte tento kód do Spring Boot REST endpointu, aby vaše webová služba mohla na požádání vracet WebP snímky. Možnosti jsou prakticky neomezené.
 
 Máte otázky ohledně **jak převést html** v cloudovém prostředí, nebo potřebujete radu ohledně škálování pro tisíce stránek? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

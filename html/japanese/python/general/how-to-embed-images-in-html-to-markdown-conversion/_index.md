@@ -41,10 +41,6 @@ title: HTMLからMarkdownへの変換で画像を埋め込む方法
 url: /ja/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑Markdown 変換で画像を埋め込む方法
 
 ウェブページをクリーンな Markdown に変換する際に、**画像を埋め込む方法**を疑問に思ったことはありませんか？ あなただけではありません。生成された Markdown に画像そのものではなく壊れた画像リンクが含まれることで壁にぶつかる開発者は多いです。  
@@ -60,7 +56,7 @@ url: /ja/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 以下を事前に用意してください。
 
 - Python 3.8 以上がインストールされていること。
-- 有効な Aspose.HTML for Python ライセンス（または無料トライアル）。`pip install aspose-html` でパッケージをインストールできます。
+- 有効な Aspose.HTML for Python ライセンス（または無料トライアル）。`pip install aspose-html-net` でパッケージをインストールできます。
 - 少なくとも 1 つの `<img>` タグを含むサンプル HTML ファイル（例: `page-with-images.html`）。
 - Python スクリプトと仮想環境の基本的な知識。
 
@@ -87,7 +83,7 @@ url: /ja/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 まだインストールしていない場合は、まずライブラリをインストールします。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv .venv`) を使用して依存関係を分離すると、他のプロジェクトとのバージョン衝突を防げます。
@@ -183,14 +179,14 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHandlingOptions
 
 def convert_html_to_markdown_with_images(html
-
+```
 
 ## 次に学ぶべきこと
 
@@ -199,8 +195,3 @@ def convert_html_to_markdown_with_images(html
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

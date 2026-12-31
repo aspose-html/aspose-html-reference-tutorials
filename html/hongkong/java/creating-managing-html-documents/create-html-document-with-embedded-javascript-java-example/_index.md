@@ -45,10 +45,6 @@ title: 建立嵌入式 JavaScript 的 HTML 文件 – Java 範例
 url: /zh-hant/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 範例建立嵌入 JavaScript 的 HTML 文件
 
 是否曾需要從 Java 程式碼 **create HTML document** 並想知道如何在其中嵌入 JavaScript？在本指南中，我們將一步一步示範，最終您會得到一個可執行的 script engine 範例，會印出最終的計數器值。  
@@ -290,7 +286,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
-
+```
 
 ## 接下來您可以學習什麼？
 
@@ -299,8 +295,3 @@ public class HtmlJsDemo {
 - [在 Aspose.HTML for Java 中建立空的 HTML 文件](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [在 Aspose.HTML for Java 中從字串建立 HTML 文件](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

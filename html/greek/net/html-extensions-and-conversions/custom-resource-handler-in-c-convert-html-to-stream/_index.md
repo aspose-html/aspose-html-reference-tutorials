@@ -29,10 +29,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων σε C# 
 url: /el/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένος Διαχειριστής Πόρων σε C# – Μετατροπή HTML σε Stream
 
 Έχετε αναρωτηθεί ποτέ πώς να **custom resource handler** τη διαδικασία μετατροπής HTML ενώ κρατάτε τα πάντα στη μνήμη; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζεται να *convert HTML to stream* χωρίς να αγγίζουν το σύστημα αρχείων, ειδικά σε περιβάλλοντα cloud‑native ή sandboxed.
@@ -253,8 +249,3 @@ HTML saved to MemoryStream and written to output.html
 - [Πώς να Αποθηκεύσετε HTML σε C# – Πλήρης Οδηγός με Χρήση Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Δημιουργία HTML από String σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

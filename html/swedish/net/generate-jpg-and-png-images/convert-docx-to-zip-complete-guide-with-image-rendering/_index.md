@@ -50,10 +50,6 @@ title: konvertera docx till zip – komplett guide med bildrendering
 url: /sv/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konvertera docx till zip – Fullständig handledning med PNG‑export
 
 Har du någonsin funderat på hur man **konverterar docx till zip** samtidigt som man får varje sida som en skarp PNG‑bild? Du är inte ensam. Många utvecklare behöver ta en Word‑fil, paketera den och sedan rendera varje sida för förhandsgranskning eller miniatyrgenerering – särskilt när man arbetar på Linux‑servrar där Office‑interop inte är ett alternativ.
@@ -282,17 +278,10 @@ Har du fler scenarier i åtanke? Lämna en kommentar så fortsätter vi diskussi
 
 ![exempel på konvertera docx till zip som visar PNG-utdata](/images/convert-docx-to-zip.png "convert docx till zip – renderade PNG-sidor")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hur man renderar HTML som PNG – Komplett C#‑guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Hur man renderar HTML till PNG med Aspose – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

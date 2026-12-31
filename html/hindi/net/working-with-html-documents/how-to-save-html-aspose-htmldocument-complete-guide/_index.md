@@ -23,10 +23,6 @@ title: HTML को कैसे सहेजें – Aspose HTMLDocument प�
 url: /hi/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को कैसे सहेजें – Aspose HTMLDocument पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **how to save html** को लाइव साइट से मैन्युअल रूप से स्रोत को खींचे बिना कैसे सहेजा जाए? आप अकेले नहीं हैं—डेवलपर्स को अक्सर एक पेज को आर्काइव करने, इसे ईमेल में एम्बेड करने, या किसी अन्य सेवा को फीड करने की आवश्यकता होती है। इस ट्यूटोरियल में हम एक साफ़, एंड‑टू‑एंड समाधान के माध्यम से चलेंगे जो **loads html from url**, एक **custom resource handler** का उपयोग करता है, और अंत में **captures webpage assets** को मेमोरी स्ट्रीम में ले जाता है।
@@ -287,8 +283,3 @@ class Program
 ## निष्कर्ष
 
 अब आपके पास **how to save** के लिए एक ठोस, प्रोडक्शन‑रेडी पैटर्न है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

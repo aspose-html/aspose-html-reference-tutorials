@@ -49,10 +49,6 @@ title: HTML konvertálása PDF-re Java-ban Java NIO tömeges feldolgozással
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-be Java-ban Java NIO tömeges feldolgozással
 
 Ha **HTML-t PDF-be kell konvertálni Java-ban** tucatnyi vagy akár több száz fájl esetén, az egyesével történő feldolgozás gyorsan teljesítménybottonná válik. A legtöbb valós projekt HTML oldalakat tárol egy mappában, és minden oldalhoz PDF verziót igényel archiválás, jelentéskészítés vagy offline terjesztés céljából. A **Java NIO** gyors fájl felsorolásával és az Aspose.HTML **párhuzamos feldolgozás** képességének kombinálásával egy lassú kötegelt feladatot magas áteresztőképességű csővezetékké alakíthatod, amely a teljes idő töredékében befejeződik.
@@ -303,9 +299,9 @@ Teljesen. Az NIO API elrejti a fájlrendszer különbségeit, és az Aspose.HTML
 
 Most már egy teljes, **html to pdf java** munkafolyamatod van, amely a **java nio list files** és az Aspose.HTML **párhuzamos feldolgozás** képességét használja, hogy egy HTML oldalakból álló mappát gyorsan és megbízhatóan PDF‑ekké alakítson. Nyugodtan kísérletezz a fenti termelési tippekkel, integráld az osztályt nagyobb kötegelt feladatokba, vagy csomagold be egy egyszerű parancssori eszközbe a nem technikai felhasználók számára.
 
-**Last Updated:** 2026-10-04  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-10-04  
+**Tesztelve:** Aspose.HTML for Java 23.9  
+**Szerző:** Aspose  
 
 ```java
 .filter(p -> p.getFileName().toString().matches(".*\\.html$") && !p.getFileName().toString().startsWith("."))
@@ -322,10 +318,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [HTML konvertálása PDF Java – Környezet beállítása az Aspose.HTML-ben](/html/java/configuring-environment/)
 - [HTML PDF konvertálása Java-ban párhuzamos fix szálkészlet útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Fix szálkészlet létrehozása párhuzamos HTML‑PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

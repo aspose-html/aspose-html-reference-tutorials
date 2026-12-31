@@ -55,10 +55,6 @@ title: HTML feldolgozási mélység korlátozása Pythonban az Aspose.HTML segí
 url: /hu/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML feldolgozási mélység korlátozása Pythonban az Aspose.HTML segítségével
 
 Ha **korlátozni szeretné a HTML feldolgozási mélységet Pythonban**, az Aspose.HTML egyszerű megoldást kínál. A CSS és JavaScript kezelés mélységének szabályozása megakadályozza, hogy a mélyen egymásba ágyazott erőforrásláncok túl sok memóriát fogyasszanak, ami nagy oldalak vagy szerver‑oldali kötegelt feladatok esetén elengedhetetlen.
@@ -81,7 +77,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik a következőkkel:
 A könyvtár a PyPI‑n keresztül érhető el. Futtassa a következő parancsot a terminálban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A telepítés letölti a platformhoz tartozó natív binárisokat, így nincs szükség további rendszer‑csomagokra.
@@ -188,14 +184,8 @@ Boldog kódolást, és tartsa karcsúra HTML csővezetékeit!
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

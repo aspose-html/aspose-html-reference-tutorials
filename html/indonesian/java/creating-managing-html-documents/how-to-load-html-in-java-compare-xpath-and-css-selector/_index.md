@@ -24,10 +24,6 @@ title: Cara Memuat HTML di Java – Bandingkan XPath dan Selektor CSS
 url: /id/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat HTML di Java – Membandingkan XPath dan CSS Selector
 
 Pernah membutuhkan **cara memuat html** dalam aplikasi Java tetapi tidak yakin metode query mana yang harus dipilih? Anda bukan satu-satunya—kebanyakan pengembang menghadapi hal ini saat pertama kali menangani scraping HTML atau manipulasi DOM. Kabar baiknya? Dengan Aspose.HTML Anda dapat memuat file HTML dalam satu baris dan kemudian memutuskan apakah XPath atau CSS selector memberikan hasil yang paling bersih.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

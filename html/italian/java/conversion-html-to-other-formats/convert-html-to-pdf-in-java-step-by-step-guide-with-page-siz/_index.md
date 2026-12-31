@@ -73,10 +73,6 @@ title: 'Come funziona la conversione da html a pdf in Java: impostare la dimensi
 url: /it/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire HTML in PDF in Java – guida completa
 
 Se hai bisogno di **html to pdf java** rapidamente e desideri il pieno controllo sul documento risultante, sei nel posto giusto. In questo tutorial vedrai come Aspose.HTML for Java ti permette di impostare la dimensione della pagina PDF, incorporare font personalizzati, aumentare la DPI fino a 300 dpi e persino aggiungere la protezione con password — il tutto con poche righe di codice. Alla fine avrai uno snippet riutilizzabile che si integra in qualsiasi build Maven o Gradle, e comprenderai il “perché” di ogni impostazione così da poterla adattare a progetti reali.
@@ -260,7 +256,6 @@ Riutilizza una singola istanza di `PdfSaveOptions` per evitare la creazione inut
 
 ## Riepilogo visivo
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *L'immagine mostra una vista affiancata dell'HTML originale e del PDF generato.*
@@ -289,18 +284,12 @@ Buon coding, e che i tuoi PDF vengano sempre renderizzati esattamente come li im
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-19  
+**Testato con:** Aspose.HTML for Java 23.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Convertire HTML in PDF Java – Configurare l'ambiente in Aspose.HTML](/html/java/configuring-environment/)
 - [Impostare la dimensione della pagina PDF con Aspose Html Guida completa Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Aggiungere numeri di pagina con Aspose.HTML Java – Uso avanzato](/html/java/advanced-usage/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

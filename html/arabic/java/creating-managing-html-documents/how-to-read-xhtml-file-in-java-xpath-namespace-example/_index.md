@@ -23,10 +23,6 @@ title: كيفية قراءة ملف XHTML في جافا – مثال على مس
 url: /ar/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة ملف XHTML في Java – مثال على مساحة اسم XPath
 
 هل احتجت يوماً إلى **قراءة ملف XHTML** واستخراج كل الروابط منه، لكن مساحة الاسم XML كانت تعيقك؟ لست وحدك. في عملي اليومي مع استخراج الويب ومعالجة المستندات، يُعد التعامل مع سمة `xmlns` عائقًا شائعًا—خصوصًا عندما تريد فقط قائمة سريعة لقيم `href`.  
@@ -249,10 +245,3 @@ System.out.println(resolved);
 - **إضافة اختبارات وحدة** باستخدام JUnit للتحقق من أن تعبير XPath يعيد العدد المتوقع من الروابط.
 
 برمجة سعيدة، ولا تدع مساحات الاسم تعيقك!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

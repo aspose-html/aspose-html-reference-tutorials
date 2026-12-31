@@ -36,10 +36,8 @@ schemas:
       Libraries such as **HTMLUnit** or **jodd-lagarto** provide similar methods.
       The pattern shown here—load, select with CSS, iterate—remains the same.
     question: Can I use `querySelectorAll` without jsoup?
-  - answer: 'After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
-      and then write the document back to disk with `Files.writeString`. ## Conclusion
-      You now know how to **select elements by class**, **read HTML from file**, **find
-      external links**, and **iterate a NodeList in Java** using `qu'
+  - answer: After obtaining each `Element`, you can call `link.attr("href", "newUrl")`
+      and then write the document back to disk with `Files.writeString`.
     question: What if I need to modify the links instead of just printing them?
   type: FAQPage
 tags:
@@ -49,10 +47,6 @@ tags:
 title: Jak wybierać elementy po klasie w Javie przy użyciu querySelectorAll
 url: /pl/java/creating-managing-html-documents/how-to-select-elements-by-class-in-java-using-queryselectora/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak wybierać elementy po klasie w Javie przy użyciu querySelectorAll
 
@@ -248,8 +242,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapytać HTML w Javie – wybierać elementy, filtrować po atrybucie i pobierać tekst](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Iteracja NodeList w Javie – odczyt HTML i pobieranie src obrazu](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

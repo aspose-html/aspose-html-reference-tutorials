@@ -61,10 +61,6 @@ title: HTML'yi Markdown'a Dönüştür – Adım Adım Python Rehberi
 url: /tr/python/general/convert-html-to-markdown-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'a Dönüştür – Tam Python Eğitimi
 
 Hiç **HTML'yi Markdown'a dönüştürmek** gerektiğinde bozuk resim bağlantıları ya da karışık biçimlendirme sorunlarıyla karşılaştınız mı? Yalnız değilsiniz. Birçok geliştirici, eski web içeriğini temiz, sürüm‑kontrolü yapılan markdown depolarına taşırken bu duvara çarpıyor.  
@@ -97,7 +93,7 @@ Kodlamaya başlamadan önce şunların yüklü olduğundan emin olun:
 Eğer bunlardan birini eksikse, terminalinizde aşağıdakileri çalıştırın:
 
 ```bash
-python -m pip install aspose-html
+python -m pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın.
@@ -321,17 +317,10 @@ Denemekten çekinmeyin—tersine ihtiyaç duyarsanız `MarkdownSaveOptions` yeri
 
 İyi dönüşümler, markdown'ınız daima düzenli olsun! 🚀
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Aspose.HTML for Java'da HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML ile .NET'te HTML'yi Markdown'a Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown'tan HTML'ye Java – Aspose.HTML ile Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

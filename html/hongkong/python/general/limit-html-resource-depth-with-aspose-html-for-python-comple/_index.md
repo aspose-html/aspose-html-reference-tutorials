@@ -52,10 +52,6 @@ title: 使用 Aspose.HTML for Python 限制 HTML 資源深度 – 完整指南
 url: /zh-hant/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 限制 HTML 資源深度（使用 Aspose.HTML for Python）– 完整指南
 
 有沒有想過在 Python 中轉換或處理網頁時，如何 **限制 HTML 資源深度**？你並不孤單。許多開發者在外部資產（如圖片、腳本或樣式）層層堆疊、遠超實際需求時，會遇到建置變慢、輸出過大等問題。  
@@ -76,7 +72,7 @@ url: /zh-hant/python/general/limit-html-resource-depth-with-aspose-html-for-pyth
 如果上述任一項你不熟悉，請先暫停，並取得官方的 Aspose.HTML for Python 套件：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 步驟 1：匯入 Aspose.HTML 類別並載入文件
@@ -227,8 +223,3 @@ document.save("YOUR_DIRECTORY/trimmed_output.html")
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

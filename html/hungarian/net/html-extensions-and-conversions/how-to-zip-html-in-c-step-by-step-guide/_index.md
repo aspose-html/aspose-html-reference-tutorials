@@ -25,10 +25,6 @@ title: Hogyan tömörítsünk HTML-t C#‑ban – Lépésről lépésre útmutat
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zip‑eljük be a HTML-t C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan lehet zip‑elni a HTML** fájlokat anélkül, hogy nehézkes harmadik‑fél eszközt kellene használnod? Lehet, hogy egy kis web‑scrapert építettél, vagy egy statikus weboldalt szeretnél egyetlen csomagként szállítani offline használatra. Bármelyik esetben a megoldás meglepően egyszerű, ha az Aspose.HTML‑t kombinálod a .NET beépített ZIP támogatásával.  
@@ -279,8 +275,3 @@ Igen. A `System.IO.Compression` névtér platformfüggetlen, és az Aspose.HTML 
 Mi a következő? Próbáld ki egy teljes statikus weboldal csomagolását, kísérletezz különböző tömörítési szintekkel, vagy integráld ezt a rutinot egy CI‑pipeline‑ba, amely automatikusan csomagolja a dokumentációt offline terjesztéshez. A lehetőségek végtelenek, és a most megszerzett kód egy szilárd alapot nyújt.
 
 Boldog kódolást, és nyugodtan írj kommentet, ha elakadsz! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Πώς να λάβετε στυλ σε Java – Βρείτε το στο�
 url: /el/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε το Στυλ σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε το στυλ** ενός στοιχείου DOM όταν εργάζεστε με Java; Ίσως να δημιουργείτε έναν web‑scraper, έναν δημιουργό PDF, ή απλώς χρειάζεστε να επαληθεύσετε την εμφάνιση μιας σελίδας. Σε αυτήν την περίπτωση, βρίσκεστε στο σωστό μέρος. Αυτό το tutorial σας δείχνει **πώς να λάβετε το στυλ** χρησιμοποιώντας το Aspose.HTML, από τη φόρτωση του αρχείου HTML μέχρι την ανάγνωση του χρώματος φόντου ενός συγκεκριμένου `<div>`.
@@ -190,8 +186,3 @@ java -cp ".:path/to/aspose-html.jar" ComputedStyleDemo
 - **Multiple CSS files** – Το Aspose.HTML φορτώνει αυτόματα εξωτερικά φύλλα στυλ που αναφέρονται μέσω ετικετών `<link>`. Απλώς βεβαιωθείτε ότι οι διαδρομές `href` είναι προσβάσιμες από το σύστημα αρχείων ή το URL.
 - **Inline vs. External** – Τα ενσωματωμένα `style` attributes έχουν υψηλότερη προτεραιότητα, αλλά το υπολογισμένο στυλ λαμβάνει ήδη υπόψη το cascade, οπότε δεν χρειάζεστε επιπλέον λογική.
 - **Transparency handling** – If the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 HTML 이미지 렌더링 – 완전한 Aspose.Html 가이드
 url: /ko/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 이미지 렌더링 – 완전한 Aspose.Html 가이드
 
 Ever needed to **render HTML image** from a snippet of markup but weren’t sure which API to pick? You’re not alone. Many developers hit a wall when they try to turn dynamic HTML into a PNG or JPEG on the fly. The good news? Aspose.Html makes it a piece of cake, and you can even hook in a custom handler to control where resources go.
@@ -255,10 +251,3 @@ We’ve just shown you how to **render HTML image** in C# using Aspose.Html, wal
 Ready for the next challenge? Try swapping the `ImageSaveOptions` to JPEG for smaller files, or explore `PdfRendererSettings` to embed fonts for PDF/A compliance. You could also plug the `MyHandler` into a web API endpoint to return images on demand—perfect for thumbnail services or email rendering pipelines.
 
 If you hit a snag or have ideas for further improvements, feel free to leave a comment. Happy coding, and enjoy turning HTML into pixels! 
-
-![render html image 워크플로우를 보여주는 다이어그램](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

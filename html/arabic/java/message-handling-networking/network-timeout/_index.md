@@ -10,10 +10,6 @@ url: /ar/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين مهلة – إدارة مهلة الشبكة في Aspose.HTML للـ Java
 
 ## المقدمة
@@ -130,10 +126,3 @@ Converter.convertHTML(documentPath, configuration, new PdfSaveOptions(), savePat
 **آخر تحديث:** 2026-02-23  
 **تم الاختبار مع:** Aspose.HTML للـ Java 23.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

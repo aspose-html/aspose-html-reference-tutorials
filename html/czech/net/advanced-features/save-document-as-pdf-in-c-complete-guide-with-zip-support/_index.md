@@ -22,10 +22,6 @@ title: Uložení dokumentu jako PDF v C# – Kompletní průvodce s podporou ZIP
 url: /cs/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit dokument jako pdf v C# – Kompletní průvodce s podporou ZIP
 
 Už jste někdy potřebovali **uložit dokument jako pdf** z aplikace v C#, ale nebyli jste si jisti, které třídy propojit? Nejste jediní – vývojáři se neustále ptají, jak převést data v paměti na správný PDF soubor a někdy ho rovnou uložit do ZIP archivu.
@@ -284,8 +280,3 @@ namespace PdfZipDemo
 **Expected result:**  
 - `output.pdf` obsahuje jedinou stránku s uvítacím textem.  
 - `output.zip` obsahuje `Report.pdf`, který zobrazuje stejné uvítání, ale
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML‑ből szöveg kinyerése Java‑val – Teljes lépésről‑lépé
 url: /hu/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑ből szöveg kinyerése – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **HTML‑ből szöveg kinyerésére**, de nem tudtad, melyik API‑t válaszd? Nem vagy egyedül. Sok Java fejlesztő bámul egy hatalmas `<div>`‑re, és azon tűnődik, hogyan lehet csak az olvasható szavakat kinyerni, különösen, ha a dokumentum oldalakra van bontva.  
@@ -207,8 +203,3 @@ Most már egy stabil, termelés‑kész módszered van a **HTML‑ből szöveg k
 Próbáld ki, finomhangold a beállításokat, és engedd, hogy a renderelt szöveg beépüljön a következő nagy projektedbe.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

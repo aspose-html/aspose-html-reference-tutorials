@@ -53,10 +53,6 @@ title: Как сохранить SVG в PNG с помощью Python – по�
 url: /ru/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить SVG как PNG в Python – пошаговое руководство
 
 Если вам нужно **быстро сохранить SVG как PNG**, это руководство предоставляет полное, готовое к запуску решение. Вы увидите, как **конвертировать SVG в PNG**, задать необязательные параметры экспорта и запустить скрипт на любой платформе, поддерживающей Python.  
@@ -81,7 +77,7 @@ url: /ru/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 Установите библиотеку с помощью pip перед началом:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Pro tip:** Если вы предпочитаете более лёгкую зависимость, `cairosvg` также предлагает `svg2png`, но показанное здесь API соответствует оригинальному фрагменту и работает как с простыми, так и со сложными SVG.
@@ -239,7 +235,6 @@ Image size: (800, 600) (pixels), mode: RGB
 
 ---
 
-
 ## Что вам стоит изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
@@ -247,8 +242,3 @@ Image size: (800, 600) (pixels), mode: RGB
 - [Конвертация SVG в PNG в Python – Руководство по экспорту высокого разрешения](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Конвертация SVG в PNG в Python – Полное пошаговое руководство](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Конвертация SVG в PNG в Python с использованием Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

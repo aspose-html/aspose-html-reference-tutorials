@@ -70,10 +70,6 @@ title: स्क्रिप्ट कैसे चलाएँ – execute Java
 url: /hi/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्क्रिप्ट चलाने का तरीका – जावास्क्रिप्ट निष्पादित करें और डेटा निकालें
 
 यदि आपको एक साधारण Java एप्लिकेशन से HTML पेज में एम्बेडेड **how to run scripts** चलाने की आवश्यकता है, तो आप सही जगह पर आए हैं। कई वेब‑स्क्रैपिंग या ऑटोमेशन परिदृश्य विफल हो जाते हैं क्योंकि डेटा केवल पेज के जावास्क्रिप्ट के निष्पादन के बाद ही दिखाई देता है। इस ट्यूटोरियल में आप **run scripts**, फिर **get element by id**, और अंत में Aspose.HTML for Java का उपयोग करके **extract inner text** करने का पूर्ण, प्रोडक्शन‑रेडी तरीका सीखेंगे। हम अन्य वातावरण में **how to execute javascript** और क्यों **run javascript in java** हेडलेस ऑटोमेशन के लिए गेम‑चेंजर हो सकता है, इस पर भी चर्चा करेंगे।
@@ -344,10 +340,3 @@ A: `.lic` फ़ाइल को क्लासपाथ पर रखें �
 - [Java में स्क्रिप्ट निष्पादन सक्षम करें – पूर्ण Aspose Html गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java में जावास्क्रिप्ट निष्पादित करें – पूर्ण Aspose Html गाइड](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Aspose Html For Java के साथ HTML में जावास्क्रिप्ट चलाएँ – पूर्ण गाइड](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

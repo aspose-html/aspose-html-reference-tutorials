@@ -23,10 +23,6 @@ title: जावा में HTML से शीर्षक निकाले�
 url: /hi/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से शीर्षक निकालें Java में – पूर्ण सैंडबॉक्स गाइड
 
 क्या आपको कभी **HTML से शीर्षक निकालने** की ज़रूरत पड़ी, लेकिन पेज को सुरक्षित रूप से चलाने का तरीका नहीं पता था?  
@@ -39,8 +35,6 @@ url: /hi/java/configuring-environment/extract-title-from-html-in-java-complete-s
 > - Aspose HTML का उपयोग करके **Java में HTML डॉक्यूमेंट लोड करने** के सटीक चरण।  
 > - कैसे **स्क्रिप्ट टाइम‑आउट कॉन्फ़िगर करें** ताकि दुष्ट स्क्रिप्ट आपके ऐप को हैंग न कर सके।  
 > - स्क्रिप्ट समाप्त होने (या टाइम‑आउट) के बाद परिणामस्वरूप `<title>` टैग को कैसे पढ़ें।
-
-![HTML से शीर्षक निकालें सैंडबॉक्स](image-placeholder.png "Java सैंडबॉक्स का उपयोग करके HTML से शीर्षक निकालें")
 
 ## अवलोकन: जब आप HTML से शीर्षक निकालते हैं तो सैंडबॉक्स क्यों महत्वपूर्ण है
 
@@ -180,8 +174,3 @@ catch (com.aspose.html.environment.ScriptTimeoutException toe) {
 यदि आपको कोई अजीब व्यवहार दिखे, तो कमेंट छोड़ें या Aspose HTML for Java डॉक्यूमेंटेशन देखें—फ़्रेम, SVG, और अधिक को संभालने के कई उदाहरण उपलब्ध हैं।
 
 कोडिंग का आनंद लें, और आपके शीर्षक हमेशा सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

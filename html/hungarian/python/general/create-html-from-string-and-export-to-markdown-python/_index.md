@@ -55,10 +55,6 @@ title: HTML létrehozása karakterláncból és exportálás Markdownba (Python)
 url: /hu/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML létrehozása karakterláncból és exportálása Markdownba (Python)
 
 Ha **HTML-t kell létrehoznod karakterláncból**, majd **HTML-t Markdownba kell konvertálnod**, ez az útmutató végigvezet a teljes folyamaton. Megtanulod, hogyan exportálj HTML-t Markdownba, miközben szabályozod, mely funkciók – például a hivatkozások és bekezdések – kerülnek bele.
@@ -74,7 +70,7 @@ A HTML programozott kezelése gyakori, amikor webtartalmat kapargatsz, jelentés
 You can install the Aspose.HTML package with:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ellenőrizd a telepítést a `python -c "import aspose.html"` parancs futtatásával; ha nincs hiba, a csomag készen áll.
@@ -268,8 +264,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML létrehozása karakterláncból C#‑ban – Egyéni erőforráskezelő útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML konvertálása Markdownba Aspose.HTML‑ben Java számára](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdownba .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

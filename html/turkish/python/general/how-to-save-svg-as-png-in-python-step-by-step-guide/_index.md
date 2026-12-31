@@ -52,10 +52,6 @@ title: Python’da SVG’yi PNG olarak kaydetme – adım adım rehber
 url: /tr/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da SVG'yi PNG Olarak Kaydetme – Adım‑Adım Rehber
 
 Eğer **SVG'yi PNG olarak kaydetmek** istiyorsanız, bu rehber size eksiksiz, çalıştırılabilir bir çözüm sunar. **SVG'yi PNG'ye dönüştürmeyi**, isteğe bağlı dışa aktarma parametrelerini ayarlamayı ve Python destekleyen herhangi bir platformda betiği çalıştırmayı göreceksiniz.  
@@ -80,7 +76,7 @@ Bu öğretici, gerekli kütüphanenin kurulmasından oluşturulan görüntünün
 Başlamadan önce kütüphaneyi pip ile kurun:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Pro ipucu:** Daha hafif bir bağımlılık tercih ediyorsanız, `cairosvg` de `svg2png` sunar, ancak burada gösterilen API orijinal kod parçacığıyla eşleşir ve hem basit hem de karmaşık SVG'lerde çalışır.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Python'da SVG'yi PNG'ye Dönüştür – Yüksek Çözünürlüklü Dışa Aktarım Rehberi](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Python'da SVG'yi PNG'ye Dönüştür – Tam Adım‑Adım Rehber](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Python'da Aspose.HTML Kullanarak SVG'yi PNG'ye Dönüştür](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

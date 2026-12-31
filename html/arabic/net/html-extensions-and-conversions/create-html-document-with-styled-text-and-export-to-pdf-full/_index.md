@@ -22,10 +22,6 @@ title: إنشاء مستند HTML بنص منسق وتصديره إلى PDF 
 url: /ar/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML بنص منسق وتصديره إلى PDF
 
 هل احتجت يومًا إلى **إنشاء مستند HTML** في الوقت الفعلي وتحويله إلى PDF دون مغادرة كود C# الخاص بك؟ ربما تقوم ببناء محرك تقارير، مولد فواتير، أو مجرد معاينة سريعة للمستخدمين. الخبر السار هو أنك تستطيع فعل ذلك ببضع أسطر باستخدام Aspose.HTML، وستحصل على تحكم كامل في عائلة الخط، حجم الخط، وحتى تنسيق الخط العريض‑المائل.
@@ -186,8 +182,3 @@ class Program
 - استكشف توافق PDF/A إذا كنت تحتاج إلى مستندات أرشيفية.  
 
 لا تتردد في تعديل الخط، الحجم، أو الألوان — لا حدود لما يمكنك توليده برمجيًا. برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تصورتها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

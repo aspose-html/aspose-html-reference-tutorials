@@ -62,10 +62,6 @@ title: Alterar o estilo do parágrafo em C# – Guia completo do Aspose.HTML
 url: /pt/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar o Estilo de Parágrafo em C# – Guia Completo do Aspose.HTML
 
 Já precisou **alterar o estilo de um parágrafo** em uma aplicação C# mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores se deparam com esse obstáculo ao trabalhar pela primeira vez com Aspose.HTML. A boa notícia é que, com algumas linhas de código, você pode carregar HTML a partir de uma string, obter o elemento pelo id e **modificar atributos do elemento HTML** em um instante.
@@ -263,9 +259,6 @@ Experimente, e verá como o Aspose.HTML pode ser flexível para qualquer tarefa 
 
 Bom código! 🚀
 
-![Styled paragraph example – change paragraph style](https://example.com/images/change-paragraph-style.png "change paragraph style example")
-
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -273,8 +266,3 @@ Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as té
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

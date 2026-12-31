@@ -24,10 +24,6 @@ title: Come leggere CSS in Java – Estrarre gli stili calcolati passo dopo pass
 url: /it/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere CSS in Java – Estrarre gli stili calcolati passo‑per‑passo
 
 Ti sei mai chiesto **come leggere CSS** da un file HTML mentre scrivi codice Java? Forse devi recuperare il colore di sfondo di un paragrafo evidenziato o stai costruendo un motore di tematizzazione che si adatta a stili definiti dall'utente. In breve, vuoi **selezionare l'elemento per classe**, ottenere il suo stile calcolato e poi **estrarre le proprietà CSS** per ulteriori elaborazioni.  
@@ -225,8 +221,3 @@ Successivamente, potresti esplorare **estrarre proprietà CSS in Java** per scen
 Hai domande o vuoi condividere un caso d'uso interessante? Lascia un commento qui sotto, e buona programmazione!
 
 ![Diagramma che mostra come Java legge CSS, seleziona un elemento per classe e estrae lo stile calcolato – come leggere css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

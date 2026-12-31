@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -60,10 +60,9 @@ schemas:
   - answer: Loading it as bytes is fine; just be mindful of memory constraints. For
       massive assets, consider streaming via `pkgutil.get_data` + `io.BytesIO`.
     question: What if the license file is large (several MBs)?
-  - answer: 'The Aspose documentation states that licensing is a one‑time global operation.
+  - answer: The Aspose documentation states that licensing is a one‑time global operation.
       Call it early in your program (e.g., in the `if __name__ == "__main__"` block)
-      before spawning worker threads. --- ## Conclusion We’ve covered everything you
-      need to **read embedded resource file** in Python, from packagi'
+      before spawning worker threads.
     question: Is `set_license` thread‑safe?
   type: FAQPage
 tags:
@@ -74,10 +73,6 @@ tags:
 title: Leggi il file di risorsa incorporata in Python – Guida completa
 url: /it/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Leggere un File di Risorsa Incorporato in Python – Guida Completa
 
@@ -96,7 +91,7 @@ In questo tutorial percorreremo un esempio concreto: caricare una licenza Aspose
 ### Prerequisiti
 
 - Python 3.6+ (il codice funziona su 3.8, 3.10 e anche 3.11).
-- Il pacchetto `aspose.html` installato (`pip install aspose-html`).
+- Il pacchetto `aspose.html` installato (`pip install aspose-html-net`).
 - Un file `license.lic` valido posizionato in `your_package/resources/`.
 - Familiarità di base con il packaging di un modulo Python (cioè `setup.py` o `pyproject.toml`).
 
@@ -310,14 +305,8 @@ Hai altre domande su risorse incorporate o licenze? Lascia un commento, e buona 
 
 ![Read embedded resource file example diagram](read-embedded-resource.png "Diagram showing the flow of reading an embedded resource file in Python")
 
-
 ## Tutorial Correlati
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

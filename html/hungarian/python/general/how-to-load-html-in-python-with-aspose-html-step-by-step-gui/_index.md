@@ -52,10 +52,6 @@ title: HTML betöltése Pythonban az Aspose.HTML segítségével – lépésről
 url: /hu/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be HTML-t Pythonban az Aspose.HTML‑el – lépésről‑lépésre útmutató
 
 Ha **hogyan töltsünk be html**‑t keresel egy Python projektben, jó helyen jársz. Ez az útmutató megmutatja, hogyan olvassunk be egy HTML‑fájlt pythonban, hozzunk létre egy HTML‑dokumentumot, és konvertáljunk egy HTML‑stringet használható objektummá az Aspose.HTML‑el. A végére egy teljesen működő szkriptet kapsz, amely képes kezelni a helyi fájlokat és a nyers markupot extra függőségek nélkül.
@@ -65,7 +61,7 @@ A HTML‑el való munka Pythonban gyakran több könyvtár egyidejű használat�
 ## Előfeltételek
 
 * Python 3.8 vagy újabb telepítve.
-* `aspose.html` csomag (telepítés: `pip install aspose-html`).
+* `aspose.html` csomag (telepítés: `pip install aspose-html-net`).
 * Egy minta HTML‑fájl (pl. `index.html`) egy ismert könyvtárban.
 * Alapvető ismeretek a Python import rendszeréről.
 
@@ -77,7 +73,7 @@ Az első dolog, amit meg kell tenned, hogy elérhetővé tedd az Aspose.HTML osz
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument
@@ -270,8 +266,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

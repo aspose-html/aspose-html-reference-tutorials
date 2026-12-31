@@ -24,10 +24,6 @@ title: Wie man Antialiasing in C# aktiviert – Glatte Kanten
 url: /de/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Antialiasing in C# aktiviert – Glatte Kanten
 
 Haben Sie sich jemals gefragt, **wie man Antialiasing** in einer C#‑Zeichnungsroutine aktiviert? Sie sind nicht der Einzige – Entwickler kämpfen ständig mit gezackten Linien und unscharfem Text, besonders beim Rendern von UI‑reichen Grafiken. Die gute Nachricht ist, dass ein paar Property‑Anpassungen diese rauen Kanten in seiden‑glatte Visuals verwandeln können, und Sie erhalten zudem einen spürbaren Schub in der **Verbesserung der Textdarstellung**.
@@ -220,8 +216,3 @@ Bereit für den nächsten Schritt? Experimentieren Sie mit unterschiedlichen Sti
 Viel Spaß beim Coden und genießen Sie die butterweich‑glatten Visuals! 
 
 ![Screenshot von antialias_demo.png, der glatte Kanten und klaren Text zeigt – wie man Antialiasing aktiviert]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

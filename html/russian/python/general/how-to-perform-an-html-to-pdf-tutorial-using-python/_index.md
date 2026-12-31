@@ -36,10 +36,6 @@ title: Как выполнить руководство по преобразо�
 url: /ru/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить руководство по преобразованию html в pdf с помощью Python
 
 Если вам нужен **html to pdf tutorial**, это руководство покажет, как точно генерировать PDF из HTML всего несколькими строками кода на Python. Независимо от того, автоматизируете ли вы создание отчетов или экспортируете веб‑контент для офлайн‑чтения, библиотека Aspose.HTML делает конвертацию безболезненной.
@@ -60,7 +56,7 @@ url: /ru/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 Откройте терминал и выполните следующую команду:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` wheel включает нативные библиотеки, необходимые для высококачественного рендеринга, поэтому дополнительные системные зависимости не требуются.
@@ -118,8 +114,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 ```
 
 Откройте `output.pdf` в любом PDF‑просмотрщике. Документ должен выглядеть идентично оригинальной HTML‑странице, включая шрифты, изображения и базовое оформление CSS.
-
-![Generated PDF preview](https://example.com/images/pdf-preview.png "Снимок экрана сгенерированного PDF из HTML с помощью Python"){: .center-image alt="Снимок экрана PDF, сгенерированного из HTML‑файла с помощью Python"}
 
 ## Шаг 4: Настройка конвертации (необязательно)
 
@@ -253,8 +247,3 @@ if __name__ == "__main__":
 - [Преобразовать HTML в PDF с Aspose.HTML – Полное пошаговое руководство](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Преобразовать HTML в PDF с Aspose.HTML – Полное руководство по манипуляциям](/html/english/)
 - [Как преобразовать HTML в PDF на Java – Используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

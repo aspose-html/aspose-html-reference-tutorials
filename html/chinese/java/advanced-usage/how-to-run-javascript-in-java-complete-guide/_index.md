@@ -47,10 +47,6 @@ title: 如何在 Java 中运行 JavaScript – 完整指南
 url: /zh/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中运行 JavaScript – 完整指南
 
 如果您需要在不启动完整浏览器的情况下 **在 Java 中运行 JavaScript**，那么您来对地方了。服务器端的 HTML 操作、动态邮件生成以及自动化测试通常需要在 Java 进程中执行 JavaScript。本教程将指导您创建 Java 风格的 HTML 文档，附加轻量级脚本引擎，执行一个 **modify html java** 代码片段，最后检索 **get outer html java** 结果以供进一步使用。
@@ -357,10 +353,3 @@ jsEngine.put("data", data);
 - [在 Java 中启用脚本执行完整 Aspose HTML 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [在 Java 中执行异步 JavaScript 完整分步指南](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [在 Java 中为 HTML 创建沙箱分步指南](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

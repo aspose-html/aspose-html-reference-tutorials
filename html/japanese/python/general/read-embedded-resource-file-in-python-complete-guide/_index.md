@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '- Python 3.6+ (the code works on 3.8, 3.10, and even 3.11). - The `aspose.html`
-      package installed (`pip install aspose-html`). - A valid `license.lic` file
+      package installed (`pip install aspose-html-net`). - A valid `license.lic` file
       placed under `your_package/resources/`. - Basic familiarity with packaging a
       Python module (i.e., `setup.py` or `pyproject.toml`).'
   - name: Why `pkgutil.get_data`?
@@ -58,10 +58,9 @@ schemas:
   - answer: Loading it as bytes is fine; just be mindful of memory constraints. For
       massive assets, consider streaming via `pkgutil.get_data` + `io.BytesIO`.
     question: What if the license file is large (several MBs)?
-  - answer: 'The Aspose documentation states that licensing is a one‑time global operation.
+  - answer: The Aspose documentation states that licensing is a one‑time global operation.
       Call it early in your program (e.g., in the `if __name__ == "__main__"` block)
-      before spawning worker threads. --- ## Conclusion We’ve covered everything you
-      need to **read embedded resource file** in Python, from packagi'
+      before spawning worker threads.
     question: Is `set_license` thread‑safe?
   type: FAQPage
 tags:
@@ -72,10 +71,6 @@ tags:
 title: Pythonで埋め込みリソースファイルを読み取る – 完全ガイド
 url: /ja/python/general/read-embedded-resource-file-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Pythonで埋め込みリソースファイルを読む – 完全ガイド
 
@@ -94,7 +89,7 @@ Pythonで **埋め込みリソースファイルを読む** 必要があった�
 ### 前提条件
 
 - Python 3.6+（コードは 3.8、3.10、さらには 3.11 でも動作します）
-- `aspose.html` パッケージがインストール済み（`pip install aspose-html`）
+- `aspose.html` パッケージがインストール済み（`pip install aspose-html-net`）
 - 有効な `license.lic` ファイルを `your_package/resources/` 配下に配置
 - `setup.py` または `pyproject.toml` を用いた Python モジュールのパッケージ化に関する基本的な知識
 
@@ -308,14 +303,8 @@ Python で **埋め込みリソースファイルを読む** 方法、パッケ�
 
 ![埋め込みリソースファイルの読み取り例図](read-embedded-resource.png "Pythonで埋め込みリソースファイルを読むフローを示す図")
 
-
 ## Related Tutorials
 
 - [.NETで Aspose.HTML の従量課金ライセンスを適用する](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Java向け Aspose.HTML でファイルからHTMLドキュメントをロード](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

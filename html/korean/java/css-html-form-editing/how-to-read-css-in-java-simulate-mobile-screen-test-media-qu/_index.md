@@ -22,10 +22,6 @@ title: Java에서 CSS 읽는 방법 – 모바일 화면 시뮬레이션 및 미
 url: /ko/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 CSS 읽는 방법 – 모바일 화면 시뮬레이션 및 미디어 쿼리 테스트
 
 실제 HTML 문서에서 **CSS를 읽는 방법**을, 마치 휴대폰을 사용하고 있는 것처럼 궁금해 본 적 있나요? 반응형 히어로 배너를 조정하면서 미디어 쿼리가 적용한 배경색을 확인해야 할 수도 있습니다. 이 튜토리얼에서는 **모바일 화면을 시뮬레이션하고**, **디바이스 픽셀 비율을 설정하며**, **요소 스타일을 가져오고**, **미디어 쿼리를 테스트**하는 완전한 실행 가능한 솔루션을 Aspose HTML for Java와 함께 보여드립니다.
@@ -177,8 +173,6 @@ public class SandboxTutorial {
 
 ## 시각적 참고
 
-![샌드박스 시뮬레이션에서 CSS 읽기](https://example.com/images/css-read-sandbox.png "샌드박스 시뮬레이션에서 CSS 읽기")
-
 *스크린샷은 튜토리얼 코드를 실행한 후 콘솔 출력 결과를 보여줍니다.*
 
 ## 결론
@@ -188,8 +182,3 @@ public class SandboxTutorial {
 다음 단계가 준비되셨나요? 다른 계산된 속성(폰트 크기, 마진 등)을 추출해 보거나, 셀렉터 목록을 순회하거나, 이 로직을 JUnit 테스트 스위트에 삽입해 보세요. 동일한 패턴은 검증이 필요한 모든 반응형 컴포넌트에 적용됩니다.
 
 코딩 즐겁게 하시고, 미디어 쿼리가 언제나 의도대로 동작하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

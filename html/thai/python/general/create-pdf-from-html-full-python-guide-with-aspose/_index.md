@@ -29,10 +29,6 @@ title: สร้าง PDF จาก HTML – คู่มือ Python ฉบ�
 url: /th/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML – คู่มือ Python ฉบับเต็มกับ Aspose
 
 การสร้าง PDF จาก HTML เป็นความต้องการทั่วไปเมื่อคุณมีเนื้อหาแบบเว็บที่ต้องการแปลงเป็นเอกสารที่พิมพ์ได้ ไม่ว่าคุณจะทำงานกับไฟล์ HTML ในเครื่อง, สตริง HTML ดิบ, หรือแม้แต่หน้าเว็บระยะไกล, **Aspose.HTML for Python** จะให้วิธีที่เชื่อถือได้ในการ **บันทึก HTML เป็น PDF** โดยไม่ต้องต่อสู้กับเบราว์เซอร์แบบ headless
@@ -43,7 +39,7 @@ url: /th/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 
 - Python 3.8+ (โค้ดทำงานได้บน 3.10 และใหม่กว่า)  
 - ไลเซนส์ Aspose.HTML for Python ที่ใช้งานได้หรือคีย์ทดลองฟรี  
-- `pip install aspose-html` เพื่อติดตั้งไลบรารีจาก PyPI  
+- `pip install aspose-html-net` เพื่อติดตั้งไลบรารีจาก PyPI  
 - ไฟล์ HTML ในเครื่อง, สตริง HTML, หรือ URL ที่ต้องการแปลง  
 
 เท่านี้—ไม่ต้องใช้เบราว์เซอร์หนัก ๆ, ไม่ต้อง Selenium, เพียง Python ธรรมดา
@@ -53,7 +49,7 @@ url: /th/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ก่อนที่เราจะ **create pdf from html** ได้ ไลบรารีต้องถูกติดตั้งและนำเข้า เปิดเทอร์มินัลแล้วรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 หากคุณมีไฟล์ไลเซนส์ ให้วางไว้ในตำแหน่งที่เข้าถึงได้ (เช่น โฟลเดอร์รากของโปรเจกต์) แล้วโหลดในตอนเริ่มต้น:
@@ -227,8 +223,3 @@ verify_pdf("monthly_report.pdf")
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

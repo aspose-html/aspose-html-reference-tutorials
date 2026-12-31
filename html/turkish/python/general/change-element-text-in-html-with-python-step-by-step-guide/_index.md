@@ -52,10 +52,6 @@ title: Python ile HTML'de öğe metnini değiştirin – adım adım rehber
 url: /tr/python/general/change-element-text-in-html-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'de öğe metnini Python ile değiştirme – adım adım rehber
 
 Eğer bir HTML belgesinde **change element text** (öğe metnini değiştirme) ihtiyacınız varsa, bu rehber Python ile bunu tam olarak nasıl yapacağınızı gösterir. Eski bir `<title>` etiketini düzeltmek ya da başka bir öğeyi güncellemek isterken, **load HTML file** (HTML dosyasını yükleme), metni değiştirme ve **update HTML title** (HTML başlığını güncelleme) (veya herhangi bir öğeyi) güvenli bir şekilde nasıl yapacağınızı öğreneceksiniz.
@@ -223,8 +219,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

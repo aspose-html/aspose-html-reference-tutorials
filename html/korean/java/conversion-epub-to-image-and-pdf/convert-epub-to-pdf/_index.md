@@ -59,10 +59,6 @@ url: /ko/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub를 pdf로 변환하는 방법 – Aspose.HTML으로 EPUB를 PDF 변환
 
 이 포괄적인 튜토리얼에서는 Java와 Aspose.HTML을 사용하여 **epub를 pdf로 변환하는 방법**을 배웁니다. 배치 프로세서, 전자책 출판 파이프라인을 구축하든, EPUB 파일을 인쇄 가능한 PDF로 변환하는 신뢰할 수 있는 방법이 필요하든, 환경 설정부터 출력 미세 조정 및 선택적 워터마크까지 모든 과정을 안내합니다.
@@ -201,15 +197,8 @@ A: 기본 `convertEPUB` 메서드는 워터마크를 직접 지원하지 않지�
 **테스트 환경:** Aspose.HTML for Java (latest version)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java를 사용하여 EPUB 페이지를 이미지로 변환하는 방법](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose.HTML for Java를 사용하여 EPUB를 XPS로 배치 변환하는 방법](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [HTML을 PDF(Java)로 변환하는 방법 – Aspose.HTML for Java 사용](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -56,10 +56,6 @@ url: /fr/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir un délai d'attente pour la conversion html en png avec Aspose.HTML pour le service d'exécution Java
 
 ## Introduction
@@ -190,15 +186,8 @@ R : Absolument – modifiez l'argument de `TimeSpan.fromSeconds()` selon la li
 **Q : Où puis‑je trouver de l'aide en cas de problème ?**  
 R : Visitez le [forum Aspose.HTML](https://forum.aspose.com/c/html/29) pour obtenir de l'aide de la communauté et du personnel.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer un fichier HTML Java & configurer le service réseau (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [Comment définir un délai d'attente – Gérer le délai d'attente réseau dans Aspose.HTML pour Java](/html/java/message-handling-networking/network-timeout/)
 - [Convertir HTML en PNG avec Aspose.HTML pour Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: Jak zapisać HTML w C# przy użyciu niestandardowego obsługiwacza zasob�
 url: /pl/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML w C# przy użyciu własnego obsługującego zasoby
 
 Zastanawiałeś się kiedyś, **jak zapisać html** bezpośrednio z łańcucha znaków, omijając dysk? Nie jesteś sam — wielu programistów napotyka ten problem, gdy muszą generować raporty w locie lub strumieniować zawartość do przeglądarki. Dobrą wiadomością jest to, że Aspose.HTML upraszcza cały proces, a dodatkowo możesz podłączyć własną logikę przechowywania za pomocą niestandardowego obsługującego zasoby.
@@ -235,8 +231,3 @@ Otwórz `result.html` w dowolnej przeglądarce, a zobaczysz nagłówek „Hello,
 
 - **Czy mogę zmienić kodowanie?**  
   Tak — ustaw `saveOptions.Encoding = Encoding.UTF8` (lub inne wybrane kodowanie)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

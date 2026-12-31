@@ -7,12 +7,7 @@ weight: 14
 url: /tr/net/advanced-features/use-extended-content-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Aspose.HTML ile Genişletilmiş İçerik Özelliğini Kullanma
-
 
 Web geliştirme dünyasında HTML ile çalışmak temel bir beceridir. Aspose.HTML for .NET, HTML ile ilgili görevlerinizi daha kolay ve daha verimli hale getirebilecek güçlü bir araçtır. Bu eğitim, ön koşullar, ad alanlarını içe aktarma ve her örneği takip etmesi kolay adımlara ayırma dahil olmak üzere Aspose.HTML for .NET ile başlama adımlarında size yol gösterecektir.
 
@@ -128,11 +123,3 @@ Tebrikler! .NET için Aspose.HTML dünyasına ilk adımlarınızı attınız. Do
 
 ### Aspose.HTML for .NET için ek kaynaklar veya öğreticiler var mı?
     Evet, daha fazla öğretici ve belgeyi şu adreste bulabilirsiniz:[Aspose.HTML web sitesi](https://reference.aspose.com/html/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

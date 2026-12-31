@@ -29,10 +29,6 @@ title: تحميل HTML في بايثون – دليل شامل لاستخراج 
 url: /ar/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل HTML في بايثون – الدليل الكامل لاستخراج صور SVG
 
 هل احتجت يوماً إلى **تحميل HTML في بايثون** فقط لاستخراج كل رسومات SVG من صفحة؟ لست وحدك. سواء كنت تبني أداة تجريف ويب، أو تُنشئ تقرير أصول، أو مجرد فضولي حول الأيقونات التي يستخدمها موقع ما، فإن معرفة كيفية **استخراج صور SVG** توفر عليك الكثير من البحث اليدوي.
@@ -234,7 +230,6 @@ Saved inline SVG #3 to inline_svg_3.svg
 
 إذا قمت بإلغاء التعليق عن كتلة التحميل، فإن SVG الخارجي
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -242,8 +237,3 @@ Saved inline SVG #3 to inline_svg_3.svg
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

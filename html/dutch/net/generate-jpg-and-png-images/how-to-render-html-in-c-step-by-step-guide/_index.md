@@ -76,10 +76,6 @@ title: Hoe HTML te renderen in C# – stapsgewijze handleiding
 url: /nl/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe html renderen in C# – stap‑voor‑stap gids
 
 Heb je je ooit afgevraagd **hoe html te renderen** in een .NET‑applicatie zonder een volledige browser‑engine te gebruiken? Je bent niet de enige. Of je nu een thumbnail‑generator bouwt, een e‑mail‑preview maakt, of gewoon een snelle screenshot van een webpagina nodig hebt, het beheersen van deze techniek kan je uren werk besparen.
@@ -277,8 +273,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource‑handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML renderen als PNG – Complete C#‑gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [HTML renderen naar PNG met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

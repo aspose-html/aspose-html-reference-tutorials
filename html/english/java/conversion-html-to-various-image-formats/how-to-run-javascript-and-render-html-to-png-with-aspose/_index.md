@@ -23,10 +23,6 @@ title: how to run javascript and render html to png with aspose
 url: /java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to run javascript and render html to png with aspose
 
 Ever wondered **how to run javascript** inside a pure‑Java environment without dropping into a browser? Maybe you need to generate dynamic graphics on the server, or you simply want to test a snippet that manipulates the DOM. In this tutorial we’ll show you exactly that, and we’ll also walk through **render html to png** using Aspose HTML for Java. By the end you’ll have a working program that injects a `<div>` via JavaScript, grabs the element by its ID, and saves the final page as a PNG image.
@@ -194,8 +190,3 @@ Add that line before the `Converter.convertHtmlToPng` call if you want the code 
 | **`getElementById` returns null** | The script never executed or the element ID typo | Check the JavaScript string, ensure it’s exactly `<div id=\"msg\">…</div>` |
 | **PNG is empty** | Document not fully loaded before conversion | Call `htmlDoc.waitForLoad()` (if you use async loading) or ensure all scripts finish before conversion |
 | **FileNotFoundException for template** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

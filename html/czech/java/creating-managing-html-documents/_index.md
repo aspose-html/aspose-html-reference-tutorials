@@ -7,12 +7,6 @@ weight: 27
 url: /cs/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a správa HTML dokumentů v Aspose.HTML pro Java
 
 ## Zavedení
@@ -189,9 +183,3 @@ Naučte se, jak vytvořit a uložit HTML v Javě pomocí Aspose.HTML, včetně t
 
 ### [Java XPath tutoriál: extrahovat src obrázku z HTML souboru](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath tutoriál ukazuje, jak číst HTML soubor v Javě, načíst HTML dokument v Javě a pomocí XPath extrahovat src obrázku v Javě. Kompletní, spustitelný příklad je zahrnut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

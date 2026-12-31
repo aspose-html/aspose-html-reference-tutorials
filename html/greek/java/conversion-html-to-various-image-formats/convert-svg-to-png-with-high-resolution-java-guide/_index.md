@@ -23,10 +23,6 @@ title: Μετατροπή SVG σε PNG με Υψηλή Ανάλυση – Οδη
 url: /el/java/conversion-html-to-various-image-formats/convert-svg-to-png-with-high-resolution-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή SVG σε PNG – Εγχειρίδιο Java Υψηλής Ανάλυσης
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε SVG σε PNG** αλλά το αποτέλεσμα να φαίνεται θολό ή το φόντο να παραμένει διαφανές; Δεν είστε μόνοι. Σε πολλές web‑εφαρμογές και εργαλεία αναφοράς το PNG πρέπει να είναι καθαρό στα 300 DPI και να έχει στερεό λευκό φόντο, αλλιώς η εικόνα φαίνεται ξεθωριασμένη σε έντυπο μέσο.
@@ -180,8 +176,3 @@ SVG has been rendered to a high‑resolution PNG.
 Στη συνέχεια, μπορείτε να εξερευνήσετε **την αποθήκευση SVG ως PNG** με διαφορετικά βάθη χρώματος, ή **τη απόδοση SVG ως PNG** μέσα σε ένα Spring Boot REST endpoint για δημιουργία εικόνας «on‑the‑fly». Και τα δύο σενάρια επαναχρησιμοποιούν το ίδιο μοτίβο `ImageSaveOptions`, οπότε είστε ήδη έτοιμοι για αυτές τις επεκτάσεις.
 
 Έχετε ερωτήσεις σχετικά με κλιμάκωση, απόδοση ή ενσωμάτωση με άλλες βιβλιοθήκες εικόνας; Αφήστε ένα σχόλιο, και καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

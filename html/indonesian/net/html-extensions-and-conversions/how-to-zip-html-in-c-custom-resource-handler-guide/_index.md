@@ -25,10 +25,6 @@ title: cara meng-zip html di C# – panduan custom resource handler
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara meng‑zip html di C# – panduan custom resource handler
 
 Pernah bertanya‑tanya **cara meng‑zip html** langsung dari kode C# Anda tanpa harus menyalin file ke disk terlebih dahulu? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus mengemas sebuah halaman HTML beserta CSS, gambar, dan font‑nya untuk distribusi offline, dan mereka berakhir menulis kode file‑system ad‑hoc yang dengan cepat menjadi mimpi buruk pemeliharaan.
@@ -240,7 +236,3 @@ namespace ZipHtmlDemo
 ## Variasi Umum & Kasus Tepi
 
 | Scenario
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

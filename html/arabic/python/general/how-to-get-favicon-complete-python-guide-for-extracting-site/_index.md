@@ -48,10 +48,6 @@ title: كيفية الحصول على الفافيكون – دليل بايثو
 url: /ar/python/general/how-to-get-favicon-complete-python-guide-for-extracting-site/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على أيقونة الموقع – دليل بايثون كامل لاستخراج أيقونات المواقع
 
 هل تساءلت يومًا **كيف تحصل على أيقونة الموقع** من أي موقع ويب دون الغوص في شفرة الصفحة يدويًا؟ لست وحدك—المطورون، خبراء SEO، وحتى المصممون غالبًا ما يحتاجون إلى الأيقونة الصغيرة التي تمثل الموقع. في هذا الدرس سنظهر لك طريقة نظيفة ومركزة على بايثون لتحميل HTML من عنوان URL، وتحديد وسوم `<link rel="icon">`، واستخراج عناوين أيقونات الموقع. في النهاية، ستعرف بالضبط **كيف تحصل على أيقونة الموقع** لأي نطاق، وستحصل على سكربت قابل لإعادة الاستخدام لمشاريعك.
@@ -284,8 +280,3 @@ response = requests.get(url, headers=headers, timeout=10)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [كيفية تحرير HTML باستخدام Aspose.HTML للـ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: إنشاء مستند SVG – دليل كامل لتضمين وحفظ و�
 url: /ar/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند SVG – دليل شامل للتضمين، الحفظ واستخراج SVG
 
 هل تساءلت يومًا كيف **تنشئ مستند SVG** برمجيًا دون فتح محرر رسومات؟ لست وحدك. سواء كنت بحاجة إلى شعار ديناميكي لتطبيق ويب أو مخطط سريع لتقرير، فإن توليد SVG في الوقت الفعلي يمكن أن يوفر لك ساعات من العمل اليدوي. في هذا الدرس سنستعرض إنشاء مستند SVG، تضمين ذلك الـ SVG في صفحة HTML، حفظ ملف الـ SVG، وأخيرًا استخراج الـ SVG مرة أخرى—كل ذلك باستخدام Aspose.HTML للغة Python.
@@ -61,7 +57,7 @@ url: /ar/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## المتطلبات المسبقة
 
 - Python 3.8+ مثبت  
-- حزمة `aspose.html` (`pip install aspose-html`)  
+- حزمة `aspose.html` (`pip install aspose-html-net`)  
 - إلمام أساسي بترميز SVG (مستطيل بسيط يكفي للبدء)  
 - مجلد فارغ سيحفظ فيه الملفات المُولدة (استبدل `YOUR_DIRECTORY` في الشيفرة)
 
@@ -282,8 +278,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,7 +40,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -64,10 +64,6 @@ title: Chuyển đổi HTML sang JPEG và Lưu Memory Stream thành File bằng 
 url: /vi/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Chuyển đổi HTML sang JPEG và Lưu Memory Stream thành Tập tin bằng Aspose.HTML cho Java
 
@@ -145,8 +141,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Bước 5: Ghi Stream vào Tập tin Thực tế
 Cuối cùng, sử dụng `FileOutputStream` cùng với `Files.copy` để ghi các byte JPEG ra đĩa dưới tên `output.jpg`. Đây là bước duy nhất tiếp xúc với hệ thống tập tin.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Vấn đề thường gặp và giải pháp
 - **Lỗi Out‑Of‑Memory trên HTML lớn** – Tăng bộ nhớ heap JVM (`-Xmx2g`) hoặc chuyển sang output trực tiếp bằng file sử dụng `FileStreamProvider`.  
 - **Thiếu phông chữ hoặc CSS** – Đảm bảo các tệp phông chữ có thể truy cập trên classpath hoặc chỉ định một `ResourceResolver` tùy chỉnh.  
@@ -174,22 +168,15 @@ Bạn đã học cách **chuyển đổi HTML sang JPEG** bằng Aspose.HTML cho
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 cho Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-06-19  
+**Kiểm tra với:** Aspose.HTML 23.12 cho Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Xử lý dữ liệu và quản lý stream trong Aspose.HTML cho Java](/html/java/data-handling-stream-management/)
 - [Chuyển đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/java/configuring-environment/use-message-handlers/)
 - [Lưu tài liệu HTML vào tập tin trong Aspose.HTML cho Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

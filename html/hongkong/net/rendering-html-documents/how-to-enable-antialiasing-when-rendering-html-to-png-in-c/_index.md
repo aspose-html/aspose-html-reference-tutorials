@@ -22,10 +22,6 @@ title: 如何在 C# 中將 HTML 渲染為 PNG 時啟用抗鋸齒
 url: /zh-hant/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將 HTML 渲染為 PNG 時啟用抗鋸齒
 
 有沒有想過 **如何啟用抗鋸齒**，在把網頁轉成位圖時？這是許多在 Linux 或 Windows 上嘗試從 HTML 產生銳利螢幕截圖的人常遇到的絆腳石。在本指南中，我們將逐步說明一個完整、可直接執行的範例，使用 Aspose.HTML 函式庫將 HTML 渲染為 PNG，並具備平滑的邊緣與文字 hinting。
@@ -157,8 +153,6 @@ htmlDoc.Body.AppendChild(p);
 
 執行程式後，您應該會在專案資料夾看到名為 `hinted.png` 的檔案。影像尺寸為 800 × 200 px，內含句子 *「Hinted text looks sharper on Linux.」*，以乾淨、抗鋸齒的樣式呈現。將其與 `UseAntialiasing = false` 時的版本比較，您會明顯看到對角線筆劃與小字體尺寸的差異。
 
-![如何啟用抗鋸齒示例](placeholder.png)
-
 *上圖（placeholder）說明了在開啟抗鋸齒與 hinting 後，邊緣會變得多麼平滑。*
 
 ## 結論
@@ -166,8 +160,3 @@ htmlDoc.Body.AppendChild(p);
 我們已說明 **how to enable antialiasing** 在 C# 中將 HTML 渲染為 PNG 的方法，示範了 **render html to png**，教您如何 **add paragraph to html**，並完整走過 **create html document c#** 的流程。這個可直接執行的範例證明，只需幾行程式碼即可產生高品質影像，而額外的技巧則解決了在不同平台上可能遇到的常見陷阱。
 
 準備好進一步挑戰了嗎？試著將段落換成複雜的表格、實驗 SVG 圖形，或提升 DPI 以產生列印級輸出。相同的模式依舊適用——建立文件、設定渲染
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

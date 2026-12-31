@@ -46,11 +46,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "如何使用 CompletableFuture 在 Java 中运行 JavaScript"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Java 中使用 CompletableFuture 运行 JavaScript
 
@@ -150,7 +147,6 @@ public class JsAsyncDemo {
 > **Why we call `get()`:** 在真实应用中你可能会在其他地方继续处理。这里阻塞仅为使示例自包含。
 
 ## 可视化概览
-![展示如何使用 CompletableFuture 异步运行 JavaScript 的示意图](https://example.com/diagram.png "如何运行 JavaScript – 异步流程")
 
 [展示如何使用 CompletableFuture 异步运行 JavaScript 的示意图](https://example.com/diagram.png "如何运行 JavaScript – 异步流程")
 
@@ -229,11 +225,3 @@ A: 可以。在评估之前使用 `scriptEngine.put("myObject", javaObject)`，�
 - [如何使用 CompletableFuture 异步运行 Javascript](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [在 Java 中启用脚本执行 完整 Aspose Html 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [在 Java 中执行 Javascript 完整指南](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

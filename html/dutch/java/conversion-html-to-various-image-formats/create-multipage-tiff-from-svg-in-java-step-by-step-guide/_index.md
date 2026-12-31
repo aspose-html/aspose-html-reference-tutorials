@@ -23,10 +23,6 @@ title: Maak een multipagina‑tiff van SVG in Java – Stapsgewijze handleiding
 url: /nl/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak multipage tiff van SVG in Java – Stapsgewijze gids
 
 Heb je ooit moeten **create multipage tiff** van een SVG, maar wist je niet waar te beginnen? Je bent niet alleen—veel ontwikkelaars lopen tegen dit exacte obstakel aan wanneer ze een afdrukbaar, verliesloos document nodig hebben dat zich over meerdere pagina's uitstrekt. In deze gids lopen we een complete, kant‑klaar oplossing door die laat zien **how to convert SVG to TIFF**, laadt het SVG‑document in Java, en configureert de output zodat je **create multipage tiff** bestanden kunt maken met LZW‑compressie.
@@ -161,8 +157,3 @@ We hebben je net laten zien hoe je **create multipage tiff** van een SVG kunt ma
 Klaar voor de volgende uitdaging? Probeer een map met SVG’s om te zetten naar één multipage TIFF, experimenteer met verschillende compressieschema's, of verken PDF‑output door `TiffConversionOptions` te vervangen door `PdfConversionOptions`. Dezelfde principes gelden, zodat je dit patroon gemakkelijk kunt uitbreiden naar andere formaten.
 
 Heb je vragen of ben je een vreemd SVG‑randgeval tegengekomen? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

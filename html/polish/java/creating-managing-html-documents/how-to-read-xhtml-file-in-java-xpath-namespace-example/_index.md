@@ -25,10 +25,6 @@ title: Jak odczytać plik XHTML w Javie – przykład przestrzeni nazw XPath
 url: /pl/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać plik XHTML w Javie – Przykład użycia przestrzeni nazw XPath
 
 Czy kiedykolwiek potrzebowałeś **odczytać plik XHTML** i wyciągnąć z niego wszystkie linki, ale przestrzeń nazw XML ciągle sprawiała problemy? Nie jesteś w tym sam. W mojej codziennej pracy z web‑scrapingiem i przetwarzaniem dokumentów, napotkanie atrybutu `xmlns` jest częstą przeszkodą — szczególnie gdy chcesz po prostu szybką listę wartości `href`.  
@@ -249,10 +245,3 @@ Od tego momentu możesz rozbudować rozwiązanie — przechowywać URL‑e w li�
 - **Dodaj testy jednostkowe** używając JUnit, aby zweryfikować, że Twoje wyrażenie XPath zwraca oczekiwaną liczbę linków.
 
 Miłego kodowania i nie pozwól, aby przestrzenie nazw spowalniały Cię!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

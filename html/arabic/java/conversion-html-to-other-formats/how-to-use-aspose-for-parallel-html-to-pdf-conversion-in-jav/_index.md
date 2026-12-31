@@ -44,10 +44,6 @@ title: كيفية استخدام Aspose للتحويل المتوازي من HTM
 url: /ar/java/conversion-html-to-other-formats/how-to-use-aspose-for-parallel-html-to-pdf-conversion-in-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose للتحويل المتوازي من HTML إلى PDF في Java
 
 هل تساءلت يومًا **كيفية استخدام Aspose** لتحويل مجموعة من ملفات HTML إلى ملفات PDF دون السماح بأي استدعاءات خارجية؟ لست وحدك. في العديد من خطوط أنابيب المؤسسات تحتاج إلى ضمان أن التحويل يتم في بيئة معزولة—بدون حركة مرور شبكية صادرة، ولا مفاجآت.  
@@ -249,8 +245,3 @@ java -cp ".:path/to/aspose-html.jar" ParallelConversion
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF في Java](/html/english/java/configuring-environment/configure-fonts/)
 - [كيفية ضبط المهلة – إدارة مهلة الشبكة في Aspose.HTML لـ Java](/html/english/java/message-handling-networking/network-timeout/)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

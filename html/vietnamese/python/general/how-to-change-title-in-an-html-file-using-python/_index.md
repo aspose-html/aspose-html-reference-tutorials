@@ -33,10 +33,6 @@ title: Cách thay đổi tiêu đề trong tệp HTML bằng Python
 url: /vi/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi tiêu đề trong tệp HTML bằng Python
 
 Nếu bạn cần **cách thay đổi tiêu đề** trong một tài liệu HTML một cách lập trình, Python giúp công việc trở nên đơn giản. Trong hướng dẫn này, bạn sẽ đọc một tệp HTML, cập nhật phần tử `<title>`, và lưu HTML đã chỉnh sửa trở lại đĩa—tất cả với mã rõ ràng, có thể chạy được.
@@ -253,8 +249,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu HTML với Aspose.Html – Hướng dẫn đầy đủ C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cách chuyển đổi HTML sang PNG – Hướng dẫn chi tiết từng bước](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

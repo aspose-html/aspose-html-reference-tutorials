@@ -57,10 +57,6 @@ url: /zh/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用自定义模式过滤器过滤 HTML（Java）
 
 ## 介绍
@@ -200,11 +196,3 @@ A: 可通过 [Aspose support forum](https://forum.aspose.com/c/html/29) 向社�
 - [自定义模式过滤器和消息处理在 Aspose.HTML for Java 中的使用](/html/java/custom-schema-message-handling/)
 - [如何使用 Aspose.HTML for Java 创建自定义模式处理程序](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java 中的消息处理与网络](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

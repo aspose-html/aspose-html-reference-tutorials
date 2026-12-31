@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PNG σε C# – Πλήρης Οδηγός Β
 url: /el/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG με C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML σε PNG** αλλά δεν ήξερες από πού να ξεκινήσεις σε ένα έργο .NET; Δεν είσαι μόνος. Πολλοί προγραμματιστές συναντούν εμπόδια όταν θέλουν ένα pixel‑perfect στιγμιότυπο μιας ιστοσελίδας χωρίς να ανοίξουν έναν πλήρη περιηγητή.  
@@ -268,8 +264,3 @@ class ZipPacker : ResourceHandler
 Καλή προγραμματιστική δουλειά, και οι στιγμιότυπές σας να είναι πάντα κρυστάλλινα!  
 
 ![Rendered PNG preview showing the bold‑italic heading](/images/rendered-preview.png "παράδειγμα render html to png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

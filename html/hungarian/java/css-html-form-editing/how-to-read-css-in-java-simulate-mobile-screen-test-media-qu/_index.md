@@ -25,10 +25,6 @@ title: Hogyan olvassuk a CSS-t Java-ban – Mobil képernyő szimulálása és m
 url: /hu/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a CSS-t Java-ban – Mobil képernyő szimulálása és média lekérdezések tesztelése
 
 Gondoltad már valaha, **hogyan olvassuk a CSS-t** egy élő HTML dokumentumból, miközben úgy teszünk, mintha telefonon lennénk? Lehet, hogy egy reszponzív hero bannert finomítasz, és ellenőrizned kell a háttérszínt, amelyet egy média lekérdezés állít elő. Ebben az útmutatóban bemutatunk egy teljes, futtatható megoldást, amely lehetővé teszi, hogy **szimulálj egy mobil képernyőt**, **beállítsd az eszköz pixelarányát**, **lekérdezd egy elem stílusát**, és **teszteld a média lekérdezéseket** – mindezt az Aspose HTML for Java segítségével.
@@ -194,8 +190,6 @@ A `rem` a gyökérelem betűméretéből számítódik, amelyet szintén a sandb
 
 ## Vizuális referencia
 
-![hogyan olvassuk a css-t egy sandbox szimulációban](https://example.com/images/css-read-sandbox.png "hogyan olvassuk a css-t egy sandbox szimulációban")
-
 *A képernyőkép a konzol kimenetét mutatja a tutorial kód futtatása után.*
 
 ---
@@ -207,8 +201,3 @@ Most már van egy szilárd, vég‑től‑végig tartó recept a **hogyan olvass
 Készen állsz a következő lépésre? Próbáld ki más számított tulajdonságok (betűméret, margó, stb.) kinyerését, iterálj egy selector listán, vagy ágyazd be ezt a logikát egy JUnit tesztcsomagba. Ugyanaz a minta minden reszponzív komponenshez működik, amelyet validálni kell.
 
 Boldog kódolást, és legyenek a média lekérdezéseid mindig a kívánt módon!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

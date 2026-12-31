@@ -62,10 +62,6 @@ title: Jak poprawić czytelność tekstu w Aspose.HTML przy użyciu hintingu
 url: /pl/net/rendering-html-documents/how-to-improve-text-clarity-in-aspose-html-with-hinting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić czytelność tekstu w Aspose.HTML przy użyciu hintingu
 
 Jeśli potrzebujesz poprawić czytelność tekstu podczas renderowania HTML za pomocą Aspose.HTML, ten przewodnik przedstawia pełne rozwiązanie. Włączenie hintingu zapewnia ostrzejsze glify, szczególnie na platformach nie‑Windows, gdzie domyślne renderowanie może wyglądać rozmycie.
@@ -290,8 +286,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak renderować HTML do PNG przy użyciu Aspose – Kompletny przewodnik](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Jak używać Aspose do renderowania HTML do PNG – Przewodnik krok po kroku](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Utwórz dokument HTML ze stylowanym tekstem i wyeksportuj do PDF – Pełny przewodnik](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

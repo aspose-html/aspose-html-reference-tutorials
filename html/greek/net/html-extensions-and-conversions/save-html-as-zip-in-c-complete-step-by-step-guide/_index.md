@@ -19,10 +19,6 @@ title: Αποθήκευση HTML ως ZIP σε C# – Πλήρης Οδηγός 
 url: /el/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση HTML ως ZIP – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε HTML ως ZIP** αλλά δεν ήξερες ποια κλήση API θα το έκανε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να συσσωρεύσουν μια σελίδα HTML μαζί με το CSS, τις εικόνες και άλλα στοιχεία σε ένα ενιαίο αρχείο. Τα καλά νέα; Με το Aspose.HTML για .NET μπορείτε να **μετατρέψετε HTML σε ZIP** με λίγες μόνο γραμμές κώδικα — χωρίς χειροκίνητη διαχείριση του συστήματος αρχείων.
@@ -229,8 +225,3 @@ zipSaveOptions.CompressionLevel = CompressionLevel.Optimal;
 - Αυτοματοποίηση μαζικής μετατροπής πολλαπλών αρχείων HTML σε φάκελο.
 
 Έχετε ερωτήσεις ή αντιμετωπίσατε κάποιο παράξενο edge case; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

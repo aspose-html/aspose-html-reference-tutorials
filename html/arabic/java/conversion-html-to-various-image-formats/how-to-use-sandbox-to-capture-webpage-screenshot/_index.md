@@ -23,10 +23,6 @@ title: كيفية استخدام الساندبوكس لالتقاط لقطة ش
 url: /ar/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Sandbox لالتقاط لقطة شاشة لصفحة الويب
 
 استخدام sandbox لالتقاط لقطة شاشة لصفحة الويب هو طلب شائع عندما تحتاج إلى معاينة دقيقة بالبكسل لصفحة متجاوبة. في هذا الدليل سنوضح لك أيضًا كيفية **حفظ HTML كـ PNG** باستخدام Aspose.HTML for Java، مع تغطية كل شيء من *تحويل html إلى صورة* إلى *تحويل html إلى png* في مثال واحد قابل لإعادة الإنتاج.
@@ -194,8 +190,3 @@ public class SandboxResponsiveExample {
 ما الخطوة التالية؟ جرّب استبدال إخراج PNG بـ PDF، جرب نسب بكسل جهاز مختلفة لتقليد شاشات Retina، أو أتمتة معالجة دفعات من العشرات من عناوين URL. يمكن أيضًا إعادة توظيف تقنية sandbox نفسها لـ **html to png conversion** في خطوط CI، اختبار الانحدار البصري، أو إنشاء صور مصغرة لنظام إدارة محتوى.
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

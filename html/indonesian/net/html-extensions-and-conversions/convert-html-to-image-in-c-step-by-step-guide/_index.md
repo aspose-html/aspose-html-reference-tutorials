@@ -50,10 +50,6 @@ title: Mengonversi HTML ke Gambar di C# – Panduan Langkah demi Langkah
 url: /id/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Gambar di C# – Panduan Lengkap
 
 Pernah membutuhkan **convert HTML to image** tetapi tidak yakin perpustakaan mana yang akan memberikan hasil pixel‑perfect? Anda tidak sendirian. Baik Anda membangun layanan thumbnail, mengarsipkan halaman web, atau menghasilkan pratinjau media‑sosial, mengubah situs live menjadi PNG adalah trik berguna yang dapat Anda miliki di kotak peralatan Anda.
@@ -288,15 +284,8 @@ Siap untuk tantangan berikutnya? Coba render screenshot layar penuh, menambahkan
 
 Jika Anda mengalami masalah atau memiliki kasus penggunaan menarik untuk dibagikan, tinggalkan komentar di bawah. Selamat coding!  
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## Tutorial Terkait
 
 - [HTML ke PNG Java - Convert HTML to PNG dengan Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Konversi HTML ke PNG di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Cara Render HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: استخراج الصوت من HTML – كيفية استخراج الو�
 url: /ar/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصوت من HTML – دليل استخراج الوسائط الكامل
 
 هل احتجت يوماً إلى **استخراج الصوت من HTML** لكنك لم تكن متأكدًا أي مكتبة ستقوم بالعمل الشاق؟ لست وحدك. يواجه العديد من المطورين عقبة عندما تُضمّن صفحة ويب مقاطع فيديو أو بودكاست ويحتاجون إلى الملفات الأصلية للمعالجة دون اتصال.
@@ -193,8 +189,3 @@ public class ExtractMedia {
 ما الخطوة التالية؟ جرّب حلقة عبر جميع عناصر الوسائط، جرب صيغ إخراج مختلفة، أو دمج الـ extractor في خط أنابيب زحف ويب أوسع. الاحتمالات لا حدود لها مثل الويب نفسه.
 
 هل لديك أسئلة أو صادفت حالة طرفية غريبة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

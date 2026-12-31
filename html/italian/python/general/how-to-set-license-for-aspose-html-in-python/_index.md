@@ -58,10 +58,6 @@ title: Come impostare la licenza per Aspose.HTML in Python
 url: /it/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare la licenza per Aspose.HTML in Python
 
 Se hai bisogno di **impostare la licenza** per Aspose.HTML quando usi Python, questa guida ti fornisce una soluzione completa, pronta all'uso. Seguendo i passaggi rimuoverai anche il **watermark di valutazione** che appare su ogni HTML o PDF generato.
@@ -81,7 +77,7 @@ Questi requisiti garantiscono che il processo **apply license aspose** possa com
 Il primo compito è installare la libreria ufficiale Aspose.HTML per Python. Il pacchetto è distribuito come un wrapper basato su .NET, quindi il comando di installazione scarica i binari necessari.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Eseguendo questo comando si aggiunge il modulo `aspose.html` al tuo ambiente, rendendo disponibili le classi di licenza per l'importazione.
@@ -183,7 +179,7 @@ Mettendo insieme tutti i pezzi, ecco uno script completo che puoi copiare, incol
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -225,8 +221,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

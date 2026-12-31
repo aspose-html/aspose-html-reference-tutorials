@@ -56,10 +56,6 @@ url: /vi/java/editing-html-documents/add-inline-css-html-documents/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm CSS nội tuyến – add inline css java – Aspose.HTML for Java
 
 ## Giới thiệu
@@ -182,8 +178,6 @@ Bây giờ bạn đã biết **how to add inline css java**, cách **set element
 **Được kiểm tra với:** Aspose.HTML for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 com.aspose.html.rendering.pdf.PdfDevice device = new com.aspose.html.rendering.pdf.PdfDevice("edit-inline-css.pdf");
 document.renderTo(device);
@@ -194,8 +188,3 @@ document.renderTo(device);
 - [Thêm CSS vào tài liệu HTML với Aspose.HTML cho Java](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Cách chỉnh sửa CSS - Chỉnh sửa CSS bên ngoài nâng cao với Aspose.HTML cho Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Chỉnh sửa CSS và biểu mẫu HTML với Aspose.HTML cho Java](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

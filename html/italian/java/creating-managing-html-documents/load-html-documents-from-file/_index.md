@@ -15,10 +15,6 @@ url: /it/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Caricare File HTML in Java con Aspose.HTML
 
 ## Introduzione
@@ -103,29 +99,21 @@ Puoi trovare supporto sul [forum Aspose](https://forum.aspose.com/c/html/29).
 ### Come posso acquistare una licenza per Aspose.HTML?  
 Puoi acquistare una licenza dalla [pagina di acquisto Aspose](https://purchase.aspose.com/buy).
 
-## Domande Frequenti
-**D: Posso caricare una stringa HTML invece di un file?**  
-R: Sì, puoi istanziare `HTMLDocument` con una `String` o un `InputStream` contenente il markup HTML.
+### Posso caricare una stringa HTML invece di un file?
+Sì, puoi istanziare `HTMLDocument` con una `String` o un `InputStream` contenente il markup HTML.
 
-**D: Aspose.HTML supporta l'esecuzione di CSS e JavaScript?**  
-R: Analizza completamente il CSS per i calcoli di layout, ma non esegue JavaScript. Usa un browser headless se è necessaria l'esecuzione di script.
+### Aspose.HTML supporta l'esecuzione di CSS e JavaScript?
+Analizza completamente il CSS per i calcoli di layout, ma non esegue JavaScript. Usa un browser headless se è necessaria l'esecuzione di script.
 
-**D: Come posso convertire l'HTML caricato in PDF?**  
-R: Dopo il caricamento, utilizza `com.aspose.html.rendering.pdf.PdfSaveOptions` con il metodo `document.save()` per generare un file PDF.
+### Come posso convertire l'HTML caricato in PDF?
+Dopo il caricamento, utilizza `com.aspose.html.rendering.pdf.PdfSaveOptions` con il metodo `document.save()` per generare un file PDF.
 
-**D: È possibile modificare il DOM dopo il caricamento?**  
-R: Assolutamente. Puoi usare i metodi DOM standard come `getElementById`, `createElement` e `appendChild` sull'oggetto `HTMLDocument`.
+### È possibile modificare il DOM dopo il caricamento?
+Assolutamente. Puoi usare i metodi DOM standard come `getElementById`, `createElement` e `appendChild` sull'oggetto `HTMLDocument`.
 
-**D: Quali considerazioni di memoria ci sono per file HTML di grandi dimensioni?**  
-R: Per file molto grandi, considera di caricare il documento in modalità streaming o di aumentare la dimensione dell'heap JVM.
+### Quali considerazioni di memoria ci sono per file HTML di grandi dimensioni?
+Per file molto grandi, considera di caricare il documento in modalità streaming o di aumentare la dimensione dell'heap JVM.
 
 **Ultimo Aggiornamento:** 2026-05-04  
 **Testato Con:** Aspose.HTML per Java 24.12  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

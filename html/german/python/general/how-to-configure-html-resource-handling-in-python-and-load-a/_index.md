@@ -35,10 +35,6 @@ title: Wie man die HTML‑Ressourcenverwaltung in Python konfiguriert und ein HT
 url: /de/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die HTML‑Ressourcenverarbeitung in Python konfiguriert und ein HTML‑Dokument lädt
 
 Wenn Sie **HTML‑Ressourcenverarbeitung konfigurieren** müssen, während Sie mit HTML‑Dateien in Python arbeiten, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie lernen außerdem die beste Methode, um **HTML‑Dokument in Python zu laden** mit der Aspose.HTML für Python‑Bibliothek, sodass Sie verschachtelte Ressourcen sicher und effizient verarbeiten können.
@@ -50,7 +46,7 @@ Die Verarbeitung von HTML beinhaltet häufig externe Ressourcen wie Bilder, CSS�
 Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
 - Python 3.8 oder neuer installiert.
-- `aspose.html`‑Paket (installieren Sie es mit `pip install aspose-html`).
+- `aspose.html`‑Paket (installieren Sie es mit `pip install aspose-html-net`).
 - Eine Eingabe‑HTML‑Datei, die sich in einem bekannten Verzeichnis befindet (z. B. `YOUR_DIRECTORY/input.html`).
 
 Diese Voraussetzungen stellen sicher, dass der Code ohne zusätzliche Einrichtung läuft.
@@ -173,7 +169,7 @@ Diese Variationen ermöglichen es Ihnen, **HTML‑Ressourcenverarbeitung zu konf
 
 ## Fehlerbehebung‑Checkliste
 
-- **ImportError** – Überprüfen Sie, dass `aspose-html` installiert ist (`pip install aspose-html`).
+- **ImportError** – Überprüfen Sie, dass `aspose-html` installiert ist (`pip install aspose-html-net`).
 - **FileNotFoundError** – Überprüfen Sie, dass `input_path` auf eine vorhandene Datei verweist.
 - **Unerwarteter Ressourcenverlust** – Wenn Ressourcen verschwinden, erhöhen Sie `max_handling_depth` oder aktivieren Sie bestimmte `handle_*`‑Flags.
 - **Leistungsbedenken** – Verringern Sie die Tiefe oder deaktivieren Sie unnötige Handler (z. B. JavaScript), um die Verarbeitung zu beschleunigen.
@@ -193,8 +189,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML rendert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [HTML‑Dokument mit Aspose.HTML erstellen – Schritt‑für‑Schritt‑Leitfaden](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

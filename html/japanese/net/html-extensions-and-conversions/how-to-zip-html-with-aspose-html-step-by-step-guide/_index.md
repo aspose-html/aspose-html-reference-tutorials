@@ -21,10 +21,6 @@ title: Aspose.HTMLでHTMLをZIPする方法 – ステップバイステップ�
 url: /ja/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用した HTML の ZIP 圧縮 – ステップバイステップ ガイド
 
 コマンドラインツールを使わずに、または大量の定型コードを書かずに **HTML を ZIP にする** 方法を考えたことはありませんか？ あなただけではありません。多くの開発者は、HTML ページとその画像、CSS、スクリプトをまとめて単一のアーカイブとして配布したいと考えています。つまり、メールで送ったりクラウドに保存できるポータブルなウェブページパッケージです。
@@ -154,8 +150,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html`（メイン ドキュメント）
 - 参照されているすべての画像、CSS、JavaScript など、フォルダー階層を保持したまま
 
-![HTML を ZIP にする例](https://example.com/placeholder.png "HTML を ZIP にする例")
-
 *上の画像は生成された ZIP 内のフォルダー構造を示しています。*
 
 ---
@@ -199,8 +193,3 @@ Files inside the generated ZIP:
 | **Unicode ファイル名が壊れる** | 非 ASCII 文字が正しくエンコードされない | プロジェクトを UTF‑8 に設定し、`entry.NameEncoding = Encoding.UTF8` を指定 |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 20
 url: /fr/net/html-extensions-and-conversions/convert-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PNG dans .NET avec Aspose.HTML
-
 
 ## Introduction
 
@@ -105,9 +100,3 @@ Aspose.HTML pour .NET est une bibliothèque polyvalente qui simplifie le travail
 
 ### Dans quels formats puis-je convertir du HTML à l'aide d'Aspose.HTML pour .NET ?
 Aspose.HTML pour .NET prend en charge la conversion de HTML en divers formats, notamment PDF, PNG, JPEG, BMP, etc.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: CSS 선택자를 사용하여 Python에서 HTML 파싱하는 방법
 url: /ko/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 CSS 선택자를 사용하여 HTML 파싱하기
 
 Python 스크립트에서 **how to parse html**이 필요하다면, 이 가이드가 정확히 그 방법을 보여줍니다. HTML 문서를 로드하는 방법, 선택자 구문을 사용해 요소를 찾는 방법, 그리고 커스텀 파서를 작성하지 않고도 HTML에서 하이퍼링크를 추출하는 방법을 배울 수 있습니다.
@@ -216,8 +212,3 @@ if __name__ == "__main__":
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [How to Parse HTML in Python – Complete Guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [How to Load HTML in Python – Step‑by‑Step Guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

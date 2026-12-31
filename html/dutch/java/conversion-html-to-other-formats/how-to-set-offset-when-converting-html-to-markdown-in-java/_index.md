@@ -25,10 +25,6 @@ title: Hoe de offset instellen bij het converteren van HTML naar Markdown in Jav
 url: /nl/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Offset In te Stellen bij het Converteren van HTML naar Markdown in Java
 
 Heb je je ooit afgevraagd **hoe je offset moet instellen** zodat je koppen precies goed uitgelijnd zijn nadat je *HTML naar markdown converteert*? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de gegenereerde Markdown begint met `#` in plaats van `##`, vooral wanneer de bron‑HTML al top‑level koppen gebruikt. In deze tutorial lopen we het volledige proces door — het laden van een HTML‑bestand, het aanpassen van de koppen‑niveau‑offset, het converteren, en uiteindelijk **het markdown‑bestand opslaan**.
@@ -52,8 +48,6 @@ Als je die al hebt, prima — laten we doorgaan. Zo niet, voeg dan de volgende a
 ```
 
 > **Pro tip:** Aspose biedt een gratis proeflicentie; je kunt later de commerciële sleutel vervangen zonder enige code te wijzigen.
-
-![Hoe offset in te stellen bij HTML naar Markdown conversie](https://example.com/placeholder-image.png "hoe offset instellen")
 
 ## Hoe Offset In te Stellen in het Conversieproces
 
@@ -179,8 +173,3 @@ Elk van deze onderwerpen breidt de *html to markdown java* workflow op natuurlij
 ### TL;DR
 
 We hebben **hoe je offset moet instellen** met `MarkdownSaveOptions` behandeld, een volledig *convert html to markdown* voorbeeld gedemonstreerd, en laten zien hoe je **het markdown‑bestand** veilig kunt opslaan. Met deze stappen kun je HTML‑inhoud betrouwbaar omzetten naar schone, hiërarchie‑bewuste Markdown direct vanuit Java. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

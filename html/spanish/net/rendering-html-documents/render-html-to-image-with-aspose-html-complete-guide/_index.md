@@ -50,10 +50,6 @@ title: Renderizar HTML a Imagen con Aspose.HTML – Guía Completa
 url: /es/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML a Imagen con Aspose.HTML – Guía Completa
 
 ¿Alguna vez necesitaste **renderizar HTML a imagen** pero no estabas seguro de qué configuraciones te dan texto nítido en cada plataforma? No estás solo. En esta guía recorreremos la creación de opciones de imagen, la configuración del renderizado de texto, e incluso **cómo desactivar el hinting** para que la salida coincida con tu diseño píxel‑perfecto.
@@ -282,8 +278,3 @@ Las posibilidades son infinitas, y con Aspose.HTML tienes un motor robusto que s
 - [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

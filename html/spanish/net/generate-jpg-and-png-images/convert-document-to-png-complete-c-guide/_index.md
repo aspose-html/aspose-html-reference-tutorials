@@ -23,10 +23,6 @@ title: Convertir documento a PNG – Guía completa de C#
 url: /es/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir documento a PNG – Guía completa en C#
 
 ¿Alguna vez necesitaste **convertir documento a PNG** pero no estabas seguro de qué configuraciones te daban un resultado nítido y con el tamaño correcto? No estás solo. En muchos proyectos—informes, miniaturas o vistas previas web—obtener las dimensiones y la calidad adecuadas de la imagen es crucial, y el código a continuación muestra exactamente cómo hacerlo.
@@ -242,8 +238,3 @@ Una serie de archivos PNG nombrados `output_page_1.png`, `output_page_2.png`, �
 Ahora sabes cómo **convertir documento a PNG** en C# mientras estableces con precisión **set image dimensions**, **adjust image quality**, y **save rendered image** de manera eficiente. Ya sea que generes una sola miniatura o una galería completa de páginas, el patrón mostrado aquí te brinda control total sobre la salida.
 
 ¿Próximos pasos? Prueba intercambiando `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

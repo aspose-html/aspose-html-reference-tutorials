@@ -25,10 +25,6 @@ title: Rendu HTML en Java – Guide complet pour attendre le chargement de la pa
 url: /fr/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu HTML en Java – Guide complet
 
 Vous avez déjà eu besoin de **render HTML in Java** mais la page restait bloquée indéfiniment à cause de scripts async ? Vous n'êtes pas le seul à rencontrer ce problème. Les sites modernes s'appuient sur `async/await`, les appels `fetch` et le templating côté client, si bien qu'une simple `HttpURLConnection` ne vous renvoie que le squelette, pas le DOM final qui vous intéresse réellement.
@@ -164,8 +160,3 @@ Et après ? Vous pourriez :
 N’hésitez pas à expérimenter avec différents sélecteurs, à capturer des captures d’écran (`htmlDoc.save("page.png")`), ou même à injecter votre propre JavaScript avant d’appeler `waitForLoad()`. Les possibilités sont aussi infinies que le web lui‑même.
 
 Des questions ou un bug étrange ? Laissez un commentaire ci‑dessous, et résolvons‑le ensemble. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

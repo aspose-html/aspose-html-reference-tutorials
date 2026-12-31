@@ -52,10 +52,6 @@ title: Získání elementu podle ID v Pythonu – Kompletní průvodce manipulac
 url: /cs/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání elementu podle id v Pythonu – Kompletní průvodce manipulací s HTML
 
 Už jste někdy potřebovali **get element by id** z HTML stránky při psaní rychlého Python skriptu? Nejste sami – většina vývojářů narazí na tento konkrétní problém, když začnou procházet weby nebo upravovat lokální reporty. Dobrá zpráva? S několika řádky kódu můžete přečíst text elementu, změnit jeho barvu pozadí a dokonce nastavit nové atributy, a to vše bez opuštění editoru.
@@ -277,8 +273,3 @@ Nyní, když ovládáte základy, zvažte následující kroky:
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

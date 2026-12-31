@@ -55,10 +55,6 @@ title: fetch json javascript – HTML 문서 생성에 대한 완전한 Java 가
 url: /ko/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – HTML 문서 생성을 위한 완전한 Java 가이드
 
 공개 API에서 **fetch json javascript** 를 가져와 Java로 생성된 정적 HTML 파일에 직접 삽입하는 방법이 궁금하셨나요? 여러분만이 이 문제에 머리를 싸매는 것이 아닙니다. 많은 프로젝트—예를 들어 빠른 프로토타입 대시보드나 자동 보고서 생성기—에서 전체 웹 서버를 실행하지 않고도 JSON 데이터를 가져와 **display json html** 해야 합니다.
@@ -311,8 +307,3 @@ public class JsExecution {
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: HTML feldolgozása Pythonban CSS szelektorok használatával
 url: /hu/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML elemzés Pythonban CSS szelektorok használatával
 
 Ha **how to parse html**-ra van szükséged egy Python szkriptben, ez az útmutató pontosan ezt mutatja be. Megtanulod, hogyan tölts be egy HTML dokumentumot, hogyan használd a selector szintaxist az elemek megtalálásához, és hogyan nyerj ki hiperhivatkozásokat a html-ből anélkül, hogy saját elemzőt írnál.
@@ -217,8 +213,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan konfiguráljuk a HTML erőforráskezelést Pythonban és töltsünk be egy HTML dokumentumot](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [HTML elemzés Pythonban – Teljes útmutató](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [HTML betöltése Pythonban – Lépésről‑lépésre útmutató](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

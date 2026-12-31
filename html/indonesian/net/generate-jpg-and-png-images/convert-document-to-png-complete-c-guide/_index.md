@@ -22,10 +22,6 @@ title: Konversi Dokumen ke PNG – Panduan Lengkap C#
 url: /id/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Dokumen ke PNG – Panduan Lengkap C#
 
 Pernah membutuhkan untuk **convert document to PNG** tetapi tidak yakin pengaturan mana yang memberi Anda output yang tajam dan berukuran tepat? Anda tidak sendirian. Dalam banyak proyek—laporan, thumbnail, atau pratinjau web—mendapatkan dimensi gambar dan kualitas yang tepat sangat penting, dan kode di bawah ini menunjukkan persis cara melakukannya.
@@ -233,8 +229,3 @@ Serangkaian file PNG bernama `output_page_1.png`, `output_page_2.png`, … masin
 Anda kini tahu cara **convert document to PNG** di C# sambil secara tepat **set image dimensions**, **adjust image quality**, dan **save rendered image** secara efisien. Baik Anda menghasilkan satu thumbnail atau galeri halaman penuh, pola yang ditunjukkan di sini memberi Anda kontrol penuh atas output.
 
 Langkah selanjutnya? Coba ganti `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

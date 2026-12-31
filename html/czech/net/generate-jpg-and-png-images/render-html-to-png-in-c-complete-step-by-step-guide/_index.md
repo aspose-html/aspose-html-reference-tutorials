@@ -24,10 +24,6 @@ title: Vykreslení HTML do PNG v C# – Kompletní průvodce krok za krokem
 url: /cs/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PNG v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **renderovat HTML do PNG**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když chtějí generovat náhledy, náhledy e‑mailů nebo PDF z živé webové stránky. Dobrá zpráva? S Aspose.HTML můžete převést webovou stránku na obrázek během několika řádků kódu a zároveň získáte detailní kontrolu nad barvou pozadí, rozměry obrázku a vykreslováním textu.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Po spuštění programu otevřete `output/page.png`. Měli byste vidět věrný snímek `https://example.com` o rozměrech 1024 × 768 pixelů s jednotným bílým pozadím. Pokud je obrázek rozmazaný, zvětšete rozměry nebo povolte vyšší DPI pomocí `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---
@@ -187,8 +181,3 @@ Nyní máte solidní, produkčně připravený recept na **renderování HTML do
 Vyzkoušejte to: upravte rozměry, zkusíte jinou URL nebo výstupní JPEG. Stejný vzor funguje i pro PDF, SVG nebo více‑stránkové TIFF – stačí vyměnit třídu rendereru.  
 
 Pokud narazíte na problémy nebo chcete prozkoumat pokročilé scénáře, jako je headless JavaScript execution, podívejte se do oficiální dokumentace Aspose nebo zanechte komentář níže. Šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

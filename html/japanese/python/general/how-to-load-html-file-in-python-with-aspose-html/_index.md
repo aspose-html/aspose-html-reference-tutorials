@@ -54,10 +54,6 @@ title: Aspose.HTML を使用して Python で HTML ファイルを読み込む�
 url: /ja/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で Aspose.HTML を使用して HTML ファイルを読み込む方法
 
 **HTML ファイルを Python で読み込んで** DOM を操作したい場合、このチュートリアルでは完全なワークフローを示します。Aspose.HTML ライブラリのインポート方法、HTML ファイルの読み込み、要素の追加による DOM 操作、そして最終的に **HTML を PDF に変換** する方法を、実行可能なコードとともに解説します。
@@ -74,7 +70,7 @@ Python で HTML を扱う際、多くは文字列のパースで止まります�
 ## 手順 1: Aspose.HTML for Python をインストール
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには本ガイド全体で使用する `aspose.html` 名前空間が含まれています。一度インストールすれば、**HTML ファイルを Python で読み込む** 機能がどのプロジェクトでも利用可能になります。
@@ -195,8 +191,3 @@ Happy coding!
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

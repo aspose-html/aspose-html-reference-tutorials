@@ -54,10 +54,6 @@ title: Jak ustawić rozmiar strony PDF przy konwertowaniu HTML na PDF w Javie
 url: /pl/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić rozmiar strony PDF konwertując HTML do PDF w Javie
 
 Czy kiedykolwiek potrzebowałeś **tworzyć pliki PDF o niestandardowym rozmiarze** z źródła HTML, ale nie byłeś pewien, jak kontrolować wymiary lub ostrość obrazu? Nie jesteś sam — wielu programistów napotyka ten problem, gdy domyślny format A4 wygląda nieprawidłowo dla ich szablonów faktur lub ulotek marketingowych.  
@@ -188,9 +184,7 @@ Skompiluj klasę, uruchom ją i otwórz `output.pdf`. Powinieneś zobaczyć HTML
 - **Nieoczekiwane DPI** – Sprawdź dokładnie, czy nie nadpisujesz rozdzielczości później w pipeline (np. za pomocą post‑procesora PDF).  
 
 ## Odniesienie wizualne
-Poniżej znajduje się szybki zrzut ekranu wygenerowanego PDF (portret A5). Tekst alternatywny celowo zawiera główne słowo kluczowe dla celów SEO.
-
-![Przykład tworzenia PDF o niestandardowym rozmiarze](https://example.com/images/create-pdf-custom-size.png "Przykład tworzenia PDF o niestandardowym rozmiarze")
+Poniżej znajduje się szybki zrzut ekranu wygenerowanego PDF (portret A5).
 
 ## Podsumowanie: co osiągnęliśmy
 Stworzyliśmy **program Java, który konwertuje HTML do PDF**, wyraźnie **ustawia niestandardowy rozmiar strony** oraz **zwiększa DPI** dla wyraźniejszego wyniku. Rozwiązanie jest samodzielne, używa wyłącznie Aspose.HTML i może być wstawione do dowolnego projektu opartego na Maven.
@@ -223,20 +217,12 @@ A: Do użytku produkcyjnego wymagana jest komercyjna licencja Aspose.HTML; darmo
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-08  
+**Testowano z:** Aspose.HTML for Java 23.9  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Konwertowanie HTML do PDF Java – Konfigurowanie środowiska w Aspose.HTML](/html/java/configuring-environment/)
 - [Jak konwertować HTML do PDF Java – Ustawianie marginesów strony z Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Konwertowanie Canvas do PDF przy użyciu Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

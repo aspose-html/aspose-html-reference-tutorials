@@ -30,10 +30,6 @@ title: Cách render HTML – Hướng dẫn đầy đủ Aspose HTML sang PNG
 url: /vi/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách render HTML – Hướng dẫn đầy đủ Aspose HTML sang PNG
 
 Bạn đã bao giờ tự hỏi **cách render HTML** thành một hình ảnh sắc nét mà không phải rối bời? Bạn không phải là người duy nhất. Cho dù bạn cần một hình thu nhỏ cho trình thu thập web, một ảnh chụp ngoại tuyến cho báo cáo, hay chỉ một cách nhanh chóng để chuyển một trang lớn thành PNG, thư viện Aspose.HTML for Java làm cho việc này bất ngờ dễ dàng.
@@ -48,8 +44,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác đ�
 - IDE yêu thích của bạn hoặc một trình soạn thảo văn bản đơn giản + công cụ xây dựng dòng lệnh
 
 Không cần thư viện gốc bổ sung, không Chrome headless, chỉ có Aspose thực hiện công việc nặng.
-
-![Sơ đồ minh họa cách render HTML sang PNG bằng Aspose HTML for Java](https://example.com/diagram.png "Sơ đồ quy trình render HTML sang PNG")
 
 *Văn bản thay thế hình ảnh: Sơ đồ cho thấy cách render HTML sang PNG bằng Aspose HTML for Java*
 
@@ -153,8 +147,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [Chuyển đổi HTML sang PNG với Aspose.HTML cho Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

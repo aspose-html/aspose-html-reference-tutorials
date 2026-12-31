@@ -24,10 +24,6 @@ title: Ustaw niestandardowy user agent w Javie – samouczek ładowania strony w
 url: /pl/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw niestandardowy user agent w Javie – Ładowanie strony w sandboxie
 
 Kiedykolwiek potrzebowałeś **ustawić niestandardowy user agent w Javie**, ale nie wiedziałeś, jak sprawić, by docelowa strona myślała, że korzystasz z przeglądarki mobilnej? Nie jesteś jedyny. Wiele stron serwuje różne HTML‑y lub nawet blokuje żądania, jeśli nagłówek *User‑Agent* nie wygląda znajomo. Dobra wiadomość? Dzięki Aspose.HTML możesz **ustawić niestandardowy user agent** wewnątrz sandboxa, załadować stronę i pracować z DOM‑em dokładnie tak, jakby prawdziwe urządzenie ją renderowało.
@@ -42,8 +38,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 - Dostęp do Internetu dla przykładowego URL (`https://example.com`)
 
 To wszystko—bez dodatkowych serwerów, bez przeglądarek headless, tylko kilka linii czystej Javy.
-
-![Przykład ustawienia niestandardowego user agenta](https://example.com/image.png "ustawienie niestandardowego user agenta w sandboxie Java")
 
 ## Krok 1: Skonfiguruj sandbox – miejsce, w którym **ustawiasz niestandardowy user agent**
 
@@ -190,8 +184,3 @@ Następnie rozważ rozszerzenie przykładu o wyodrębnianie konkretnych element�
 Śmiało eksperymentuj z różnymi ciągami urządzeń, rozmiarami ekranu lub nawet własnymi nagłówkami. Im więcej będziesz się bawić, tym lepiej zrozumiesz, jak serwery reagują na różne agenty — kluczowa umiejętność w automatyzacji sieci, testowaniu i ekstrakcji danych.
 
 Szczęśliwego kodowania i niech Twoje żądania zawsze będą mile widziane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

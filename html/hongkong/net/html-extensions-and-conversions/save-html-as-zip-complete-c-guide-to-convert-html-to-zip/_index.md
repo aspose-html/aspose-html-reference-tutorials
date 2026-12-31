@@ -22,10 +22,6 @@ title: 將 HTML 儲存為 ZIP – 完整 C# 指南：將 HTML 轉換為 ZIP
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 儲存為 ZIP – 完整的 C# 教學：將 HTML 轉換為 ZIP
 
 是否曾需要 **將 HTML 儲存為 ZIP**，卻不確定要串接哪些 API 呼叫？你並不孤單。許多開發者在想要將 HTML 頁面與其 CSS、圖片與字型打包成單一壓縮檔時會卡住——尤其是當他們希望整個過程保持在記憶體中，直到決定如何處理為止。
@@ -214,10 +210,3 @@ A: `HTMLDocument` 的第二個參數 (`"."`) 告訴 Aspose.HTML 以目前目錄�
 歡迎自行嘗試：將 `MemoryStream` 換成雲端儲存串流、加入密碼保護，或平行批次處理數十頁。載入、處理、設定、儲存的核心模式保持不變，成為任何需要 **將 HTML 渲染為 ZIP** 或 **從 HTML 建立 ZIP** 的 .NET 解決方案的可重用組件。
 
 對自訂資源處理或其他 Aspose.HTML 功能有更多問題嗎？在下方留下評論，祝開發順利！  
-
-![Diagram showing the flow from HTML source to in‑memory ZIP archive](placeholder.png "save html as zip example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Převod HTML na PNG – Kompletní průvodce s barvou pozadí a rozlišen
 url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PNG – Kompletní programovací tutoriál
 
 Potřebujete **převést HTML na PNG**, ale chcete, aby výstup vypadal ostrý a měl správné pozadí? Převod HTML na PNG pomocí Aspose.HTML pro Java je jednoduchý a můžete také **změnit barvu pozadí obrázku**, **nahradit průhledné pozadí** a **nastavit rozlišení výstupu** během několika řádků kódu.  
@@ -229,8 +225,3 @@ Nebojte se experimentovat, zkoušet nové věci a pak se vrátit k tomuto průvo
 ![Convert HTML to PNG example output](/images/convert-html-to-png.png "Screenshot showing a PNG generated from HTML – convert html to png")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

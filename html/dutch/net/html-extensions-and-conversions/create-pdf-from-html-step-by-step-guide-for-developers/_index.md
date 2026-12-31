@@ -24,10 +24,6 @@ title: PDF maken van HTML – Stapsgewijze gids voor ontwikkelaars
 url: /nl/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken vanuit HTML – Complete C# Tutorial
 
 Heb je ooit **PDF maken vanuit HTML** moeten doen, maar wist je niet welke API‑aanroepen je moet gebruiken? Je bent niet de enige. Of je nu een rapportagedashboard, een factuurgenerator of een static site exporter bouwt, HTML omzetten naar een PDF is een veelvoorkomende eis voor moderne web‑centrische apps.
@@ -199,8 +195,3 @@ Voel je vrij om met verschillende opties te experimenteren — misschien oversch
 ---
 
 *Happy coding! Als je tegen eigenaardigheden aanloopt, laat dan een reactie achter of bekijk de GitHub‑issues‑pagina van de bibliotheek. De community deelt graag tweaks die **html to pdf conversion** nog soepeler maken.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

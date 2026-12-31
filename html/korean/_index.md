@@ -53,10 +53,6 @@ url: /ko/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML으로 HTML을 PDF로 변환
 
 If you need to **convert HTML to PDF with Aspose.HTML** quickly and reliably, you’ve come to the right place. Aspose.HTML gives you a powerful, cross‑platform API that not only turns HTML pages into perfect PDFs but also lets you **render HTML as image**, **generate JPG from HTML**, and even work with EPUB files. In this guide we’ll walk through the most useful tutorials for both .NET and Java, explain why these capabilities matter, and show you where to find the exact code you need.
@@ -93,9 +89,8 @@ HTML을 PDF로 변환한다는 것은 웹 페이지 또는 任意의 HTML 마크
 - HTML/CSS 및 선택한 개발 언어에 대한 기본 지식.
 
 ## Aspose.HTML for .NET 튜토리얼
-{{% alert color="primary" %}}
-Aspose.HTML for .NET의 기능을 활용하기 위한 포괄적인 튜토리얼과 예제를 확인하세요. 풍부한 리소스를 탐색하여 Aspose.HTML의 전체 잠재력을 발휘하고 .NET 개발 역량을 새로운 수준으로 끌어올릴 수 있습니다. 파싱, 조작 또는 **convert HTML to PDF** 를 원하든, 우리의 튜토리얼은 개발 프로젝트에서 뛰어나기 위해 필요한 지식과 안내를 제공합니다.  
-{{% /alert %}}
+> [!NOTE]
+> Aspose.HTML for .NET의 기능을 활용하기 위한 포괄적인 튜토리얼과 예제를 확인하세요. 풍부한 리소스를 탐색하여 Aspose.HTML의 전체 잠재력을 발휘하고 .NET 개발 역량을 새로운 수준으로 끌어올릴 수 있습니다. 파싱, 조작 또는 **convert HTML to PDF** 를 원하든, 우리의 튜토리얼은 개발 프로젝트에서 뛰어나기 위해 필요한 지식과 안내를 제공합니다.  
 
 다음은 유용한 리소스 링크입니다:
 
@@ -115,9 +110,8 @@ Aspose.HTML for .NET의 기능을 활용하기 위한 포괄적인 튜토리얼�
 “HTML Extensions and Conversions” 섹션을 확인하세요 – 여기에는 EPUB 패키지를 PDF 보고서 또는 PNG/JPG 페이지 시리즈로 변환하는 단계별 코드가 포함되어 있으며, **convert epub to pdf** 및 **convert epub to image** 시나리오를 다룹니다.
 
 ## Aspose.HTML for Java 튜토리얼
-{{% alert color="primary" %}}
-Aspose.HTML for Java에 대한 포괄적인 튜토리얼 모음을 탐색하세요. 이 강력한 라이브러리의 다재다능한 기능에 대한 심층적인 안내와 통찰을 제공합니다. HTML 페이지 여백 맞춤, DOM Mutation Observer 구현, HTML5 Canvas 조작, HTML 폼 자동 입력, EPUB을 이미지 및 PDF로 변환하는 기술 등 다양한 포맷 변환을 마스터하고자 하는 개발자라면, 이 튜토리얼은 단계별 지침과 코드 예제를 제공하여 HTML 처리 능력을 향상시킵니다. Aspose.HTML for Java의 전체 잠재력을 발휘하고 웹 개발 및 문서 변환 작업을 손쉽게 간소화하세요.  
-{{% /alert %}}
+> [!NOTE]
+> Aspose.HTML for Java에 대한 포괄적인 튜토리얼 모음을 탐색하세요. 이 강력한 라이브러리의 다재다능한 기능에 대한 심층적인 안내와 통찰을 제공합니다. HTML 페이지 여백 맞춤, DOM Mutation Observer 구현, HTML5 Canvas 조작, HTML 폼 자동 입력, EPUB을 이미지 및 PDF로 변환하는 기술 등 다양한 포맷 변환을 마스터하고자 하는 개발자라면, 이 튜토리얼은 단계별 지침과 코드 예제를 제공하여 HTML 처리 능력을 향상시킵니다. Aspose.HTML for Java의 전체 잠재력을 발휘하고 웹 개발 및 문서 변환 작업을 손쉽게 간소화하세요.  
 
 다음은 유용한 리소스 링크입니다:
 
@@ -188,10 +182,3 @@ A: 상용 라이선스를 사용하면 모든 평가 제한이 해제되고 솔�
 **마지막 업데이트:** 2026-08-28  
 **테스트 환경:** Aspose.HTML 24.11 for .NET & Java  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

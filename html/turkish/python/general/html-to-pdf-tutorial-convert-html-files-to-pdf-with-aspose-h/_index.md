@@ -55,10 +55,8 @@ schemas:
   - answer: Absolutely. Use the overload that accepts `PdfSaveOptions` and set properties
       like `author`, `title`, or `subject`.
     question: Can I set PDF metadata (author, title)?
-  - answer: 'The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
-      Combine them with the `convert` call for secure PDFs. --- ## ## Next Steps and
-      Related Topics Now that you’ve learned how to **generate pdf from html** with
-      Aspose.HTML, you might want to explore: * **Batch conversion** – loop'
+  - answer: The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
+      Combine them with the `convert` call for secure PDFs.
     question: What about password‑protecting the PDF?
   type: FAQPage
 tags:
@@ -68,10 +66,6 @@ tags:
 title: HTML'den PDF'ye Öğretici – Aspose.HTML ile HTML Dosyalarını PDF'ye Dönüştür
 url: /tr/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML'den PDF'ye Öğretici – HTML Dosyalarını Aspose.HTML ile PDF'ye Dönüştürme
 
@@ -105,7 +99,7 @@ Koda geçmeden önce, aşağıdakilere sahip olduğunuzdan emin olun:
 Kütüphaneyi tek bir komutla kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **İpucu:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), bağımlılıkları düzenli tutmak için önce onu etkinleştirin.
@@ -287,8 +281,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edi
 - [Java ile HTML'den PDF'ye Dönüştürme – Aspose.HTML for Java Kullanımı](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java ile HTML'den PDF Oluşturma – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Aspose.HTML ile HTML'den PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

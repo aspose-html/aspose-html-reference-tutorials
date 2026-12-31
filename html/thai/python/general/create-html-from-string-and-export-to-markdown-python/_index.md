@@ -53,10 +53,6 @@ title: สร้าง HTML จากสตริงและส่งออก�
 url: /th/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTML จากสตริงและส่งออกเป็น Markdown (Python)
 
 หากคุณต้องการ **create HTML from string** และจากนั้น **convert HTML to Markdown** คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เรียนรู้วิธี **export HTML to Markdown** พร้อมควบคุมคุณลักษณะที่จะรวมอยู่ เช่น ลิงก์และย่อหน้า
@@ -72,7 +68,7 @@ url: /th/python/general/create-html-from-string-and-export-to-markdown-python/
 คุณสามารถติดตั้งแพคเกจ Aspose.HTML ด้วย:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ตรวจสอบการติดตั้งโดยรัน `python -c "import aspose.html"`; หากไม่มีข้อผิดพลาดหมายความว่าแพคเกจพร้อมใช้งาน.
@@ -266,8 +262,3 @@ test_markdown_file(output_path)
 - [สร้าง HTML จากสตริงใน C# – คู่มือ Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

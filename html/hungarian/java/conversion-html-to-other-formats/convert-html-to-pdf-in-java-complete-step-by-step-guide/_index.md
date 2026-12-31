@@ -75,10 +75,6 @@ title: Hogyan konvertáljuk a HTML-t PDF-re egyedi pdf oldalmérettel Java-ban
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re egyedi PDF oldalmérettel Java-ban
 
 Valaha szükséged volt **HTML PDF-re konvertálására egyedi PDF oldalmérettel**, de nem tudtad, melyik könyvtár ad tiszta, nyomtatásra kész eredményt? Nem vagy egyedül. Sok Java fejlesztő bámul egy böngészőben renderelt oldalt, és azon tűnődik, hogyan alakíthatja azt a jelölést hordozható dokumentummá CSS stílus elvesztése nélkül.  
@@ -284,20 +280,12 @@ A: Egy érvényes Aspose.HTML licenc eltávolítja a kiértékelési vízjelet �
 **Q: Konvertálhatok közvetlenül egy URL‑ről anélkül, hogy előbb letölteném a fájlt?**  
 A: Igen, add meg a távoli URL‑t forrás `URI`‑ként a `Converter.convert`‑nek; a könyvtár automatikusan letölti a tartalmat.
 
-**Last Updated:** 2026-10-14  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-14  
+**Tesztelve:** Aspose.HTML for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

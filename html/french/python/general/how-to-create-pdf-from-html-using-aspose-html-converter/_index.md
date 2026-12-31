@@ -55,10 +55,6 @@ title: Comment créer un PDF à partir de HTML en utilisant le convertisseur HTM
 url: /fr/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF à partir de HTML avec Aspose HTML Converter
 
 Si vous devez **créer un PDF à partir de HTML** dans un projet Python, ce guide montre le processus complet. Vous apprendrez comment convertir du HTML en PDF, enregistrer du HTML en PDF, et gérer les cas limites courants avec la bibliothèque Aspose HTML Converter.
@@ -78,7 +74,7 @@ La seule dépendance externe est **Aspose.HTML for Python via .NET**, que vous i
 Le convertisseur Aspose HTML est distribué sous forme de package NuGet qui fonctionne via le pont `pythonnet`. Installez à la fois `aspose.html` et `pythonnet` en une seule commande :
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 L’exécution de cette commande télécharge la bibliothèque, enregistre le runtime .NET, et rend le package Python `aspose.html` disponible. Si vous rencontrez des erreurs de permission, ajoutez `--user` ou exécutez la commande dans un environnement virtuel.
@@ -200,7 +196,7 @@ Incluez ce CSS dans votre fichier HTML, puis exécutez les mêmes étapes de con
 * **Astuce pro :** Utilisez toujours des chemins absolus lorsque le script s’exécute en tant que tâche planifiée. Les chemins relatifs peuvent se casser si le répertoire de travail change.  
 * **Piège** : Tenter de convertir un fichier HTML qui référence des ressources externes (polices, images) hébergées sur un réseau privé échouera à moins que le script n’ait accès au réseau. Pré‑téléchargez ces ressources ou intégrez‑les sous forme de data URIs.  
 * **Astuce pro :** Définissez `pdf_options.optimize_output = True` pour les documents volumineux afin de réduire la taille du fichier sans sacrifier la qualité.  
-* **Piège** : Utiliser une version obsolète d’Aspose HTML peut entraîner des différences de rendu. Maintenez la bibliothèque à jour avec `pip install -U aspose.html`.
+* **Piège** : Utiliser une version obsolète d’Aspose HTML peut entraîner des différences de rendu. Maintenez la bibliothèque à jour avec `pip install -U aspose-html-net`.
 
 ## Conclusion
 
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment utiliser Aspose – Conversion par lots de HTML en PDF en Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe HTML naar PNG te renderen in Java – Complete gids
 url: /nl/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML naar PNG renderen in Java – Complete gids
 
 Heb je je ooit afgevraagd **hoe je HTML** rechtstreeks naar een afbeeldingsbestand kunt renderen zonder een browser te openen? Misschien heb je een thumbnail nodig voor een e‑mail, of een snelle snapshot van een dynamisch rapport. Hoe dan ook, het probleem is hetzelfde: je hebt wat markup, mogelijk met CSS Grid, en je wilt een PNG die er precies uitziet zoals de browser het zou renderen.
@@ -144,8 +140,6 @@ Achter de schermen parseert Aspose.HTML de markup, bouwt een DOM, past CSS toe, 
 ## Stap 5: Verifieer het resultaat (Wat te verwachten)
 
 Voer het programma uit vanuit je IDE of via `java -cp ...` en bekijk `output/cssGrid.png`. Je zou een rechthoek van 400 × 200 px moeten zien met twee gekleurde cellen gelabeld “A” en “B”, gescheiden door een gat van 10 pixel, allemaal omrand door een donkere lijn.
-
-![voorbeeld van hoe html te renderen naar PNG](https://example.com/assets/cssGrid.png "Resultaat van het renderen van HTML naar PNG met Aspose.HTML")
 
 *Alt‑tekst:* **how to render html** voorbeeld dat een CSS‑Grid toont die als PNG is gerenderd.
 
@@ -267,8 +261,3 @@ We hebben stap voor stap **hoe je HTML rendert** naar een PNG‑afbeelding in Ja
 Klaar voor de volgende uitdaging? Probeer een meer‑pagina HTML‑document te renderen naar een reeks PNG's, of experimenteer met PDF‑output door `SaveFormat.PNG` te vervangen door `SaveFormat.PDF`. dezelfde API maakt het moeiteloos.
 
 Als je deze gids nuttig vond, deel hem dan, laat een reactie achter met jouw use‑case, of verken de andere HTML‑verwerkingsfuncties van Aspose, zoals PDF‑conversie en DOM‑manipulatie. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

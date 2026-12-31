@@ -24,10 +24,6 @@ title: Cách mô phỏng iPhone – Hướng dẫn đầy đủ với Aspose.HTM
 url: /vi/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách mô phỏng iPhone – Hướng dẫn đầy đủ với Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách mô phỏng iPhone** khi kiểm thử một trang web cục bộ chưa? Có thể bạn đang gỡ lỗi một bố cục đáp ứng và trình duyệt trên máy tính để bàn không đáp ứng được. Tin tốt là bạn không cần thiết bị vật lý—Aspose.HTML’s `DocumentSandbox` cho phép bạn mô phỏng màn hình, user‑agent và device‑pixel‑ratio (DPR) của iPhone chỉ với vài dòng Java.  
@@ -44,8 +40,6 @@ Trong tutorial này chúng ta sẽ đi qua các bước chính xác để đặt
 Không cần thư viện bên ngoài nào ngoài Aspose.HTML, và mã chạy trên bất kỳ môi trường Java 17+ nào.
 
 ---
-
-![cách mô phỏng iPhone screenshot](https://example.com/images/iphone-emulation.png "cách mô phỏng iPhone bằng sandbox Aspose.HTML")
 
 ## Cách mô phỏng iPhone với Aspose.HTML Sandbox
 
@@ -161,8 +155,3 @@ Chúng tôi đã trình bày **cách mô phỏng iPhone** bằng `DocumentSandbo
 Hãy thử—thay đổi kích thước màn hình, chơi với các user‑agent khác nhau, và quan sát cách trang của bạn phản hồi. Khi bạn thành thạo các thiết lập này, việc gỡ lỗi thiết kế đáp ứng trở nên dễ dàng, và bạn sẽ tiết kiệm vô số giờ đồng hồ truy tìm lỗi trên thiết bị thực.  
 
 Có câu hỏi hoặc muốn chia sẻ biến thể của mình? Để lại bình luận bên dưới, và chúc bạn mô phỏng vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

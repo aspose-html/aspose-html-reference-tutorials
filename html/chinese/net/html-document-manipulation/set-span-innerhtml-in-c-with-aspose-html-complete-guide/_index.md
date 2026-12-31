@@ -43,10 +43,6 @@ title: 在 C# 中使用 Aspose.HTML 设置 span 的 innerHTML – 完整指南
 url: /zh/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.HTML 设置 span innerHTML – 完整指南
 
 有没有想过在 C# 中动态构建 HTML 时如何 **set span innerHTML**？也许你正在生成报告、电子邮件模板，或是一个快速的 UI 片段，并且需要让文本以粗体斜体显示。好消息是？使用 Aspose.HTML 只需几行代码——无需繁琐的字符串拼接。
@@ -249,7 +245,6 @@ spanElement.InnerHtml = "Line 1<br/>Line 2";
 
 ![Set span innerHTML example in C# Aspose.HTML](set-span-innerhtml.png "Set span innerHTML example in C# Aspose.HTML")
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每篇资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
@@ -257,8 +252,3 @@ spanElement.InnerHtml = "Line 1<br/>Line 2";
 - [使用 DOM Mutation Observer 将元素追加到 Body（适用于 Aspose.HTML for Java）](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [如何在 Aspose.HTML for Java 中添加 CSS – 将内联 CSS 添加到 HTML 文档](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何使用 Aspose.HTML for Java 编辑 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

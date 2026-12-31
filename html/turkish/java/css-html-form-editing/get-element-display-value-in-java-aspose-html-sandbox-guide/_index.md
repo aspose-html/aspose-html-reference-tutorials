@@ -32,10 +32,6 @@ title: Java’da Eleman Görüntüleme Değerini Al – Aspose HTML Sandbox Kıl
 url: /tr/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Element Görüntüleme Değerini Al – Aspose HTML Sandbox Rehberi
 
 Canlı bir HTML sayfasından **get element display value** alırken telefon kullanıyormuş gibi hissetmek hiç merak ettiniz mi? Yalnız değilsiniz. Birçok test veya otomasyon senaryosunda bir gezinme çubuğunun gizli, gösterili veya CSS medya sorguları tarafından değiştirildiğini bilmeniz gerekir. Bu öğretici, tam olarak bunu adım adım gösteriyor—Aspose.HTML for Java’nın sandbox özelliğini kullanarak bir HTML belgesi yüklemek, mobil benzeri bir kullanıcı aracısı yapılandırmak, bir seçiciyle elementi sorgulamak ve sonunda hesaplanmış stilini okumak.
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

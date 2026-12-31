@@ -52,10 +52,6 @@ title: JavaScript 실행 활성화 Aspose – 완전한 Java 가이드
 url: /ko/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose JavaScript 실행 활성화 – 완전 Java 가이드
 
 Aspose에서 JavaScript 실행을 활성화하는 것은 Java 환경에서 동적 HTML을 렌더링해야 할 때 종종 빠진 조각입니다. **Aspose HTML for Java** 내부에서 클라이언트‑사이드 스크립트를 실행하려고 애쓰고 계신가요? 혼자가 아닙니다—많은 개발자들이 웹‑중심 워크플로를 백엔드 서비스로 마이그레이션할 때 이 장애물을 만나게 됩니다. 이 튜토리얼에서는 **JavaScript sandbox**를 설정하고, 동적 페이지를 로드한 뒤 `HTMLDocument`에서 최종 마크업을 추출하는 방법을 다룹니다. 끝까지 따라오시면 Maven이나 Gradle 프로젝트에 바로 넣어 실행할 수 있는 견고하고 실행 가능한 예제를 얻으실 수 있습니다.
@@ -221,8 +217,3 @@ sandbox.setConsole(new MyConsole()); // MyConsole implements com.aspose.html.san
 - [Aspose.HTML for Java – 샌드박스를 이용한 HTML에서 PDF 생성](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Aspose.HTML for Java – 웹 요청 실행을 통한 HTML to PDF 변환](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

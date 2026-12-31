@@ -22,10 +22,6 @@ title: Jak načíst HTML v Javě – krok za krokem
 url: /cs/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML v Javě – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli, **jak načíst HTML** v Java aplikaci, aniž byste si trhali vlasy? Nejste v tom sami. Většina vývojářů narazí na problém, když potřebují přečíst statickou stránku, vytáhnout několik odkazů nebo spočítat, kolik obrázků je přítomno. Dobrá zpráva? S Aspose.HTML můžete udělat vše to a ještě víc—pouze několika řádky kódu.
@@ -39,8 +35,6 @@ V tomto tutoriálu si ukážeme, jak načíst HTML soubor, vybrat elementy pomoc
 - Vzorek HTML souboru (`sample.html`) umístěný ve složce, na kterou můžete odkazovat, např. `C:/myproject/resources/`.
 
 Pokud jste zvyklí pracovat s jednoduchým IDE jako IntelliJ IDEA nebo Eclipse, jste připraveni. Jinak vám postačí jednoduchý příkazový řádek `javac`/`java`.
-
-![příklad načtení html](placeholder.png){alt="jak načíst html"}
 
 ## Jak načíst HTML a získat jeho obsah
 
@@ -198,8 +192,3 @@ Probrali jsme **jak načíst HTML** pomocí Aspose.HTML, ukázali **výběr elem
 Jste připraveni na další krok? Zkuste přidat rutinu, která přepíše každý atribut `src`, aby ukazoval na CDN, nebo vytvořte malý generátor mapy stránek, který prochází DOM hloubkově. Možnosti jsou neomezené, jakmile ovládnete základy.
 
 Pokud se vám tento průvodce líbil, sdílejte ho, zanechte komentář se svým vlastním případem použití nebo prozkoumejte další funkce Aspose pro manipulaci s HTML, jako je konverze do PDF nebo generování screenshotů. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

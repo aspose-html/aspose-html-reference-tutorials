@@ -32,10 +32,6 @@ title: C# ve Aspose.HTML ile HTML'yi PNG'ye nasıl render edersiniz
 url: /tr/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.HTML kullanarak HTML'yi PNG'ye nasıl render'layabilirsiniz
 
 Bir .NET uygulamasında **HTML'yi PNG'ye render'lamak** istiyorsanız, bu kılavuz size tüm süreci adım adım gösterir. **HTML'yi bitmap'e dönüştürmeyi**, yüksek kaliteli çıktı için render seçeneklerini yapılandırmayı ve birkaç satır kodla **bitmap'i PNG olarak C#'ta kaydetmeyi** öğreneceksiniz.
@@ -195,8 +191,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

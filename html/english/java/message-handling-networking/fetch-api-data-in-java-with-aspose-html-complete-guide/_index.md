@@ -45,10 +45,6 @@ title: fetch api data in Java with Aspose.HTML - Complete Guide
 url: /java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch api data in Java with Aspose.HTML – Complete Guide
 
 Ever wondered how to **fetch api data** in Java without leaving the comfort of your IDE? You're not alone. Many developers hit a wall when they need to call a remote service from an HTML page rendered by Aspose.HTML and then pull the result back into Java.  
@@ -104,8 +100,6 @@ First, create a minimal HTML file that will host the async function. You don’t
 ```
 
 Save this file somewhere reachable, e.g., `C:/temp/async-page.html`. The path will be used in the Java code.
-
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
 
 *Image alt text: fetch api data example showing a console output of GitHub stars.*
 
@@ -268,14 +262,8 @@ Each of these builds on the same core ideas: **execute async javascript**, **run
 
 *Happy coding! If you ran into any hiccups, drop a comment below and we’ll troubleshoot together.*
 
-
 ## Related Tutorials
 
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

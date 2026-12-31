@@ -20,10 +20,6 @@ title: 通过 ID 获取元素（Java）– 计算样式完整指南
 url: /zh/java/css-html-form-editing/get-element-by-id-java-complete-guide-to-computed-styles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过 id 获取元素 java – 计算样式完整指南
 
 有没有想过在解析静态 HTML 文件时 **how to get element by id java** 是怎么实现的？你并不孤单——许多开发者在构建邮件解析器、SEO 工具或简单的 UI 测试时都会遇到这个难题。好消息是，使用 Aspose.HTML 你可以加载 HTML 文档、通过 ID 定位节点，并读取计算后的 CSS 值——全部使用纯 Java。
@@ -174,8 +170,3 @@ Computed font-size: 18px
 欢迎随意实验：更改 CSS、指向不同的 HTML 文件，或将逻辑封装为可复用的工具方法。将 Aspose.HTML 强大的 DOM 处理能力与 Java 的类型安全相结合，可能性无限。
 
 有问题或想分享酷炫的使用案例？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

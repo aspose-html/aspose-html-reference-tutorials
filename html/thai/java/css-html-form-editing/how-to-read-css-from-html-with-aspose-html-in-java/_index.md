@@ -60,10 +60,6 @@ title: วิธีอ่าน CSS จาก HTML ด้วย Aspose.HTML ใ�
 url: /th/java/css-html-form-editing/how-to-read-css-from-html-with-aspose-html-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน CSS จาก HTML ด้วย Aspose.HTML ใน Java
 
 หากคุณต้องการ **how to read css** จากไฟล์ HTML ในแอปพลิเคชัน Java คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน โดยหลังจากสองประโยคแรกคุณจะรู้วิธีเลือกองค์ประกอบโดย id, รับค่า computed style, และแสดงสีพื้นหลัง—ทั้งหมดด้วย Aspose.HTML
@@ -268,8 +264,3 @@ java -cp ".:path/to/aspose-html.jar" CssExtraction
 - [วิธีรับ CSS ใน Java – ดึง Computed Style ด้วย Aspose.HTML](/html/english/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/)
 - [how to read css in Java – คู่มือฉบับสมบูรณ์ด้วย Aspose.HTML](/html/english/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/)
 - [Get Computed Style Java – ดึงสีพื้นหลังจาก HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

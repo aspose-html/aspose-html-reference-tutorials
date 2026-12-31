@@ -32,10 +32,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -45,10 +43,6 @@ tags:
 title: 使用 Python 将 HTML 转换为 Markdown：HTML 转 Markdown Python 指南
 url: /zh/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python 将 HTML 转换为 Markdown：html to markdown python 指南
 
@@ -61,12 +55,12 @@ url: /zh/python/general/convert-html-markdown-with-python-html-to-markdown-pytho
 | 要求 | 为什么重要 |
 |------|------------|
 | Python 3.8+ | Aspose.HTML SDK 目标是现代 Python 运行时。 |
-| `aspose-html` 包 | 提供 `HTMLDocument`、`Converter` 和 `MarkdownSaveOptions`。使用 `pip install aspose-html` 安装。 |
+| `aspose-html` 包 | 提供 `HTMLDocument`、`Converter` 和 `MarkdownSaveOptions`。使用 `pip install aspose-html-net` 安装。 |
 | 用于转换的 HTML 文件 | 您将转换为 Markdown 的源内容。 |
 | 对输出文件夹的写权限 | 保存生成的 `.md` 文件所必需的。 |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **技巧提示：** 使用虚拟环境（`python -m venv venv`）来隔离依赖。
@@ -236,8 +230,3 @@ This is an example paragraph rendered from HTML.
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 转 HTML（Java）- 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

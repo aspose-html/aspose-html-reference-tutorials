@@ -41,10 +41,6 @@ title: Ställ in enhetens DPI i Aspose med Java – Komplett Sandbox‑guide
 url: /sv/java/advanced-usage/set-device-dpi-aspose-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device dpi aspose – Java Sandbox‑handledning
 
 Har du någonsin undrat hur man **set device dpi aspose** när man renderar en webbsida i Java? Du är inte ensam. Många utvecklare stöter på problem när de behöver att den renderade sidan ser exakt ut som den skulle på en riktig skärm—särskilt när DPI är viktigt för layoutberäkningar.
@@ -197,8 +193,6 @@ Redo för nästa steg? Prova att rendera en sida som använder CSS‑grid‑layo
 
 Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.HTML för Java‑dokumentationen—allt du behöver finns redan här. Lycka till med kodandet!  
 
-![set device dpi aspose sandbox-diagram](https://example.com/images/set-device-dpi-aspose.png "Diagram som visar DPI- och viewport‑konfiguration i Aspose.HTML sandbox")
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -206,8 +200,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Skapa PDF från HTML med Aspose.HTML för Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Skapa PDF från HTML – Ställ in användar‑stilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Hur man ställer in teckenkodning i Aspose.HTML för Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

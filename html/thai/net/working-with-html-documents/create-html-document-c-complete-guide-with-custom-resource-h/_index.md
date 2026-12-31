@@ -20,10 +20,6 @@ title: สร้างเอกสาร HTML ด้วย C# – คู่ม�
 url: /th/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML ด้วย C# – คู่มือฉบับสมบูรณ์พร้อมตัวจัดการทรัพยากรแบบกำหนดเอง
 
 เคยสงสัยไหมว่า **สร้างเอกสาร HTML C#** อย่างไรโดยไม่ต้องเขียนไฟล์สถิตลงดิสก์? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาหลายคนต้องการสร้าง HTML แบบไดนามิก—เช่น เนื้อหาอีเมล, รายงานที่เปลี่ยนแปลงตามเวลา, หรือการเรนเดอร์ฝั่งเซิร์ฟเวอร์—แต่ไม่ต้องการให้ระบบไฟล์ถูกทำให้รก  
@@ -235,8 +231,3 @@ namespace HtmlGenerationDemo
 ขั้นตอนต่อไป? ลองเพิ่มสไตล์ชีต CSS ผ่านตัวจัดการ, หรือสตรีม HTML ตรงเข้าสู่ response ของ ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`) คุณยังสามารถต่อผลลัพธ์ไปยังตัวแปลง PDF หรือไลบรารีแปลง HTML‑to‑image เพื่อเวิร์กโฟลว์ที่ซับซ้อนได้อีกด้วย
 
 มีคำถามเกี่ยวกับการจัดการรูปภาพ, การบันทึกแบบ async, หรือการผสานกับไลบรารีอื่น ๆ? แสดงความคิดเห็นได้เลย, ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Python ile HTML dosyasını Word belgesine ve PNG görüntülerine dönü
 url: /tr/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dosyasını Word belgesine ve PNG görüntülerine Python ile nasıl dönüştürürsünüz
 
 Eğer **convert HTML file to Word document** işlemini hızlı bir şekilde yapmanız gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Aynı HTML kaynağından PNG anlık görüntüler oluşturmayı da öğrenecek ve tüm bunları birkaç satır Python kodu ile gerçekleştireceksiniz.
@@ -71,7 +67,7 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 Kütüphaneyi şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Bağımlılıkları izole tutmak için paketi bir sanal ortam içinde kurun.
@@ -267,17 +263,10 @@ Artık **convert HTML file to Word document** ve PNG görüntülerini Python ile
 
 Deneysel ayarlarla oynamaktan çekinmeyin ve Aspose.HTML'in dönüşüm yeteneklerinin Python otomasyon projelerinizi nasıl hızlandırdığını görün.
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

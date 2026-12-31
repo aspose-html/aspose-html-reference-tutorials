@@ -48,11 +48,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "วิธีรัน JavaScript ใน Java ด้วย CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการรัน JavaScript ใน Java ด้วย CompletableFuture
 
@@ -152,7 +149,6 @@ public class JsAsyncDemo {
 > **ทำไมเราถึงเรียก `get()`:** ในแอปพลิเคชันจริงคุณอาจดำเนินการต่อที่อื่น. ที่นี่เราบล็อกเพื่อให้ตัวอย่างเป็นอิสระ.
 
 ## ภาพรวมเชิงภาพ
-![แผนภาพแสดงวิธีรัน JavaScript แบบอะซิงโครนัสด้วย CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [แผนภาพแสดงวิธีรัน JavaScript แบบอะซิงโครนัสด้วย CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
@@ -231,10 +227,3 @@ A: ได้. ใช้ `scriptEngine.put("myObject", javaObject)` ก่อน�
 - [วิธีรัน Javascript แบบอะซิงโครนัสโดยใช้ Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [เปิดใช้งานการรันสคริปต์ใน Java คู่มือ Aspose Html ฉบับสมบูรณ์](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [รัน Javascript ใน Java คู่มือฉบับสมบูรณ์สำหรับการรัน Js จาก](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

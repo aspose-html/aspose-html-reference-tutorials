@@ -64,10 +64,6 @@ schemas:
       a 100‑page document in under 5 seconds on a typical server.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add style element to HTML document in Java with Aspose.HTML
 
 ## Introduction
@@ -203,11 +199,3 @@ You now have a complete, end‑to‑end example of how to **add style element**,
 - [Add Inline CSS to HTML Documents (Java)](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Apply External CSS to HTML Documents (Java)](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Save HTML Document to File (Java)](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

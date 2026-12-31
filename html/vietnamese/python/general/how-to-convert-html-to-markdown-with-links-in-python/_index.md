@@ -50,10 +50,6 @@ title: Cách chuyển đổi HTML sang Markdown có liên kết trong Python
 url: /vi/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang Markdown với liên kết trong Python
 
 Nếu bạn cần **chuyển đổi HTML sang Markdown** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn các bước chính xác để thực hiện trong khi giữ nguyên siêu liên kết và cấu trúc đoạn văn. Bạn cũng sẽ khám phá **cách bao gồm liên kết** để markdown kết quả đọc một cách tự nhiên.  
@@ -69,7 +65,7 @@ Trong các phần sau, chúng tôi sẽ bao phủ mọi thứ từ cài đặt t
 Bạn có thể cài đặt gói Aspose.HTML bằng pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc riêng biệt.
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Sử Dụng Aspose – Chuyển Đổi HTML sang Markdown và Trích Xuất Liên Kết](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [Cách Xuất Liên Kết: Chuyển Đổi HTML sang Markdown với Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Chuyển Đổi HTML sang Markdown với Aspose – Hướng Dẫn Python Đầy Đủ](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

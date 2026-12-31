@@ -22,10 +22,6 @@ title: Java에서 HTML을 PDF로 만들기 – 전체 배치 변환 가이드
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 만들기 – 전체 배치 변환 가이드
 
 실시간으로 **create PDF from HTML**이 필요했지만 어떻게 확장해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 폴더에 있는 웹 페이지들을 CPU 사용량을 크게 늘리지 않고 깔끔한 PDF로 변환하는 방법을 지속적으로 묻습니다.
@@ -224,8 +220,3 @@ queue.setMaxParallelism(Runtime.getRuntime().availableProcessors());
 다음 단계가 준비되셨나요? 병렬도 값을 명령줄 인수로 추가해 보거나, 이를 Spring Boot REST 엔드포인트에 연결하여 사용자가 HTML을 업로드하고 즉시 PDF를 받을 수 있게 해 보세요. 또한 Aspose.PDF를 사용해 워터마크나 비밀번호 보호 기능을 추가하는 것도 탐색해 볼 수 있습니다—선택은 여러분에게 달렸습니다.
 
 코딩을 즐기세요, 그리고 PDF가 언제나 기대한 대로 정확히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

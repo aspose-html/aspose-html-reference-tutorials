@@ -9,11 +9,6 @@ url: /nl/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bewerk je de HTML Documentboom in Aspose.HTML voor Java
 
 ## Introductie
@@ -153,31 +148,23 @@ Ja, een geldige licentie is vereist voor uitgebreid gebruik, maar je kunt beginn
 ### Waar kan ik ondersteuning voor Aspose.HTML vinden?
 Je kunt ondersteuning krijgen via het Aspose‑forum [hier](https://forum.aspose.com/c/html/29).
 
-## Veelgestelde vragen
-**Q: Kan ik een bestaand HTML‑bestand bewerken in plaats van een nieuw te maken?**  
-A: Absoluut. Laad het bestand met `new HTMLDocument("input.html")` en manipuleer vervolgens de DOM zoals in het bovenstaande voorbeeld.
+### Kan ik een bestaand HTML‑bestand bewerken in plaats van een nieuw te maken?
+Absoluut. Laad het bestand met `new HTMLDocument("input.html")` en manipuleer vervolgens de DOM zoals in het bovenstaande voorbeeld.
 
-**Q: Hoe voeg ik meerdere aangepaste attributen toe aan een element?**  
-A: Roep `setAttribute` herhaaldelijk aan met verschillende attribuutnamen, bv. `p.setAttribute("class", "myClass");`.
+### Hoe voeg ik meerdere aangepaste attributen toe aan een element?
+Roep `setAttribute` herhaaldelijk aan met verschillende attribuutnamen, bv. `p.setAttribute("class", "myClass");`.
 
-**Q: Is het mogelijk om CSS‑stijlen programmatically in te voegen?**  
-A: Ja. Maak een `<style>`‑element via `document.createElement("style")`, stel de tekstinhoud in, en voeg het toe aan de `<head>`.
+### Is het mogelijk om CSS‑stijlen programmatically in te voegen?
+Ja. Maak een `<style>`‑element via `document.createElement("style")`, stel de tekstinhoud in, en voeg het toe aan de `<head>`.
 
-**Q: Ondersteunt Aspose.HTML HTML5‑elementen?**  
-A: De bibliotheek ondersteunt volledig moderne HTML5‑tags zoals `<section>`, `<article>`, `<canvas>`, enz.
+### Ondersteunt Aspose.HTML HTML5‑elementen?
+De bibliotheek ondersteunt volledig moderne HTML5‑tags zoals `<section>`, `<article>`, `<canvas>`, enz.
 
-**Q: Welke Java‑versie wordt aanbevolen voor de beste compatibiliteit?**  
-A: Java 11 of nieuwer biedt de meest stabiele runtime voor Aspose.HTML voor Java.
+### Welke Java‑versie wordt aanbevolen voor de beste compatibiliteit?
+Java 11 of nieuwer biedt de meest stabiele runtime voor Aspose.HTML voor Java.
 
 ---
 
 **Laatst bijgewerkt:** 2026-02-12  
 **Getest met:** Aspose.HTML for Java 24.11 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

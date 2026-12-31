@@ -22,10 +22,6 @@ title: HTML에서 PNG 만들기 – 스레드 풀을 이용한 빠른 일괄 변
 url: /ko/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PNG 만들기 – 스레드 풀을 이용한 빠른 배치 변환
 
 HTML에서 **PNG를 만들** 때 과정이 너무 느리다고 느낀 적 있나요? 당신만 그런 것이 아닙니다—수십 개의 페이지를 래스터화해야 할 때 개발자들은 종종 벽에 부딪히곤 합니다. 좋은 소식은 몇 줄의 Java 코드와 강력한 Aspose.HTML 라이브러리만 있으면 **HTML을 PNG로 변환**을 병렬로 수행해 **변환 속도를 크게 높이고** 커스텀 이미지‑처리 엔진을 작성하지 않아도 **HTML 파일을 배치 변환**할 수 있다는 것입니다.
@@ -227,8 +223,3 @@ Aspose.HTML은 기본 폴더에 접근할 수 있는 한 상대 URL을 모두 �
 코딩을 즐기세요, 그리고 커피가 식기 전에 변환이 끝나길 바랍니다! 
 
 ![create png from html illustration](image.png "Diagram showing parallel conversion pipeline for creating PNG from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

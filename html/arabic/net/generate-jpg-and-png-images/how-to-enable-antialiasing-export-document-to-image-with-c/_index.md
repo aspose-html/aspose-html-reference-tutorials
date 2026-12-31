@@ -22,10 +22,6 @@ title: كيفية تمكين التنعيم – تصدير المستند إلى
 url: /ar/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين التنعيم – تصدير المستند إلى صورة في C#
 
 هل تساءلت يومًا **كيف يتم تمكين التنعيم** أثناء تحويل مستند إلى صورة؟ ربما جربت استدعاء `Save` سريع وكانت النتيجة متعرجة، خاصة على الخطوط القطرية. الخبر السار هو أنك لا تحتاج إلى خبير رسومات—فقط بضع أسطر من C# والخيارات المناسبة.
@@ -215,8 +211,3 @@ class Program
 برمجة سعيدة، واستمتع بتلك الصور الواضحة والمُنعَّمة!
 
 ![صورة PNG مُعالجة مع تمكين التنعيم](output.png "صورة PNG مُعالجة مع تمكين التنعيم")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: converter html para png – Guia Java para renderizar tabelas HTML como i
 url: /pt/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to png – Guia Java para renderizar tabelas HTML como imagens
 
 Já precisou **convert html to png** mas não sabia por onde começar? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam transformar um trecho HTML dinâmico — especialmente um construído com JavaScript — em uma imagem estática. Neste tutorial vamos percorrer um exemplo completo e executável que pega uma página HTML diminuta, preenche uma tabela com JavaScript e, finalmente, a renderiza como um arquivo PNG usando Aspose.HTML for Java.
@@ -176,8 +172,6 @@ public class JsDomManipulation {
 
 Ao abrir `table.png`, você deverá ver algo como isto:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 A imagem exibe uma tabela de 5 linhas com o padrão “Row 1 – Odd” … “Row 5 – Odd”, estilizada com bordas finas e preenchimento.
 
 ## Common pitfalls and how to avoid them
@@ -200,8 +194,3 @@ A imagem exibe uma tabela de 5 linhas com o padrão “Row 1 – Odd” �
 Agora você tem uma receita sólida e pronta para produção para **convert html to png** usando Java puro. O tutorial cobriu tudo, desde a criação de um documento HTML vazio, escrita da marcação, **populate html table javascript**, configuração das opções de **render html to png**, e finalmente a execução da conversão.
 
 Sinta‑se à vontade para experimentar: teste tabelas maiores, temas CSS diferentes ou até mesmo incorpore gráficos SVG. Quando estiver pronto, explore outros recursos do Aspose.HTML, como conversão para PDF ou HTML‑to‑DOCX. Feliz codificação, e que seus screenshots estejam sempre pixel‑perfeitos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

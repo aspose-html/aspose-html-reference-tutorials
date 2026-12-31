@@ -54,10 +54,9 @@ schemas:
       font files are accessible to the renderer. The `TextOptions` will respect the
       font’s own hinting tables.
     question: Can I embed custom fonts?
-  - answer: 'For multi‑page HTML, the library automatically paginates. However, you
+  - answer: For multi‑page HTML, the library automatically paginates. However, you
       may want to increase the `DPI` or tweak page margins in `PdfRenderingOptions`
-      to avoid content overflow. ## Next Steps & Related Topics - **Add Images & Vector
-      Graphics:** Explore `PdfImage` and `PdfGraphics` for richer PDFs. {{<'
+      to avoid content overflow.
     question: What about large documents?
   type: FAQPage
 tags:
@@ -68,10 +67,6 @@ tags:
 title: Vykreslit HTML do PDF v C# – Zlepšit kvalitu textu v PDF
 url: /cs/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Render HTML do PDF v C# – Zlepšení kvality textu PDF
 
@@ -248,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte HTML dokument se stylovaným textem a exportujte do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Převod HTML do PDF pomocí Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Jak převést HTML do PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

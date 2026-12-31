@@ -50,10 +50,6 @@ title: สร้างตัวเลือกการจัดการทร�
 url: /th/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตัวเลือกการจัดการทรัพยากรและโหลดเอกสาร HTML ด้วย Python
 
 หากคุณต้อง **สร้างตัวเลือกการจัดการทรัพยากร** สำหรับการนำเข้า HTML คำแนะนำนี้จะแสดงให้คุณเห็นอย่างละเอียด ไม่ว่าคุณจะทำงานกับหน้าเว็บขนาดเล็กหรือ *หน้า HTML ขนาดใหญ่* ที่ดึงทรัพยากรภายนอกจำนวนมาก ขั้นตอนต่อไปนี้จะช่วยให้คุณควบคุมความลึก, ป้องกันการอ้างอิงแบบวงกลม, และทำให้การใช้หน่วยความจำคาดเดาได้
@@ -65,7 +61,7 @@ url: /th/python/general/create-resource-handling-options-and-load-an-html-docume
 ก่อนเริ่มทำงาน, ตรวจสอบว่าคุณมี:
 
 - Python 3.8 หรือใหม่กว่า ที่ติดตั้งอยู่
-- แพ็กเกจ `aspose-html` (ติดตั้งด้วย `pip install aspose-html`)
+- แพ็กเกจ `aspose-html` (ติดตั้งด้วย `pip install aspose-html-net`)
 - ไฟล์ HTML ในเครื่อง (เช่น `big_page.html`) ที่คุณต้องการทดสอบ
 - ความรู้พื้นฐานเกี่ยวกับ Python และการโหลดทรัพยากร HTML
 
@@ -227,8 +223,3 @@ Fetched 8 external resources (max depth = 3).
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

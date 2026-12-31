@@ -37,10 +37,6 @@ title: Как конвертировать HTML в markdown с встроенн�
 url: /ru/python/general/how-to-convert-html-to-markdown-with-embedded-images-using-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать HTML в markdown с вложенными изображениями с помощью Python
 
 Если вам нужно **конвертировать HTML в markdown** с сохранением всех изображений, это руководство покажет, как это сделать. Настроив движок конвертации на встраивание изображений в формате Base64, вы получаете один самодостаточный файл `.md`, который работает везде — от README‑ов на GitHub до статических генераторов сайтов.
@@ -206,8 +202,3 @@ code YOUR_DIRECTORY/page.md   # VS Code preview
 - [Конвертировать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Создать PDF из Markdown с помощью Aspose HTML Converter (Java)](/html/english/java/conversion-html-to-other-formats/create-pdf-from-markdown-using-aspose-html-converter-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,17 +59,11 @@ title: Jak používat Aspose pro konverzi HTML do PDF – Kompletní průvodce
 url: /cs/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose pro konverzi HTML do PDF – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak používat Aspose**, když potřebujete převést objemnou HTML zprávu na elegantní PDF? Nejste sami. Mnoho vývojářů narazí na problém při **konverzi HTML do PDF** bez přetížení paměti, zejména když je zdrojový soubor několik megabajtů.  
 
 V tomto tutoriálu vás provedeme praktickým příkladem, který vám přesně ukáže **jak používat Aspose** k **uložení HTML jako PDF**, zapnutí streamování a ověření, že výstup vypadá správně. Na konci budete mít znovupoužitelný úryvek, který můžete vložit do libovolného Python projektu.
-
-![how to use aspose conversion flow](placeholder-image.png)
 
 ## Co tento průvodce pokrývá
 
@@ -86,7 +80,7 @@ V tomto tutoriálu vás provedeme praktickým příkladem, který vám přesně 
 | Požadavek | Proč je to důležité |
 |-------------|----------------|
 | Python 3.8+ | Wheely Aspose.HTML cílí na verzi 3.8 a novější. |
-| `aspose.html` package (`pip install aspose-html`) | Jádrová knihovna, která provádí těžkou práci. |
+| `aspose.html` package (`pip install aspose-html-net`) | Jádrová knihovna, která provádí těžkou práci. |
 | Platný HTML soubor (`huge_report.html`) | Zdroj, který budete konvertovat. |
 | Oprávnění k zápisu do výstupní složky | Potřebné pro **save HTML as PDF**. |
 
@@ -97,7 +91,7 @@ Pokud už máte tyto položky zaškrtnuté, skvělé – pojďme na to.
 Nejprve potřebujete knihovnu ve svém virtuálním prostředí. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Po instalaci importujte třídy, se kterými budete pracovat:
@@ -280,8 +274,3 @@ Neváhejte upravit kód, přidat logování nebo jej integrovat do webové služ
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

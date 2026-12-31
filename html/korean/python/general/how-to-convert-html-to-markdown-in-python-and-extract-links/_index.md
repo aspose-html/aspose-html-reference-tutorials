@@ -34,10 +34,6 @@ title: Python에서 HTML을 Markdown으로 변환하고 링크와 단락을 추�
 url: /ko/python/general/how-to-convert-html-to-markdown-in-python-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 Markdown으로 변환하고 링크와 단락을 추출하는 방법
 
 HTML을 **markdown으로 변환**해야 한다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. 정적 사이트 생성기를 만들든 문서를 수집하든, HTML에서 링크를 추출하고, HTML에서 단락을 추출하며, 출력에 대한 정확한 제어와 함께 HTML을 markdown으로 저장하는 방법을 배울 수 있습니다.
@@ -50,13 +46,13 @@ HTML을 **markdown으로 변환**해야 한다면, 이 튜토리얼은 바로 �
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
 * 활성화된 Aspose.HTML for Python 라이선스(무료 체험판으로 평가 가능).
-* SDK 설치를 위해 `pip install aspose-html` 실행.
+* SDK 설치를 위해 `pip install aspose-html-net` 실행.
 * 참조할 수 있는 폴더에 위치한 샘플 HTML 파일(`sample.html`).
 
 SDK를 아직 설치하지 않았다면 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 단계 1: 변환하려는 HTML 문서 로드하기
@@ -205,8 +201,3 @@ python convert_html_to_markdown.py
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

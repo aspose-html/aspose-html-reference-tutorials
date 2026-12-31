@@ -20,10 +20,6 @@ title: إنشاء مستند HTML C# – دليل كامل مع معالج مو�
 url: /ar/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML باستخدام C# – دليل كامل مع معالج موارد مخصص
 
 هل تساءلت يومًا كيف **تنشئ مستند HTML C#** دون كتابة ملف ثابت إلى القرص؟ لست وحدك. يحتاج العديد من المطورين إلى توليد HTML في الوقت الفعلي — فكر في محتوى رسائل البريد الإلكتروني، التقارير الديناميكية، أو العرض من جانب الخادم — لكنهم لا يريدون إغراق نظام الملفات.  
@@ -235,8 +231,3 @@ namespace HtmlGenerationDemo
 ما الخطوة التالية؟ جرّب إضافة ورقة أنماط CSS عبر المعالج، أو بث الـ HTML مباشرةً إلى استجابة ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). يمكنك أيضًا توصيل المخرجات إلى محول PDF أو مكتبة تحويل HTML إلى صورة لتوسيع سير العمل.
 
 هل لديك أسئلة حول التعامل مع الصور، الحفظ غير المتزامن، أو التكامل مع مكتبات أخرى؟ اترك تعليقًا، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

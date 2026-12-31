@@ -24,10 +24,6 @@ title: Jak skompresować PDF przy użyciu Aspose HTML to PDF – przewodnik Java
 url: /pl/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skompresować PDF przy użyciu Aspose HTML to PDF – przewodnik Java
 
 Zastanawiałeś się kiedyś **jak skompresować pdf** w locie przy konwertowaniu stron HTML na PDF-y? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy ich PDF-y rosną w rozmiarze po konwersji, szczególnie na stronach mobile‑first, gdzie liczy się przepustowość. Dobra wiadomość? Dzięki Aspose.HTML for Java możesz zmniejszyć te PDF‑y — i możesz także nakazać konwerterowi renderowanie strony tak, jakby była wyświetlana na urządzeniu o niestandardowych wymiarach.
@@ -195,10 +191,6 @@ Aspose.HTML rozwiązuje względne adresy URL na podstawie lokalizacji pliku HTML
 
 ## Przegląd wizualny
 
-![przykładowy diagram jak skompresować pdf](https://example.com/images/compress-pdf-diagram.png "Diagram przedstawiający przepływ konwersji od HTML → Sandbox (niestandardowy ekran) → Opcje PDF (kompresja) → PDF wyjściowy")
-
-*Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
-
 ## Zakończenie
 
 Omówiliśmy **jak skompresować pdf** podczas konwertowania HTML do PDF w Javie, przedstawiliśmy przepływ **convert html to pdf** z użyciem Aspose.HTML oraz pokazaliśmy, jak **ustawić niestandardowy ekran** dla układów przyjaznych urządzeniom mobilnym. Pełny fragment kodu powyżej jest gotowy do uruchomienia, a wyjaśnienia dostarczają „dlaczego” każdej linii — dzięki czemu możesz dostosować rozwiązanie do własnych projektów.
@@ -206,8 +198,3 @@ Omówiliśmy **jak skompresować pdf** podczas konwertowania HTML do PDF w Javie
 Co dalej? Spróbuj eksperymentować z różnymi rozmiarami ekranu, dostosuj `setImageQuality` dla jeszcze większej kompresji lub połącz konwersję z etapem podpisywania PDF. Możesz także zbadać inne formaty wyjściowe Aspose (np. DOCX lub PNG) używając tej samej techniki sandbox.
 
 Miłego kodowania i ciesz się odchudzonymi PDF‑ami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

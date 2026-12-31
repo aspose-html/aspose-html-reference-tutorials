@@ -30,10 +30,6 @@ title: Как запустить поток в Java – Полное руков�
 url: /ru/java/creating-managing-html-documents/how-to-start-thread-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как запустить поток в Java – Полное руководство
 
 Когда‑нибудь задумывались **как запустить поток** в Java, не утопая в шаблонном коде? Вы не одиноки. Будь то веб‑краулер, обновление UI или просто необходимость вынести тяжёлый расчёт в отдельный поток — умение создавать потоки обязательно для любого Java‑разработчика.
@@ -238,8 +234,3 @@ Worker-2: 2567
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

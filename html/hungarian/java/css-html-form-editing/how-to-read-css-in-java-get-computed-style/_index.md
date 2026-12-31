@@ -23,10 +23,6 @@ title: Hogyan olvassuk a CSS-t Java-ban – Számított stílus lekérése
 url: /hu/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a CSS-t Java-ban – Számított stílus lekérése
 
 Valaha is elgondolkodtál **hogyan olvassuk a CSS-t** egy HTML fájlból, miközben Java kódot írsz? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor stílus‑érzékeny logikára vagy a lap kinézetét tükröző jelentések generálására van szükség. A jó hír, hogy néhány modern API-val pontosan a szükséges számított értékeket tudod lekérni, például egy div háttérszínét, anélkül, hogy magadnak kellene a nyers stíluslapokat feldolgozni.
@@ -189,8 +185,3 @@ public class CssReader {
 ```
 
 **Várt kimenet** (feltételezve, hogy a `sample.html` tartalmazza `<div id="myDiv" style="background-color: #ff6600
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

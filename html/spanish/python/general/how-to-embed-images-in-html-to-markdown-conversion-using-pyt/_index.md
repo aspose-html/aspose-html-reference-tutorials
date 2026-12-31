@@ -58,10 +58,6 @@ title: Cómo incrustar imágenes en la conversión de HTML a Markdown usando Pyt
 url: /es/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar imágenes en la conversión de HTML a Markdown usando Python
 
 Si necesitas **cómo incrustar imágenes** al convertir un archivo HTML a Markdown, este tutorial te brinda una solución completa y lista para ejecutar. Usando Aspose.HTML para Python puedes convertir HTML a Markdown, incrustar cada imagen como una cadena Base64 y guardar el resultado con una sola llamada.
@@ -70,12 +66,10 @@ Incrustar imágenes como Base64 elimina dependencias de archivos externos, lo qu
 
 > **Prerequisites**  
 > • Python 3.8+ instalado  
-> • Paquete `aspose.html` (`pip install aspose-html`)  
+> • Paquete `aspose.html` (`pip install aspose-html-net`)  
 > • Un archivo HTML local (`sample.html`) que contenga al menos una etiqueta `<img>`  
 
 Al final de esta guía podrás ejecutar un script que produce `embedded_images.md`, un archivo Markdown con cada imagen ya incrustada como un URI de datos Base64.
-
-![Cómo incrustar imágenes en la conversión de HTML a Markdown usando Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Captura de pantalla que muestra cómo incrustar imágenes en la conversión de HTML a Markdown usando Python"}
 
 ## Cómo incrustar imágenes en la conversión de HTML a Markdown
 
@@ -239,8 +233,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo guardar HTML como GIF con Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [Cómo convertir HTML a JPEG usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

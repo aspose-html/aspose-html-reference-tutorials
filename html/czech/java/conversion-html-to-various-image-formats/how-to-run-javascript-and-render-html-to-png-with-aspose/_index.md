@@ -23,10 +23,6 @@ title: jak spustit JavaScript a vykreslit HTML do PNG pomocí Aspose
 url: /cs/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak spustit javascript a renderovat html do png s aspose
 
 Už jste se někdy ptali **jak spustit javascript** v čistém prostředí Java bez přepínání do prohlížeče? Možná potřebujete generovat dynamickou grafiku na serveru, nebo jednoduše chcete otestovat úryvek kódu, který manipuluje s DOM. V tomto tutoriálu vám přesně ukážeme, a také projdeme **render html to png** pomocí Aspose HTML for Java. Na konci budete mít funkční program, který pomocí JavaScriptu vloží `<div>`, získá prvek podle jeho ID a uloží finální stránku jako PNG obrázek.
@@ -191,8 +187,3 @@ new java.io.File("output").mkdirs();
 | **`getElementById` returns null** | Skript se nikdy neprovedl nebo překlep v ID elementu | Zkontrolujte JavaScript řetězec, ujistěte se, že je přesně `<div id=\"msg\">…</div>` |
 | **PNG is empty** | Dokument nebyl plně načten před konverzí | Zavolejte `htmlDoc.waitForLoad()` (pokud používáte asynchronní načítání) nebo zajistěte, aby všechny skripty skončily před konverzí |
 | **FileNotFoundException for template** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

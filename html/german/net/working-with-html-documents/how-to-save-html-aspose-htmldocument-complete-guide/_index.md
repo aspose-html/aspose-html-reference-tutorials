@@ -23,10 +23,6 @@ title: Wie man HTML speichert – Vollständiger Leitfaden zu Aspose HTMLDocumen
 url: /de/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML speichert – Vollständiger Leitfaden für Aspose HTMLDocument
 
 Haben Sie sich jemals gefragt, **wie man HTML** von einer Live‑Seite speichert, ohne den Quellcode manuell zu holen? Sie sind nicht allein – Entwickler müssen häufig eine Seite archivieren, sie in eine E‑Mail einbetten oder an einen anderen Dienst weitergeben. In diesem Tutorial führen wir Sie durch eine saubere, End‑zu‑End‑Lösung, die **HTML von einer URL lädt**, einen **benutzerdefinierten Ressourcen‑Handler** verwendet und schließlich **Webseiten‑Assets** in einen Memory‑Stream erfasst.
@@ -305,8 +301,3 @@ Führen Sie das Programm aus, und Sie sehen den Anfang des erfassten HTML im Kon
 ## Fazit
 
 Sie haben nun ein solides, produktionsreifes Muster für **wie man speichert**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

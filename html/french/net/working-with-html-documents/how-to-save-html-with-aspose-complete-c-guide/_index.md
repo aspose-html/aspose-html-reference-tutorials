@@ -24,10 +24,6 @@ title: Comment enregistrer du HTML avec Aspose – Guide complet C#
 url: /fr/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML avec Aspose – Guide complet C#
 
 **Comment enregistrer du HTML** est une tâche courante lorsque vous devez archiver une page web, la transmettre à un autre service ou simplement inspecter ses ressources hors ligne. Vous êtes-vous déjà demandé comment charger du HTML depuis une URL, utiliser Aspose et écrire le HTML dans un flux sans manipuler de fichiers temporaires ? Dans ce tutoriel, nous parcourrons une solution pratique, de bout en bout, qui fait exactement cela.
@@ -241,8 +237,6 @@ Exécutez‑le, et vous verrez l’ensemble du package HTML affiché dans la con
 
 ## Illustration
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Texte alternatif :* **how to save html example** – visualise le flux mémoire contenant le HTML + les ressources.
 
 ---
@@ -250,8 +244,3 @@ Exécutez‑le, et vous verrez l’ensemble du package HTML affiché dans la con
 ## Conclusion
 
 Nous venons de démontrer **how to save HTML** en utilisant l’API puissante d’Aspose, d’aborder les subtilités du **loading html from url**, d’expliquer **how to use Aspose** pour la gestion des ressources, et de montrer une méthode propre pour **write HTML to stream**. L’approche est légère, ne nécessite aucun fichier temporaire, et peut être adaptée aux fonctions cloud, aux jobs en arrière‑plan,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

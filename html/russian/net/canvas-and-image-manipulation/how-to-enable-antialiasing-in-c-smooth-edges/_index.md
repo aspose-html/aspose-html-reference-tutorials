@@ -23,10 +23,6 @@ title: Как включить сглаживание в C# – плавные 
 url: /ru/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание в C# – Плавные края
 
 Когда‑нибудь задумывались **как включить сглаживание** в процедуре рисования на C#? Вы не одиноки — разработчики постоянно борются с зубчатыми линиями и размытым текстом, особенно при рендеринге графики, насыщенной UI‑элементами. Хорошая новость в том, что несколько настроек свойств могут превратить эти грубые края в шелковисто‑плавные визуалы, и вы также заметите улучшение **качества рендеринга текста**.
@@ -219,8 +215,3 @@ renderingOptions = renderingOptions.WithProgressiveRendering(true);
 Счастливого кодинга и наслаждайтесь этими бархатисто‑плавными визуалами! 
 
 ![Скриншот antialias_demo.png, показывающий плавные края и чёткий текст – как включить сглаживание]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

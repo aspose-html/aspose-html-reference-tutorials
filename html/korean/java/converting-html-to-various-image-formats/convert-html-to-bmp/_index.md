@@ -64,10 +64,6 @@ url: /ko/java/converting-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 HTML을 BMP로 변환
 
 이 포괄적인 가이드에서는 Aspose.HTML for Java를 사용하여 **html을 bmp로 변환하는 방법**을 배웁니다. 이 라이브러리는 서버 측에서 웹 콘텐츠를 픽셀 단위로 정확하게 렌더링합니다. 보고서용 썸네일을 생성하거나, 웹 페이지를 손실 없는 이미지로 보관하거나, 문서 워크플로를 자동화하려는 경우, 이 튜토리얼은 환경 설정부터 BMP 파일을 생성하는 정확한 Java 구문까지 모든 단계를 안내합니다. 끝까지 진행하면 모든 HTML 소스에 적용 가능한 재사용 가능한 패턴을 얻을 수 있으며, PNG, JPEG, GIF와 같은 다른 이미지 형식으로도 확장할 수 있습니다.
@@ -194,21 +190,19 @@ if (document != null) {
 **Q:** 공식적으로 지원되는 Java 버전은 무엇인가요?  
 **A:** Java 8, 11, 17 및 최신 LTS 릴리스가 완전히 지원되며, 이전 버전에 대한 하위 호환성 보장이 있습니다.
 
-## 자주 묻는 질문 (FAQ)
-
-**Q:** 변환을 위해 인터넷 연결이 필요합니까?  
+**Q: 변환을 위해 인터넷 연결이 필요합니까?**  
 **A:** 아니요. Aspose.HTML JAR가 클래스패스에 있으면 모든 렌더링이 로컬에서 이루어집니다. 외부 리소스(이미지, CSS)는 절대 URL이거나 포함되어 있어야 합니다.
 
-**Q:** 입력 HTML의 최대 크기는 얼마나 됩니까?  
+**Q: 입력 HTML의 최대 크기는 얼마나 됩니까?**  
 **A:** 라이브러리는 메모리에 전체 파일을 로드하지 않고 스트림 기반 파서를 사용해 500 MB까지의 수백 페이지 문서를 처리할 수 있습니다.
 
-**Q:** JavaScript가 포함된 HTML을 변환할 수 있나요?  
+**Q: JavaScript가 포함된 HTML을 변환할 수 있나요?**  
 **A:** Aspose.HTML는 DOM 조작 및 레이아웃에 필요한 JavaScript의 일부를 실행합니다. 복잡한 스크립트는 사전 처리하거나 단순화해야 할 수 있습니다.
 
-**Q:** BMP 출력이 압축되어 있나요?  
+**Q: BMP 출력이 압축되어 있나요?**  
 **A:** BMP는 본질적으로 압축되지 않으며 원시 픽셀 데이터를 저장합니다. 파일 크기를 줄이려면 동일한 API를 사용해 PNG 또는 JPEG로 변환을 고려하십시오.
 
-**Q:** 인증이 필요한 페이지를 어떻게 처리합니까?  
+**Q: 인증이 필요한 페이지를 어떻게 처리합니까?**  
 **A:** `HtmlLoadOptions`를 사용해 사용자 지정 HTTP 헤더, 쿠키 또는 기본 인증 자격 증명을 제공한 뒤 페이지를 로드하십시오.
 
 ## 결론
@@ -217,20 +211,12 @@ if (document != null) {
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-30  
+**테스트 환경:** Aspose.HTML for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [HTML을 다양한 이미지 형식으로 변환](/html/java/converting-html-to-various-image-formats/)
 - [HTML to Image Java – Aspose.HTML를 사용하여 HTML을 TIFF로 변환](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Java에서 Aspose.HTML 메시지 핸들러로 HTML을 PNG로 변환](/html/java/configuring-environment/use-message-handlers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

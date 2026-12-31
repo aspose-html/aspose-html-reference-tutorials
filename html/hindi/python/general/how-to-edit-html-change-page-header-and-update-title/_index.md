@@ -44,10 +44,6 @@ title: HTML कैसे संपादित करें – पेज हे
 url: /hi/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML कैसे संपादित करें – पेज हेडर बदलें और शीर्षक अपडेट करें
 
 क्या आपने कभी सोचा है **HTML कैसे संपादित करें** बिना बड़े एडिटर को खोले? शायद आपको प्रोग्रामेटिकली पेज हेडर बदलना है, HTML शीर्षक अपडेट करना है, या सिर्फ कई फाइलों में किसी टेक्स्ट को बदलना है। अच्छी खबर? कुछ ही पंक्तियों का Python कोड यह सब कर सकता है, और आप देखेंगे **HTML कैसे संपादित करें** एक भरोसेमंद और आसान तरीके से।
@@ -287,7 +283,6 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -295,8 +290,3 @@ The following tutorials cover closely related topics that build on the technique
 - [HTML दस्तावेज़ ट्री को Aspose.HTML for Java में कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java में HTML को कैसे संपादित करें](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ों में CSS – इनलाइन CSS कैसे जोड़ें](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

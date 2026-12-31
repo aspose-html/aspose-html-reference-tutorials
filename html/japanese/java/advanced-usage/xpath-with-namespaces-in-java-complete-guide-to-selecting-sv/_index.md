@@ -29,10 +29,6 @@ title: Javaで名前空間を使用したXPath – SVG要素選択の完全ガ�
 url: /ja/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath with Namespaces in Java – Complete Guide to Selecting SVG Elements
 
 HTML にインライン SVG が含まれているときに **xpath with namespaces** を使う方法を考えたことはありますか？ あなただけではありません。実際のプロジェクト、たとえばチャートを埋め込んだダッシュボードやベクターデータが必要なウェブスクレイパーなどでは、単に DOM をクエリするだけでは不十分です。なぜなら SVG 要素は別個の XML 名前空間に存在するからです。良いニュースは、数行の Java コードで SVG 名前空間を登録し、XPath 式を実行すれば、必要な `<svg:path>` をすべて取得できるということです。
@@ -244,8 +240,3 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 - [HTML ドキュメントツリーの編集方法 (Aspose.HTML for Java)](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java におけるドキュメントロードイベントのハンドリング](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Aspose.HTML for Java で SVG ドキュメントを保存する方法](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

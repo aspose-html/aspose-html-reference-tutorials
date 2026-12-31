@@ -31,10 +31,6 @@ title: Wie man SaveOptions in Python verwendet – HTML‑Seiten trimmen
 url: /de/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SaveOptions in Python verwendet – HTML-Seiten kürzen
 
 Haben Sie sich jemals gefragt, **wie man SaveOptions** verwendet, um eine riesige HTML-Datei zu verkleinern, ohne etwas zu beschädigen? Sie sind nicht allein. Wenn Sie eine Seite einbinden, die Dutzende verschachtelter Ressourcen enthält – denken Sie an CSS, JS oder sogar andere HTML‑Snippets – kann Ihre Ausgabe unkontrollierbar anwachsen.  
@@ -194,8 +190,6 @@ Führen Sie das Skript aus, setzen Sie `INPUT` auf eine beliebige komplexe HTML�
 
 Unten ist ein schnelles Diagramm, das den Ablauf veranschaulicht – vom Laden des Dokuments über die Ressourcenverarbeitung bis zum Speichern des gekürzten Ergebnisses.
 
-![Beispiel für die Verwendung von SaveOptions](https://example.com/placeholder.png "Diagramm, das zeigt, wie SaveOptions verwendet wird, um HTML‑Seiten zu kürzen")
-
 *Alt‑Text:* **Beispiel für die Verwendung von SaveOptions** – zeigt den dreischrittigen Prozess des Ladens, Konfigurierens und Speicherns eines HTML‑Dokuments.
 
 ---
@@ -234,8 +228,3 @@ Probieren Sie es aus, experimentieren Sie mit verschiedenen `max_handling_depth`
 - [Wie man HTML in C# speichert – Vollständiger Leitfaden mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Wie man HTML als PNG rendert – Vollständiger C#‑Leitfaden](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Wie man HTML in C# zippt – HTML in Zip speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Создайте песочницу для HTML в Java – Полн�
 url: /ru/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание песочницы для HTML в Java – Полное пошаговое руководство
 
 Когда‑то вам нужно было **создать песочницу для HTML** в Java‑приложении, но вы не знали, как защититься от вредоносных скриптов? Вы не одиноки. В современных веб‑ориентированных Java‑приложениях загрузка стороннего HTML без надлежащей изоляции — рецепт проблем.  
@@ -266,8 +262,3 @@ Document loaded with CSP enforcement.
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

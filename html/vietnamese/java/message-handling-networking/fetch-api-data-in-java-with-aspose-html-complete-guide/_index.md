@@ -47,10 +47,6 @@ title: Lấy dữ liệu API trong Java với Aspose.HTML - Hướng dẫn đầ
 url: /vi/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch api data in Java with Aspose.HTML – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi cách **lấy dữ liệu API** trong Java mà không rời khỏi IDE của mình chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần gọi một dịch vụ từ xa từ trang HTML được render bởi Aspose.HTML và sau đó lấy kết quả trở lại Java.  
@@ -106,8 +102,6 @@ Bây giờ, chúng ta cùng khám phá mã nguồn.
 ```
 
 Lưu tệp này ở một vị trí có thể truy cập, ví dụ `C:/temp/async-page.html`. Đường dẫn sẽ được dùng trong mã Java.
-
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
 
 *Văn bản thay thế ảnh: ví dụ fetch api data hiển thị đầu ra console của số sao trên GitHub.*
 
@@ -270,14 +264,8 @@ Mỗi mục trên đều dựa trên các ý tưởng cốt lõi: **execute asyn
 
 *Chúc lập trình vui! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng giải quyết.*
 
-
 ## Các Tutorial Liên quan
 
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

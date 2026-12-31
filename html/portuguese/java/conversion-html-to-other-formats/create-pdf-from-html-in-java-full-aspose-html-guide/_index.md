@@ -49,10 +49,6 @@ title: Criar PDF a partir de HTML em Java – Guia Completo do Aspose.HTML
 url: /pt/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de HTML em Java – Guia Completo do Aspose.HTML
 
 Já se perguntou como **criar PDF a partir de HTML** sem lutar com renderização confusa de CSS ou serviços web de terceiros? Você não está sozinho. Em muitas aplicações corporativas você precisa transformar um relatório HTML dinâmico em um PDF imprimível, e fazer isso de forma confiável pode parecer caçar um unicórnio.  
@@ -225,8 +221,6 @@ Esses ajustes ilustram por que **convert html to pdf** não é apenas uma linha 
 
 Abaixo está um diagrama simples que resume o fluxo do arquivo HTML para o arquivo PDF usando o Aspose.HTML.
 
-![Diagrama mostrando fluxo de criação de pdf a partir de html](https://example.com/images/html-to-pdf-flow.png "Diagrama mostrando fluxo de criação de pdf a partir de html")
-
 *Texto alternativo da imagem:* **Diagrama mostrando fluxo de criação de pdf a partir de html** – ilustra as etapas de leitura do HTML, processamento de recursos e gravação do PDF.
 
 ## Testando o Resultado
@@ -272,8 +266,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como Converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converter HTML para PDF em Java – Guia Passo a Passo com Configurações de Tamanho de Página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Como Usar Aspose.HTML para Configurar Fontes para HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

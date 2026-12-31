@@ -24,10 +24,6 @@ title: Как использовать Aspose для рендеринга HTML �
 url: /ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose – рендеринг HTML в PNG на C#
 
 Задумывались когда‑нибудь **как использовать Aspose** для преобразования небольшого фрагмента HTML в чёткий PNG‑файл? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужно *render HTML to PNG* на Linux‑сервере или в CI‑конвейере, и им приходится изобретать велосипед.
@@ -44,8 +40,6 @@ url: /ru/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 - Пакет NuGet `Aspose.Html` (мы установим его в первом шаге)
 
 Это всё — без внешних браузеров, без тяжёлых движков рендеринга. Готовы? Погружаемся.
-
-![пример использования aspose для рендеринга](https://example.com/placeholder.png "пример использования aspose для рендеринга")
 
 ## Шаг 1 – Установить пакет NuGet Aspose.HTML
 
@@ -195,8 +189,3 @@ A: Используйте `System.Drawing.Imaging.EncoderParameters` с коде
 - Отрендерить в `Bitmap` и сохранить как PNG (или любой другой нужный формат).
 
 Отсюда вы можете экспериментировать с более высоким DPI, многостраничным рендерингом или даже передавать PNG в генератор PDF для полного документооборота. Гибкость Aspose.HTML открывает любые возможности — будь то сервис миниатюр, генератор отчётов или безголовый инструмент скриншотов
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,17 +26,11 @@ title: Πώς να ερωτήσετε HTML σε Java – Εξαγωγή URL ει
 url: /el/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναζητήσετε HTML σε Java – Εξαγωγή URLs Εικόνων
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναζητήσετε HTML** σε Java για να εξάγετε κάθε εικόνα από μια σελίδα; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς να διαβάζουν αρχεία HTML, να «σκάβουν» εικόνες και στη συνέχεια να κάνουν κάτι χρήσιμο με τα URLs. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό παράδειγμα που δείχνει ακριβώς **πώς να αναζητήσετε HTML**, να διαβάσετε ένα αρχείο HTML με στυλ Java και να λάβετε URLs εικόνων με τρόπο Java‑wise.
 
 Θα χρησιμοποιήσουμε το Aspose.HTML for Java, αλλά οι έννοιες—XPath, CSS selectors, και η επανάληψη πάνω σε ένα `NodeList`—εφαρμόζονται σε οποιαδήποτε βιβλιοθήκη DOM. Στο τέλος αυτού του οδηγού θα είστε άνετοι με **πώς να εξάγετε εικόνες**, θα ξέρετε πώς να **επανεξετάζετε NodeList Java**, και θα έχετε ένα έτοιμο‑για‑εκτέλεση απόσπασμα κώδικα που μπορείτε να ενσωματώσετε στο πρόγραμμά σας.
-
-![How to query HTML in Java example](https://example.com/placeholder.png "Πώς να αναζητήσετε HTML σε Java")
 
 ---
 
@@ -187,8 +181,3 @@ Image src: images/pic2.png
 Μη διστάσετε να προσαρμόσετε τον κώδικα στις δικές σας ανάγκες scraping—είτε πρόκειται για εξαγωγή άλλων χαρακτηριστικών, διαχείριση ετικετών `<a>`, ή τροφοδοσία των URLs σε downloader. Το μοτίβο παραμένει το ίδιο: φόρτωση, ερώτημα, επανάληψη, και δράση.
 
 Έχετε ερωτήσεις ή θέλετε να μοιραστείτε ένα ενδιαφέρον use‑case; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Hoe SVG te bewerken – Complete Python-gids voor beginners
 url: /nl/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SVG te bewerken – Complete Python‑gids voor beginners
 
 Heb je je ooit afgevraagd **how to edit SVG** zonder een grafische editor te openen? Misschien moet je een pictogram ter plekke van kleur veranderen of een batch op maat gemaakte logo’s genereren voor een marketingcampagne. Het goede nieuws is dat je dat – en meer – direct vanuit Python kunt doen. In deze tutorial lopen we stap voor stap door het laden van een SVG, het wijzigen van de vulkleur, en we verkennen een paar extra trucjes voor robuuste python SVG‑manipulatie.
@@ -278,8 +274,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe SVG naar XPS te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

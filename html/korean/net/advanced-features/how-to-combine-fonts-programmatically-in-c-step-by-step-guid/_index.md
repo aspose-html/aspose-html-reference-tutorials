@@ -22,10 +22,6 @@ title: C#에서 프로그래밍으로 글꼴을 결합하는 방법 – 단계�
 url: /ko/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 프로그래밍으로 글꼴을 결합하는 방법
 
 한 줄의 C# 코드로 **how to combine fonts**가 궁금했던 적 있나요? 웹 기반 에디터, PDF 생성기, 혹은 게임 UI를 만들고 있고, 동시에 **bold** *and* *italic*인 텍스트가 필요할 때가 있죠. 좋은 소식은 별도의 호출을 열 번씩 작성할 필요 없이, 작은 비트 연산 트릭만으로 해결할 수 있다는 점입니다.
@@ -240,8 +236,3 @@ myLabel.Font = new Font(myLabel.Font, FontStyle.Bold | FontStyle.Italic);
 이제 트릭을 알았으니, 언더라인, 취소선, 혹은 그림자·엠보스와 같은 사용자 정의 플래그를 추가해 보세요. 이 패턴은 확장성이 뛰어나 UI 코드를 깔끔하고 표현력 있게 유지할 수 있습니다.
 
 이 가이드가 되었다면 팀원과 공유하거나 그래픽 유틸리티를 보관하고 있는 레포지토리에 별표를 달아 주세요. 즐거운 코딩 되시고, 텍스트가 언제나 원하는 대로 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

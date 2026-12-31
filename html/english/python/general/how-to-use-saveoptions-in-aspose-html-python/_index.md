@@ -49,10 +49,6 @@ title: How to Use SaveOptions in Aspose.HTML (Python)
 url: /python/general/how-to-use-saveoptions-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use SaveOptions in Aspose.HTML (Python)
 
 How to use SaveOptions in Aspose.HTML for Python is something many developers ask when dealing with massive HTML files. If you need to **convert large HTML page** while keeping a tight grip on **apply resource handling**, you’re in the right spot.  
@@ -66,7 +62,7 @@ In this tutorial we’ll walk through a real‑world scenario: taking a bulky HT
 ## What You’ll Need
 
 - **Python 3.8+** (the code uses type hints but runs on any recent version)  
-- **Aspose.HTML for Python via .NET** – install with `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – install with `pip install aspose-html-net`  
 - A **large HTML file** you want to shrink or transform (the example uses `big_page.html`)  
 - A modest amount of disk space for the output file  
 
@@ -230,17 +226,10 @@ Open the processed file; you’ll see a leaner page that still looks like the or
 
 You now have a solid grasp of **how to use SaveOptions** in Aspose.HTML
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

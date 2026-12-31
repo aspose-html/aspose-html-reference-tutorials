@@ -56,10 +56,6 @@ url: /id/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Batas Waktu untuk konversi html ke png di Aspose.HTML untuk Layanan Runtime Java
 
 ## Pendahuluan
@@ -190,14 +186,8 @@ A: Tentu – ubah argumen `TimeSpan.fromSeconds()` ke batas apa pun yang sesuai 
 **Q: Di mana saya dapat menemukan bantuan jika mengalami masalah?**  
 A: Kunjungi [forum Aspose.HTML](https://forum.aspose.com/c/html/29) untuk bantuan komunitas dan staf.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat File HTML Java & Siapkan Layanan Jaringan (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [Cara Mengatur Batas Waktu – Kelola Batas Waktu Jaringan di Aspose.HTML untuk Java](/html/java/message-handling-networking/network-timeout/)
 - [Konversi HTML ke PNG dengan Aspose.HTML untuk Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

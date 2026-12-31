@@ -46,10 +46,8 @@ schemas:
   - answer: Markdown has limited styling, but you can map Word styles to Markdown
       headings by adjusting `markdown_options.heading_styles`.
     question: Can I preserve custom styles?
-  - answer: 'They are rendered as inline references (`[^1]`) followed by a footnote
-      section at the end of the file. ## Conclusion We’ve covered everything you need
-      to **create markdown save options**, configure them for Git‑friendly line breaks,
-      and finally **save document as markdown**. The full script demonstr'
+  - answer: They are rendered as inline references (`[^1]`) followed by a footnote
+      section at the end of the file.
     question: What about footnotes?
   type: FAQPage
 tags:
@@ -59,10 +57,6 @@ tags:
 title: Buat opsi penyimpanan markdown – Panduan lengkap mengekspor DOCX ke Markdown
 url: /id/python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Buat opsi penyimpanan markdown – Ekspor DOCX ke Markdown
 
@@ -232,8 +226,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Menentukan Opsi Penyimpanan Aspose HTML untuk Konversi EPUB ke XPS](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Mengubah HTML ke Markdown dengan Aspose.HTML untuk Java](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Mengubah HTML ke Markdown dengan Aspose.HTML untuk .NET](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

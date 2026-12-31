@@ -42,10 +42,6 @@ title: HTML naar PDF converteren in C# – Complete Aspose‑gids
 url: /nl/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren in C# – Complete Aspose-gids
 
 Heb je je ooit afgevraagd hoe je **HTML naar PDF kunt converteren** zonder te worstelen met tientallen tools van derden? Je bent niet de enige. Of je nu facturen wilt genereren vanuit een websjabloon of webpagina's wilt archiveren voor compliance, het beheersen van de “HTML naar PDF converteren” workflow in C# kan je talloze uren besparen.
@@ -162,8 +158,6 @@ Als iets er niet goed uitziet, controleer dan het volgende:
 2. **Lettertype‑beschikbaarheid:** Aangepaste webfonts moeten ofwel in de HTML via `@font-face` worden ingebed of op de machine geïnstalleerd zijn.  
 3. **JavaScript‑uitvoering:** Aspose.HTML heeft beperkte JavaScript‑ondersteuning; complexe scripts kunnen server‑side preprocessing vereisen.
 
-Hieronder zie je een snelle screenshot van een succesvolle conversie (alt‑tekst bevat het primaire trefwoord voor SEO):
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ## Geavanceerde onderwerpen – HTML renderen als PDF met aangepaste instellingen
@@ -275,8 +269,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [EPUB naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [SVG naar PDF converteren in .NET met Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

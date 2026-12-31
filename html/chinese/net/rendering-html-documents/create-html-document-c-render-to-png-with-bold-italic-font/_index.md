@@ -20,10 +20,6 @@ title: 使用 C# 创建 HTML 文档 – 渲染为带粗斜体的 PNG
 url: /zh/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 C# – 渲染为 PNG 并使用粗斜体字体
 
 是否曾想过 **创建 HTML 文档 C#** 并立即得到 PNG？你并不是唯一有此需求的人。许多开发者在需要 **将 HTML 渲染为 PNG** 用于邮件缩略图、报告仪表盘或快速预览时都会卡住。
@@ -157,8 +153,3 @@ class FontStyleDemo
 接下来可以尝试将 `<div>` 替换为完整的 HTML 页面，实验不同的 `DpiX/DpiY` 值以获得高分辨率输出，或将代码集成到 ASP.NET 接口中，实现即时返回 PNG。可能性几乎无限。
 
 如果遇到问题或有扩展想法，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Převod HTML do PDF s tučným‑kurzivním písmem pomocí Aspose.HTML
 url: /cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF s tučným‑kurzivním fontem pomocí Aspose.HTML
 
 Pokud potřebujete **convert HTML to PDF** a chcete, aby výstup zachoval tučný a kurzivní text, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.HTML. Naučíte se, jak *save HTML as PDF* při konfiguraci možností vykreslování pro hladké obrázky a čitelný text.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML do PDF v Javě – Kompletní průvodce s vkládáním fontů](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Převod HTML do PDF v Javě – Nastavení velikosti stránky PDF, rozlišení a uložení HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Jak používat Aspose – Dávkový převod HTML do PDF v Javě](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

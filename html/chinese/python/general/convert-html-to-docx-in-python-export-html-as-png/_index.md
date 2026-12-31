@@ -50,10 +50,6 @@ title: 在 Python 中将 HTML 转换为 DOCX – 将 HTML 导出为 PNG
 url: /zh/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 DOCX（Python） – 导出 HTML 为 PNG
 
 是否曾经需要 **convert html to docx**，但不确定如何在 Python 中实现？你并不孤单——许多开发者也想 **export html as png** 以快速生成缩略图或邮件预览。在本教程中，我们将使用 Aspose.HTML 逐步演示完整可运行的解决方案，涵盖从库的安装到处理缺失图片或大文件等边缘情况。
@@ -76,7 +72,7 @@ url: /zh/python/general/convert-html-to-docx-in-python-export-html-as-png/
 首先，从 PyPI 安装该包。打开终端（或命令提示符）并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **提示：** 使用虚拟环境（`python -m venv venv`）来隔离依赖。这可以避免与其他项目的版本冲突。
@@ -190,8 +186,6 @@ Aspose.HTML 提供了丰富的可调参数：
 
 你可以在一次调用中组合任意这些选项：
 
-
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程演示的技术。每个资源都提供完整可运行的代码示例和逐步说明，帮助你掌握更多 API 功能，并在项目中探索替代实现方式。
@@ -199,8 +193,3 @@ Aspose.HTML 提供了丰富的可调参数：
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PNG](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

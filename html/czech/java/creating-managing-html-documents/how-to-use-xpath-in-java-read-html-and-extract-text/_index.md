@@ -22,10 +22,6 @@ title: Jak používat XPath v Javě – číst HTML a extrahovat text
 url: /cs/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat XPath v Javě – čtení HTML a získání textu
 
 Už jste se někdy zamysleli **jak používat xpath**, když potřebujete v Javě načíst soubor HTML? Nejste v tom sami – mnoho vývojářů narazí na stejnou překážku, když se snaží získat tituly, nadpisy nebo jakýkoli jiný uzel z webově generované stránky. Dobrá zpráva? Několika řádky kódu můžete dotazovat DOM přesně tak, jak byste to dělali v prohlížeči, a pak získat potřebný text.
@@ -199,8 +195,3 @@ Právě jsme ukázali **jak používat xpath** v Javě k načtení HTML souboru,
 Dále můžete prozkoumat **xpath select element java** pro složitější dotazy, nebo zkombinovat tento přístup s **java extract element text** z více uzlů a vytvořit mini‑crawler. Možnosti jsou neomezené a kód, který jste právě napsali, bude spolehlivým stavebním blokem.  
 
 Máte otázky ohledně práce s atributy, jmennými prostory nebo optimalizací výkonu? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

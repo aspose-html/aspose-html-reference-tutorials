@@ -54,10 +54,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: Tutorial sulla licenza Aspose HTML – Attiva Aspose.HTML in Python
 url: /it/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutorial sulla licenza Aspose HTML – Attiva Aspose.HTML in Python
 
@@ -96,7 +90,7 @@ Prima di immergerci, assicurati di avere:
 2. Il pacchetto **Aspose.HTML for Python via .NET** installato. Puoi ottenerlo con:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Un file di licenza **Aspose.HTML valido** (`license.lic`). Se non ne possiedi ancora uno, richiedilo dal portale Aspose.
@@ -260,8 +254,3 @@ I seguenti tutorial trattano argomenti strettamente correlati che si basano sull
 - [Applica licenza a consumo in .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Come impostare il timeout in Aspose.HTML per Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Crea file HTML Java e configura il servizio di rete (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

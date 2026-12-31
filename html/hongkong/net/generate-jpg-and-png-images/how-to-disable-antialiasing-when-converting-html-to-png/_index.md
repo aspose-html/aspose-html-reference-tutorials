@@ -21,10 +21,6 @@ title: 如何在將 HTML 轉換為 PNG 時停用抗鋸齒
 url: /zh-hant/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在將 HTML 轉換為 PNG 時如何停用抗鋸齒
 
 有沒有想過 **如何停用抗鋸齒**，讓你的 HTML‑to‑PNG 轉換看起來與原始標記完全相同？也許你正在為 UI 元件建立縮圖產生器，而模糊的邊緣正破壞視覺忠實度。你並不孤單——許多開發者在嘗試 **將 HTML 轉換為 PNG** 以獲得像素完美的螢幕截圖時，都會碰到這個問題。
@@ -230,8 +226,3 @@ namespace HtmlToPngDemo
 想更進一步的話，可以嘗試不同的影像格式（JPEG、BMP），探索向量轉光柵的縮放技巧，或將此程式碼整合至即時產生縮圖的 Web 服務。無論是文件產生器、視覺回歸測試工具，或是動態圖表匯出，都能套用相同原理。
 
 對渲染細節或 Aspose.HTML 功能有更多疑問嗎？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

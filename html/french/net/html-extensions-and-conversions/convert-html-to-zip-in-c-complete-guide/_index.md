@@ -25,10 +25,6 @@ title: Convertir HTML en ZIP en C# – Guide complet
 url: /fr/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to ZIP in C# – Guide complet
 
 Vous avez déjà eu besoin de **convertir du HTML en ZIP** sans savoir par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils souhaitent regrouper une page web avec ses ressources pour une utilisation hors ligne ou pour une distribution simplifiée.  
@@ -47,8 +43,6 @@ Dans ce tutoriel, nous allons parcourir une solution pratique qui **exporte le H
 Vous verrez pourquoi un **gestionnaire de ressources personnalisé** est souvent le choix le plus flexible, surtout lorsque vous devez manipuler ou filtrer les ressources avant qu’elles n’entrent dans l’archive.
 
 ---
-
-![Diagramme montrant le processus de conversion HTML en ZIP](https://example.com/convert-html-to-zip-diagram.png "convertir html en zip")
 
 *L’illustration ci‑dessus visualise le flux d’un document HTML en mémoire vers un fichier ZIP sur le disque.*
 
@@ -273,8 +267,3 @@ Nous venons de **convertir du HTML en ZIP** avec Aspose.HTML, de démontrer un *
 Prochaines étapes ? Essayez de remplacer le `MemoryStream` par un `FileStream` dans `MyHandler` pour gérer des images de plusieurs gigaoctets, ou intégrez cette logique dans un point de terminaison ASP.NET Core qui renvoie le ZIP à la demande. Vous pouvez également explorer les niveaux de compression, la protection par mot de passe, ou le post‑traitement du ZIP avec `System.IO.Compression`.
 
 N’hésitez pas à expérimenter, et dites‑nous dans les commentaires quelles variantes ont le mieux fonctionné pour votre projet. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

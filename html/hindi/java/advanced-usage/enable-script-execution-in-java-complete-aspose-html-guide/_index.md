@@ -24,10 +24,6 @@ title: जावा में स्क्रिप्ट निष्पाद�
 url: /hi/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में स्क्रिप्ट निष्पादन सक्षम करें – पूर्ण Aspose.HTML गाइड
 
 क्या आप कभी यह सोचते रहे हैं कि जावा में HTML फ़ाइल को प्रोसेस करते समय **स्क्रिप्ट निष्पादन** कैसे सक्षम किया जाए? शायद आप एक सर्वर‑साइड रेंडरर बना रहे हैं, या आपको केवल रन‑टाइम पर जावास्क्रिप्ट द्वारा उत्पन्न मानों को निकालना है। इस ट्यूटोरियल में आप देखेंगे कि स्क्रिप्ट निष्पादन को कैसे चालू किया जाए, **स्क्रिप्ट टाइमआउट सेट** किया जाए, और एक डायनामिक एलिमेंट से गणना किया गया बैकग्राउंड रंग कैसे प्राप्त किया जाए—सभी Aspose.HTML के साथ।
@@ -194,8 +190,3 @@ A: बिल्कुल। `ComputedStyle` ऑब्जेक्ट हर CSS 
 ---
 
 ![Aspose.HTML में स्क्रिप्ट निष्पादन सक्षम करने का स्क्रीनशॉट](/images/enable-script-execution.png "Aspose.HTML में स्क्रिप्ट निष्पादन सक्षम करने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

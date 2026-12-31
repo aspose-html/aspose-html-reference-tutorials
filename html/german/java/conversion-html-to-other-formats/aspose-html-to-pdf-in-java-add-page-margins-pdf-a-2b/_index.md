@@ -25,10 +25,6 @@ title: aspose HTML zu PDF in Java – Seitenränder hinzufügen & PDF/A‑2b
 url: /de/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf in Java – Seitenränder hinzufügen & PDF/A‑2b
 
 Haben Sie jemals **aspose html to pdf** benötigt, mussten aber gleichzeitig die archivierungs‑grade PDF/A‑2b‑Konformität und einheitliche Ränder gewährleisten? Sie sind nicht allein. Viele Entwickler stoßen genau auf dieses Problem, wenn sie Web‑Inhalte in langfristig stabile PDFs umwandeln.  
@@ -192,8 +188,6 @@ Jeder dieser Punkte baut auf dem gerade geschaffenen Fundament auf und ermöglic
 
 ---
 
-![aspose html to pdf konvertierungsbeispiel](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf konvertierungsbeispiel")
-
 *Der obige Screenshot zeigt eine Beispiel‑PDF/A‑2b‑Datei, die aus einer HTML‑Quelle erzeugt wurde, komplett mit 20 pt‑Rändern.*
 
 ---
@@ -201,8 +195,3 @@ Jeder dieser Punkte baut auf dem gerade geschaffenen Fundament auf und ermöglic
 ### Zusammenfassung
 
 Wir haben eine vollständige, eigenständige Lösung für **aspose html to pdf** in Java durchgearbeitet, die **add page margins pdf**, **set pdf page margins** und **convert html to pdfa** abdeckt. Sie haben jetzt eine ausführbare Klasse, ein klares Verständnis dafür, warum jede Einstellung wichtig ist, und eine Reihe von Best‑Practice‑Tipps, um Ihren Code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

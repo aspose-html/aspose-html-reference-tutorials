@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML ด้วย C# – คู่มือ
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ด้วย C# – คู่มือเต็มขั้นตอน
 
 ต้อง **สร้าง PDF จาก HTML ด้วย C#** หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องแปลงหน้าเว็บแบบไดนามิกให้เป็นใบแจ้งหนี้ รายงาน หรืออี‑บุ๊คที่พิมพ์ได้ ข่าวดีคือด้วย Aspose.HTML คุณสามารถ **แปลง HTML เป็น PDF** ได้ด้วยไม่กี่บรรทัด และคุณยังจะได้เรียนรู้วิธี **บันทึก HTML เป็น PDF** พร้อมควบคุมตัวเลือกการเรนเดอร์อย่างเต็มที่
@@ -149,8 +145,6 @@ dotnet run
 
 หากทุกอย่างเชื่อมต่อถูกต้อง คุณจะเห็นข้อความยืนยันในคอนโซลและไฟล์ **output.pdf** ใหม่จะปรากฏในโฟลเดอร์เดียวกัน
 
-![Create PDF from HTML example](https://example.com/create-pdf-from-html.png "Create PDF from HTML in C#")
-
 *Image alt text: "create pdf from html example screenshot showing output.pdf file"*  
 
 > **Watch out:** หากเจอ `FileNotFoundException` ให้ตรวจสอบเครื่องหมายแยกเส้น (`\` vs `/`) และตรวจสอบว่า **YOUR_DIRECTORY** มีอยู่จริง เส้นทางแบบ relative อาจทำงานไม่ถูกต้องเมื่อไดเรกทอรีทำงานไม่ใช่โฟลเดอร์รากของโปรเจกต์
@@ -239,8 +233,3 @@ Aspose จะฝังฟอนต์เหล่านั้นลงใน PDF
 ทั้งหมดนี้สร้างบนพื้นฐานเดียวกันที่เราได้วางไว้ ทำให้คุณพร้อมรับมือกับความท้าทายการสร้าง PDF ใด ๆ ที่เข้ามา
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณแสดงผลตามที่คุณต้องการเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

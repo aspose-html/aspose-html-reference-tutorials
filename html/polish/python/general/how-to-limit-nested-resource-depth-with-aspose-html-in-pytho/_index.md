@@ -63,10 +63,6 @@ title: Jak ograniczyć głębokość zagnieżdżonych zasobów w Aspose.HTML w P
 url: /pl/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć głębokość zagnieżdżonych zasobów przy użyciu Aspose.HTML w Pythonie
 
 Jeśli potrzebujesz **ograniczyć głębokość zagnieżdżonych zasobów** podczas konwertowania HTML przy użyciu Aspose.HTML, ten przewodnik pokaże Ci dokładnie, jak to zrobić w Pythonie. Kontrolowanie właściwości `max_handling_depth` zapobiega niekontrolowanej rekurencji, gdy strona zawiera głęboko zagnieżdżone zasoby, takie jak ramki lub powiązane arkusze stylów.
@@ -76,7 +72,7 @@ Dowiesz się również, dlaczego ustawienie limitu głębokości ma znaczenie, z
 ## Wymagania wstępne
 
 - Zainstalowany Python 3.8 lub nowszy  
-- Pakiet `aspose.html` (`pip install aspose-html`)  
+- Pakiet `aspose.html` (`pip install aspose-html-net`)  
 - Podstawowa znajomość przepływu konwersji w Aspose.HTML  
 
 Te elementy są jedynymi zależnościami dla poniższych przykładów.
@@ -197,8 +193,6 @@ Gotowy, aby dowiedzieć się więcej? Spróbuj połączyć limit głębokości z
 --- 
 
 *Obraz ilustrujący ustawienie limitu głębokości (opcjonalnie):*  
-![Zrzut ekranu pokazujący ustawienie limitu zagnieżdżonych zasobów w Pythonie](placeholder.png "limit głębokości zagnieżdżonych zasobów")
-
 
 ## Co powinieneś nauczyć się dalej?
 
@@ -207,8 +201,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Niestandardowy obsługiwacz zasobów w Aspose HTML – przewodnik zapisu do strumienia](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Jak zapisać HTML w C# – kompletny przewodnik z użyciem niestandardowego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Obsługa komunikatów i sieci w Aspose.HTML dla Javy](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

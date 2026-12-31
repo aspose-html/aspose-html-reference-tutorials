@@ -33,10 +33,6 @@ title: Python으로 EPUB을 PDF로 변환하기 – 완전 가이드
 url: /ko/python/general/convert-epub-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 EPUB을 PDF로 변환하기 – 완전 가이드
 
 수십 개의 커맨드‑라인 도구를 뒤적거리지 않고 **EPUB을 PDF로 변환하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 디지털 라이브러리를 구축하거나, 보고서 생성을 자동화하거나, 좋아하는 전자책을 백업하는 등 많은 프로젝트에서 *EPUB을 PDF로 변환*할 수 있으면 수작업 시간을 크게 절감할 수 있습니다.
@@ -71,7 +67,7 @@ Aspose 사용 경험은 필요 없으며, Python 기본 문법과 파일 I/O만 
 
 ```bash
 # Install the package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **팁:** 가상 환경(virtual environment) 안에서 작업한다면(강력히 권장) 먼저 활성화하세요. 이렇게 하면 프로젝트 의존성이 격리되고 향후 업그레이드가 쉬워집니다.
@@ -271,8 +267,3 @@ Python으로 Aspose.HTML을 이용해 **EPUB을 PDF로 변환**하는 전체 과
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [How to Convert EPUB to PNG using Aspose.HTML for Java](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Spara HTML som zip med en anpassad resurshanterare – steg‑för‑steg
 url: /sv/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spara html som zip – Komplett handledning
 
 Har du någonsin behövt **spara html som zip** så att du kan leverera en hel sida med dess bilder, CSS och skript i ett prydligt paket? Kanske bygger du en crawler som arkiverar artiklar, eller så vill du bara ha en snabb “ladda ner html som zip”-knapp för dina användare. Oavsett så undrar du förmodligen hur du gör det utan att skriva en miljon rader med fil‑IO‑kod.
@@ -233,8 +229,3 @@ Feel free to experiment—store streams to disk, cloud storage, or even a databa
 *Bildens alt‑text:* **diagram för spara html som zip arbetsflöde**
 
 If you found this tutorial helpful, drop a comment, share it with a teammate, or star the repo where you keep your utility scripts. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

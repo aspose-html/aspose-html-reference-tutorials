@@ -58,10 +58,6 @@ title: Como carregar documento HTML com streaming em Python
 url: /pt/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como carregar documento html com streaming em Python
 
 Se você precisar **load html document** arquivos que têm várias centenas de megabytes ou mais, rapidamente encontrará problemas de uso de memória. Este guia mostra uma solução completa, pronta‑para‑executar que usa **HTML streaming** para manter o consumo de memória baixo enquanto ainda oferece acesso total ao conteúdo do documento.
@@ -71,7 +67,7 @@ Você aprenderá como configurar `HtmlSaveOptions`, habilitar streaming e salvar
 ## Pré-requisitos
 
 * Python 3.8 ou mais recente instalado.
-* A biblioteca `aspose.html` (`pip install aspose-html`) – ela fornece `HTMLDocument` e `HtmlSaveOptions`.
+* A biblioteca `aspose.html` (`pip install aspose-html-net`) – ela fornece `HTMLDocument` e `HtmlSaveOptions`.
 * Um diretório que contém o arquivo HTML grande com o qual você deseja trabalhar (por exemplo, `large.html`).
 
 Esses requisitos são mínimos, para que você possa focar na lógica central de carregar um documento HTML de forma eficiente.
@@ -229,8 +225,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

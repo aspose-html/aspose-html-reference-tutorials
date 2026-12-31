@@ -42,10 +42,6 @@ title: Python के साथ HTML हेडिंग्स में प्र
 url: /hi/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ HTML शीर्षकों में प्रीफ़िक्स जोड़ना – पूर्ण ट्यूटोरियल
 
 HTML शीर्षकों में प्रीफ़िक्स जोड़ने के लिए Python का उपयोग करना अक्सर आवश्यक होता है जब आप ऐसी साइट का रख‑रखाव करते हैं जो बार‑बार अपडेट होती रहती है। इस गाइड में हम कई शीर्षकों का चयन, HTML शीर्षकों (टाइटल) को बदलना, और संशोधित HTML को सहेजना—बिना एडिटर छोड़े—का पूरा प्रोसेस देखेंगे।  
@@ -268,8 +264,3 @@ for html_path in source_dir.glob("*.html"):
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

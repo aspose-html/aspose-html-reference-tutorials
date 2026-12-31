@@ -23,10 +23,6 @@ title: Ustaw rozmiar strony PDF w Javie – Kompletny przewodnik HTML do PDF
 url: /pl/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw rozmiar strony PDF w Javie – Kompletny przewodnik HTML do PDF
 
 Kiedykolwiek potrzebowałeś **ustawić rozmiar strony PDF** przy konwertowaniu pliku HTML na PDF przy użyciu Javy? Nie jesteś sam. Większość programistów napotyka ten sam problem: domyślne wymiary strony nie pasują do układu zaprojektowanego w przeglądarce, a wynik wygląda ściśnięcie lub wychodzi poza granice.
@@ -227,8 +223,3 @@ Co dalej? Spróbuj zmienić rozmiar strony na `Letter`, poeksperymentuj z własn
 Masz więcej pytań o **konwersję pliku html do pdf**, albo chcesz zobaczyć, jak osadzić czcionki? Zostaw komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania! 
 
 ![Diagram przedstawiający przepływ konwersji z ustawionym rozmiarem strony pdf](/images/set-pdf-page-size.png "przykład ustawienia rozmiaru pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

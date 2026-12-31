@@ -32,10 +32,9 @@ schemas:
   - answer: Set `md_options.git = False` and optionally adjust `md_options.export_images_as_base64`
       or `md_options.table_style` to match GitHub’s expectations.
     question: I need a GitHub‑style markdown instead of GitLab.
-  - answer: 'Wrap the `convert_docx_to_markdown` call in a `for` loop that iterates
-      over `Path.glob(''*.docx'')`. The function already prints a concise success
-      message, making it easy to spot failures. ## Conclusion You now have a solid,
-      production‑ready method to **convert docx to markdown** using Python. By leve'
+  - answer: Wrap the `convert_docx_to_markdown` call in a `for` loop that iterates
+      over `Path.glob('*.docx')`. The function already prints a concise success message,
+      making it easy to spot failures.
     question: How do I handle multiple Word files in a folder?
   type: FAQPage
 tags:
@@ -46,10 +45,6 @@ tags:
 title: PythonでdocxをMarkdownに変換する – 完全ステップバイステップガイド
 url: /ja/python/general/convert-docx-to-markdown-with-python-complete-step-by-step-g/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Pythonでdocxをmarkdownに変換する – 完全ステップバイステップガイド
 
@@ -238,8 +233,3 @@ Happy coding, and may your markdown always render cleanly!
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

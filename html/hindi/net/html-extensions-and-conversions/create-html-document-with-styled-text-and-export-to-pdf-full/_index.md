@@ -25,10 +25,6 @@ title: स्टाइल किए गए टेक्स्ट के सा�
 url: /hi/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्टाइल्ड टेक्स्ट के साथ HTML दस्तावेज़ बनाएं और PDF में निर्यात करें
 
 क्या आपको कभी **create HTML document** तुरंत बनाकर उसे PDF में बदलने की ज़रूरत पड़ी है बिना अपने C# कोड से बाहर निकले? शायद आप एक रिपोर्टिंग इंजन, एक इनवॉइस जेनरेटर बना रहे हैं, या उपयोगकर्ताओं के लिए सिर्फ एक त्वरित‑देख पूर्वावलोकन बना रहे हैं। अच्छी खबर यह है कि आप इसे कुछ ही लाइनों में Aspose.HTML का उपयोग करके कर सकते हैं, और आपको फ़ॉन्ट फ़ैमिली, फ़ॉन्ट साइज, और यहाँ तक कि बोल्ड‑इटैलिक स्टाइलिंग पर पूरी नियंत्रण मिलेगा।
@@ -187,8 +183,3 @@ class Program
 - यदि आपको अभिलेखीय‑ग्रेड दस्तावेज़ चाहिए तो PDF/A अनुपालन का अन्वेषण करें।  
 
 फ़ॉन्ट, साइज, या रंगों को बदलने में संकोच न करें—प्रोग्रामेटिक रूप से आप जो भी जनरेट कर सकते हैं उसकी कोई सीमा नहीं है। कोडिंग का आनंद लें, और आपके PDFs हमेशा वैसा ही रेंडर हों जैसा आप कल्पना करते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Trình xử lý tài nguyên tùy chỉnh trong C# – Hướng dẫn chu
 url: /vi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Chuyển đổi HTML sang ZIP trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **custom resource handler** từ HTML thô trực tiếp thành một tệp ZIP? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần gói một trang HTML cùng các tài nguyên của nó mà không làm bám đọng các tệp tạm thời trên đĩa. Tin tốt là gì? Với Aspose.HTML, bạn có thể thực hiện mọi thứ trong bộ nhớ, và bí quyết nằm ở một custom resource handler.
@@ -235,10 +231,3 @@ Mô hình này có thể mở rộng: thay thế `MemoryStream` trong bộ nhớ
 Sẵn sàng cho bước tiếp theo? Hãy thử nhúng CSS và hình ảnh vào HTML của bạn, thử nghiệm tải tài nguyên từ xa, hoặc tích hợp quy trình này vào một Azure Function trả về ZIP theo yêu cầu. Chúc lập trình vui vẻ!
 
 --- 
-
-![luồng công việc của bộ xử lý tài nguyên tùy chỉnh](https://example.com/placeholder-image.png "luồng công việc của bộ xử lý tài nguyên tùy chỉnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

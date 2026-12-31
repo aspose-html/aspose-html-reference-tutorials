@@ -24,10 +24,6 @@ title: Java'da async JavaScript çalıştırma – Tam Adım Adım Rehber
 url: /tr/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da async javascript çalıştırma – Tam Adım‑Adım Kılavuz
 
 Hiç **async javascript**'i bir Java uygulamasından çalıştırmanız gerekti ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz; birçok geliştirici sunucu‑tarafı Java ile istemci‑tarafı script'leri birleştirmeye çalışırken bu engelle karşılaşıyor. İyi haber şu ki Aspose.HTML ile tam bir `fetch` çağrısı yapabilir, yerel bir JSON dosyasını okuyabilir ve sonucu Java kodunuza geri alabilirsiniz—tarayıcı gerekmez.
@@ -200,8 +196,6 @@ public class JsExecution {
 
 ## Görsel Genel Bakış  
 
-![async javascript sonucu ekran görüntüsü](https://example.com/placeholder.png "async javascript konsol çıktısı")
-
 *Görsel alt metni:* **async javascript** konsol çıktısı, çekilen başlığı gösterir.
 
 ## Sonuç  
@@ -217,8 +211,3 @@ Sonraki adımlarda şunları keşfedebilirsiniz:
 Bu uzantıların tümü hâlâ HTML yükleme, JSON okuma ve JavaScript fetch çalıştırma temel fikirleri etrafında döner—dolayısıyla daha derin deneyler için zaten hazır durumdasınız.
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

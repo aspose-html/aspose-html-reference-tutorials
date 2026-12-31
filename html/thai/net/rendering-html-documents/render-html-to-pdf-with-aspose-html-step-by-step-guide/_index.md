@@ -22,10 +22,6 @@ title: แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่
 url: /th/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัยไหมว่า **render HTML to PDF** โดยไม่ต้องต่อสู้กับเบราว์เซอร์แบบ headless หรือบริการของบุคคลที่สามที่ไม่น่าเชื่อถือ? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องการวิธีที่เชื่อถือได้ในการแปลง HTML ที่มีสไตล์ให้เป็น PDF ที่คมชัด โดยเฉพาะเมื่อผลลัพธ์ต้องดูเหมือนหน้าเว็บอย่างแม่นยำ.
@@ -177,8 +173,6 @@ class FontStyleDemo
 
 เมื่อรันโปรแกรม จะสร้างไฟล์ชื่อ `styled.pdf` บนเดสก์ท็อปของคุณ การเปิดไฟล์นี้ควรแสดงหน้าเดียวที่มีข้อความ **Hello, Aspose.HTML!** ขนาด 24 px ตัวเอียง Arial—ตรงตามที่ CSS กำหนด.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## คำถามที่พบบ่อยและกรณีขอบ
 
 ### ฉันสามารถใช้ฟอนต์ภายนอกได้หรือไม่?
@@ -217,8 +211,3 @@ htmlDoc.Save(outputPath, options);
 ลองทดลองทำสิ่งต่าง ๆ ทำให้เกิดข้อผิดพลาดแล้วแก้ไข—นี่คือวิธีที่คุณจะเชี่ยวชาญการสร้าง PDF อย่างแท้จริง. หากเจอปัญหาใด ๆ คอมเมนต์หรือดูเอกสาร Aspose.HTML เพื่อรายละเอียด API เพิ่มเติม.
 
 **ขอให้เขียนโค้ดอย่างสนุกสนาน และเพลิดเพลินกับการแปลง HTML ของคุณให้เป็น PDF ที่สวยงาม!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

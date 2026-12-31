@@ -22,10 +22,6 @@ title: C#で文字列からHTMLを作成する – ステップバイステッ�
 url: /ja/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で文字列から HTML を作成する – ステップバイステップ ガイド
 
 .NET アプリで **create HTML from string** が必要になったことはありませんか？ 動的ページやメール本文、PDF 用のマークアップをその場で生成したいときに、多くの開発者がこの壁にぶつかります。朗報です！ Aspose.HTML を使えば、生の文字列を完全な HTML ドキュメントに変換し、保存方法を細かく指定でき、結果を直接メモリストリームに流し込むこともできます。このチュートリアルでは、**how to save HTML**、**convert HTML to stream**、そして `HtmlSaveOptions` を使った **custom resource handler** の組み込みまで、全工程を解説します。
@@ -40,8 +36,6 @@ url: /ja/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 - Visual Studio、Rider、またはお好みのエディタ。
 
 以上です。追加のサービスや外部ファイルは不要、コードだけで完結します。
-
-![文字列から HTML を作成し、保存し、ストリームに流す流れを示す図](placeholder-image.png "Create HTML from string flow diagram")
 
 ## Step 1 – プロジェクトを作成し Aspose.HTML をインストール
 
@@ -215,8 +209,3 @@ A: できます。`saveOptions.EmbeddedResources = true;` と設定すれば、C
 ### TL;DR
 
 C# で **create HTML from string** を行い、**how to save HTML** を制御し、**convert HTML to stream** を実現し、`Aspose.HtmlSaving.HtmlSaveOptions` を介して **custom resource handler** を組み込む方法が分かりました。コードはそのまま実行可能で、解説は「何を」だけでなく「なぜ」もカバーしています。実務でのエッジケースに備えるヒントも満載です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

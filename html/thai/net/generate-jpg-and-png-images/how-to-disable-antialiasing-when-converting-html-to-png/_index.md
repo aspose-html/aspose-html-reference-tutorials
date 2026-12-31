@@ -22,10 +22,6 @@ title: วิธีปิดการทำแอนตี้เอเลีย�
 url: /th/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปิดการทำ Antialiasing เมื่อแปลง HTML เป็น PNG
 
 เคยสงสัย **วิธีปิดการทำ antialiasing** เพื่อให้การแปลง HTML‑to‑PNG ของคุณดูเหมือนกับโค้ดต้นฉบับจริง ๆ หรือไม่? บางทีคุณอาจกำลังสร้างตัวสร้าง thumbnail สำหรับคอมโพเนนต์ UI และขอบที่เบลอทำให้ความคมชัดลดลง คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้อง **แปลง HTML เป็น PNG** เพื่อให้ได้ภาพหน้าจอที่ pixel‑perfect
@@ -229,8 +225,3 @@ namespace HtmlToPngDemo
 หากต้องการก้าวต่อไป, ลองทดลองกับฟอร์แมตภาพต่าง ๆ (JPEG, BMP), สำรวจเทคนิคการสเกลจากเวกเตอร์เป็น raster, หรือรวมโค้ดสั้นนี้เข้าไปในเว็บเซอร์วิสที่สร้าง thumbnail แบบเรียลไทม์. หลักการเดียวกันใช้ได้ไม่ว่าคุณจะสร้างเครื่องมือสร้างเอกสาร, เครื่องมือทดสอบการถดถอยภาพ, หรือเครื่องมือส่งออกแผนภูมิกระจาย
 
 มีคำถามเพิ่มเติมเกี่ยวกับปัญหาการเรนเดอร์หรือฟีเจอร์ของ Aspose.HTML? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

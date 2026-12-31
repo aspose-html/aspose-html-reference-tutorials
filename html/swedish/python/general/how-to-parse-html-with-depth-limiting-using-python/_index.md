@@ -47,10 +47,6 @@ title: Hur man parsar HTML med djupbegränsning i Python
 url: /sv/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man analyserar HTML med djupbegränsning i Python
 
 Om du behöver **hur man analyserar html** från en stor rapport är första steget att läsa in HTML‑dokumentet med ett skyddsnät som stoppar djup nästling. Denna handledning visar hur du laddar ett HTML‑dokument, sätter ett maximalt hanteringsdjup och **förhindrar oändlig rekursion** när resurser refererar varandra.
@@ -212,17 +208,10 @@ Att utforska dessa ämnen fördjupar din förmåga att **ladda html document**�
 
 Genom att följa den här guiden vet du nu **hur man analyserar html** på ett säkert sätt, hur du **laddar html document** med en anpassad djupbegränsning, och hur du **förhindrar oändlig rekursion** i alla rekursiva traversaler. Applicera mönstret i dina egna projekt och justera djupinställningen efter komplexiteten i dina källfiler. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

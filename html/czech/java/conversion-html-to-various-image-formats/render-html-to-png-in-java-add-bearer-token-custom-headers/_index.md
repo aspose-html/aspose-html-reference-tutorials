@@ -25,10 +25,6 @@ title: Vykreslit HTML do PNG v Javě – Přidat Bearer token a vlastní hlavič
 url: /cs/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PNG v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **renderovat HTML do PNG** v Javě a zároveň pracovat s chráněným koncovým bodem? S Aspose.HTML můžete načíst zabezpečenou stránku, **přidat bearer token** a **uložit HTML jako PNG** — vše během několika řádků kódu.  
@@ -165,8 +161,3 @@ Prošli jsme celý workflow pro **renderování HTML do PNG** v Javě, od **při
 Klidně upravte mapu hlaviček, vyměňte poskytovatele tokenu nebo integrujte kód do většího mikroservisu. Možnosti jsou prakticky neomezené a základní vzor — **použijte vlastní hlavičky, načtěte dokument, konvertujte do PNG** — zůstává stejný.
 
 Šťastné programování a ať jsou vaše screenshoty vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

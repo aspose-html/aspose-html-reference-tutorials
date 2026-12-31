@@ -23,10 +23,6 @@ title: single file html – Zapisz stronę internetową jako jeden plik HTML w C
 url: /pl/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Zapisz stronę internetową jako jeden plik HTML w C#
 
 Czy kiedykolwiek potrzebowałeś **single file html**, który możesz wkleić do e‑maila lub osadzić w raporcie, nie musząc szukać zewnętrznych zasobów? Nie jesteś jedyny. Większość przeglądarek dzieli stronę na HTML, CSS, obrazy i czcionki, co utrudnia udostępnianie. Na szczęście, dzięki Aspose.Html możesz załadować stronę z URL, wstawić wszystkie CSS i obrazy bezpośrednio do kodu i zapisać wynik w jednym pliku — wszystko w kilku linijkach C#.
@@ -221,8 +217,3 @@ To podstawowy przepływ konwersji dowolnej dostępnej strony w przenośny, samod
 - Zbadaj opcje renderowania PDF lub obrazu w Aspose.Html, jeśli potrzebny jest format nie‑HTML.
 
 Happy coding, and enjoy the simplicity of a true **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

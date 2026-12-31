@@ -32,10 +32,6 @@ title: JavaでHTMLレンダリング用のサンドボックス環境を作成�
 url: /ja/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLレンダリング用サンドボックス環境を作成する方法
 
 Webページをレンダリングするために **サンドボックス環境を作成** する必要がある場合、本ガイドが具体的な手順を示します。最後まで読むと、**ビューポートサイズを設定** し、任意のローカルHTMLファイルを読み込み、レンダリングプロセスをアプリケーションの他の部分から分離できるようになります。
@@ -194,8 +190,3 @@ Rendered image size: 1024×768
 - [サンドボックスの使用方法 – ユーザーエージェントの設定とビューポートサイズの取得](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Aspose サンドボックス Java の作成方法 – 完全ガイド](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [HTML を PDF に変換するためのサンドボックス使用方法（Java） – ステップバイステップガイド](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

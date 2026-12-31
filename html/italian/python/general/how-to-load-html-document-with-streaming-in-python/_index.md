@@ -59,10 +59,6 @@ title: Come caricare un documento HTML in streaming con Python
 url: /it/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare un documento html con streaming in Python
 
 Se hai bisogno di **load html document** file che sono di diverse centinaia di megabyte o più grandi, ti imbatterai rapidamente in problemi di utilizzo della memoria. Questa guida ti mostra una soluzione completa, pronta all'uso, che utilizza **HTML streaming** per mantenere basso il consumo di memoria pur fornendoti pieno accesso al contenuto del documento.
@@ -72,7 +68,7 @@ Imparerai come configurare `HtmlSaveOptions`, abilitare lo streaming e salvare i
 ## Prerequisiti
 
 * Python 3.8 o versioni successive installato.  
-* La libreria `aspose.html` (`pip install aspose-html`) – fornisce `HTMLDocument` e `HtmlSaveOptions`.  
+* La libreria `aspose.html` (`pip install aspose-html-net`) – fornisce `HTMLDocument` e `HtmlSaveOptions`.  
 * Una directory che contiene il file HTML grande con cui vuoi lavorare (ad es., `large.html`).  
 
 Questi requisiti sono minimi, così puoi concentrarti sulla logica di base per caricare un documento HTML in modo efficiente.
@@ -230,8 +226,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Caricare documento HTML Java – Guida completa con XPath e CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Caricare HTML usando URL in .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Come abilitare JavaScript in Aspose HTML – Caricare HTML e ottenere testo](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

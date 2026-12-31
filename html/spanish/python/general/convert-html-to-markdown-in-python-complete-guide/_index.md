@@ -60,10 +60,6 @@ title: Convertir HTML a Markdown en Python – Guía completa
 url: /es/python/general/convert-html-to-markdown-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a Markdown en Python – Guía completa
 
 ¿Alguna vez te has preguntado cómo **convertir HTML a Markdown** sin perder imágenes o estilos? No eres el único. Ya sea que estés migrando un blog, generando documentación o simplemente necesites una versión limpia en Markdown de una página web, lograr una conversión correcta es fundamental.  
@@ -93,7 +89,7 @@ Lo primero es obtener la biblioteca Aspose.HTML que impulsa el motor de conversi
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Mantén tus dependencias en un `requirements.txt` para que puedas recrear el entorno más adelante:
@@ -249,17 +245,10 @@ Siéntete libre de ajustar las opciones: desactivar la incrustación de imágene
 
 ¿Tienes preguntas o encuentras un caso límite? Deja un comentario abajo, ¡y feliz codificación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

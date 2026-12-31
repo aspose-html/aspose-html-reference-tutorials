@@ -33,10 +33,6 @@ title: Maak PNG van HTML met Aspose.HTML – Volledige C#-gids
 url: /nl/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG maken vanuit HTML met Aspise.HTML – Volledige C# Gids
 
 Moet je **PNG maken vanuit HTML** in een .NET‑project? Je bent niet de enige—veel ontwikkelaars lopen tegen dit exacte obstakel aan wanneer ze snel een momentopname van een webpagina nodig hebben voor rapporten, miniaturen of e‑mail‑voorbeelden.  
@@ -232,14 +228,8 @@ Voer het programma uit (`dotnet run`) en je ziet de PNG verschijnen in je projec
 - **Dynamische afmetingen:** Gebruik `document.Body.GetBoundingClientRect()` om de natuurlijke hoogte van de inhoud te berekenen en die afmetingen vervolgens terug te voeren naar `ImageRenderingOptions`.
 - **Lettertypen insluiten:** Laad aangepaste web‑fonts in een `MemoryStream` en wijs ze toe via `@font-face`‑regels
 
-
 ## Wat moet je hierna leren?
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

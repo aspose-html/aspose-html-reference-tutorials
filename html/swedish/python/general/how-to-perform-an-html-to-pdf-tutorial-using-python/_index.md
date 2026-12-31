@@ -35,10 +35,6 @@ title: Hur man gör en HTML‑till‑PDF‑handledning med Python
 url: /sv/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför en html till pdf handledning med Python
 
 Om du behöver en **html to pdf tutorial**, visar den här guiden exakt hur du genererar en PDF från HTML med bara några rader Python‑kod. Oavsett om du automatiserar rapportgenerering eller exporterar webbinnehåll för offline‑läsning, gör Aspose.HTML‑biblioteket konverteringen smärtfri.
@@ -59,7 +55,7 @@ I den här handledningen kommer du att lära dig hur du sätter upp miljön, skr
 Öppna en terminal och kör följande kommando:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html`‑wheeln innehåller de inhemska biblioteken som behövs för rendering av hög kvalitet, så inga ytterligare systemberoenden krävs.
@@ -117,8 +113,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 ```
 
 Öppna `output.pdf` med någon PDF‑visare. Dokumentet bör se identiskt ut med den ursprungliga HTML‑sidan, inklusive typsnitt, bilder och grundläggande CSS‑formatering.
-
-![Förhandsgranskning av genererad PDF](https://example.com/images/pdf-preview.png "Skärmbild av genererad PDF från HTML med Python"){: .center-image alt="Skärmbild av en PDF genererad från en HTML‑fil med Python"}
 
 ## Steg 4: Anpassa konverteringen (valfritt)
 
@@ -252,8 +246,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig steg‑för‑steg‑guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
 - [Hur man konverterar HTML till PDF i Java – Med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

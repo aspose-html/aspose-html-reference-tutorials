@@ -23,10 +23,6 @@ title: HTML dokumentum string létrehozása és fájlba renderelése – C# útm
 url: /hu/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Dokumentum String Létrehozása és Fájlba Renderelés – C# Útmutató
 
 Valaha is szükséged volt **create html document string**-re menet közben, és azon tűnődtél, hogyan lehet belőle egy valódi fájlt kapni? Nem vagy egyedül. Sok web‑automatizálási vagy jelentés‑generálási helyzetben egy apró HTML részlettel kezdünk, majd **render html to file**-ra van szükség, hogy a böngészők, e‑mail kliensek vagy a downstream szolgáltatások fel tudják használni.  
@@ -271,8 +267,3 @@ A `result.html` bármely böngészőben történő megnyitása megjeleníti a st
 
 - **A `MemoryResourceHandler` szálbiztos?**  
   Nem. Egyetlen szálas forgatókönyvekre készült. Párhuzamos rendereléshez minden szálnak külön handler‑t kell példányosítani.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML'den PDF Oluşturma – C# Adım Adım Kılavuz
 url: /tr/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF Oluştur – C# Adım‑Adım Kılavuzu
 
 HTML'den **PDF oluşturmanız** gerektiğinde, keskin tipografi ve sayfa boyutları üzerinde tam kontrol sağlayacak kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Birçok web‑to‑document işlem hattında en büyük sorun, oluşturulan PDF'nin tarayıcı görünümüyle tam olarak aynı görünmesini sağlamaktır—özellikle Linux'ta hinting'in metin netliğini artırıp azaltabildiği durumlarda.  
@@ -187,8 +183,3 @@ Sonraki adım olarak, CSS `@page` ile başlık/altbilgi eklemeyi, etkileşimli P
 Denemek istediğiniz bir varyasyon var mı? Yorumlarda paylaşın ya da aşağıdaki GitHub gist'ine pull request gönderin. İyi kodlamalar ve keskin PDF'lerin tadını çıkarın!  
 
 ![HTML'den PDF Oluşturma örneği](image.png "HTML'den PDF Oluştur – işlenmiş çıktı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

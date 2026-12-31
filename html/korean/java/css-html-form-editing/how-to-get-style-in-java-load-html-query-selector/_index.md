@@ -23,10 +23,6 @@ title: Java에서 스타일을 가져오는 방법 – HTML 로드 및 쿼리 �
 url: /ko/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스타일 가져오기 – HTML 로드 및 쿼리 셀렉터 사용
 
 HTML을 Java로 파싱할 때 **요소의 스타일을 가져오는 방법**이 궁금하셨나요? 스크래퍼를 만들거나, 테스트 도구를 개발하거나, 생성된 페이지에서 시각적 힌트를 확인해야 할 때가 있을 겁니다. 좋은 소식은 Aspose.HTML을 사용하면 이 작업이 아주 쉬워진다는 것입니다. 이번 튜토리얼에서는 HTML 문서를 로드하고, **쿼리 셀렉터 예제**를 사용한 뒤, `<div>` 요소의 **background-color 속성**을 읽는 과정을 단계별로 살펴보겠습니다. 마법이 아니라 복사‑붙여넣기만 하면 바로 실행할 수 있는 명확한 Java 코드입니다.
@@ -178,8 +174,3 @@ Computed background‑color: rgb(255, 87, 51)
 이제 **HTML 문서를 로드**하고, **쿼리 셀렉터 예제**를 실행한 뒤, **background-color 속성**을 추출하는 방법을 알게 되었습니다. 코드는 독립적이며 최신 JDK에서 실행 가능하고, 요소가 없거나 스타일이 정의되지 않은 경우도 우아하게 처리합니다. 여기서부터는 폰트 크기, 마진 등 다른 CSS 속성을 가져오거나, JavaScript 실행 후의 계산된 값을 얻는 등으로 확장할 수 있습니다(Aspose.HTML은 스크립트 평가도 지원합니다).
 
 한 번 실행해 보고, 선택자를 바꾸어 보면서 어떤 CSS 보물을 발견할 수 있는지 확인해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

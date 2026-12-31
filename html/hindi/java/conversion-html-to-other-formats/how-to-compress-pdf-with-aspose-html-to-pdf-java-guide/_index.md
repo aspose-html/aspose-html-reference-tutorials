@@ -22,10 +22,6 @@ title: Aspose HTML to PDF के साथ PDF को संपीड़ित �
 url: /hi/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to compress PDF with Aspose HTML to PDF – Java guide
 
 क्या आपने कभी **PDF को संकुचित** करने के बारे में सोचा है जब आप HTML पेज को PDF में बदलते हैं? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि रूपांतरण के बाद PDF का आकार बहुत बड़ा हो जाता है, विशेषकर मोबाइल‑फ़र्स्ट साइट्स में जहाँ बैंडविड्थ महत्वपूर्ण होती है। अच्छी खबर? Aspose.HTML for Java के साथ आप इन PDF को छोटा कर सकते हैं — और आप कस्टम‑साइज़ डिवाइस की तरह पेज को रेंडर करने के लिए कनवर्टर को भी बता सकते हैं।
@@ -193,10 +189,6 @@ A: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` before c
 
 ## Visual overview
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram showing the conversion pipeline from HTML → Sandbox (custom screen) → PDF options (compress) → Output PDF")
-
-*Alt text includes the primary keyword to satisfy SEO requirements.*
-
 ## Conclusion
 
 हमने **PDF को संकुचित** करने के तरीके को कवर किया, Java में **HTML को PDF में बदलने** की पूरी वर्कफ़्लो Aspose.HTML के साथ दिखायी, और **कस्टम स्क्रीन** सेट करने का तरीका बताया जिससे मोबाइल‑फ़्रेंडली लेआउट बनता है। ऊपर दिया गया पूरा कोड स्निपेट रन करने के लिए तैयार है, और प्रत्येक लाइन के पीछे का “क्यों” समझाने वाले विवरण आपको अपने प्रोजेक्ट्स में इसे अनुकूलित करने में मदद करेंगे।
@@ -204,8 +196,3 @@ A: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` before c
 अगला कदम? विभिन्न स्क्रीन साइज के साथ प्रयोग करें, `setImageQuality` को ट्यून करके और अधिक कॉम्प्रेशन प्राप्त करें, या रूपांतरण को PDF साइनिंग स्टेप के साथ चेन करें। आप Aspose के अन्य आउटपुट फॉर्मैट्स (जैसे DOCX या PNG) को भी इसी सैंडबॉक्स तकनीक से एक्सप्लोर कर सकते हैं।
 
 Happy coding, and enjoy those leaner PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

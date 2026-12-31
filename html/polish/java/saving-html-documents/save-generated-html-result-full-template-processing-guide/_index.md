@@ -58,10 +58,6 @@ title: Zapisz wygenerowany wynik HTML – Pełny przewodnik przetwarzania szablo
 url: /pl/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz wygenerowany wynik HTML – Przewodnik pełnego przetwarzania szablonu
 
 Zastanawiałeś się kiedyś, jak **zapisać wygenerowany wynik HTML** bez wyrywania sobie włosów? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz generator statycznych stron, silnik szablonów e‑mailowych, czy po prostu potrzebujesz wyrzucić trochę danych na ładnie sformatowaną stronę, kroki są zaskakująco proste, gdy je rozłożymy na czynniki pierwsze.
@@ -275,8 +271,3 @@ Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

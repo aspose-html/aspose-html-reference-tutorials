@@ -23,10 +23,6 @@ title: カスタムリソースハンドラ – C#でウェブページをZIPに
 url: /ja/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムリソースハンドラ – C#でウェブページをZIPに変換
 
 ライブページを取得し、すべてのアセットを 1 つの ZIP ファイルにまとめる **カスタムリソースハンドラ** が必要になったことはありませんか？マーケティング用ランディングページをアーカイブしたり、ヘルプ記事のオフラインコピーを配布したりしたいときに、よくあるシナリオです。良いニュースは、Aspose.HTML を使えば **convert URL to zip** を数行の C# で実現でき、外部ツールや手動での ZIP 作成は不要です。
@@ -269,8 +265,3 @@ class Program
 ## まとめ
 
 ここでは **custom resource handler** を使って、任意のライブ URL を整然とした ZIP パッケージに変換する方法を示しました。実質的に **download webpage zip** ユーティリティを数行の C# で構築できるわけです。アプローチは
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

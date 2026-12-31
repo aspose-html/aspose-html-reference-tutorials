@@ -22,10 +22,6 @@ title: Vytvořit obrázek z HTML – krok za krokem průvodce C#
 url: /cs/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření obrázku z HTML – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **create image from HTML**, ale nebyli jste si jisti, kterou API volání použít? Nejste sami — mnoho vývojářů narazí na stejnou překážku, když potřebují PNG snímek malého úryvku textu pro miniaturu nebo vodoznak PDF. Dobrou zprávou je, že s Aspose.Html to můžete udělat během několika řádků a zároveň se naučíte, jak **nastavit velikost obrázku**, **renderovat HTML do PNG** a **povolit font hinting** pro krystalicky čisté výsledky.
@@ -238,8 +234,3 @@ Pokud se vám tento tutoriál líbil, sdílejte ho, zanechte komentář s vlastn
 <img src="output/hinted.png" alt="create image from html example showing tiny text rendered with font hinting">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

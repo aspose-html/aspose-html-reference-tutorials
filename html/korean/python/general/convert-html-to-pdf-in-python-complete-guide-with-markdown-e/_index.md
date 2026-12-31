@@ -35,10 +35,6 @@ title: Python에서 HTML을 PDF로 변환하기 – 마크다운 내보내기까
 url: /ko/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 PDF로 변환 – Markdown 내보내기까지 완전 가이드
 
 HTML을 **Python에서 PDF로 변환**해야 한다면, 이 튜토리얼에서 바로 실행 가능한 솔루션을 제공합니다. 또한 Aspose.HTML 라이브러리를 사용해 **HTML을 PDF로 저장**하고 **HTML을 Markdown으로 내보내는** 방법도 확인할 수 있어, 하나의 소스 파일에서 PDF 보고서와 버전 관리가 가능한 문서를 동시에 생성할 수 있습니다.
@@ -50,7 +46,7 @@ HTML을 **Python에서 PDF로 변환**해야 한다면, 이 튜토리얼에서 �
 시작하기 전에 다음이 준비되어 있는지 확인하세요.
 
 * Python 3.8 이상 설치
-* `aspose.html` 패키지 (`pip install aspose-html`) – .NET을 통해 제공되는 공식 Aspose.HTML SDK
+* `aspose.html` 패키지 (`pip install aspose-html-net`) – .NET을 통해 제공되는 공식 Aspose.HTML SDK
 * 유효한 Aspose.HTML 라이선스 파일 (평가 모드에서는 선택 사항)  
 * 변환하려는 HTML 파일 (`large_page.html`)
 
@@ -62,7 +58,7 @@ HTML을 **Python에서 PDF로 변환**해야 한다면, 이 튜토리얼에서 �
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -231,7 +227,6 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -239,8 +234,3 @@ Markdown generated: YOUR_DIRECTORY/large_page.md
 - [Aspose.HTML로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [Aspose.HTML를 이용한 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

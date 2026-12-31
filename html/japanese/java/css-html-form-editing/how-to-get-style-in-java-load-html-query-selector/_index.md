@@ -23,10 +23,6 @@ title: how to get style in Java – load HTML & query selector
 url: /ja/java/css-html-form-editing/how-to-get-style-in-java-load-html-query-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java でスタイルを取得する方法 – HTML の読み込みとクエリセレクタ
 
 HTML を Java でパースするときに、要素の **スタイルを取得する方法** が気になったことはありませんか？ スクレイパーやテストツールを作っている場合、あるいは生成されたページの視覚的な手がかりを確認したいだけの場合でも、Aspose.HTML があれば簡単に実現できます。このチュートリアルでは、HTML ドキュメントの読み込み、**クエリセレクタの例** の使用、そして `<div>` 要素の **background-color プロパティ** の取得までを順を追って解説します。魔法はありません、コピー＆ペーストしてすぐに実行できるシンプルな Java コードです。
@@ -178,8 +174,3 @@ Computed background‑color: rgb(255, 87, 51)
 これで **HTML ドキュメントを読み込んで** Aspose.HTML を使い、**クエリセレクタの例** を実行し、**background-color プロパティ** を抽出する方法が分かりました。コードは自己完結型で、最新の JDK 上で動作し、要素が見つからない場合やスタイルが未定義の場合にも安全に対処できます。ここからはフォントサイズやマージン、さらには JavaScript 実行後の計算値取得（Aspose.HTML はスクリプト評価もサポート）へと応用範囲を広げられます。
 
 ぜひ試してみて、セレクタを調整しながら他の CSS の宝石を見つけてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

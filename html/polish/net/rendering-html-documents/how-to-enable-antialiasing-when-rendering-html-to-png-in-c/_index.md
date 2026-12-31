@@ -24,10 +24,6 @@ title: Jak włączyć antyaliasing przy renderowaniu HTML do PNG w C#
 url: /pl/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć antyaliasing przy renderowaniu HTML do PNG w C#
 
 Zastanawiałeś się kiedyś **jak włączyć antyaliasing**, gdy zamieniasz stronę internetową w bitmapę? To częsta przeszkoda dla każdego, kto próbował generować ostre zrzuty ekranu z HTML na Linuxie lub Windowsie. W tym przewodniku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który renderuje HTML do PNG z wygładzonymi krawędziami i hintingiem tekstu przy użyciu biblioteki Aspose.HTML.
@@ -159,8 +155,6 @@ Blok kodu na początku już realizuje te pięć kroków, więc możesz go skopio
 
 Po uruchomieniu programu powinieneś zobaczyć plik o nazwie `hinted.png` w folderze projektu. Obraz będzie miał wymiary 800 × 200 px, a zdanie *„Hinted text looks sharper on Linux.”* zostanie wyrenderowane w czystym, antyaliasowanym stylu. Porównaj go z wersją renderowaną z `UseAntialiasing = false`; różnica jest widoczna szczególnie przy ukośnych kreskach i małych rozmiarach czcionki.
 
-![Przykład włączenia antyaliasingu](placeholder.png)
-
 *Powyższy zrzut ekranu (placeholder) ilustruje wygładzone krawędzie, które uzyskasz, gdy włączysz antyaliasing i hinting.*
 
 ## Zakończenie
@@ -168,8 +162,3 @@ Po uruchomieniu programu powinieneś zobaczyć plik o nazwie `hinted.png` w fold
 Omówiliśmy **jak włączyć antyaliasing** przy renderowaniu HTML do PNG w C#, zademonstrowaliśmy **render html to png**, pokazaliśmy, jak **add paragraph to html**, oraz przeprowadziliśmy Cię przez **create html document c#** przy użyciu Aspose.HTML. Kompletny, uruchamialny przykład dowodzi, że możesz generować obrazy wysokiej jakości przy kilku linijkach kodu, a dodatkowe wskazówki rozwiązują typowe problemy, które mogą wystąpić na różnych platformach.
 
 Gotowy na kolejny krok? Spróbuj zamienić akapit na złożoną tabelę, poeksperymentuj z grafiką SVG lub zwiększ DPI dla wydruków. Ten sam wzorzec się sprawdza — utwórz dokument, skonfiguruj renderowanie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

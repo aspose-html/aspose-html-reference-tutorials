@@ -43,10 +43,6 @@ title: HTML을 PDF로 변환 – 완전한 파이썬 가이드로 HTML을 PDF로
 url: /ko/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환 – 완전한 파이썬 가이드로 HTML을 PDF로 내보내기
 
 명령줄 도구와 씨름하지 않고 **HTML을 어떻게 변환**해서 깔끔한 PDF로 만들 수 있을지 궁금했나요? 당신만 그런 것이 아닙니다. 웹 기사 보관, 템플릿에서 청구서 생성, 혹은 클라이언트를 위한 보고서 패키징 등, *convert html to pdf* 작업은 생각보다 자주 등장합니다.
@@ -73,7 +69,7 @@ url: /ko/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-p
 Python에서 *convert html to pdf* 를 가장 쉽게 할 수 있는 방법은 **Aspose.HTML for Python via .NET** 패키지를 이용하는 것입니다. CSS, JavaScript, 이미지와 같은 외부 리소스까지 모두 처리해 줍니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **프로 팁:** 기업 프록시 뒤에 있다면 명령에 `--proxy http://your-proxy:port` 를 추가하세요.
@@ -153,8 +149,6 @@ print(f"✅ PDF created at: {output_path}")
 * `pdf_resources` 폴더에서 불러온 이미지가 올바르게 표시
 * 원본 HTML 페이지와 동일한 레이아웃 (여백, 헤더, 푸터 포함)
 
-![HTML을 PDF로 변환 결과 예시](https://example.com/images/pdf-screenshot.png "Python을 사용하여 HTML을 PDF로 변환한 결과")
-
 *Alt text:* *HTML을 PDF로 변환 결과 예시* – PDF 출력이 원본 HTML 옆에 표시됩니다.
 
 ---
@@ -225,8 +219,3 @@ merged.save("final_output.pdf")
 - [Aspose.HTML을 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/english/)
 - [Aspose.HTML for Java를 이용한 HTML to PDF 변환 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML을 사용한 .NET에서 HTML to PDF 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

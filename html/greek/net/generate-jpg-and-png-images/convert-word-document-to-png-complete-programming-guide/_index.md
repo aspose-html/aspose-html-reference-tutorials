@@ -37,10 +37,6 @@ title: Μετατροπή εγγράφου Word σε PNG – Πλήρης οδη
 url: /el/net/generate-jpg-and-png-images/convert-word-document-to-png-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή εγγράφου Word σε PNG – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **μετατρέψετε έγγραφο Word σε PNG** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη ή ρυθμίσεις να επιλέξετε; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης γραφείου χρειάζεστε μια ραστερ εικόνα ενός αρχείου `.docx` — ίσως για μικρογραφίες, ενσωματώσεις σε email ή γρήγορους οπτικούς ελέγχους. Τα καλά νέα είναι ότι με μερικές γραμμές C# μπορείτε επίσης να **αποθηκεύσετε έγγραφο Word ως PNG** χωρίς καμία χειροκίνητη παρέμβαση.
@@ -225,8 +221,3 @@ YOUR_DIRECTORY/page_3_antialiased.png
 - [μετατροπή docx σε png – δημιουργία αρχείου zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Πώς να ενεργοποιήσετε την Antialiasing κατά τη μετατροπή DOCX σε PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

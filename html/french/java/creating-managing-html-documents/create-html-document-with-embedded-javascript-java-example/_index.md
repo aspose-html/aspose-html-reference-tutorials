@@ -48,10 +48,6 @@ title: Créer un document HTML avec JavaScript intégré – Exemple Java
 url: /fr/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document HTML avec JavaScript intégré – Exemple Java
 
 Vous avez déjà eu besoin de **créer un document HTML** à partir de code Java et vous vous demandez comment intégrer du JavaScript à l'intérieur ? Dans ce guide, nous vous montrerons exactement cela, étape par étape, et vous obtiendrez un exemple fonctionnel de moteur de script qui affiche la valeur finale du compteur.  
@@ -218,8 +214,6 @@ Cela confirme que la logique **increment counter javascript** a fonctionné et q
 
 En assemblant le tout, voici la classe Java complète, prête à être exécutée :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -227,8 +221,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer des documents HTML vides dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Créer des documents HTML à partir d'une chaîne dans Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Enregistrer un document HTML dans Aspose.HTML pour Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

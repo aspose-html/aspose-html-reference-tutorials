@@ -22,10 +22,6 @@ title: إنشاء صورة من HTML باستخدام Aspose.HTML – دليل �
 url: /ar/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة من HTML باستخدام Aspose.HTML – دليل خطوة‑بخطوة كامل
 
 هل احتجت يوماً إلى **إنشاء صورة من HTML** لكن لم تكن متأكدًا من المكتبة التي يمكنها القيام بذلك دون محرك متصفح؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يرغبون في تضمين لقطة صغيرة لصفحة ويب داخل تقرير PDF، أو بريد إلكتروني، أو عنصر واجهة سطح مكتب.  
@@ -266,8 +262,3 @@ document.Save(stream, options); // Renders container only
 ---
 
 ![لقطة شاشة للملف StyledSpan.png المُولّد تُظهر نصًا غامقًا‑مائلًا](/images/styled-span.png "مثال إنشاء صورة من html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

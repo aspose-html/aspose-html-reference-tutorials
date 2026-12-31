@@ -35,10 +35,6 @@ title: Jak svázat data s dynamickou HTML tabulkou se sloupci jméno a příjmen
 url: /cs/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak svázat data s dynamickou HTML tabulkou se sloupci křestní a příjmení
 
 Pokud potřebujete **svázat data** do tabulky, která roste s každým záznamem, tento návod ukazuje kompletní řešení. Uvidíte, jak vygenerovat dynamickou HTML tabulku, naplnit řádky tabulky a zobrazit křestní i příjmení každé osoby, aniž byste museli psát opakující se značky.
@@ -317,8 +313,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak upravit HTML Document Tree v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak povolit JavaScript v Aspose HTML – Načíst HTML a získat text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

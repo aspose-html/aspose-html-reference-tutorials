@@ -65,10 +65,6 @@ title: HTML in PNG – Leitfaden für Batch-Konvertierung
 url: /de/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PNG konvertieren – Leitfaden für Batch-Konvertierung
 
 Ever needed to **convert html to png** but only had a handful of files lying around? You’re not the only one—developers often face the same dilemma when building thumbnails, email previews, or automated reports. The good news is that with a few lines of Java and the Aspose.HTML library you can **save html as png** in bulk, no manual clicking required.
@@ -76,8 +72,6 @@ Ever needed to **convert html to png** but only had a handful of files lying aro
 In this tutorial we’ll walk through a complete, ready‑to‑run solution that **how to batch convert** dozens of pages in seconds. By the end you’ll know how to **convert multiple html files**, where the PNGs end up, and what to tweak if your pages contain external assets. No fluff, just the practical steps you can copy‑paste into your own project.
 
 ---
-
-![Diagram showing the flow from HTML folder → Java batch converter → PNG output folder (convert html to png)](https://example.com/convert-html-to-png-flow.png "convert html to png flow")
 
 *Bildbeschreibung: Diagramm, das zeigt, wie man html in png mit einem Java-Batch-Prozess konvertiert.*
 
@@ -298,11 +292,3 @@ Wenn Sie auf Probleme stoßen oder Ideen für weitere Verbesserungen haben —
 - [HTML in PNG Batch-Konvertierungsleitfaden](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [HTML in WebP vollständiger Java‑Leitfaden mit Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [HTML in PDF in Java Parallel Fixed Thread Pool Leitfaden](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

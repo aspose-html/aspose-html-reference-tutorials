@@ -66,10 +66,6 @@ title: C#'de HTML dizesini yükleme – özel işleyici ile tam rehber
 url: /tr/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML dizesi yükleme – özel işleyici ile tam kılavuz
 
 Bir C# uygulamasında **html dizesi yüklemeniz** gerekiyorsa, bu öğretici bunu tam olarak nasıl yapacağınızı ve kaynak yönetimi için **özel işleyici oluşturmayı** gösterir. Ayrıca **custom resource handling** kullanarak **htmldocument'i nasıl kaydedeceğinizi** öğreneceksiniz, böylece her resim, CSS dosyası veya betik tam istediğiniz yere yazılır.
@@ -325,8 +321,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [C#'ta HTML Kaydetme – Özel Resource Handler Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C#'ta Dizeden HTML Oluşturma – Özel Resource Handler Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C#'ta HTML'yi Zipleme – HTML'yi Zip'e Kaydetme](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

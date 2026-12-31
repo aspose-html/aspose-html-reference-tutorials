@@ -22,10 +22,6 @@ title: كيفية إزالة السكريبتات من HTML في جافا – د
 url: /ar/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة السكريبتات من HTML في جافا – دليل كامل
 
 هل تساءلت يومًا **كيف تُزيل السكريبتات** من صفحة قمت بجلبها للتو؟ ربما تقوم بسحب البيانات لمجمع أخبار، أو تحتاج نسخة نظيفة من موقع للتحليل دون اتصال. الخبر السار هو أنه ببضع أسطر من جافا ومكتبة Aspose.HTML يمكنك إزالة JavaScript من HTML، تحميل HTML من عنوان URL، والتجول عبر كل عقدة في NodeList دون كسر بنية المستند.
@@ -176,8 +172,3 @@ NodeList iframes = document.querySelectorAll("iframe");
 هل أنت مستعد للتحدي التالي؟ جرّب توسيع المثال لإزالة معالجات الأحداث المدمجة، أو دمجه مع قائمة بيضاء من الوسوم المسموح بها لتطهير HTML كامل. السماء هي الحد، والآن لديك أساس صلب للبناء عليه.
 
 برمجة سعيدة، ولتظل HTML الخاصة بك خالية من السكريبتات دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

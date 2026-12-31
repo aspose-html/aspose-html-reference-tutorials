@@ -49,10 +49,6 @@ title: 'html to pdf tutorial: generate PDF from HTML with Aspose in Python'
 url: /python/general/html-to-pdf-tutorial-generate-pdf-from-html-with-aspose-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Generate PDF from HTML with Aspose.HTML
 
 Ever wondered how to turn a messy HTML page into a clean PDF without wrestling with command‑line tools? You're not the only one. In this **html to pdf tutorial** we’ll walk through everything you need to know to **generate pdf from html** using the Aspose.HTML library for Python. No fluff, just a working solution you can copy‑paste today.
@@ -75,7 +71,7 @@ That’s it. No heavyweight PDF printers, no external services—just pure Pytho
 First things first. To **generate pdf from html** you need the Aspose.HTML package. Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** If you’re working inside a virtual environment (highly recommended), activate it before installing. This keeps your dependencies tidy and avoids version clashes.
@@ -227,17 +223,10 @@ Feel free to experiment, break things, and then fix them—there’s no better w
 
 Happy coding, and may your PDFs always render perfectly!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 將 SVG 轉換為 PNG（Python）— 高解析度匯出指南
 url: /zh-hant/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 SVG 轉換為 PNG – 高解析度匯出指南
 
 有沒有想過如何 **convert SVG to PNG** 而不失去那清晰的向量品質？你並不是唯一遇到這個問題的人——設計師、資料科學家和網頁開發者在需要為報告、儀表板或列印製作像素完美的點陣圖時，都會碰到這個障礙。  
@@ -244,8 +240,3 @@ $ python convert_svg_to_png.py ./assets/vector_image.svg ./output/vector_image.p
 - [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [在 .NET 中使用 Aspose.HTML 將 SVG 文檔渲染為 PNG（德文）](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [在 .NET 中使用 Aspose.HTML 將 SVG 文件轉換為 PNG（西班牙文）](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

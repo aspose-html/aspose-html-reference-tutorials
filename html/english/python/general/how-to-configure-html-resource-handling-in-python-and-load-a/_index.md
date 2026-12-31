@@ -33,10 +33,6 @@ title: How to configure HTML resource handling in Python and load an HTML docume
 url: /python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to configure HTML resource handling in Python and load an HTML document
 
 If you need to **configure HTML resource handling** while working with HTML files in Python, this guide shows you exactly how. You’ll also learn the best way to **load HTML document python** using the Aspose.HTML for Python library, so you can process nested resources safely and efficiently.
@@ -48,7 +44,7 @@ Processing HTML often involves external resources such as images, CSS, or JavaSc
 Before you start, make sure you have:
 
 - Python 3.8 or newer installed.
-- `aspose.html` package (install with `pip install aspose-html`).
+- `aspose.html` package (install with `pip install aspose-html-net`).
 - An input HTML file located in a known directory (e.g., `YOUR_DIRECTORY/input.html`).
 
 These prerequisites ensure the code runs without additional setup.
@@ -171,7 +167,7 @@ These variations let you fine‑tune **configure html resource handling** for di
 
 ## Troubleshooting checklist
 
-- **ImportError** – Verify that `aspose-html` is installed (`pip install aspose-html`).
+- **ImportError** – Verify that `aspose-html` is installed (`pip install aspose-html-net`).
 - **FileNotFoundError** – Double‑check the `input_path` points to an existing file.
 - **Unexpected resource loss** – If resources disappear, increase `max_handling_depth` or enable specific `handle_*` flags.
 - **Performance concerns** – Lower the depth or disable unnecessary handlers (e.g., JavaScript) to speed up processing.
@@ -184,17 +180,10 @@ You now know how to **configure HTML resource handling** in Python and the prope
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

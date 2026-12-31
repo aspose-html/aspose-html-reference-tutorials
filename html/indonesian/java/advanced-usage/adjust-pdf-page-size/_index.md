@@ -57,10 +57,6 @@ url: /id/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan ukuran halaman pdf dengan Aspose.HTML untuk Java
 
 Membuat PDF dari HTML adalah kebutuhan yang sering untuk faktur, laporan, e‑book, dan dokumen kepatuhan. Ketika Anda **menyesuaikan ukuran halaman pdf**, Anda menjamin bahwa PDF akhir cocok dengan tata letak yang Anda rancang dalam HTML, menghindari konten terpotong atau ruang putih yang tidak diinginkan. Dalam tutorial ini Anda akan belajar cara merender HTML ke PDF, mengatur dimensi pdf khusus, dan mengontrol apakah halaman secara otomatis memperluas ke elemen terlebar. Kami akan membimbing melalui contoh lengkap, praktik langsung menggunakan Aspose.HTML untuk Java, sehingga Anda dapat dengan percaya diri mengubah dimensi halaman PDF dalam proyek Anda sendiri.
@@ -234,10 +230,3 @@ Anda sekarang tahu cara **menyesuaikan ukuran halaman pdf**, **render html ke pd
 - [Atur Ukuran Halaman Pdf dengan Panduan Lengkap Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Konversi Html ke Pdf di Java Atur Resolusi Ukuran Halaman Pdf Dan](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Konversi HTML ke XPS dan Sesuaikan Ukuran Halaman XPS dengan Aspose.HTML untuk Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

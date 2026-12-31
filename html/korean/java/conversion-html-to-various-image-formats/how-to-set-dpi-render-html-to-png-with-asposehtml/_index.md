@@ -22,10 +22,6 @@ title: dpi 설정 방법 – AsposeHTML로 HTML을 PNG로 렌더링
 url: /ko/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DPI 설정 방법 – AsposeHTML로 HTML을 PNG로 렌더링
 
 웹 페이지에서 생성된 스크린샷과 같은 이미지의 **DPI 설정 방법**이 궁금하셨나요? 인쇄용 300 DPI PNG가 필요할 수도 있고, 모바일 앱용 저해상도 썸네일이 필요할 수도 있습니다. 어느 경우든, 렌더링 엔진에 원하는 논리 DPI를 알려주고 나머지는 엔진이 처리하도록 하면 됩니다.  
@@ -33,8 +29,6 @@ url: /ko/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 이 튜토리얼에서는 실시간 URL을 가져와 PNG 파일로 렌더링하고, **뷰포트 크기**를 설정한 뒤 DPI를 조정하고, 마지막으로 **HTML을 PNG로 저장**하는 과정을 Aspose.HTML for Java로 진행합니다. 외부 브라우저나 복잡한 커맨드라인 도구 없이, Maven이나 Gradle 프로젝트에 바로 넣을 수 있는 깔끔한 Java 코드만 있으면 됩니다.
 
 > **Pro tip:** 빠른 썸네일만 필요하다면 DPI를 96 DPI(대부분 화면의 기본값)로 유지하면 됩니다. 인쇄용 자산이라면 300 DPI 이상으로 올려 주세요.
-
-![DPI 설정 예시](https://example.com/images/how-to-set-dpi.png "DPI 설정 예시")
 
 ## 필요 사항
 
@@ -217,8 +211,3 @@ public class RenderHtmlToPng {
 이제 다양한 DPI 값, 더 큰 뷰포트, 혹은 URL 목록을 일괄 처리하는 등 여러 시나리오를 실험해 볼 수 있습니다. 전체 웹사이트를 PNG 썸네일로 변환하고 싶다면 URL 배열을 순회하면서 동일한 sandbox 구성을 재사용하면 됩니다.
 
 즐거운 렌더링 되세요, 그리고 스크린샷이 언제나 픽셀 완벽하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

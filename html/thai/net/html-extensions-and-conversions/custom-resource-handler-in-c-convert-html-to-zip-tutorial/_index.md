@@ -23,11 +23,6 @@ title: การจัดการทรัพยากรแบบกำหน�
 url: /th/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเอง – แปลง HTML เป็น ZIP ใน C#
 
 เคยสงสัยไหมว่า **custom resource handler** จะทำให้คุณแปลง HTML ดิบให้เป็นไฟล์ ZIP ได้อย่างไร? คุณไม่ได้เป็นคนเดียวที่เจออุปสรรค นักพัฒนาจำนวนมากเจอปัญหาเมื่อจำเป็นต้องบรรจุหน้า HTML พร้อมกับทรัพยากรของมันโดยไม่ทิ้งไฟล์ชั่วคราวบนดิสก์ ข่าวดีคือ? ด้วย Aspose.HTML คุณสามารถทำทั้งหมดในหน่วยความจำได้ และเคล็ดลับอยู่ที่ตัวจัดการทรัพยากรแบบกำหนดเอง
@@ -221,10 +216,3 @@ public class HtmlZipController : ControllerBase
 พร้อมก้าวต่อไปหรือยัง? ลองฝัง CSS และรูปภาพใน HTML ของคุณ, ทดลองโหลดทรัพยากรระยะไกล, หรือผสานกระบวนการนี้เข้าใน Azure Function ที่คืนค่า ZIP ตามคำขอ. Happy coding!
 
 --- 
-
-![การทำงานของตัวจัดการทรัพยากรแบบกำหนดเอง](https://example.com/placeholder-image.png "การทำงานของตัวจัดการทรัพยากรแบบกำหนดเอง")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

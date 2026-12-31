@@ -33,10 +33,6 @@ title: 如何在 C# 中啟用 HTML 圖像渲染的抗鋸齒
 url: /zh-hant/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中啟用 HTML 圖像渲染的抗鋸齒
 
 如果您需要在將網頁內容轉換為位圖時 **how to enable antialiasing**，本教學提供完整、可直接執行的解決方案。高品質的圖像渲染在產生縮圖、PDF 或螢幕截圖且必須在任何顯示器上保持清晰時相當重要。完成本指南後，您將能夠將 HTML 渲染為圖像，邊緣平滑且不會出現鋸齒狀的瑕疵。
@@ -223,7 +219,7 @@ class Program
         using var bitmap = new Bitmap(outputPath);
         Console.WriteLine($"Width: {bitmap.Width}px, Height: {bitmap.Height}px");
         Console.Write
-
+```
 
 ## 接下來該學什麼？
 
@@ -232,8 +228,3 @@ class Program
 - [如何使用 C# 將 HTML 渲染為圖像 – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML 轉圖像教學 – 在 C# 中將 HTML 渲染為 PNG](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

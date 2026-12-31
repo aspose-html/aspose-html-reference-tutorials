@@ -34,10 +34,6 @@ title: كيفية إنشاء بيئة عزل لعرض HTML في Java
 url: /ar/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تنشئ بيئة صندوق رمل لتصيير HTML في جافا
 
 إذا كنت بحاجة إلى **إنشاء بيئة صندوق رمل** لتصيير صفحات الويب، يوضح لك هذا الدليل الخطوات بالضبط. في النهاية ستتمكن من **تحديد حجم نافذة العرض**، تحميل أي ملف HTML محلي، والحفاظ على عملية الصيّر معزولة عن باقي تطبيقك.
@@ -196,8 +192,3 @@ Rendered image size: 1024×768
 - [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [How to create Aspose sandbox java – complete guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /th/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ aspose: เทคนิคการขยาย CSS ขั้นสูงด้วย Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -94,10 +90,8 @@ Configuration เก็บตัวเลือกการเรนเดอร
 
 คลาส `Configuration` เป็นอ็อบเจ็กต์หลักของ Aspose.HTML ที่เก็บการตั้งค่าการเรนเดอร์ เช่น การโหลดทรัพยากรและการฉีด CSS  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## ขั้นตอนที่ 1: ตั้งค่า Configuration
@@ -107,11 +101,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration เป็นอ็อบเจ็กต์หลักที่เก็บตัวเลือกการเรนเดอร์ เช่น การเปิดใช้งาน JavaScript และ CSS  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## ขั้นตอนที่ 2: เข้าถึงบริการ User Agent
@@ -121,11 +113,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent คือบริการที่ควบคุมการโหลดทรัพยากรและเปิดใช้งานการฉีดสไตล์ชีตแบบกำหนดเอง.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## ขั้นตอนที่ 3: กำหนด CSS แบบกำหนดเองสำหรับขอบหน้ากระดาษ
@@ -133,7 +123,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 สตริง CSS จะถูกส่งไปยัง `setUserStyleSheet`, ซึ่งทำให้แน่ใจว่ากฎเหล่านี้ถูกนำไปใช้ก่อนที่เอกสารจะถูกเรนเดอร์.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -154,18 +143,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## ขั้นตอนที่ 4: เริ่มต้น HTML Document
 **Direct answer:** สร้างอินสแตนซ์ `HTMLDocument` ด้วยสแนปเพ็ท HTML ง่าย ๆ และ `Configuration` ที่เตรียมไว้; นี้ทำให้ CSS แบบกำหนดของคุณเชื่อมโยงกับเนื้อหาเอกสาร.  
 
 `HTMLDocument` แทนไฟล์ HTML เดียวในหน่วยความจำ; มันพาร์สมาร์คอัป, ใช้สไตล์ชีตที่ฉีดเข้า, และเตรียม DOM สำหรับการเรนเดอร์.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## ขั้นตอนที่ 5: ตั้งค่าอุปกรณ์ Output
@@ -173,11 +159,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 อุปกรณ์นี้ทำหน้าที่เป็นนามธรรมของรูปแบบผลลัพธ์, จัดการการแบ่งหน้า, ฝังฟอนต์, และการเรสเตอร์ไอเมจโดยอัตโนมัติ.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## ขั้นตอนที่ 6: เรนเดอร์เอกสาร
@@ -185,11 +169,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` ส่งหน้าที่เรนเดอร์โดยตรงไปยังอุปกรณ์, ลดการใช้หน่วยความจำและทำให้การสร้างเร็วแม้สำหรับเอกสารขนาดใหญ่.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## ปัญหาทั่วไปและวิธีแก้
@@ -231,11 +213,3 @@ A: ไม่, ใบอนุญาต Aspose.HTML หนึ่งใบคร�
 - [วิธีแก้ไข CSS - การแก้ไข CSS ภายนอกขั้นสูงด้วย Aspose.HTML สำหรับ Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [สร้างเอกสาร html ด้วย Java พร้อม CSS ภายในโดยใช้ Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [สร้าง PDF จาก HTML – ตั้งค่า User Style Sheet ใน Aspose.HTML สำหรับ Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

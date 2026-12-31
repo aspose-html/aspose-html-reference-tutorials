@@ -53,10 +53,6 @@ title: Ottieni il titolo della pagina java – impostare il rapporto pixel del d
 url: /it/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni titolo della pagina Java – imposta rapporto pixel del dispositivo nella sandbox Java tutorial
 
 Hai mai dovuto **impostare il rapporto pixel del dispositivo** durante il test di un sito responsive in Java? Non sei l'unico. Molti sviluppatori si trovano di fronte a un problema quando la pagina appare perfetta su desktop ma si rompe su telefoni ad alta DPI. La buona notizia? Con la sandbox di Aspose.HTML puoi emulare un iPhone X (o qualsiasi altro dispositivo) direttamente dal tuo codice Java—senza bisogno di un browser.
@@ -222,8 +218,6 @@ R: Ogni istanza `Sandbox` è isolata, ma è consigliabile evitare di condividere
 
 ## Panoramica visiva
 
-![Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
-
 [Diagram showing set device pixel ratio in mobile sandbox](https://example.com/images/sandbox-diagram.png "set device pixel ratio diagram")
 
 *L'illustrazione sopra mostra il flusso dalla configurazione di `SandboxOptions` (inclusi **larghezza e altezza schermo** e **rapporto pixel del dispositivo**) al caricamento di un URL e all'estrazione del titolo.*
@@ -238,20 +232,12 @@ Buona programmazione, e che i tuoi layout mobile siano sempre nitidi—indipende
 
 ---
 
-**Last updated:** 2026-10-19  
-**Tested with:** Aspose.HTML 23.7 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-19  
+**Testato con:** Aspose.HTML 23.7 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Get Html Title Java Render Page In Sandbox With Screen Width](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Create Aspose Html Sandbox Complete Java Guide](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Set Device Pixel Ratio In Java Complete Guide](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

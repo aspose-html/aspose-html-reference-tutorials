@@ -66,10 +66,6 @@ title: วิธีวนซ้ำ NodeList ใน Java ด้วย Aspose HTML
 url: /th/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการวนซ้ำ NodeList ใน Java ด้วย Aspose HTML
 
 Ever wondered **how to use Aspose** to pull data out of an HTML catalog without writing a custom parser? You're not the only one. Most Java developers hit a wall when they need to query an HTML file with XPath 3.1, especially when the goal is to **get element text java** for specific nodes.  
@@ -283,26 +279,16 @@ If you’re curious about **how to filter xml** beyond numeric values, check out
 
 ---
 
-![ตัวอย่างการใช้ Aspose HTML ใน Java](https://example.com/images/aspose-java-xpath.png "การใช้ Aspose HTML ใน Java – ภาพรวมเชิงภาพ")
-
 [ตัวอย่างการใช้ Aspose HTML ใน Java](https://example.com/images/aspose-java-xpath.png "การใช้ Aspose HTML ใน Java – ภาพรวมเชิงภาพ")
 
 *The diagram above visualizes the flow from loading the document to printing filtered prices.*
 
 **อัปเดตล่าสุด:** 2026-10-09  
 **ทดสอบกับ:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วนซ้ำ Nodelist Java อ่าน Html รับ Image Src](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [วิธีใช้ Xpath ใน Java อ่าน Html และสกัดข้อความ](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [วิธีใช้ Aspose Html ใน Java คู่มือการกรอง Xpath อย่างเต็ม](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

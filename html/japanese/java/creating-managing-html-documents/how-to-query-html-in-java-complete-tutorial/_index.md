@@ -19,10 +19,6 @@ title: JavaでHTML要素を抽出する – 完全チュートリアル
 url: /ja/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTML要素を抽出する – 完全チュートリアル
 
 Javaプログラムから**HTML要素を抽出する方法**を、髪をむしりたくなることなく知りたくなったことはありませんか？ あなただけではありません。静的カタログからデータを取得したり、シンプルなページをスクレイピングしたりする必要があるとき、多くの開発者が壁にぶつかります。通常のDOMテクニックは扱いにくく感じられます。  
@@ -54,8 +50,6 @@ Aspose.HTML は**単一で十分に文書化された API**を提供し、CSSセ
 - CSSセレクタを適用する、**複数のCSSクラスを選択**することを含む。  
 - **Javaで要素をカウント**する。  
 - 実務シナリオ向けのヒント、落とし穴、バリエーション。  
-
-![HTMLクエリ例](https://example.com/images/query-html.png "JavaでHTMLをクエリする方法を示すスクリーンショット")
 
 ## HTMLのクエリ方法 – ドキュメントのロード
 
@@ -245,8 +239,3 @@ Aspose.HTML for Java を使って**HTML要素を抽出する方法**、**CSSを�
 **最終更新日:** 2026-04-23  
 **テスト環境:** Aspose.HTML for Java 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Установка пути к лицензии aspose.html в Python —
 url: /ru/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить путь к лицензии aspose.html в Python – полное руководство
 
 Если вам нужно **set license path aspose.html** для вашего проекта на Python, это руководство покажет, как точно загрузить файл лицензии Aspose.HTML. Вы избежите ограничений режима оценки и получите полный набор функций **Aspose.HTML Python** SDK.
@@ -60,7 +56,7 @@ url: /ru/python/general/set-license-path-aspose-html-in-python-complete-guide/
 SDK распространяется через PyPI. Выполните следующую команду в терминале или командной строке:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Команда загружает последнюю версию **Aspose HTML SDK**, которая включает класс `License`, используемый позже в учебнике.
@@ -182,7 +178,6 @@ License applied successfully – Aspose.HTML is fully functional.
 
 ![пример диаграммы установки пути к лицензии aspose.html](license_path_diagram.png)
 
-
 ## Что стоит изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
@@ -190,8 +185,3 @@ License applied successfully – Aspose.HTML is fully functional.
 - [Применить измеряемую лицензию в .NET с Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

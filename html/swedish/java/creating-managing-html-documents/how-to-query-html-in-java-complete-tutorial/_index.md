@@ -21,10 +21,6 @@ title: Extrahera HTML‑element i Java – Komplett handledning
 url: /sv/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera HTML-element i Java – Komplett handledning
 
 Har du någonsin undrat **hur man extraherar html-element** från ett Java‑program utan att rycka upp håret? Du är inte ensam. Många utvecklare stöter på problem när de måste hämta data från en statisk katalog eller skrapa en enkel sida, och de vanliga DOM‑knepen känns klumpiga.  
@@ -56,8 +52,6 @@ Aspose.HTML erbjuder ett **enkelt, väl‑dokumenterat API** som stödjer både 
 - Använd CSS‑selektorer, inklusive **select multiple css classes**.  
 - **Count elements java** programatiskt.  
 - Tips, fallgropar och variationer för verkliga scenarier.
-
-![exempel på hur man frågar html](https://example.com/images/query-html.png "Skärmbild som visar hur man frågar html med Java")
 
 ## Hur man frågar HTML – Laddar dokumentet
 
@@ -248,11 +242,6 @@ Har du en knepig selektor eller ett kantfall du inte kan lösa? Lägg en komment
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-04-23  
+**Testat med:** Aspose.HTML for Java 24.11  
+**Författare:** Aspose  

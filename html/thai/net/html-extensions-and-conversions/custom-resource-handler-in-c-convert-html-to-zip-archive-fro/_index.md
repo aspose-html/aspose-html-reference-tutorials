@@ -24,10 +24,6 @@ title: ตัวจัดการทรัพยากรแบบกำหน�
 url: /th/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเอง – แปลง HTML เป็นไฟล์ ZIP จากหน่วยความจำ
 
 เคยต้องการ **custom resource handler** เพื่อดึงรูปภาพ, ไฟล์ CSS หรือสคริปต์ทั้งหมดที่หน้า HTML เรียกใช้, แล้วบีบอัดทั้งหมดโดยไม่ต้องเขียนลงดิสก์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ของการทำเว็บ‑อัตโนมัติหรือการเทมเพลตอีเมล คุณต้องการให้หน้าทั้งหมดถูกบรรจุเป็นแพ็คเกจเดียวที่พกพาได้, และคุณอยากเก็บทุกอย่างใน RAM เพื่อความเร็วและความปลอดภัย.
@@ -262,8 +258,3 @@ class Program
 ลองใช้ดู—เปลี่ยน `YOUR_DIRECTORY/input.html` เป็นหน้าใดก็ได้ที่คุณต้องการ, ปรับแต่ง handler ให้เก็บทรัพยากรใน `ConcurrentDictionary`, แล้วคุณจะมี pipeline HTML‑to‑ZIP ในหน่วยความจำที่แข็งแรงพร้อมสำหรับการผลิต.
 
 *พร้อมจะก้าวต่อไหม?* ต่อไปสำรวจวิธี **convert HTML to PDF** ด้วย Aspose.HTML, หรือทดลองเข้ารหัส ZIP เพื่อความปลอดภัยเพิ่ม. ไม่มีขีดจำกัดเมื่อคุณเชี่ยวชาญการสตรีมในหน่วยความจำด้วย C#. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

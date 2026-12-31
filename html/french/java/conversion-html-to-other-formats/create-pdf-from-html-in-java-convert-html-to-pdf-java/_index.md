@@ -24,10 +24,6 @@ title: Créer un PDF à partir de HTML en Java – Convertir HTML en PDF Java
 url: /fr/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-convert-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML en Java – Convertir HTML en PDF Java
 
 Vous avez déjà eu besoin de **create PDF from HTML** tout en jonglant avec un délai serré ? Peut‑être avez‑vous fixé du regard un rapport HTML massif et pensé « Il doit bien y avoir un moyen plus rapide d’obtenir un PDF à partir de ça. » La bonne nouvelle, c’est que oui — Aspose.HTML for Java vous permet de **export HTML as PDF** avec une seule ligne de code.
@@ -204,8 +200,3 @@ Si ce démarrage rapide vous a plu, envisagez d’explorer les sujets liés suiv
 N’hésitez pas à expérimenter — remplacez le HTML, modifiez le CSS, ou enchaînez plusieurs conversions. L’écosystème **convert html to pdf java** est suffisamment flexible pour tout, des rapports simples aux e‑books complexes multi‑pages.
 
 Des questions ou un problème ? Laissez un commentaire ci‑dessous, et je vous aiderai à le résoudre. Bon codage, et profitez de transformer du HTML en PDF nets avec une seule ligne de Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

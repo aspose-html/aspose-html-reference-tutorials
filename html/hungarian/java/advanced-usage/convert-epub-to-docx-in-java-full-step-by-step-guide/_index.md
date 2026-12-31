@@ -47,10 +47,6 @@ title: EPUB konvertálása DOCX formátumba Java-ban – Teljes lépésről lép
 url: /hu/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása DOCX-re Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondoltad már, **hogyan lehet EPUB** fájlokat szerkeszthető Word dokumentummá konvertálni anélkül, hogy elveszítenék az eredeti elrendezést? Nem vagy egyedül. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan **konvertáljuk az EPUB‑ot DOCX‑re** az Aspose.HTML for Java segítségével, és megmutatjuk, hogyan **adjunk hozzá oldal töréseket docx‑ben**, hogy minden fejezet új oldalon kezdődjön. A végére egy kész‑Java programod lesz, amely bármely e‑könyvet egy kifinomult Word fájlra alakít – tökéletes szerkesztéshez, kiadáshoz vagy archiváláshoz.
@@ -65,8 +61,6 @@ Mindent lefedünk, amire szükséged lesz: a szükséges Maven függőséget, eg
 - Egy IDE vagy szövegszerkesztő (IntelliJ IDEA, Eclipse, VS Code… bármelyik megfelel).
 
 Ennyi. Nincs nehéz PDF‑eszköz, nincs Office automatizálás, és nincs licencelési fejfájás – az Aspose.HTML for Java elvégzi a nehéz munkát helyetted.
-
-![convert epub to docx példa](https://example.com/convert-epub-to-docx.png "Java kód képernyőképe, amely EPUB‑ot DOCX‑re konvertál")
 
 *Alt szöveg: convert epub to docx példa, amely Java kódot és kimeneti fájlt mutat.*
 
@@ -225,8 +219,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan konvertáljunk EPUB‑ot PDF‑re Java‑val – Aspose.HTML használatával](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – EPUB‑t XPS‑re konvertálás útmutató](/html/english/java/converting-epub-to-xps/)
 - [EPUB konvertálása képekké az Aspose HTML for Java segítségével](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 將 MHTML 轉換為 PDF 時如何嵌入圖像 – Aspose 指南
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在將 MHTML 轉換為 PDF 時如何嵌入圖像 – Aspose 指南
 
 有沒有想過在將 MHTML 轉換為 PDF 時 **如何嵌入圖像**，同時保持產生的檔案保持精簡？你並不是唯一有此疑問的人。許多開發者在 PDF 檔案因為所有資源——字型、腳本，甚至微小圖示——都被內嵌而體積暴增時卡住了。好消息是？使用 Aspose.HTML for Java，你可以指示轉換器 **僅嵌入圖像**，其餘全部保留為外部參考。這一小小的調整往往能大幅縮減 PDF 大小。
@@ -194,8 +190,3 @@ Aspose.HTML 會串流內容，因此記憶體使用量保持在適度範圍。�
 無論你是構建報告服務、電子郵件轉 PDF 的管線，或只是整理已封存的網頁，控制嵌入內容都是提升效能與降低成本的關鍵手段。試試看，調整選項，讓你的 PDF 保持盡可能精簡。
 
 *祝程式開發愉快！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

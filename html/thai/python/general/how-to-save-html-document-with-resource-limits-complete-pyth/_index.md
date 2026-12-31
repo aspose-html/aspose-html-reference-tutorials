@@ -64,10 +64,6 @@ title: วิธีบันทึกเอกสาร HTML ด้วยข้�
 url: /th/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเอกสาร HTML – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึกเอกสาร html** พร้อมควบคุมขนาดของทรัพยากรที่เชื่อมโยงหรือไม่? บางทีคุณอาจได้ทำการรวบรวมเว็บไซต์ขนาดใหญ่ แต่ไฟล์ HTML ที่ส่งออกกลับพองใหญ่เพราะทุกไฟล์ CSS และ JavaScript ดึงไฟล์อื่นเข้ามาอีกและต่อเนื่อง สรุปคือคุณต้องการวิธีบอกตัวบันทึกว่า “หยุดดึงลึกเกินกว่าที่กำหนด”
@@ -85,7 +81,7 @@ url: /th/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### ข้อกำหนดเบื้องต้น
 
 - Python 3.8 หรือใหม่กว่า  
-- แพคเกจ Aspose.HTML for Python (`pip install aspose-html`)  
+- แพคเกจ Aspose.HTML for Python (`pip install aspose-html-net`)  
 - สำเนาไฟล์ HTML ที่ต้องการประมวลผลในเครื่อง (เช่น `big_site.html`)  
 - ความคุ้นเคยพื้นฐานกับการเขียนสคริปต์ Python (ไม่ต้องมีความรู้ขั้นสูง)
 
@@ -228,7 +224,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **การอ้างอิงวนลูป** | CSS A นำเข้า B, B นำเข้า A อีกครั้ง ทำให้ลูปไม่มีที่สิ้นสุด | Aspose.HTML ตรวจจับวงจรแล้ว, แต่การตั้ง `max_handling_depth` ต่ำ (เช่น 2) จะหยุดการประมวลผลที่ลึกเกินไป |
 | **รูปภาพฝังขนาดใหญ่** | หากเปิด `opts.embed_images = True` รูปภาพขนาดใหญ่จะทำให้ไฟล์บาน | ปรับขนาดหรือบีบอัดรูปก่อนฝัง, หรือเก็บเป็นไฟล์ภายนอก |
 | **ตัวคั่นพาธไม่ถูกต้อง** | ใช้ backslash (`\`) ของ Windows โดยไม่ใส่ raw string ทำให้เกิด escape character | ใช้ raw string (`r"C:\path\file.html"`) หรือใช้ slash (`/`) |
-| **เวอร์ชันไม่ตรง** | เวอร์ชันเก่าของ Aspose.HTML ไม่มี `max_handling_depth` | อัปเกรดด้วย `pip install --upgrade aspose-html` |
+| **เวอร์ชันไม่ตรง** | เวอร์ชันเก่าของ Aspose.HTML ไม่มี `max_handling_depth` | อัปเกรดด้วย `pip install --upgrade aspose-html-net` |
 
 ### เมื่อใดควรเพิ่ม `max_handling_depth`
 
@@ -265,8 +261,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

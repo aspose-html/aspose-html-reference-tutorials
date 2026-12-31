@@ -47,10 +47,6 @@ title: 如何完成 Aspose HTML 的 Python 授權教學
 url: /zh-hant/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML 授權教學 – 在 Python 中啟用授權
 
 如果您正在尋找 **Aspose HTML 授權教學**，您來對地方了。本指南將一步步說明如何在 .NET 執行環境的 Python 中載入並啟用 Aspose.HTML 授權。閱讀完本文後，您將擁有完整授權的環境，並能快速驗證授權是否正確套用。
@@ -63,7 +59,7 @@ url: /zh-hant/python/general/how-to-complete-the-aspose-html-licensing-tutorial-
 
 * 有效的 Aspose.HTML 授權檔案（`Aspose.HTML.Python.via.NET.lic`）。  
 * 已在具備 .NET 執行環境的機器上安裝 Python 3.8 或更新版本（本教學假設使用 .NET 6 以上）。  
-* 透過 `pip install aspose-html` 安裝了 `aspose.html` 套件。  
+* 透過 `pip install aspose-html-net` 安裝了 `aspose.html` 套件。  
 * 具備 Python 匯入與例外處理的基本知識。
 
 > **專業提示：** 請將授權檔案放在來源控制目錄之外，以免不慎洩漏金鑰。
@@ -216,7 +212,6 @@ if __name__ == "__main__":
 
 接下來，建議閱讀 **Aspose.HTML Python PDF 轉換**、**Aspose.HTML 影像渲染** 或 **進階 DOM 操作** 等教學，充分發揮已授權函式庫的威力。祝開發順利！
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本篇內容密切相關，能進一步延伸本指南所示的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，助您掌握更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -224,8 +219,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: java load html file – select element by class – Complete stapsgewijze
 url: /nl/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html-bestand laden – element selecteren op klasse – Complete How‑To Guide
 
 Als je ooit **java load html file** moest laden en vervolgens een specifiek element op basis van zijn CSS‑klasse wilt selecteren, ben je hier op de juiste plek. Of je nu een web‑scraper, een geautomatiseerde UI‑test of een content‑analyse‑tool bouwt, Aspose.HTML stelt je in staat deze taken uit te voeren met slechts een paar regels Java. In deze gids lopen we door het laden van het HTML‑document, het bevragen van de DOM, het ophalen van de berekende stijl, en het lezen van elke CSS‑eigenschap die je nodig hebt—zoals `font-size` of `color`. Aan het einde heb je een zelfstandige, kant‑klaar‑voorbeeld dat draait op Java 17+.
@@ -292,10 +288,6 @@ Je hebt zojuist geleerd hoe je **java load html file** kunt gebruiken, een eleme
 
 ---
 
-![Diagram dat de stroom toont: HTML laden → query selector → berekende stijl ophalen → CSS‑eigenschap lezen (element selecteren op klasse)](image-placeholder.png "stroomdiagram element selecteren op klasse")
-
-{{< blocks/products/products-backtop-button >}}
-
 **Laatst bijgewerkt:** 2026-06-09  
 **Getest met:** Aspose.HTML 23.12 (latest as of Jan 2026)  
 **Auteur:** Aspose
@@ -305,8 +297,3 @@ Je hebt zojuist geleerd hoe je **java load html file** kunt gebruiken, een eleme
 - [Element selecteren op klasse in Java Complete How To Guide](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [HTML‑documenten laden vanuit stream met Aspose.HTML voor Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

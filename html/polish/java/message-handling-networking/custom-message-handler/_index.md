@@ -58,10 +58,6 @@ url: /pl/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać własny handler java w Aspose.HTML
 
 ## Wprowadzenie
@@ -180,9 +176,3 @@ By following these steps you now know **how to add custom handler java** in Aspo
 - [Ładowanie HTML przy użyciu URL w .NET z Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Konfiguracja środowiska w .NET z Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [Tworzenie dostawcy strumieni w .NET z Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

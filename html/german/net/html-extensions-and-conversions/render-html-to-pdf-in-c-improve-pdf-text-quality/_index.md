@@ -54,10 +54,9 @@ schemas:
       font files are accessible to the renderer. The `TextOptions` will respect the
       font’s own hinting tables.
     question: Can I embed custom fonts?
-  - answer: 'For multi‑page HTML, the library automatically paginates. However, you
+  - answer: For multi‑page HTML, the library automatically paginates. However, you
       may want to increase the `DPI` or tweak page margins in `PdfRenderingOptions`
-      to avoid content overflow. ## Next Steps & Related Topics - **Add Images & Vector
-      Graphics:** Explore `PdfImage` and `PdfGraphics` for richer PDFs. {{<'
+      to avoid content overflow.
     question: What about large documents?
   type: FAQPage
 tags:
@@ -68,10 +67,6 @@ tags:
 title: HTML zu PDF rendern in C# – PDF‑Textqualität verbessern
 url: /de/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML zu PDF in C# rendern – PDF‑Textqualität verbessern
 
@@ -243,14 +238,8 @@ A: Bei mehrseitigem HTML paginiert die Bibliothek automatisch. Sie können jedoc
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

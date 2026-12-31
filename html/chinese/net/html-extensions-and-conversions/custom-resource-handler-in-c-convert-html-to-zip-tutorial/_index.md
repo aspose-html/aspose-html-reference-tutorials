@@ -22,10 +22,6 @@ title: C# 自定义资源处理程序 – 将 HTML 转换为 ZIP 教程
 url: /zh/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义资源处理程序 – 将 HTML 转换为 ZIP（C#）
 
 有没有想过如何 **自定义资源处理程序**，直接把原始 HTML 打包成 ZIP 文件？你并不孤单。许多开发者在需要将 HTML 页面及其资源打包时，常常因为不想在磁盘上留下临时文件而卡住。好消息是：使用 Aspose.HTML，你可以全部在内存中完成，而关键就在于自定义资源处理程序。
@@ -233,10 +229,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *展示自定义资源处理程序将 HTML 转换为 ZIP 文件流程的示意图。*
-
-![自定义资源处理程序工作流](https://example.com/placeholder-image.png "自定义资源处理程序工作流")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

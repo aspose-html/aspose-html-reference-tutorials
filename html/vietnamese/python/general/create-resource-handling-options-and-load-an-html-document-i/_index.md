@@ -50,10 +50,6 @@ title: Tạo các tùy chọn xử lý tài nguyên và tải tài liệu HTML t
 url: /vi/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tùy chọn xử lý tài nguyên và tải tài liệu HTML trong Python
 
 Nếu bạn cần **tạo tùy chọn xử lý tài nguyên** cho việc nhập HTML, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Dù bạn đang làm việc với một trang đơn giản hay một *trang HTML lớn* có nhiều tài nguyên bên ngoài, các bước dưới đây sẽ giúp bạn kiểm soát độ sâu, tránh các tham chiếu vòng, và giữ cho việc sử dụng bộ nhớ dự đoán được.
@@ -65,7 +61,7 @@ Trong tutorial này bạn sẽ học **cách tải các tệp tài liệu HTML**
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8 hoặc mới hơn được cài đặt.
-- Gói `aspose-html` (cài đặt bằng `pip install aspose-html`).
+- Gói `aspose-html` (cài đặt bằng `pip install aspose-html-net`).
 - Một tệp HTML cục bộ (ví dụ, `big_page.html`) mà bạn muốn thử nghiệm.
 - Kiến thức cơ bản về Python và việc tải tài nguyên HTML.
 
@@ -227,8 +223,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Render HTML – Hướng dẫn đầy đủ với Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Tải HTML bằng Máy chủ Remote trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

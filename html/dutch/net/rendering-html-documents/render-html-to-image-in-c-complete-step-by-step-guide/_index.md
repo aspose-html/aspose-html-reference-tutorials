@@ -24,10 +24,6 @@ title: HTML renderen naar afbeelding in C# – Complete stap‑voor‑stap gids
 url: /nl/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML naar Afbeelding – Complete C# Tutorial
 
 Heb je ooit **HTML naar afbeelding renderen** nodig gehad maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. In veel web‑automatisering- of rapportagescenario's eindig je met een live pagina die je wilt archiveren als een PNG, JPEG of zelfs een BMP. Het goede nieuws is dat Aspose.HTML dit kinderspel maakt, waardoor je **webpagina naar PNG converteren** met slechts een paar regels code.
@@ -278,8 +274,3 @@ Heb je vragen over randgevallen, licenties, of prestatie‑afstemming? Laat een 
 ---
 
 ![Schermafbeelding van een gerenderde pagina die het resultaat van render html naar afbeelding toont](/images/render-html-to-image-example.png "voorbeeld render html naar afbeelding")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

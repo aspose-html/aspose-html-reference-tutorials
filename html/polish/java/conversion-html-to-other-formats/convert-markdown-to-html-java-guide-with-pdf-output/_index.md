@@ -52,10 +52,6 @@ title: Generowanie HTML z Markdown – przewodnik Java z wyjściem PDF
 url: /pl/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generuj html z markdown – przewodnik Java z wyjściem PDF
 
 Jeśli potrzebujesz **generować html z markdown** w aplikacji Java i jednocześnie stworzyć drukowalny PDF, trafiłeś we właściwe miejsce. Przekształcanie plików README, specyfikacji technicznych czy szkiców blogów w gotowe do wyświetlenia w przeglądarce strony oraz dokumenty PDF jest powszechnym wymogiem w pipeline'ach dokumentacji, raportowaniu CI/CD oraz automatycznym publikowaniu. Ten tutorial przeprowadzi Cię przez kompletną, gotową do uruchomienia rozwiązanie, które używa Aspose.HTML for Java do odczytania pliku `.md`, wygenerowania pliku `.html`, a następnie stworzenia odpowiadającego pliku `.pdf`. Bez zewnętrznych skryptów, bez hacków wiersza poleceń — po prostu czysty kod Java, który możesz dodać do dowolnego projektu Maven lub Gradle.
@@ -271,20 +267,12 @@ Omówiliśmy wszystko, co potrzebne, aby **generować html z markdown** i **twor
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-19  
+**Testowano z:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 
 - [Jak wygenerować PDF z markdown w Javie – przewodnik krok po kroku](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Utwórz PDF z HTML w Javie – kompletny przewodnik krok po kroku](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

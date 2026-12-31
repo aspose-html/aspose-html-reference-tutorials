@@ -35,10 +35,6 @@ title: Python में HTML को PDF में बदलते समय स�
 url: /hi/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में बदलते समय संसाधनों को कैसे सीमित करें
 
 यदि आपको HTML‑to‑PDF रूपांतरण के दौरान **संसाधनों को सीमित करने** की आवश्यकता है, तो यह गाइड एक पूर्ण, तैयार‑चलाने योग्य समाधान प्रदान करता है। संसाधन हैंडलिंग को कॉन्फ़िगर करके आप डीप‑लिंक फ़ेचिंग, बड़े इमेज डाउनलोड या अनंत स्क्रिप्ट निष्पादन को रोक सकते हैं, जिससे रूपांतरण तेज़ और पूर्वानुमेय रहता है।
@@ -56,7 +52,7 @@ url: /hi/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-py
 ## चरण 1: Aspose.HTML पैकेज स्थापित करें
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` पैकेज उन क्लासों को प्रदान करता है जो दस्तावेज़ को लोड करने, कॉन्फ़िगर करने और सहेजने के लिए उपयोग होती हैं। इसे एक बार स्थापित करने से बाद में सभी इम्पोर्ट्स पूरे हो जाते हैं।
@@ -139,7 +135,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -199,8 +195,3 @@ if __name__ == "__main__":
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

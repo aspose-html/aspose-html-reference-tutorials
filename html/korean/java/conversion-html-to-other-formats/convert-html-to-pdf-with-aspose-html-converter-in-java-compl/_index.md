@@ -52,22 +52,8 @@ schemas:
   - answer: It executes a limited subset of JavaScript necessary for DOM manipulation.
       For complex scripts, pre‑process the HTML or use a headless browser before conversion.
     question: Does the Aspose HTML Converter support JavaScript?
-  - answer: 'Yes. Create a `Document` object, load each HTML as a `Page`, then save
-      once. The ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-      - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-      - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Yes. Create a `Document` object, load each HTML as a `Page`, then save
+      once.
     question: Can I convert multiple HTML files into a single PDF?
   type: FAQPage
 tags:
@@ -78,10 +64,6 @@ tags:
 title: Java에서 Aspose HTML Converter를 사용하여 HTML을 PDF로 변환하기 – 완전 가이드
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-with-aspose-html-converter-in-java-compl/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java에서 Aspose HTML Converter로 HTML을 PDF로 변환하기 – 완전 가이드
 
@@ -306,8 +288,3 @@ A: DOM 조작에 필요한 제한된 JavaScript 서브셋만 실행합니다. �
 
 **Q: 여러 HTML 파일을 하나의 PDF로 변환할 수 있나요?**  
 A: 예. `Document` 객체를 생성하고 각 HTML을 `Page`로 로드한 뒤 한 번에 저장하면 됩니다. The
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

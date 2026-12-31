@@ -23,10 +23,6 @@ title: Как использовать песочницу для конверт�
 url: /ru/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать sandbox для конвертации HTML‑в‑PDF в Java
 
 Когда‑нибудь задумывались **how to use sandbox** при преобразовании веб‑страниц в PDF‑файлы? Вы не одиноки — многие разработчики на Java сталкиваются с тем, что правила CSS @media игнорируют заданные размеры, либо удалённый сайт блокирует пользовательский агент по умолчанию. Хорошая новость? Sandbox предоставляет контролируемую среду, где вы задаёте размер экрана, DPI и даже часовой пояс, гарантируя, что сгенерированный PDF будет выглядеть точно так, как вы ожидаете.
@@ -189,8 +185,6 @@ public class SandboxTutorial {
 
 ## Visual Overview
 
-![Диаграмма, иллюстрирующая использование sandbox для конвертации HTML‑в‑PDF](https://example.com/placeholder.png "диаграмма использования sandbox")
-
 *На изображении показан поток: Java code → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---
@@ -201,8 +195,3 @@ public class SandboxTutorial {
 - **Convert HTML to PDF** безопасно, без побочных эффектов от хост‑ОС.  
 - **Generate PDF from HTML** с пользовательским **set user agent** для сайтов, ограничивающих контент.  
 - Обработка крайних случаев, таких как отсутствие шрифтов, Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

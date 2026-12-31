@@ -23,10 +23,6 @@ title: HTML'de Kalın ve İtalik'i C# ile Birleştirin – Tam Kılavuz
 url: /tr/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'de Kalın ve İtalik Birleştirme – C# ile Tam Kılavuz
 
 Dinamik e‑postalar ya da raporlar oluştururken **kalın ve italik birleştirme** ihtiyacı duydunuz mu? Tek başınıza değilsiniz—birçok geliştirici bu sorunu dinamik HTML üretirken yaşar. İyi haber, birkaç satır C# ve Aspose.HTML kütüphanesi ile herhangi bir belgeye birleşik kalın‑ve‑italik yazı tipi stilini uygulayıp **değiştirilmiş HTML'yi kaydedebilirsiniz**.
@@ -40,8 +36,6 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: küçük bir HTML fragm
 - Bir metin editörü ya da IDE (Visual Studio, VS Code, Rider—hangisini tercih ederseniz)  
 
 Başka bir bağımlılık yok. Zaten bir projeniz varsa sadece NuGet paketini ekleyin, hazırsınız.
-
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
 
 *Görsel alt metni: combine bold and italic*
 
@@ -192,8 +186,3 @@ Artık C# kullanarak bir HTML belgesinde **kalın ve italik birleştirme** yapma
 Sırada ne var? `WebFontStyle` değerleriyle—`Underline`, `StrikeThrough` ya da özel CSS sınıfları—deneyler yaparak stil araç kutunuzu genişletin. Ayrıca Aspose.HTML’in görüntü işleme ya da PDF dönüşüm özelliklerini keşfederek aynı stilize belgeyi anında PDF’ye çevirebilirsiniz.
 
 Sorularınız veya zor bir kenar durumu mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

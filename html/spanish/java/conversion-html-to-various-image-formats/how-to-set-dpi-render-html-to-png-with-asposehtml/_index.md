@@ -24,10 +24,6 @@ title: Cómo establecer DPI – Renderizar HTML a PNG con AsposeHTML
 url: /es/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo establecer dpi – Renderizar HTML a PNG con AsposeHTML
 
 ¿Alguna vez te has preguntado **cómo establecer dpi** para una imagen similar a una captura de pantalla generada a partir de una página web? Tal vez necesites un PNG de 300 DPI para impresión, o una miniatura de baja resolución para una aplicación móvil. En cualquier caso, el truco consiste en indicar al motor de renderizado el DPI lógico que deseas, y luego dejar que haga el trabajo pesado.  
@@ -35,8 +31,6 @@ url: /es/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 En este tutorial tomaremos una URL en vivo, la renderizaremos a un archivo PNG, **estableceremos el tamaño del viewport**, ajustaremos el DPI y, finalmente, **guardaremos HTML como PNG**—todo con Aspose.HTML para Java. Sin navegadores externos, sin herramientas complicadas de línea de comandos—solo código Java limpio que puedes incorporar a cualquier proyecto Maven o Gradle.
 
 > **Consejo profesional:** Si solo buscas una miniatura rápida, puedes mantener el DPI en 96 DPI (el valor predeterminado para la mayoría de pantallas). Para recursos listos para impresión, aumentalo a 300 DPI o más.
-
-![ejemplo de cómo establecer dpi](https://example.com/images/how-to-set-dpi.png "ejemplo de cómo establecer dpi")
 
 ## Lo que necesitarás
 
@@ -220,8 +214,3 @@ Hemos recorrido **cómo establecer dpi** al **renderizar HTML a PNG**, cubierto 
 Desde aquí puedes experimentar con diferentes valores de DPI, viewports más grandes, o incluso procesar por lotes una lista de URLs. ¿Quieres convertir todo un sitio web en miniaturas PNG? Simplemente recorre un arreglo de URLs y reutiliza la misma configuración de sandbox.
 
 ¡Feliz renderizado, y que tus capturas de pantalla siempre sean perfectas al píxel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /pt/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando documentos HTML em Aspose.HTML para Java
 
 ## Introdução
@@ -58,9 +54,3 @@ Aprenda a salvar uma página da web como MHTML usando Aspose HTML para Java com 
 Aprenda como salvar documentos SVG usando Aspose.HTML para Java com este guia passo a passo fácil e repleto de exemplos.
 ### [Salvar Resultado HTML Gerado – Guia Completo de Processamento de Modelo](./save-generated-html-result-full-template-processing-guide/)
 Aprenda a salvar o resultado HTML gerado usando o Aspose.HTML para Java, com um guia completo de processamento de modelos.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

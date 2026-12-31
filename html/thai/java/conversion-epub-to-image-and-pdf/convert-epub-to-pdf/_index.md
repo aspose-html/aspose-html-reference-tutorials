@@ -59,10 +59,6 @@ url: /th/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง epub เป็น pdf – แปลง EPUB เป็น PDF ด้วย Aspose.HTML
 
 ในบทแนะนำที่ครอบคลุมนี้ คุณจะได้เรียนรู้ **วิธีแปลง epub เป็น pdf** ด้วย Java และ Aspose.HTML ไม่ว่าคุณจะกำลังสร้างตัวประมวลผลแบบแบตช์, ระบบการเผยแพร่ e‑book, หรือเพียงต้องการวิธีที่เชื่อถือได้ในการแปลงไฟล์ EPUB ให้เป็น PDF ที่พิมพ์ได้ เราจะอธิบายทุกขั้นตอน—from การตั้งค่าสภาพแวดล้อมจนถึงการปรับแต่งผลลัพธ์และการใส่ลายน้ำแบบเลือกได้
@@ -195,19 +191,12 @@ A: วนลูปผ่านรายการไฟล์, ใช้ `PdfSave
 **Q: สามารถเพิ่มลายน้ำระหว่างการแปลงได้หรือไม่?**  
 A: แม้ว่าวิธี `convertEPUB` พื้นฐานจะไม่รองรับลายน้ำโดยตรง, คุณสามารถประมวลผลต่อ PDF ที่สร้างด้วย Aspose.PDF เพื่อเพิ่มลายน้ำได้.
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (เวอร์ชันล่าสุด)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-07-23  
+**ทดสอบด้วย:** Aspose.HTML for Java (เวอร์ชันล่าสุด)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแปลงหน้าของ EPUB เป็นภาพด้วย Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [วิธีแปลง EPUB เป็น XPS แบบแบตช์ด้วย Aspose.HTML for Java](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

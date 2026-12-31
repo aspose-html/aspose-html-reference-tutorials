@@ -23,10 +23,6 @@ title: Vytvořte vícestránkový TIFF ze SVG v Javě – krok za krokem průvod
 url: /cs/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření více‑stránkového TIFF ze SVG v Javě – krok za krokem
 
 Už jste někdy potřebovali **vytvořit více‑stránkový tiff** ze SVG, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na stejný problém, když potřebují tisknutelný, bezztrátový dokument, který se rozkládá na několik stránek. V tomto průvodci vás provedeme kompletním, připraveným řešením, které ukazuje **jak převést SVG na TIFF**, načíst SVG dokument v Javě a nakonfigurovat výstup, abyste mohli **vytvořit více‑stránkové tiff** soubory s LZW kompresí.
@@ -161,8 +157,3 @@ Právě jsme vám ukázali, jak **vytvořit více‑stránkový tiff** ze SVG po
 Jste připraveni na další výzvu? Zkuste převést složku SVG do jediného více‑stránkového TIFF, experimentujte s různými schématy komprese nebo prozkoumejte výstup do PDF výměnou `TiffConversionOptions` za `PdfConversionOptions`. Stejné principy platí, takže budete pohodlně rozšiřovat tento vzor na další formáty.
 
 Máte otázky nebo jste narazili na podivný SVG okrajový případ? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

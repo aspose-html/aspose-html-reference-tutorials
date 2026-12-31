@@ -21,10 +21,6 @@ title: 如何在将HTML转换为PNG时禁用抗锯齿
 url: /zh/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 HTML 转换为 PNG 时禁用抗锯齿
 
 是否曾经想过**如何禁用抗锯齿**，以便你的 HTML‑to‑PNG 转换看起来与源标记完全一致？也许你正在为 UI 组件构建缩略图生成器，而模糊的边缘正在破坏视觉保真度。你并不孤单——许多开发者在尝试**将 HTML 转换为 PNG**以获取像素完美的截图时都会遇到这个问题。
@@ -230,8 +226,3 @@ namespace HtmlToPngDemo
 如果想进一步探索，可以尝试不同的图像格式（JPEG、BMP），研究矢量到光栅的缩放技巧，或将此代码片段集成到能够即时生成缩略图的 Web 服务中。无论是构建文档生成器、视觉回归测试工具，还是动态图表导出器，这些原理都是通用的。
 
 对渲染细节或 Aspose.HTML 功能还有其他疑问？欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

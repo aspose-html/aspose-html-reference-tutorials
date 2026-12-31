@@ -48,10 +48,6 @@ title: 使用 fixed thread pool 的 Java HTML 轉 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用固定執行緒池的 Java HTML 轉 PDF
 
 如果您需要 **convert html to pdf java** 且目前的單執行緒腳本在處理數十個檔案時卡住了，您來對地方了。在許多以 Web 為中心的應用程式中，我們會產生一批必須歸檔、寄送電子郵件或以 PDF 形式保存以符合法規的 HTML 報告。透過使用 **fixed thread pool java**，您可以 **process files in parallel**，大幅縮短轉換時間，同時讓記憶體使用保持可預測。
@@ -86,6 +82,7 @@ url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## 固定執行緒池如何提升轉換速度？
 固定執行緒池將活躍執行緒數限制在已知的上限，讓作業系統能有效排程 CPU 時間。每個執行緒負責一個轉換，因此多個檔案可同時處理而不會過度佔用 CPU。於 8 核伺服器上，將池大小設定為八，可將總處理時間縮短最高 80 %，相較於單執行緒迴圈。
@@ -162,7 +159,7 @@ if (!finished) {
 - **動態偵測：** 將靜態陣列改為 `Files.list(Paths.get("YOUR_DIRECTORY"))`，並過濾 `*.html`。
 
 ## 完整、可執行範例
-以下是完整程式，您可以直接貼到 IDE 中執行。所有佔位符 (`CODE_BLOCK_PLACEHOLDER_X_END`) 對應前述步驟中的程式碼片段。
+以下是完整程式，您可以直接貼到 IDE 中執行。
 
 ```java
 import com.aspose.html.*;
@@ -242,8 +239,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "fixed thread pool java diagram")
-
 *圖片說明：*「fixed thread pool java 圖示顯示平行 convert html to pdf 任務」
 
 ## 常見問答
@@ -272,10 +267,3 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 - [建立固定執行緒池以平行 HTML 轉 PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java 執行緒池教學：將多個 HTML 檔案轉為 PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose HTML 轉 PDF（Java）快速步驟指南](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

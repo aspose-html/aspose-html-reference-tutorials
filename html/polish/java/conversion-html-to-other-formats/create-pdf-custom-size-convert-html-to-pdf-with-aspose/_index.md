@@ -27,10 +27,6 @@ title: Utwórz PDF o niestandardowym rozmiarze – konwertuj HTML na PDF przy u�
 url: /pl/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie PDF o niestandardowym rozmiarze – konwersja HTML do PDF przy użyciu Aspose
 
 Czy kiedykolwiek potrzebowałeś **utworzyć PDF o niestandardowym rozmiarze** z pliku HTML? W tym samouczku pokażemy, jak **konwertować HTML do PDF** i ustawić rozmiar strony PDF przy użyciu Aspose.HTML dla Javy.  
@@ -191,8 +187,3 @@ Teraz wiesz, jak **utworzyć PDF o niestandardowym rozmiarze** z źródła HTML 
 Śmiało eksperymentuj — zamień `PageSize.LETTER` na rozmiar legal, dostosuj marginesy lub osadź własne czcionki. Następnie możesz zbadać **dodawanie znaków wodnych**, **szyfrowanie PDF** lub **przetwarzanie wsadowe wielu plików HTML**. Wszystkie te tematy opierają się na tych samych podstawowych koncepcjach, które właśnie omówiliśmy.
 
 Masz pytanie dotyczące konkretnego przypadku brzegowego? Napisz komentarz poniżej, a pomogę Ci rozwiązać problem. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cómo configurar el manejo de recursos HTML en Python y cargar un documen
 url: /es/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo configurar el manejo de recursos HTML en Python y cargar un documento HTML
 
 Si necesitas **configurar el manejo de recursos HTML** mientras trabajas con archivos HTML en Python, esta guía te muestra exactamente cómo. También aprenderás la mejor manera de **cargar documento HTML python** usando la biblioteca Aspose.HTML para Python, para que puedas procesar recursos anidados de forma segura y eficiente.
@@ -49,7 +45,7 @@ Procesar HTML a menudo implica recursos externos como imágenes, CSS o archivos 
 Antes de comenzar, asegúrate de tener:
 
 - Python 3.8 o superior instalado.
-- Paquete `aspose.html` (instálalo con `pip install aspose-html`).
+- Paquete `aspose.html` (instálalo con `pip install aspose-html-net`).
 - Un archivo HTML de entrada ubicado en un directorio conocido (p. ej., `YOUR_DIRECTORY/input.html`).
 
 Estos requisitos garantizan que el código se ejecute sin configuraciones adicionales.
@@ -170,7 +166,7 @@ El script cargará el HTML, aplicará el manejo de recursos configurado y escrib
 
 ## Lista de verificación de solución de problemas
 
-- **ImportError** – Verifica que `aspose-html` esté instalado (`pip install aspose-html`).
+- **ImportError** – Verifica que `aspose-html` esté instalado (`pip install aspose-html-net`).
 - **FileNotFoundError** – Verifica que `input_path` apunte a un archivo existente.
 - **Pérdida inesperada de recursos** – Si los recursos desaparecen, aumenta `max_handling_depth` o habilita indicadores específicos `handle_*`.
 - **Problemas de rendimiento** – Reduce la profundidad o desactiva manejadores innecesarios (p. ej., JavaScript) para acelerar el procesamiento.
@@ -190,8 +186,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo renderizar HTML – Guía completa con manejador de recursos personalizado](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Crear documento HTML con Aspose.HTML – Guía paso a paso](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

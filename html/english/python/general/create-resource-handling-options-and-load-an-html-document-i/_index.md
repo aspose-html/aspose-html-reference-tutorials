@@ -50,10 +50,6 @@ title: Create resource handling options and load an HTML document in Python
 url: /python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create resource handling options and load an HTML document in Python
 
 If you need to **create resource handling options** for an HTML import, this guide shows you exactly how. Whether you are dealing with a modest page or a *large HTML page* that pulls many external assets, the steps below let you control depth, avoid circular references, and keep memory usage predictable.
@@ -65,7 +61,7 @@ In this tutorial you will learn **how to load HTML document** files with Aspose.
 Before you start, make sure you have:
 
 - Python 3.8 or newer installed.
-- The `aspose-html` package (install with `pip install aspose-html`).
+- The `aspose-html` package (install with `pip install aspose-html-net`).
 - A local HTML file (e.g., `big_page.html`) that you want to test.
 - Basic knowledge of Python and HTML resource loading.
 
@@ -220,17 +216,10 @@ You now know how to **create resource handling options**, configure a safe depth
 
 Feel free to experiment with different depth values, custom download handlers, or integrate the loaded DOM into downstream processing pipelines such as PDF generation or content analysis. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

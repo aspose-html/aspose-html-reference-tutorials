@@ -20,10 +20,6 @@ title: ดึงชื่อเรื่อง HTML ด้วย Java – เร
 url: /th/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับ HTML Title Java – เรนเดอร์หน้าใน Sandbox ด้วยความกว้างหน้าจอ
 
 เคยต้อง **get HTML title java** แต่ไม่แน่ใจว่าจะหลีกเลี่ยงปัญหาเครือข่ายหรือการเรนเดอร์ที่ไม่สอดคล้องได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอัตโนมัติ ชื่อหน้าเป็นข้อมูลชิ้นแรกที่ต้องการดึง แต่การดึงอย่างเชื่อถือได้อาจเป็นปัญหา—โดยเฉพาะเมื่อหน้าขึ้นกับขนาด viewport เฉพาะ  
@@ -167,10 +163,3 @@ Selenium ควบคุมเบราว์เซอร์จริง ซึ�
 เราได้แสดงวิธี **get HTML title java** อย่างเชื่อถือได้โดยสร้าง sandbox ที่ **set screen width java**, โหลดหน้าเว็บระยะไกล, แล้ว **extract page title java** ด้วยการเรียกเมธอดเดียว ตัวอย่างเต็มพร้อมใช้งานทันทีและแสดงให้เห็นว่าการควบคุม viewport มีความสำคัญต่อผลลัพธ์ที่ deterministic  
 
 ลองใช้งาน ปรับขนาดหน้าจอ แล้วสังเกตว่าชื่อเรื่องเปลี่ยนแปลงอย่างไรตาม breakpoint เมื่อคุณคุ้นเคยแล้ว สามารถขยายแพทเทิร์นนี้เพื่อดึง meta description, Open Graph tags หรือแม้แต่ส่วน DOM ทั้งหมดได้ ขอให้โค้ดของคุณสนุกและชื่อเรื่องของคุณแม่นยำเสมอ! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak vytvořit a uložit HTML v Javě pomocí Aspose.HTML
 url: /cs/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit a uložit HTML pomocí Javy s Aspose.HTML
 
 Pokud potřebujete **vytvořit a uložit HTML** z Java aplikace, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte, jak přidat text do HTML, vygenerovat celý HTML dokument a vložit element odstavce – vše pomocí knihovny Aspose.HTML pro Javu.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit HTML z kódu s Aspose.HTML pro Java a uložit](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Jak uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Vytvořit nový HTML element v Javě – Kompletní průvodce Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

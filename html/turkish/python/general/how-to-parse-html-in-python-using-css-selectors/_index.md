@@ -33,10 +33,6 @@ title: Python'da CSS seçicileri kullanarak HTML nasıl ayrıştırılır
 url: /tr/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da CSS seçicileri kullanarak HTML nasıl ayrıştırılır
 
 Eğer bir Python betiğinde **how to parse html** yapmanız gerekiyorsa, bu kılavuz tam olarak bunu gösterir. Bir HTML belgesini nasıl yükleyeceğinizi, öğeleri bulmak için seçici sözdizimini nasıl kullanacağınızı ve özel bir ayrıştırıcı yazmadan html'den hiperlinkleri nasıl çıkaracağınızı öğreneceksiniz.
@@ -212,14 +208,8 @@ Artık Python'da **how to parse html**, **load html document python**, **how to 
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Python'da HTML kaynak yönetimini yapılandırma ve bir HTML belgesi yükleme](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Python'da HTML Ayrıştırma – Tam Kılavuz](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [Python'da HTML Yükleme – Adım Adım Kılavuz](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

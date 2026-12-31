@@ -23,10 +23,6 @@ title: how to embed fonts in PDF using Aspose HTML – convert epub to pdf guide
 url: /java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to embed fonts in PDF using Aspose HTML – Complete Guide
 
 Ever wondered **how to embed fonts** in a PDF without breaking the layout? You’re not alone—developers constantly ask that when they need a reliable, archive‑ready PDF. The good news is that Aspose.HTML makes it surprisingly easy, and you can do it while you **convert epub to pdf** all in one go.
@@ -190,8 +186,3 @@ We’ve covered **how to embed fonts** in a PDF/A‑3 document using Aspose.HTML
 - Leverage the same pattern for other **aspose html conversion** tasks.
 
 Ready to take the next step? Try converting a batch of EPUBs, add a custom watermark, or experiment with PDF/A‑2 compliance. The Aspose.HTML API is flexible enough to handle all of that, and you now have a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

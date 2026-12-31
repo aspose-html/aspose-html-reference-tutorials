@@ -22,10 +22,6 @@ title: Java에서 사용자 지정 User Agent 설정 – 샌드박스에서 웹�
 url: /ko/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 사용자 지정 User Agent 설정 – 샌드박스에서 웹 페이지 로드
 
 Ever needed to **set custom user agent in Java** but weren’t sure how to make the target site think you’re a mobile browser? You’re not the only one. Many sites serve different HTML or even block requests unless the *User‑Agent* header looks familiar. The good news? With Aspose.HTML you can **set custom user agent** inside a sandbox, load the page, and work with the DOM exactly as if a real device rendered it.
@@ -40,8 +36,6 @@ Ever needed to **set custom user agent in Java** but weren’t sure how to make 
 - 예제 URL(`https://example.com`)에 대한 인터넷 접속  
 
 그뿐입니다—추가 서버나 헤드리스 브라우저 없이, 깔끔한 Java 몇 줄만 있으면 됩니다.
-
-![사용자 지정 User Agent 설정 예시](https://example.com/image.png "Java 샌드박스에서 사용자 지정 User Agent 설정")
 
 ## 단계 1: 샌드박스 구성 – **사용자 지정 User Agent 설정**이 이루어지는 곳
 
@@ -188,8 +182,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 다양한 디바이스 문자열, 화면 크기, 혹은 사용자 지정 헤더를 자유롭게 실험해 보세요. 많이 시도할수록 서버가 다양한 에이전트에 어떻게 반응하는지 이해하게 되며, 이는 웹 자동화·테스트·데이터 추출에 필수적인 역량입니다.
 
 코딩 즐겁게 하시고, 요청이 언제나 환영받길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: HTML konvertálása PDF-re – HTML exportálása PDF-be egy teljes Pytho
 url: /hu/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF‑be – HTML exportálása PDF‑ként egy teljes Python útmutatóval
 
 Gondolkodtál már azon, **hogyan konvertáljunk HTML‑t** egy elegáns PDF‑be anélkül, hogy parancssori eszközökkel küzdenél? Nem vagy egyedül. Akár egy webcikket szeretnél archiválni, számlákat generálni egy sablonból, vagy egy jelentést csomagolni egy ügyfélnek, a *convert html to pdf* egy olyan feladat, amely gyakrabban merül fel, mint gondolnád.
@@ -71,7 +67,7 @@ Nincs nehéz keretrendszer, nincs külső szolgáltatás – csak tiszta Python 
 A legegyszerűbb módja a *convert html to pdf* Pythonban a **Aspose.HTML for Python via .NET** csomag használata. Kezeli a CSS‑t, a JavaScript‑et, sőt a képekhez hasonló külső erőforrásokat is.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha vállalati proxy mögött vagy, add hozzá a `--proxy http://your-proxy:port` kapcsolót a parancshoz.
@@ -141,8 +137,6 @@ Nyisd meg a generált `output.pdf`-et bármely PDF‑olvasóval. A következőke
 * A képek helyesen jelennek meg, a `pdf_resources` mappából származnak
 * Az elrendezés megegyezik az eredeti HTML oldallal (beleértve a margókat, fejléceket és lábléceket)
 
-![HTML PDF konvertálás eredmény példája](https://example.com/images/pdf-screenshot.png "HTML PDF‑re konvertálás eredménye Python használatával")
-
 *Alt szöveg:* *HTML PDF konvertálás eredmény példája* – a PDF kimenetet mutatja az eredeti HTML mellett.
 
 ## Gyakori kérdések és szélsőséges esetek
@@ -207,8 +201,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML PDF‑re konvertálása Aspose.HTML‑vel – Teljes manipulációs útmutató](/html/english/)
 - [HTML PDF‑re konvertálása Java‑val – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF‑re konvertálása .NET‑ben Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

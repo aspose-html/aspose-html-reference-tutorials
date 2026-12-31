@@ -70,10 +70,6 @@ url: /vi/java/converting-epub-to-pdf/convert-epub-to-tiff/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thư viện chuyển đổi hình ảnh Java – Chuyển EPUB sang TIFF chất lượng cao với Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -220,15 +216,8 @@ Converter.convertEPUB(
 );
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển EPUB sang PDF và Hình ảnh với Aspose.HTML cho Java](/html/java/conversion-epub-to-image-and-pdf/)
 - [Chuyển EPUB sang BMP với Aspose.HTML cho Java](/html/java/converting-between-epub-and-image-formats/convert-epub-to-bmp/)
 - [HTML sang Image Java – Chuyển HTML sang TIFF với Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

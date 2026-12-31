@@ -22,10 +22,6 @@ title: 使用 C# 從 HTML 產生 PNG – 完整 Aspose.HTML 指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-in-c-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 HTML 建立 PNG – 完整 Aspose.HTML 指南
 
 是否曾需要 **從 HTML 建立 PNG**，卻不確定哪個函式庫能提供像素完美的結果？你並不孤單。許多開發者在將動態網頁轉成靜態影像時會卡關，尤其在 Linux 上，無頭瀏覽器常常不太穩定。  
@@ -219,8 +215,3 @@ RUN apt-get update && apt-get install -y \
 下一步？將此渲染器整合到 Web API，讓使用者上傳 HTML 後即時取得 PNG，或與 PDF 函式庫結合，產生包含渲染 HTML 片段的多頁報告。可能性幾乎無限。
 
 祝程式開發順利，截圖永遠保持銳利！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

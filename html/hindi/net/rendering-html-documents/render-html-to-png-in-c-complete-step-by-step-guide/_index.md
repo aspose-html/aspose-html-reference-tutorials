@@ -24,10 +24,6 @@ title: C# में HTML को PNG में रेंडर करें – �
 url: /hi/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को PNG में रेंडर करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **render HTML to PNG** करने की ज़रूरत पड़ी है लेकिन .NET प्रोजेक्ट में कहाँ से शुरू करें, यह नहीं पता चला? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब वे पूरी ब्राउज़र को लॉन्च किए बिना वेब पेज की पिक्सेल‑परफेक्ट स्नैपशॉट चाहते हैं।  
@@ -250,8 +246,3 @@ class ZipPacker : ResourceHandler
 कोडिंग का आनंद लें, और आपकी स्क्रीनशॉट हमेशा क्रिस्टल‑क्लियर रहें!  
 
 ![बोल्ड‑इटैलिक हेडिंग दिखाता हुआ रेंडर किया गया PNG प्रीव्यू](/images/rendered-preview.png "render html to png उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

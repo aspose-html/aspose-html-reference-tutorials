@@ -24,10 +24,6 @@ title: Jak získat vypočtený styl v Javě – Kompletní příklad Aspose.HTML
 url: /cs/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat vypočtený styl v Javě – kompletní příklad Aspose.HTML
 
 Už jste se někdy zamysleli nad tím, **jak získat vypočtený styl** elementu při parsování HTML na straně serveru? Nejste sami — mnoho vývojářů Java narazí na tento problém, když potřebují konečné, prohlížečem vypočítané hodnoty CSS (například přesnou `color`, která se zobrazí na obrazovce).  
@@ -190,8 +186,3 @@ Klidně experimentujte: vyzkoušejte různé selektory, získávejte jiné vlast
 * Prozkoumejte metody **DOM traversal** (`children`, `parentElement`) pro složitější dotazy.  
 
 Máte otázky nebo obtížný stylesheet, který se vám nedaří rozlousknout? Zanechte komentář níže — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

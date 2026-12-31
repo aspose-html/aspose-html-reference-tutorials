@@ -7,13 +7,8 @@ weight: 28
 url: /pt/net/generate-jpg-and-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar imagens JPG e PNG
 
- 
 Aspose.HTML para .NET é uma biblioteca poderosa que permite que desenvolvedores criem imagens JPG e PNG a partir de documentos HTML com facilidade. Neste tutorial, exploraremos como aproveitar todo o potencial do Aspose.HTML para .NET para gerar imagens de alta qualidade a partir do seu conteúdo HTML.
 
 ## Por que Aspose.HTML para .NET?
@@ -166,9 +161,3 @@ Aprenda a renderizar HTML em PNG usando C# e Aspose.HTML, passo a passo, com exe
 Concluindo, o Aspose.HTML para .NET fornece uma solução poderosa e amigável para gerar imagens JPG e PNG a partir de conteúdo HTML. Seja você um desenvolvedor experiente ou apenas iniciante, esses tutoriais o guiarão pelo processo. Crie imagens visualmente atraentes que se destaquem e elevem seus projetos com o Aspose.HTML para .NET.
 
 Então, por que esperar? Comece a explorar o mundo da conversão de HTML para imagem com Aspose.HTML para .NET hoje mesmo. Desbloqueie novas possibilidades e torne seus aplicativos web e desktop ainda mais envolventes e visualmente atraentes. Boa codificação!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

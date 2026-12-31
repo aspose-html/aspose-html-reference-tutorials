@@ -71,10 +71,6 @@ url: /th/java/converting-between-epub-and-image-formats/convert-epub-to-image-sp
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง EPUB เป็นภาพด้วยขนาดหน้าที่กำหนดเอง
 
 ในสภาพแวดล้อมการเผยแพร่ดิจิทัลสมัยใหม่ การแปลงไฟล์ EPUB ให้เป็นภาพคุณภาพสูงทำให้คุณมีความยืดหยุ่นสำหรับภาพขนาดย่อ, ตัวอย่าง, และสื่อการตลาด **Aspose.HTML for Java** ทำให้การแปลงนี้ง่ายดาย และคุณสามารถควบคุมผลลัพธ์ได้อย่างแม่นยำโดยการตั้งค่าขนาดหน้าที่กำหนดเองสำหรับภาพ บทแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด—from การตั้งค่าสภาพแวดล้อมจนถึงการเรนเดอร์ JPEG หรือ PNG ขั้นสุดท้าย—พร้อมอธิบายเหตุผลของแต่ละการตั้งค่า
@@ -213,11 +209,3 @@ A: ไลบรารีทำงานกับ Java 1.7 ขึ้นไป �
 - [วิธีแปลงหน้าของ EPUB เป็นภาพด้วย Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [แปลง EPUB เป็น BMP และภาพอื่น ๆ – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
 - [ตั้งค่าสีพื้นหลังของภาพสำหรับการแปลง EPUB เป็นภาพ](/html/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

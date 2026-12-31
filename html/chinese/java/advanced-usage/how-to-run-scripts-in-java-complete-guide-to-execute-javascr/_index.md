@@ -68,10 +68,6 @@ title: 如何运行脚本 – 执行 JavaScript 并提取数据
 url: /zh/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何运行脚本 – 执行 JavaScript 并提取数据
 
 如果您需要 **如何运行脚本**，即在纯 Java 应用程序中执行嵌入在 HTML 页面中的脚本，您来对地方了。许多网页抓取或自动化场景会因数据仅在页面的 JavaScript 执行后才出现而失败。在本教程中，您将学习一种完整的、可投入生产的方式来 **运行脚本**，然后 **通过 id 获取元素**，最后使用 Aspose.HTML for Java **提取内部文本**。我们还会涉及 **如何执行 javascript** 在其他环境中的方法，以及为什么 **在 java 中运行 javascript** 能成为无头自动化的游戏规则改变者。
@@ -334,19 +330,12 @@ A: 将 `.lic` 文件放在类路径上，或在任何 API 调用前执行 `Licen
 
 您现在拥有一套完整、端到端的 **如何运行脚本** 方案，能够检索 ID 元素并提取内部文本——全部无需启动浏览器。此技术非常适合数据提取流水线、自动化测试以及任何需要在服务器端评估客户端逻辑的场景。您可以进一步将其与 PDF 转换、图像渲染或 Selenium 结合，以实现可视化验证。
 
-**Last Updated:** 2026-11-05  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-11-05  
+**测试环境：** Aspose.HTML for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Aspose Html Guide](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Run Javascript In Html With Aspose Html For Java Full Guide](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

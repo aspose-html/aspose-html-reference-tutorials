@@ -23,10 +23,6 @@ title: Skapa zip‑fil i C# – Steg‑för‑steg guide för att zipa HTML i mi
 url: /sv/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa zip‑fil C# – Komplett guide för att zip‑a HTML
 
 Har du någonsin undrat **hur man zip‑ar HTML** direkt från din C#‑applikation utan att röra filsystemet? Du är inte ensam. Många utvecklare behöver **create zip file C#**‑stil för webbrapporter, e‑postbilagor eller temporär lagring, och den vanliga “spara till disk → zip”‑rutinen känns klumpig.  
@@ -326,8 +322,3 @@ Det är allt — inga temporära mappar, inga externa zip‑verktyg, och full ko
 - **Utöka handlern** för att inkludera ytterligare filer (t.ex. JSON‑manifest) tillsammans med HTML.  
 
 Känn dig fri att experimentera: ändra HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

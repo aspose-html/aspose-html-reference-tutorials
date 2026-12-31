@@ -23,10 +23,6 @@ title: Java'da HTML Öğelerini Çıkarma – Tam Kılavuz
 url: /tr/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Öğeleri Çıkarma – Tam Kılavuz
 
 Ever wondered **html öğelerini nasıl çıkaracağınızı** from a Java program without pulling your hair out? You're not the only one. Many developers hit a wall when they need to pull data from a static catalog or scrape a simple page, and the usual DOM tricks feel clunky.  
@@ -58,8 +54,6 @@ Aspose.HTML, **tek, iyi belgelenmiş bir API** sunar; hem CSS seçicilerini hem 
 - CSS seçicilerini uygulayın, **birden fazla css sınıfını seçme** dahil.  
 - **Java’da öğeleri sayma** programatik olarak.  
 - Gerçek dünya senaryoları için ipuçları, tuzaklar ve varyasyonlar.
-
-![html sorgulama örneği](https://example.com/images/query-html.png "Java ile html sorgulama gösteren ekran görüntüsü")
 
 ## HTML Sorgulama – Belgeyi Yükleme
 
@@ -251,8 +245,3 @@ Got a tricky selector or an edge case you can’t crack? Drop a comment below, a
 **Son Güncelleme:** 2026-04-23  
 **Test Edilen:** Aspose.HTML for Java 24.11  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

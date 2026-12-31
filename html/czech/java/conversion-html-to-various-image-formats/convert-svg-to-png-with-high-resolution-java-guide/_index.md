@@ -22,10 +22,6 @@ title: Převod SVG na PNG s vysokým rozlišením – Java průvodce
 url: /cs/java/conversion-html-to-various-image-formats/convert-svg-to-png-with-high-resolution-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod SVG na PNG – Vysoké rozlišení Java tutoriál
 
 Vždy jste potřebovali **převést SVG na PNG**, ale výstup vypadá rozmazaně nebo zůstává pozadí průhledné? Nejste v tom sami. V mnoha webových aplikacích a nástrojích pro reportování musí být PNG ostrý při 300 DPI a mít pevné bílé pozadí, jinak obrázek v tištěných médiích vypadá vybledle.  
@@ -179,8 +175,3 @@ Probrali jsme vše, co potřebujete k **převodu SVG na PNG**, **nahrazení prů
 Dále můžete zkoumat **ukládání SVG jako PNG** s různou hloubkou barev, nebo **renderování SVG jako PNG** uvnitř Spring Boot REST endpointu pro generování obrázků za běhu. Obě scénáře znovu používají stejný vzor `ImageSaveOptions`, takže už máte připravenou základnu pro tyto rozšíření.
 
 Máte otázky ohledně škálování, výkonu nebo integrace s jinými knihovnami pro obrázky? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

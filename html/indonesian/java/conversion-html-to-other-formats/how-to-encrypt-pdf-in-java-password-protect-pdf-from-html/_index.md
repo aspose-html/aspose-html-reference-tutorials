@@ -23,10 +23,6 @@ title: Cara Mengenkripsi PDF di Java – Lindungi PDF dengan Kata Sandi dari HTM
 url: /id/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengenkripsi PDF di Java – Lindungi PDF dengan Kata Sandi dari HTML
 
 Pernah bertanya-tanya **bagaimana cara mengenkripsi PDF** secara langsung dari kode Java Anda? Mungkin Anda sedang membangun portal web yang memungkinkan pengguna mengunduh laporan, tetapi Anda perlu menjaga dokumen tersebut tetap aman dari mata-mata. Kabar baik? Dengan Aspose.HTML untuk Java Anda dapat **melindungi PDF dengan kata sandi** saat mengonversi halaman HTML ke PDF—tanpa alat tambahan, tanpa langkah manual.
@@ -171,8 +167,6 @@ Converter.convertDocument(
 
 ### Gambaran Visual
 
-![diagram cara mengenkripsi pdf](https://example.com/images/pdf-encryption.png "diagram cara mengenkripsi pdf")
-
 *Diagram ini menggambarkan alur: HTML → Converter → PdfSaveOptions (dengan enkripsi) → PDF Terenkripsi.*
 
 ---
@@ -215,8 +209,3 @@ Kami memulai dengan pertanyaan **bagaimana cara mengenkripsi PDF** saat mengonve
 - **Jelajahi kombinasi izin lain**: coba nonaktifkan pencetakan untuk dokumen yang sangat rahasia.
 - **Proses batch banyak file HTML**: bungkus konversi dalam loop dan hasilkan zip PDF terenkripsi.
 - **Gabungkan dengan tanda tangan digital**: setelah enkripsi, gunakan Aspose.PDF untuk menambahkan tanda tangan kriptografis demi non‑repudiation
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Jak načíst HTML dokument pomocí streamování v Pythonu
 url: /cs/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst html dokument pomocí streamingu v Pythonu
 
 Pokud potřebujete **načíst html dokument** soubory, které mají několik set megabajtů nebo více, rychle narazíte na problémy s využitím paměti. Tento průvodce vám ukáže kompletní, připravené řešení, které používá **HTML streaming** k udržení nízké spotřeby paměti a zároveň vám poskytuje plný přístup k obsahu dokumentu.
@@ -74,7 +70,7 @@ Naučíte se, jak nakonfigurovat `HtmlSaveOptions`, povolit streaming a uložit 
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný.  
-* Knihovnu `aspose.html` (`pip install aspose-html`) – poskytuje `HTMLDocument` a `HtmlSaveOptions`.  
+* Knihovnu `aspose.html` (`pip install aspose-html-net`) – poskytuje `HTMLDocument` a `HtmlSaveOptions`.  
 * Adresář, který obsahuje velký HTML soubor, se kterým chcete pracovat (např. `large.html`).
 
 Tyto požadavky jsou minimální, takže se můžete soustředit na jádro logiky efektivního načítání HTML dokumentu.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

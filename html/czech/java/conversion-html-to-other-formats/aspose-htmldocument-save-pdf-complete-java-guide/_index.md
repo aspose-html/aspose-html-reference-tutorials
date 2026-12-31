@@ -50,10 +50,6 @@ title: Aspose HtmlDocument Uložit PDF – Kompletní Java průvodce
 url: /cs/java/conversion-html-to-other-formats/aspose-htmldocument-save-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HtmlDocument Save PDF – Kompletní průvodce pro Javu
 
 Už jste někdy potřebovali **aspose htmldocument save pdf**, ale nebyli jste si jisti, jak zacházet s chráněnou stránkou heslem? Nejste v tom sami. V mnoha podnikových aplikacích musíme stáhnout zabezpečenou HTML zprávu a převést ji na PDF pro archivaci nebo e‑mail, a dělat to ručně je obtížné.
@@ -259,8 +255,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

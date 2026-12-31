@@ -23,10 +23,6 @@ title: Lưu HTML vào ZIP trong C# – Hướng dẫn toàn diện
 url: /vi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML thành ZIP – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **lưu HTML thành ZIP** nhưng không chắc nên dùng lớp nào? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá web, bạn sẽ có một tệp HTML cộng với hình ảnh, CSS và script mà tất cả đều cần được đóng gói cùng nhau. Tin tốt là chỉ với vài dòng C# bạn có thể truyền mọi tài nguyên trực tiếp vào một tệp ZIP—không cần thư mục tạm.  
@@ -236,8 +232,3 @@ Chúng ta vừa minh họa cách **save HTML to ZIP** trong C# bằng cách kế
 Từ đây, bạn có thể:
 
 - Khám phá việc stream các tệp lớn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#でHTMLをZIPする方法 – カスタムリソースハンドラガ�
 url: /ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLをZIPにする方法 – カスタムリソースハンドラガイド
 
 **how to zip html** をディスクにファイルを書き出さずに C# のコードから直接実行したいと思ったことはありませんか？ あなただけではありません。HTML ページとその CSS、画像、フォントをオフライン配布用にパッケージ化する必要があるとき、多くの開発者が壁にぶつかり、保守が困難になる即席のファイルシステムコードを書いてしまいます。
@@ -238,8 +234,3 @@ namespace ZipHtmlDemo
 
 | シナリオ |
 |----------|
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

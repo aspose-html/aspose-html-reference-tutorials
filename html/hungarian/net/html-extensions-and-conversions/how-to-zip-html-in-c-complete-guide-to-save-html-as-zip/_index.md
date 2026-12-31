@@ -24,10 +24,6 @@ title: Hogyan zipeljük a HTML-t C#-ban – Teljes útmutató a HTML ZIP-be ment
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zip‑eljük a HTML‑t C#‑ben – Teljes útmutató a HTML ZIP‑be mentéséhez
 
 Gondoltad már valaha, **hogyan zip‑eljük a HTML** fájlokat anélkül, hogy nehéz archívumkönyvtárat használnánk? Lehet, hogy már megpróbáltad a fájlokat kézzel egy ZIP‑be húzni, és azt gondoltad: „Biztosan van programozott módja ennek a C#‑os alkalmazásomban.” A jó hír, hogy néhány sor kóddal megoldható, köszönhetően az Aspose.HTML `ResourceHandler`‑nek és a .NET beépített `ZipArchive`‑jének.  
@@ -292,8 +288,3 @@ Contents of the generated ZIP:
 Ha megnyitod az `output.zip`‑et a fájlkezelőben, ugyanazt a struktúrát fogod látni, mint az eredeti weboldal mappája – egy tökéletes **save html as zip** artefakt.
 
 ## Gyakran Ismételt Kérdések
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

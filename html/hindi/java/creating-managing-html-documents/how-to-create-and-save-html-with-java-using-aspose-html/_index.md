@@ -37,10 +37,6 @@ title: Aspose.HTML का उपयोग करके जावा में HT
 url: /hi/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके Aspose.HTML के साथ HTML कैसे बनाएं और सहेजें
 
 यदि आपको जावा एप्लिकेशन से **HTML बनाना और सहेजना** है, तो यह गाइड आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान दिखाता है। आप देखेंगे कि HTML में टेक्स्ट कैसे जोड़ें, एक पूर्ण HTML दस्तावेज़ कैसे जनरेट करें, और पैराग्राफ एलिमेंट कैसे डालें—सभी Aspose.HTML for Java लाइब्रेरी के साथ।
@@ -214,8 +210,3 @@ public class DomManipulation {
 - [जावा के लिए Aspose.HTML के साथ कोड से HTML बनाएं और सहेजें](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [जावा के लिए Aspose.HTML में HTML डॉक्यूमेंट कैसे सहेजें](/html/english/java/saving-html-documents/save-html-document/)
 - [जावा के साथ नया HTML एलिमेंट बनाएं – पूर्ण Aspose.HTML गाइड](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

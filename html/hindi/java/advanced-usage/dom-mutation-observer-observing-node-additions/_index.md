@@ -69,10 +69,6 @@ url: /hi/java/advanced-usage/dom-mutation-observer-observing-node-additions/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बॉडी में तत्व जोड़ें Aspose.HTML for Java के साथ DOM म्यूटेशन ऑब्ज़र्वर का उपयोग करके
 
 यदि आप एक Java डेवलपर हैं जिन्हें **append element to body** की आवश्यकता है और साथ ही DOM में होने वाले हर परिवर्तन पर नज़र रखना चाहते हैं, तो आप सही जगह पर आए हैं। Aspose.HTML for Java आपको **create HTML document Java** ऑब्जेक्ट्स बनाना, एक Mutation Observer संलग्न करना, और नोड्स के जोड़ने, हटाने या बदलने पर तुरंत प्रतिक्रिया देने में आसान बनाता है। इस चरण‑दर‑चरण ट्यूटोरियल में हम पूरी प्रक्रिया को समझेंगे—डॉक्यूमेंट सेटअप से लेकर साफ़‑सुथरे तरीके से **disconnect mutation observer** करने तक—ताकि आप अपने Java एप्लिकेशन में DOM परिवर्तन को आत्मविश्वास से मॉनिटर कर सकें।
@@ -228,9 +224,9 @@ A: `observer.disconnect()` (चरण 5) कॉल करें और यद�
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-09-03  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 **Related resources:** [Aspose.HTML forum](https://forum.aspose.com/) | [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/)
 
 ## संबंधित ट्यूटोरियल
@@ -238,11 +234,3 @@ A: `observer.disconnect()` (चरण 5) कॉल करें और यद�
 - [Advanced Mutation Observer with Aspose.HTML for Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

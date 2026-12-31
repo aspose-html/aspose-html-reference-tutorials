@@ -39,10 +39,6 @@ url: /el/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Φιλτράρετε Μηνύματα Χρησιμοποιώντας το Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -125,15 +121,8 @@ A: Απαιτείται εμπορική άδεια Aspose.HTML για Java γι
 **Δοκιμή Με:** Aspose.HTML for Java 23.12 (latest)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Πώς να δημιουργήσετε προσαρμοσμένο διαχειριστή σχήματος με Aspose.HTML για Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Διαχείριση Δεδομένων και Διαχείριση Ροής στο Aspose.HTML για Java](/html/java/data-handling-stream-management/)
 - [Διαχείριση Μηνυμάτων και Δικτύωση στο Aspose.HTML για Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

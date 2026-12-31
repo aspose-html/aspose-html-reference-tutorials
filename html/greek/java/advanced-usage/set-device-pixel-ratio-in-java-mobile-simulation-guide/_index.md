@@ -26,10 +26,6 @@ title: Ορισμός αναλογίας pixel συσκευής σε Java – Ο
 url: /el/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set device pixel ratio in Java – Οδηγός προσομοίωσης κινητής
 
 Ever needed to **set device pixel ratio** in Java to see how a page looks on a retina‑ready phone? You're not the only one. With Aspose.HTML you can spin up a sandbox, **set custom user agent**, and even **retrieve element background** colors—all without leaving your IDE.
@@ -140,8 +136,6 @@ Header background: rgb(255, 255, 255)
 
 ## Οπτική επισκόπηση
 
-![Διάγραμμα που δείχνει πώς το set device pixel ratio, το custom user agent, και το viewport συνδυάζονται μέσα στο Aspose.HTML sandbox για να προσομοιώσουν μια κινητή συσκευή](https://example.com/images/sandbox-diagram.png)
-
 *Το alt κείμενο της εικόνας περιέχει τη βασική λέξη-κλειδί, βοηθώντας τόσο τους crawlers αναζήτησης όσο και τους αναγνώστες οθόνης.*
 
 ## Συνηθισμένα προβλήματα και πώς να τα αποφύγετε
@@ -166,8 +160,3 @@ Header background: rgb(255, 255, 255)
 Μη διστάσετε να προσαρμόσετε τις διαστάσεις του viewport, να δοκιμάσετε διαφορετικό URL, ή να πειραματιστείτε με άλλες ιδιότητες CSS όπως `font-size` ή `margin`. Το ίδιο μοτίβο λειτουργεί για οποιοδήποτε στοιχείο χρειάζεται να ελέγξετε, καθιστώντας αυτήν την προσέγγιση ένα ευέλικτο εργαλείο στο κουτί εργαλείων web‑testing σας.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, σκεφτείτε να τον μοιραστείτε με συναδέλφους ή να δώσετε αστέρι στο αποθετήριο Aspose.HTML στο GitHub. Καλή προγραμματιστική, και εύχομαι τα pixel‑perfect τεστ σας πάντα να περνούν!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

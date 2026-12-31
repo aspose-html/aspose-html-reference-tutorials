@@ -23,10 +23,6 @@ title: Cách chuyển đổi HTML thành PNG – Hướng dẫn từng bước
 url: /vi/net/rendering-html-documents/how-to-render-html-as-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML thành PNG – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách render html** trực tiếp thành một tệp hình ảnh mà không cần sử dụng trình duyệt headless? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo thumbnail, bản xem trước email, hoặc PDF từ nội dung web, và cách nhanh nhất thường là **convert html to png** trên phía máy chủ.  
@@ -220,7 +216,7 @@ Chạy chương trình này sẽ tạo ra một PNG trông giống hệt trang g
 
 ![ví dụ render html sang PNG](/images/render-html-png.png "render html sang PNG – xem trước hình ảnh đầu ra")
 
-*Ảnh chụp màn hình trên hiển thị PNG được tạo bởi đoạn mã trên. Văn bản alt chứa từ khóa chính, đáp ứng SEO cho hình ảnh.*
+*Ảnh chụp màn hình trên hiển thị PNG được tạo bởi đoạn mã trên.
 
 ---
 
@@ -231,8 +227,3 @@ Bạn giờ đã biết **cách render html** thành tệp PNG bằng Aspose.HTM
 Sẵn sàng cho bước tiếp theo? Hãy thử nghiệm với các giá trị DPI khác nhau, chuyển định dạng đầu ra sang JPEG (`ImageFormat.Jpeg`), hoặc nhúng PNG trực tiếp vào PDF bằng Aspose.PDF. Mỗi biến thể dựa trên các nguyên tắc cốt lõi mà bạn vừa nắm vững.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận với trường hợp sử dụng của bạn, hoặc khám phá các hướng dẫn khác của chúng tôi về xử lý hình ảnh và tự động hoá tài liệu. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

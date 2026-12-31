@@ -21,10 +21,6 @@ title: Utvärdera JavaScript i Java – Komplett guide med Aspose.HTML
 url: /sv/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utvärdera JavaScript i Java – Komplett guide med Aspose.HTML
 
 Har du någonsin behövt **utvärdera JavaScript i Java** men varit osäker på vilket API som kan överbrygga klyftan? Du är inte ensam; många Java‑utvecklare stöter på detta hinder när de försöker manipulera HTML eller köra klient‑sidlogik på servern. Den goda nyheten? Aspose.HTML ger dig en skriptmotor som låter dig **köra JavaScript från Java**, ändra DOM och anropa funktioner – allt utan en webbläsare.
@@ -116,8 +112,6 @@ Till sist demonstrerar vi **set innerHTML JavaScript** genom att köra ett kodst
 > **Vad du kan förvänta dig:**  
 > Efter att `eval` har körts innehåller det minnes‑dokumentets `<body>` nu `<p>Hello</p>`. Uttrycket läser sedan `document.body.textContent`, vilket motorn returnerar till Java som en sträng. Detta visar kraften i **run JavaScript from Java** samtidigt som allt förblir typ‑säkert.
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *Bildtext: exempel på att utvärdera javascript i java – visar en Java‑konsol som skriver ut resultat*
 
 ## Vanliga variationer & kantfall
@@ -206,8 +200,3 @@ Härifrån kan du utforska:
 Känn dig fri att experimentera—byt ut `add`‑funktionen mot något mer komplext, eller skicka JSON‑strängar till skriptet och parsar dem tillbaka i Java. Möjligheterna är lika öppna som en webbläsares konsol, men med säkerheten och prestandan hos en server‑sid Java‑process.
 
 Har du frågor eller stötte på ett problem? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

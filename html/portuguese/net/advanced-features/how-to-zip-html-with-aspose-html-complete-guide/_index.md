@@ -23,10 +23,6 @@ title: Como compactar HTML com Aspose HTML – Guia completo
 url: /pt/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML com Aspose HTML – Guia Completo
 
 Já precisou **compactar HTML** junto com todas as imagens, arquivos CSS e scripts que ele referencia? Talvez você esteja criando um pacote de download para um sistema de ajuda offline, ou simplesmente queira distribuir um site estático como um único arquivo. De qualquer forma, aprender **como compactar HTML** é uma habilidade útil na caixa de ferramentas de um desenvolvedor .NET.
@@ -245,8 +241,3 @@ Acabamos de demonstrar **como compactar HTML** usando Aspose.HTML, um **custom r
 Agora você pode criar pacotes ZIP para sites estáticos, exportar bundles de documentação ou até automatizar backups offline—tudo com apenas algumas linhas de C#.
 
 Tem alguma variação que gostaria de compartilhar? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Εκτέλεση JavaScript σε Java χρησιμοποιώντας το
 url: /el/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # execute javascript in java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **execute javascript in java** αλλά δεν ήξερες πώς να εκκινήσεις ένα script που βρίσκεται μέσα σε μια συμβολοσειρά HTML; Δεν είσαι μόνος. Πολλοί προγραμματιστές Java αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν να αυτοματοποιήσουν ιστοσελίδες, να εξάγουν δυναμικό περιεχόμενο ή να δοκιμάσουν λογική client‑side χωρίς πρόγραμμα περιήγησης.  
@@ -217,8 +213,3 @@ public class JsExecutionExample {
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

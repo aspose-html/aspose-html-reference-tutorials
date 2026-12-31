@@ -29,7 +29,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -49,10 +49,9 @@ schemas:
   - answer: 'Add `MarkdownFeatures.HEADING` to the feature list. Example: `include_features=[MarkdownFeatures.LINK,
       MarkdownFeatures.PARAGRAPH, MarkdownFeatures.HEADING]`.'
     question: What if I need to keep headings (`<h1>`, `<h2>`) as well?
-  - answer: 'No. Inline styles are stripped because Markdown has no native styling.
+  - answer: No. Inline styles are stripped because Markdown has no native styling.
       If you need to preserve styling, consider converting to HTML first, then using
       a CSS‑in‑Markdown approach, but that goes beyond simple **html to markdown conversion**.
-      --- ## Conclusion We’ve just walked through **how to export h'
     question: Does the converter handle inline CSS?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: HTML을 Markdown으로 내보내는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML을 Markdown으로 내보내는 방법 – 완전한 Python 튜토리얼
 
@@ -85,7 +80,7 @@ url: /ko/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 - Python 3.8 이상 설치
 - 기본적인 명령줄 사용 경험
-- `aspose.html`(또는 유사) 패키지, 여기에는 `HTMLDocument`, `MarkdownSaveOptions`, `MarkdownFeatures`가 포함됩니다. 아직 설치하지 않았다면 `pip install aspose-html`으로 설치할 수 있습니다.
+- `aspose.html`(또는 유사) 패키지, 여기에는 `HTMLDocument`, `MarkdownSaveOptions`, `MarkdownFeatures`가 포함됩니다. 아직 설치하지 않았다면 `pip install aspose-html-net`으로 설치할 수 있습니다.
 
 > **Pro tip:** 가상 환경(강력히 권장)을 사용한다면 패키지를 설치하기 전에 활성화하여 의존성을 깔끔하게 관리하세요.
 
@@ -97,7 +92,7 @@ url: /ko/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -185,7 +180,7 @@ html_doc = HTMLDocument("YOUR_DIRECTORY/sample.html", encoding="utf-8")
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys
@@ -261,8 +256,3 @@ Happy coding, and may your Markdown always be clean!
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

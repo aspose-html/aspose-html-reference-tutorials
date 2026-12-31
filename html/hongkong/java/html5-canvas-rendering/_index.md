@@ -7,10 +7,6 @@ weight: 20
 url: /zh-hant/java/html5-canvas-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 進行 HTML5 和 Canvas 渲染
 
 ## 介紹
@@ -32,9 +28,3 @@ url: /zh-hant/java/html5-canvas-rendering/
 了解如何使用 Aspose.HTML for Java 建立 HTML5 Canvas 並將其轉換為 PDF。本指南非常適合希望增強 Web 專案的開發人員。
 ### [如何模擬 iPhone – 使用 Aspose.HTML 的完整指南](./how-to-emulate-iphone-complete-guide-with-aspose-html/)
 了解如何使用 Aspose.HTML 模擬 iPhone 瀏覽器環境，並將渲染結果匯出為 PDF 或圖像。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

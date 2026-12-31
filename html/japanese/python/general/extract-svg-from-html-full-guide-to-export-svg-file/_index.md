@@ -28,10 +28,6 @@ title: HTMLからSVGを抽出 – SVGファイルエクスポート完全ガイ�
 url: /ja/python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからSVGを抽出 – SVGファイルをエクスポートする完全ガイド
 
 Ever needed to **extract svg from html** but weren’t sure which API calls actually give you a clean, standalone file? You’re not alone. In many web‑automation projects the SVG lives tucked inside a page, and pulling it out while keeping the original styling is a bit of a head‑scratch.  
@@ -160,8 +156,6 @@ for (var i = 0; i < svgElements.length; i++) {
 
 以下は全スクリプトです。ExtendScript Toolkit のウィンドウに貼り付けて実行できます。`YOUR_DIRECTORY` を HTML ファイルがあるフォルダーに置き換えてください。
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -169,8 +163,3 @@ for (var i = 0; i < svgElements.length; i++) {
 - [Aspose.HTML for Java で SVG ドキュメントを保存](/html/english/java/saving-html-documents/save-svg-document/)
 - [Aspose.HTML for Java で SVG を XPS に変換する方法](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML for Java で SVG から PDF を作成](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

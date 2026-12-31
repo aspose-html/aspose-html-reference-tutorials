@@ -25,10 +25,6 @@ title: Как выполнять запросы к HTML в Java – выбир
 url: /ru/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять запросы к HTML в Java – Полное руководство
 
 Когда‑нибудь задавались вопросом **как выполнять запросы к HTML**, когда нужно извлечь данные со статической страницы? Возможно, вы создаёте инструмент мониторинга цен или собираете списки продуктов для каталога. В любом случае вы быстро поймёте, что выбор правильных узлов и извлечение их текста – это суть задачи.  
@@ -203,8 +199,3 @@ public class CssSelectorDemo {
 ![пример запроса HTML](/images/query-html-example.png "пример запроса HTML")
 
 *Изображение показывает вывод программы в консоль, иллюстрируя извлечённые названия продуктов и их цены.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

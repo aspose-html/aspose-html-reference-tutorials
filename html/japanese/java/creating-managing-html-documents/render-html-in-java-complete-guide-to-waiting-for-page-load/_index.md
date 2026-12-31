@@ -20,10 +20,6 @@ title: JavaでHTMLをレンダリングする – ページロード待機とク
 url: /ja/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをレンダリングする – 完全ガイド
 
 非同期スクリプトが原因でページが永遠に読み込み続けてしまったことはありませんか？ あなただけがこの壁にぶつかっているわけではありません。現代のサイトは `async/await`、fetch 呼び出し、クライアントサイドのテンプレートエンジンに依存しているため、単なる `HttpURLConnection` では骨組みしか取得できず、実際に必要な最終的な DOM は得られません。
@@ -159,8 +155,3 @@ System.out.println("Background color: " + bgColor);
 セレクタを変えてみたり、スクリーンショットを取得したり（`htmlDoc.save("page.png")`）、`waitForLoad()` 呼び出し前に独自の JavaScript を注入したりして、自由に実験してみてください。可能性はウェブと同じく無限です。
 
 質問や奇妙なバグに遭遇したら、下のコメント欄に書き込んでください。一緒にトラブルシュートしましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

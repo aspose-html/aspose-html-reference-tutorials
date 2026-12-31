@@ -30,10 +30,6 @@ title: Trích xuất SVG từ HTML bằng Python – Hướng dẫn toàn diện
 url: /vi/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất SVG từ HTML bằng Python – Hướng dẫn đầy đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **trích xuất SVG từ HTML** mà không cần sao chép thủ công mã markup? Bạn không phải là người duy nhất—các nhà phát triển thường cần lấy các đồ họa vector ra khỏi các trang web để tái sử dụng, báo cáo, hoặc chỉnh sửa thiết kế. Tin tốt là với vài dòng Python và thư viện Aspose.HTML, bạn có thể tự động hoá toàn bộ quá trình, **save SVG as file**, và thậm chí coi mỗi đồ họa như một tài liệu độc lập.
@@ -43,7 +39,7 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn mọi thứ c�
 ## Yêu cầu trước
 
 - Python 3.8+ đã được cài đặt (bất kỳ phiên bản mới nào cũng hoạt động).
-- Gói `aspose.html`. Cài đặt bằng `pip install aspose-html`.
+- Gói `aspose.html`. Cài đặt bằng `pip install aspose-html-net`.
 - Một bản sao cục bộ của tệp HTML chứa các đồ họa SVG mà bạn muốn trích xuất.
 - Kiến thức cơ bản về Python—không cần phức tạp, chỉ cần khả năng chạy script.
 
@@ -203,8 +199,6 @@ Bây giờ bạn có thể mở bất kỳ tệp `.svg` nào đã tạo trong In
 
 Dưới đây là sơ đồ nhanh về luồng dữ liệu—từ tệp HTML nguồn đến các tệp SVG riêng lẻ trên đĩa.
 
-![Sơ đồ quy trình trích xuất SVG từ HTML](https://example.com/diagram.png "Quy trình trích xuất SVG từ HTML")
-
 *Alt text: Sơ đồ cho thấy cách trích xuất SVG từ HTML bằng Python và Aspose.HTML.*
 
 ## Mở rộng giải pháp
@@ -230,8 +224,3 @@ Có câu hỏi về **how to export SVG files** trong môi trường khác, ho�
 - [Chuyển đổi SVG sang Image trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Chuyển đổi SVG sang PDF trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

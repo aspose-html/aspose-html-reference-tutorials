@@ -54,10 +54,6 @@ title: Giới hạn độ sâu xử lý HTML trong Python với Aspose.HTML
 url: /vi/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giới hạn độ sâu xử lý HTML trong Python với Aspose.HTML
 
 Nếu bạn cần **giới hạn độ sâu xử lý HTML trong Python**, Aspose.HTML cung cấp cách thực hiện đơn giản. Kiểm soát độ sâu xử lý CSS và JavaScript ngăn các chuỗi tài nguyên lồng nhau sâu tiêu tốn quá nhiều bộ nhớ, điều này rất quan trọng đối với các trang lớn hoặc các công việc batch phía máy chủ.
@@ -80,7 +76,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Thư viện được phân phối qua PyPI. Chạy lệnh sau trong terminal của bạn:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Quá trình cài đặt sẽ tải các binary gốc cho nền tảng hiện tại, vì vậy không cần thêm bất kỳ gói hệ thống nào.
@@ -192,8 +188,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Выполнение асинхронного JavaScript в Java — по
 url: /ru/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # выполнить async javascript в Java – Полное пошаговое руководство
 
 Когда‑либо вам нужно было **execute async javascript** из Java‑приложения, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этой проблемой, пытаясь соединить сервер‑сайд Java с клиент‑сайд скриптами. Хорошая новость в том, что с Aspose.HTML вы можете выполнить полноценный вызов `fetch`, прочитать локальный JSON‑файл и получить результат обратно в ваш Java‑код — без браузера.
@@ -213,8 +209,6 @@ public class JsExecution {
 
 ## Визуальный обзор  
 
-![скриншот результата execute async javascript](https://example.com/placeholder.png "вывод консоли execute async javascript")
-
 *Текст alt изображения:* **execute async javascript** вывод консоли, показывающий полученный заголовок.
 
 ---
@@ -232,8 +226,3 @@ public class JsExecution {
 Все эти расширения по‑прежнему опираются на основные идеи загрузки HTML, чтения JSON и выполнения JavaScript‑fetch, так что вы уже готовы к более глубоким экспериментам.
 
 Есть вопросы или столкнулись с проблемой? Оставьте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /ko/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.HTML을 사용한 CSS 및 HTML 양식 편집
 
 ## 소개
@@ -46,12 +42,6 @@ Java를 사용해 HTML을 파싱하고 CSS 속성을 추출하여 글꼴 크기�
 
 ### [Java에서 계산된 스타일 가져오기 – HTML에서 배경 색상 추출](./get-computed-style-java-extract-background-color-from-html/)
 Java용 Aspose.HTML을 사용해 HTML 요소의 계산된 스타일을 얻고 배경 색상을 추출하는 방법을 단계별로 안내합니다.
-
-
-
-
-
-
 
 ### [Java에서 요소의 계산된 스타일 가져오기 – 전체 단계별 가이드](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Java용 Aspose.HTML을 사용하여 요소의 계산된 CSS 스타일을 추출하고 활용하는 방법을 단계별로 안내합니다.
@@ -128,10 +118,3 @@ Aspose.HTML을 사용해 Java에서 요소의 display 속성 값을 추출하는
 
 ### [Java에서 CSS를 읽고 HTML 파일에서 배경 색상을 추출하는 방법](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Java에서 CSS를 읽고 요소의 배경색을 추출하는 방법. HTML 파일을 파싱하고, 요소 스타일을 가져와 배경색을 읽는 방법을 배웁니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

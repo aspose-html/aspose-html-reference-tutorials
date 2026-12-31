@@ -50,10 +50,6 @@ title: วิธีการใช้ใบอนุญาต Aspose ใน Pyth
 url: /th/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการใช้ลิขสิทธิ์ Aspose ใน Python – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีการใช้ลิขสิทธิ์ Aspose** ในโครงการ Python โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อการเรียกแรกของ Aspose API ทำให้เกิดข้อยกเว้นเรื่องลิขสิทธิ์ และวิธีแก้ก็ง่ายกว่าที่คิดเมื่อคุณรู้ขั้นตอนที่ถูกต้อง
@@ -77,7 +73,7 @@ url: /th/python/general/how-to-apply-aspose-license-in-python-complete-step-by-s
 ก่อนที่คุณจะ **ใช้ลิขสิทธิ์ Aspose**, ไลบรารีพื้นฐานต้องถูกติดตั้งไว้ก่อน วิธีที่ง่ายที่สุดคือใช้ `pip` พร้อมกับ Aspose‑HTML wheel ที่ห่อหุ้ม .NET assemblies
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** หากคุณทำงานภายใน virtual environment (แนะนำอย่างยิ่ง) ให้เปิดใช้งานก่อน วิธีนี้จะทำให้ dependencies ของคุณแยกจากโปรเจกต์อื่นและหลีกเลี่ยงการชนกันของเวอร์ชัน
@@ -273,8 +269,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

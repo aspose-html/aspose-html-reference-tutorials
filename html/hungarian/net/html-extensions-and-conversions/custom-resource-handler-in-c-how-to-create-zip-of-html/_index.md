@@ -60,10 +60,6 @@ title: Egyéni erőforráskezelő C#-ban – Hogyan készítsünk ZIP-et HTML-b�
 url: /hu/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi erőforráskezelő C#‑ban – Hogyan készítsünk ZIP‑et HTML‑ből
 
 Gondolkodtál már azon, hogyan lehet **egyedi erőforráskezelőt** létrehozni, amely egy HTML‑dokumentumot rendezett ZIP‑fájlba csomagol? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy HTML‑oldalt a CSS‑ével, képeivel és scriptjeivel együtt kell offline felhasználásra csomagolni. A jó hír? Az Aspose.HTML‑el néhány C#‑sorral megoldható – és teljes irányítást kapsz arról, hogy az egyes erőforrások hová kerülnek.
@@ -304,8 +300,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat dolgoznak fel, amel
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

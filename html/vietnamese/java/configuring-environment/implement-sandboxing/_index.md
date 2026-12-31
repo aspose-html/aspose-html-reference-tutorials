@@ -80,10 +80,6 @@ url: /vi/java/configuring-environment/implement-sandboxing/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML với Aspose.HTML cho Java – Sandbox
 
 ## Giới thiệu
@@ -234,11 +230,3 @@ Bạn đã thấy cách **tạo pdf từ html java** trong khi giữ các script
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Chuyển đổi HTML sang PDF – Thực thi yêu cầu web trong Aspose.HTML cho Java](/html/java/message-handling-networking/web-request-execution/)
 - [Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML cho Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

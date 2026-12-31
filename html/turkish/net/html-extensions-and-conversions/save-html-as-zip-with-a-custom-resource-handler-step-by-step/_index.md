@@ -24,10 +24,6 @@ title: HTML'yi özel bir kaynak işleyicisiyle zip olarak kaydet – adım adım
 url: /tr/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html'yi zip olarak kaydet – Tam Kılavuz
 
 Ever needed to **save html as zip** so you can ship a whole page with its images, CSS, and scripts in one tidy package? Maybe you’re building a crawler that archives articles, or you simply want a quick “download html as zip” button for your users. Either way, you’re probably wondering how to do it without writing a million lines of file‑IO code.
@@ -237,8 +233,3 @@ Denemekten çekinmeyin—akışları diske, bulut depolamaya ya da bir veritaban
 *Görsel alt metni:* **html'yi zip olarak kaydet iş akışı diyagramı**
 
 Bu öğreticiyi faydalı bulduysanız, bir yorum bırakın, bir ekip arkadaşınızla paylaşın veya yardımcı betiklerinizi tuttuğunuz depoya yıldız verin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Convertir HTML a PDF en Python usando Aspose HTML Converter
 url: /es/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PDF en Python usando Aspose HTML Converter
 
 Si necesitas **convertir HTML a PDF** rápidamente, esta guía te muestra exactamente cómo hacerlo con la biblioteca Aspose.HTML para Python. Ya sea que estés construyendo un servicio web que convierta páginas enviadas por usuarios en PDFs imprimibles o automatizando la generación de informes, los pasos a continuación te ofrecen una solución completa y lista para ejecutar.
@@ -86,7 +82,7 @@ Antes de comenzar, asegúrate de tener:
 * Archivos de muestra HTML o EPUB que deseas convertir.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Instala el paquete dentro de un entorno virtual para mantener las dependencias aisladas.
@@ -152,8 +148,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 ### Salida esperada
 
 Después de ejecutar el script, `output.pdf` contendrá una representación fiel de `input.html`. Ábrelo con cualquier visor de PDF para verificar que las fuentes, imágenes y saltos de página coincidan con la página web original.
-
-![Diagrama de conversión](https://example.com/conversion-diagram.png "Diagrama que muestra la conversión de archivos HTML y EPUB a PDF usando Aspose HTML Converter")
 
 *(Texto alternativo de la imagen: Diagrama que muestra la conversión de archivos HTML y EPUB a PDF usando Aspose HTML Converter)*
 
@@ -340,8 +334,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
 - [Convertir EPUB a PDF en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

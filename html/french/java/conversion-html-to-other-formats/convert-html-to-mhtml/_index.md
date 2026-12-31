@@ -70,10 +70,6 @@ url: /fr/java/conversion-html-to-other-formats/convert-html-to-mhtml/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir HTML en MHTML avec Aspose.HTML pour Java
 
 Convertir HTML en MHTML est une exigence courante lorsque vous avez besoin d'un fichier unique et portable contenant une page HTML ainsi que toutes ses ressources (images, CSS, scripts). Dans ce tutoriel, vous apprendrez **comment convertir HTML en MHTML** avec Aspose.HTML pour Java, verrez comment **enregistrer HTML en MHTML**, et découvrirez la meilleure façon de **charger un document HTML**‑style Java. Que vous archiviez des pages web, génériez du contenu prêt pour les e‑mails ou construisiez un pipeline de reporting, les étapes ci‑dessous vous y amèneront rapidement.
@@ -184,31 +180,29 @@ Aspose.HTML pour Java n'est pas limité au MHTML. Si vous devez également gén�
 
 ## Questions fréquemment posées
 
-**Q1 : Qu'est‑ce que le MHTML, et pourquoi l'utilise‑t‑on ?**  
-R1 : Le MHTML (MIME HTML) est un format de fichier qui combine une page HTML et toutes ses ressources (images, styles, scripts) en un seul fichier. Il est idéal pour archiver des pages web ou envoyer du contenu autonome par e‑mail.
+**Q1: Qu'est‑ce que le MHTML, et pourquoi l'utilise‑t‑on ?**  
+R1: Le MHTML (MIME HTML) est un format de fichier qui combine une page HTML et toutes ses ressources (images, styles, scripts) en un seul fichier. Il est idéal pour archiver des pages web ou envoyer du contenu autonome par e‑mail.
 
-**Q2 : Puis‑je personnaliser les règles de gestion des ressources dans Aspose.HTML pour Java ?**  
-R2 : Oui, Aspose.HTML pour Java vous permet de personnaliser les règles de gestion des ressources, vous donnant le contrôle sur la façon dont les ressources sont traitées pendant la conversion.
+**Q2: Puis‑je personnaliser les règles de gestion des ressources dans Aspose.HTML pour Java ?**  
+R2: Oui, Aspose.HTML pour Java vous permet de personnaliser les règles de gestion des ressources, vous donnant le contrôle sur la façon dont les ressources sont traitées pendant la conversion.
 
-**Q3 : Aspose.HTML pour Java est‑il adapté aux conversions par lots ?**  
-R3 : Oui, Aspose.HTML pour Java peut être utilisé pour les conversions par lots, ce qui en fait un outil polyvalent pour gérer de multiples conversions HTML en MHTML.
+**Q3: Aspose.HTML pour Java est‑il adapté aux conversions par lots ?**  
+R3: Oui, Aspose.HTML pour Java peut être utilisé pour les conversions par lots, ce qui en fait un outil polyvalent pour gérer de multiples conversions HTML en MHTML.
 
-**Q4 : Quels sont les avantages d'utiliser Aspose.HTML pour Java par rapport à d'autres outils de conversion ?**  
-R4 : Aspose.HTML pour Java offre des fonctionnalités avancées, une gestion précise des ressources, et prend en charge la conversion vers plus de 12 formats de sortie, traitant des fichiers jusqu'à 500 Mo avec une faible consommation de mémoire.
+**Q4: Quels sont les avantages d'utiliser Aspose.HTML pour Java par rapport à d'autres outils de conversion ?**  
+R4: Aspose.HTML pour Java offre des fonctionnalités avancées, une gestion précise des ressources, et prend en charge la conversion vers plus de 12 formats de sortie, traitant des fichiers jusqu'à 500 Mo avec une faible consommation de mémoire.
 
-**Q5 : Comment obtenir une licence temporaire pour Aspose.HTML pour Java ?**  
-R5 : Vous pouvez obtenir une licence temporaire pour Aspose.HTML pour Java depuis [ici](https://purchase.aspose.com/temporary-license/).
+**Q5: Comment obtenir une licence temporaire pour Aspose.HTML pour Java ?**  
+R5: Vous pouvez obtenir une licence temporaire pour Aspose.HTML pour Java depuis [ici](https://purchase.aspose.com/temporary-license/).
 
-## Questions fréquemment posées supplémentaires
+**Q6: Puis‑je convertir une URL distante directement sans l'enregistrer au préalable ?**  
+R6: Oui – passez l'URL au constructeur `HTMLDocument` (par ex., `new HTMLDocument("https://example.com")`) et la bibliothèque récupérera la page automatiquement.
 
-**Q : Puis‑je convertir une URL distante directement sans l'enregistrer au préalable ?**  
-R : Oui – passez l'URL au constructeur `HTMLDocument` (par ex., `new HTMLDocument("https://example.com")`) et la bibliothèque récupérera la page automatiquement.
+**Q7: Le convertisseur préserve‑t‑il l'exécution du JavaScript ?**  
+R7: Non. La conversion capture le balisage statique et les ressources ; le contenu dynamique généré par JavaScript à l'exécution n'est pas exécuté.
 
-**Q : Le convertisseur préserve‑t‑il l'exécution du JavaScript ?**  
-R : Non. La conversion capture le balisage statique et les ressources ; le contenu dynamique généré par JavaScript à l'exécution n'est pas exécuté.
-
-**Q : Quelles versions de Java sont prises en charge ?**  
-R : Aspose.HTML pour Java prend en charge Java 8 et les versions ultérieures.
+**Q8: Quelles versions de Java sont prises en charge ?**  
+R8: Aspose.HTML pour Java prend en charge Java 8 et les versions ultérieures.
 
 ## Conclusion
 
@@ -227,11 +221,3 @@ Vous disposez maintenant d'une recette complète, prête pour la production, pou
 - [Enregistrer le document HTML dans Aspose.HTML pour Java](/html/java/saving-html-documents/save-html-document/)
 - [Convertir Html en Pdf en Java – Guide étape par étape avec taille de page](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Charger des documents HTML depuis une URL dans Aspose.HTML pour Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

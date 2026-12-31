@@ -22,10 +22,6 @@ title: 使用 Aspose.HTML 從 HTML 建立 PDF – 步驟教學指南
 url: /zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PDF – 完整 Aspose.HTML 教學
 
 是否曾經需要 **create pdf from html**，卻不確定哪個函式庫能提供對字型、頁面大小與樣式的精細控制？你並不孤單。在本指南中，我們將示範一個實務範例，使用 Aspose.HTML for .NET 函式庫 **convert html to pdf**，同時說明如何 **set pdf page size** 與 **append style to head** 以使用自訂字型。
@@ -215,8 +211,3 @@ class Program
 祝開發順利，願你的 PDF 永遠如你所願！
 
 ![Create PDF from HTML example](/images/create-pdf-from-html.png "Screenshot showing the generated PDF – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

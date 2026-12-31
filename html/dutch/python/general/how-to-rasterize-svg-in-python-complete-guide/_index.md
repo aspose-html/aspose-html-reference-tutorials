@@ -47,10 +47,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: Hoe SVG te rasteriseren in Python – Complete gids
 url: /nl/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe SVG te rasteriseren in Python – Complete gids
 
@@ -77,12 +71,10 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 - Python 3.8 of nieuwer (de bibliotheek ondersteunt 3.6+)
 - Een via pip installeerbare kopie van **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – dit is de enige externe afhankelijkheid.
+  (`pip install aspose-html-net`) – dit is de enige externe afhankelijkheid.
 - Een SVG‑bestand dat je wilt rasteriseren (elke vectorafbeelding volstaat).
 
 Dat is alles. Geen zware beeldverwerkingspakketten, geen externe CLI‑tools. Alleen Python en één pakket.
-
-![Hoe SVG te rasteriseren in Python – diagram van het conversieproces](https://example.com/placeholder-image.png "Hoe SVG te rasteriseren in Python – diagram van het conversieproces")
 
 ## Stap 1: Installeer en importeer Aspose.HTML
 
@@ -90,7 +82,7 @@ Allereerst — laten we de bibliotheek op je machine krijgen en de klassen impor
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -271,8 +263,3 @@ Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan een
 - [How to Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

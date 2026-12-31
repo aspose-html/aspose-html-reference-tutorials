@@ -51,10 +51,6 @@ title: แปลง HTML เป็น Markdown ด้วย Python – คู่
 url: /th/python/general/convert-html-to-markdown-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown ใน Python – คู่มือเต็มขั้นตอน
 
 เคยสงสัย **วิธีแปลง HTML** ให้เป็น markdown ที่สะอาดและเป็นแบบ Git‑flavored โดยไม่ต้องบิดหัวไหม? คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะเดินผ่านกระบวนการ **convert html to markdown** ทั้งหมดด้วยสคริปต์ Python ขนาดเล็ก เพื่อให้คุณเปลี่ยนไฟล์ `.html` ที่บันทึกไว้เป็นไฟล์ `.md` พร้อมคอมมิทได้ในไม่กี่วินาที
@@ -76,7 +72,7 @@ url: /th/python/general/convert-html-to-markdown-in-python-full-step-by-step-gui
 หากคุณยังไม่ได้ติดตั้ง, ให้ติดตั้งไลบรารีที่ให้เราใช้ `HTMLDocument` และ `MarkdownSaveOptions` รันคำสั่งนี้ครั้งเดียวในเทอร์มินัลของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv .venv`) เพื่อให้แพคเกจแยกจาก site‑packages ของระบบ
@@ -191,7 +187,7 @@ Markdown ที่ได้จะสะท้อนโครงสร้าง�
 
 ## สรุปขั้นตอนแบบเป็นลำดับ
 
-1. **Install** `aspose-html` → `pip install aspose-html`.
+1. **Install** `aspose-html` → `pip install aspose-html-net`.
 2. **Load** เอกสาร HTML ของคุณด้วย `HTMLDocument`.
 3. **Configure** `MarkdownSaveOptions` ด้วย `git = True`.
 4. **Convert** และ **save** ด้วย `Converter.convert_html`.
@@ -209,9 +205,6 @@ Markdown ที่ได้จะสะท้อนโครงสร้าง�
 
 *พร้อมที่จะทำให้ pipeline เอกสารของคุณอัตโนมัติหรือยัง? ดาวน์โหลดสคริปต์, ชี้ไปที่แหล่ง HTML ของคุณ, แล้วปล่อยให้การแปลงทำงานหนักให้คุณ หากเจอปัญหาใด ๆ คอมเมนต์ด้านล่าง—ขอให้โค้ดดิ้งสนุก!*
 
-![Diagram showing the flow from HTML file → HTMLDocument → MarkdownSaveOptions (Git‑flavored) → Converter → Markdown file](image-placeholder.png "Diagram of HTML to Markdown conversion flow")
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
@@ -219,8 +212,3 @@ Markdown ที่ได้จะสะท้อนโครงสร้าง�
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

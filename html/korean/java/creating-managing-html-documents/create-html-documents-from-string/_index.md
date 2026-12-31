@@ -13,10 +13,6 @@ url: /ko/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 코드에서 HTML 생성 및 저장
 
 ## 소개
@@ -100,35 +96,26 @@ Aspose.HTML for Java는 Java를 사용해 HTML 문서를 프로그래밍 방식�
 ### Aspose.HTML 지원은 어디서 받을 수 있나요?
 [Aspose forum](https://forum.aspose.com/c/html/29)에서 지원을 받을 수 있습니다.
 
-## 자주 묻는 질문
+### HTML 파일을 수동으로 작성하는 것과 어떻게 다입니까?
+Aspose.HTML를 사용하면 HTML을 프로그래밍 방식으로 생성할 수 있어 동적 콘텐츠, 배치 처리, 다른 데이터 소스와의 통합 등에 필수적입니다.
 
-**Q: HTML 파일을 수동으로 작성하는 것과 어떻게 다입니까?**  
-A: Aspose.HTML를 사용하면 HTML을 프로그래밍 방식으로 생성할 수 있어 동적 콘텐츠, 배치 처리, 다른 데이터 소스와의 통합 등에 필수적입니다.
+### 생성된 문서에 CSS나 JavaScript를 추가할 수 있나요?
+예, `HTMLDocument`를 만들기 전에 문자열에 `<style>` 또는 `<script>` 태그를 포함하면 됩니다.
 
-**Q: 생성된 문서에 CSS나 JavaScript를 추가할 수 있나요?**  
-A: 예, `HTMLDocument`를 만들기 전에 문자열에 `<style>` 또는 `<script>` 태그를 포함하면 됩니다.
+### 생성 후 HTML을 PDF나 이미지로 변환할 수 있나요?
+Aspose.HTML는 동일한 문서를 PDF, PNG, JPEG 등 다양한 형식으로 변환할 수 있는 API를 제공합니다.
 
-**Q: 생성 후 HTML을 PDF나 이미지로 변환할 수 있나요?**  
-A: Aspose.HTML는 동일한 문서를 PDF, PNG, JPEG 등 다양한 형식으로 변환할 수 있는 API를 제공합니다.
+### 지원되는 Java 버전은 무엇인가요?
+라이브러리는 Java 8 및 이후 버전과 호환됩니다.
 
-**Q: 지원되는 Java 버전은 무엇인가요?**  
-A: 라이브러리는 Java 8 및 이후 버전과 호환됩니다.
-
-**Q: 문서를 수동으로 닫아야 하나요?**  
-A: `HTMLDocument`는 `AutoCloseable`을 구현하므로 try‑with‑resources 블록에서 사용할 수 있으며, 필요하면 `document.dispose()`를 호출해도 안전합니다.
+### 문서를 수동으로 닫아야 하나요?
+`HTMLDocument`는 `AutoCloseable`을 구현하므로 try‑with‑resources 블록에서 사용할 수 있으며, 필요하면 `document.dispose()`를 호출해도 안전합니다.
 
 ## 결론
 이제 **코드에서 HTML을 생성**, **문자열에서 HTML을 생성**, 그리고 **Java를 사용해 HTML 파일을 저장**하는 방법을 알게 되었습니다. 이 기술을 활용하면 자동 보고서 생성, 이메일 템플릿 제작, 실시간 HTML 생산 등 다양한 시나리오를 구현할 수 있습니다. 더 풍부한 마크업, CSS 스타일링을 시도하거나 결과물을 PDF로 변환해 오프라인 배포에도 활용해 보세요.
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-08  
+**테스트 환경:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**작성자:** Aspose  

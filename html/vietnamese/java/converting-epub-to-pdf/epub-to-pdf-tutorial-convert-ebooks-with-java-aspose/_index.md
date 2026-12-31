@@ -25,10 +25,6 @@ title: 'Hướng dẫn chuyển epub sang pdf: Chuyển đổi eBook bằng Java
 url: /vi/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn chuyển epub sang pdf – Chuyển EPUB thành PDF với phông chữ nhúng
 
 Bạn đang tìm một **hướng dẫn chuyển epub sang pdf** thực sự hiệu quả? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách chuyển đổi file epub** sang PDF với mọi phông chữ được nhúng bằng Aspose HTML for Java.  
@@ -188,8 +184,3 @@ Bạn đã có một **hướng dẫn chuyển epub sang pdf** hoàn chỉnh, ch
 - Tìm hiểu các định dạng khác của Aspose, như chuyển HTML hoặc SVG sang PDF, để mở rộng công cụ tự động hoá tài liệu của bạn.
 
 Chúc bạn lập trình vui vẻ và tận hưởng tự do khi biến bất kỳ ebook nào thành PDF hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

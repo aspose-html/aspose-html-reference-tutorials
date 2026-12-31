@@ -51,10 +51,6 @@ title: Jak zakázat antialiasing pro ostřejší obrázky – krok za krokem
 url: /cs/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zakázat antialiasing pro ostřejší obrázky – krok za krokem
 
 Už jste se někdy zamysleli **jak zakázat antialiasing** při renderování HTML do obrázku? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jejich ikony nebo schémata ztratí ostrost, protože renderér ve výchozím nastavení vyhlazuje každou hranu. Dobrá zpráva? Vypnutí antialiasingu je jednorázový příkaz a okamžitě **zlepší ostrost obrázku** pro ty pixel‑perfektní scénáře.
@@ -216,14 +212,8 @@ Pokud vám tento návod přišel užitečný, dejte mu palec nahoru, sdílejte h
 
 ![how to disable antialiasing example](/images/disable-antialiasing.png "how to disable antialiasing example")
 
-
 ## Související tutoriály
 
 - [Jak renderovat HTML do PNG s Aspose – kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 a Canvas renderování s Aspose.HTML pro Java](/html/english/java/html5-canvas-rendering/)
 - [Jak používat Aspose.HTML pro Java – ovládnutí renderování HTML5 Canvas](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

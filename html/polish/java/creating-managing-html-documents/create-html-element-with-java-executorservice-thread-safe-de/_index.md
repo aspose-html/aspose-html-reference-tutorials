@@ -23,10 +23,6 @@ title: Utwórz element HTML przy użyciu Java ExecutorService – demonstracja w
 url: /pl/java/creating-managing-html-documents/create-html-element-with-java-executorservice-thread-safe-de/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz element HTML przy użyciu Java ExecutorService – Demo wątkowo‑bezpieczne
 
 Kiedykolwiek potrzebowałeś **create HTML element** z Javy, gdy wiele wątków pracuje nad tym samym dokumentem? Nie jesteś jedynym, który drapie się po głowie nad bezpieczeństwem wątków przy manipulacji DOM. Dobrą wiadomością jest to, że biblioteka Aspose.HTML wykonuje ciężką pracę za Ciebie, pozwalając skupić się na logice, a nie martwić się o warunki wyścigu.
@@ -198,8 +194,3 @@ Właśnie pokazaliśmy, jak **create HTML element** w Javie przy użyciu **fixed
 Gotowy na kolejny krok? Spróbuj zamienić akapit na bardziej złożoną strukturę (np. `<div>` z zagnieżdżonymi `<span>`), albo poeksperymentuj z większą pulą, aby zobaczyć, jak skaluje się wydajność. Możesz także włączyć ten wzorzec do usługi internetowej, która modyfikuje szablony w locie — pamiętaj tylko, by kontrolować rozmiar puli.
 
 Jeśli ten tutorial okazał się pomocny, daj łapkę w górę, podziel się nim z zespołem lub zostaw komentarz z własnymi wariantami. Szczęśliwego kodowania i miłego tworzenia wątkowo‑bezpiecznych generatorów HTML!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: วิธีสร้าง PDF จาก HTML ด้วย Python โด
 url: /th/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF จาก HTML ใน Python ด้วย Aspose.HTML
 
 หากคุณต้องการ **สร้าง PDF จาก HTML** ในโครงการ Python คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอนด้วย Aspose.HTML คุณจะได้โซลูชันแบบเรียกเดียวที่แปลงไฟล์ HTML เป็น PDF โดยไม่ต้องใช้ไฟล์กลางใด ๆ ตอบคำถามทั่วไป *วิธีแปลง HTML เป็น PDF* อย่างสะอาดและพร้อมใช้งานในสภาพแวดล้อมการผลิต
@@ -92,7 +88,7 @@ url: /th/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-htm
 ขั้นแรกให้เพิ่มแพคเกจ Aspose.HTML อย่างเป็นทางการจาก PyPI ไลบรารีนี้รวมคลาส `Converter` ที่ใช้ตลอดบทเรียน
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **ทำไมต้องทำขั้นตอนนี้?** การติดตั้งแพคเกจทำให้คุณได้ API ล่าสุดที่เต็มคุณสมบัติ รองรับ **python convert HTML to PDF** ด้วยการเรนเดอร์ CSS, SVG, และ JavaScript อย่างแม่นยำ
@@ -196,7 +192,7 @@ Converter.convert(str(html_path), str(pdf_path), settings)
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.
@@ -262,8 +258,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

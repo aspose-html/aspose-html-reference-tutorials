@@ -23,10 +23,6 @@ title: 如何在 C# 中壓縮 HTML – 將 HTML 儲存為 Zip
 url: /zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中壓縮 HTML 為 Zip – 將 HTML 儲存至 Zip
 
 在 C# 中壓縮 HTML 為 Zip 是當你想將網頁打包供離線使用時的常見需求。無論是將單一頁面連同其圖片一起打包，或是匯出整個網站，**將 HTML 儲存至 Zip** 都能讓所有檔案保持整齊且可攜帶。本教學將一步步示範完整、可直接執行的解決方案，除了壓縮 HTML 標記外，還會將每個參考的資源直接串流寫入壓縮檔。
@@ -221,8 +217,3 @@ image.png
 若將檔案解壓並在瀏覽器開啟 `index.html`，圖片會正確顯示，因為相對路徑已被保留。
 
 ## 常見問題
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

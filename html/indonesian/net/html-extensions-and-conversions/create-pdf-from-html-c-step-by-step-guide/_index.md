@@ -24,10 +24,6 @@ title: Buat PDF dari HTML – Panduan Langkah demi Langkah C#
 url: /id/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML – Panduan Langkah‑per‑Langkah C#
 
 Pernah perlu **membuat PDF dari HTML** tetapi tidak yakin perpustakaan mana yang akan memberikan tipografi yang tajam dan kontrol penuh atas dimensi halaman? Anda tidak sendirian. Dalam banyak alur kerja web‑ke‑dokumen, masalah terbesar adalah membuat PDF yang dihasilkan terlihat persis seperti tampilan di browser—terutama di Linux dimana hinting dapat menentukan kejelasan teks.
@@ -187,8 +183,3 @@ Selanjutnya, Anda dapat mengeksplorasi penambahan header/footer melalui CSS `@pa
 Ada ide unik yang ingin Anda coba? Bagikan di komentar, atau buat pull request pada gist GitHub yang terhubung di bawah. Selamat coding, dan nikmati PDF yang tajam!
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

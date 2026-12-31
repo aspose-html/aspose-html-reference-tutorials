@@ -24,10 +24,6 @@ title: Thiết lập Tỷ lệ Pixel của Thiết bị trong Java – Hướng 
 url: /vi/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Tỷ Lệ Pixel Thiết Bị trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **đặt tỷ lệ pixel thiết bị** khi render một trang web từ Java? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần mô phỏng màn hình di động DPI cao để ảnh chụp màn hình trông sắc nét, đặc biệt khi họ sau này **lưu html dưới dạng hình ảnh** cho báo cáo hoặc tài sản marketing. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế thực hiện đúng điều đó—cùng với việc chỉ cho bạn cách **đặt user agent tùy chỉnh**, **lấy tiêu đề trang java**, và **chuyển đổi html sang png** bằng Aspose.HTML.
@@ -196,8 +192,3 @@ Hãy thoải mái thử nghiệm—thay đổi DPR thành 3.0, đổi user‑age
 Nếu bạn thấy hướng dẫn này hữu ích, hãy khám phá các chủ đề liên quan như **tạo PDF với Aspose.HTML**, **các giải pháp thay thế headless Chrome**, hoặc **render hàng loạt nhiều URL**. Chúc lập trình vui vẻ, và hy vọng ảnh chụp màn hình của bạn luôn sắc nét!
 
 ![đặt tỷ lệ pixel thiết bị trong sandbox Java](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

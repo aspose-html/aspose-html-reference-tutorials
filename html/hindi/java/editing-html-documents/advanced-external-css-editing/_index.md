@@ -41,10 +41,6 @@ url: /hi/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS को कैसे संपादित करें: Aspose.HTML for Java के साथ उन्नत बाहरी CSS संपादन
 
 ## परिचय
@@ -181,11 +177,3 @@ A: बिल्कुल। रनटाइम डेटा के आधार 
 - [Aspose.HTML for Java के साथ HTML दस्तावेज़ों में CSS जोड़ें](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ों में CSS – इनलाइन CSS कैसे जोड़ें](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java के साथ उन्नत CSS एक्सटेंशन तकनीकें](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

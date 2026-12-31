@@ -45,10 +45,6 @@ title: Chuyển đổi HTML sang PDF bằng Java – Hướng dẫn batch song s
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF với Java – Hướng dẫn Batch Song song
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang PDF** nhưng cảm thấy bế tắc vì phải xử lý hàng chục tệp? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi xây dựng trình tạo báo cáo hoặc xuất hoá đơn. Tin tốt là gì? Chỉ với vài dòng Java và một thread pool thông minh, bạn có thể **batch chuyển đổi HTML sang PDF** trong chớp mắt, **lưu tài liệu HTML dưới dạng PDF**, và thậm chí **tắt ExecutorService một cách nhẹ nhàng** khi công việc đã hoàn thành.
@@ -210,8 +206,6 @@ Nếu bạn dự đoán PDF rất lớn hoặc engine render chậm, hãy tăng 
 
 Dưới đây là toàn bộ chương trình mà bạn có thể sao chép‑dán vào một file `HtmlToPdfBatch.java` duy nhất. Chỉ cần thêm dependency OpenHTMLtoPDF (hoặc thư viện bạn thích) vào `pom.xml` hoặc Gradle build, và bạn đã sẵn sàng.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh cùng các giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -219,8 +213,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wyodrębnij dźwięk z HTML – Jak wyodrębnić media i wideo
 url: /pl/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie dźwięku z HTML – Kompletny poradnik ekstrakcji mediów
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić dźwięk z HTML**, ale nie byłeś pewien, która biblioteka wykona ciężką pracę? Nie jesteś sam. Wielu programistów napotyka problem, gdy strona internetowa osadza wideo lub podcasty i potrzebują surowych plików do przetwarzania offline.  
@@ -195,8 +191,3 @@ Omówiliśmy wszystko, co potrzebne do **extract audio from HTML** i, przy okazj
 Kolejne kroki? Spróbuj przeiterować wszystkie elementy multimedialne, eksperymentuj z różnymi formatami wyjściowymi lub zintegrować ekstraktor z większym pipeline'em do przeszukiwania sieci. Możliwości są tak nieograniczone, jak sam internet.  
 
 Masz pytania lub napotkałeś nietypowy przypadek? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

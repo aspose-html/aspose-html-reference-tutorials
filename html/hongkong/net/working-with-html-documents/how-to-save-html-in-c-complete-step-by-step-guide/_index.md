@@ -20,10 +20,6 @@ title: 如何在 C# 中儲存 HTML – 完整一步步指南
 url: /zh-hant/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 HTML – 完整步驟指南
 
 有沒有想過 **如何儲存 html** 從 `HTMLDocument` 而不觸碰檔案系統？也許你正在構建一個需要將產生的標記作為回應返回的 Web 服務，或只是想在測試時將所有內容保留在記憶體中。無論哪種情況，你都來對地方了。
@@ -235,8 +231,3 @@ A: 對於非常大的文件，可能會受到記憶體限制。此時可考慮�
 還有其他想了解的情境嗎？留下評論吧，祝編程愉快！
 
 ![How to save HTML example](/images/save-html.png "how to save html illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

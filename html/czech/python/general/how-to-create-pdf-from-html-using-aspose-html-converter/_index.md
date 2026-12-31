@@ -53,10 +53,6 @@ title: Jak vytvořit PDF z HTML pomocí Aspose HTML Converter
 url: /cs/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PDF z HTML pomocí Aspose HTML Converter
 
 Pokud potřebujete **vytvořit PDF z HTML** v Python projektu, tento návod ukazuje kompletní postup. Naučíte se, jak převést HTML na PDF, uložit HTML jako PDF a řešit běžné okrajové případy pomocí knihovny Aspose HTML Converter.
@@ -76,7 +72,7 @@ Jedinou externí závislostí je **Aspose.HTML for Python via .NET**, kterou nai
 Aspose HTML Converter je distribuován jako NuGet balíček, který funguje přes most `pythonnet`. Nainstalujte oba balíčky `aspose.html` a `pythonnet` jedním příkazem:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Spuštěním tohoto příkazu se stáhne knihovna, zaregistruje .NET runtime a zpřístupní se Python balíček `aspose.html`. Pokud narazíte na chyby oprávnění, přidejte `--user` nebo spusťte příkaz ve virtuálním prostředí.
@@ -198,7 +194,7 @@ Začleňte tento CSS do vašeho HTML souboru a poté spusťte stejné kroky pře
 * **Pro tip:** Vždy používejte absolutní cesty, když skript běží jako naplánovaná úloha. Relativní cesty se mohou rozbít, pokud se změní pracovní adresář.  
 * **Úskalí:** Pokus o převod HTML souboru, který odkazuje na externí zdroje (fonty, obrázky) hostované v privátní síti, selže, pokud skript nemá přístup k síti. Předem si tyto zdroje stáhněte nebo je vložte jako data URI.  
 * **Pro tip:** Nastavte `pdf_options.optimize_output = True` pro velké dokumenty, aby se snížila velikost souboru bez ztráty kvality.  
-* **Úskalí:** Použití zastaralé verze Aspose HTML může způsobit rozdíly ve vykreslování. Udržujte knihovnu aktuální pomocí `pip install -U aspose.html`.
+* **Úskalí:** Použití zastaralé verze Aspose HTML může způsobit rozdíly ve vykreslování. Udržujte knihovnu aktuální pomocí `pip install -U aspose-html-net`.
 
 ## Závěr
 
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Cách bật khử răng cưa cho việc hiển thị hình ảnh HTML tro
 url: /vi/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật khử răng cưa khi render ảnh HTML trong C#
 
 Nếu bạn cần **cách bật khử răng cưa** khi chuyển đổi nội dung web sang bitmap, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Việc render ảnh chất lượng cao rất quan trọng khi bạn tạo thumbnail, PDF hoặc screenshot cần hiển thị sắc nét trên mọi màn hình. Khi hoàn thành hướng dẫn này, bạn sẽ có thể render HTML thành ảnh với các cạnh mượt mà và không có hiện tượng răng cưa.
@@ -227,18 +223,12 @@ class Program
         using var bitmap = new Bitmap(outputPath);
         Console.WriteLine($"Width: {bitmap.Width}px, Height: {bitmap.Height}px");
         Console.Write
-
+```
 
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách render html thành ảnh với C# – Hướng Dẫn Toàn Diện](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [Tutorial HTML sang Image – Render HTML thành PNG trong C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Cách Sử Dụng Aspose Để Render HTML thành PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

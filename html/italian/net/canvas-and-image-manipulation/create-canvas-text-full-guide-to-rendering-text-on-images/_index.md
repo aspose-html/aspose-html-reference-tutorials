@@ -25,10 +25,6 @@ title: Crea testo su canvas – Guida completa alla resa del testo su immagini
 url: /it/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea testo su canvas – Guida completa al rendering
 
 Hai mai avuto bisogno di **creare testo su canvas** ma non eri sicuro di come ottenere glifi nitidi su ogni piattaforma? Non sei solo. Molti sviluppatori incontrano un problema quando il loro testo appare sfocato su Linux, soprattutto durante la conversione di HTML in un'immagine.  
@@ -227,8 +223,3 @@ Pronto per la prossima sfida? Prova ad aggiungere gradienti di sfondo, ruotare i
 Se hai incontrato qualche strano problema o hai idee per estensioni, lascia un commento. Buona programmazione e goditi quei caratteri affilati come rasoi!  
 
 *Immagine che illustra un canvas con testo nitido (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

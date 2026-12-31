@@ -64,10 +64,6 @@ title: แปลง html เป็น png – คู่มือการแป�
 url: /th/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง html เป็น png – คู่มือการแปลงเป็นชุด
 
 เคยต้องการ **แปลง html เป็น png** แต่มีไฟล์เพียงไม่กี่ไฟล์อยู่เท่านั้นหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเผชิญกับสถานการณ์เดียวกันเมื่อสร้างภาพย่อ, ตัวอย่างอีเมล, หรือรายงานอัตโนมัติ ข่าวดีคือด้วยไม่กี่บรรทัดของ Java และไลบรารี Aspose.HTML คุณสามารถ **บันทึก html เป็น png** เป็นจำนวนมากโดยไม่ต้องคลิกด้วยมือ
@@ -75,8 +71,6 @@ url: /th/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 ในบทแนะนำนี้ เราจะพาคุณผ่านโซลูชันที่สมบูรณ์พร้อมใช้งานที่ **วิธีแปลงเป็นชุด** หลายสิบหน้าในไม่กี่วินาที เมื่อจบคุณจะรู้วิธี **แปลงหลายไฟล์ html**, ตำแหน่งที่ PNG จะถูกบันทึก, และสิ่งที่ต้องปรับถ้าเพจของคุณมีทรัพยากรภายนอก ไม่มีเนื้อหาเกินจำเป็น เพียงขั้นตอนปฏิบัติที่คุณสามารถคัดลอก‑วางไปใช้ในโปรเจคของคุณ
 
 ---
-
-![แผนภาพแสดงกระบวนการจากโฟลเดอร์ HTML → ตัวแปลงชุด Java → โฟลเดอร์ผลลัพธ์ PNG (แปลง html เป็น png)](https://example.com/convert-html-to-png-flow.png "กระบวนการแปลง html เป็น png")
 
 *ข้อความอธิบายภาพ: แผนภาพแสดงวิธีแปลง html เป็น png ด้วยกระบวนการชุด Java.*
 
@@ -293,10 +287,3 @@ A: เอกสาร API อย่างเป็นทางการของ
 - [คู่มือการแปลง Html เป็น Png แบบชุด](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [คู่มือ Java ครบชุดการแปลง Html เป็น Webp ด้วย Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [คู่มือการแปลง Html เป็น Pdf ใน Java แบบขนานด้วย Fixed Thread Pool](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

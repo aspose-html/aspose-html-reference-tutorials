@@ -50,10 +50,6 @@ title: Nastavte šířku a výšku obrázku při převodu Wordu na PNG – kompl
 url: /cs/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte šířku a výšku obrázku při převodu Wordu na PNG – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **nastavit šířku a výšku obrázku**, když **převádíte Word na PNG**? Nejste jediní. Mnoho vývojářů narazí na problém, když výchozí export vytvoří rozmazaný obrázek nebo nesprávné rozměry, a pak stráví hodiny hledáním oprav, které skutečně fungují.
@@ -266,8 +262,3 @@ namespace WordToPngDemo
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何使用 Aspose HTML 在 PDF 中嵌入字体 – 将 EPUB 转换为 P
 url: /zh/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中嵌入字体（使用 Aspose HTML） – 完整指南
 
 有没有想过 **如何嵌入字体** 到 PDF 中而不破坏布局？你并不孤单——开发者在需要可靠、可归档的 PDF 时经常会问这个问题。好消息是 Aspose.HTML 让这件事出奇地简单，而且你可以在 **将 epub 转换为 pdf** 的同时完成。
@@ -188,8 +184,3 @@ public class EpubToPdfA3 {
 - 将相同的模式应用于其他 **aspose html conversion** 任务。
 
 准备好迈出下一步了吗？尝试批量转换 EPUB、添加自定义水印，或实验 PDF/A‑2 合规性。Aspose.HTML API 足够灵活，能够处理所有这些需求，而你现在已经掌握了一个  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

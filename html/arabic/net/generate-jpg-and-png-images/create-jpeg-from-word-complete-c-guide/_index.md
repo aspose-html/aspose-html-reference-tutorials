@@ -60,10 +60,6 @@ title: إنشاء JPEG من Word – دليل C# الكامل
 url: /ar/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء JPEG من Word – دليل C# كامل
 
 هل احتجت يومًا إلى **إنشاء JPEG من Word** لكن لم تكن متأكدًا أي API تختار؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يرغبون في تضمين معاينة مستند على موقع ويب أو إنشاء صور مصغرة لحملة بريد إلكتروني.
@@ -274,8 +270,3 @@ var document = new Document("protected.docx", loadOptions);
 - [تحويل docx إلى png – إنشاء أرشيف zip دليل C#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [كيفية تمكين Antialiasing عند تحويل DOCX إلى PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [تحويل HTML إلى JPEG في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

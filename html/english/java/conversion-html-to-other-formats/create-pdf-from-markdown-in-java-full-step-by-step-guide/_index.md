@@ -78,10 +78,6 @@ title: Create PDF from Markdown in Java – Full Step‑by‑Step Guide
 url: /java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from Markdown in Java – Full Step‑by‑Step Guide
 
 Ever wondered how to **create PDF from Markdown** using Java? In this tutorial we’ll walk through a clean, end‑to‑end solution that turns a *markdown file* into a polished PDF document. Whether you’re building a documentation generator or need to ship reports as PDFs, learning to **convert markdown to PDF** is a handy skill that pays off quickly.
@@ -229,17 +225,10 @@ Addressing these issues early saves you from debugging cryptic “null pointer�
 
 Automated tests are a great way to guarantee that your **convert markdown to pdf** routine stays reliable
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

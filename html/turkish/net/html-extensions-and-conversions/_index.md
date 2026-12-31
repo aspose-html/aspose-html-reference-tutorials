@@ -7,12 +7,6 @@ weight: 20
 url: /tr/net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Uzantıları ve Dönüşümleri
 
 Web geliştirme becerilerinizi geliştirmek ve HTML uzantılarının ve dönüşümlerinin gücünü açığa çıkarmak için can atıyor musunuz? Başka yere bakmayın! Bu kapsamlı kılavuzda, .NET için Aspose.HTML kullanarak HTML uzantıları ve dönüşümleri öğreticilerinin dünyasına dalacağız.
@@ -40,7 +34,6 @@ Aspose.HTML for .NET yalnızca bir kütüphane değil; web geliştirme dünyası
 ## HTML Uzantıları ve Dönüşümleri Eğitimleri
 
 ### [Convert HTML to PDF with bold‑italic font using Aspose.HTML](./convert-html-to-pdf-with-bold-italic-font-using-aspose-html/)
-
 
 ### [Aspose.HTML ile .NET'te HTML'yi PDF'ye dönüştürün](./convert-html-to-pdf/)
 ### [Aspose.HTML ile .NET'te HTML'den PDF Oluşturma – Adım Adım Kılavuz](./create-pdf-from-html-with-aspose-step-by-step-guide/)
@@ -250,10 +243,3 @@ Aspose.HTML for .NET kullanarak HTML'yi ZIP arşivine dönüştürün. Adım ad�
 
 ### [C#'de Aspose.HTML kullanarak HTML'yi zip olarak nasıl kaydederim](./how-to-save-html-as-zip-using-aspose-html-in-c/)
 Aspose.HTML ile C#'ta HTML'yi zip olarak kaydedin. HTML'den zip oluşturmayı ve HTML'yi zip arşivine dışa aktarmayı birkaç net adımda öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

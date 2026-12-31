@@ -24,10 +24,6 @@ title: PDF létrehozása HTML-ből – Teljes C# útmutató antialiasinggal
 url: /hu/net/html-extensions-and-conversions/create-pdf-from-html-full-c-guide-with-antialiasing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből – Teljes C# útmutató
 
 Valaha szükséged volt **PDF létrehozására HTML‑ből**, de nem tudtad, melyik könyvtár biztosítja a tiszta szöveget és a sima grafikát? Nem vagy egyedül. Sok fejlesztő küzd a weboldalak nyomtatható PDF‑vé konvertálásával, miközben meg akarja őrizni az elrendezést, a betűtípusokat és a képek minőségét.  
@@ -300,10 +296,3 @@ Most bemutattuk, hogyan **PDF‑t hozhatunk létre HTML‑ből** az Aspose.HTML 
 Ezután érdemes lehet felfedezni, hogyan **konvertáljunk HTML‑t PDF‑vé** egyedi fejléc/lábléc hozzáadásával, vagy elmélyedni a **HTML mentésében PDF‑ként** a hiperhivatkozások megőrzése mellett. Mindkét téma természetesen épül arra, amit itt megtettünk, és ugyanaz a könyvtár könnyedén lehetővé teszi ezeket a bővítéseket.
 
 Van még kérdésed? Írj kommentet, kísérletezz a beállításokkal, és jó kódolást! 
-
-![Diagram showing the flow from HTML file → Aspose.HTML engine → PDF file (create pdf from html)](image-placeholder.png "Create PDF from HTML conversion flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Liberação automática de bloqueio em Java – Tutorial de edição de H
 url: /pt/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liberação automática de bloqueio em Java – Tutorial de Edição de HTML Thread‑Safe
 
 Já precisou de **liberação automática de bloqueio** enquanto lida com várias threads que acessam o mesmo arquivo HTML? É um problema comum—seu código pode facilmente pisar nos próprios pés, produzindo marcação corrompida ou exceções aleatórias. Neste guia vamos mostrar exatamente como **carregar um documento HTML em Java**, **criar um elemento HTML em Java** e **adicionar um parágrafo ao HTML** com segurança, tudo enquanto **executa várias threads java** sem precisar desbloquear manualmente.
@@ -196,8 +192,3 @@ Começamos com **carregar documento html java**, depois mostramos como **criar e
 - Explore as APIs de manipulação de CSS do Aspose.HTML para estilizar os parágrafos que você acabou de adicionar.
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum problema, ou compartilhar como você adaptou este padrão em seus próprios projetos. Boa programação com threads!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

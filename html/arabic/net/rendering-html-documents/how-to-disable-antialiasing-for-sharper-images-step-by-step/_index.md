@@ -50,10 +50,6 @@ title: كيفية تعطيل التنعيم للحصول على صور أكثر 
 url: /ar/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعطيل التنعيم للحصول على صور أكثر حدة – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف يتم تعطيل التنعيم** عند تحويل HTML إلى صورة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تصبح أيقوناتهم أو مخططاتهم غير واضحة لأن المُعالج يُنعّم كل حافة بشكل افتراضي. الخبر السار؟ إيقاف التنعيم هو سطر واحد فقط، ويُحسّن على الفور **حدة الصورة** لتلك السيناريوهات التي تتطلب دقة البكسل.
@@ -222,8 +218,3 @@ class SharpImageDemo
 - [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5 وعرض Canvas باستخدام Aspose.HTML للـ Java](/html/english/java/html5-canvas-rendering/)
 - [كيفية استخدام Aspose.HTML للـ Java - إتقان عرض HTML5 Canvas](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

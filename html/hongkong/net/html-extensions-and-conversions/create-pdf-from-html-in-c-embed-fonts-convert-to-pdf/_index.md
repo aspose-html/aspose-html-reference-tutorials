@@ -22,10 +22,6 @@ title: 於 C# 中從 HTML 產生 PDF – 嵌入字型並轉換為 PDF
 url: /zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從 HTML 建立 PDF – 嵌入字型與轉換為 PDF
 
 是否曾需要 **create PDF from HTML**，卻不確定如何讓自訂字型保持清晰？你並非唯一遇到此問題的開發者——許多開發者在將網頁內容轉為可列印格式時都會卡關。好消息是 Aspose.HTML 讓這一切變得輕鬆：你可以嵌入網路字型、將 HTML 轉換為 PDF，甚至只需幾行 C# 程式碼就能 **save HTML as PDF**。
@@ -237,8 +233,3 @@ class FontStyleDemo
 <img src="assets/create-pdf-from-html-diagram.png" alt="嵌入字型的 HTML 轉 PDF 範例">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

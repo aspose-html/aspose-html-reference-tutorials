@@ -34,10 +34,6 @@ title: Cara membuat opsi penanganan sumber daya dengan Python
 url: /id/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat opsi penanganan sumber daya dengan Python
 
 Jika Anda perlu **membuat opsi penanganan sumber daya** untuk ekspor Markdown, panduan ini memberikan solusi lengkap. Anda akan melihat secara tepat **cara mengatur kedalaman penanganan maksimum** sehingga sumber daya bersarang berhenti diproses setelah tingkat yang diinginkan.
@@ -185,8 +181,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cara Mengompres HTML di C# – Tutorial Penangan Sumber Daya Kustom](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Cara membuat penangan skema kustom dengan Aspose.HTML untuk Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

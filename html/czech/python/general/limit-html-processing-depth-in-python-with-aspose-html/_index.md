@@ -55,10 +55,6 @@ title: Omezte hloubku zpracování HTML v Pythonu pomocí Aspose.HTML
 url: /cs/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omezte hloubku zpracování HTML v Pythonu pomocí Aspose.HTML
 
 Pokud potřebujete **omezit hloubku zpracování HTML v Pythonu**, Aspose.HTML poskytuje jednoduchý způsob, jak to provést. Řízení hloubky zpracování CSS a JavaScriptu zabraňuje tomu, aby hluboce vnořené řetězce zdrojů spotřebovávaly nadměrnou paměť, což je nezbytné pro velké stránky nebo server‑side dávkové úlohy.
@@ -79,7 +75,7 @@ Tento tutoriál vám ukáže, jak nakonfigurovat **resource handling options** p
 Knihovna je distribuována přes PyPI. Spusťte následující příkaz ve vašem terminálu:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Instalace stáhne nativní binární soubory jádra pro aktuální platformu, takže nejsou vyžadovány žádné další systémové balíčky.
@@ -191,8 +187,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

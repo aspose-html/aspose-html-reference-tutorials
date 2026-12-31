@@ -25,10 +25,6 @@ title: Maak EPUB van HTML – Volledige Java-gids voor het bouwen en opslaan van
 url: /nl/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB maken vanuit HTML – Complete Java‑tutorial
 
 Heb je ooit **een EPUB vanuit HTML moeten maken** maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan bij het omzetten van webinhoud naar e‑books. Het goede nieuws is dat je met Aspose.HTML for Java HTML naar EPUB kunt converteren, een cover‑afbeelding kunt toevoegen, en tenslotte **een EPUB‑bestand kunt opslaan** met slechts een paar regels code.
@@ -191,8 +187,3 @@ Nu kun je e‑book‑generatie automatiseren voor documentatie, tutorials of zel
 - Combineer deze aanpak met een CI/CD‑pipeline zodat elke release automatisch een bijgewerkte EPUB levert.
 
 Voel je vrij om de code aan te passen, je eigen assets in te voegen, en je creativiteit de vrije loop te laten. Veel plezier met e‑book‑bouwen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Rendera HTML till bild i C# – Komplett programmeringsguide
 url: /sv/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera HTML som bild i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **rendera html som bild** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam – många utvecklare stöter på samma problem när de behöver en miniatyr av en webbsida, en PDF‑förhandsgranskning eller en e‑postbanner som genereras i farten.  
@@ -277,8 +273,3 @@ Vi har just visat dig hur du **renderar html som bild** med Aspose.HTML, täckt 
 - Lek med `ImageRenderingOptions.BackgroundColor` för att skapa bilder med egna bakgrunder.  
 
 Om du stöter på några konstigheter – som saknade typsnitt eller externa resurser – gå tillbaka till avsnittet “Vanliga frågor” eller lämna en kommentar nedan. Lycka till med rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

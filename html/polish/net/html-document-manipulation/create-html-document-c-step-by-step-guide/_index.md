@@ -24,10 +24,6 @@ title: Tworzenie dokumentu HTML w C# – Przewodnik krok po kroku
 url: /pl/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument HTML w C# – Przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć dokument HTML w C#** od podstaw, a potem zmienić wygląd jednego akapitu? Nie jesteś sam. W wielu projektach automatyzacji sieciowej tworzysz plik HTML, wyszukujesz znacznik po jego ID i stosujesz styl – często pogrubienie + pochylenie – bez wchodzenia w przeglądarkę.  
@@ -183,8 +179,3 @@ Właśnie **utworzyliśmy dokument HTML w C#**, **pobieraliśmy element po id**,
 Gotowy na kolejny krok? Spróbuj zamienić `WebFontStyle` na inne enumy, np. `Underline`, lub połącz kilka stylów ręcznie. Albo eksperymentuj z ładowaniem zewnętrznego pliku HTML i zastosuj tę samą technikę do setek elementów. Nie ma granic, a Ty masz solidne podstawy, na których możesz budować.
 
 Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

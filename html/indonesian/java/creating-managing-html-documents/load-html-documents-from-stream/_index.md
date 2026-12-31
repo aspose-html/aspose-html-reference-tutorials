@@ -67,10 +67,6 @@ url: /id/java/creating-managing-html-documents/load-html-documents-from-stream/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -165,21 +161,12 @@ A: Jika Anda mengalami masalah, konsultasikan [forum dukungan](https://forum.asp
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-04  
+**Diuji Dengan:** Aspose.HTML for Java 23.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Muat Dokumen HTML dari URL di Aspose.HTML untuk Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Tangani Peristiwa Muat Dokumen di Aspose.HTML untuk Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

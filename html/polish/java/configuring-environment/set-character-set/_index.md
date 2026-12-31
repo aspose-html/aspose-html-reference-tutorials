@@ -13,10 +13,6 @@ url: /pl/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić zestaw znaków w Javie przy użyciu Aspose.HTML
 
 ## Wprowadzenie
@@ -160,10 +156,3 @@ Teraz wiesz **jak ustawić charset w Javie** przy użyciu Aspose.HTML oraz jak *
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.HTML for Java 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

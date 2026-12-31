@@ -27,10 +27,6 @@ title: Benutzerdefinierter Ressourcen‑Handler in Aspose HTML – Leitfaden z
 url: /de/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierter Ressourcen-Handler – HTML-Ausgabe mit Aspose HTML erfassen
 
 Haben Sie jemals einen **custom resource handler** benötigt, um jede Datei abzufangen, die Aspose HTML während einer Konvertierung schreibt? Vielleicht wollten Sie HTML, Bilder oder CSS direkt in den Speicher statt auf die Festplatte leiten. Das ist ein sehr häufiges Szenario, wenn Sie einen Web‑Service bauen, der zustandslos bleiben muss, oder wenn Sie einfach **HTML in einen Stream speichern** möchten, um es später zu verarbeiten.
@@ -283,8 +279,3 @@ Als Nächstes könnten Sie erkunden:
 - **Streaming directly to an HTTP response** in ASP.NET Core für sofortigen Download.
 
 Probieren Sie das aus, und Sie werden sehen, wie leistungsfähig ein maßgeschneiderter **custom resource handler** in realen Szenarien sein kann. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

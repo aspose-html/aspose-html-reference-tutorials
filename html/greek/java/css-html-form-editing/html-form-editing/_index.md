@@ -97,10 +97,6 @@ url: /el/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποβολή Φόρμας HTML Java – Επεξεργασία, Υποβολή και Έλεγχος Υποβολής Φόρμας με Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -278,11 +274,3 @@ A: Το `result.isSuccess()` επιστρέφει `false`; μπορείτε να
 - [Έλεγχος Υποβολής Φόρμας - Επεξεργασία και Υποβολή Φόρμας HTML με Aspose.HTML για Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Αυτοματοποίηση Συμπλήρωσης Φόρμας HTML με Aspose.HTML για Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS και Επεξεργασία Φόρμας HTML με Aspose.HTML για Java](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

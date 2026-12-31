@@ -50,10 +50,6 @@ title: Hogyan készítsünk HTML‑ről PDF‑re útmutatót Pythonban
 url: /hu/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre egy html‑ról pdf‑re tutorialt Pythonban
 
 Ha **html to pdf tutorial**-ra van szükséged, ez az útmutató megmutatja, hogyan **save html as pdf**, **convert html to pdf**, és **export html to pdf** Python használatával. Emellett megtanulod, hogyan konfiguráld a **resource handling pdf** beállításokat, hogy a konverzió gyors és megbízható maradjon.
@@ -228,8 +224,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML to PDF Tutorial: Convert Web Pages to PDF with Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Convert HTML to PDF in Java in One Line](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

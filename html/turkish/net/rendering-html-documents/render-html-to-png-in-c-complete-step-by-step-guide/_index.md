@@ -24,10 +24,6 @@ title: C#'ta HTML'yi PNG'ye Dönüştür – Tam Adım Adım Rehber
 url: /tr/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML'yi PNG'ye Dönüştür – Tam Adım Adım Kılavuz
 
 Hiç **render HTML to PNG** yapmanız gerektiğinde .NET projesinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, tam bir tarayıcı açmadan bir web sayfasının piksel‑kusursuz anlık görüntüsünü almak istediğinde bir engelle karşılaşıyor.  
@@ -268,8 +264,3 @@ Bir sonraki adıma hazır mısınız? Birden fazla sayfayı tek bir çok‑sayfa
 Keyifli kodlamalar, ve ekran görüntüleriniz her zaman kristal‑net olsun!  
 
 ![Rendered PNG preview showing the bold‑italic heading](/images/rendered-preview.png "render html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

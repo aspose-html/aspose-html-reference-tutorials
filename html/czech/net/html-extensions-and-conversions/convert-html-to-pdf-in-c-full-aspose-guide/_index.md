@@ -23,10 +23,6 @@ title: Převod HTML do PDF v C# – Kompletní průvodce Aspose
 url: /cs/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-full-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF v C# – Kompletní průvodce Aspose
 
 Už jste se někdy zamysleli, jak **převést HTML do PDF** bez boje s nepořádkem v knihovnách nebo externími službami? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést dynamický HTML soubor do čistého, tisknutelného PDF—zejména když design spoléhá na vlastní fonty nebo kombinované styly jako tučné + kurzíva.
@@ -179,8 +175,3 @@ Pokud narazíte na problémy, zkuste:
 - Nastavit `htmlDoc.BaseUrl = new Uri(Path.GetDirectoryName(htmlPath));` pro usnadnění řešení zdrojů.  
 - Použít `PdfRenderingOptions` pro úpravu DPI nebo okrajů stránky.  
 - Povolit `htmlDoc.IsJavaScriptEnabled = true`, pokud vaše HTML závisí na obsahu generovaném skripty (používejte opatrně).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

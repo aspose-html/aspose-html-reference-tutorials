@@ -22,10 +22,6 @@ title: HTML PDF-re konvertálási útmutató – HTML PDF-re konvertálás az As
 url: /hu/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑PDF oktató – HTML konvertálása PDF‑be az Aspose‑szal
 
 Valaha is elgondolkodtál azon, hogyan lehet egy rendezetlen weboldalt tiszta PDF‑fájlra átalakítani anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Ebben a **html to pdf tutorial**‑ban pontosan megmutatjuk, hogyan **render html as pdf** az Aspose HTML for .NET segítségével, JavaScript‑végrehajtással és antialiasing‑gal, hogy az eredmény professzionális legyen.
@@ -174,8 +170,6 @@ class Program
 
 **Várható kimenet:** Egy `output.pdf` nevű fájl, amely az `input.html` mellett helyezkedik el. Nyisd meg, és egy hű PDF ábrázolást látsz az eredeti oldalról, beleértve minden JavaScript‑ által generált tartalmat.
 
-![HTML‑PDF oktató kimenet előnézete](https://example.com/preview.png "HTML‑PDF oktató – megjelenített PDF eredmény")
-
 *Kép alternatív szövege:* **html to pdf tutorial** előnézet, amely a megjelenített PDF oldalt mutatja.
 
 ## Következtetés  
@@ -185,8 +179,3 @@ Ebben a **html to pdf tutorial**‑ban végigvezettük a teljes életciklust, am
 Mi a következő? Próbáld meg a konverternek URL‑t adni helyi fájl helyett, kísérletezz a nyomtatási CSS media query‑kkel, vagy integráld a kódot egy ASP.NET Core végpontra, hogy a felhasználók valós időben letölthessék a PDF‑eket. A határ csak a képzeleted, ha az Aspose rugalmasságát egy szilárd renderelési folyamat ismeretével kombinálod.
 
 Van kérdésed a speciális esetekkel, licenceléssel vagy teljesítménnyel kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: تحويل HTML إلى PDF – تصدير HTML كملف PDF مع دليل
 url: /ar/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF – تصدير HTML كملف PDF مع دليل Python كامل
 
 هل تساءلت يومًا **كيف تحول HTML** إلى PDF أنيق دون الحاجة إلى أدوات سطر الأوامر؟ لست وحدك. سواء كنت تحتاج إلى أرشفة مقال ويب، أو إنشاء فواتير من قالب، أو تعبئة تقرير لعميل، فإن *convert html to pdf* مهمة تظهر أكثر مما تتخيل.
@@ -73,7 +69,7 @@ url: /ar/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-p
 أسهل طريقة لـ *convert html to pdf* في Python هي باستخدام حزمة **Aspose.HTML for Python via .NET**. هي تدعم CSS، JavaScript، وحتى الموارد الخارجية مثل الصور.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت خلف بروكسي مؤسسي، أضف `--proxy http://your-proxy:port` إلى الأمر.
@@ -153,8 +149,6 @@ print(f"✅ PDF created at: {output_path}")
 * الصور معروضة بشكل صحيح، مأخوذة من مجلد `pdf_resources`
 * التخطيط مطابق تمامًا لصفحة HTML الأصلية (بما في ذلك الهوامش، الرؤوس، والتذييلات)
 
-![convert html to pdf result example](https://example.com/images/pdf-screenshot.png "Result of converting HTML to PDF using Python")
-
 *نص بديل:* *convert html to pdf result example* – يُظهر ناتج الـ PDF بجانب HTML الأصلي.
 
 ---
@@ -225,8 +219,3 @@ merged.save("final_output.pdf")
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Wie man die PDF-Seitengröße beim Konvertieren von HTML zu PDF in Java f
 url: /de/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die PDF‑Seitengröße beim Konvertieren von HTML zu PDF in Java festlegt
 
 Haben Sie jemals **PDF-Dateien mit benutzerdefinierter Größe** aus einer HTML-Quelle erstellen müssen, waren sich aber nicht sicher, wie Sie die Abmessungen oder die Bildschärfe steuern können? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn die Standard‑A4‑Ausgabe für ihre Rechnungsvorlagen oder Marketing‑Flyer nicht passt.  
@@ -187,8 +183,6 @@ Kompilieren Sie die Klasse, führen Sie sie aus und öffnen Sie `output.pdf`. Si
 ## Visuelle Referenz
 Unten ist ein schneller Screenshot des erzeugten PDFs (A5 Hochformat). Der Alt‑Text enthält bewusst das Haupt‑Keyword für SEO‑Zwecke.
 
-![Beispiel für benutzerdefinierte PDF‑Größe erstellen](https://example.com/images/create-pdf-custom-size.png "Beispiel für benutzerdefinierte PDF‑Größe erstellen")
-
 ## Zusammenfassung: Was wir erreicht haben
 Wir **haben ein Java‑Programm erstellt, das HTML zu PDF konvertiert**, explizit **eine benutzerdefinierte Seitengröße festlegt** und **die DPI erhöht** für ein schärferes Ergebnis. Die Lösung ist eigenständig, verwendet nur Aspose.HTML und kann in jedes Maven‑basierte Projekt integriert werden.
 
@@ -229,11 +223,3 @@ A: Für die Produktion ist eine kommerzielle Aspose.HTML‑Lizenz erforderlich; 
 - [HTML zu PDF Java konvertieren – Umgebung konfigurieren in Aspose.HTML](/html/java/configuring-environment/)
 - [Wie man HTML zu PDF Java konvertiert – Seitenränder mit Aspose.HTML festlegen](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Canvas zu PDF konvertieren mit Aspose.HTML für Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

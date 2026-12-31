@@ -22,10 +22,6 @@ title: Run JavaScript from Java – Set Custom User-Agent with Aspose.HTML
 url: /java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run JavaScript from Java – Set Custom User-Agent with Aspose.HTML
 
 Ever needed to **run JavaScript from Java** while pretending you’re a real browser? Maybe you’re scraping a site that blocks unknown agents, or you simply want to test a script without opening Chrome. In this tutorial we’ll show you exactly how to do that, and we’ll also cover **how to set user-agent** so the remote server thinks it’s dealing with a regular desktop browser.
@@ -236,8 +232,6 @@ Run it, watch the console, and you’ve successfully **run JavaScript from Java*
 
 ## ## Image Illustration
 
-![Run JavaScript from Java custom user-agent example](https://example.com/images/run-js-from-java.png "Run JavaScript from Java custom user-agent example")
-
 *The diagram shows the flow: Java → Aspose.HTML `Window` → JavaScript execution → Result.*
 
 ---
@@ -256,8 +250,3 @@ Each of these topics builds on the foundation we’ve laid here: **run javascrip
 ## ## Conclusion
 
 We’ve walked through a complete, runnable example that shows you how to **run JavaScript from Java**, set a custom user‑agent, and fully **configure window settings** to **simulate browser java** behavior. The approach is lightweight
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

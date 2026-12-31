@@ -35,10 +35,6 @@ title: Java を使って JavaScript の背景色を変更する方法
 url: /ja/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して background color javascript を変更する方法
 
 既存の HTML ファイルで **change background color javascript** を行う必要がある場合、ブラウザを開かずに Java だけで実行できます。このチュートリアルでは、**load html in java** の方法、小さな JavaScript スニペットの実行方法、そして **modify html with java** によってページの背景を更新する方法を示します。  
@@ -237,8 +233,3 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 - [Get Computed Style Java – HTML から背景色を抽出](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [HTML のロード方法、デバイス DPI の設定、背景色の取得](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Java で JavaScript から HTML を生成 – 完全ステップバイステップガイド](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

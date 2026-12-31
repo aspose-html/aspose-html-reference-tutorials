@@ -48,10 +48,6 @@ title: Wie man CSS liest und die Hintergrundfarbe aus einer HTML‑Datei in Java
 url: /de/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man CSS liest und die Hintergrundfarbe aus einer HTML-Datei in Java extrahiert
 
 Wenn Sie **how to read css** aus einem statischen HTML-Dokument benötigen, bietet Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Sie lernen, wie man **parse html file**, ein Element anhand seiner ID findet, den berechneten Stil abruft und **extract background color**, ohne Ihren Java-Code zu verlassen.
@@ -257,8 +253,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Schritt 4: Alles zusammenführen – vollständiges ausführbares Beispiel
 
-
-
 ## Was Sie als Nächstes lernen sollten
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -266,8 +260,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man CSS‑Eigenschaft in Java erhält – Hintergrundfarbe eines Elements lesen](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [Wie man getcomputedstyle in Java verwendet – Hintergrundfarbe und andere CSS extrahieren](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [Wie man CSS in Java liest – Berechnete Stile Schritt für Schritt extrahieren](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

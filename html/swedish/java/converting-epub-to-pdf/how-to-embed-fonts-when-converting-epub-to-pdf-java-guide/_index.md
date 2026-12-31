@@ -25,10 +25,6 @@ title: Hur man bäddar in teckensnitt vid konvertering av EPUB till PDF – Java
 url: /sv/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in teckensnitt när man konverterar EPUB till PDF – Java‑guide
 
 Har du någonsin undrat **how to embed fonts** när du behöver omvandla en EPUB‑fil till en polerad PDF? Du är inte ensam. Många utvecklare stöter på problem när den resulterande PDF‑filen ser ut som en standard systemfont‑kladd istället för den vackra typografin i den ursprungliga e‑boken.  
@@ -185,8 +181,6 @@ När programmet körs skrivs en bekräftelsesats ut och en `output.pdf` skapas m
 
 ## Visuell sammanfattning
 
-![Diagram som illustrerar hur man bäddar in teckensnitt under EPUB till PDF konvertering](https://example.com/diagram-embed-fonts.png "Hur man bäddar in teckensnitt")
-
 *Bilden ovan visar flödet: EPUB → HTMLDocument → PdfSaveOptions (embed fonts + margins) → Converter → PDF.*
 
 ---
@@ -202,8 +196,3 @@ Nästa steg kan vara att utforska:
 - Experimentera med olika marginalvärden för att passa specifika sidstorlekar (`set pdf margins` per mål‑skrivare).  
 
 Känn dig fri att justera koden, prova olika teckensnitt, eller kombinera detta med andra Aspose‑funktioner som PDF‑kryptering. Lycka till med kodningen, och må dina PDF‑filer alltid behålla den perfekta typografin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

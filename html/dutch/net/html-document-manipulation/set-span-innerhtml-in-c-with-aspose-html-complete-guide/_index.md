@@ -44,10 +44,6 @@ title: Stel span innerHTML in C# met Aspose.HTML – Complete gids
 url: /nl/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Span innerHTML instellen in C# met Aspose.HTML – Complete gids
 
 Heb je je ooit afgevraagd hoe je **span innerHTML kunt instellen** terwijl je HTML on‑the‑fly bouwt in C#? Misschien genereer je een rapport, een e‑mailtemplate of een snel UI‑fragment en moet die tekst vet en cursief verschijnen. Het goede nieuws? Met Aspose.HTML kun je dit doen in slechts een handvol regels—geen ingewikkelde string‑concatenatie nodig.
@@ -250,7 +246,6 @@ Heb je meer vragen over Aspose.HTML of HTML‑manipulatie in .NET? Laat een reac
 
 ![Voorbeeld van span innerHTML instellen in C# Aspose.HTML](set-span-innerhtml.png "Voorbeeld van span innerHTML instellen in C# Aspose.HTML")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -258,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Element aan body toevoegen met Aspose.HTML voor Java met een DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Hoe CSS toevoegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hoe HTML bewerken met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

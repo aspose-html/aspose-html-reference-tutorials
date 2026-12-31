@@ -23,10 +23,6 @@ title: Maak PNG van HTML – Complete C#‑gids
 url: /nl/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG maken van HTML – Complete C#-gids
 
 Heb je ooit **PNG maken van HTML** nodig gehad, maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. In veel web‑naar‑desktop scenario’s—denk aan e‑mailminiaturen, rapport‑snapshots of PDF‑voorbeelden—het omzetten van een HTML‑pagina naar een PNG‑afbeelding is een veelvoorkomende, maar verrassend lastige taak.  
@@ -156,8 +152,6 @@ A: Ja. Verander de bestandsextensie naar `.jpg` en stel eventueel `renderingOpti
 **Q: Wat als mijn HTML verwijst naar externe lettertypen?**  
 A: Externe lettertypen worden automatisch gedownload als je internettoegang hebt. Voor offline scenario's, embed de lettertypen via `@font-face` met een Base64‑data‑URI.
 
-![Diagram dat de stroom van HTML‑bestand → Aspose.HTML‑renderengine → PNG‑output illustreert](https://example.com/placeholder.png "Werkstroomdiagram PNG maken van HTML")
-
 *Afbeeldings‑alt‑tekst:* **Werkstroomdiagram PNG maken van HTML**
 
 ## Samenvatting
@@ -173,8 +167,3 @@ Probeer het eens—verander de breedte, speel met DPI, of probeer een donkere ac
 * Gebruik de `ImageDevice`‑aanpak om miniaturen te genereren voor een galerijweergave.
 
 Als iets onduidelijk is, laat dan een reactie achter. Veel plezier met coderen, en geniet van het omzetten van HTML naar prachtige PNG‑s!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

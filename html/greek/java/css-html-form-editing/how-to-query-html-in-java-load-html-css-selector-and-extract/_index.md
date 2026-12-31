@@ -25,10 +25,6 @@ title: πώς να κάνετε ερώτημα HTML σε Java – φορτώστ
 url: /el/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε ερώτημα html σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε ερώτημα html** από ένα τοπικό αρχείο χρησιμοποιώντας απλή Java; Ίσως δημιουργείτε έναν παρακολουθητή τιμών, ένα scraper περιεχομένου, ή απλώς χρειάζεστε να εξάγετε τους τίτλους κεφαλαίων από ένα e‑book. Από την εμπειρία μου το μεγαλύτερο εμπόδιο δεν είναι η βιβλιοθήκη—είναι η εύρεση του σωστού συνδυασμού φόρτωσης, επιλογής και εξαγωγής δεδομένων χωρίς να τρελαίνεστε.  
@@ -182,8 +178,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## Bonus: Οπτική Επισκόπηση (Εικόνα)
 
-![διάγραμμα πώς να κάνετε ερώτημα html που δείχνει φόρτωση → CSS selector → εξαγωγή XPath](https://example.com/images/query-html-diagram.png "διάγραμμα πώς να κάνετε ερώτημα html")
-
 *Το alt text περιλαμβάνει τη βασική λέξη‑κλειδί, ικανοποιώντας το SEO για εικόνες.*
 
 ---
@@ -201,8 +195,3 @@ Heading 2: Chapter 2 – Getting Started
 * **Combine with Selenium** for dynamic pages that need JavaScript execution.
 
 Καλή προγραμματιστική, και οι ερωτήσεις HTML σας να επιστρέφουν πάντα τα δεδομένα που χρειάζεστε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

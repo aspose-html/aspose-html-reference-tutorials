@@ -48,10 +48,8 @@ schemas:
       = MarkdownFeatures.LINKS | MarkdownFeatures.PARAGRAPHS | MarkdownFeatures.IMAGES
       ```'
     question: Can I keep images as Markdown image syntax?
-  - answer: 'Wrap `convert_html_to_markdown` in a loop that walks the directory with
-      `os.listdir` or `pathlib.Path.rglob("*.html")`. --- ## Conclusion You now know
-      how to **convert HTML to Markdown** in Python while selectively **extracting
-      links from HTML** and **extracting paragraphs from HTML**. The script de'
+  - answer: Wrap `convert_html_to_markdown` in a loop that walks the directory with
+      `os.listdir` or `pathlib.Path.rglob("*.html")`.
     question: How do I convert many files in a directory?
   type: FAQPage
 tags:
@@ -62,10 +60,6 @@ tags:
 title: Converti HTML in Markdown con Python – estrai facilmente link e paragrafi
 url: /it/python/general/convert-html-to-markdown-in-python-extract-links-and-paragra/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Converti HTML in Markdown con Python – estrai link e paragrafi facilmente
 
@@ -256,14 +250,8 @@ Buona conversione!
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

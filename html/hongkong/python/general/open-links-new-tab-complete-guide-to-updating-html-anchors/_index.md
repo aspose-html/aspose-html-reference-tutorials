@@ -44,10 +44,6 @@ title: 在新分頁開啟連結 – HTML 錨點更新完整指南
 url: /zh-hant/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在新分頁開啟連結 – 更新 HTML 錨點的完整指南
 
 是否曾經需要在靜態 HTML 頁面上 **open links new tab**，卻不知從何下手？你並不孤單。許多開發者在清理舊有網站或加入無障礙調整時，都會遇到這個問題。在本教學中，我們將示範一個實用的解決方案，能 **adds target blank**、**changes link target**，並安全地 **saves modified html**——只需幾行 Python 程式碼。
@@ -263,8 +259,3 @@ anchors = soup.select(selector)
 
 - [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [如何在 Aspose.HTML for Java 中加入 CSS – 內嵌 CSS 到 HTML 文件](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

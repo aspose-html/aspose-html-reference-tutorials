@@ -24,10 +24,6 @@ title: Πώς να συμπιέσετε HTML με το Aspose HTML – Πλήρ�
 url: /el/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συμπιέσετε HTML με το Aspose HTML – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **συμπιέσετε HTML** μαζί με κάθε εικόνα, αρχείο CSS και script που αναφέρει; Ίσως δημιουργείτε ένα πακέτο λήψης για ένα σύστημα βοήθειας εκτός σύνδεσης, ή απλώς θέλετε να διανείμετε έναν στατικό ιστότοπο ως ένα μόνο αρχείο. Σε κάθε περίπτωση, η γνώση του **πώς να συμπιέσετε HTML** είναι μια χρήσιμη δεξιότητα στο εργαλειοφόρο ενός .NET προγραμματιστή.
@@ -246,8 +242,3 @@ writer.WriteLine("This ZIP contains an offline HTML site.");
 Τώρα μπορείτε με σιγουριά να δημιουργείτε πακέτα zip για στατικούς ιστότοπους, να εξάγετε τεκμηριωμένα bundles, ή ακόμη να αυτοματοποιήσετε αντίγραφα ασφαλείας εκτός σύνδεσης—όλα με λίγες γραμμές C#.
 
 Έχετε κάποιο δικό σας τρόπο; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

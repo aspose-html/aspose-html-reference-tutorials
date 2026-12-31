@@ -46,10 +46,6 @@ title: Μετατροπή HTML σε WebP με Java – Πλήρης Οδηγός
 url: /el/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε WebP με Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert html to webp** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζεται να *save html as webp* για ανταποκρινόμενες ιστοσελίδες ή ενημερωτικά δελτία email χαμηλού εύρους ζώνης.
@@ -227,8 +223,3 @@ public class ConvertHtmlToWebP {
 - [HTML σε Εικόνα Java – Μετατροπή HTML σε TIFF με Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg σε png java – Μετατροπή SVG σε Εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Μετατροπή EPUB σε Εικόνα Χρησιμοποιώντας Aspose.HTML για Java – Ορισμός Προσαρμοσμένου Μεγέθους Σελίδας](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

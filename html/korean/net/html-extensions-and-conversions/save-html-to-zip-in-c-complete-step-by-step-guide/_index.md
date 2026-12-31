@@ -23,10 +23,6 @@ title: C#에서 HTML을 ZIP으로 저장하기 – 완전 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 ZIP으로 저장 – 완전 단계별 가이드
 
 HTML을 **ZIP으로 저장**해야 할 때 어떤 클래스를 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 HTML 페이지와 해당 페이지가 참조하는 모든 이미지, CSS, 스크립트를 하나의 아카이브에 담고 싶어 할 때 같은 문제에 부딪힙니다.  
@@ -268,8 +264,3 @@ foreach (var (html, name) in pages)
 ---
 
 ## Conclusion
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

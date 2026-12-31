@@ -41,10 +41,6 @@ title: how to load license in Aspose.HTML Python – Complete Step‑by‑Step G
 url: /python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide
 
 Ever wondered **how to load license** in Aspose.HTML for Python without hunting through endless docs? You’re not alone. In many projects the licensing step feels like a black box, but once you master it your code can fully leverage Aspose’s powerful HTML‑to‑PDF, image conversion, and rendering features.
@@ -57,7 +53,7 @@ In this tutorial we’ll walk through **how to load license** by pointing Aspose
 
 ## What You’ll Need
 
-- **Aspose.HTML for Python via .NET** installed (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** installed (`pip install aspose-html-net`).  
 - A valid **Aspose.HTML license file** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (the same version you use for your project).  
 - Access to set environment variables on your OS (Windows, macOS, or Linux).  
@@ -233,14 +229,8 @@ Got questions or ran into a snag? Drop a comment below, and happy coding!
 
 ![how to load license in Aspose.HTML Python illustration](image.png "how to load license in Aspose.HTML Python example")
 
-
 ## Related Tutorials
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

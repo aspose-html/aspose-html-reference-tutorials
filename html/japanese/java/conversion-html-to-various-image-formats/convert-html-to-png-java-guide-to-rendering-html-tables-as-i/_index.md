@@ -22,10 +22,6 @@ title: HTML を PNG に変換 – HTML テーブルを画像としてレンダ�
 url: /ja/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLをPNGに変換 – JavaでHTMLテーブルを画像としてレンダリングするガイド
 
 **convert html to png** が必要だったことはありますか、でもどこから始めればいいか分からなかったことはありませんか？ あなたは一人ではありません。多くの開発者が、特に JavaScript で構築された動的な HTML スニペットを静的な画像に変換しなければならないときに壁にぶつかります。このチュートリアルでは、非常に小さな HTML ページを取り、JavaScript でテーブルにデータを埋め込み、最終的に Aspose.HTML for Java を使用して PNG ファイルとしてレンダリングする、完全に実行可能なサンプルを順を追って解説します。
@@ -174,8 +170,6 @@ public class JsDomManipulation {
 
 `table.png` を開くと、次のような画像が表示されます。
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 画像は、5 行のテーブルで「Row 1 – Odd」…「Row 5 – Odd」パターンが薄い枠線とパディングで整形されています。
 
 ## よくある落とし穴と回避策
@@ -198,8 +192,3 @@ public class JsDomManipulation {
 これで、純粋な Java だけを使って **convert html to png** を実現する、実務レベルのレシピが手に入りました。チュートリアルでは、空の HTML ドキュメント作成、マークアップ記述、**populate html table javascript**、**render html to png** オプション設定、そして最終的な変換までを網羅しました。
 
 ぜひ色々試してみてください。テーブルを大きくしたり、別の CSS テーマを適用したり、SVG グラフィックを埋め込んだり。準備ができたら、PDF 変換や HTML‑to‑DOCX など、Aspose.HTML の他機能も探索してみましょう。コーディングを楽しみながら、スクリーンショットが常にピクセルパーフェクトになることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

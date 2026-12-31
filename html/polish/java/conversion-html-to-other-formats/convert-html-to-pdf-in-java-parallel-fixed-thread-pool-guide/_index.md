@@ -50,10 +50,6 @@ title: Konwertuj HTML na PDF w Javie z użyciem fixed thread pool
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj html do pdf java przy użyciu stałego puli wątków
 
 If you need to **convert html to pdf java** and your current single‑threaded script stalls on dozens of files, you’re in the right place. In many web‑centric applications we generate a batch of HTML reports that must be archived, emailed, or stored as PDFs for compliance. By leveraging a **fixed thread pool java**, you can **process files in parallel**, cutting conversion time dramatically while keeping memory usage predictable.
@@ -88,6 +84,7 @@ A **fixed thread pool java** tworzy określoną liczbę wątków roboczych, któ
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Jak stała pula wątków poprawia szybkość konwersji?
 Stała pula wątków ogranicza liczbę aktywnych wątków do znanej wartości, pozwalając systemowi operacyjnemu efektywnie przydzielać czas CPU. Każdy wątek przetwarza jedną konwersję, więc kilka plików działa równocześnie bez przeciążania procesora. Na serwerze 8‑rdzeniowym ustawienie rozmiaru puli na osiem może skrócić całkowity czas przetwarzania nawet o 80 % w porównaniu do pętli jednowątkowej.
@@ -164,7 +161,7 @@ if (!finished) {
 - **Dynamic discovery:** Zastąp statyczną tablicę wywołaniem `Files.list(Paths.get("YOUR_DIRECTORY"))` i przefiltruj `*.html`.
 
 ## Pełny, uruchamialny przykład
-Poniżej znajduje się kompletny program, który możesz wkleić do IDE i uruchomić od razu. Wszystkie zastępniki (`CODE_BLOCK_PLACEHOLDER_X_END`) odpowiadają fragmentom pokazanym w poprzednich krokach.
+Poniżej znajduje się kompletny program, który możesz wkleić do IDE i uruchomić od razu.
 
 ```java
 import com.aspose.html.*;
@@ -244,8 +241,6 @@ Każde z tych rozszerzeń opiera się na podstawowych koncepcjach, które właś
 
 ---
 
-![Diagram stałej puli wątków obsługującej wiele zadań HTML‑to‑PDF równolegle](image-placeholder.png "diagram stałej puli wątków java")
-
 *Image alt text:* “diagram stałej puli wątków java pokazujący równoległe zadania konwersji html do pdf”
 
 ## Najczęściej zadawane pytania
@@ -276,10 +271,3 @@ A: Możesz zwiększać `AtomicInteger` w każdym zadaniu i wypisywać jego warto
 - [Utwórz stałą pulę wątków do równoległej konwersji Html do Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Samouczek puli wątków Java – konwersja wielu plików Html do Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html do Pdf w Javie – szybki przewodnik krok po kroku](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Conversion HTML en PDF – Guide complet pour la conversion par lots de f
 url: /fr/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – Tutoriel complet de conversion par lots
 
 Vous avez déjà eu besoin de **html to pdf conversion** pour des dizaines de fichiers et vous vous êtes demandé s'il fallait lancer un processus séparé pour chacun ? C’est un problème fréquent, surtout lorsque le même projet nécessite également de transformer des graphiques SVG en images PNG ou de convertir des e‑books en documents Word. Dans ce guide, nous vous montrerons **how to batch convert** un ensemble mixte de documents avec un seul programme Java propre.  
@@ -219,8 +215,6 @@ Aspose.HTML écrit les messages de diagnostic sur la console par défaut. Vous p
 
 ## Visual Overview
 
-![diagramme de conversion html en pdf par lots](https://example.com/batch-diagram.png "Diagramme montrant comment la conversion html en pdf, la conversion svg en png et la conversion epub en docx sont mises en file d’attente et traitées ensemble")
-
 *Texte alternatif de l’image :* **html to pdf conversion** diagramme par lots illustrant plusieurs types de fichiers traités en une exécution.
 
 ## Conclusion
@@ -230,8 +224,3 @@ Vous disposez maintenant d’un exemple complet, prêt pour la production, qui d
 Prêt pour l’étape suivante ? Essayez d’ajouter un filigrane PDF, de compresser la sortie PNG, ou d’intégrer ce job de lot dans un microservice Spring Boot. Le même modèle s’adapte—continuez simplement à mettre des jobs en file d’attente et laissez le moteur de lot faire le travail lourd.
 
 Si vous rencontrez des problèmes ou avez des idées d’améliorations, n’hésitez pas à laisser un commentaire ci‑dessous. Bon codage, et profitez de la simplicité de la conversion par lots !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

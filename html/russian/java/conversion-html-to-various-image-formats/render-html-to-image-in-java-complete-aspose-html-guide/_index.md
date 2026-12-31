@@ -55,10 +55,6 @@ title: Преобразование HTML в изображение в Java – 
 url: /ru/java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение HTML в изображение на Java – Полное руководство по Aspose.HTML
 
 Когда‑нибудь вам нужно было **render HTML to image**, но вы не знали, какая Java‑библиотека может сделать это без браузера? Вы не одиноки. Во многих проектах — например, сервисы автоматического создания скриншотов, генераторы миниатюр для email или рабочие процессы, начинающиеся с PDF — преобразование живой веб‑страницы в PNG является ежедневной задачей.  
@@ -217,8 +213,3 @@ imgOpts.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [Конвертировать HTML в PNG с помощью Aspose.HTML для Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Конвертировать HTML в PNG с помощью Aspose.HTML Message Handlers в Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML в изображение Java — Конвертировать HTML в TIFF с помощью Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

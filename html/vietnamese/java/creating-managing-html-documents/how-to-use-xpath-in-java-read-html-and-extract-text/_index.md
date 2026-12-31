@@ -22,10 +22,6 @@ title: Cách sử dụng XPath trong Java – Đọc HTML và trích xuất văn
 url: /vi/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng XPath trong Java – Đọc HTML và Trích Xuất Văn Bản
 
 Bạn đã bao giờ tự hỏi **cách sử dụng xpath** khi cần đọc một tệp HTML trong Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi cố gắng lấy tiêu đề, tiêu đề phụ, hoặc bất kỳ nút nào khác từ một trang web được tạo tự động. Tin tốt là gì? Chỉ với vài dòng code, bạn có thể truy vấn DOM chính xác như trong trình duyệt, và sau đó lấy văn bản bạn cần.
@@ -199,8 +195,3 @@ Chúng tôi vừa trình bày **cách sử dụng xpath** trong Java để đọ
 Tiếp theo, bạn có thể khám phá **xpath select element java** cho các truy vấn phức tạp hơn, hoặc kết hợp cách tiếp cận này với **java extract element text** từ nhiều nút để xây dựng một mini‑crawler. Các khả năng là vô hạn, và đoạn code bạn vừa viết sẽ là một khối xây dựng đáng tin cậy.  
 
 Có câu hỏi về việc xử lý thuộc tính, không gian tên, hoặc tối ưu hiệu năng? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

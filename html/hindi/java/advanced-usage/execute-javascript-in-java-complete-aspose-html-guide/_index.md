@@ -33,10 +33,6 @@ title: जावा में जावास्क्रिप्ट चला�
 url: /hi/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में JavaScript निष्पादित करें – पूर्ण Aspose.HTML गाइड
 
 क्या आप कभी सोचते थे कि **Java में JavaScript निष्पादित** कैसे किया जाए बिना ब्राउज़र खोले? कई ऑटोमेशन परिदृश्यों में आपको स्क्रिप्ट का मूल्यांकन करना, कोई मान पढ़ना, या बस Java पक्ष से कुछ लॉग करना पड़ता है। अच्छी खबर यह है कि Aspose.HTML इसे बहुत आसान बना देता है।
@@ -207,8 +203,3 @@ java -cp "out:libs/*" JsEngineDemo
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

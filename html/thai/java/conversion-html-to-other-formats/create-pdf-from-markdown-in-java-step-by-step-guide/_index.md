@@ -23,10 +23,6 @@ title: สร้าง PDF จาก Markdown ใน Java – คู่มือ
 url: /th/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก Markdown ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **create PDF from markdown** แต่ไม่แน่ใจว่าจะใช้ไลบรารีใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่ออยากส่งออก PDF ที่สไตล์สวยงามโดยตรงจากเอกสารหรือไฟล์ README ของพวกเขา ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Java และไลบรารี Aspose.HTML ที่ทรงพลัง การแปลงไฟล์ `.md` ให้เป็น PDF ที่เรียบหรูเป็นเรื่องง่ายเหมือนเค้ก.
@@ -274,8 +270,3 @@ Converter.convert(doc, pdfPath, new PdfSaveOptions());
 ตอนนี้คุณสามารถ **convert markdown** อย่างเชื่อถือได้แล้ว คุณอาจอยากสำรวจงานที่เกี่ยวข้อง—เช่น **save markdown as pdf** ในเว็บเซอร์วิส, หรือฝัง PDF ที่สร้างขึ้นในกระบวนการอีเมล ไม่ว่ากรณีใด รูปแบบหลักก็ยังคงเหมือนเดิม: ป้อน markdown ให้ Aspose.HTML ให้มันเรนเดอร์ แล้วเขียนออกเป็น PDF.
 
 มีไอเดียพิเศษที่อยากแบ่งปันไหม? บางทีคุณอาจต้องการใส่ลายน้ำในแต่ละ PDF หรือรวมหลาย PDF เข้าด้วยกัน แสดงความคิดเห็นได้เลย แล้วเราจะสนทนาต่อไป ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

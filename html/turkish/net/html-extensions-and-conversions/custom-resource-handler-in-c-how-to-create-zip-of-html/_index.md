@@ -59,10 +59,6 @@ title: C#'ta Özel Kaynak İşleyicisi – HTML'nin ZIP'ini Nasıl Oluşturulur
 url: /tr/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler in C# – HTML'in ZIP'ini Nasıl Oluşturulur
 
 Hiç **custom resource handler**'ı bir HTML belgesini düzenli bir ZIP dosyasına dönüştürmek için nasıl oluşturacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir HTML sayfasını CSS, resimler ve betikler ile çevrim dışı kullanım için paketlemek zorunda kaldığında bir engelle karşılaşıyor. İyi haber? Aspose.HTML ile bunu sadece birkaç satır C# koduyla yapabilirsiniz—ve her kaynağın nereye yerleştirileceği üzerinde tam kontrol sahibi olursunuz.
@@ -283,8 +279,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

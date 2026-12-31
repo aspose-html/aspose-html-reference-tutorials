@@ -64,10 +64,6 @@ title: Jak uložit HTML dokument s omezeními zdrojů – Kompletní průvodce v
 url: /cs/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML dokument – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli nad **how to save html document** a zároveň chtěli mít pevnou kontrolu nad velikostí odkazovaných zdrojů? Možná jste prohledali obrovský web, ale exportované HTML se nafouklo, protože každý CSS a JavaScript soubor načítá další soubory, a ty zase další. Jinými slovy, potřebujete způsob, jak řadičovi říct: „přestaň kopat po několika úrovních.“
@@ -85,7 +81,7 @@ V tomto tutoriálu projdeme praktické, end‑to‑end řešení, které ukazuje
 ### Předpoklady
 
 - Python 3.8 nebo novější nainstalovaný.  
-- Balíček Aspose.HTML pro Python (`pip install aspose-html`).  
+- Balíček Aspose.HTML pro Python (`pip install aspose-html-net`).  
 - Lokální kopie HTML souboru, který chcete zpracovat (např. `big_site.html`).  
 - Základní znalost skriptování v Pythonu (není vyžadována pokročilá znalost).
 
@@ -228,7 +224,7 @@ Otevřete vygenerovaný soubor v prohlížeči – všimnete si, že externí CS
 | **Circular imports** | CSS A importuje B, který zase importuje A, což vede k nekonečné smyčce. | Aspose.HTML detekuje cykly, ale nastavení nízké `max_handling_depth` (např. 2) zabrání nekontrolovanému zpracování. |
 | **Huge embedded images** | Pokud později povolíte `opts.embed_images = True`, velké obrázky zvětší velikost souboru. | Před vložením obrázky zmenšete nebo komprimujte, nebo je nechte externí. |
 | **Incorrect path separators** | Používání zpětných lomítek Windows (`\`) bez raw stringů vede k chybám únikových znaků. | Používejte raw stringy (`r"C:\path\file.html"`) nebo dopředná lomítka (`/`). |
-| **Version mismatch** | Starší verze Aspose.HTML postrádají `max_handling_depth`. | Aktualizujte pomocí `pip install --upgrade aspose-html`. |
+| **Version mismatch** | Starší verze Aspose.HTML postrádají `max_handling_depth`. | Aktualizujte pomocí `pip install --upgrade aspose-html-net`. |
 
 ### Kdy zvýšit `max_handling_depth`
 
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

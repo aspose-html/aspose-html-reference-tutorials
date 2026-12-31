@@ -26,10 +26,6 @@ title: Встраивание шрифтов PDF – Полное руково�
 url: /ru/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – Полное руководство Aspose HTML в PDF (Java)
 
 Когда‑нибудь вам нужно было **embed fonts pdf**, чтобы ваш документ выглядел одинаково на любом устройстве? Вы не одиноки. Будь то отправка юридических контрактов, сохранение дизайн‑насыщенных новостных рассылок или архивирование отчетов на длительный срок, отсутствие шрифтов — кошмар.  
@@ -253,8 +249,3 @@ A: Aspose.HTML for Java ориентирован на настольные пр�
 Попробуйте, измените уровень соответствия или внедрите фрагмент в более крупный сервис генерации документов. Возможности безграничны, как только вы освоите встраивание шрифтов и управление выводом PDF.  
 
 Есть вопросы или интересный кейс? Оставьте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

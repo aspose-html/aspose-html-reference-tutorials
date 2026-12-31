@@ -60,10 +60,6 @@ title: HTML से SVG निकालने का तरीका – चर�
 url: /hi/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से SVG निकालना – पूर्ण Python गाइड
 
 क्या आपने कभी सोचा है **HTML पेज से SVG निकालने** के बारे में बिना मैन्युअल रूप से मार्कअप कॉपी किए? आप अकेले नहीं हैं। कई डेवलपर्स को वेब पेजों से वेक्टर ग्राफिक्स निकालकर रिपोर्ट, डिज़ाइन सिस्टम या ऑफ़लाइन डॉक्यूमेंटेशन में पुन: उपयोग करने की ज़रूरत होती है। अच्छी खबर? कुछ ही पंक्तियों के Python और Aspose.HTML के साथ आप पूरे प्रोसेस को ऑटोमेट कर सकते हैं—कोई ड्रैग‑एंड‑ड्रॉप की ज़रूरत नहीं।
@@ -73,7 +69,7 @@ url: /hi/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ## आपको क्या चाहिए
 
 - Python 3.8 या नया (स्क्रिप्ट टाइप हिंट्स का उपयोग करता है, इसलिए नवीनतम इंटरप्रेटर सबसे अच्छा है)
-- `aspose.html` लाइब्रेरी for Python (`pip install aspose-html`)
+- `aspose.html` लाइब्रेरी for Python (`pip install aspose-html-net`)
 - एक सैंपल HTML फ़ाइल जिसमें एक या अधिक `<svg>` टैग हों (हम इसे `page_with_svgs.html` कहेंगे)
 - उस डायरेक्टरी में लिखने की अनुमति जहाँ आप निकाले गए SVGs को सहेजना चाहते हैं
 
@@ -151,7 +147,7 @@ for index, svg_node in enumerate(svg_elements):
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path
@@ -270,8 +266,3 @@ for start in range(0, len(svg_nodes), batch_size):
 - [Aspose.HTML for Java में SVG डॉक्यूमेंट सहेजें](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [.NET में Aspose.HTML के साथ SVG को PDF में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

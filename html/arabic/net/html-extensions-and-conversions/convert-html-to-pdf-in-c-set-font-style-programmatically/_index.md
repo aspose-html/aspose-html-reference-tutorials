@@ -30,10 +30,6 @@ title: تحويل HTML إلى PDF في C# – تعيين نمط الخط برم�
 url: /ar/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في C# – تعيين نمط الخط برمجياً
 
 إذا كنت بحاجة إلى **تحويل HTML إلى PDF** في تطبيق .NET، فإن هذا الدرس يوجهك عبر حل كامل وجاهز للإنتاج. ستتعرف على كيفية **تعيين نمط الخط برمجياً**، تحسين عرض الصور، وتمكين تحسين النص—كل ذلك دون مغادرة كود C# الخاص بك.
@@ -231,8 +227,3 @@ Conversion succeeded. PDF saved to: C:\Path\To\Your\App\output.pdf
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

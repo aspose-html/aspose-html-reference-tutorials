@@ -48,10 +48,6 @@ title: Jak włączyć ClearType – włącz tryb wygładzania w .NET
 url: /pl/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć Clear Type – włącz tryb wygładzania w .NET
 
 Zastanawiałeś się kiedyś **jak włączyć clear type** w interfejsie .NET i sprawić, by tekst wyglądał ostra jak brzytwa? Nie jesteś sam. Wielu programistów napotyka problem, gdy etykiety w aplikacji wyglądają na rozmyte na ekranach o wysokim DPI, a rozwiązanie jest zaskakująco proste. W tym samouczku przeprowadzimy Cię przez dokładne kroki, aby włączyć clear type **i** włączyć tryb wygładzania, dzięki czemu grafika uzyska wykończenie o wysokim połysku.
@@ -205,8 +201,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Poniżej znajduje się samodzielny fragment projektu WinForms, który możesz wkleić do nowej klasy formularza. Zawiera wszystkie elementy, o których rozmawialiśmy, od dyrektyw using po metodę `OnPaint`.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
@@ -214,8 +208,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak włączyć antyaliasing w C# – wygładzone krawędzie](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Jak włączyć antyaliasing przy konwertowaniu DOCX do PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Jak renderować HTML jako PNG – kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

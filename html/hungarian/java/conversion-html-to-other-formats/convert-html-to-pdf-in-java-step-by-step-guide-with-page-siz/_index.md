@@ -71,10 +71,6 @@ title: 'Hogyan működik a html pdf java konverzió: PDF oldalméret beállítá
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Java-ban – teljes útmutató
 
 Ha gyorsan szükséged van **html to pdf java** megoldásra, és teljes irányítást szeretnél a létrehozott dokumentum felett, jó helyen vagy. Ebben az útmutatóban megmutatjuk, hogyan teszi lehetővé az Aspose.HTML for Java, hogy beállítsd a PDF oldalméretét, beágyazz egyedi betűtípusokat, a DPI-t 300 dpi‑ra növeld, és még jelszóvédelemet is adj hozzá – mindezt csak néhány kódsorral. A végére egy újrahasználható kódrészletet kapsz, amely bármely Maven vagy Gradle buildbe illeszthető, és megérted a beállítások „miértjét”, hogy valós projektekben is alkalmazhasd.
@@ -258,7 +254,6 @@ Használj egyetlen `PdfSaveOptions` példányt az objektumok felesleges létreho
 
 ## Vizuális összefoglaló
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Image shows a side‑by‑side view of the original HTML and the generated PDF.*
@@ -287,18 +282,12 @@ Happy coding, and may your PDFs always render exactly as you envision!
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-19  
+**Tesztelve:** Aspose.HTML for Java 23.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Set Pdf Page Size With Aspose Html Full Java Guide](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Add page numbers with Aspose.HTML Java – Advanced Usage](/html/java/advanced-usage/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

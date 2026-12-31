@@ -61,10 +61,6 @@ title: Jak omezit zdroje při převodu Aspose HTML na PDF
 url: /cs/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit zdroje při konverzi Aspose HTML do PDF
 
 Chtěli jste někdy vědět **jak omezit zdroje** při konverzi HTML do PDF pomocí Aspose? Nejste v tom sami – mnoho vývojářů narazí na problém, když složitá stránka načítá nekonečné množství stylů, skriptů nebo obrázků a konverze buď zamrzne, nebo spotřebuje veškerou paměť. Dobrá zpráva? Můžete Aspose přesně říct, jak hluboko má sledovat externí zdroje, aby byl proces rychlý a předvídatelný.
@@ -79,7 +75,7 @@ Než se pustíme dál, ujistěte se, že máte:
 
 - Python 3.8+ nainstalovaný (kód používá oficiální knihovnu Aspose.HTML pro Python).
 - Licenci Aspose.HTML pro Python nebo platný evaluační klíč.
-- Balíček `aspose-html` nainstalovaný (`pip install aspose-html`).
+- Balíček `aspose-html` nainstalovaný (`pip install aspose-html-net`).
 - Ukázkový HTML soubor (`complex_page.html`), který odkazuje na externí CSS/JS/obrázky – něco, co by normálně způsobilo hlubokou rekurzi zdrojů.
 
 To je vše – žádné těžké frameworky, žádná Docker magie. Pouze čistý Python a Aspose.
@@ -89,7 +85,7 @@ To je vše – žádné těžké frameworky, žádná Docker magie. Pouze čist�
 Nejprve získáme knihovnu z PyPI. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Použijte virtuální prostředí (`python -m venv venv`), aby závislosti vašeho projektu zůstaly přehledné.
@@ -233,8 +229,6 @@ Připraven na další krok? Zkuste spojit tuto techniku s funkcemi **aspose html
 
 Máte obtížnou HTML stránku, která stále nefunguje? Zanechte komentář níže a společně to vyřešíme. Šťastnou konverzi! 
 
-![Diagram ukazující, jak omezit zdroje během konverze Aspose HTML do PDF](https://example.com/limit-resources-diagram.png "jak omezit zdroje")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -242,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose.HTML k nastavení fontů pro HTML‑to‑PDF v Javě](/html/english/java/configuring-environment/configure-fonts/)
 - [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Převod HTML do PDF v Javě – krok za krokem s nastavením velikosti stránky](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

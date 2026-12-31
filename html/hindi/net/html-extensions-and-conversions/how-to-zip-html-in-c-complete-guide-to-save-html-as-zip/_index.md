@@ -24,10 +24,6 @@ title: C# में HTML को ज़िप कैसे करें – HTML 
 url: /hi/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide-to-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को ज़िप कैसे करें – HTML को ZIP के रूप में सहेजने की पूरी गाइड
 
 क्या आपने कभी **HTML को ज़िप कैसे करें** फ़ाइलों को बिना भारी आर्काइविंग लाइब्रेरी के इस्तेमाल किए सोच रखा है? शायद आपने फ़ाइलों को मैन्युअली ज़िप में ड्रैग‑ड्रॉप किया हो और सोचा हो, “मेरे C# एप्लिकेशन के अंदर इसे प्रोग्रामेटिकली करने का कोई तरीका होना चाहिए।” अच्छी खबर यह है कि आप इसे कुछ ही लाइनों के कोड से कर सकते हैं, Aspose.HTML के `ResourceHandler` और .NET के बिल्ट‑इन `ZipArchive` की मदद से।
@@ -280,8 +276,3 @@ Contents of the generated ZIP:
 अगर आप `output.zip` को फ़ाइल एक्सप्लोरर में खोलते हैं, तो आपको मूल वेबसाइट फ़ोल्डर की वही स्ट्रक्चर दिखेगी – एक परफ़ेक्ट **HTML को ज़िप के रूप में सहेजने** वाला आर्टिफैक्ट।
 
 ## अक्सर पूछे जाने वाले प्रश्न
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

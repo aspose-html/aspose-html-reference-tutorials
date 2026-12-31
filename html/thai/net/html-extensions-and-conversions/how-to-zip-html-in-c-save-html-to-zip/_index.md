@@ -23,10 +23,6 @@ title: วิธีบีบอัด HTML เป็น Zip ใน C# – บั
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น Zip ใน C# – บันทึก HTML ไปยัง Zip
 
 การบีบอัด HTML เป็น Zip ใน C# เป็นความต้องการทั่วไปเมื่อคุณต้องการจัดเก็บหน้าเว็บสำหรับการใช้งานออฟไลน์ ไม่ว่าคุณจะบรรจุหน้าเดียวพร้อมรูปภาพหรือส่งออกทั้งเว็บไซต์ **การบันทึก HTML ไปยัง zip** จะช่วยให้ทุกอย่างเป็นระเบียบและพกพาได้ง่าย ในบทเรียนนี้เราจะเดินผ่านโซลูชันที่พร้อมใช้งานครบชุด ซึ่งไม่เพียงแค่บีบอัด markup ของ HTML แต่ยังสตรีมทรัพยากรที่อ้างอิงทั้งหมดโดยตรงเข้าไปในไฟล์ archive
@@ -221,8 +217,3 @@ image.png
 หากคุณแตกไฟล์และเปิด `index.html` ในเบราว์เซอร์ รูปภาพจะแสดงอย่างถูกต้องเพราะเส้นทางสัมพันธ์ถูกเก็บไว้
 
 ## คำถามที่พบบ่อย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

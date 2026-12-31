@@ -55,10 +55,6 @@ title: Extrair o Título da Página com Java – Guia Completo Usando Aspose.HTM
 url: /pt/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Título da Página com Java – Guia Completo Usando Aspose.HTML
 
 Já precisou **extrair o título da página** de um site remoto, mas não queria que seu aplicativo baixasse cada arquivo CSS, script ou imagem? Você não está sozinho. Em muitos cenários de automação — pense em auditorias de SEO ou monitoramento de conteúdo — nos importamos apenas com os metadados de uma página, não com sua renderização visual completa.  
@@ -235,17 +231,10 @@ Pronto para integrar isso a um crawler maior? Adicione um pool de threads, alime
 
 ![Captura de tela mostrando a saída do console ao extrair o título da página usando o sandbox Aspose.HTML](extract-page-title.png "extrair título da página usando Aspose.HTML sandbox")
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

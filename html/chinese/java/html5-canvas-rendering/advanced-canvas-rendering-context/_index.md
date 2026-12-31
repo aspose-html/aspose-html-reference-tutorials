@@ -83,10 +83,6 @@ url: /zh/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Canvas 上使用 Aspose.HTML for Java 绘制渐变
 
 ## 介绍
@@ -230,15 +226,8 @@ A: 您可以访问 [Aspose temporary license page](https://purchase.aspose.com/t
 **已测试:** Aspose.HTML for Java (latest release)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [将 HTML 转换为 PDF（Java） – 在 Aspose.HTML 中配置环境](/html/java/configuring-environment/)
 - [使用 Aspose.HTML for Java 从 Canvas 创建 PDF](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [如何使用 Aspose.HTML for Java - 精通 HTML5 Canvas 渲染](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

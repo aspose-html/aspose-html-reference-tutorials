@@ -22,10 +22,6 @@ title: Java에서 HTML을 PNG로 변환하기 – 완전 단계별 가이드
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 변환 – 완전한 Java 튜토리얼
 
 HTML을 PNG로 **변환**해야 할 때, 픽셀 단위로 완벽한 결과를 제공하는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 웹 페이지를 브라우저에서 보는 그대로 이미지로 렌더링하는 데 어려움을 겪고 있습니다—특히 폰트나 광고와 같은 외부 리소스가 결과를 흐릴 수 있습니다.
@@ -191,10 +187,3 @@ Aspose.HTML는 JavaScript의 일부만 지원합니다. 페이지가 복잡한 �
 다음으로 `ImageConversionOptions`의 `setFormat` 속성을 바꿔 **웹 페이지를 이미지로 렌더링**을 JPEG, BMP 등 다른 형식으로 시도하거나, 동일한 라이브러리를 사용해 PDF 생성에 도전해 볼 수 있습니다. 어느 쪽이든 이제 Java에서 프로그래밍 방식으로 이미지 렌더링을 할 수 있는 탄탄한 기반을 갖추었습니다.
 
 코딩을 즐기세요, 그리고 자유롭게 실험해 보세요—때로는 sandbox 크기나 DPI 설정을 조정하는 것이 최고의 결과를 가져옵니다. 문제가 발생하면 아래에 댓글을 남겨 주세요; 기꺼이 도와드리겠습니다!
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

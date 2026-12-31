@@ -85,10 +85,6 @@ url: /el/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε διαβάθμιση σε Canvas με Aspose.HTML for Java
 
 ## Εισαγωγή
@@ -233,15 +229,8 @@ document.renderTo(device);
 **Δοκιμή με:** Aspose.HTML for Java (latest release)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Tutorials
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Create PDF from Canvas using Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

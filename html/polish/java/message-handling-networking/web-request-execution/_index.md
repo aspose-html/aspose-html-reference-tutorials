@@ -10,10 +10,6 @@ url: /pl/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj HTML do PDF – Wykonywanie żądań sieciowych w Aspose.HTML dla Javy
 
 ## Wprowadzenie
@@ -161,13 +157,6 @@ Ten krok konwersji umożliwia generowanie drukowalnych, łatwych do udostępnian
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-02-23  
+**Testowano z:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

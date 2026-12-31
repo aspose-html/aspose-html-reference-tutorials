@@ -24,10 +24,6 @@ title: 'Ανάλυση HTML με Java: Εξαγωγή ιδιότητας CSS κ�
 url: /el/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse HTML with Java – Complete Guide to Extract CSS Property and Get Font Size
 
 Αναρωτηθήκατε ποτέ πώς να **parse HTML with Java** και να εξάγετε το ακριβές στυλ ενός στοιχείου; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να διαβάσουν το χρώμα ή το μέγεθος γραμματοσειράς ενός παραγράφου απευθείας από το markup, ειδικά όταν η σελίδα χρησιμοποιεί εξωτερικά φύλλα στυλ ή ενσωματωμένους κανόνες.
@@ -246,8 +242,3 @@ Paragraph font‑size: 18px
 ## Συμπέρασμα
 
 Διασχίσαμε ένα πλήρες, εκτελέσιμο παράδειγμα που δείχνει πώς να **parse HTML with Java**, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML kiemelése – Szöveg keresése és <mark> cseréje
 url: /hu/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan emeljük ki a HTML-t – Szöveg keresése és cseréje `<mark>` elemmel
 
 Gondolkodtál már azon, **hogyan emeljük ki a HTML-t**, amikor egy bizonyos szó többször is előfordul? Lehet, hogy dokumentációs oldalt, blogmotorot építesz, vagy egyszerűen csak egy márkanév kiemelésére van szükséged egy statikus oldalon. A jó hír? Elég egyszerű, ha már tudod, hogyan keress szöveget a HTML-ben, és hogyan csomagold be az eredményeket egy `<mark>` elembe.
@@ -194,8 +190,3 @@ Mi a következő lépés? Bővítsd a szkriptet úgy, hogy:
 Ezek a variációk mélyebb megértést adnak az Aspose.HTML API‑ról és az általános szöveg‑feldolgozási mintákról.
 
 Ha bármilyen problémába ütközöl, vagy ötleted van a további fejlesztésekre, írj egy megjegyzést alább. Jó kiemelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

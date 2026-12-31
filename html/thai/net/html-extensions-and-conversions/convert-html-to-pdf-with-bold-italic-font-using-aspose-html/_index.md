@@ -57,10 +57,6 @@ title: แปลง HTML เป็น PDF ด้วยฟอนต์ตัว�
 url: /th/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF พร้อมฟอนต์หนา‑เอียงโดยใช้ Aspose.HTML
 
 หากคุณต้องการ **แปลง HTML เป็น PDF** และต้องการให้ผลลัพธ์คงรูปแบบตัวหนาและตัวเอียง ไกด์นี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.HTML คุณจะได้เรียนรู้วิธี *บันทึก HTML เป็น PDF* พร้อมกำหนดค่าตัวเลือกการเรนเดอร์เพื่อให้ภาพเรียบเนียนและข้อความชัดเจน
@@ -236,8 +232,3 @@ class Program
 - [Convert HTML to PDF in Java – Complete Guide with Font Embedding](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

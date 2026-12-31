@@ -66,10 +66,6 @@ title: Python'da büyük HTML belgelerini yüklemek için kaynak işleme seçene
 url: /tr/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Büyük HTML belgelerini Python'da yüklemek için kaynak işleme seçenekleri nasıl oluşturulur
 
 Eğer devasa bir HTML dosyası için **create resource handling options** oluşturmanız gerekiyorsa, bu eğitim tam olarak nasıl yapılacağını gösterir. Büyük HTML belgelerini yüklemek hızla bellek tüketebilir veya yineleme sınırlarına takılabilir, ancak doğru seçenekleri yapılandırarak süreci istikrarlı ve performanslı tutarsınız.
@@ -81,7 +77,7 @@ Bu rehberde ayrıca Aspose.HTML for Python ile **load large html document** dosy
 Başlamadan önce aşağıdakilerin kurulu olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.
-* Aspose.HTML for Python kütüphanesi (`aspose-html`) `pip install aspose-html` ile yüklü.
+* Aspose.HTML for Python kütüphanesi (`aspose-html`) `pip install aspose-html-net` ile yüklü.
 * Görseller, CSS veya iframe'ler gibi iç içe kaynaklar içeren büyük bir HTML dosyası (ör. `bigpage.html`).
 
 Bu öğelerden herhangi biri eksikse, önce kurun; aşağıdaki adımlar ortamın hazır olduğunu varsayar.
@@ -264,8 +260,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Aspose.HTML ile HTML Belgesi Oluşturma – Adım Adım Kılavuz](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

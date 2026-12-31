@@ -22,10 +22,6 @@ title: HTML转PDF教程：使用Java将网页转换为PDF
 url: /zh/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF 教程 – 使用 Java 将任何网页转换为 PDF
 
 是否曾经需要一个 **HTML to PDF 教程**，因为你想提供报告、发票或营销页面的可打印版本？你并不是唯一一个。在许多项目中，最快的共享样式化文档的方式是直接将网页转换为 PDF。幸运的是，Aspose HTML for Java 让这种转换只需一行代码即可完成。
@@ -259,8 +255,3 @@ java -cp ".;aspose-html-23.12.jar" HtmlToPdfFullExample https://example.com ./ex
 ---
 
 ![HTML to PDF tutorial screenshot](image.png "HTML to PDF 教程"){: alt="HTML to PDF 教程"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

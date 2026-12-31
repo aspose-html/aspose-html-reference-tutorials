@@ -28,10 +28,6 @@ title: HTML を PNG に変換 – 完全な Python ガイド
 url: /ja/python/general/convert-html-to-png-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG に変換 – 完全な Python ガイド
 
 ブラウザと格闘せずに **HTML を PNG に変換** する方法を考えたことはありますか？ あなただけではありません。メール用のサムネイルを生成したり、ウェブページをアーカイブしたり、機械学習パイプラインに画像を供給したりする必要がある場合、HTML ファイルを鮮明な PNG に変換することは便利なテクニックです。  
@@ -43,7 +39,7 @@ url: /ja/python/general/convert-html-to-png-complete-python-guide/
 以下を事前に用意してください：
 
 - Python 3.8+ がインストール済み（コードは Windows、macOS、Linux で動作します）
-- `aspose.html` パッケージ – `pip install aspose-html` でインストールできます
+- `aspose.html` パッケージ – `pip install aspose-html-net` でインストールできます
 - 変換したいシンプルな HTML ファイル（ここでは `input.html` と呼びます）
 
 余計なシステム依存は不要です。ヘッドレスブラウザも不要。純粋な Python だけです。
@@ -196,8 +192,3 @@ python convert_html_to_png.py
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 將 docx 匯出為 png – 完整 C# 指南
 url: /zh-hant/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 docx 為 png – 完整 C# 指南
 
 是否曾需要 **export docx as png** 但不確定該使用哪個 API 呼叫？您並不孤單——許多開發者在需要為 Word 檔案取得縮圖、電子郵件預覽或存檔的快速快照時，都會遇到這個障礙。  
@@ -231,8 +227,3 @@ class ExportDocxAsPng
 
 *圖像範例（僅供說明）:*  
 ![匯出 docx 為 png 範例](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

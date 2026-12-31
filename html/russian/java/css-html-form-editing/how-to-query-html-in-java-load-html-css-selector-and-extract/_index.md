@@ -25,10 +25,6 @@ title: как выполнять запросы к HTML в Java – загру�
 url: /ru/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как запросить html в Java – Полный учебник
 
 Когда‑нибудь задавались вопросом **how to query html** из локального файла, используя чистый Java? Возможно, вы создаёте монитор цен, скрейпер контента или просто хотите извлечь названия глав из электронного книги. По моему опыту самая большая преграда — не библиотека, а правильное сочетание загрузки, выбора и извлечения данных без потери волос.
@@ -182,8 +178,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## Бонус: визуальный обзор (изображение)
 
-![как запросить html диаграмма, показывающая загрузку → CSS‑селектор → извлечение XPath](https://example.com/images/query-html-diagram.png "как запросить html диаграмма")
-
 *Alt text включает основной ключевой запрос, удовлетворяя SEO‑требованиям к изображениям.*
 
 ---
@@ -201,8 +195,3 @@ Heading 2: Chapter 2 – Getting Started
 * **Combine with Selenium** для динамических страниц, требующих выполнения JavaScript.
 
 Счастливого кодинга, и пусть ваши HTML‑запросы всегда возвращают нужные данные!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

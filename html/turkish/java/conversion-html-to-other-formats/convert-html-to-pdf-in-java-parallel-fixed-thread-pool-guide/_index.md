@@ -50,10 +50,6 @@ title: HTML'yi Java ile fixed thread pool kullanarak PDF'ye dönüştür
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sabit İş Parçacığı Havuzu ile Java'da HTML'yi PDF'ye Dönüştürme
 
 Eğer **convert html to pdf java** yapmanız gerekiyorsa ve mevcut tek‑iş parçacıklı betiğiniz onlarca dosyada takılıyorsa, doğru yerdesiniz. Birçok web‑odaklı uygulamada arşivlenmesi, e‑postalanması veya uyumluluk için PDF olarak saklanması gereken bir grup HTML raporu oluştururuz. **fixed thread pool java** kullanarak **dosyaları paralel olarak işleyebilir**, dönüşüm süresini büyük ölçüde kısarken bellek kullanımını öngörülebilir tutabilirsiniz.
@@ -88,6 +84,7 @@ Bu öğreticide, Aspose.HTML kullanarak **HTML'den PDF oluşturma** işlemini ya
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Sabit iş parçacığı havuzu dönüşüm hızını nasıl artırır?
 Sabit bir iş parçacığı havuzu, aktif iş parçacıklarını bilinen bir sayıya sınırlar ve işletim sisteminin CPU zamanını verimli bir şekilde planlamasını sağlar. Her iş parçacığı bir dönüşüm işlemini yürütür, böylece birkaç dosya aynı anda çalışır ve CPU aşırı yüklenmez. 8‑çekirdekli bir sunucuda, havuz boyutunu sekize ayarlamak toplam işleme süresini tek‑iş parçacıklı döngüye göre %80'e kadar azaltabilir.
@@ -164,7 +161,7 @@ if (!finished) {
 - **Dinamik keşif:** Statik diziyi `Files.list(Paths.get("YOUR_DIRECTORY"))` ile değiştirin ve `*.html` filtreleyin.
 
 ## Tam, çalıştırılabilir örnek
-Aşağıda IDE'ye yapıştırıp hemen çalıştırabileceğiniz tam program yer alıyor. Tüm yer tutucular (`CODE_BLOCK_PLACEHOLDER_X_END`) önceki adımlarda gösterilen kod parçacıklarına karşılık gelir.
+Aşağıda IDE'ye yapıştırıp hemen çalıştırabileceğiniz tam program yer alıyor.
 
 ```java
 import com.aspose.html.*;
@@ -242,8 +239,6 @@ Artık **convert html to pdf java** işlemini paralel olarak yapabildiğinize g�
 
 Each of these extensions builds on the core concepts you just mastered: **fixed thread pool java**, **process files in parallel**, and **generate pdf from html**.
 
-![Paralel birden fazla HTML‑PDF görevini işleyen sabit iş parçacığı havuzunun diyagramı](image-placeholder.png "sabit iş parçacığı havuzu java diyagramı")
-
 *Görsel alt metni:* “paralel html to pdf görevlerini gösteren sabit iş parçacığı havuzu diyagramı”
 
 ## Sıkça Sorulan Sorular
@@ -263,19 +258,12 @@ A: The exception is caught inside the task (if you add a try‑catch) and logged
 **Q: Is there a way to monitor progress?**  
 A: You can increment an `AtomicInteger` inside each task and print the value after each successful conversion.
 
-**Last Updated:** 2026-10-25  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-25  
+**Test Edilen Versiyon:** Aspose.HTML for Java 23.10  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java Thread Pool Tutorial Convert Multiple Html Files To Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf In Java Quick Step By Step Guide](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

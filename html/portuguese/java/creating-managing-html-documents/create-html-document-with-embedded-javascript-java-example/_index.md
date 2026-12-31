@@ -48,10 +48,6 @@ title: Criar documento HTML com JavaScript incorporado – Exemplo em Java
 url: /pt/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento HTML com JavaScript incorporado – Exemplo em Java
 
 Já precisou **criar documento HTML** a partir de código Java e se perguntou como incorporar JavaScript nele? Neste guia mostraremos exatamente isso, passo a passo, e você terminará com um exemplo funcional de engine de script que imprime o valor final do contador.  
@@ -297,7 +293,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
-
+```
 
 ## O que você deve aprender a seguir?
 
@@ -306,8 +302,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar documentos HTML vazios no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Criar documentos HTML a partir de String no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Salvar documento HTML no Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

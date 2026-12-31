@@ -10,10 +10,6 @@ url: /id/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan nomor halaman dengan Aspose.HTML Java – Penggunaan Lanjutan
 
 Dalam pengembangan web modern, penyetelan halus tampilan output HTML Anda dapat membuat perbedaan besar dalam keterbacaan dan profesionalisme. **Dengan Aspose.HTML untuk Java Anda dapat dengan mudah menambahkan nomor halaman, mengatur margin, dan mengontrol tata letak dokumen**—semua tanpa meninggalkan Java. Dalam panduan ini kami akan membahas beberapa skenario lanjutan, mulai dari menyesuaikan margin halaman hingga memantau perubahan DOM, memanipulasi HTML5 Canvas, mengotomatisasi pengisian formulir, dan menyesuaikan ukuran halaman PDF/XPS.
@@ -211,12 +207,6 @@ Panduan lengkap mengeksekusi JavaScript di dalam aplikasi Java menggunakan Aspos
 **Diuji Dengan:** Aspose.HTML for Java 24.11  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
 ### [Ekstrak HTML dari MHTML – Panduan Lengkap Java](./extract-html-from-mhtml-complete-java-guide/)
 Pelajari cara mengekstrak konten HTML dari file MHTML menggunakan Aspose.HTML untuk Java dalam panduan lengkap ini.
 
@@ -227,10 +217,3 @@ Pelajari cara mengekstrak konten HTML dari file MHTML menggunakan Aspose.HTML un
 **Terakhir Diperbarui:** 2025-11-29  
 **Diuji Dengan:** Aspose.HTML for Java 24.11  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

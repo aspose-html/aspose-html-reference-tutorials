@@ -24,10 +24,6 @@ title: Lưu HTML dưới dạng ZIP trong C# – Hướng dẫn đầy đủ
 url: /vi/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML dưới dạng ZIP trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **save HTML as ZIP** nhưng không chắc nên dùng lớp .NET nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi muốn đóng gói một trang web cùng các tài nguyên của nó để sử dụng offline hoặc để phân phối. Tin tốt là gì? Với `System.IO.Compression.ZipArchive` có sẵn, bạn có thể thực hiện trong vài dòng code, và còn có cách sạch sẽ để kiểm soát cách mỗi tài nguyên được ghi.
@@ -243,8 +239,3 @@ class Program
 2. **Parallelize large assets** – Nếu bạn có hàng chục megabyte hình ảnh, cân nhắc đưa các lời gọi `HandleResource` vào một pool `Task` và ghi vào archive đồng thời (vẫn phải tôn trọng tính chất single‑writer của `ZipArchive`).  
 3. **Compress wisely** – `ZipArchive` mặc định dùng Deflate. Đối với các file đã nén sẵn (JPEG, PNG), bạn có thể đặt `entry.CompressionLevel = CompressionLevel.NoCompression` để tăng tốc quá trình.  
 4. **Security** – Nếu ZIP
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

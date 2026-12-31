@@ -7,10 +7,6 @@ weight: 22
 url: /cs/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s daty a správa streamů v Aspose.HTML pro Javu
 
 ## Zavedení
@@ -28,9 +24,3 @@ Nejprve si řekněme, co jsou toky paměti. Představte si paměťový proud jak
 Převeďte HTML na JPEG pomocí Aspose.HTML pro Java pomocí paměťových proudů. Postupujte podle tohoto podrobného průvodce pro bezproblémový převod HTML na obrázek.
 ### [Java Fixed Thread Pool: Počítání obrázků v paralelních souborech](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Počítejte obrázky v souborech paralelně pomocí pevného poolu vláken v Javě.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

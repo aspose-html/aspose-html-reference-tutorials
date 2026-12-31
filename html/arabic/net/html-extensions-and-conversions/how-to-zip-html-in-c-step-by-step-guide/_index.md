@@ -23,10 +23,6 @@ title: كيفية ضغط HTML في C# – دليل خطوة بخطوة
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط ملفات HTML في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيفية ضغط HTML** دون الاعتماد على أداة طرف ثالث ثقيلة؟ ربما قمت بإنشاء أداة استخراج ويب صغيرة، أو تحتاج إلى حزم موقع ثابت كحزمة واحدة للاستخدام دون اتصال. في كلتا الحالتين، الحل بسيط بشكل مفاجئ عندما تجمع بين Aspose.HTML ودعم ZIP المدمج في .NET.  
@@ -259,8 +255,3 @@ class Program
 ما الخطوة التالية؟ جرّب حزم موقع ثابت كامل، جرب مستويات ضغط مختلفة، أو دمج هذه العملية في خط أنابيب CI الذي يجمع الوثائق تلقائيًا للتوزيع دون اتصال. السماء هي الحد، والكود الذي لديك الآن هو أساس قوي.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

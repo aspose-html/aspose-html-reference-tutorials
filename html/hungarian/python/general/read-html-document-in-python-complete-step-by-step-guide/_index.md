@@ -37,10 +37,6 @@ title: HTML dokumentum olvasása Pythonban – teljes lépésről‑lépésre ú
 url: /hu/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum beolvasása Pythonban – teljes lépésről‑lépésre útmutató
 
 Ha **HTML dokumentumot szeretnél beolvasni Pythonban**, ez a bemutató pontosan megmutatja, hogyan kell ezt megtenni. Akár HTML fájlt szeretnél Pythonban feldolgozni, akár HTML-t szeretnél letölteni egy weboldalról Pythonban, vagy egyszerűen HTML-t szeretnél betölteni Pythonban adatkinyeréshez, az alábbi megoldás minden gyakori esetet lefed.
@@ -267,8 +263,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

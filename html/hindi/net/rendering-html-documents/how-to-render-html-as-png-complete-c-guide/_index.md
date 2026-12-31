@@ -24,10 +24,6 @@ title: HTML को PNG के रूप में रेंडर कैसे �
 url: /hi/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG के रूप में रेंडर कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **HTML को कैसे रेंडर करें** सीधे एक इमेज फ़ाइल में बिना खुद ब्राउज़र इंजन को संभाले? आप अकेले नहीं हैं। कई डेवलपर्स को रिपोर्ट, थंबनेल, या ईमेल प्रीव्यू के लिए **HTML को PNG के रूप में सेव करना** पड़ता है, और सामान्य स्क्रीनशॉट ट्रिक्स ऑटोमेशन के लिए पर्याप्त नहीं होतीं।  
@@ -209,8 +205,3 @@ A: इवैल्यूएशन संस्करण लाइसेंस �
 अगला कदम? विभिन्न पेज साइज रेंडर करने की कोशिश करें, JPEG आउटपुट के साथ प्रयोग करें, या इस लॉजिक को ASP .NET API में इंटीग्रेट करें ताकि आपका वेब सर्विस ऑन‑द‑फ़्लाई इमेज प्रीव्यू रिटर्न कर सके। संभावनाएँ अनंत हैं, और आपने अभी जो कोड सीखा है वह आसानी से स्केल हो जाता है।
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

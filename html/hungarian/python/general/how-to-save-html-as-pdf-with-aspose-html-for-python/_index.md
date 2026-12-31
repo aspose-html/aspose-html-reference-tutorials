@@ -59,10 +59,6 @@ title: HTML mentése PDF-ként az Aspose.HTML for Python használatával
 url: /hu/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk HTML‑t PDF‑ként az Aspose.HTML for Python segítségével
 
 Ha **HTML‑t PDF‑ként szeretnél menteni** anélkül, hogy nehéz böngészőt telepítenél, az Aspose.HTML for Python egy könnyű, szerver‑oldali megoldást kínál. Akár egy egyszerű weboldalról, akár egy több megabájtos, hatalmas dokumentumról van szó, néhány kódsorral PDF‑be konvertálhatod, miközben a memóriahasználatot is szabályozhatod.
@@ -75,7 +71,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy a következőkkel rendelkezel:
 
 * Python 3.8 vagy újabb telepítve.
 * Aktív Aspose.HTML for Python licenc (vagy ideiglenes értékelő kulcs).
-* Az `aspose-html` csomag telepítve a `pip install aspose-html` paranccsal.
+* Az `aspose-html` csomag telepítve a `pip install aspose-html-net` paranccsal.
 * A konvertálni kívánt HTML‑fájl helyi másolata (a bemutatóban a `huge.html` helyőrzőként szerepel).
 
 > **Pro tipp:** Tartsd a HTML‑fájlt és a kimeneti PDF‑et ugyanabban a könyvtárban, hogy egyszerűbb legyen az útvonalkezelés, különösen nagy fájlok tesztelésekor.
@@ -215,17 +211,10 @@ Most már egy komplett, éles környezetben is használható megközelítést is
 
 Innen tovább felfedezheted a fejlett funkciókat, például a PDF‑titkosítást, egyedi oldal‑margókat vagy vízjelek hozzáadását – mindezt ugyanazon Aspose.HTML API‑val. Kísérletezz különböző `max_handling_depth` értékekkel, hogy megtaláld a legoptimálisabbat a saját dokumentumaidhoz, és egy robusztus megoldásod lesz a hatalmas HTML‑fájlok PDF‑re konvertálásához.
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépés‑ről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási megközelítéseket fedezhess fel.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

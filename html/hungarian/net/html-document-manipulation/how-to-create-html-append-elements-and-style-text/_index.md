@@ -24,10 +24,6 @@ title: Hogyan készítsünk HTML-t – Elemek hozzáadása és a szöveg formáz
 url: /hu/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre HTML‑t – Elemek hozzáadása és szöveg formázása
 
 Gondolkodtál már azon, **hogyan hozhatsz létre HTML‑t** C#‑ból anélkül, hogy string builderbe kellene nyúlni? Nem vagy egyedül. Sok web‑automatizálási vagy e‑mail‑generálási helyzetben tiszta, DOM‑alapú megközelítésre van szükség, amely lehetővé teszi, hogy elemet adjunk a body‑hoz, formázzuk, és mindezt típus‑biztonságosan tegyük.
@@ -220,8 +216,3 @@ Ha már magabiztos vagy ebben a mintában, kibővítheted úgy, hogy teljes olda
 - **Exportálási lehetőségek:** Tedd a `HTMLDocument`‑et közvetlenül az Aspose.PDF vagy Aspose.Words felé, hogy PDF‑ vagy DOCX‑fájlokat állíts elő köztes string nélkül.
 
 Kísérletezz, törj el dolgokat, majd javítsd ki őket – ez a leggyorsabb módja a DOM‑programozás elsajátításának C#‑ban. Van kérdésed vagy más felhasználási eseted? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

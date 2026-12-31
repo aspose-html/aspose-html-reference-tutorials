@@ -10,12 +10,6 @@ url: /hi/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में बदलें – Aspose.HTML for Java में वेब अनुरोध निष्पादन
 
 ## Introduction
@@ -164,10 +158,3 @@ A: आप [पर्चेज पेज](https://purchase.aspose.com/buy) से
 **अंतिम अद्यतन:** 2026-02-23  
 **परीक्षण किया गया:** Aspose.HTML for Java 24.11 (लेखन के समय नवीनतम)  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

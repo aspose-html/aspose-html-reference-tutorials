@@ -54,10 +54,6 @@ title: Μετατροπή HTML σε Markdown με το Aspose.HTML σε Python �
 url: /el/python/general/convert-html-to-markdown-with-aspose-html-in-python-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή html σε markdown με Aspose.HTML σε Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε html σε markdown** χωρίς να τρελαίνεστε με regexes και ακραίες περιπτώσεις; Δεν είστε οι μόνοι. Όταν χρειάζεται να μετατρέψετε διαδικτυακά άρθρα, τεκμηρίωση ή πρότυπα email σε καθαρό Markdown, μια αξιόπιστη βιβλιοθήκη σας εξοικονομεί ώρες χειροκίνητης προσαρμογής. Σε αυτό το tutorial θα χρησιμοποιήσουμε το Aspose.HTML για Python για **να αποθηκεύσουμε html ως markdown** — χωρίς εξωτερικά εργαλεία, μόνο με λίγες γραμμές κώδικα.
@@ -80,7 +76,7 @@ url: /el/python/general/convert-html-to-markdown-with-aspose-html-in-python-step
 
 1. Python 3.8 ή νεότερη εγκατεστημένη.  
 2. Ένα ενεργό license του Aspose.HTML for Python (η δωρεάν δοκιμή λειτουργεί για τις περισσότερες δοκιμές).  
-3. `pip install aspose-html` εκτελεσμένο στο εικονικό σας περιβάλλον.  
+3. `pip install aspose-html-net` εκτελεσμένο στο εικονικό σας περιβάλλον.  
 4. Ένα αρχείο HTML που θέλετε να μετατρέψετε σε Markdown (θα το ονομάσουμε `article.html`).
 
 Αν λείπει κάτι από τα παραπάνω, σταματήστε τώρα και ρυθμίστε το· διαφορετικά θα αντιμετωπίσετε σφάλματα εισαγωγής αργότερα.
@@ -90,7 +86,7 @@ url: /el/python/general/convert-html-to-markdown-with-aspose-html-in-python-step
 Πρώτα απ’ όλα. Κατεβάστε τη βιβλιοθήκη από το PyPI και εισάγετε τις κλάσεις που θα χρειαστούμε.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -271,8 +267,3 @@ html_doc = HTMLDocument.from_string(html_string)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

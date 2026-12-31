@@ -25,10 +25,6 @@ title: Cara Membuat HTML dan Menambahkan Elemen Gaya CSS – Panduan Langkah dem
 url: /id/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat HTML dan Menambahkan Elemen Gaya CSS – Tutorial C# Lengkap
 
 Cara membuat HTML di C# menggunakan Aspose.Html adalah tugas umum ketika Anda perlu menghasilkan halaman web secara dinamis. Dalam tutorial ini Anda akan melihat **cara menambahkan elemen gaya CSS**, **cara memodifikasi CSS**, dan **menerapkan gaya font** secara programatis—semua tanpa menyentuh file fisik.
@@ -222,8 +218,3 @@ Anda sekarang tahu **cara membuat HTML**, **cara menambahkan CSS**, **cara memod
 Siap untuk tantangan berikutnya? Coba ganti `WebFontStyle.BoldItalic` dengan `WebFontStyle.Normal` dan lihat bagaimana halaman berubah, atau bereksperimen dengan selector tambahan seperti `.subtitle`. Anda juga dapat menghasilkan seluruh stylesheet secara dinamis berdasarkan preferensi pengguna, lalu melampirkannya dengan pola `CreateElement("style")` yang sama.
 
 Jika Anda menemukan panduan ini bermanfaat, bagikan kepada rekan tim Anda, tinggalkan komentar dengan penyesuaian Anda, atau jelajahi topik terkait seperti **cara memodifikasi css pada runtime** dan **cara menambahkan elemen gaya css** untuk skenario tema yang kompleks. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

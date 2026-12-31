@@ -51,10 +51,6 @@ title: Java’da Fetch ile JSON Yükleme – Tam Kılavuz
 url: /tr/java/creating-managing-html-documents/load-json-with-fetch-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fetch ile JSON Yükleme – Tam Java Öğreticisi
 
 Bir **fetch ile JSON yükleme** işlemini saf bir Java uygulaması içinde yapmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, modern bir REST uç noktasını çağırması gerektiğinde ama ağır bir HTTP istemci kütüphanesi eklemek istemediğinde bir duvara çarpar. İyi haber? Tarayıcı‑benzeri `HTMLDocument` sınıfının gücünden yararlanabilir, bir JavaScript motoru çalıştırabilir ve `fetch`i tüm ağır işi Java’dan yapmasını sağlayabilirsiniz.
@@ -283,8 +279,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: ดึง SVG จาก HTML – คู่มือเต็มสำห�
 url: /th/python/general/extract-svg-from-html-full-guide-to-export-svg-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึง SVG จาก HTML – คู่มือเต็มสำหรับการส่งออกไฟล์ SVG
 
 เคยต้อง **extract svg from html** แต่ไม่แน่ใจว่า API ใดให้ไฟล์ที่สะอาดและเป็นอิสระจริง ๆ หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการเว็บ‑ออโตเมชัน SVG มักซ่อนอยู่ภายในหน้าเว็บ และการดึงออกพร้อมคงสไตล์เดิมเป็นเรื่องที่ทำให้ศีรษะบิดบี้  
@@ -170,8 +166,6 @@ for (var i = 0; i < svgElements.length; i++) {
 
 ด้านล่างเป็นสคริปต์ทั้งหมด พร้อมวางลงในหน้าต่าง ExtendScript Toolkit แล้วรัน แทนที่ `YOUR_DIRECTORY` ด้วยโฟลเดอร์ที่เก็บไฟล์ HTML ของคุณ
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคจากคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -179,8 +173,3 @@ for (var i = 0; i < svgElements.length; i++) {
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML for Java के साथ SVG से PDF बनाएं](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

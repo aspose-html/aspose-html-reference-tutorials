@@ -24,10 +24,6 @@ title: Skapa canvastext – Fullständig guide till att rendera text på bilder
 url: /sv/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa canvas‑text – Komplett renderingsguide
 
 Har du någonsin behövt **skapa canvas‑text** men varit osäker på hur du får skarpa glyfer på alla plattformar? Du är inte ensam. Många utvecklare fastnar när deras text ser suddig ut på Linux, särskilt när man konverterar HTML till en bild.  
@@ -228,8 +224,3 @@ Om du stött på några konstigheter eller har idéer för utökningar, lämna e
 ---  
 
 *Bild som illustrerar en canvas med skarp text (alt‑text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

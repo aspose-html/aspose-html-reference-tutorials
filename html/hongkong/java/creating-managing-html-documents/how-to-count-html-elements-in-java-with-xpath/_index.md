@@ -53,10 +53,6 @@ title: 如何在 Java 中使用 XPath 計算 HTML 元素
 url: /zh-hant/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 XPath 計算 HTML 元素
 
 如果你需要在 Java 應用程式中 **計算 HTML 元素**，本指南提供完整、即時可執行的解決方案。閱讀前兩句後，你將清楚知道如何載入 HTML 文件、使用 XPath 選取節點，以及取得可供計數的節點清單。
@@ -201,8 +197,3 @@ Found 0 logo images.
 - [如何在 Java 中解析 HTML – 載入、查詢與計算元素](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [如何在 Java 中查詢 HTML – 選取元素、依屬性過濾並取得文字](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [載入 HTML 文件 Java – 完整指南（含 XPath 與 CSS）](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

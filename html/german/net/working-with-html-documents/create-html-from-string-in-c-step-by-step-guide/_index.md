@@ -24,10 +24,6 @@ title: HTML aus einem String in C# erstellen – Schritt‑für‑Schritt‑Anle
 url: /de/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML aus einem String in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie schon einmal **HTML aus einem String** in einer .NET‑App erstellen müssen und wussten nicht, wo Sie anfangen sollten? Sie sind nicht allein. Viele Entwickler stoßen auf dieses Problem, wenn sie dynamische Seiten, E‑Mail‑Inhalte oder PDF‑bereiten Markup on the fly erzeugen wollen. Die gute Nachricht? Mit Aspose.HTML können Sie einen rohen String in ein vollwertiges HTML‑Dokument verwandeln, exakt bestimmen, wie es gespeichert wird, und das Ergebnis sogar direkt in einen Memory‑Stream leiten. In diesem Tutorial gehen wir den gesamten Prozess durch – **wie HTML gespeichert wird**, **wie HTML in einen Stream konvertiert wird** und wie ein **benutzerdefinierter Resource‑Handler** mit `HtmlSaveOptions` eingebunden wird.
@@ -42,8 +38,6 @@ Haben Sie schon einmal **HTML aus einem String** in einer .NET‑App erstellen m
 - Visual Studio, Rider oder ein beliebiger Editor Ihrer Wahl.
 
 Das war’s. Keine zusätzlichen Services, keine externen Dateien, nur Code.
-
-![Diagramm, das zeigt, wie man HTML aus einem String erstellt, speichert und in einen Stream leitet](placeholder-image.png "Ablaufdiagramm zum Erstellen von HTML aus einem String")
 
 ## Schritt 1 – Projekt einrichten und Aspose.HTML installieren
 
@@ -217,8 +211,3 @@ Wenn Ihnen dieser Walkthrough gefallen hat, probieren Sie, den `HTMLDocument`‑
 ### TL;DR
 
 Sie wissen jetzt, wie man **HTML aus einem String** in C# erstellt, **wie HTML gespeichert wird**, **HTML in einen Stream konvertiert** und einen **benutzerdefinierten Resource‑Handler** via `Aspose.HtmlSaving.HtmlSaveOptions` einbindet. Der Code ist vollständig ausführbar, die Erklärungen decken sowohl *Was* als auch *Warum* ab, und Sie haben Tipps für real‑weltliche Randfälle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

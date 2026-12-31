@@ -7,10 +7,6 @@ weight: 30
 url: /hu/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-dokumentumok mentése Aspose.HTML-ben Java-hoz
 
 ## Bevezetés
@@ -59,9 +55,3 @@ Fedezze fel, hogyan menthet weboldalakat MHTML formátumban az Aspose.HTML for J
 
 ### [Generált HTML eredmény mentése – Teljes sablonfeldolgozási útmutató](./save-generated-html-result-full-template-processing-guide/)
 Ismerje meg, hogyan menthet generált HTML eredményeket, és használhatja a teljes sablonfeldolgozási útmutatót az Aspose.HTML for Java-ban.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

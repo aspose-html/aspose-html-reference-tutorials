@@ -51,10 +51,6 @@ title: Comment utiliser Aspose HTML Maven pour convertir HTML en WebP – guide 
 url: /fr/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose HTML Maven pour convertir HTML en WebP – guide complet Java
 
 Si vous devez **convertir HTML en WebP** dans une application Java, la méthode la plus fiable est d’utiliser **Aspose HTML Maven**. Cette bibliothèque gère le rendu HTML sans tête, l’intégration des polices et l’encodage WebP en quelques lignes de code seulement. Dans les sections suivantes, vous verrez comment ajouter l’artifact Maven, configurer la qualité d’image, et même générer AVIF comme solution de repli moderne — le tout sans outils externes.
@@ -138,8 +134,6 @@ public class ImageConvertDemo {
 L’exécution du programme crée `output.webp` à côté de votre fichier source. Ouvrez‑le dans n’importe quel navigateur moderne et vous verrez un instantané pixel‑parfait du HTML rendu. Comme le WebP compresse plus efficacement que le PNG, la taille du fichier est généralement 30‑50 % plus petite.
 
 ![Screenshot of a WebP image generated from HTML – convert html to webp](/images/webp-sample.png "convert html to webp")
-
-*(Le texte alternatif de l’image inclut le mot‑clé principal pour le SEO.)*
 
 ## Comment contrôler la qualité d’image lors de l’enregistrement du HTML en WebP ?
 Différents projets ont des contraintes de bande passante variées, vous devrez donc expérimenter avec des valeurs de qualité comprises entre 60 et 95. Des valeurs plus basses réduisent drastiquement la taille du fichier au prix d’artéfacts visuels ; des valeurs plus hautes préservent les détails mais augmentent le poids. Testez les valeurs dans la fourchette 60‑95 pour trouver le meilleur compromis pour votre cas d’utilisation, en évaluant à la fois la qualité visuelle et la taille du fichier.
@@ -312,11 +306,3 @@ R : Tous les navigateurs modernes (Chrome, Edge, Firefox, Safari 14+) suppor
 - [HTML to Image Java – Convertir HTML en TIFF avec Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convertir HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java](/html/java/configuring-environment/use-message-handlers/)
 - [svg en png java – Convertir SVG en image avec Aspose.HTML pour Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

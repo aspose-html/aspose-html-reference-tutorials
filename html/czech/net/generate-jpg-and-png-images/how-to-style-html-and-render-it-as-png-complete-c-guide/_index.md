@@ -24,10 +24,6 @@ title: Jak stylovat HTML a renderovat jej jako PNG – Kompletní průvodce C#
 url: /cs/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak stylovat html – Render HTML do PNG pomocí C#
 
 Už jste se někdy zamysleli **jak stylovat html** a pak převést ten stylovaný markup na obrázek, který můžete vložit do zprávy nebo e‑mailu? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují rychlý PNG odstavce s vlastním fontem, kombinací tučného a kurzívního stylu a přesnou velikostí – bez otevření prohlížeče.
@@ -141,8 +137,6 @@ Když otevřete `styled.png`, uvidíte **„Sample text“** vykreslený v **Ari
 
 ![příklad jak stylovat html ukazující tučný‑kurzívní text Arial vykreslený jako PNG](styled-html-example.png "jak stylovat html")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Časté problémy a tipy
 
 | Problém | Co se stane | Jak opravit |
@@ -178,8 +172,3 @@ Stejný kód stylování funguje beze změny, což dokazuje, jak flexibilní je 
 - Prozkoumejte hromadné zpracování: renderujte kolekci HTML úryvků do galerie PNG.  
 
 Máte otázky ohledně škálování tohoto řešení nebo integrace do ASP.NET Core API? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

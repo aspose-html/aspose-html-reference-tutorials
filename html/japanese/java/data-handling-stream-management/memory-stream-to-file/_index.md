@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -62,10 +62,6 @@ title: Aspose.HTML for Java を使用して HTML を JPEG に変換し、メモ�
 url: /ja/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.HTML for Java を使用して HTML を JPEG に変換し、メモリストリームをファイルに保存する
 
@@ -143,8 +139,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### 手順 5: ストリームを実体ファイルに書き込む
 最後に、`FileOutputStream` と `Files.copy` を組み合わせて JPEG バイト列をディスク上の `output.jpg` に永続化します。このステップがファイルシステムに触れる唯一の箇所です。
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## よくある問題と対策
 - **大きな HTML で Out‑Of‑Memory エラー** – JVM ヒープサイズを増やす（例: `-Xmx2g`）か、`FileStreamProvider` を使用して直接ファイル出力に切り替えます。  
 - **フォントや CSS が欠落** – フォントファイルがクラスパス上にあることを確認するか、カスタム `ResourceResolver` を指定します。  
@@ -176,18 +170,11 @@ A: [website](https://releases.aspose.com/) からトライアル版をダウン�
 **テスト環境:** Aspose.HTML 23.12 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/java/data-handling-stream-management/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/java/configuring-environment/use-message-handlers/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

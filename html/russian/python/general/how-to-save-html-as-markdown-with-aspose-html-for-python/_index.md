@@ -51,10 +51,6 @@ title: Как сохранить HTML в формате Markdown с помощь
 url: /ru/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить HTML в формате Markdown с помощью Aspose.HTML для Python
 
 Если вам нужно **сохранить HTML в Markdown** в проекте на Python, это руководство проведёт вас через весь процесс. К концу урока вы сможете **конвертировать HTML в Markdown** с помощью библиотеки Aspose.HTML, не выходя из интерпретатора.
@@ -68,7 +64,7 @@ url: /ru/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python
 - Пакет `aspose-html`, установленный через `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Совет:** Установите пакет в виртуальное окружение, чтобы избежать конфликтов версий с другими проектами.
@@ -257,8 +253,3 @@ for script in doc.select_nodes("//script"):
 - [Конвертировать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Конвертировать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Μάθημα HTML σε Εικόνα – Απόδοση HTML σε PNG με
 url: /el/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML σε Εικόνα Εκπαίδευση – Απόδοση HTML σε PNG σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε ένα κομμάτι HTML σε ένα καθαρό αρχείο PNG χωρίς να ανοίξετε έναν περιηγητή; Δεν είστε μόνοι. Σε αυτό το **html to image tutorial** θα περάσουμε από τα ακριβή βήματα για **render html to png**, **save html as image**, και ακόμη **save bitmap as png** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML σε C#.  
@@ -135,8 +131,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 ### Αναμενόμενο Αποτέλεσμα
 
 Αφού εκτελέσετε το πρόγραμμα (`dotnet run`), θα πρέπει να δείτε ένα αρχείο με όνομα **hello.png** στον φάκελο του έργου. Ανοίγοντάς το, θα εμφανιστεί ένας λευκός καμβάς με μια μεγάλη επικεφαλίδα “Hello, world!” αποδομένη σε Arial 24 pt.
-
-![Διάγραμμα που δείχνει τη μετατροπή HTML σε εικόνα](https://example.com/diagram.png "Διαδικασία Μετατροπής HTML σε Εικόνα"){: alt="Διάγραμμα που δείχνει τη μετατροπή HTML σε εικόνα"}
 
 *(Το κείμενο alt της εικόνας περιλαμβάνει τη βασική λέξη-κλειδί για SEO.)*
 
@@ -247,8 +241,3 @@ class Program
 - **Advanced styling** – ενσωματώστε εξωτερικό CSS, γραφικά SVG, ή ακόμη κι animation που οδηγούνται από JavaScript (το Aspose υποστηρίζει περιορισμένο scripting).  
 
 Μη διστάσετε να προσαρμόσετε τις `ImageRenderingOptions` ώστε να ταιριάζουν στις ανάγκες του έργου σας, και μην διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε προβλήματα. Καλή προγραμματιστική δουλειά, και απολαύστε τη μετατροπή HTML σε καθαρές εικόνες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

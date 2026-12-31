@@ -57,10 +57,6 @@ title: Gestionnaire de ressources personnalisé en C# – Rendre une page Web en
 url: /fr/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestionnaire de ressources personnalisé en C# – Rendre une page Web en image
 
 Vous êtes‑vous déjà demandé comment **custom resource handler** vous permet d'obtenir une capture d'écran parfaite de n'importe quel site ? Vous n'êtes pas le seul. Capturer une capture d'écran d'une page Web de façon programmatique peut ressembler à poursuivre une cible en mouvement, surtout lorsque vous devez enregistrer les images et les polices exactement où vous le souhaitez.
@@ -75,8 +71,6 @@ Dans ce guide, nous allons parcourir la création d'un **custom resource handler
 - Un dossier de sortie où le renderer peut déposer les fichiers (n'hésitez pas à en créer un manuellement ou laisser le code le faire)
 
 C’est tout. Aucun service supplémentaire, aucun navigateur sans tête, juste du code .NET pur.
-
-![Gestionnaire de ressources personnalisé enregistrant les ressources rendues](https://example.com/assets/custom-resource-handler.png "gestionnaire de ressources personnalisé")
 
 ## Étape 1 : Créer un **Custom Resource Handler**
 
@@ -244,8 +238,3 @@ N’hésitez pas à laisser un commentaire si vous rencontrez un problème ou d�
 - [Comment enregistrer du HTML en C# – Guide complet avec un Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Créer du HTML à partir d’une chaîne en C# – Guide du Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Comment rendre du HTML en PNG – Guide complet C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

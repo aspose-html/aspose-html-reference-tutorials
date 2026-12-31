@@ -16,10 +16,6 @@ url: /id/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat File HTML Java & Siapkan Layanan Jaringan (Aspose.HTML)
 
 ## Pendahuluan
@@ -158,10 +154,3 @@ J: Lihat dokumentasi Aspose.HTML untuk Java dan halaman contoh resmi di GitHub u
 **Terakhir Diperbarui:** 2026-04-23  
 **Diuji Dengan:** Aspose.HTML for Java 24.12 (latest)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#에서 HTML을 이미지로 렌더링 – 완전한 프로그래밍 가
 url: /ko/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 이미지로 렌더링하기 – 완전 프로그래밍 가이드
 
 HTML을 **이미지로 렌더링**해야 하는데 어떤 라이브러리를 선택해야 할지 고민한 적 있나요? 여러분만 그런 것이 아닙니다—웹 페이지 썸네일, PDF 미리보기, 혹은 실시간으로 생성되는 이메일 배너가 필요할 때 많은 개발자들이 이 문제에 부딪히곤 합니다.  
@@ -275,8 +271,3 @@ class Program
 - `ImageRenderingOptions.BackgroundColor`를 활용해 맞춤 배경색 이미지를 생성해 보세요.  
 
 폰트 누락이나 외부 리소스 문제 등 궁금한 점이 있으면 “자주 묻는 질문” 섹션을 다시 확인하거나 아래에 댓글을 남겨 주세요. 즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

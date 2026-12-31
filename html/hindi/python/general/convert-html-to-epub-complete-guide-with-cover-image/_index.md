@@ -43,10 +43,6 @@ title: HTML को EPUB में बदलें – कवर इमेज क
 url: /hi/python/general/convert-html-to-epub-complete-guide-with-cover-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को EPUB में बदलें – कवर इमेज के साथ पूर्ण गाइड
 
 क्या आप कभी सोचते हैं कि **HTML को EPUB में कैसे बदलें** बिना दर्जनों टूल्स की खोज किए? आप अकेले नहीं हैं। कई डेवलपर्स को वेब पेज या स्थैतिक HTML फ़ाइलों को साफ‑सुथरे ई‑बुक में बदलने का भरोसेमंद तरीका चाहिए, और वे फ़ाइल को पेशेवर दिखाने के लिए एक अच्छी कवर इमेज भी चाहते हैं।  
@@ -221,7 +217,6 @@ Happy e‑book building! 🚀
 
 ![Diagram showing the convert html to epub workflow, from source HTML to EPUB output with optional cover image](convert-html-to-epub-workflow.png)
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगा सकें।
@@ -229,8 +224,3 @@ Happy e‑book building! 🚀
 - [Java के साथ EPUB को PDF में कैसे बदलें – Aspose.HTML का उपयोग करके](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose.HTML for Java के साथ EPUB को PDF और इमेजेज़ में बदलें](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose HTML Java – EPUB को XPS में बदलने का ट्यूटोरियल](/html/english/java/conversion-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

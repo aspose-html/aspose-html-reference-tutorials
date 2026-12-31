@@ -25,10 +25,6 @@ title: πώς να διαβάσετε CSS σε Java – Πλήρης Οδηγό�
 url: /el/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να διαβάσετε css σε Java – Πλήρης Οδηγός με Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαβάσετε css** από ένα έγγραφο HTML ενώ γράφετε κώδικα Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται την πραγματική εμφανιζόμενη τιμή ενός στυλ—π.χ. το ακριβές χρώμα μιας παραγράφου—αντί για το ακατέργαστο κείμενο του φύλλου στυλ.  
@@ -166,8 +162,6 @@ Computed color: rgb(255, 102, 0)
 
 ## Οπτική Επισκόπηση
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css example"}
-
 Το παραπάνω στιγμιότυπο οθόνης απεικονίζει την κονσόλα μετά την εκτέλεση του προγράμματος, επιβεβαιώνοντας ότι διαβάσαμε επιτυχώς **css**, αντλήσαμε το **computed color**, και το εκτυπώσαμε.
 
 ## Συμπέρασμα
@@ -177,8 +171,3 @@ Computed color: rgb(255, 102, 0)
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να εξάγετε άλλες ιδιότητες όπως `font-size`, ή πειραματιστείτε με πολλαπλούς επιλογείς για να δημιουργήσετε ένα πλήρες εργαλείο ελέγχου στυλ. Μπορείτε επίσης να συνδυάσετε αυτήν την προσέγγιση με δημιουργία PDF, λήψη στιγμιότυπων οθόνης, ή αυτοματοποιημένο UI testing—οποιοδήποτε σενάριο όπου το *πραγματικό* εμφανιζόμενο CSS έχει σημασία.
 
 Έχετε ερωτήσεις ή διαφορετική περίπτωση χρήσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

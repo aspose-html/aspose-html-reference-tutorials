@@ -45,10 +45,6 @@ title: Aspose.HTML와 함께 Java에서 API 데이터 가져오기 - 완전 가�
 url: /ko/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.HTML으로 fetch API 데이터 가져오기 – 완전 가이드
 
 IDE를 떠나지 않고 **fetch api data**를 Java에서 가져오는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 Aspose.HTML로 렌더링된 HTML 페이지에서 원격 서비스를 호출하고 그 결과를 Java로 다시 가져와야 할 때 벽에 부딪히곤 합니다.  
@@ -104,8 +100,6 @@ IDE를 떠나지 않고 **fetch api data**를 Java에서 가져오는 방법이 
 ```
 
 예를 들어 `C:/temp/async-page.html` 같은 경로에 저장합니다. 이 경로는 Java 코드에서 사용됩니다.
-
-![fetch api 데이터 예시](https://example.com/fetch-api-data.png "fetch api 데이터 예시")
 
 *이미지 대체 텍스트: fetch api 데이터 예시 – GitHub 별 개수 콘솔 출력 화면.*
 
@@ -273,8 +267,3 @@ Aspose.HTML은 자체 JavaScript 엔진을 제공하므로 Nashorn이나 GraalVM
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

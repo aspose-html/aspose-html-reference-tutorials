@@ -48,10 +48,6 @@ title: 如何使用 Aspose HTML Maven 将 HTML 转换为 WebP – 完整 Java �
 url: /zh/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose HTML Maven 将 HTML 转换为 WebP – 完整的 Java 指南
 
 如果您需要在 Java 应用程序中 **将 HTML 转换为 WebP**，最可靠的方法是使用 **Aspose HTML Maven**。该库只需几行代码即可处理无头 HTML 渲染、字体嵌入和 WebP 编码。在接下来的章节中，您将看到如何添加 Maven 构件、配置图像质量，甚至生成 AVIF 作为现代回退——全部无需外部工具。
@@ -135,8 +131,6 @@ public class ImageConvertDemo {
 运行程序后会在源文件旁生成 `output.webp`。在任何现代浏览器中打开它，您将看到渲染后 HTML 的像素级快照。由于 WebP 的压缩效率高于 PNG，文件大小通常会小 30‑50 %。
 
 ![从 HTML 生成的 WebP 图像截图 – convert html to webp](/images/webp-sample.png "将 html 转换为 webp")
-
-（图像 alt 文本包含主要关键词，以利 SEO。）
 
 ## 如何在将 HTML 保存为 WebP 时控制图像质量？
 不同项目的带宽限制各不相同，因此您可能需要在 60 到 95 之间尝试质量值。较低的数值可显著缩小文件大小，但会产生视觉伪影；较高的数值保留细节但会增大文件。请在 60‑95 范围内实验，以找到适合您特定使用场景的最佳平衡，同时测试视觉质量和文件大小。
@@ -300,20 +294,12 @@ A: 所有现代浏览器（Chrome、Edge、Firefox、Safari 14+）均原生支
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose
+**最后更新：** 2026-08-17  
+**测试环境：** Aspose.HTML 23.12 for Java  
+**作者：** Aspose
 
 ## 相关教程
 
 - [HTML 转图片 Java – 使用 Aspose.HTML 将 HTML 转换为 TIFF](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [使用 Aspose.HTML 消息处理程序将 HTML 转换为 PNG（Java）](/html/java/configuring-environment/use-message-handlers/)
 - [svg 转 png java – 使用 Aspose.HTML for Java 将 SVG 转换为图像](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

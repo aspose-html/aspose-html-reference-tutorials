@@ -24,10 +24,6 @@ title: HTML PDF-re konvertálása C#-ban – Teljes útmutató oldalmérettel é
 url: /hu/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF – Complete C# Tutorial
 
 Valaha is szükséged volt **render HTML to PDF**-re, de nem tudtad, mely beállítások adnak éles, nyomtatható eredményt? Nem vagy egyedül. Sok web‑to‑document projektben a kimenet elmosódott, az oldalak mérete rossz, vagy a szöveg egyszerűen nem illeszkedik. A jó hír? Az Aspose.Html segítségével minden részletet szabályozhatsz – a lapmérettől az anti‑aliasing‑ig – így a végső PDF pontosan úgy néz ki, mint a böngészőben.
@@ -251,8 +247,3 @@ Most **rendereltünk HTML‑t PDF‑be** az Aspose.Html segítségével, **beál
 A következő lépésben felfedezheted a **export html as pdf** további funkciókkal, mint vízjelek, titkosítás vagy digitális aláírások – mindegyik az általunk most elsajátított renderelési csővezetéken alapul. Nyugodtan kísérletezz különböző oldalméretekkel, DPI beállításokkal vagy szöveg‑renderelési tippekkel, hogy lásd, hogyan befolyásolják a végső dokumentumot.
 
 Van egy saját megoldásod, amit meg szeretnél osztani? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

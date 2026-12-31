@@ -24,10 +24,6 @@ title: Cómo dar estilo al HTML y renderizarlo como PNG – Guía completa de C#
 url: /es/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo aplicar estilo a html – Renderizar HTML a PNG con C#
 
 ¿Alguna vez te has preguntado **cómo aplicar estilo a html** y luego convertir ese marcado con estilo en una imagen que puedas insertar en un informe o un correo electrónico? No estás solo. Muchos desarrolladores se quedan atascados cuando necesitan un PNG rápido de un párrafo con una fuente personalizada, una combinación de negrita‑cursiva y un tamaño preciso, sin abrir un navegador.
@@ -141,8 +137,6 @@ Al abrir `styled.png` verás **“Sample text”** renderizado en **Arial 24 p
 
 ![cómo aplicar estilo a html ejemplo que muestra texto Arial en negrita‑cursiva renderizado como PNG](styled-html-example.png "cómo aplicar estilo a html")
 
-*El texto alternativo de la imagen incluye la palabra clave principal para SEO.*
-
 ## Problemas comunes y consejos profesionales
 
 | Problema | Qué ocurre | Cómo solucionarlo |
@@ -178,8 +172,3 @@ El mismo código de estilo funciona sin cambios, demostrando cuán flexible es e
 - Explora el procesamiento por lotes: renderiza una colección de fragmentos HTML en una galería de PNGs.  
 
 ¿Tienes preguntas sobre escalar esta solución o integrarla en una API ASP.NET Core? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

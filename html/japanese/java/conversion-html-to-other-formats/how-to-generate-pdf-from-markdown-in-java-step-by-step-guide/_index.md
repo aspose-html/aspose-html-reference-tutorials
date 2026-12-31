@@ -51,10 +51,6 @@ title: JavaでMarkdownからPDFを作成する方法 – 完全チュートリ�
 url: /ja/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでMarkdownからPDFを作成する方法 – 完全チュートリアル
 
 If you need to **create pdf from markdown** without juggling third‑party tools, you’re in the right place. Many Java developers receive documentation, reports, or readme files in markdown and must deliver a polished PDF to stakeholders. Aspose.HTML for Java makes this conversion seamless: it parses markdown, renders clean HTML, and then produces a PDF with a title page derived from optional front‑matter—all in pure Java code.
@@ -307,7 +303,6 @@ Give it a try, experiment with your own markdown flavors, and let the generated 
 
 *ハッピーコーディング!*
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## よくある質問
@@ -327,19 +322,12 @@ A: 保存メソッドを呼び出す前に `PdfSaveOptions.setPageOrientation(Pa
 **Q: サーバーにインストールされていないフォントを埋め込むことは可能ですか？**  
 A: はい—`PdfSaveOptions.setEmbedFonts(true)` を使用し、`setFontFolderPath` でフォントファイルを指定してください。
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**最終更新日:** 2026-09-14  
+**テスト環境:** Aspose.HTML for Java 23.10  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

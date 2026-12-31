@@ -22,10 +22,6 @@ title: Java에서 HTML을 마크다운으로 변환하기 – 단계별 변환 �
 url: /ko/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 마크다운으로 만들기 – 완전 단계별 가이드
 
 Ever needed to **create markdown from html** but weren’t sure where to start in Java? You’re not the only one—many developers hit that wall when they try to feed web‑content into static‑site generators or documentation pipelines. The good news? With a few lines of code and the right library, you can convert html to markdown in a snap.
@@ -48,8 +44,6 @@ Having these prerequisites in place saves you from “I can’t find the class�
 ---
 
 ## Overview: Create markdown from html with Aspose.HTML
-
-![HTML을 마크다운으로 변환 다이어그램](https://example.com/create-markdown-from-html.png "HTML 입력 → Aspose.HTML 변환기 → 마크다운 출력")
 
 The picture above (alt text includes the primary keyword) illustrates the flow:
 
@@ -207,8 +201,3 @@ We started with the goal to **create markdown from html** in a Java environment.
 - **Read more about Aspose.HTML** – the official docs (https://docs.aspose.com/html/java/) contain advanced options like custom tag handlers and CSS‑aware rendering.
 
 Got questions about **java html to markdown** or run into a quirky HTML snippet? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,8 @@ schemas:
   - answer: Absolutely. As long as the .NET runtime is present and the **license file
       path** points to a readable location inside the container, the license is applied.
     question: Does the license work with Linux containers?
-  - answer: 'Just replace the `.lic` file and re‑run the `set_license` call. No code
-      changes required. ## Conclusion You’ve now mastered how to **configure Aspose
-      HTML licensing** in Python, from installing the package to verifying that the
-      **apply Aspose license** step succeeded. By handling the **license file '
+  - answer: Just replace the `.lic` file and re‑run the `set_license` call. No code
+      changes required.
     question: What if I need to switch between a trial and a full license?
   type: FAQPage
 tags:
@@ -55,10 +53,6 @@ tags:
 title: 在 Python 中設定 Aspose HTML 授權 – 完整指南
 url: /zh-hant/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中配置 Aspose HTML 授權 – 完整指南
 
@@ -82,7 +76,7 @@ url: /zh-hant/python/general/configure-aspose-html-licensing-in-python-complete-
 首先，你需要官方的 Aspose.HTML 包裝器，讓 Python 能與底層 .NET 函式庫溝通。請在虛擬環境內執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this matters:** 此套件會自動下載原生 .NET 組件，意味著你可以使用與 C# 專案相同的授權機制——只要在 Python 中呼叫即可。
@@ -263,8 +257,3 @@ A: 只要更換 `.lic` 檔案並重新呼叫 `set_license` 即可，程式碼不
 - [在 .NET 中使用 Aspose.HTML 套用計量授權](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML for .NET 完整教學與範例](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Comment activer l'anticrénelage lors du rendu du HTML en PNG
 url: /fr/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage lors du rendu HTML vers PNG
 
 Si vous avez besoin de **comment activer l'anticrénelage** lors de la conversion de pages web en fichiers bitmap, ce guide vous montre les étapes exactes. À la fin du tutoriel, vous serez capable de **rendre du HTML en PNG**, d'appliquer des styles de police gras‑et‑italique, et de produire une image de haute qualité à partir de n'importe quel document HTML.
@@ -239,8 +235,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

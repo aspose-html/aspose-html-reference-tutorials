@@ -25,10 +25,6 @@ title: Zastosuj styl czcionki programowo – szybki przewodnik C#
 url: /pl/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj styl czcionki programowo – szybki przewodnik C#
 
 Kiedykolwiek potrzebowałeś **apply font style** na elemencie UI, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny — większość programistów napotyka ten problem, gdy po raz pierwszy bawi się dynamicznym formatowaniem tekstu. Dobra wiadomość? W ciągu kilku minut dokładnie dowiesz się, jak zmienić wygląd etykiety, usunąć podkreślenie z tekstu i ustawić pogrubiony tekst programowo, bez przeszukiwania niekończących się dokumentacji.
@@ -232,10 +228,3 @@ Co dalej? Spróbuj połączyć to podejście z ustawieniami sterowanymi przez u�
 Jeśli uznałeś ten **text formatting tutorial** za pomocny, zostaw komentarz lub podziel się własnymi wariacjami. Szczęśliwego kodowania i niech Twój UI zawsze wygląda dokładnie tak, jak zamierzałeś! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

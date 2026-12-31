@@ -24,10 +24,6 @@ title: Nastavte velikost stránky PDF pomocí Aspose HTML – Kompletní průvod
 url: /cs/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení velikosti PDF stránky pomocí Aspose HTML – Kompletní průvodce pro Java
 
 Už jste někdy potřebovali **nastavit velikost PDF stránky** při převodu živé webové stránky na tisknutelný dokument? Nejste v tom sami — vývojáři neustále bojují s okraji, DPI a rozměry stránky, když **převádějí webovou stránku do PDF** pro zprávy, faktury nebo archivaci.  
@@ -204,8 +200,3 @@ Odtud můžete zkoumat přidávání záhlaví/zápatí, vodoznaků nebo dokonce
 Máte další otázky ohledně **aspose html to pdf** nebo potřebujete pomoc s konkrétním okrajovým případem? Zanechte komentář níže nebo si prostudujte oficiální dokumentaci Aspose pro podrobnější informace. Šťastné programování a ať se vaše PDF vždy vykreslí přesně tak, jak si představujete!
 
 ![Ilustrace nastavení velikosti PDF stránky](set-pdf-page-size.png "Příklad nastavení velikosti PDF stránky")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

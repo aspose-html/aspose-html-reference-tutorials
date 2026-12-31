@@ -24,10 +24,6 @@ title: Hogyan távolítsuk el a szkripteket a HTML-ből Java-ban – Teljes útm
 url: /hu/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el a szkripteket a HTML-ből Java‑val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan távolítsuk el a szkripteket** egy épp lekért oldalról? Lehet, hogy egy híraggregátorhoz gyűjtöd az adatokat, vagy egy tiszta másolatot szeretnél egy weboldalról offline elemzéshez. A jó hír, hogy néhány Java‑sor és az Aspose.HTML könyvtár segítségével le tudod szűrni a JavaScriptet a HTML‑ből, betöltheted a HTML‑t egy URL‑ről, és végigjárhatod a NodeList minden csomópontját anélkül, hogy megbontanád a dokumentum szerkezetét.
@@ -178,8 +174,3 @@ Ezután futtasd ugyanazt az eltávolító ciklust. Ez a rugalmasság teszi a sni
 Készen állsz a következő kihívásra? Próbáld meg kibővíteni a példát, hogy eltávolítsa az inline eseménykezelőket, vagy kombináld egy engedélyezett címkék fehérlistájával egy teljes körű HTML tisztításhoz. A lehetőségek végtelenek, és most már egy szilárd alapod van a további fejlesztéshez.
 
 Boldog kódolást, és legyen a HTML‑d mindig szkript‑szabad!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

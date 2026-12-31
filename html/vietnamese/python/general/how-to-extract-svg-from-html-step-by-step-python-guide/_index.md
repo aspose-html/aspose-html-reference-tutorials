@@ -60,10 +60,6 @@ title: Cách Trích Xuất SVG từ HTML – Hướng Dẫn Python Từng Bướ
 url: /vi/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất SVG từ HTML – Hướng Dẫn Python Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách trích xuất SVG** từ một trang HTML mà không cần sao chép thủ công markup chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần lấy các đồ họa vector ra khỏi các trang web để tái sử dụng trong báo cáo, hệ thống thiết kế, hoặc tài liệu ngoại tuyến. Tin tốt là gì? Chỉ với vài dòng Python và Aspose.HTML, bạn có thể tự động hoá toàn bộ quá trình—không cần kéo‑thả.
@@ -73,7 +69,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua việc trích xuất mọi ph�
 ## Những Gì Bạn Cần Chuẩn Bị
 
 - Python 3.8 hoặc mới hơn (script sử dụng type hints, vì vậy phiên bản interpreter mới nhất là tốt nhất)
-- Thư viện `aspose.html` cho Python (`pip install aspose-html`)
+- Thư viện `aspose.html` cho Python (`pip install aspose-html-net`)
 - Một file HTML mẫu chứa một hoặc nhiều thẻ `<svg>` (chúng ta sẽ gọi nó là `page_with_svgs.html`)
 - Quyền ghi vào thư mục mà bạn muốn lưu các SVG đã trích xuất
 
@@ -151,7 +147,7 @@ Kết hợp mọi thứ lại với nhau sẽ cho bạn một script ngắn gọ
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path
@@ -263,17 +259,10 @@ Hãy thử nghiệm, tùy chỉnh logic đặt tên sao cho phù hợp với pip
 
 ![ví dụ cách trích xuất svg](extracted_svgs_demo.png "cách trích xuất svg – demo trực quan các tệp đã trích xuất")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Lưu Tài Liệu SVG trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Chuyển Đổi SVG sang Hình Ảnh với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Chuyển Đổi SVG sang PDF trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

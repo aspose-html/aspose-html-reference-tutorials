@@ -21,10 +21,6 @@ title: 如何在 C# 中儲存 HTML – 自訂資源處理程式與 ZIP
 url: /zh-hant/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 HTML – 自訂資源處理程式與 ZIP
 
 有沒有想過 **如何在 C# 中儲存 HTML** 而不觸及檔案系統？也許你需要這段標記作為電子郵件範本，或是想直接將它串流到瀏覽器。無論哪種情況，問題都是相同的：你擁有一個 `HTMLDocument` 物件，但不知道輸出該放到哪裡。
@@ -269,8 +265,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## 結論
 
 現在你已了解如何在 C# 中使用自訂的 `MemoryResourceHandler` **儲存 HTML**，以及看到一個具體的實作，說明 **如何建立 ZIP** 壓縮檔，使用 `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

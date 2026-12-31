@@ -49,10 +49,6 @@ title: كيفية تشغيل JavaScript في Java – دليل شامل
 url: /ar/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل JavaScript في Java – دليل كامل
 
 إذا كنت بحاجة إلى **تشغيل JavaScript في Java** دون تشغيل متصفح كامل، فأنت في المكان الصحيح. غالبًا ما تتطلب معالجة HTML من جانب الخادم، إنشاء رسائل بريد إلكتروني ديناميكية، والاختبار الآلي تنفيذ JavaScript داخل عملية Java. يوضح هذا الدليل كيفية إنشاء مستند HTML بأسلوب Java، ربط محرك سكريبت خفيف الوزن، تنفيذ مقطع **modify html java**، وأخيرًا استرجاع نتيجة **get outer html java** للاستخدام لاحقًا.
@@ -355,11 +351,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Konvertera SVG till AVIF med Java – Komplett steg‑för‑steg‑guide
 url: /sv/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera SVG till AVIF med Java – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **convert SVG to AVIF** men varit osäker på vilket Java‑bibliotek som klarar jobbet? Du är inte ensam—många utvecklare stöter på detta hinder när de försöker leverera skarpa, moderna bilder på webben. De goda nyheterna? Med Aspose.HTML for Java kan du omvandla en SVG‑vektorgrafik till en liten AVIF‑fil på bara några rader kod.
@@ -233,8 +229,6 @@ public class SvgToAvif {
 
 > **Note:** Klassen utför båda konverteringarna sekventiellt och skriver över samma `logo.avif`. I ett verkligt skript skulle du förmodligen skriva till olika filnamn (t.ex. `logo_lossy.avif` och `logo_lossless.avif`).  
 
-![konvertera svg till avif arbetsflödesdiagram](https://example.com/convert-svg-to-avif.png "Diagram som visar konverteringsprocessen från SVG‑källa till AVIF‑utdata")
-
 *Alt text: “konvertera svg till avif arbetsflödesdiagram som illustrerar käll‑SVG, Aspose.HTML‑konverteringssteg och AVIF‑utdata.”*
 
 ## Vanliga frågor & edge‑cases
@@ -274,8 +268,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [svg till png java – Konvertera SVG till bild med Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Hur man konverterar SVG till XPS med Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Konvertera html till webp – Komplett Java‑guide med Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /ja/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java でのデータ処理とストリーム管理
 
 ## 導入
@@ -28,9 +24,3 @@ Aspose.HTML for Java で HTML データ処理の秘密を解き明かす準備�
 メモリ ストリームを使用して、Aspose.HTML for Java で HTML を JPEG に変換します。このステップ バイ ステップ ガイドに従って、HTML から画像へのシームレスな変換を行います。
 ### [Java 固定スレッドプール: 並列ファイルで画像をカウントする](./java-fixed-thread-pool-count-images-in-parallel-files/)
 固定スレッドプールを使用して、複数のファイルを並列に処理し、画像数をカウントする方法を解説します。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

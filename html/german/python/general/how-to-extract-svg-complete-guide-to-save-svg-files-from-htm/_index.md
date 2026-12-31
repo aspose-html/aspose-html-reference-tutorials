@@ -38,10 +38,6 @@ title: Wie man SVG extrahiert – Vollständige Anleitung zum Speichern von SVG-
 url: /de/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SVG extrahiert – Komplettanleitung zum Speichern von SVG-Dateien aus HTML
 
 Haben Sie sich jemals gefragt, **wie man SVG** von einer Webseite extrahiert, ohne das Markup manuell zu kopieren? Sie sind nicht allein. Entwickler müssen häufig Vektorgrafiken aus HTML‑Seiten herausziehen – sei es, um eine Design‑Asset‑Bibliothek zu erstellen oder Icons stapelweise zu verarbeiten. In diesem Tutorial sehen Sie eine schnelle, zuverlässige Methode, **SVG aus HTML zu extrahieren**, jede Grafik als eigene Datei zu speichern und sogar HTML‑SVG‑Snippets in eigenständige Assets zu konvertieren.
@@ -274,8 +270,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [SVG-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg zu png java – SVG in Bild konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg zu pdf java – SVG mit Aspose.HTML für Java in PDF erzeugen](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

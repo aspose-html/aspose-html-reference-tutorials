@@ -7,10 +7,6 @@ weight: 25
 url: /it/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei messaggi e networking in Aspose.HTML per Java
 
 ## Introduzione
@@ -59,10 +55,3 @@ Scopri come recuperare dati JSON tramite JavaScript in Java usando Aspose HTML, 
 ### [Impostare l'intestazione di autorizzazione in Java – Guida completa per caricare HTML da URL](./set-authorization-header-in-java-complete-guide-to-load-html/)
 Scopri come impostare l'intestazione di autorizzazione per caricare pagine HTML da URL usando Aspose.HTML per Java.
 ### [Imposta user agent personalizzato in Java – Carica pagina web in sandbox](./set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

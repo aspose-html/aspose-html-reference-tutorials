@@ -51,10 +51,6 @@ title: Tạo HTML từ markdown – Hướng dẫn Java với đầu ra PDF
 url: /vi/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo html từ markdown – Hướng dẫn Java với đầu ra PDF
 
 Nếu bạn cần **tạo html từ markdown** trong một ứng dụng Java và đồng thời tạo một PDF có thể in, bạn đã đến đúng nơi. Việc chuyển đổi các tệp README, thông số kỹ thuật, hoặc bản thảo blog thành các trang web sẵn sàng và tài liệu PDF là yêu cầu phổ biến cho các pipeline tài liệu, báo cáo CI/CD và xuất bản tự động. Hướng dẫn này sẽ đưa bạn qua một giải pháp hoàn chỉnh, sẵn sàng chạy, sử dụng Aspose.HTML for Java để đọc tệp `.md`, tạo tệp `.html`, và sau đó tạo một tệp `.pdf` tương ứng. Không cần script bên ngoài, không cần hack dòng lệnh — chỉ cần mã Java thuần túy mà bạn có thể đưa vào bất kỳ dự án Maven hoặc Gradle nào.
@@ -279,11 +275,3 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **generate html from ma
 - [Cách tạo PDF từ Markdown trong Java – Hướng dẫn từng bước](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Tạo PDF từ HTML trong Java – Hướng dẫn đầy đủ từng bước](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 使用 Aspose.HTML 建立 HTML 文件 – 完整指南
 url: /zh-hant/net/html-document-manipulation/create-html-document-with-aspose-html-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 建立 HTML 文件 – 完整指南
 
 有沒有曾經需要從 C# 程式碼 **create HTML document**，卻發現範例總是半生不熟？你並不孤單。在本指南中，我們將一步步示範完整的解決方案，清楚說明如何 **style text**、如何 **append element to body**，以及如何使用 Aspose.HTML **set paragraph font**。完成後，你將擁有一段可直接放入任何 .NET 專案的即用程式碼片段。
@@ -238,8 +234,3 @@ class Program
 - [使用 Aspose.HTML 於 Java 建立內部 CSS 的 HTML 文件](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [使用 DOM Mutation Observer 的 Aspose.HTML for Java 之 Append Element to Body](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [使用樣式文字建立 HTML 文件並匯出為 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

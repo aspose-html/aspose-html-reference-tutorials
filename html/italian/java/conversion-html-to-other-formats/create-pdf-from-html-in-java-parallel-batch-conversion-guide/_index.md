@@ -23,10 +23,6 @@ title: Crea PDF da HTML in Java – Guida alla conversione batch parallela
 url: /it/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF da HTML – Conversione Batch Parallela con Java
 
 Ti è mai capitato di dover **creare PDF da HTML** ma ti sei sentito bloccato a gestire decine di file uno alla volta? Non sei il solo. In molti progetti—generatori di fatture, archiviatori di siti statici o pipeline di report automatizzate—convertire una pila di pagine HTML in PDF è un lavoro quotidiano.  
@@ -220,8 +216,6 @@ Ogni conversione carica l'intero documento HTML in memoria. Se stai gestendo pag
 
 ## Panoramica Visiva
 
-![Diagramma che mostra i file HTML → ThreadPool → Conversione Aspose → file PDF](https://example.com/diagram.png "flusso di lavoro per creare pdf da html")
-
 *Testo alternativo dell'immagine:* **flusso di lavoro per creare pdf da html**
 
 ## Conclusione
@@ -233,8 +227,3 @@ Ricorda, le idee fondamentali—**convert html to pdf**, **how to use threadpool
 Pronto per il passo successivo? Prova ad aggiungere `PdfSaveOptions` personalizzate, sperimenta la scansione dinamica delle directory, o integra questo snippet in un microservizio Spring Boot che accetta upload di HTML via REST. Il cielo è il limite, e ora hai una solida base su cui costruire.  
 
 Buon coding, e che i tuoi PDF vengano sempre renderizzati perfettamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

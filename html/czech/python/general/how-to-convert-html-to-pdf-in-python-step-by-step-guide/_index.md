@@ -56,10 +56,6 @@ title: Jak převést HTML na PDF v Pythonu – krok za krokem průvodce
 url: /cs/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF v Pythonu – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak převést html na pdf** bez boje s desítkou nástrojů příkazové řádky? Nejste v tom sami. Ať už budujete engine pro reporty, automatizujete faktury, nebo jen potřebujete čistý PDF snímek webové stránky, převod HTML na PDF v Pythonu může připomínat hledání jehly v kupce sena.
@@ -79,14 +75,12 @@ Předchozí zkušenost s Aspose není vyžadována; stačí základní znalost P
 
 ---
 
-![Jak převést html na pdf v Pythonu – příklad](https://example.com/convert-html-pdf.png "Jak převést html na pdf v Pythonu")
-
 ## Krok 1: Instalace Aspose.HTML pro Python
 
 Nejprve potřebujete samotnou knihovnu. Balíček se jmenuje `aspose-html`. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv .venv`), aby závislost zůstala izolovaná od vašich globálních site‑packages.
@@ -274,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

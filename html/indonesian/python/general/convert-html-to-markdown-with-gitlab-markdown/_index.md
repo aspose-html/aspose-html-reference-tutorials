@@ -35,10 +35,6 @@ title: Konversi HTML ke Markdown dengan GitLab Markdown
 url: /id/python/general/convert-html-to-markdown-with-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Markdown – Tutorial Lengkap
 
 Pernah perlu **mengonversi HTML ke markdown** tetapi tidak yakin perpustakaan mana yang menangani sintaks GitLab‑flavored? Anda tidak sendirian. Dalam banyak proyek output markdown harus cocok dengan keunikan GitLab—tabel, daftar tugas, dan blok kode berbingkai berperilaku sedikit berbeda dari CommonMark standar.  
@@ -59,7 +55,7 @@ Dalam panduan ini kami akan membahas **konversi html ke markdown** lengkap mengg
 Hal pertama yang harus dilakukan. Dapatkan paketnya dari PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip Pro:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi. Ini menghemat banyak masalah di kemudian hari.
@@ -129,7 +125,7 @@ Berikut adalah skrip lengkap yang berdiri sendiri yang dapat Anda masukkan ke pr
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys
@@ -199,8 +195,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Mengonversi HTML ke Markdown dengan Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Mengonversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

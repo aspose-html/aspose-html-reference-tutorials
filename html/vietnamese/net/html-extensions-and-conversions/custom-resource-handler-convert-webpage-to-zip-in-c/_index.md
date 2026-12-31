@@ -26,10 +26,6 @@ title: Bộ xử lý tài nguyên tùy chỉnh – Chuyển đổi trang web th�
 url: /vi/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # trình xử lý tài nguyên tùy chỉnh – Chuyển trang web thành ZIP trong C#
 
 Bạn đã bao giờ cần một **custom resource handler** để lấy một trang trực tiếp và lưu mọi tài nguyên vào một file ZIP duy nhất chưa? Đúng vậy, đây là tình huống mà nhiều người trong chúng ta gặp khi muốn lưu trữ một trang đích marketing hoặc cung cấp bản sao offline của một bài viết trợ giúp. Tin tốt? Với Aspose.HTML bạn có thể **convert URL to zip** chỉ trong vài dòng C#—không cần công cụ bên ngoài, không cần zip thủ công.
@@ -272,8 +268,3 @@ Chạy nó bằng `dotnet run`. Sau vài giây bạn sẽ thấy `output.zip` tr
 ## Kết luận
 
 Chúng ta vừa minh họa cách một **custom resource handler** có thể biến bất kỳ URL trực tiếp nào thành một gói ZIP gọn gàng — thực chất là một tiện ích **download webpage zip** được xây dựng chỉ với vài dòng C#. Cách tiếp cận là
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

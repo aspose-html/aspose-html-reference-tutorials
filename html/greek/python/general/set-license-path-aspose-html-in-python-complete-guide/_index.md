@@ -35,10 +35,6 @@ title: Ορίστε τη διαδρομή άδειας aspose.html σε Python �
 url: /el/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορίστε τη διαδρομή άδειας aspose.html σε Python – πλήρης οδηγός
 
 Αν χρειάζεστε **να ορίσετε τη διαδρομή άδειας aspose.html** για το πρότζεκτ Python σας, αυτός ο οδηγός δείχνει ακριβώς πώς να φορτώσετε το αρχείο άδειας Aspose.HTML. Θα αποφύγετε τους περιορισμούς της λειτουργίας αξιολόγησης και θα ξεκλειδώσετε το πλήρες σύνολο λειτουργιών του **Aspose.HTML Python** SDK.
@@ -63,7 +59,7 @@ url: /el/python/general/set-license-path-aspose-html-in-python-complete-guide/
 Το SDK διανέμεται μέσω PyPI. Εκτελέστε την παρακάτω εντολή στο τερματικό ή το command prompt σας:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Η εντολή κατεβάζει την πιο πρόσφατη έκδοση του **Aspose HTML SDK**, η οποία περιλαμβάνει την κλάση `License` που χρησιμοποιείται αργότερα στο tutorial.
@@ -185,7 +181,6 @@ License applied successfully – Aspose.HTML is fully functional.
 
 ![διάγραμμα παραδείγματος ορισμού διαδρομής άδειας aspose.html](license_path_diagram.png)
 
-
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας πρότζεκτ.
@@ -193,8 +188,3 @@ License applied successfully – Aspose.HTML is fully functional.
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Konvertera HTML till PDF med Java – Parallell batchguide
 url: /sv/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML till PDF med Java – Parallell Batch Guide
 
 Har du någonsin behövt **convert HTML to PDF** men känt dig fast med dussintals filer? Du är inte ensam—många utvecklare stöter på samma problem när de bygger rapportgeneratorer eller fakturaexportörer. Den goda nyheten? Med några rader Java och en smart trådpool kan du **batch convert HTML to PDF** på ett ögonblick, **save HTML document as PDF**, och till och med **shutdown ExecutorService gracefully** när arbetet är klart.
@@ -207,8 +203,6 @@ Om du förväntar dig mycket stora PDF‑filer eller en långsam renderingsmotor
 
 Nedan är hela programmet som du kan kopiera‑och‑klistra in i en enda `HtmlToPdfBatch.java`‑fil. Lägg bara till OpenHTMLtoPDF‑beroendet (eller ditt föredragna bibliotek) i din `pom.xml` eller Gradle‑build, så är du redo att köra.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -216,8 +210,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man konverterar HTML till PDF Java – Använd Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/english/java/configuring-environment/)
 - [Konvertera HTML till PDF i Java – Steg‑för‑steg guide med sidstorleksinställningar](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

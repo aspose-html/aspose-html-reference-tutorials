@@ -75,10 +75,6 @@ url: /ru/java/saving-html-documents/save-html-to-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать HTML‑файл aspose с Aspose.HTML для Java
 
 ## Введение
@@ -176,9 +172,9 @@ A: Посетите форум поддержки Aspose [здесь](https://fo
 **Q: Can I use Aspose.HTML for commercial projects?**  
 A: Да — коммерческое использование требует приобретения лицензии. Подробности о лицензировании доступны [здесь](https://purchase.aspose.com/buy).
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-09  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose
 
 ```java
 options.getResourceHandlingOptions().setMaxHandlingDepth(1);
@@ -193,11 +189,3 @@ document.save("save-with-linked-file_out.html", options);
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Save HTML Document in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

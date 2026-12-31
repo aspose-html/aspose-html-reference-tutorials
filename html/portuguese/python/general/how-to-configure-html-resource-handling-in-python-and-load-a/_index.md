@@ -34,10 +34,6 @@ title: Como configurar o tratamento de recursos HTML no Python e carregar um doc
 url: /pt/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como configurar o tratamento de recursos HTML em Python e carregar um documento HTML
 
 Se você precisar **configure HTML resource handling** enquanto trabalha com arquivos HTML em Python, este guia mostra exatamente como. Você também aprenderá a melhor forma de **load HTML document python** usando a biblioteca Aspose.HTML for Python, para que possa processar recursos aninhados de forma segura e eficiente.
@@ -47,7 +43,7 @@ Processar HTML frequentemente envolve recursos externos como imagens, CSS ou arq
 ## Pré-requisitos
 
 - Python 3.8 ou mais recente instalado.
-- Pacote `aspose.html` (instale com `pip install aspose-html`).
+- Pacote `aspose.html` (instale com `pip install aspose-html-net`).
 - Um arquivo HTML de entrada localizado em um diretório conhecido (por exemplo, `YOUR_DIRECTORY/input.html`).
 
 Esses pré-requisitos garantem que o código seja executado sem configurações adicionais.
@@ -170,7 +166,7 @@ Essas variações permitem que você ajuste finamente **configure html resource 
 
 ## Lista de verificação de solução de problemas
 
-- **ImportError** – Verifique se `aspose-html` está instalado (`pip install aspose-html`).
+- **ImportError** – Verifique se `aspose-html` está instalado (`pip install aspose-html-net`).
 - **FileNotFoundError** – Verifique novamente se `input_path` aponta para um arquivo existente.
 - **Unexpected resource loss** – Se recursos desaparecerem, aumente `max_handling_depth` ou habilite flags `handle_*` específicas.
 - **Performance concerns** – Reduza a profundidade ou desative manipuladores desnecessários (por exemplo, JavaScript) para acelerar o processamento.
@@ -190,8 +186,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

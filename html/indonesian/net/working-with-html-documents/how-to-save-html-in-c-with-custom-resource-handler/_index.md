@@ -24,10 +24,6 @@ title: Cara Menyimpan HTML di C# dengan Penangan Sumber Daya Kustom
 url: /id/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML di C# dengan Penangan Sumber Daya Kustom
 
 Pernah bertanya-tanya **bagaimana cara menyimpan html** langsung dari string tanpa menyentuh disk terlebih dahulu? Anda tidak sendirian—banyak pengembang mengalami masalah ini ketika mereka perlu menghasilkan laporan secara langsung atau mengalirkan konten ke browser. Kabar baiknya, Aspose.HTML membuat seluruh proses menjadi sangat mudah, dan Anda bahkan dapat menyambungkan logika penyimpanan Anda sendiri dengan penangan sumber daya kustom.
@@ -235,8 +231,3 @@ Buka `result.html` di browser apa pun dan Anda akan melihat “Hello, Aspose!”
 
 - **Bisakah saya mengubah encoding?**  
   Ya—atur `saveOptions.Encoding = Encoding.UTF8` (atau yang lain)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

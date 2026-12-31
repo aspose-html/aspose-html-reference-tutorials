@@ -24,10 +24,6 @@ title: Buat HTML dari string di C# – Panduan Lengkap dengan Memory Stream
 url: /id/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat HTML dari string di C# – Panduan Lengkap dengan Memory Stream
 
 Pernah perlu **membuat HTML dari string** dan menyimpan semuanya di memori tanpa menyentuh sistem file? Anda bukan satu‑satunya. Banyak pengembang mengalami kendala ini ketika ingin menghasilkan markup dinamis secara langsung—misalnya untuk templat email atau konversi PDF—tetapi tidak ingin ada file sementara yang menumpuk di disk.  
@@ -271,8 +267,3 @@ Kami telah menunjukkan cara **membuat HTML dari string** di C#, menangkap hasiln
 Pola ini cukup fleksibel untuk templating email, pembuatan PDF, atau skenario apa pun yang memerlukan markup HTML secara dinamis. Selanjutnya, Anda dapat mengeksplorasi penyematan gambar sebagai Base64, menyesuaikan `HtmlSaveOptions` untuk minifikasi, atau memberi string tersebut ke Aspose.PDF untuk konversi PDF.
 
 Masih ada pertanyaan tentang penanganan sumber daya, encoding, atau performa? Tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

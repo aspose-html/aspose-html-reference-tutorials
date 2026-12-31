@@ -30,10 +30,6 @@ title: Vytvořit instanci ResourceHandlingOptions pro načítání HTML
 url: /cs/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření instance ResourceHandlingOptions pro načítání HTML
 
 Už jste se někdy zamýšleli, jak **vytvořit instanci ResourceHandlingOptions**, aby se vám obrovská HTML stránka nerozpadla na parseru? Nejste v tom sami — velké dokumenty s vnořenými skripty, rámy nebo zahrnutími mohou rychle proměnit jednoduché stahování v noční můru.  
@@ -170,8 +166,3 @@ Pokud se vám tento průvodce hodil, neváhejte jej sdílet, dát hvězdičku re
 - [Vytvořit HTML ze stringu v C# – Průvodce vlastním manipulátorem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvořit Stream Provider v .NET s Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man Antialiasing in C# aktiviert – Vollständiger Font‑Style‑Le
 url: /de/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wie man antialiasing in C# aktiviert – Vollständiger Font‑Style Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man antialiasing** beim Zeichnen von Text in einer .NET‑App aktiviert? Sie sind nicht allein. Die meisten Entwickler stoßen auf Probleme, wenn ihre UI auf hochauflösenden Bildschirmen gezackt aussieht, und die Lösung steckt oft hinter ein paar Property‑Schaltern. In diesem Tutorial gehen wir die genauen Schritte durch, um antialiasing zu aktivieren, **wie man fett (bold)** anwendet und sogar **wie man hinting** nutzt, damit Low‑Resolution‑Displays scharf bleiben. Am Ende können Sie **Font‑Style programmgesteuert setzen** und **mehrere Font‑Styles** kombinieren, ohne ins Schwitzen zu geraten.
@@ -253,8 +249,3 @@ Was kommt als Nächstes? Sie könnten:
 - **Benutzer‑gesteuerte UI** hinzufügen (Checkboxen für antialiasing/hinting), um die Auswirkungen in Echtzeit zu sehen.
 
 Fühlen Sie sich frei, die `TextOptions`‑Klasse anzupassen, Schriften zu tauschen oder diese Logik in eine WPF‑ oder WinUI‑App zu integrieren. Die Prinzipien bleiben gleich: setzen Sie die
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

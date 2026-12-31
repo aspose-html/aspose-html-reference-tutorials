@@ -61,10 +61,6 @@ title: Dokumentum létrehozása HTML‑ből – Teljes útmutató a HTML képekk
 url: /hu/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum létrehozása HTML-ből – Teljes útmutató
 
 Valaha szükséged volt **create document from HTML**-re, de nem tudtad, hogyan tartsd együtt a képeket? Nem vagy egyedül. Sok web‑to‑document helyzetben a képek elvesznek, és egy törött oldal marad, ami egyáltalán nem hasonlít az eredetihez.  
@@ -286,8 +282,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan zipeljünk HTML-t C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML mentése ZIP‑ként – Teljes C# oktatóanyag](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Hogyan mentsünk HTML-t C#‑ban – Teljes útmutató egy egyedi Resource Handler használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

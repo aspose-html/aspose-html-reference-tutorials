@@ -45,10 +45,6 @@ title: Φόρτωση εγγράφου HTML σε Java – Πλήρης οδηγ�
 url: /el/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση εγγράφου HTML Java – Πλήρης Οδηγός με CSS & XPath Queries
 
 Έχετε ποτέ χρειαστεί να **load HTML document java** αλλά δεν ήσασταν σίγουροι ποιο API θα σας έδινε τόσο τη δύναμη των CSS‑selector όσο και την ευελιξία του XPath; Δεν είστε μόνοι. Σε πολλά έργα—scrapers, generators αναφορών ή απλούς ελεγκτές περιεχομένου—η λήψη ενός DOM που μπορείτε να ερωτήσετε φαίνεται ως το πρώτο μεγάλο εμπόδιο.  
@@ -255,8 +251,3 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 - [Φόρτωση Εγγράφων HTML από URL στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Φόρτωση Εγγράφων HTML από Stream με Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

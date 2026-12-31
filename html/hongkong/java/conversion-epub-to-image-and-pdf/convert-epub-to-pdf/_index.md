@@ -58,10 +58,6 @@ url: /zh-hant/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 EPUB 轉換為 PDF – 使用 Aspose.HTML 轉換 EPUB 為 PDF
 
 在本完整教學中，您將學習**將 EPUB 轉換為 PDF**，使用 Java 與 Aspose.HTML。無論您是構建批次處理器、電子書出版流程，或只是需要一種可靠的方法將 EPUB 檔案轉換為可列印的 PDF，我們都會一步步說明——從環境設定到輸出微調以及可選的浮水印。
@@ -200,15 +196,8 @@ A: 雖然基本的 `convertEPUB` 方法不直接支援浮水印，但您可在�
 **測試環境：** Aspose.HTML for Java（最新版本）  
 **作者：** Aspose  
 
-
 ## 相關教學
 
 - [如何使用 Aspose.HTML for Java 將 EPUB 頁面轉換為圖像](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [如何使用 Aspose.HTML for Java 批次將 EPUB 轉換為 XPS](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

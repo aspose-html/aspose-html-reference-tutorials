@@ -63,10 +63,6 @@ title: Wie man verschachtelte Ressourcen beim Verarbeiten von HTML mit Aspose.HT
 url: /de/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man verschachtelte Ressourcen beim Verarbeiten von HTML mit Aspose.HTML für Python begrenzt
 
 Wenn Sie **verschachtelte Ressourcen** beim Rendern oder Konvertieren von HTML **begrenzen** müssen, zeigt Ihnen diese Anleitung die genauen Schritte zur Konfiguration von Aspose.HTML für Python. Die Kontrolle der Tiefe der Ressourcenverarbeitung verhindert unkontrollierte Rekursion, wenn eine Seite viele Ebenen von CSS-, JavaScript‑ oder Bildreferenzen enthält.
@@ -99,7 +95,7 @@ Im Folgenden finden Sie ein vollständiges, ausführbares Beispiel, das den gesa
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -234,14 +230,8 @@ Experimentieren Sie mit verschiedenen Tiefenwerten und beobachten Sie, wie sich 
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

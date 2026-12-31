@@ -29,10 +29,6 @@ title: JavaでCSS背景を取得 – 完全なAspose.HTMLガイド
 url: /ja/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでCSS背景を取得 – 完全な Aspose.HTML ガイド
 
 サーバー側で HTML を処理しながら要素の **CSS 背景を取得** したことがありますか？PDF ジェネレーターやウェブスクレイパーを作成している、あるいは単にスタイリングを検証したい場合などに役立ちます。Java では Aspose.HTML ライブラリがこの作業を簡単にしてくれます。このチュートリアルでは **HTML ドキュメントを Java でロード** し、計算済みスタイルを抽出し、**背景色を取得** と **フォントサイズを取得** を数行のコードで実現します。
@@ -262,17 +258,10 @@ CSS が `rgba` 形式や別の単位を使用している場合でも、出力�
 
 ---
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

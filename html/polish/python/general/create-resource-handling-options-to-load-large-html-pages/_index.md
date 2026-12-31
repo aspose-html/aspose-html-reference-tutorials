@@ -35,10 +35,6 @@ title: Utwórz opcje obsługi zasobów do ładowania dużych stron HTML
 url: /pl/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz opcje obsługi zasobów do ładowania dużych stron HTML
 
 Jeśli potrzebujesz **utworzyć opcje obsługi zasobów** dla ogromnego pliku HTML, ten przewodnik pokaże Ci dokładnie, jak je skonfigurować, a następnie **bezpiecznie ładować duże strony HTML**. Duże strony często zawierają głęboko zagnieżdżone skrypty, obrazy lub zewnętrzne zasoby, które mogą spowodować, że parser będzie rekurencyjnie przetwarzał je w nieskończoność. Ograniczając automatyczną głębokość ładowania, utrzymujesz przewidywalne zużycie pamięci i unikasz przekroczeń czasu.
@@ -186,8 +182,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak renderować HTML – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Jak zapisać HTML w C# – Kompletny przewodnik z własnym obsługiwaczem zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Własny obsługiwacz zasobów w Aspose HTML – Przewodnik zapisu do strumienia](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

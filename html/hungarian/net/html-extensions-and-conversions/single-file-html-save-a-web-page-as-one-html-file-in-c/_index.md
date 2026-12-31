@@ -23,10 +23,6 @@ title: single file html – Weboldal mentése egyetlen HTML fájlként C#‑ban
 url: /hu/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # egyetlen fájl html – Weboldal mentése egy HTML fájlként C#-ben
 
 Valaha szükséged volt már egy **single file html**-re, amelyet egyszerűen beilleszthetsz egy e‑mailbe vagy beágyazhatsz egy jelentésbe anélkül, hogy külső erőforrásokat kellene keresgélned? Nem vagy egyedül. A legtöbb böngésző a weboldalt HTML‑re, CSS‑re, képekre és betűtípusokra bontja, ami megnehezíti a megosztást. Szerencsére az Aspose.Html segítségével betölthetsz egy oldalt egy URL‑ről, beágyazhatod az összes CSS‑t és képet, és az eredményt egyetlen fájlba írhatod – mindezt néhány C#‑sorral.
@@ -221,8 +217,3 @@ Ez lefedi a fő munkafolyamatot bármely elérhető oldal hordozható, önálló
 - Fedezd fel az Aspose.Html PDF vagy kép renderelési lehetőségeit, ha nem‑HTML archiválási formátumra van szükséged.  
 
 Boldog kódolást, és élvezd egy igazi **single file html** egyszerűségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

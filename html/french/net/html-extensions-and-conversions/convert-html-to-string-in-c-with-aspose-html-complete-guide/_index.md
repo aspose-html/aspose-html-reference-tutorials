@@ -23,10 +23,6 @@ title: Convertir le HTML en chaîne en C# avec Aspose.HTML – Guide complet
 url: /fr/net/html-extensions-and-conversions/convert-html-to-string-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir le HTML en chaîne en C# – Tutoriel complet Aspose.HTML
 
 Vous avez déjà eu besoin de **convertir le HTML en chaîne** à la volée, mais vous n'étiez pas sûr de quelle API vous fournirait des résultats propres et économes en mémoire ? Vous n'êtes pas seul. Dans de nombreuses applications centrées sur le web—modèles d'e‑mail, génération de PDF ou réponses d'API—vous vous retrouverez à prendre un DOM, le transformer en chaîne et l'envoyer ailleurs.  
@@ -272,8 +268,3 @@ C’est la puissance d’un **asp html tutorial** bien structuré : une petite
 ---
 
 *Bon codage ! Si vous rencontrez des problèmes en essayant de **écrire le html dans un flux** ou de **générer du html programmatique**, laissez un commentaire ci‑dessous. Je serai ravi de vous aider à résoudre le problème.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

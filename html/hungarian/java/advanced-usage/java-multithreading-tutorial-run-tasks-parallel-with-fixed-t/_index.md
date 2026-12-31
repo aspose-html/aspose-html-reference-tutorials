@@ -23,10 +23,6 @@ title: 'Java több szálas oktatóanyag: Feladatok párhuzamos futtatása rögz�
 url: /hu/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java multithreading tutorial – Parallel Execution Made Simple
 
 Gondolkodtál már azon, hogyan **run tasks parallel** Java-ban anélkül, hogy az alacsony szintű szálkezelésben fulladnál? Ebben a **java multithreading tutorial**-ban pontosan ezt mutatjuk be: egy **fixed thread pool java** használatával, minden szál nevének kiírásával, és a munka befejezésekor a **shutdown executorservice** tiszta végrehajtásával.  
@@ -38,8 +34,6 @@ Mindent lefedünk, amire szükséged van – nincs külső dokumentáció, csak 
 > **Prerequisites**: Java 8+ (a `java.util.concurrent` csomag évek óta stabil), egy IDE vagy egyszerű `javac`/`java` parancssor, valamint az OOP alapvető ismerete. Nem szükséges további könyvtár a már meglévő Aspose HTML for Java jar-hoz.
 
 ---
-
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
 
 ## java multithreading tutorial – Fixed Thread Pool beállítása
 
@@ -139,8 +133,3 @@ Most már van egy alapos **java multithreading tutorial**, amely bemutatja, hogy
 Mi a következő? Próbáld megcserélni a `HTMLDocument`-ot a saját HTTP kliensedre, kísérletezz különböző pool méretekkel, vagy integrálj egy `CompletionService`-t, hogy a befejeződő eredményeket összegyűjtsd. Továbbá felfedezheted a `java.util.concurrent.Flow`-t a reaktív stream-ekhez, ha egyszerű soron túlmutató back‑pressure kezelést igényelsz.
 
 Boldog kódolást, és ne feledd: a megfelelő thread‑pool stratégia mellett a párhuzamosság *gyerekjáték*, nem hibaforrás. Ha kérdésed van, nyugodtan hagyj megjegyzést – mindig szívesen beszélgetek a Java concurrency‑ról!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

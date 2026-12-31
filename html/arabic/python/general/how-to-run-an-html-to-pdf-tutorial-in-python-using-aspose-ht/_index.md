@@ -34,10 +34,6 @@ title: كيفية تشغيل برنامج تعليمي لتحويل HTML إلى 
 url: /ar/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل HTML إلى PDF في بايثون – دليل سريع مع Aspose.HTML
 
 إذا كنت بحاجة إلى **دليل html إلى pdf**، فإن هذه المقالة ستأخذك عبر العملية بالكامل. ستتعلم كيفية **إنشاء pdf من html** باستخدام بايثون ومحول Aspose HTML، دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -59,7 +55,7 @@ url: /ar/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspos
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تشغيل الأمر أعلاه يضيف وحدة `aspose.html` إلى بيئة بايثون الخاصة بك. بعد التثبيت، يمكنك استيراد الفئة `Converter`، وهي جوهر **aspose html converter**.
@@ -205,8 +201,3 @@ Converter.convert(html_path, pdf_path, options)
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل خطوة بخطوة كامل](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PDF باستخدام Java - تعيين هوامش الصفحة باستخدام Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

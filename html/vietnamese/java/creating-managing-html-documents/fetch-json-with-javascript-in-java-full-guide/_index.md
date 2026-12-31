@@ -28,10 +28,6 @@ title: Lấy JSON bằng JavaScript trong Java – Hướng dẫn đầy đủ
 url: /vi/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json with javascript trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **fetch json with javascript** khi chạy trong một ứng dụng Java chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản tích hợp, bạn sẽ muốn lấy dữ liệu từ xa, để một script xử lý nó, và sau đó bắt lấy HTML đã render — mà không cần khởi chạy trình duyệt.  
@@ -219,8 +215,3 @@ Các tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây
 - [Tạo Tài Liệu HTML Bất Đồng Bộ trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Xử Lý Sự Kiện Tải Tài Liệu trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Tạo Sandbox cho HTML trong Java – Hướng Dẫn Từng Bước](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

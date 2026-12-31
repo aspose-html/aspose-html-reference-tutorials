@@ -67,10 +67,6 @@ title: Buat Dokumen HTML dalam Memori dengan Aspose.HTML – Panduan Lengkap
 url: /id/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen HTML In-Memory dengan Aspose.HTML – Panduan Lengkap
 
 Pernahkah Anda perlu **membuat dokumen HTML in-memory** tetapi tidak ingin memenuhi disk Anda dengan file sementara? Anda tidak sendirian. Baik Anda sedang membangun mesin templating email, konverter PDF, atau browser tanpa kepala, menangani HTML sepenuhnya di memori membuat proses menjadi cepat dan rapi. Dalam panduan ini kami akan menelusuri langkah‑langkah tepat untuk **membuat dokumen HTML in-memory** menggunakan Aspose.HTML untuk .NET dan kemudian **mengonversi HTML ke stream** sehingga Anda dapat mengirimkannya langsung ke API lain—tanpa I/O file.
@@ -250,18 +246,12 @@ namespace InMemoryHtmlDemo
             doc.Save(handler, saveOptions);
 
             //
-
+```
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

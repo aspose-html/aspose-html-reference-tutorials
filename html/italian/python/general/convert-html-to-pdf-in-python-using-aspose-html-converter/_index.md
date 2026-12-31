@@ -65,10 +65,6 @@ title: Converti HTML in PDF in Python usando Aspose HTML Converter
 url: /it/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire HTML in PDF in Python con Aspose HTML Converter
 
 Se hai bisogno di **convertire HTML in PDF** rapidamente, questa guida ti mostra esattamente come farlo con la libreria Aspose.HTML per Python. Che tu stia costruendo un servizio web che trasforma pagine inviate dagli utenti in PDF stampabili o automatizzando la generazione di report, i passaggi seguenti ti forniscono una soluzione completa, pronta all'uso.
@@ -85,7 +81,7 @@ Prima di iniziare, assicurati di avere:
 * File HTML o EPUB di esempio che desideri convertire.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Suggerimento:** Installa il pacchetto all'interno di un ambiente virtuale per mantenere le dipendenze isolate.
@@ -151,8 +147,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 ### Output previsto
 
 Dopo aver eseguito lo script, `output.pdf` conterrà una rappresentazione fedele di `input.html`. Aprilo con qualsiasi visualizzatore PDF per verificare che font, immagini e interruzioni di pagina corrispondano alla pagina web originale.
-
-![Diagramma di conversione](https://example.com/conversion-diagram.png "Diagramma che mostra la conversione di file HTML ed EPUB in PDF usando Aspose HTML Converter")
 
 *(Testo alternativo immagine: Diagramma che mostra la conversione di file HTML ed EPUB in PDF usando Aspose HTML Converter)*
 
@@ -333,13 +327,7 @@ Buona programmazione e goditi l'affidabilità di Aspose.HTML per tutte le tue es
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Convertire HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
 - [Convertire EPUB in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

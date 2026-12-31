@@ -10,10 +10,6 @@ url: /es/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PDF Java – Configuración del Entorno en Aspose.HTML
 
 ## Introducción
@@ -137,16 +133,9 @@ Aprende a configurar un agente de usuario personalizado y definir dimensiones de
 
 ---
 
-**Last Updated:** 2025-12-03  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Última actualización:** 2025-12-03  
+**Probado con:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ### [Cómo crear un entorno sandbox para la renderización de HTML en Java](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Crear un entorno sandbox en Java y establecer el tamaño del viewport para renderizar HTML. Aprende cómo cargar archivos HTML de forma segura con código paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

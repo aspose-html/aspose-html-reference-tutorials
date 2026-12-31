@@ -67,10 +67,6 @@ title: Comment enregistrer un document HTML avec des limites de ressources – G
 url: /fr/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un document HTML – Guide complet Python
 
 Vous êtes-vous déjà demandé **comment enregistrer un document html** tout en gardant un contrôle strict sur la taille de ses ressources liées ? Peut‑être avez‑vous exploré un site massif, mais le HTML exporté gonfle parce que chaque fichier CSS et JavaScript entraîne le téléchargement d’autres fichiers, qui à leur tour en entraînent encore d’autres. En bref, il vous faut un moyen de dire au sauvegardeur « arrêtez de creuser après quelques niveaux ».  
@@ -88,7 +84,7 @@ Dans ce tutoriel, nous allons parcourir une solution pratique, de bout en bout, 
 ### Prérequis
 
 - Python 3.8 ou supérieur installé.  
-- Le package Aspose.HTML pour Python (`pip install aspose-html`).  
+- Le package Aspose.HTML pour Python (`pip install aspose-html-net`).  
 - Une copie locale du fichier HTML que vous souhaitez traiter (par ex. `big_site.html`).  
 - Une connaissance de base du scripting Python (pas de compétences avancées requises).
 
@@ -231,7 +227,7 @@ Ouvrez le fichier généré dans un navigateur — vous constaterez que les 
 | **Importations circulaires** | Le CSS A importe B, qui importe à nouveau A, créant une boucle infinie. | Aspose.HTML détecte les cycles, mais fixer une faible `max_handling_depth` (par ex. 2) empêche un traitement incontrôlé. |
 | **Images incorporées trop volumineuses** | Si vous activez `opts.embed_images = True`, les grosses images gonflent la taille du fichier. | Redimensionnez ou compressez les images avant de les incorporer, ou conservez‑les externes. |
 | **Séparateurs de chemin incorrects** | Utiliser les antislash Windows (`\`) sans chaînes brutes entraîne des bugs d’échappement. | Utilisez des chaînes brutes (`r"C:\chemin\fichier.html"`) ou des barres obliques (`/`). |
-| **Incompatibilité de version** | Les anciennes versions d’Aspose.HTML ne possèdent pas `max_handling_depth`. | Mettez à jour via `pip install --upgrade aspose-html`. |
+| **Incompatibilité de version** | Les anciennes versions d’Aspose.HTML ne possèdent pas `max_handling_depth`. | Mettez à jour via `pip install --upgrade aspose-html-net`. |
 
 ### Quand augmenter `max_handling_depth`
 
@@ -261,17 +257,10 @@ Nous avons couvert l’ensemble du flux de travail pour **comment enregistrer un
 
 Des questions ou un cas d’usage qui vous bloque ? Laissez un commentaire ci‑dessous, et résolvons-le ensemble. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

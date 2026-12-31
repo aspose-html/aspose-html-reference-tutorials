@@ -50,10 +50,6 @@ title: Python में लिंक के साथ HTML को Markdown म�
 url: /hi/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में लिंक के साथ Python में कैसे बदलें
 
 यदि आपको **HTML को Markdown में** जल्दी बदलने की आवश्यकता है, तो यह गाइड आपको इसे करने के सटीक चरण दिखाता है जबकि हाइपरलिंक्स और पैराग्राफ संरचना को संरक्षित रखता है। आप यह भी जानेंगे **लिंक कैसे शामिल करें** ताकि परिणामी markdown स्वाभाविक रूप से पढ़े।  
@@ -71,7 +67,7 @@ url: /hi/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 आप pip के ज़रिए Aspose.HTML पैकेज इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** डिपेंडेंसीज़ को अलग रखने के लिए एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) उपयोग करें।
@@ -242,8 +238,3 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 - [How to Use Aspose – Convert HTML to Markdown and Extract Links](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [How to Export Links: Convert HTML to Markdown with Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Convert HTML to Markdown with Aspose – Complete Python Guide](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'java fixed thread pool: Count Images in Parallel Files'
 url: /java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Parallel Image Counting Tutorial
 
 Ever wondered how to **java fixed thread pool** your way through dozens of HTML files and get a quick image count? Maybe you’ve stared at a directory of pages, thought “I need to know how many `<img>` tags each file has”, and then realized a single‑threaded loop would take forever.  
@@ -249,8 +245,3 @@ We’ve just walked through a complete, self‑contained example that shows how 
 Give it a spin, tweak the thread count, and maybe add a CSV export of the results. The sky’s the limit when you combine a solid concurrency foundation with a handy library like Aspose.HTML. Happy coding!  
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

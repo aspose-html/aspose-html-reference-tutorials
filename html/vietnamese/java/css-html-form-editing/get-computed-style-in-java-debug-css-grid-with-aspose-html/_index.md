@@ -51,10 +51,9 @@ schemas:
       size (800 × 600). You can change the viewport via `HtmlRenderer` settings if
       needed.
     question: Does Aspose.HTML support media queries?
-  - answer: 'Aspose.HTML automatically resolves relative URLs as long as they’re reachable
+  - answer: Aspose.HTML automatically resolves relative URLs as long as they’re reachable
       from the file system or a network location. Provide a base URL when constructing
-      the `Document` if the CSS lives elsewhere. ## Next Steps & Related Topics -
-      **Automated visual testing:** Combine `get computed style` with i'
+      the `Document` if the CSS lives elsewhere.
     question: What if my HTML contains external CSS files?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Lấy kiểu đã tính toán trong Java – Gỡ lỗi CSS Grid với Aspose.HTML
 url: /vi/java/css-html-form-editing/get-computed-style-in-java-debug-css-grid-with-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lấy Computed Style trong Java – Gỡ lỗi CSS Grid với Aspose.HTML
 
@@ -277,8 +272,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách Thêm CSS – CSS Nội tuyến vào Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cách Chỉnh sửa Cây Tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Cách Chỉnh sửa CSS - Chỉnh sửa CSS Ngoại vi Nâng cao với Aspose.HTML cho Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

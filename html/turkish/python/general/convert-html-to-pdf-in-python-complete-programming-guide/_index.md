@@ -32,10 +32,9 @@ schemas:
   - answer: Wrap the conversion code in a loop that iterates over a list of file paths.
       Re‑use the same `resource_options` and `pdf_options` objects for efficiency.
     question: Can I convert multiple HTML files in a batch?
-  - answer: 'GroupDocs.Viewer renders the static HTML; it does **not** execute JavaScript.
+  - answer: GroupDocs.Viewer renders the static HTML; it does **not** execute JavaScript.
       For dynamic pages, render the page in a headless browser (e.g., Selenium) first,
-      then feed the resulting static HTML to the converter. ## Conclusion You now
-      have a complete, production‑ready method to **convert HTML to PDF'
+      then feed the resulting static HTML to the converter.
     question: What if the HTML uses JavaScript to modify the DOM?
   type: FAQPage
 tags:
@@ -45,10 +44,6 @@ tags:
 title: Python’da HTML’yi PDF’ye Dönüştür – tam programlama rehberi
 url: /tr/python/general/convert-html-to-pdf-in-python-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da HTML'yi PDF'ye Dönüştür – tam programlama rehberi
 
@@ -198,17 +193,10 @@ Artık Python'da **HTML'yi PDF'ye dönüştürmek** için eksiksiz, üretim‑ha
 
 *Sonraki adımlar*: **save HTML document pdf**'yi şifre korumasıyla keşfedin veya bu dönüşümü Flask ya da FastAPI kullanan bir web API'sine entegre ederek isteğe bağlı PDF üretimi yapın.
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Java'da HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java'da HTML'yi PDF'ye Dönüştürme – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
 - [Java'da HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java'da Web İsteği Çalıştırma](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

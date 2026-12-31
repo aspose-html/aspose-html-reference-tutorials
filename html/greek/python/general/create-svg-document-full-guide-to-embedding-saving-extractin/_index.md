@@ -49,10 +49,6 @@ title: Δημιουργία εγγράφου SVG – Πλήρης οδηγός �
 url: /el/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου SVG – Πλήρης Οδηγός για Ενσωμάτωση, Αποθήκευση & Εξαγωγή SVG
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε έγγραφο SVG** προγραμματιστικά χωρίς να ανοίξετε κάποιο πρόγραμμα γραφικών; Δεν είστε μόνοι. Είτε χρειάζεστε ένα δυναμικό λογότυπο για μια web εφαρμογή είτε ένα γρήγορο διάγραμμα για μια αναφορά, η δημιουργία SVG επί τόπου μπορεί να σας εξοικονομήσει ώρες χειροκίνητης δουλειάς. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα τη δημιουργία ενός εγγράφου SVG, την ενσωμάτωση του SVG σε μια σελίδα HTML, την αποθήκευση του αρχείου SVG και τέλος την εξαγωγή του SVG ξανά—όλα χρησιμοποιώντας το Aspose.HTML for Python.
@@ -62,7 +58,7 @@ url: /el/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## Προαπαιτούμενα
 
 - Python 3.8+ εγκατεστημένο  
-- Πακέτο `aspose.html` (`pip install aspose-html`)  
+- Πακέτο `aspose.html` (`pip install aspose-html-net`)  
 - Βασική εξοικείωση με τη σήμανση SVG (ένα ορθογώνιο είναι αρκετό για να ξεκινήσετε)  
 - Ένας κενός φάκελος όπου θα αποθηκευτούν τα παραγόμενα αρχεία (αντικαταστήστε το `YOUR_DIRECTORY` στον κώδικα)
 
@@ -283,8 +279,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

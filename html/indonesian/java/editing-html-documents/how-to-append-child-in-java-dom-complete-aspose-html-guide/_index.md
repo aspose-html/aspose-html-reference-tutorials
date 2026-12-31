@@ -25,10 +25,6 @@ title: Cara Menambahkan Elemen Anak di Java DOM – Panduan Lengkap Aspose.HTML
 url: /id/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Child di Java DOM – Panduan Lengkap Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara menambahkan child** ke node dalam dokumen HTML menggunakan Java? Mungkin Anda pernah menatap halaman statis dan berpikir, “Saya perlu menyisipkan `<div>` baru tanpa menulis ulang seluruh file.” Nah, Anda tidak sendirian. Dalam tutorial ini kami akan membahas skenario dunia nyata di mana kami **menambahkan elemen div**, memodifikasi isinya dengan **set inner html**, memberi **set element class**, dan bahkan **remove element by id** ketika tidak lagi diperlukan.
@@ -168,8 +164,6 @@ Perhatikan bagaimana `<div class="greeting">` muncul baik sebagai pengganti `#ol
 
 ## Gambaran Visual
 
-![contoh cara menambahkan child](https://example.com/append-child-diagram.png "Diagram yang menunjukkan bagaimana div baru ditambahkan ke body dan menggantikan elemen lama"){: alt="contoh cara menambahkan child"}
-
 Ilustrasi di atas memetakan setiap segmen kode ke pohon DOM yang dihasilkan, memudahkan melihat di mana node disisipkan, diganti, atau dihapus.
 
 ## Pertanyaan Umum & Kasus Tepi
@@ -210,8 +204,3 @@ Jika Anda penasaran dengan trik DOM yang lebih dalam—seperti menelusuri parent
 ---
 
 Selamat coding! Jangan ragu untuk meninggalkan komentar jika Anda mengalami kendala, atau bagikan bagaimana Anda menyesuaikan contoh ini untuk proyek Anda sendiri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

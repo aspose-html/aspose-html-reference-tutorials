@@ -32,10 +32,6 @@ title: HTML keresése Aspose Java-val – Teljes programozási útmutató
 url: /hu/java/creating-managing-html-documents/how-to-search-html-with-aspose-java-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan keressünk HTML-ben az Aspose Java segítségével – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan keressünk HTML-ben** egy adott szót anélkül, hogy saját elemzőt írnánk? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van egy megbízható módszerre, hogy szöveget találjanak nagy HTML-fájlokban, legyen szó adatkinyerésről, tartalomvalidálásról vagy automatizált tesztelésről. A jó hír, hogy az Aspose.HTML for Java szinte triviálissá teszi ezt a feladatot.
@@ -209,8 +205,3 @@ Ha kérdésed van, írd meg a kommentekben – jó kódolást!
 - [HTML szerkesztése Aspose.HTML for Java használatával](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [HTML dokumentumfa szerkesztése Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [HTML konvertálása PDF-re Java – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 14
 url: /th/net/html-document-manipulation/creating-a-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างเอกสารใน .NET ด้วย Aspose.HTML
-
 
 ในโลกของการพัฒนาเว็บที่เปลี่ยนแปลงอยู่ตลอดเวลา การก้าวไปข้างหน้าถือเป็นสิ่งสำคัญ Aspose.HTML สำหรับ .NET มอบชุดเครื่องมืออันแข็งแกร่งให้กับนักพัฒนาเพื่อทำงานกับเอกสาร HTML ไม่ว่าคุณจะเริ่มต้นจากศูนย์ โหลดจากไฟล์ ดึงข้อมูลจาก URL หรือจัดการเอกสาร SVG ไลบรารีนี้มอบความคล่องตัวที่คุณต้องการ
 
@@ -240,9 +235,3 @@ A5: สำหรับเอกสารประกอบที่ครอบ�
 - [ซื้อ](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

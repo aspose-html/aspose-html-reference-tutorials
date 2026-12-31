@@ -25,12 +25,6 @@ title: Επανάληψη σε NodeList Java – Πλήρης Οδηγός
 url: /el/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη πάνω σε NodeList Java – Πλήρης Οδηγός
 
 Χρειάζεται να **επαναλάβετε πάνω σε NodeList Java** για να εξάγετε τα URL των συνδέσμων; Σε αυτό το tutorial θα σας καθοδηγήσουμε βήμα‑βήμα μέσα από ένα πραγματικό παράδειγμα που κάνει ακριβώς αυτό. Είτε χτίζετε έναν crawler, ένα script μεταφοράς δεδομένων, είτε απλώς θέλετε να «σκάψετε» μερικές ετικέτες anchor, τα παρακάτω βήματα θα σας μεταφέρουν από ένα ακατέργαστο αρχείο HTML σε μια λίστα τιμών `href` σε δευτερόλεπτα.
@@ -132,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Οπτική Σύνοψη
 
-![Iterate over NodeList Java diagram showing loading, namespace registration, querySelectorAll, and iteration steps](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *Το κείμενο alt περιλαμβάνει τη βασική λέξη‑κλειδί για να ικανοποιηθεί το SEO.*
 
 ---
@@ -145,8 +137,3 @@ https://example.com/page2
 Τι ακολουθεί; Δοκιμάστε να αλλάξετε τον selector για άλλα στοιχεία (`x|div`, `x|span[data-id]`) ή εξάγετε τις συλλεγμένες URL σε αρχείο CSV. Μπορείτε επίσης να πειραματιστείτε με ασύγχρονη φόρτωση αν επεξεργάζεστε δεκάδες αρχεία παράλληλα.
 
 Αφήστε ένα σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

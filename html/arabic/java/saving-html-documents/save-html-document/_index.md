@@ -81,10 +81,6 @@ url: /ar/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ مستند HTML في Aspose.HTML للـ Java
 
 ## مقدمة
@@ -218,13 +214,7 @@ document.save(documentPath);
 **تم الاختبار مع:** Aspose.HTML for Java 23.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [إنشاء مستندات HTML فارغة في Aspose.HTML للـ Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [إنشاء مستندات HTML من سلسلة في Aspose.HTML للـ Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [تحميل مستندات HTML من URL في Aspose.HTML للـ Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

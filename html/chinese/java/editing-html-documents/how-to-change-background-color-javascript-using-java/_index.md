@@ -35,10 +35,6 @@ title: 如何使用 Java 更改 JavaScript 背景颜色
 url: /zh/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 更改背景颜色（javascript）
 
 如果您需要在现有的 HTML 文件中 **change background color javascript**，可以完全在 Java 中完成，而无需打开浏览器。本教程向您展示如何 **load html in java**，执行一小段 JavaScript 代码，然后 **modify html with java**，以更新页面的背景。
@@ -237,8 +233,3 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 - [获取计算样式 Java – 从 HTML 中提取背景颜色](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [如何加载 HTML、设置设备 DPI 并读取背景颜色](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [在 Java 中从 JavaScript 生成 HTML – 完整分步指南](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

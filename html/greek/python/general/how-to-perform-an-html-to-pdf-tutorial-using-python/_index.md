@@ -35,10 +35,6 @@ title: Πώς να δημιουργήσετε έναν οδηγό html σε pdf 
 url: /el/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε ένα tutorial html σε pdf χρησιμοποιώντας Python
 
 Αν χρειάζεστε ένα **html σε pdf tutorial**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να δημιουργήσετε ένα PDF από HTML με λίγες μόνο γραμμές κώδικα Python. Είτε αυτοματοποιείτε τη δημιουργία αναφορών είτε εξάγετε περιεχόμενο ιστού για ανάγνωση εκτός σύνδεσης, η βιβλιοθήκη Aspose.HTML κάνει τη μετατροπή απλή.
@@ -61,7 +57,7 @@ url: /el/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 Ανοίξτε ένα τερματικό και εκτελέστε την παρακάτω εντολή:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το wheel `aspose-html` περιλαμβάνει τις εγγενείς βιβλιοθήκες που απαιτούνται για υψηλής ποιότητας απόδοση, οπότε δεν χρειάζονται επιπλέον εξαρτήσεις συστήματος.
@@ -119,8 +115,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 ```
 
 Ανοίξτε το `output.pdf` με οποιονδήποτε προβολέα PDF. Το έγγραφο θα πρέπει να είναι πανομοιότυπο με την αρχική σελίδα HTML, συμπεριλαμβανομένων των γραμματοσειρών, εικόνων και βασικού στυλ CSS.
-
-![Δημιουργημένο προεπισκόπηση PDF](https://example.com/images/pdf-preview.png "Στιγμιότυπο του δημιουργημένου PDF από HTML χρησιμοποιώντας Python"){: .center-image alt="Στιγμιότυπο PDF που δημιουργήθηκε από αρχείο HTML χρησιμοποιώντας Python"}
 
 ## Βήμα 4: Προσαρμογή της μετατροπής (προαιρετικό)
 
@@ -254,8 +248,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,7 +40,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -64,10 +64,6 @@ title: HTML konvertálása JPEG‑be és memóriafolyam mentése fájlba az Aspo
 url: /hu/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML konvertálása JPEG‑re és memóriaáram mentése fájlba az Aspose.HTML for Java segítségével
 
@@ -145,8 +141,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### 5. lépés: Az áram írása fizikai fájlba
 Végül használja a `FileOutputStream`‑et a `Files.copy`‑al együtt, hogy a JPEG bájtokat a lemezre mentse `output.jpg` néven. Ez az egyetlen lépés, ahol a fájlrendszer érintett.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Gyakori problémák és megoldások
 - **Out‑Of‑Memory hibák nagy HTML‑nél** – növelje a JVM heapet (`-Xmx2g`) vagy váltson közvetlen fájl kimenetre a `FileStreamProvider` használatával.  
 - **Hiányzó betűtípusok vagy CSS** – győződjön meg róla, hogy a betűtípus‑fájlok elérhetők az osztályúton, vagy adjon meg egy egyedi `ResourceResolver`‑t.  
@@ -174,22 +168,15 @@ Most már megtanulta, hogyan **konvertálja a HTML‑t JPEG‑re** az Aspose.HTM
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-06-19  
+**Tesztelve:** Aspose.HTML 23.12 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó bemutatók
 
 - [Adatkezelés és áramkezelés az Aspose.HTML for Java-ban](/html/java/data-handling-stream-management/)
 - [HTML konvertálása PNG‑re Aspose.HTML üzenetkezelőkkel Java‑ban](/html/java/configuring-environment/use-message-handlers/)
 - [HTML dokumentum mentése fájlba az Aspose.HTML for Java‑ban](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

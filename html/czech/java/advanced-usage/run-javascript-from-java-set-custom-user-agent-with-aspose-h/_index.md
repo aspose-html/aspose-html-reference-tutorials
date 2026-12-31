@@ -22,10 +22,6 @@ title: Spouštění JavaScriptu z Javy – Nastavení vlastního User‑Agenta p
 url: /cs/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte JavaScript z Javy – Nastavte vlastní User-Agent pomocí Aspose.HTML
 
 Už jste někdy potřebovali **spustit JavaScript z Javy**, přičemž jste se tvářili jako skutečný prohlížeč? Možná scrapujete stránku, která blokuje neznámé agenty, nebo chcete jednoduše otestovat skript bez otevírání Chrome. V tomto tutoriálu vám přesně ukážeme, jak to provést, a také se podíváme na **nastavení user-agentu**, aby vzdálený server myslel, že komunikujete s běžným desktopovým prohlížečem.
@@ -224,8 +220,6 @@ Spusťte ji, sledujte konzoli a úspěšně jste **spustili JavaScript z Javy**,
 
 ## ## Ilustrace obrázku
 
-![Spuštění JavaScriptu z Javy s vlastním user-agentem – příklad](https://example.com/images/run-js-from-java.png "Spuštění JavaScriptu z Javy s vlastním user-agentem – příklad")
-
 *Diagram ukazuje tok: Java → Aspose.HTML `Window` → JavaScript vykonání → Výsledek.*
 
 ## ## Další kroky a související témata
@@ -240,8 +234,3 @@ Každé z těchto témat staví na základech, které jsme zde položili: **spus
 ## ## Závěr
 
 Prošli jsme kompletním, spustitelným příkladem, který vám ukazuje, jak **spustit JavaScript z Javy**, nastavit vlastní user‑agent a plně **nakonfigurovat nastavení okna** pro **simulaci chování prohlížeče v Javě**. Přístup je lehký
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

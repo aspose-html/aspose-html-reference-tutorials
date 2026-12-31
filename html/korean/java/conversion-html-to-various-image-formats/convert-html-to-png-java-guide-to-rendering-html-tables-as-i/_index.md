@@ -22,10 +22,6 @@ title: HTML을 PNG로 변환 – HTML 테이블을 이미지로 렌더링하는 
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to png – HTML 테이블을 이미지로 렌더링하는 Java 가이드
 
 **convert html to png**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 동적인 HTML 스니펫, 특히 JavaScript로 만든 것을 정적인 이미지로 변환해야 할 때 난관에 부딪힙니다. 이 튜토리얼에서는 작은 HTML 페이지를 가져와 JavaScript로 테이블을 채우고, 최종적으로 Aspose.HTML for Java를 사용해 PNG 파일로 렌더링하는 완전하고 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -174,8 +170,6 @@ public class JsDomManipulation {
 
 `table.png`를 열면 다음과 같은 화면이 표시됩니다:
 
-![convert html to png 예시 출력](https://example.com/assets/table.png "convert html to png – 렌더링된 테이블")
-
 이미지는 얇은 테두리와 패딩이 적용된 5행 테이블을 보여주며, “Row 1 – Odd” … “Row 5 – Odd” 패턴이 적용됩니다.
 
 ## 일반적인 함정 및 회피 방법
@@ -198,8 +192,3 @@ public class JsDomManipulation {
 이제 순수 Java만으로 **convert html to png**을 수행할 수 있는 견고하고 프로덕션 준비된 레시피를 갖게 되었습니다. 튜토리얼에서는 빈 HTML 문서 생성, 마크업 작성, **populate html table javascript**, **render html to png** 옵션 구성, 그리고 최종 변환 실행까지 모든 과정을 다루었습니다.
 
 자유롭게 실험해 보세요: 더 큰 테이블, 다른 CSS 테마, 혹은 SVG 그래픽을 삽입해 볼 수 있습니다. 준비가 되면 PDF 변환이나 HTML‑to‑DOCX와 같은 Aspose.HTML의 다른 기능을 탐색해 보세요. 즐거운 코딩 되시고, 스크린샷이 언제나 픽셀 완벽하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

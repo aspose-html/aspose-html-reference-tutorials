@@ -31,10 +31,6 @@ title: Cargar HTML grande con manejo personalizado de recursos en Python
 url: /es/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar HTML grande con manejo de recursos personalizado en Python
 
 Si necesitas **cargar HTML grande** en Python, esta guía muestra cómo hacerlo con Aspose.HTML. Con **manejo de recursos personalizado** puedes limitar la profundidad de recursos anidados, mantener el consumo de memoria predecible y evitar recursiones infinitas cuando una página referencia muchos recursos externos.
@@ -54,7 +50,7 @@ Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.  
 * Una licencia activa de Aspose.HTML for Python (o una prueba gratuita).  
-* El paquete `aspose.html` instalado mediante `pip install aspose-html`.  
+* El paquete `aspose.html` instalado mediante `pip install aspose-html-net`.  
 * Un archivo HTML grande (p. ej., `big.html`) que quieras probar.  
 
 No se requieren bibliotecas de terceros adicionales.
@@ -225,14 +221,8 @@ Ahora sabes cómo **cargar HTML grande** en Python mientras aplicas **manejo de 
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Zip HTML in C# – Load HTML & Use Custom Handler](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

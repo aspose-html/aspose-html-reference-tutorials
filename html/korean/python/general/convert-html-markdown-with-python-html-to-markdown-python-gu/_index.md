@@ -33,10 +33,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ tags:
 title: 'Python으로 HTML 마크다운 변환: HTML을 마크다운으로 변환하는 파이썬 가이드'
 url: /ko/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python으로 HTML 마크다운 변환: html to markdown python 가이드
 
@@ -64,12 +58,12 @@ HTML을 Markdown으로 변환하는 작업은 가벼운 문서, 버전 관리가
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML SDK는 최신 Python 런타임을 대상으로 합니다. |
-| `aspose-html` package | `HTMLDocument`, `Converter`, `MarkdownSaveOptions`를 제공합니다. `pip install aspose-html`으로 설치하세요. |
+| `aspose-html` package | `HTMLDocument`, `Converter`, `MarkdownSaveOptions`를 제공합니다. `pip install aspose-html-net`으로 설치하세요. |
 | 변환할 HTML 파일 | Markdown으로 변환할 원본 콘텐츠입니다. |
 | 출력 폴더에 대한 쓰기 권한 | 생성된 `.md` 파일을 저장하려면 필요합니다. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 의존성을 격리할 수 있습니다.
@@ -232,17 +226,10 @@ A: Markdown cannot represent every HTML feature (e.g., complex CSS). The convers
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

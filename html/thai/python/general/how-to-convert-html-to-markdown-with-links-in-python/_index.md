@@ -50,10 +50,6 @@ title: วิธีแปลง HTML เป็น Markdown พร้อมลิ
 url: /th/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น Markdown พร้อมลิงก์ใน Python
 
 หากคุณต้องการ **แปลง HTML เป็น Markdown** อย่างรวดเร็ว คู่มือนี้จะแสดงขั้นตอนที่แม่นยำเพื่อทำเช่นนั้นพร้อมกับการรักษาลิงก์และโครงสร้างย่อหน้าไว้ คุณยังจะได้ค้นพบ **วิธีการใส่ลิงก์** เพื่อให้ markdown ที่ได้อ่านได้อย่างเป็นธรรมชาติ  
@@ -69,7 +65,7 @@ url: /th/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 คุณสามารถติดตั้งแพ็กเกจ Aspose.HTML ด้วย pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากกัน
@@ -240,8 +236,3 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 - [วิธีใช้ Aspose – แปลง HTML เป็น Markdown และดึงลิงก์](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [วิธีส่งออกลิงก์: แปลง HTML เป็น Markdown ด้วย Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [แปลง HTML เป็น Markdown ด้วย Aspose – คู่มือ Python ฉบับสมบูรณ์](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

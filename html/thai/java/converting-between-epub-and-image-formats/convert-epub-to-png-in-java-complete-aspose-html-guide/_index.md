@@ -44,10 +44,6 @@ title: แปลง EPUB เป็น PNG ใน Java – คู่มือ Asp
 url: /th/java/converting-between-epub-and-image-formats/convert-epub-to-png-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง EPUB เป็น PNG ใน Java – คู่มือ Aspose HTML ฉบับเต็ม
 
 เคยต้อง **แปลง EPUB เป็น PNG** แต่ไม่แน่ใจว่าห้องสมุดไหนจะให้ผลลัพธ์ที่พิกเซล‑เพอร์เฟ็กต์หรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนา Java จำนวนมากเจออุปสรรคนี้เมื่อต้องสร้างเครื่องมือแสดงตัวอย่าง e‑book หรือสร้าง thumbnail สำหรับห้องสมุดดิจิทัล  
@@ -189,8 +185,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 หลังจากรันโปรแกรม คุณควรเห็นไฟล์ PNG ที่สะท้อนหน้าที่หนึ่งของ EPUB เปิดด้วยโปรแกรมดูภาพใดก็ได้—Windows Photos, macOS Preview, หรือแม้แต่เว็บเบราว์เซอร์ ขนาดภาพจะตรงกับ viewport ที่กำหนดใน CSS ของ EPUB และข้อความควรเลือกได้หากคุณทำ OCR ต่อไป
 
-![convert epub to png example output](https://example.com/images/epub-page1.png "convert epub to png example output")
-
 *ข้อความแทนภาพ:* **ตัวอย่างผลลัพธ์การแปลง epub เป็น png** แสดงหน้าหนังสืออิเล็กทรอนิกส์ที่เรนเดอร์แล้ว
 
 ---
@@ -221,8 +215,3 @@ for (int i = 1; i <= totalPages; i++) {
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB to XPS using Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

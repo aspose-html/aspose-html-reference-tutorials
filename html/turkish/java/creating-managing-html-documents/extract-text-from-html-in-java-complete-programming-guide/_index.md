@@ -22,10 +22,6 @@ title: Java'da HTML'den Metin Çıkarma – Tam Programlama Rehberi
 url: /tr/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Metin Çıkarma Java’da – Tam Programlama Rehberi
 
 HTML'den **metin çıkarmak** gerektiğinde, temiz ve güvenilir bir sonuç veren kütüphanenin hangisi olduğunu bilemediniz mi? Yalnız değilsiniz—çoğu Java geliştiricisi “extract text from html” diye Google’da arama yaparak kırılgan regex'lerle ya da ağır tarayıcılarla mücadele etmeye başlar.  
@@ -218,8 +214,3 @@ Bu fikirlerle özgürce denemeler yapın ve kodun projenizin ihtiyaçlarına gö
 HTML'den metin çıkarmak zor bir iş olmak zorunda değil. Aspose.HTML ile **loading the HTML document Java** yapıp XPath'i kullanarak, küçük bir kod parçasından kurumsal düzeyde veri çıkarımına kadar ölçeklenebilen özlü ve sürdürülebilir bir çözüm elde edersiniz. Bir deneyin, XPath'i kendi işaretlemenize göre ayarlayın ve dağınık web sayfalarını ne kadar hızlı temiz, kullanılabilir verilere dönüştürebileceğinizi görün.
 
 Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

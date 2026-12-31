@@ -24,10 +24,6 @@ title: Návod na java thread pool – Převod více HTML souborů do PDF
 url: /cs/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java thread pool tutorial – Paralelní konverze HTML‑to‑PDF
 
 Už jste se někdy zamysleli, jak zrychlit konverze ve stylu **java thread pool tutorial**, když máte tucet HTML reportů čekajících na převod do PDF? Nejste v tom sami. V mnoha back‑office pipelinech převod HTML do PDF soubor po souboru prostě nefunguje—obzvláště když potřebujete *convert html to pdf* pro dávku faktur nebo dashboardů.
@@ -52,7 +48,6 @@ Takže tady je podstata: Java `ExecutorService` vám umožní vytvořit **fixed 
 
 A to je vše. Žádné extra servery, žádné Dockerové gymnastiky. Pouze čistá Java a solidní základ **java thread pool tutorial**.
 
-![java thread pool tutorial diagram](https://example.com/thread-pool-diagram.png "java thread pool tutorial – vizuální přehled paralelního toku konverze")
 *Alt text: diagram zobrazující java thread pool tutorial, který zpracovává více HTML souborů souběžně.*
 
 ## Krok 1 – Seznam HTML souborů, které chcete převést  
@@ -178,8 +173,3 @@ Toto je kompletní end‑to‑end řešení pro paralelní převod *multiple htm
 Klidně experimentujte s těmito nápady a nechte **java thread pool tutorial** stát se znovupoužitelným stavebním blokem ve vašich vlastních službách pro zpracování dokumentů.
 
 Šťastné programování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

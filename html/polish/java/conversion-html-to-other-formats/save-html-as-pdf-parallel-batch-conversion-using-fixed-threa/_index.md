@@ -27,10 +27,6 @@ title: Zapisz HTML jako PDF – równoległa konwersja wsadowa przy użyciu sta�
 url: /pl/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # zapisz html jako pdf – równoległa konwersja wsadowa przy użyciu stałej puli wątków Java
 
 Czy kiedykolwiek potrzebowałeś **zapisz html jako pdf**, ale okazało się, że jednowątkowe podejście jest bolesnie wolne? Nie jesteś jedyny — programiści często napotykają na problem przy konwertowaniu dziesiątek stron jedna po drugiej. Dobrą wiadomością jest to, że możesz **konwertuj html do pdf** równolegle, pozwalając procesorowi wykonać ciężką pracę, podczas gdy pijesz kawę.
@@ -205,8 +201,3 @@ Właśnie nauczyłeś się, jak efektywnie **save html as pdf** poprzez konwersj
 Kolejne kroki? Spróbuj podać programowi skanowanie katalogu (`Files.list(Paths.get("YOUR_DIRECTORY"))`), aby zautomatyzować wykrywanie, lub eksperymentuj z `PdfSaveOptions`, aby dostosować kompresję i metadane. Możesz także zintegrować tę logikę z endpointem REST Spring Boot, przekształcając usługę w API HTML‑to‑PDF na żądanie.
 
 Śmiało modyfikuj kod, dodawaj logowanie lub zamień Aspose.HTML na inną bibliotekę — podstawowa idea pozostaje ta sama: uzyskaj wielokrotnego użytku dokument, uruchamiaj konwersje równolegle i zawsze sprzątaj po sobie executor. Szczęśliwego kodowania i ciesz się przyspieszeniem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

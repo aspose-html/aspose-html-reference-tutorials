@@ -56,10 +56,6 @@ url: /ru/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить тайм‑аут для преобразования html в png в Aspose.HTML для Java Runtime Service
 
 ## Введение
@@ -190,15 +186,8 @@ A: Absolutely – change the `TimeSpan.fromSeconds()` argument to whatever limit
 **Q: Где можно получить помощь при возникновении проблем?**  
 A: Visit the [Aspose.HTML forum](https://forum.aspose.com/c/html/29) for community and staff assistance.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создать HTML‑файл Java и настроить Network Service (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [Как установить тайм‑аут – Управление сетевым тайм‑аутом в Aspose.HTML для Java](/html/java/message-handling-networking/network-timeout/)
 - [Преобразовать HTML в PNG с помощью Aspose.HTML для Java](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

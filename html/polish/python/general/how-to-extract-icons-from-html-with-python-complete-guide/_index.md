@@ -31,10 +31,9 @@ schemas:
   - answer: Yes—just feed each URL into `requests.get(url, stream=True)` and write
       the content to a file. Remember to handle relative URLs with `urljoin`.
     question: Can I fetch the icons automatically?
-  - answer: 'Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
+  - answer: Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
       and pass the HTML string to BeautifulSoup. Just be mindful of robots.txt and
-      rate limits. --- ## Wrap‑Up We’ve covered **how to extract icons** from any
-      static HTML using Python, from reading the file to printing out each f'
+      rate limits.
     question: Does this work on remote pages?
   type: FAQPage
 tags:
@@ -45,10 +44,6 @@ tags:
 title: Jak wyodrębnić ikony z HTML za pomocą Pythona – kompletny przewodnik
 url: /pl/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak wyodrębnić ikony z HTML przy użyciu Pythona – Kompletny przewodnik
 
@@ -67,8 +62,6 @@ W tym samouczku przejdziemy przez odczyt pliku HTML w Pythonie, parsowanie dokum
 Nie wymagane są zewnętrzne usługi — wystarczy standardowa biblioteka i popularny pakiet **BeautifulSoup**.
 
 ---
-
-![Zrzut ekranu pokazujący skrypt Pythona wyodrębniający ikony – jak wyodrębnić ikony](https://example.com/images/extract-icons-python.png "jak wyodrębnić ikony")
 
 *Tekst alternatywny obrazu: "jak wyodrębnić ikony przy użyciu skryptu Pythona"*
 
@@ -253,8 +246,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapytać HTML w Javie – Kompletny samouczek](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak edytować drzewo dokumentu HTML w Aspose.HTML dla Javy](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Zapisz dokument HTML do pliku w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

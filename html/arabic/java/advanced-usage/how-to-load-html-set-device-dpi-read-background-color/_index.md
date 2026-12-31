@@ -80,10 +80,6 @@ title: كيفية تحويل HTML إلى PDF في Java وقراءة لون ال�
 url: /ar/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF في Java وقراءة لون الخلفية
 
 إذا كنت بحاجة إلى **convert HTML to PDF in Java** بينما تقوم أيضًا بفحص قيم CSS برمجياً، فأنت في المكان الصحيح. يوضح هذا الدرس كيفية تحميل ملف HTML باستخدام Aspose.HTML، محاكاة DPI جهاز محدد، تعريف حجم شاشة افتراضية، وأخيرًا قراءة لون الخلفية المحسوب لأي عنصر—مثالي لتوليد PDF، أتمتة لقطات الشاشة، أو اختبار واجهة المستخدم. في النهاية ستحصل على قطعة شفرة Java جاهزة للتنفيذ تطبع القيمة الدقيقة للون الخلفية.
@@ -120,8 +116,7 @@ url: /ar/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-col
 فئة `HtmlLoadOptions` هي كائن التكوين الخاص بـ Aspose.HTML الذي يحدد أبعاد الشاشة الافتراضية، DPI الجهاز، وسلوكيات التحميل الأخرى.  
 `Size` تمثل العرض والارتفاع بوحدات بكسل CSS للشاشة الافتراضية.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -136,7 +131,6 @@ public class SandboxDemo {
         // setDeviceDpi – DPI سطح المكتب النموذجي (96 هو الافتراضي لمعظم الشاشات)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **لماذا هذا مهم:**  
 حجم شاشة افتراضية 1280 × 720 px يحاكي شاشة لابتوب نموذجية، مما يضمن عرض تخطيطات الاستجابة بشكل صحيح. تعيين `deviceDpi` إلى 300 dpi ينتج مخرجات عالية الدقة مناسبة لملفات PDF الجاهزة للطباعة.
@@ -145,11 +139,9 @@ public class SandboxDemo {
 
 فئة `Document` تمثل مستند HTML واحد في الذاكرة.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ تحميل ملف HTML باستخدام الخيارات التي تم تعيينها للتو.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 إذا تعذر العثور على الملف، تقوم Aspose بإلقاء استثناء `FileNotFoundException`. في كود الإنتاج يجب عليك التقاط هذا الاستثناء واللجوء اختياريًا إلى سلسلة HTML داخلية.
@@ -158,13 +150,11 @@ public class SandboxDemo {
 
 يمكنك تعديل DPI أو حجم الشاشة قبل العرض الأول، لكن أي تغيير بعد إنشاء `Document` يتطلب إعادة تحميل المستند لأن الإعدادات تصبح غير قابلة للتغيير.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ تعديل DPI لتصوير عالي الدقة (اختياري).
         loadOptions.setDeviceDpi(300);   // 300 DPI شائع للصور الجاهزة للطباعة
         // 4️⃣ تغيير حجم الشاشة لاختبار تخطيط الجوال.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 لملفات PDF ذات الدقة الفائقة، زد DPI إلى 600 dpi؛ ولصور معاينة الويب، 96 dpi كافية.
@@ -174,8 +164,7 @@ public class SandboxDemo {
 `Element.getComputedStyle()` تُعيد كائن `ComputedStyle` الذي يحتوي على قيم CSS النهائية التي تم حلها وفقًا للانحدار للعنصر.  
 `Element` يمثل عنصر HTML في DOM ويوفر طرقًا للوصول إلى نمطه المحسوب.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ استرجاع عنصر <body>.
         Element bodyElement = document.getBody();
 
@@ -185,22 +174,18 @@ public class SandboxDemo {
     }
 }
 ```
-```
 
 عندما يحتوي `responsive.html` على `body { background: #ff5722; }`، سيطبع الطرفية تمثيل RGBA لهذا اللون.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 لون الخلفية المحسوب: rgba(255,87,34,1)
-```
 ```
 
 ### الخطوة 5: تحويل المستند إلى PDF
 
 أخيرًا، قم بتحويل مستند HTML الموجود في الذاكرة إلى PDF باستخدام فئة `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -228,7 +213,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 سيحافظ ملف PDF الناتج على لون الخلفية الدقيق، التخطيط، والرسومات عالية الدقة المحددة بإعداد DPI.
@@ -267,11 +251,3 @@ Computed background color: rgba(255,255,255,1)
 - [كيفية تحويل HTML إلى PDF Java - تعيين هوامش الصفحة باستخدام Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [تحويل Html إلى Pdf في Java تعيين حجم صفحة PDF الدقة و](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

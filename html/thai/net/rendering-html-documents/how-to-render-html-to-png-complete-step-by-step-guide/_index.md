@@ -22,10 +22,6 @@ title: วิธีแปลง HTML เป็น PNG – คู่มือข�
 url: /th/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น PNG – คู่มือขั้นตอนเต็ม
 
 หากคุณกำลังมองหา **how to render html** ให้เป็นภาพ คุณมาถูกที่แล้ว ไม่ว่าคุณต้องการ **convert webpage to image** เพื่อทำเป็นรูปย่อ, เก็บหน้าเว็บเป็นไฟล์ PNG, หรือสร้างตัวอย่างสำหรับโซเชียลมีเดียแบบเรียลไทม์ กระบวนการก็อาจง่ายกว่าที่คิดเมื่อใช้ไลบรารีที่เหมาะสม
@@ -216,8 +212,3 @@ public IActionResult RenderHtml(string url)
 ลองใช้กับ URL ของคุณเอง, ทดลองกับขนาดต่าง ๆ, และอาจอัตโนมัติการสร้างรูปย่อสำหรับแคตตาล็อกสินค้า ของคุณได้เลย ความเป็นไปได้ไม่มีขีดจำกัดเมื่อคุณเชี่ยวชาญพื้นฐานของ **render html to png**
 
 *พร้อมจะก้าวต่อระดับหรือยัง?* ดาวน์โหลดแพคเกจ NuGet, ใส่โค้ดลงในโปรเจกต์ของคุณ, และเริ่มแปลงเว็บเพจเป็นภาพได้เลย หากเจอปัญหาใด ๆ อย่าลังเลที่จะแสดงความคิดเห็น—ขอให้เรนเดอร์สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

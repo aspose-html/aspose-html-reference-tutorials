@@ -25,10 +25,6 @@ title: Criar PDF a partir de SVG – Tamanho de página personalizado com Aspose
 url: /pt/java/conversion-html-to-other-formats/create-pdf-from-svg-custom-page-size-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de SVG – Tamanho de Página Personalizado com Aspose.HTML (Java)
 
 Precisa **criar PDF a partir de SVG** e controlar as dimensões exatas de cada página? Neste guia, percorreremos um exemplo completo e executável que mostra **como converter SVG** em um PDF especificando um *tamanho de página PDF personalizado* e margens.  
@@ -173,8 +169,3 @@ Cobrimos tudo o que você precisa para **criar PDF a partir de SVG** com um *tam
 A partir daqui você pode experimentar diferentes tamanhos de página, incorporar fontes ou juntar vários SVGs em um documento multi‑página. A flexibilidade do Aspose.HTML faz com que essas tarefas pareçam muito simples.
 
 Tem mais perguntas sobre **como converter svg** arquivos, ou quer explorar truques de *tamanho de página pdf personalizado* para layouts paisagem? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

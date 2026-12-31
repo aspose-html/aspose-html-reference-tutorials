@@ -23,10 +23,6 @@ title: Εξαγωγή τίτλου από HTML σε Java – Πλήρης Οδη
 url: /el/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή τίτλου από HTML σε Java – Πλήρης Οδηγός Sandbox
 
 Κάποτε χρειάστηκε να **εξάγετε τίτλο από HTML** αλλά δεν ήσασταν σίγουροι πώς να εκτελέσετε τη σελίδα με ασφάλεια;  
@@ -41,8 +37,6 @@ url: /el/java/configuring-environment/extract-title-from-html-in-java-complete-s
 > - Πώς να διαβάσετε το παραγόμενο `<title>` tag μετά το τέλος του script (ή το timeout).
 
 ---
-
-![Εξαγωγή τίτλου από HTML sandbox](image-placeholder.png "Εξαγωγή τίτλου από HTML χρησιμοποιώντας sandbox Java")
 
 ## Επισκόπηση: Γιατί είναι Σημαντικό το Sandbox Όταν Εξάγετε Τίτλο από HTML
 
@@ -198,8 +192,3 @@ catch (com.aspose.html.environment.ScriptTimeoutException toe) {
 Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο ή ελέγξτε την τεκμηρίωση του Aspose HTML for Java — υπάρχουν πολλά παραδείγματα για handling frames, SVG, και άλλα.
 
 Καλό κώδικα, και οι τίτλοι σας να είναι πάντα ακριβείς!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

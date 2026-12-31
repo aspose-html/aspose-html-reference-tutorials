@@ -71,10 +71,6 @@ url: /ru/java/editing-html-documents/advanced-html-document-tree-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF из HTML с помощью Aspose.HTML для Java
 
 ## Введение
@@ -239,11 +235,3 @@ A: You can obtain a temporary license from the [Aspose purchase page](https://pu
 - [Конвертировать HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Создать PDF из HTML – Установить пользовательскую таблицу стилей в Aspose.HTML для Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Как редактировать дерево HTML‑документов в Aspose.HTML для Java](/html/java/editing-html-documents/edit-html-document-tree/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

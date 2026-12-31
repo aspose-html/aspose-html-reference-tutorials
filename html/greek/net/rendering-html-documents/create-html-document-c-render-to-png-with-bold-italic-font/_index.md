@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου HTML C# – Απόδοση σε PNG
 url: /el/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου HTML C# – Απόδοση σε PNG με έντονη πλάγια γραμματοσειρά
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε έγγραφο HTML C#** και να πάρετε αμέσως ένα PNG; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν χρειάζεται να **αποδώσουν HTML σε PNG** για μικρογραφίες email, πίνακες αναφορών ή απλώς γρήγορες προεπισκοπήσεις.  
@@ -161,8 +157,3 @@ class FontStyleDemo
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε το `<div>` με μια πλήρη σελίδα HTML, πειραματιστείτε με διαφορετικές τιμές `DpiX/DpiY` για υψηλή ανάλυση, ή ενσωματώστε τον κώδικα σε ένα endpoint ASP.NET που επιστρέφει PNG σε πραγματικό χρόνο. Οι δυνατότητες είναι σχεδόν ατελείωτες.
 
 Αν αντιμετωπίσετε δυσκολίες ή έχετε ιδέες για επεκτάσεις, αφήστε ένα σχόλιο παρακάτω. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

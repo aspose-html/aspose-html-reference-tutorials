@@ -22,10 +22,6 @@ title: Convert HTML to PNG in Java – Complete Step‑by‑Step Guide
 url: /java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PNG – Complete Java Tutorial
 
 Ever needed to **convert HTML to PNG** but weren’t sure which library would give you pixel‑perfect results? You’re not alone. Many developers wrestle with rendering a web page to an image that looks exactly like it does in a browser—especially when external resources like fonts or ads can throw the output off.  
@@ -209,10 +205,3 @@ We’ve covered everything you need to **convert HTML to PNG** using Aspose.HTML
 Next, you might explore **render webpage to image** in other formats (JPEG, BMP) by swapping `ImageConversionOptions`'s `setFormat` property, or dive into PDF generation using the same library. Either way, you now have a solid foundation for programmatic image rendering in Java.
 
 Happy coding, and feel free to experiment—sometimes the best results come from tweaking the sandbox dimensions or the DPI setting. If you hit any snags, drop a comment below; I’ll be glad to help! 
-
-![convert html to png example](https://example.com/placeholder-image.png "convert html to png result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

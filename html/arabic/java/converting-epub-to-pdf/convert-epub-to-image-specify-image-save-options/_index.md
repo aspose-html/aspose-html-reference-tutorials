@@ -9,10 +9,6 @@ url: /ar/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين لون خلفية الصورة لتحويل EPUB إلى صورة
 
 في سير عمل الويب والوثائق الحديثة، **Aspose.HTML for Java** يمنحك القدرة على تحويل الكتب الإلكترونية مثل EPUB إلى صور نقطية مع التحكم الكامل في المخرجات البصرية. باستخدام خيار **set image background color** مع **custom page size**، يمكنك إنتاج صور تتطابق تمامًا مع مكونات واجهة المستخدم، تخطيطات الطباعة، أو أي متطلبات معالجة لاحقة. في هذا الدليل سنستعرض العملية بالكامل—من المتطلبات المسبقة إلى التحويل النهائي—حتى تتمكن من **convert EPUB to image** بثقة.
@@ -127,16 +123,14 @@ Converter.convertEPUB(fileInputStream, options, Resources.output("output.jpg"));
 ### 5. هل Aspose.HTML for Java مناسب للمبتدئين والمطورين المتقدمين؟
 بالطبع! يمكن للمبتدئين البدء بأمثلة بسيطة، بينما يمكن للمستخدمين المتقدمين استغلال كامل الـ API لتصميم سير عمل معقد.
 
-**أسئلة وإجابات إضافية**
+### 6. هل يمكنني تحويل صفحات EPUB متعددة إلى صور منفصلة؟
+نعم. استخدم حلقة عبر مؤشرات الصفحات، عدّل `options.setPageSetup(pageSetup)` لكل صفحة، واستدعِ `Converter.convertEPUB` بشكل متكرر.
 
-**س: هل يمكنني تحويل صفحات EPUB متعددة إلى صور منفصلة؟**  
-ج: نعم. استخدم حلقة عبر مؤشرات الصفحات، عدّل `options.setPageSetup(pageSetup)` لكل صفحة، واستدعِ `Converter.convertEPUB` بشكل متكرر.
+### 7. كيف أغيّر جودة الصورة لإخراج JPEG؟
+عيّن `options.setQuality(90)` (القيمة 0‑100) قبل تنفيذ التحويل.
 
-**س: كيف أغيّر جودة الصورة لإخراج JPEG؟**  
-ج: عيّن `options.setQuality(90)` (القيمة 0‑100) قبل تنفيذ التحويل.
-
-**س: هل تدعم المكتبة خلفيات شفافة؟**  
-ج: لإخراج PNG، يمكنك استخدام `options.setBackgroundColor(Color.getTransparent())`.
+### 8. هل تدعم المكتبة خلفيات شفافة؟
+لإخراج PNG، يمكنك استخدام `options.setBackgroundColor(Color.getTransparent())`.
 
 ## مواضيع ذات صلة قد ترغب في استكشافها
 - **كيفية تحويل EPUB إلى PNG** – استبدل `ImageFormat.Png` ويمكنك تعيين خلفية شفافة.  
@@ -154,10 +148,3 @@ Converter.convertEPUB(fileInputStream, options, Resources.output("output.jpg"));
 **آخر تحديث:** 2026-03-24  
 **تم الاختبار مع:** Aspose.HTML for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

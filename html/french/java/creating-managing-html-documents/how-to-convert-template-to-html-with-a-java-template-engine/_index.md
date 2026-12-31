@@ -48,10 +48,6 @@ title: Comment convertir un modèle en HTML avec un moteur de templates Java
 url: /fr/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir un modèle en HTML avec un moteur de templates Java
 
 Si vous avez besoin de **how to convert template** en une page HTML prête à être servie, ce guide fournit une solution complète. Vous verrez comment **generate HTML from template** des fichiers, activer les boucles avec **how to use foreach**, et parcourir un **java template engine example** qui fonctionne avec des sources de données XML ou JSON.
@@ -331,7 +327,7 @@ class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
                                        Template
-
+```
 
 ## Que devriez‑vous apprendre ensuite ?
 
@@ -340,8 +336,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment modifier HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convertir HTML en chaîne avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

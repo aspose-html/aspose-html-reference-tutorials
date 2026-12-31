@@ -22,10 +22,6 @@ title: C#でHTMLをPNGに変換する方法 – ステップバイステップ�
 url: /ja/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PNG にレンダリングする方法 – ステップバイステップガイド
 
 ブラウザを操作せずに **HTML を直接 PNG ファイルにレンダリング** したことはありませんか？メールにウェブページの小さなスナップショットを埋め込む必要があるかもしれませんし、CMS 用のサムネイルサービスを構築しているかもしれません。どちらにせよ、問題はマークアップを保存または配信できるビットマップに変換することに帰着します。
@@ -213,10 +209,3 @@ class Program
 次元を調整したり、別の HTML スニペットを試したり、このコードを Web API に組み込んで PNG プレビューをオンデマンドで提供したりしてみてください。**HTML をプログラムでレンダリング**できれば、可能性は無限に広がります。
 
 ---
-
-![HTML を PNG にレンダリングする例](https://example.com/placeholder.png "HTML を PNG にレンダリング – サンプル出力")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как упаковать HTML в ZIP в C# – Полное руков
 url: /ru/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как упаковать HTML в ZIP в C# – Полное руководство по созданию ZIP‑архива
 
 Когда‑нибудь задавались вопросом, **как упаковать HTML** файлы напрямую из вашего C# приложения, не извлекая их сначала? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно доставить HTML‑страницу вместе с её изображениями, CSS и скриптами в виде единого переносного пакета. Хорошая новость? Пара строк кода позволяют сделать именно это — **как упаковать HTML** становится проще простого.
@@ -242,8 +238,3 @@ if (info.Uri.AbsolutePath.EndsWith(".mp4"))
 Теперь у вас есть полное, готовое к продакшену решение, отвечающее на вопрос **how to zip HTML** в C#. Используя пользовательский `ResourceHandler`, вы можете **c# create zip archive**, **save html as zip** и достичь **optimal zip compression** без лишних обращений к файловой системе. Этот шаблон достаточно гибок для многостраничных сайтов, выборочного исключения файлов и пользовательских схем именования — достаточно лишь подправить логику обработчика.
 
 Готовы к следующему шагу?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

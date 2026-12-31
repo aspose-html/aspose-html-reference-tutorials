@@ -50,10 +50,6 @@ title: Как конвертировать HTML в Markdown со ссылкам�
 url: /ru/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать HTML в Markdown со ссылками в Python
 
 Если вам нужно **быстро конвертировать HTML в Markdown**, это руководство покажет точные шаги, позволяющие сохранить гиперссылки и структуру абзацев. Вы также узнаете **как включать ссылки**, чтобы полученный markdown выглядел естественно.  
@@ -71,7 +67,7 @@ url: /ru/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 Установить пакет Aspose.HTML можно через pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Используйте виртуальное окружение (`python -m venv venv`), чтобы изолировать зависимости.
@@ -242,8 +238,3 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 - [How to Use Aspose – Convert HTML to Markdown and Extract Links](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [How to Export Links: Convert HTML to Markdown with Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Convert HTML to Markdown with Aspose – Complete Python Guide](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

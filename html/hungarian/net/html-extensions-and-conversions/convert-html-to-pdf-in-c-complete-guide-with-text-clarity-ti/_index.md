@@ -56,10 +56,6 @@ title: HTML PDF-re konvertálása C#-ban – Teljes útmutató szövegérthetős
 url: /hu/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-guide-with-text-clarity-ti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-be C#-ban – Teljes útmutató szövegélesség tippekkel
 
 Valaha szükséged volt **HTML PDF‑be konvertálásra** egy .NET alkalmazásban, de nem tudtad, mely beállítások adnak éles, olvasható eredményt? Nem vagy egyedül. Sok fejlesztő elakad, amikor a generált PDF homályosnak tűnik alacsony felbontású képernyőkön, különösen ha a forrás HTML sok kis betűt vagy bonyolult elrendezést tartalmaz.
@@ -274,8 +270,3 @@ The following tutorials cover closely related topics that build on the technique
 - [HTML konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [EPUB konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [SVG konvertálása PDF-be .NET-ben az Aspose.HTML használatával](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

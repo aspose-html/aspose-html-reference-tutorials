@@ -25,10 +25,6 @@ title: Загрузка HTML‑документа в Java – полное ру
 url: /ru/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML‑документа Java – Полное руководство с XPath & CSS
 
 Когда‑нибудь вам нужно было **load HTML document Java** и затем извлечь определённые элементы, не теряя рассудка? Вы не одиноки. Независимо от того, собираете ли вы данные со страницы продукта или создаёте лёгкий краулер, умение разбирать HTML‑файл Java является обязательным навыком.  
@@ -220,8 +216,3 @@ java -cp ".;aspose-html.jar" QueryWithXPathAndCss
 Следующие шаги? Попробуйте заменить XPath‑выражение на что‑то вроде `//div[@id='content']//p` или поэкспериментировать с более сложными CSS‑комбинаторами (`figure.photo img[data-large]`). Вы также можете изучить метод `HTMLDocument.save` из Aspose.HTML, чтобы записать очищенную версию исходного файла обратно на диск.
 
 Есть сложный селектор, который не поддаётся? Оставьте комментарий, и мы разберёмся вместе. Приятного разбора!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

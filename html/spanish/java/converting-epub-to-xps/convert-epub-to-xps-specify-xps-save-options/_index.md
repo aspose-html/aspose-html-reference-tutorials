@@ -9,10 +9,6 @@ url: /es/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Aspose HTML Save Options para EPUB a XPS
 
 ## Respuestas rápidas
@@ -137,10 +133,3 @@ Al aprovechar las **Aspose HTML Save Options**, obtiene un control preciso sobre
 **Última actualización:** 2026-03-29  
 **Probado con:** Aspose.HTML for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

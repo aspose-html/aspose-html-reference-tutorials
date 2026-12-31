@@ -52,10 +52,6 @@ title: Python에서 HTML 파싱하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 HTML 파싱하기 – 완전 가이드
 
 파이썬 스크립트에서 무거운 브라우저를 사용하지 않고 **HTML을 파싱하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분은 **HTML 파일을 로드**하고, 몇 개의 헤드라인을 스크랩하고, 필요하면 다운로드 링크를 하나 두 개 정도 가져오면 됩니다. 이 튜토리얼에서는 바로 그 방법을 보여드리겠습니다—작은 라이브러리와 CSS 선택자, 그리고 XPath contains 예제를 사용해 **href 속성** 값을 얻는 방법을 다룹니다.
@@ -253,8 +249,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java에서 파일로부터 HTML 문서 로드하기](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java에서 HTML 문서 트리 편집하기](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java에서 CSS 추가 – HTML 문서에 인라인 CSS 삽입하기](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

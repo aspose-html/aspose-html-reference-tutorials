@@ -24,10 +24,6 @@ title: Cách Nén HTML thành Zip trong C# – Lưu HTML vào Zip
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML thành Zip trong C# – Lưu HTML vào Zip
 
 Cách nén HTML thành Zip trong C# là một nhu cầu phổ biến khi bạn muốn đóng gói các trang web để sử dụng offline. Dù bạn đang gói một trang duy nhất cùng các hình ảnh của nó hay xuất toàn bộ site, **việc lưu HTML vào zip** giúp mọi thứ gọn gàng và di động. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉnh, có thể chạy ngay mà không chỉ nén mã HTML mà còn truyền luồng mọi tài nguyên được tham chiếu trực tiếp vào archive.
@@ -222,8 +218,3 @@ image.png
 Nếu bạn giải nén file và mở `index.html` trong trình duyệt, hình ảnh sẽ hiển thị đúng vì đường dẫn tương đối được giữ nguyên.
 
 ## Câu hỏi thường gặp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

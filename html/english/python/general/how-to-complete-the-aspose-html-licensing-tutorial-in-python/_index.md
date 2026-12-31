@@ -49,10 +49,6 @@ title: How to complete the aspose html licensing tutorial in Python
 url: /python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to complete the aspose html licensing tutorial in Python
 
 If you are looking for an **aspose html licensing tutorial**, this guide walks you through every step required to unlock the full power of Aspose.HTML in a Python environment. You will learn how to import the correct class, point to your **Aspose.HTML .NET license file**, and verify that the library is properly licensed.
@@ -75,7 +71,7 @@ Before you start the licensing process, make sure you have:
 The first step is to add the Aspose.HTML library to your Python environment. Use `pip` to install the package that wraps the .NET assemblies:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The `aspose-html` package contains the **Aspose.HTML Python license** classes and automatically loads the required .NET runtime. After installation you can import the library without any additional configuration.
@@ -194,17 +190,10 @@ By following these steps you eliminate evaluation limitations and unlock the com
 
 **Ready to build?** Apply the license, run a conversion, and let Aspose.HTML handle the heavy lifting. If you encounter any issues, revisit the troubleshooting table or consult the official Aspose.HTML documentation for the latest .NET integration guidelines. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Using HTML Templates in .NET with Aspose.HTML](/html/english/net/advanced-features/using-html-templates/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

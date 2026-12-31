@@ -20,10 +20,6 @@ title: 在 Java 中将 HTML 转换为 Markdown – 步骤式转换指南
 url: /zh/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 HTML 创建 Markdown – 完整分步指南
 
 是否曾经需要**从 HTML 创建 markdown**，但不确定在 Java 中从何入手？你并不是唯一遇到这种情况的人——许多开发者在尝试将网页内容输入静态站点生成器或文档流水线时都会碰壁。好消息是？只需几行代码和合适的库，就能轻松将 html 转换为 markdown。
@@ -44,8 +40,6 @@ url: /zh/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 ---
 
 ## 概览：使用 Aspose.HTML 将 HTML 创建为 markdown
-
-![从 HTML 创建 markdown 示例图](https://example.com/create-markdown-from-html.png "展示 HTML 输入 → Aspose.HTML 转换器 → Markdown 输出 的示意图")
 
 上图（alt 文本包含主要关键词）展示了流程：
 
@@ -203,8 +197,3 @@ markdownOptions.setImageUrlResolver(url -> url.replace("images/", "assets/"));
 - **了解更多 Aspose.HTML** – 官方文档 (https://docs.aspose.com/html/java/) 包含自定义标签处理器和 CSS 感知渲染等高级选项。
 
 对 **java html to markdown** 有疑问或遇到奇怪的 HTML 片段？在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: HTML에서 마크다운 만들기 – 전체 파이썬 가이드
 url: /ko/python/general/create-markdown-from-html-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 마크다운 만들기 – 전체 Python 가이드
 
 머리카락을 뽑을 일 없이 **HTML에서 마크다운을 만들** 수 있을까 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 블로그를 스크래핑하거나 이메일을 추출하거나 문서를 깔끔하게 정리하려 할 때, HTML을 깨끗한 마크다운으로 변환하는 일은 마치 잡힌 거위 사냥처럼 느껴질 수 있습니다.
@@ -308,8 +304,3 @@ html = load_html(input_html).encode("utf-8", errors="ignore").decode()
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML을 이용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown을 HTML로 변환 – Aspose.HTML Java](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Créer un PDF à partir de HTML avec une taille de page personnalisée et
 url: /fr/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML avec une taille de page personnalisée et des polices intégrées
 
 Vous avez déjà eu besoin de **create PDF from HTML** mais vous êtes resté bloqué au stade du style ? Vous n'êtes pas le seul. Que vous transformiez une page d'atterrissage marketing en brochure imprimable ou que vous archiviez des factures générées dans une application web, vous voulez probablement un PDF qui correspond exactement aux dimensions de votre marque et qui conserve chaque police nette.  
@@ -193,8 +189,3 @@ Vous voulez aller plus loin ? Essayez d'expérimenter avec :
 Chacune de ces fonctionnalités s'appuie sur la même base que nous venons de poser, vous serez donc prêt à les aborder sans problème.
 
 Bon codage, et profitez de la transformation de vos pages web en PDF parfaitement stylisés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

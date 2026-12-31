@@ -31,10 +31,6 @@ title: Cara Menggunakan SaveOptions di Python – Memangkas Halaman HTML
 url: /id/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan SaveOptions di Python – Memangkas Halaman HTML
 
 Pernah bertanya-tanya **bagaimana cara menggunakan SaveOptions** untuk memperkecil file HTML yang sangat besar tanpa merusak apa pun? Anda bukan satu-satunya. Ketika Anda mengambil sebuah halaman yang mencakup puluhan sumber daya bersarang—seperti CSS, JS, atau bahkan potongan HTML lainnya—hasil output Anda dapat membengkak tak terkendali.  
@@ -194,8 +190,6 @@ Jalankan skrip, arahkan `INPUT` ke file HTML kompleks apa pun, dan Anda akan men
 
 Berikut diagram singkat yang menggambarkan alur—dari memuat dokumen, melalui penanganan sumber daya, hingga menyimpan hasil yang dipangkas.
 
-![contoh cara menggunakan saveoptions](https://example.com/placeholder.png "Diagram yang menunjukkan cara menggunakan SaveOptions untuk memangkas halaman HTML")
-
 *Alt text:* **contoh cara menggunakan saveoptions** – menampilkan proses tiga langkah memuat, mengonfigurasi, dan menyimpan dokumen HTML.
 
 ---
@@ -234,8 +228,3 @@ Cobalah, bereksperimen dengan nilai `max_handling_depth` yang berbeda, dan biark
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cara Merender HTML menjadi PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Cara Mengompres HTML ke ZIP di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

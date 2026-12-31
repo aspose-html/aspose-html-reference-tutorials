@@ -53,10 +53,8 @@ schemas:
     question: Can I convert multiple HTML files in one go?
   - answer: Swap `MarkdownSaveOptions.Formatter.GIT` with `MarkdownSaveOptions.Formatter.GITHUB`.
     question: What if I need GitHub flavored markdown instead?
-  - answer: 'Aspose offers a 30‑day evaluation license. For production you’ll need
-      a paid license, but the API itself is stable and well‑documented. --- ## Conclusion
-      We’ve just shown you how to **convert HTML to markdown** in Python, leveraging
-      a robust **python html markdown library** and configuring it for **'
+  - answer: Aspose offers a 30‑day evaluation license. For production you’ll need
+      a paid license, but the API itself is stable and well‑documented.
     question: Is there a free tier for Aspose.HTML?
   type: FAQPage
 tags:
@@ -66,10 +64,6 @@ tags:
 title: 使用 Python 將 HTML 轉換為 Markdown – 完整指南
 url: /zh-hant/python/general/convert-html-to-markdown-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python 將 HTML 轉換為 Markdown – 完整指南
 
@@ -100,7 +94,7 @@ url: /zh-hant/python/general/convert-html-to-markdown-with-python-complete-guide
 首先，你需要驅動轉換的 **python html markdown library**。此套件透過 `pip` 發佈，封裝了強大的 Aspose.HTML .NET 引擎。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **此步驟的重要性：** 若沒有此函式庫，你必須自行編寫 HTML 解析器，既容易出錯又耗時。Aspose 內建處理嵌套表格、內嵌樣式與不完整標籤等邊緣案例。
@@ -293,8 +287,3 @@ A: Aspose 提供 30 天的評估授權。正式環境需購買授權，但 API �
 - [Markdown 轉 HTML（Java） - 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [在 Aspose.HTML for Java 中將 HTML 轉換為 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 將 HTML 轉換為 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

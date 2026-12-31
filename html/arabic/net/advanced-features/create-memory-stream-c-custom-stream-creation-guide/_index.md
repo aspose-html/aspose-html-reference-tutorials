@@ -23,10 +23,6 @@ title: إنشاء تدفق الذاكرة C# – دليل إنشاء تدفق م
 url: /ar/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تدفق الذاكرة c# – دليل إنشاء تدفق مخصص
 
 هل احتجت يومًا إلى **إنشاء تدفق الذاكرة c#** لكنك لم تكن متأكدًا أي واجهة برمجة تطبيقات تختار؟ لست وحدك. في العديد من المشاريع القديمة ستجد `IOutputStorage`، بينما تفضّل القواعد الحديثة `ResourceHandler`. على أي حال، الهدف هو نفسه: إنتاج `Stream` يمكن لإطار عملك استهلاكه.
@@ -151,8 +147,6 @@ public class MyHandler : ResourceHandler
 
 ## توضيح الصورة
 
-![مخطط يوضح عملية إنشاء تدفق الذاكرة c#](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* مخطط يوضح عملية إنشاء تدفق الذاكرة c#
 
 ## مثال كامل قابل للتنفيذ
@@ -256,8 +250,3 @@ Hello from async API!
 ## الخلاصة
 
 لقد غطينا للتو **إنشاء تدفق الذاكرة c#** من كل زاوية قد تصادفها في الواقع. الآن تعرف **كيفية إنشاء تدفق** باستخدام نمط `IOutputStorage` القديم وفئة `ResourceHandler` الحديثة، بالإضافة إلى أنك رأيت نصائح عملية لـ **كيفية التعامل مع الموارد** بمسؤولية وتوسيع النمط باستخدام **إنشاء تدفق مخصص** للملفات الكبيرة أو السيناريوهات غير المتزامنة. Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

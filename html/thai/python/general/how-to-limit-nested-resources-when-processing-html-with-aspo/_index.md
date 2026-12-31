@@ -59,10 +59,6 @@ title: วิธีจำกัดทรัพยากรซ้อนเมื�
 url: /th/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดทรัพยากรที่ซ้อนกันเมื่อประมวลผล HTML ด้วย Aspose.HTML สำหรับ Python
 
 หากคุณต้องการ **จำกัดทรัพยากรที่ซ้อนกัน** ระหว่างการเรนเดอร์หรือแปลง HTML คู่มือนี้จะแสดงขั้นตอนที่แน่นอนในการกำหนดค่า Aspose.HTML สำหรับ Python การควบคุมความลึกของการจัดการทรัพยากรช่วยป้องกันการทำซ้ำอย่างไม่สิ้นสุดเมื่อหน้าเว็บมีหลายชั้นของ CSS, JavaScript หรือการอ้างอิงรูปภาพ
@@ -95,7 +91,7 @@ Aspose.HTML มีคลาส `ResourceHandlingOptions` ซึ่งมีค�
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -235,8 +231,3 @@ load_options.network_options = network_opts
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

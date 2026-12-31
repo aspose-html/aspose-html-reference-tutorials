@@ -33,10 +33,6 @@ title: SVG 파일 로드 파이썬 – 내보내기, 삽입 및 변환 완전 �
 url: /ko/python/general/load-svg-file-python-complete-guide-to-export-embed-convert/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG 파일 로드 파이썬 – 내보내기, 삽입 및 변환 완전 가이드
 
 SVG 파일을 **파이썬에서 로드**하고 유용하게 활용하는 방법이 궁금하신가요? 여러분만 그런 것이 아닙니다—개발자들은 스크립트에 SVG를 불러오고, 수정하거나, 래스터 이미지로 변환해야 할 때가 많습니다. 이번 튜토리얼에서는 바로 그 과정을 단계별로 살펴보고, **HTML에서 SVG 내보내기**, **HTML에 SVG 삽입**, **HTML을 SVG로 변환**, 그리고 **SVG를 PNG로 변환**까지 Aspose .HTML 라이브러리를 활용하는 방법을 모두 다룹니다.
@@ -55,7 +51,7 @@ SVG 파일을 **파이썬에서 로드**하고 유용하게 활용하는 방법�
 ### 사전 요구 사항
 
 - Python 3.8 이상
-- `aspose.html` 패키지 (`pip install aspose-html` 로 설치)
+- `aspose.html` 패키지 (`pip install aspose-html-net` 로 설치)
 - 쓰기 가능한 폴더 (코드의 `YOUR_DIRECTORY` 를 실제 경로로 교체)
 
 위 조건을 갖췄다면 바로 시작해 보세요.
@@ -239,8 +235,3 @@ Resized PNG saved.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Convert SVG to XPS in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

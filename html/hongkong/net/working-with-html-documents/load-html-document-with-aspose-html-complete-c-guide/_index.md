@@ -22,10 +22,6 @@ title: 使用 Aspose.HTML 載入 HTML 文件 – 完整 C# 指南
 url: /zh-hant/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 載入 HTML 文件 – 完整 C# 指南
 
 有沒有曾經需要在 .NET 應用程式中 **load HTML document**，卻不確定如何將每個資源——CSS、圖片，甚至嵌入的字型——保持在正確的位置？你並不孤單。在本教學中，我們將逐步說明載入 HTML 文件、使用 **custom resource handler**、嵌入字型、重置記憶體串流，最後呼叫 **aspose html save**，讓輸出可供後續使用。
@@ -219,8 +215,3 @@ Aspose.HTML 支援 TrueType（`.ttf`）與 OpenType（`.otf`）字型。`.woff` 
 - **實作快取層**，針對常用資源進行快取，以減少後續儲存時的 I/O。
 
 歡迎自行實驗、嘗試不同做法，之後再回來參考本指南以快速複習。祝開發順利，願你的 HTML 總是如你所願正確呈現！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

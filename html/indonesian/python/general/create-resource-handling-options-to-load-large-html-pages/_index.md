@@ -35,10 +35,6 @@ title: Buat opsi penanganan sumber daya untuk memuat halaman HTML besar
 url: /id/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat opsi penanganan sumber daya untuk memuat halaman HTML besar
 
 Jika Anda perlu **membuat opsi penanganan sumber daya** untuk file HTML yang sangat besar, panduan ini menunjukkan secara tepat cara menyiapkannya dan kemudian **memuat konten halaman HTML besar** dengan aman. Halaman besar sering berisi skrip, gambar, atau sumber daya eksternal yang bersarang dalam‑dalam yang dapat menyebabkan parser melakukan rekursi tanpa batas. Dengan membatasi kedalaman pemuatan otomatis, Anda menjaga penggunaan memori tetap dapat diprediksi dan menghindari timeout.
@@ -186,8 +182,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Cara Merender HTML – Panduan Lengkap dengan Penangan Sumber Daya Kustom](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Penangan Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Penangan Sumber Daya Kustom di Aspose HTML – Panduan Simpan ke Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách phân tích HTML trong Java – Trích xuất văn bản từ các 
 url: /vi/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Phân Tích HTML trong Java – Trích Xuất Văn Bản từ Bài Viết HTML
 
 Bạn đã bao giờ tự hỏi **cách phân tích HTML** khi cần lấy văn bản thô của bài viết cho một pipeline dữ liệu hoặc kiểm tra nội dung nhanh chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn gặp khó khăn khi đọc một tệp HTML, lấy phần bài viết chính và chuyển nó thành văn bản thuần.  
@@ -245,8 +241,3 @@ Với mẫu này, bạn có thể đưa nội dung bài viết vào chỉ mục 
 Có thêm câu hỏi về **đọc tệp html java** hoặc cần hỗ trợ mở rộng giải pháp? Hãy để lại bình luận bên dưới, và chúc bạn parsing vui vẻ! 
 
 ![Ảnh chụp màn hình console hiển thị văn bản bài viết đã trích xuất – cách phân tích html](/images/parse-html-console.png "Cách phân tích html – ví dụ đầu ra console")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

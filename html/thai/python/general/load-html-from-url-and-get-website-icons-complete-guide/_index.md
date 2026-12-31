@@ -30,10 +30,6 @@ title: โหลด HTML จาก URL และรับไอคอนเว�
 url: /th/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด HTML จาก URL และดึงไอคอนเว็บไซต์ – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **โหลด HTML จาก URL** เพียงเพื่อดึงโลโก้ขนาดเล็กของเว็บไซต์หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างตัวจัดการบุ๊คมาร์ค, แดชบอร์ด SEO, หรือแค่โครงการส่วนตัว การดึงไอคอนเว็บไซต์เป็นส่วนเล็ก ๆ แต่สำคัญของปริศนา
@@ -203,8 +199,3 @@ for site in domains:
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [โหลดเอกสาร HTML จากสตรีมด้วย Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

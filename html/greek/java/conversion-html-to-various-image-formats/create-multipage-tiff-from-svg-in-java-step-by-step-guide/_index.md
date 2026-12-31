@@ -23,10 +23,6 @@ title: Δημιουργία πολυσελιδικού TIFF από SVG σε Java
 url: /el/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πολυσελιδικού TIFF από SVG σε Java – Οδηγός Βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **δημιουργήσετε πολυσελιδικό TIFF** από ένα SVG αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το ακριβές εμπόδιο όταν χρειάζονται ένα εκτυπώσιμο, χωρίς απώλειες έγγραφο που εκτείνεται σε πολλές σελίδες. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από μια πλήρη, έτοιμη προς εκτέλεση λύση που δείχνει **πώς να μετατρέψετε SVG σε TIFF**, πώς να φορτώσετε το έγγραφο SVG σε Java και πώς να ρυθμίσετε την έξοδο ώστε να μπορείτε να **δημιουργήσετε πολυσελιδικά TIFF** αρχεία με συμπίεση LZW.
@@ -161,8 +157,3 @@ public class SvgToMultipageTiff {
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να μετατρέψετε έναν φάκελο SVG σε ένα ενιαίο πολυσελιδικό TIFF, πειραματιστείτε με διαφορετικά σχήματα συμπίεσης ή εξερευνήστε την έξοδο PDF αντικαθιστώντας το `TiffConversionOptions` με `PdfConversionOptions`. Οι ίδιες αρχές ισχύουν, ώστε να αισθάνεστε άνετα να επεκτείνετε αυτό το μοτίβο σε άλλες μορφές.
 
 Έχετε ερωτήσεις ή αντιμετωπίσατε κάποιο ασυνήθιστο σενάριο SVG; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

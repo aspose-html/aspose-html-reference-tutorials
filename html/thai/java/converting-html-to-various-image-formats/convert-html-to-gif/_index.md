@@ -57,10 +57,6 @@ url: /th/java/converting-html-to-various-image-formats/convert-html-to-gif/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง gif จาก html ด้วย Aspose.HTML สำหรับ Java
 
 ## คำตอบอย่างรวดเร็ว
@@ -180,24 +176,17 @@ Aspose.HTML for Java คือไลบรารีที่ทรงพลั�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-30  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ---
-
-{{< blocks/products/products-backtop-button >}}
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การแปลง HTML เป็นรูปแบบภาพต่าง ๆ](/html/java/converting-html-to-various-image-formats/)
 - [HTML เป็น Image Java – แปลง HTML เป็น TIFF ด้วย Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [แปลง Html เป็น Webp คู่มือ Java ฉบับสมบูรณ์ด้วย Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 Converter.convertHTML(document, options, "output.gif");

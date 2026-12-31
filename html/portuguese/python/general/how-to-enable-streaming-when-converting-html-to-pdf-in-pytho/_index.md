@@ -50,10 +50,6 @@ title: Como habilitar streaming ao converter HTML para PDF em Python
 url: /pt/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar streaming ao converter HTML para PDF em Python
 
 Se você precisa **como habilitar streaming** durante uma conversão grande de HTML‑to‑PDF, este guia mostra os passos exatos. Ao habilitar streaming você evita carregar todo o documento na memória, o que é essencial quando você converte HTML para PDF para arquivos grandes.
@@ -217,8 +213,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como converter HTML para PDF em Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Criar pool de threads fixo para conversão paralela de HTML para PDF](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Como habilitar JavaScript no Aspose HTML – Carregar HTML e obter texto](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 'Návod HTML na PDF: Jednořádkový konvertor Aspose'
 url: /cs/java/conversion-html-to-other-formats/html-to-pdf-tutorial-one-line-aspose-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML na PDF tutoriál: Jednořádkový Aspose převodník
 
 Už jste se někdy zamýšleli, jak převést statickou HTML stránku na elegantní PDF, aniž byste museli psát stovky řádků kódu? To je přesně to, co tento **html to pdf tutorial** řeší. Pouhým jedním řádkem v Javě můžete **generate pdf from html** a mít připravený dokument k sdílení na disku.
@@ -223,10 +219,6 @@ public class ConvertHtmlToPdfOneLine {
 PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 ```
 
-![Diagram znázorňující tok od HTML souboru k PDF výstupu v html to pdf tutoriálu](https://example.com/diagram.png "Diagram tutoriálu HTML na PDF")
-
-*Alt text obrázku obsahuje hlavní klíčové slovo, což splňuje SEO.*
-
 ## Závěr
 
 Právě jste dokončili **html to pdf tutorial**, který ukazuje nejjednodušší způsob, jak **generate pdf from html** pomocí **Aspose HTML Converter**. Využitím jednorázové metody `Converter.convert` můžete **convert html file pdf** během několika sekund a nyní rozumíte **how to convert html** s volitelnými vlastními nastaveními.
@@ -242,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Převod HTML na PDF v Javě – konfigurace prostředí v Aspose.HTML](/html/english/java/configuring-environment/)
 - [Převod HTML na PDF – provádění webových požadavků v Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

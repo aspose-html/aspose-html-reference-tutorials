@@ -53,10 +53,6 @@ title: 使用 Java 將 HTML 頁面另存為 PNG – 完整指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/save-html-page-as-png-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將 HTML 頁面儲存為 PNG – 完整指南
 
 有沒有想過如何在不使用無頭瀏覽器的情況下，使用 **Java 將 HTML 頁面儲存為 PNG**？你並不是唯一有此疑問的人。在本教學中，我們將示範如何使用 Aspose.HTML 將網頁渲染為圖像，並且會教你如何 **設定裝置像素比 (device pixel ratio)** 以獲得清晰的手機截圖。完成後，你將精確掌握 **將 HTML 轉換為圖像（Java 方式）**，不再需要猜測。
@@ -238,8 +234,3 @@ document.save("output/full-page.png", opts);
 - [HTML 轉 PNG Java - 使用 Aspose.HTML 轉換 HTML 為 PNG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [如何使用 Aspose 渲染 HTML 為 PNG – 步驟指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

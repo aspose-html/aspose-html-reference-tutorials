@@ -58,10 +58,6 @@ title: Cómo editar SVG – Guía completa de Python para principiantes
 url: /es/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo editar SVG – Guía completa de Python para principiantes
 
 ¿Alguna vez te has preguntado **cómo editar SVG** sin abrir un editor gráfico? Tal vez necesites recolorear un ícono al vuelo o generar un lote de logotipos personalizados para una campaña de marketing. La buena noticia es que puedes hacer todo eso —y más— directamente desde Python. En este tutorial recorreremos la carga de un SVG, el cambio de su color de relleno y exploraremos algunos trucos adicionales para una manipulación robusta de SVG con python.
@@ -279,8 +275,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

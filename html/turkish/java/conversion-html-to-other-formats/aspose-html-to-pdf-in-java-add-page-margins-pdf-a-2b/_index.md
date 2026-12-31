@@ -25,10 +25,6 @@ title: Java'da Aspose HTML'den PDF'ye – Sayfa Kenar Boşluklarını ve PDF/A�
 url: /tr/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf in Java – Sayfa Kenar Boşlukları ve PDF/A‑2b Ekleme
 
 Hiç **aspose html to pdf** yapmanız gerekti ama aynı zamanda arşiv‑düzeyinde PDF/A‑2b uyumluluğu ve eşit kenar boşlukları garantilemeniz gerekti mi? Yalnız değilsiniz. Birçok geliştirici, web içeriğini uzun vadeli stabil PDF'lere dönüştürürken bu soruna takılıyor.  
@@ -188,15 +184,8 @@ Yukarıdakini çalıştırdığınızda *“Conversion completed successfully!�
 
 Bu adımlar, az önce kurduğumuz temelin üzerine inşa edilerek, herhangi bir Java uygulamasından sağlam, standart‑uyumlu belgeler sunmanızı sağlar.
 
-![aspose html to pdf dönüşüm örneği](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf dönüşüm örneği")
-
 *Yukarıdaki ekran görüntüsü, HTML kaynağından oluşturulmuş örnek bir PDF/A‑2b dosyasını, 20 pt kenar boşluklarıyla birlikte göstermektedir.*
 
 ### Özet
 
 **aspose html to pdf** için Java’da **add page margins pdf**, **set pdf page margins** ve **convert html to pdfa** konularını kapsayan eksiksiz, kendi içinde çalışan bir çözüm üzerinden yürüdük. Artık çalıştırılabilir bir sınıfınız, her ayarın neden önemli olduğuna dair net bir anlayışınız ve kodunuzu sürdürülebilir tutmak için bir dizi en iyi uygulama ipucunuz var.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

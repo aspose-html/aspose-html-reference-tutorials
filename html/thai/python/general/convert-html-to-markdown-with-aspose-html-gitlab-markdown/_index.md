@@ -36,10 +36,6 @@ title: แปลง HTML เป็น Markdown ด้วย Aspose.HTML – GitL
 url: /th/python/general/convert-html-to-markdown-with-aspose-html-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown ด้วย Aspose.HTML – GitLab markdown
 
 หากคุณต้องการ **แปลง HTML เป็น markdown** คู่มือนี้จะแสดงวิธีทำด้วย Aspose.HTML ใน Python ตัวอย่างยังสาธิต **GitLab‑flavored markdown**, การเปลี่ยน title ของ HTML และการบันทึกไฟล์ markdown.  
@@ -51,7 +47,7 @@ url: /th/python/general/convert-html-to-markdown-with-aspose-html-gitlab-markdow
 ก่อนเริ่มทำงาน โปรดตรวจสอบว่าคุณมี:
 
 * Python 3.8 หรือใหม่กว่า ที่ติดตั้งแล้ว.  
-* แพ็กเกจ `aspose.html` (`pip install aspose-html`).  
+* แพ็กเกจ `aspose.html` (`pip install aspose-html-net`).  
 * เข้าถึงไฟล์ HTML ที่คุณต้องการประมวลผล.  
 * ความคุ้นเคยพื้นฐานกับ Python และการจัดการ DOM ของ HTML.  
 
@@ -183,8 +179,3 @@ Converter.convert_html(html_doc, markdown_options, output_path)
 - [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ด้วย .NET และ Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: htmlsaveoptions 教程：流式 HTML 保存与导出
 url: /zh/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions 教程 – 流式 HTML 保存与导出
 
 有没有想过如何 **htmlsaveoptions tutorial** 在庞大的 HTML 文件中操作而不耗尽内存？你并不是唯一有此困惑的人。当你需要以流式方式导出 HTML 时，普通的 `save()` 调用可能会在处理 GB 级页面时卡住。  
@@ -59,7 +55,7 @@ url: /zh/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - 安装了 `aspose.html` 包（或任何提供 `HTMLSaveOptions`、`HTMLDocument` 和 `ResourceHandlingOptions` 的库）。使用以下命令安装：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 准备好一个需要处理的大 HTML 文件（示例使用位于 `YOUR_DIRECTORY` 文件夹下的 `input.html`）。  
@@ -205,8 +201,6 @@ python stream_save_example.py
 
 ## 可视化概览
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **htmlsaveoptions tutorial diagram** – 展示了从加载大型 HTML 文件、应用资源处理到流式保存操作的整体流程。
 
 ---
@@ -239,7 +233,6 @@ python stream_save_example.py
 
 祝编码愉快！ 🚀
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展了本教程中展示的技术。每个资源都提供了完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方式。
@@ -247,8 +240,3 @@ python stream_save_example.py
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να επισημάνετε HTML – Αναζήτηση κειμέ
 url: /el/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επισημάνετε HTML – Αναζήτηση Κειμένου & Αντικατάσταση με `<mark>`
 
 Έχετε αναρωτηθεί ποτέ **πώς να επισημάνετε HTML** όταν μια συγκεκριμένη λέξη εμφανίζεται πολλές φορές; Ίσως να δημιουργείτε έναν ιστότοπο τεκμηρίωσης, μια μηχανή blog, ή απλώς χρειάζεστε να τονίσετε ένα εμπορικό όνομα σε μια στατική σελίδα. Τα καλά νέα; Είναι αρκετά απλό μόλις ξέρετε πώς να αναζητήσετε κείμενο σε HTML και να τυλίξετε τα αποτελέσματα με ένα στοιχείο `<mark>`.
@@ -195,8 +191,3 @@ public class HighlightAspose {
 Αυτές οι παραλλαγές θα ενισχύσουν την κατανόησή σας τόσο του Aspose.HTML API όσο και των γενικών προτύπων επεξεργασίας κειμένου.
 
 Αν αντιμετωπίσετε δυσκολίες ή έχετε ιδέες για περαιτέρω βελτιώσεις, αφήστε ένα σχόλιο παρακάτω. Καλή επισήμανση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

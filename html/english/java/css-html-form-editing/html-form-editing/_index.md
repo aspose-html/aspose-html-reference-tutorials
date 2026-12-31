@@ -94,10 +94,6 @@ schemas:
       to diagnose the issue.'
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Submit HTML Form Java – Editing, Submitting, and Checking Form Submission with Aspose.HTML for Java
 
 ## Introduction
@@ -277,11 +273,3 @@ A: `result.isSuccess()` returns `false`; you can retrieve the HTTP status code w
 - [Check Form Submission - HTML Form Editing and Submission with Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automate Aspose HTML Form Filling with Aspose.HTML for Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [CSS and HTML Form Editing with Aspose.HTML for Java](/html/java/css-html-form-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

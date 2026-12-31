@@ -73,10 +73,6 @@ url: /hi/java/converting-between-epub-and-image-formats/convert-epub-to-image-sp
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम पेज डाइमेंशन इमेज के साथ EPUB को इमेज में बदलें
 
 आधुनिक डिजिटल प्रकाशन में, EPUB फ़ाइल को उच्च‑गुणवत्ता वाली इमेज में बदलने की क्षमता आपको थंबनेल, प्रीव्यू और मार्केटिंग एसेट्स के लिए लचीलापन देती है। **Aspose.HTML for Java** इस रूपांतरण को सरल बनाता है, और आप कस्टम पेज डाइमेंशन इमेज सेट करके आउटपुट को सटीक रूप से नियंत्रित कर सकते हैं। यह ट्यूटोरियल आपको पूरी प्रक्रिया—पर्यावरण सेटअप से लेकर अंतिम JPEG या PNG रेंडर करने तक—के माध्यम से ले जाता है, जबकि प्रत्येक सेटिंग के महत्व को समझाता है।
@@ -206,20 +202,12 @@ A: लाइब्रेरी Java 1.7 और बाद के संस्�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-17  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.10  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.HTML for Java के साथ EPUB पेज को इमेज में कैसे बदलें](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [EPUB को BMP और अन्य इमेज में बदलें – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
 - [EPUB से इमेज रूपांतरण के लिए इमेज बैकग्राउंड रंग सेट करें](/html/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

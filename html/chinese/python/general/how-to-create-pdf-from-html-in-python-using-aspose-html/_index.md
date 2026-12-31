@@ -52,10 +52,6 @@ title: 如何使用 Aspose.HTML 在 Python 中将 HTML 转换为 PDF
 url: /zh/python/general/how-to-create-pdf-from-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 Python 中将 HTML 创建为 PDF
 
 如果您需要在 Python 中 **create PDF from HTML**，本指南将准确展示如何操作。您将看到一个完整、可运行的示例，使用仅几行代码即可 **converts HTML to PDF**。
@@ -79,7 +75,7 @@ url: /zh/python/general/how-to-create-pdf-from-html-in-python-using-aspose-html/
 在您能够 **convert HTML to PDF** 之前，需要先获取 Aspose.HTML SDK。该包通过 PyPI 分发，支持 Python 3.7+。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安装程序会拉取所有必需的本机二进制文件，您无需自行编译。如果您在公司代理后工作，请相应地添加 `--proxy` 标志。
@@ -197,7 +193,7 @@ print(f"PDF successfully created at: {pdf_path}")
 """
 Create PDF from HTML in Python using Aspose.HTML.
 This script demonstrates a complete workflow:
-1. Install the SDK (pip install aspose-html)
+1. Install the SDK (pip install aspose-html-net)
 2. Prepare a sample HTML file
 3. Configure PDF save options
 4. Convert the HTML to PDF
@@ -212,7 +208,7 @@ import pathlib, tempfile, sys
 try:
     from aspose.html import Converter, PdfSaveOptions
 except ImportError:
-    print("Aspose.HTML is not installed. Run: pip install aspose-html")
+    print("Aspose.HTML is not installed. Run: pip install aspose-html-net")
     sys.exit(1)
 
 # -------------------------------------------------
@@ -281,8 +277,3 @@ print("Open the file with any PDF viewer to verify the result.")
 - [使用 Aspose.HTML 将 HTML 创建为 PDF – 步骤指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
 - [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整步骤指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

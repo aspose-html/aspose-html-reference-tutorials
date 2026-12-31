@@ -25,10 +25,6 @@ title: Como adicionar um filho no DOM Java – Guia completo do Aspose.HTML
 url: /pt/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Adicionar um Nó Filho no DOM Java – Guia Completo do Aspose.HTML
 
 Já se perguntou **how to append child** nós a um documento HTML usando Java? Talvez você tenha olhado para uma página estática e pensado: “Preciso injetar um `<div>` novo sem reescrever todo o arquivo.” Bem, você não está sozinho. Neste tutorial vamos percorrer um cenário real onde **add div element**, modificamos seu conteúdo com **set inner html**, atribuímos um **set element class**, e até **remove element by id** quando ele não for mais necessário.
@@ -168,8 +164,6 @@ Observe como o `<div class="greeting">` aparece tanto como substituição para `
 
 ## Visão Geral Visual
 
-![exemplo de como adicionar um filho](https://example.com/append-child-diagram.png "Diagrama mostrando como um novo div é adicionado ao body e substitui um elemento antigo"){: alt="exemplo de como adicionar um filho"}
-
 A ilustração acima mapeia cada segmento de código para a árvore DOM resultante, facilitando a visualização de onde os nós são inseridos, substituídos ou removidos.
 
 ## Perguntas Frequentes & Casos de Borda
@@ -210,8 +204,3 @@ Se você está curioso sobre truques DOM mais avançados — como percorrer pais
 ---
 
 Feliz codificação! Sinta‑se à vontade para deixar um comentário se encontrar algum problema, ou compartilhar como personalizou o exemplo para seus próprios projetos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

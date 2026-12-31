@@ -47,10 +47,6 @@ title: Ładowanie HTML z adresu URL w Javie – Kompletny przewodnik z CSS i XPa
 url: /pl/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie HTML z URL w Javie – Kompletny przewodnik z CSS i XPath
 
 Kiedykolwiek potrzebowałeś **załadować HTML z URL** w aplikacji Java i wyciągnąć konkretne linki bez pisania pełnoprawnego web‑crawlera? Nie jesteś sam. Niezależnie od tego, czy tworzysz menedżer pobierania, agregator treści, czy po prostu jesteś ciekawy odwiedzanych stron, możliwość pobrania strony, **przeszukiwania HTML przy użyciu CSS**, a następnie **liczenia węzłów XPath** jest przydatną umiejętnością.
@@ -297,8 +293,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Ładowanie dokumentów HTML ze strumienia przy użyciu Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Ładowanie dokumentów HTML z pliku w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Obsługa zdarzeń ładowania dokumentu w Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

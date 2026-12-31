@@ -25,10 +25,6 @@ title: Como Carregar HTML em Java – Exemplo Completo de Aspose.HTML Assíncron
 url: /pt/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Carregar HTML em Java – Exemplo Completo de Async com Aspose.HTML
 
 Já se perguntou **como carregar HTML** em um programa Java sem abrir um navegador completo? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam avaliar um pequeno script — por exemplo, uma função async que busca dados — dentro de um ambiente headless. A boa notícia? Com Aspose.HTML você pode criar um `HTMLDocument`, alimentá‑lo com uma string e deixar o JavaScript incorporado executar até o fim.  
@@ -247,8 +243,3 @@ You now have a solid foundation to embed mini‑web pages, evaluate client‑sid
 Give those ideas a spin, and you’ll quickly see how versatile this approach is. Got a twist you tried? Drop a comment below—we love hearing how developers push the envelope.
 
 Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

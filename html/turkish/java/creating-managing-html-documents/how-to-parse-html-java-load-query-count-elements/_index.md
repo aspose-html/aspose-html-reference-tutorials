@@ -23,10 +23,6 @@ title: HTML Java Nasıl Ayrıştırılır – Yükleme, Sorgulama ve Eleman Saym
 url: /tr/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Java Nasıl Ayrıştırılır – Dosya Yükleme, Sorgulama ve Eleman Sayma
 
 Ürün verilerini kazımak ya da bir web sayfasını analiz etmek istediğinizde **HTML Java nasıl ayrıştırılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler statik bir HTML dosyasını okuyup sadece istedikleri parçaları çıkarmaya çalışırken sık sık takılıyorlar.  
@@ -172,7 +168,4 @@ Bir sonraki adıma hazır mısınız? XPath ifadesini ürün adlarını çekmek 
 
 Bu rehberi faydalı bulduysanız beğenin, bir ekip arkadaşınızla paylaşın ya da aşağıya kendi kullanım senaryonuzu yorum olarak bırakın. Mutlu ayrıştırmalar!  
 
-![HTML Java nasıl ayrıştırılır örnek](/images/how-to-parse-html-java.png)<!-- alt: html java nasıl ayrıştırılır -->{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+![HTML Java nasıl ayrıştırılır örnek](/images/how-to-parse-html-java.png)<!-- alt: html java nasıl ayrıştırılır -->

@@ -24,10 +24,6 @@ title: Come renderizzare HTML – Guida completa con gestore di risorse personal
 url: /it/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rendere HTML – Guida completa con gestore di risorse personalizzato
 
 Ti sei mai chiesto **come rendere HTML** in una bitmap senza dover gestire un motore di browser da solo? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di uno screenshot rapido di una pagina dinamica per email, report o miniature. La buona notizia? Con Aspose.HTML puoi trasformare qualsiasi stringa HTML in un'immagine—senza interfaccia utente, senza Chrome headless, solo puro codice C#.
@@ -142,8 +138,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 You’ll get a `demo.png` that looks roughly like:
 
-![esempio di output di come rendere html](https://example.com/assets/render-html-output.png "esempio di output di come rendere html")
-
 *Testo alternativo:* **esempio di output di come rendere html** – una piccola bitmap che mostra lo snippet HTML renderizzato.
 
 ## Conversione da HTML a Immagine – Problemi comuni e consigli
@@ -213,8 +207,3 @@ Abbiamo coperto **come rendere HTML** in una bitmap interamente in memoria, espl
 Pronto per il passo successivo? Prova a sostituire l'output PNG con un JPEG, sperimenta con diverse dimensioni di pagina, o collega il gestore a un livello di cache così i rendering ripetuti sono istantanei. Il cielo è il limite quando controlli ogni risorsa da solo.
 
 Hai domande o un caso d'uso interessante da condividere? Lascia un commento qui sotto, e buona renderizzazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

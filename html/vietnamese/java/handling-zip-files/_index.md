@@ -40,10 +40,6 @@ url: /vi/java/handling-zip-files/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa tệp khỏi zip bằng Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -123,15 +119,8 @@ A: Hoạt động được thực hiện trong bộ nhớ và chỉ ghi lại c�
 **Kiểm tra với:** Aspose.HTML for Java 24.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [ZIP Archive Message Handler trong Aspose.HTML cho Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Đọc mục ZIP Java – ZIP Handler trong Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Chuyển ZIP sang PDF với Aspose.HTML cho Java](/html/java/message-handling-networking/zip-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

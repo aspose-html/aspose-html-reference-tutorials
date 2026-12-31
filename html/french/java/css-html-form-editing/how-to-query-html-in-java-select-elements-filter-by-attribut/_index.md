@@ -25,10 +25,6 @@ title: Comment interroger le HTML en Java – Sélectionner des éléments, filt
 url: /fr/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment interroger le HTML en Java – Guide complet
 
 Vous vous êtes déjà demandé **comment interroger le HTML** lorsque vous devez extraire des données d’une page statique ? Peut‑être que vous créez un outil de suivi des prix ou que vous récupérez des listes de produits pour un catalogue. Dans les deux cas, vous découvrirez rapidement que sélectionner les bons nœuds et extraire leur texte est le cœur du travail.  
@@ -201,8 +197,3 @@ Exécutez le code, ajustez le sélecteur pour qu’il corresponde à votre propr
 ![exemple de requête html](/images/query-html-example.png "exemple de requête html")
 
 *L'image montre la sortie console du programme, illustrant les titres de produits et les prix extraits.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

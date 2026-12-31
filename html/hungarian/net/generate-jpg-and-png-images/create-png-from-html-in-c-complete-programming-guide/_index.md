@@ -24,10 +24,6 @@ title: PNG készítése HTML-ből C#-ban – Teljes programozási útmutató
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML-ből C#‑ban – Teljes programozási útmutató
 
 Volt már szükséged **PNG létrehozására HTML‑ből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. A .NET világban a legmegbízhatóbb megoldás ma az Aspose.HTML, amely néhány sor kóddal lehetővé teszi a **HTML PNG‑re renderelését**.  
@@ -205,8 +201,3 @@ class Program
 ```
 
 Futtasd a programot, és a konzol üzenetben láthatod, hogy a fájl létrejött. Nyisd meg az `output.png`‑t, és ellenőrizd a félkövér szöveget – voilà, most **HTML‑t mentettél PNG‑ként**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

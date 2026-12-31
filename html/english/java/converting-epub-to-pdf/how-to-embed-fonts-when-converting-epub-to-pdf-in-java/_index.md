@@ -20,10 +20,6 @@ title: Set PDF Page Size & Embed Fonts for EPUB to PDF in Java
 url: /java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set PDF Page Size & Embed Fonts for EPUB to PDF in Java
 
 If you need to **set PDF page size** while you **convert EPUB to PDF** and guarantee that the resulting document looks exactly like the source, you’re in the right place. In this tutorial we’ll walk through a complete, production‑ready Java example that shows how to **embed fonts pdf**, choose a **custom pdf page size**, and run the conversion with Aspose.HTML. By the end you’ll have a ready‑to‑run program that produces a faithful PDF every time.
@@ -210,17 +206,8 @@ Next steps? Try different page formats like **A4** or a custom 6×9 size, explor
 
 Happy coding, and may your PDFs always look exactly as you intended! 
 
-![How to embed fonts in PDF conversion](https://example.com/images/embed-fonts.png "How to embed fonts in PDF conversion")
-
 ---
 
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.HTML for Java 23.10  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

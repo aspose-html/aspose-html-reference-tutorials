@@ -31,10 +31,6 @@ title: Jak używać SaveOptions w Pythonie – przycinanie stron HTML
 url: /pl/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać SaveOptions w Pythonie – przycinanie stron HTML
 
 Zastanawiałeś się kiedyś **jak używać SaveOptions**, aby zmniejszyć ogromny plik HTML bez psucia czegokolwiek? Nie jesteś jedyny. Kiedy pobierasz stronę, która zawiera dziesiątki zagnieżdżonych zasobów — myśl o CSS, JS lub nawet innych fragmentach HTML — Twój wynik może wymknąć się spod kontroli.  
@@ -194,8 +190,6 @@ Uruchom skrypt, wskaż `INPUT` na dowolny złożony plik HTML i otrzymasz lżejs
 
 Poniżej znajduje się szybki diagram ilustrujący przepływ — od załadowania dokumentu, przez obsługę zasobów, po zapis przyciętego wyniku.
 
-![przykład użycia saveoptions](https://example.com/placeholder.png "Diagram pokazujący, jak używać SaveOptions do przycinania stron HTML")
-
 *Tekst alternatywny:* **przykład użycia saveoptions** – pokazuje trzyetapowy proces ładowania, konfigurowania i zapisywania dokumentu HTML.
 
 ---
@@ -234,8 +228,3 @@ Wypróbuj go, eksperymentuj z różnymi wartościami `max_handling_depth` i pozw
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak renderować HTML jako PNG – Kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Jak spakować HTML w C# – Zapisz HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση γι
 url: /el/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το antialiasing για την απόδοση εικόνας HTML σε C#
 
 Αν χρειάζεστε **πώς να ενεργοποιήσετε το antialiasing** κατά τη μετατροπή περιεχομένου ιστού σε bitmap, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Η απόδοση εικόνας υψηλής ποιότητας είναι σημαντική όταν δημιουργείτε μικρογραφίες, PDF ή στιγμιότυπα οθόνης που πρέπει να φαίνονται καθαρά σε οποιαδήποτε οθόνη. Στο τέλος αυτού του οδηγού θα μπορείτε να αποδίδετε HTML σε εικόνα με ομαλές άκρες και χωρίς σκαλιστά τεχνουργήματα.
@@ -224,7 +220,7 @@ class Program
         using var bitmap = new Bitmap(outputPath);
         Console.WriteLine($"Width: {bitmap.Width}px, Height: {bitmap.Height}px");
         Console.Write
-
+```
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
@@ -233,8 +229,3 @@ class Program
 - [Πώς να αποδώσετε html σε εικόνα με C# – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML σε Εικόνα Tutorial – Απόδοση HTML σε PNG σε C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

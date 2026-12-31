@@ -58,10 +58,6 @@ title: HTML elem azonosítójának lekérése Pythonban – Teljes útmutató
 url: /hu/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML elem ID lekérése Pythonban – Teljes útmutató
 
 Valaha szükséged volt **HTML elem ID lekérésére Pythonban**, de nem tudtad, hogyan töltsd be a nyers bájtokat dokumentumként? Ebben az útmutatóban megmutatjuk, hogyan **alakítsd át a bájtokat HTML‑é**, **szerezd meg az elemet ID alapján**, és **jelenítsd meg az HTML elemet** az Aspose.HTML könyvtár segítségével.  
@@ -76,7 +72,7 @@ Ha már valaha másoltál egy HTML részletet egy API válaszból vagy egy fájl
 
 **Előfeltételek**  
 - Python 3.8+ telepítve a gépeden.  
-- Az `aspose-html` csomag (telepítés: `pip install aspose-html`).  
+- Az `aspose-html` csomag (telepítés: `pip install aspose-html-net`).  
 - Alapvető HTML struktúra ismerete – semmi bonyolult, csak címkék és ID‑k.
 
 Ha kényelmesen használod a terminált és tudsz `pip`‑et futtatni, már készen állsz. Merüljünk el.
@@ -254,8 +250,3 @@ Van egy makacs HTML‑részlet, amit nem tudsz feldolgozni? Írj egy megjegyzés
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

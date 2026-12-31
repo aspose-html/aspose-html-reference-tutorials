@@ -29,10 +29,6 @@ title: تحويل HTML إلى PNG في بايثون – دليل حفظ البث
 url: /ar/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PNG في بايثون – دليل الحفظ المتدفق الكامل
 
 هل تساءلت يومًا **عن كيفية تحويل HTML إلى PNG في بايثون** دون إنشاء ملف مؤقت على القرص؟ في هذا الدرس سنرشدك خطوة بخطوة إلى **تحويل HTML إلى PNG** باستخدام ميزة الحفظ المتدفق، بحيث يمكنك **كتابة PNG إلى ملف** بسرعة وبشكل نظيف. سواء كنت تحول صفحة تقرير ضخمة إلى صورة أو تحتاج إلى صورة مصغرة لمعاينة ويب، فإن التقنية تعمل مع أي حجم مستند HTML.
@@ -56,7 +52,7 @@ url: /ar/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 قبل أن نتمكن من **تحويل HTML إلى PNG**، نحتاج إلى مكتبة تفهم عرض HTML وتستطيع إخراج صور نقطية. في هذا المثال سنستخدم **Aspose.HTML for Python via .NET**، التي توفر فئة `Converter` مع دعم مدمج للحفظ المتدفق.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة محترف:** إذا كنت تعمل في بيئة محدودة (مثل AWS Lambda)، فكر في استخدام صورة Docker خفيفة تحتوي مسبقًا على الاعتمادات الأصلية. سيوفر لك ذلك عناء التعامل مع أخطاء وقت التشغيل لاحقًا.
@@ -220,8 +216,3 @@ file YOUR_DIRECTORY/huge-page.png
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

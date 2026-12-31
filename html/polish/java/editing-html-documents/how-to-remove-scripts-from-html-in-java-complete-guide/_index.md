@@ -23,10 +23,6 @@ title: Jak usunąć skrypty z HTML w Javie – Kompletny przewodnik
 url: /pl/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć skrypty z HTML w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak usunąć skrypty** z pobranej strony? Może pobierasz dane dla agregatora wiadomości lub potrzebujesz czystej kopii witryny do analizy offline. Dobra wiadomość jest taka, że kilkoma liniami Javy i biblioteką Aspose.HTML możesz usunąć JavaScript z HTML, wczytać HTML z URL i przejść przez każdy węzeł w NodeList, nie psując struktury dokumentu.
@@ -177,8 +173,3 @@ Omówiliśmy **jak usunąć skrypty** z dokumentu HTML przy użyciu Javy, pokaza
 Gotowy na kolejny wyzwanie? Spróbuj rozszerzyć przykład o usuwanie inline'owych obsługiwaczy zdarzeń lub połącz go z białą listą dozwolonych znaczników dla pełnej sanitizacji HTML. Nie ma granic, a Ty masz solidne fundamenty, na których możesz budować.
 
 Miłego kodowania i niech Twój HTML zawsze pozostaje wolny od skryptów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

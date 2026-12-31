@@ -41,10 +41,6 @@ title: How to embed images in HTML‑to‑Markdown conversion
 url: /python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed images in HTML‑to‑Markdown conversion
 
 Ever wondered **how to embed images** when you need to turn a web page into clean Markdown? You're not the only one. Many developers hit a wall when the generated Markdown contains broken image links instead of the pictures themselves.  
@@ -60,7 +56,7 @@ In this tutorial we’ll walk through a complete, runnable solution that **conve
 Before we dive in, make sure you have:
 
 - Python 3.8 or newer installed.
-- An active Aspose.HTML for Python license (or a free trial). You can install the package via `pip install aspose-html`.
+- An active Aspose.HTML for Python license (or a free trial). You can install the package via `pip install aspose-html-net`.
 - A sample HTML file that contains at least one `<img>` tag (we’ll call it `page-with-images.html`).
 - Basic familiarity with Python scripts and virtual environments.
 
@@ -87,7 +83,7 @@ Each step is broken down in its own section, complete with code and explanation.
 First, install the library if you haven’t already:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv .venv`) to keep your dependencies isolated. It prevents version clashes with other projects.
@@ -183,25 +179,19 @@ Below is the complete, self‑contained script that incorporates every step disc
 Complete script: how to embed images during HTML‑to‑Markdown conversion (Python)
 
 Prerequisites:
-- pip install aspose-html
+- pip install aspose-html-net
 - Valid Aspose.HTML license (or use the free trial)
 """
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, ResourceHandlingOptions
 
 def convert_html_to_markdown_with_images(html
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

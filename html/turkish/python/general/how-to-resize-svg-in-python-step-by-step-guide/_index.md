@@ -43,10 +43,6 @@ title: Python'da SVG'yi Yeniden Boyutlandırma – Adım Adım Rehber
 url: /tr/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da SVG Yeniden Boyutlandırma – Tam Kılavuz
 
 Hiç **SVG'yi yeniden boyutlandırmanın** bir grafik editörü açmadan nasıl yapılacağını merak ettiniz mi? Belki bir web banner'ı için 200 px genişliğinde bir logoya ihtiyacınız var ya da bir mobil uygulama için onlarca ikonu hazırlıyorsunuz. İyi haber: Bunu tamamen Python ile yapabilirsiniz—Photoshop, Inkscape UI'si yok, sadece birkaç satır kod.
@@ -244,8 +240,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

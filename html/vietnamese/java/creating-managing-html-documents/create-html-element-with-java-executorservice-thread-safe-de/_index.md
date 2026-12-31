@@ -24,10 +24,6 @@ title: Tạo phần tử HTML với Java ExecutorService – Demo an toàn đa l
 url: /vi/java/creating-managing-html-documents/create-html-element-with-java-executorservice-thread-safe-de/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần tử HTML với Java ExecutorService – Demo An toàn luồng
 
 Bạn đã bao giờ cần **create HTML element** từ Java trong khi nhiều luồng đang làm việc trên cùng một tài liệu chưa? Bạn không phải là người duy nhất bối rối về thread‑safety khi nói đến việc thao tác DOM. Tin tốt là thư viện Aspose.HTML thực hiện phần lớn công việc cho bạn, cho phép bạn tập trung vào logic thay vì lo lắng về race conditions.
@@ -199,8 +195,3 @@ Chúng tôi vừa trình bày cách **create HTML element** trong Java bằng c�
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đoạn văn bằng một cấu trúc phức tạp hơn (ví dụ, một `<div>` có các `<span>` lồng nhau), hoặc thử nghiệm với một pool lớn hơn để xem hiệu năng tăng như thế nào. Bạn cũng có thể tích hợp mẫu này vào một dịch vụ web chỉnh sửa mẫu ngay lập tức—chỉ cần nhớ kiểm soát kích thước pool.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy bấm thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các biến thể của bạn. Chúc lập trình vui vẻ, và tận hưởng việc xây dựng các trình tạo HTML an toàn luồng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

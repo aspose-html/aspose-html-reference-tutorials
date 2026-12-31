@@ -22,10 +22,6 @@ title: JavaでHTMLをPDFに変換する – 完全ガイド
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをPDFに変換する – 完全ガイド
 
 Javaで**HTMLをPDFに変換**したいですか？ここが正解です。このチュートリアルでは、Aspose.HTML ライブラリを使用して HTML を PDF に変換する手順を解説し、**JavaScript PDF の有効化**、**高解像度 PDF の生成**、**PDF DPI の調整**、そして**均一なページ余白**の適用方法も、すべて単一の実行しやすいサンプルで紹介します。
@@ -161,8 +157,6 @@ public class ConvertHtmlToPdfWithOptions {
 - 300 DPI 設定により、テキストと画像が鮮明に表示されます。  
 - 余白が全側面で同一になるため、文書がすっきりとしたプロフェッショナルな外観になります。
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *上のスクリーンショットはコードで生成されたサンプル PDF を示しています—均一な余白と鮮明なレンダリングに注目してください。*
 
 ## よくある質問とエッジケース
@@ -190,8 +184,3 @@ Aspose.HTML は、ソースファイルの場所を基準に相対 URL を解決
 次は何をすべきでしょうか？印刷品質向上のために DPI を 600 に変更したり、横向きレイアウトを試したり、Aspose の `PdfDocument` クラスを使って複数の HTML ファイルを 1 つの PDF に連結したりしてみてください。このライブラリはバッチ処理、透かし付与、さらにはデジタル署名にも対応できる柔軟性があります。
 
 問題が発生した場合は、Aspose.HTML の JAR が使用している JDK バージョンと一致しているか、HTML ファイルとそのリソースにアクセスできるかを再確認してください。コーディングを楽しんで、PDF が常に思い通りにレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

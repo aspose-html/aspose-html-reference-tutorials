@@ -62,10 +62,6 @@ title: Paragraafstijl wijzigen in C# – Complete Aspose.HTML-gids
 url: /nl/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragraafstijl wijzigen in C# – Complete Aspose.HTML-gids
 
 Heb je ooit **paragraafstijl wijzigen** in een C#-applicatie nodig gehad, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst met Aspose.HTML werken. Het goede nieuws is dat je met een paar regels code HTML vanuit een string kunt laden, een element op id kunt ophalen, en **HTML-element** attributen in een handomdraai kunt **wijzigen**.
@@ -251,8 +247,6 @@ Probeer ze uit, en je zult snel zien hoe flexibel Aspose.HTML kan zijn voor elke
 
 Veel plezier met coderen! 🚀
 
-![Voorbeeld van gestylede alinea – paragraafstijl wijzigen](https://example.com/images/change-paragraph-style.png "voorbeeld van paragraafstijl wijzigen")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -260,8 +254,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML laden via URL in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [HTML laden via een externe server in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [HTML‑documenten asynchroon laden in .NET met Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

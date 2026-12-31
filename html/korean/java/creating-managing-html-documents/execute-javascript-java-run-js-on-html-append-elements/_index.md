@@ -23,10 +23,6 @@ title: JavaScript 실행 – HTML에서 JS 실행 및 요소 추가
 url: /ko/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Execute JavaScript Java – Run JS on HTML & Append Elements
 
 브라우저를 실행하지 않고 **execute JavaScript Java** 를 수행하는 방법이 궁금하셨나요? HTML 보고서를 즉석에서 수정해야 하거나, Java 백엔드에서 `<p>` 태그를 프로그래밍적으로 추가하고 싶을 때가 있을 겁니다. 좋은 소식은 Node.js 같은 무거운 엔진이 필요 없다는 점입니다—Aspose.HTML 은 `HTMLDocument` 에 직접 JavaScript 를 실행할 수 있는 가벼운 `ScriptEngine` 을 제공합니다.  
@@ -199,8 +195,6 @@ CSS 레이아웃 계산이나 실제 렌더링이 필요하면 여전히 실제 
 
 ## Visual Overview
 
-![Execute JavaScript Java workflow diagram](https://example.com/execute-js-java.png "Execute JavaScript Java diagram showing document load → script engine → DOM modification → output")
-
 *이미지 대체 텍스트:* *execute javascript java diagram illustrating the steps to run JavaScript on HTML and append an element to the body.*
 
 ## Conclusion
@@ -210,8 +204,3 @@ CSS 레이아웃 계산이나 실제 렌더링이 필요하면 여전히 실제 
 더 나아가고 싶다면 원격 URL을 로드하거나 CSS 클래스를 조작하고, 전체 외부 스크립트 파일을 평가해 보세요. 로드 → 바인드 → 평가 → 검증이라는 동일한 패턴이 DOM 중심 자동화 작업에 언제든 도움이 될 것입니다.
 
 **run js from java** 에 대해 더 궁금한 점이 있거나 확장 방법이 필요하면 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

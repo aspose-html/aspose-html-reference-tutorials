@@ -22,10 +22,6 @@ title: Render HTML di Java – Panduan Lengkap Menunggu Pemuatan Halaman & Query
 url: /id/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML di Java – Panduan Lengkap
 
 Pernahkah Anda perlu **render HTML di Java** tetapi halaman terus‑menerus memuat karena skrip async? Anda bukan satu‑satunya yang mengalami hal itu. Situs modern mengandalkan `async/await`, panggilan fetch, dan templating sisi klien, sehingga `HttpURLConnection` biasa hanya memberi Anda kerangka, bukan DOM akhir yang sebenarnya Anda butuhkan.
@@ -161,8 +157,3 @@ Apa selanjutnya? Anda dapat:
 Silakan bereksperimen dengan selector berbeda, menangkap screenshot (`htmlDoc.save("page.png")`), atau bahkan menyuntikkan JavaScript Anda sendiri sebelum memanggil `waitForLoad()`. Kemungkinannya seluas web itu sendiri.
 
 Punya pertanyaan atau menemukan bug yang aneh? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

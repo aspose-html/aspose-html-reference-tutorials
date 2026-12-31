@@ -61,17 +61,11 @@ title: Wie man Aspose für die HTML‑zu‑PDF-Konvertierung verwendet – Volls
 url: /de/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose für die HTML‑zu‑PDF‑Konvertierung verwendet – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Aspose** einsetzt, wenn Sie einen sperrigen HTML‑Report in ein schlankes PDF verwandeln müssen? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie **HTML zu PDF konvertieren** wollen, ohne den Speicher zu sprengen, besonders wenn die Quelldatei mehrere Megabyte groß ist.  
 
 In diesem Tutorial gehen wir Schritt für Schritt durch ein praktisches Beispiel, das Ihnen genau zeigt, **wie man Aspose** verwendet, um **HTML als PDF zu speichern**, das Streaming zu aktivieren und zu prüfen, ob das Ergebnis korrekt aussieht. Am Ende haben Sie ein wiederverwendbares Snippet, das Sie in jedes Python‑Projekt einbinden können.
-
-![Ablauf der Aspose-Konvertierung](placeholder-image.png)
 
 ## Was diese Anleitung abdeckt
 
@@ -88,7 +82,7 @@ Keine externe Dokumentation nötig – alles, was Sie brauchen, finden Sie hier.
 | Anforderung | Warum das wichtig ist |
 |-------------|-----------------------|
 | Python 3.8+ | Die Aspose.HTML‑Wheels zielen auf 3.8 und neuer. |
-| `aspose.html`‑Paket (`pip install aspose-html`) | Die Kernbibliothek, die die schwere Arbeit übernimmt. |
+| `aspose.html`‑Paket (`pip install aspose-html-net`) | Die Kernbibliothek, die die schwere Arbeit übernimmt. |
 | Eine gültige HTML‑Datei (`huge_report.html`) | Die Quelle, die Sie konvertieren werden. |
 | Schreibrechte für den Ausgabepfad | Benötigt für **HTML als PDF speichern**. |
 
@@ -99,7 +93,7 @@ Wenn Sie diese Punkte bereits abgehakt haben, großartig – dann legen wir los.
 Zuerst müssen Sie die Bibliothek in Ihrer virtuellen Umgebung haben. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Nach der Installation importieren Sie die Klassen, mit denen Sie arbeiten werden:
@@ -277,14 +271,8 @@ Zum Zeitpunkt dieses Schreibens ist **wie man Streaming aktiviert** spezifisch f
 
 Passen Sie den Code gern an, fügen Sie Logging hinzu oder integrieren Sie ihn in einen Web‑Service, der HTML‑Uploads entgegennimmt.
 
-
 ## Verwandte Tutorials
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

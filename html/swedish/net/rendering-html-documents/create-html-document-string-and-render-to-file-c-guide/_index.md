@@ -23,10 +23,6 @@ title: Skapa HTML-dokumentsträng och rendera till fil – C#-guide
 url: /sv/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-dokumentsträng och rendera till fil – C#-guide
 
 Har du någonsin behövt **create html document string** i farten och undrat hur du får en riktig fil av den? Du är inte ensam. I många web‑automatiserings‑ eller rapportgenereringsscenario börjar du med en liten HTML‑snutt, sedan måste du **render html to file** så att webbläsare, e‑postklienter eller nedströms tjänster kan använda den.  
@@ -275,8 +271,3 @@ Att öppna `result.html` i någon webbläsare visar den stylade rubriken, paragr
 ## Slutsats
 
 Du vet nu **how to create html document string**, mata in den i Aspose.HTML, och **render html to file** samtidigt som CSS och bilder bevaras. Handledningen täckte allt från the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

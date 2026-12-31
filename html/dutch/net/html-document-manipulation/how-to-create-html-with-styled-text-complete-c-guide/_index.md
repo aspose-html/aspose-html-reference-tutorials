@@ -24,10 +24,6 @@ title: Hoe HTML met opgemaakte tekst te maken – Complete C#‑gids
 url: /nl/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML met Opgemaakte Tekst te Maken – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je HTML kunt maken** vanuit C# zonder te worstelen met string‑concatenatie? Je bent niet de enige. In veel projecten moet je een klein fragment markup genereren — misschien een e‑mailbody of een dynamisch rapport — terwijl je de opmaak schoon en onderhoudbaar houdt. Het goede nieuws? Met Aspose.HTML kun je dit programmatisch doen, en je ziet precies **hoe je lettertype**‑instellingen toepast, **tekst vet cursief stijlt**, en **een alinea‑element toevoegt** zonder je IDE te verlaten.
@@ -235,8 +231,3 @@ Probeer het, wijzig de lettertype‑familie, experimenteer met andere `WebFontSt
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="hoe html te maken screenshot"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

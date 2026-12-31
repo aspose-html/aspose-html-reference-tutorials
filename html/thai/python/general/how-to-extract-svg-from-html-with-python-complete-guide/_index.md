@@ -43,10 +43,6 @@ title: วิธีดึง SVG จาก HTML ด้วย Python – คู�
 url: /th/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึง SVG จาก HTML ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีดึง SVG** จากหน้า HTML ที่รกๆ โดยไม่ต้องบิดหัวไหม? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังสร้างเว็บ‑สครัปเปอร์, pipeline ด้านดีไซน์, หรือแค่ต้องการส่งออกไอคอนเป็นชุด, การรู้ **วิธีดึง SVG** เป็นเทคนิคที่ช่วยประหยัดเวลาและลดความยุ่งยาก
@@ -60,7 +56,7 @@ url: /th/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ก่อนที่เราจะลงมือทำ, ตรวจสอบให้แน่ใจว่าคุณมี:
 
 * Python 3.8+ (โค้ดใช้ f‑strings, ดังนั้น 3.6+ เป็นขั้นต่ำที่ต้องมี)
-* `pip install aspose-html` – ไลบรารีเชิงพาณิชย์ที่ใช้สำหรับการพาร์ส HTML
+* `pip install aspose-html-net` – ไลบรารีเชิงพาณิชย์ที่ใช้สำหรับการพาร์ส HTML
 * โฟลเดอร์ที่มีไฟล์ `input.html` ซึ่งบรรจุ SVG ที่คุณต้องการดึงออก
 * สิทธิ์การเขียนในไดเรกทอรีผลลัพธ์ (เราจะเรียกมันว่า `YOUR_DIRECTORY`)
 
@@ -266,8 +262,3 @@ print("\n✅ Extraction complete. Check the", OUTPUT_DIR, "folder for your SVGs.
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

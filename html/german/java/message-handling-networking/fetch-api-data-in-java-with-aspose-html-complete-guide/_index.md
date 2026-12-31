@@ -47,10 +47,6 @@ title: API-Daten in Java mit Aspose.HTML abrufen – Komplettanleitung
 url: /de/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # API-Daten in Java mit Aspose.HTML – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **API-Daten abruft** in Java, ohne den Komfort Ihrer IDE zu verlassen? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie einen entfernten Dienst von einer von Aspose.HTML gerenderten HTML‑Seite aus aufrufen und das Ergebnis zurück nach Java holen müssen.  
@@ -106,8 +102,6 @@ Zuerst erstellen Sie eine minimale HTML‑Datei, die die async‑Funktion hostet
 ```
 
 Speichern Sie diese Datei an einem erreichbaren Ort, z. B. `C:/temp/async-page.html`. Der Pfad wird im Java‑Code verwendet.
-
-![Beispiel für das Abrufen von API-Daten](https://example.com/fetch-api-data.png "Beispiel für das Abrufen von API-Daten")
 
 *Bildbeschreibung: Beispiel für das Abrufen von API-Daten, das eine Konsolenausgabe der GitHub‑Sterne zeigt.*
 
@@ -275,8 +269,3 @@ Jeder dieser Schritte baut auf denselben Kernideen auf: **asynchrones JavaScript
 - [Wie man JavaScript in Java ausführt – Komplettanleitung](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Element an Body anhängen mit Aspose.HTML für Java mittels DOM‑Mutation‑Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Wie man Timeout setzt – Netzwerk‑Timeout in Aspose.HTML für Java verwalten](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

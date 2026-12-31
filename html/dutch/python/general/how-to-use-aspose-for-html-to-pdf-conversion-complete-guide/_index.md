@@ -59,17 +59,11 @@ title: Hoe Aspose te gebruiken voor HTML-naar-PDF-conversie – Complete gids
 url: /nl/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose te gebruiken voor HTML naar PDF-conversie – Complete gids
 
 Heb je je ooit afgevraagd **hoe je Aspose kunt gebruiken** wanneer je een omvangrijk HTML‑rapport moet omzetten naar een strak PDF? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan bij het **converteren van HTML naar PDF** zonder het geheugen te overbelasten, vooral wanneer het bronbestand meerdere megabytes groot is.  
 
 In deze tutorial lopen we een hands‑on voorbeeld door dat precies laat zien **hoe je Aspose kunt gebruiken** om **HTML op te slaan als PDF**, streaming in te schakelen en te verifiëren dat de output er goed uitziet. Aan het einde heb je een herbruikbare snippet die je in elk Python‑project kunt plaatsen.
-
-![hoe aspose conversie flow gebruiken](placeholder-image.png)
 
 ## Wat deze gids behandelt
 
@@ -86,7 +80,7 @@ Geen externe documentatie nodig—alles wat je nodig hebt staat hier.
 | Vereiste | Waarom het belangrijk is |
 |----------|--------------------------|
 | Python 3.8+ | De wheels van Aspose.HTML richten zich op 3.8 en nieuwer. |
-| `aspose.html` package (`pip install aspose-html`) | De kernbibliotheek die het zware werk doet. |
+| `aspose.html` package (`pip install aspose-html-net`) | De kernbibliotheek die het zware werk doet. |
 | Een geldig HTML‑bestand (`huge_report.html`) | De bron die je gaat converteren. |
 | Schrijfrechten voor de doelmap | Nodig voor **save HTML as PDF**. |
 
@@ -97,7 +91,7 @@ Als je deze punten al hebt afgevinkt, prima—laten we beginnen.
 Allereerst moet je de bibliotheek in je virtuele omgeving hebben. Open een terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Na installatie importeer je de klassen waarmee je gaat werken:
@@ -275,14 +269,8 @@ Op het moment van schrijven is **hoe streaming in te schakelen** specifiek voor 
 
 Voel je vrij om de code aan te passen, logging toe te voegen of het te integreren in een webservice die HTML‑uploads accepteert.
 
-
 ## Gerelateerde tutorials
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

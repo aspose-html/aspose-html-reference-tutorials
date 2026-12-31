@@ -49,10 +49,6 @@ title: Set Image Width Height When Converting Word to PNG – Full Guide
 url: /net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Image Width Height When Converting Word to PNG – Complete Guide
 
 Ever wondered how to **set image width height** while you **convert Word to PNG**? You're not the only one. Many developers hit a wall when the default export gives a blurry picture or the wrong dimensions, and then they spend hours hunting for a fix that actually works.
@@ -260,14 +256,8 @@ namespace WordToPngDemo
 
 **Run it:** Build the project, place a valid `input.docx` at the path you specified, and execute. You should see a `output.png` exactly **1024 × 768** pixels, rendered with smooth edges.
 
-
 ## Related Tutorials
 
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

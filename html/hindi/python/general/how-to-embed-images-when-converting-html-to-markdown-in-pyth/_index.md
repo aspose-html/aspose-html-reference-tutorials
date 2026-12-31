@@ -62,10 +62,6 @@ title: Python में HTML को Markdown में बदलते समय
 url: /hi/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में परिवर्तित करते समय छवियों को एम्बेड कैसे करें Python में
 
 यदि आपको HTML‑to‑Markdown रूपांतरण के दौरान **छवियों को एम्बेड करने** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान देता है। Aspose.HTML for Python का उपयोग करके आप छवियों को Base‑64 स्ट्रिंग्स के रूप में एम्बेड कर सकते हैं ताकि परिणामी Markdown फ़ाइल में छवियां इनलाइन हों। इससे टूटे हुए लिंक समाप्त होते हैं और दस्तावेज़ पोर्टेबल बन जाता है।
@@ -84,7 +80,7 @@ url: /hi/python/general/how-to-embed-images-when-converting-html-to-markdown-in-
 
 * स्थापित Python 3.8 या नया संस्करण।  
 * एक वैध Aspose.HTML for Python लाइसेंस (मुफ़्त ट्रायल मूल्यांकन के लिए काम करता है)।  
-* आपके वर्चुअल एनवायरनमेंट में `pip install aspose-html` चलाया गया हो।  
+* आपके वर्चुअल एनवायरनमेंट में `pip install aspose-html-net` चलाया गया हो।  
 * एक HTML फ़ाइल (`input.html`) जो स्थानीय या रिमोट छवियों को संदर्भित करती है।
 
 यदि इनमें से कोई भी आइटम गायब है, तो रनटाइम त्रुटियों से बचने के लिए अभी इंस्टॉल करें।
@@ -218,8 +214,3 @@ for filename in os.listdir(input_dir):
 - [HTML को Markdown में परिवर्तित करते समय ऑफ़सेट सेट कैसे करें Java में](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown को HTML में परिवर्तित करें – Java गाइड PDF आउटपुट के साथ](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown से HTML Java - Aspose.HTML के साथ रूपांतरण](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML'yi PDF'ye Dönüştür – Java'da Özel Sayfa Boyutu ve Kenar Boşl
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştür – Java'da Özel Sayfa Boyutu ve Kenar Boşlukları
 
 Hiç **HTML'yi PDF'ye dönüştürmek** ve sayfa boyutlarını nasıl kontrol edeceğinizi merak ettiniz mi? Bu öğreticide, **HTML'yi PDF'ye dönüştürmek** için *özel bir PDF sayfa boyutu* kullanarak, **PDF kenar boşluklarını ayarlamayı** ve hatta Aspose.HTML for Java kullanarak **PDF sayfa genişliğini ayarlamayı** gösteren tam, çalıştırmaya hazır bir çözümü adım adım anlatacağız.
@@ -178,8 +174,6 @@ Oluşan PDF'yi herhangi bir görüntüleyicide (Adobe Reader, Chrome veya işlet
 * İçeriğin etrafında eşit kenar boşlukları.
 * `setMediaType("print")` sayesinde sayfa yazdırılmış gibi CSS uygulanmış.
 
-![HTML'yi PDF'ye Dönüştür örnek çıktısı](https://example.com/convert-html-to-pdf-output.png "HTML'yi PDF'ye dönüştür örnek çıktısı")
-
 *Görsel alt metni SEO için ana anahtar kelimeyi içerir.*
 
 ## Yaygın Kenar Durumları ve Nasıl Ele Alınır
@@ -231,8 +225,3 @@ public class PdfConversionAdvanced {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

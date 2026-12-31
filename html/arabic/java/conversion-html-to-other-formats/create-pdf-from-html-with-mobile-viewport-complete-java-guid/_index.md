@@ -24,10 +24,6 @@ title: إنشاء PDF من HTML مع عرض الجوال – دليل جافا �
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML مع عرض الجوال – دليل Java كامل
 
 هل احتجت يومًا إلى **إنشاء PDF من HTML** لكن الناتج ظهر كصفحة سطح مكتب على شاشة هاتف صغيرة؟ لست وحدك. عندما تقوم بتحويل موقع ويب متجاوب إلى PDF، غالبًا ما يتجاهل عرض المنفذ الافتراضي نقاط التوقف الخاصة بالهواتف المحمولة، مما يتركك مع فوضى مكتظة.  
@@ -239,8 +235,3 @@ Files.list(Paths.get("html_folder"))
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا واضحة على الورق كما هي على شاشة الهاتف! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

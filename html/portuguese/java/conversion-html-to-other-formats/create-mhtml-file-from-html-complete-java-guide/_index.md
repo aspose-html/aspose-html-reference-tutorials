@@ -25,10 +25,6 @@ title: Criar arquivo MHTML a partir de HTML – Guia completo de Java
 url: /pt/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Arquivo MHTML a partir de HTML – Guia Completo em Java
 
 Já precisou **criar arquivo MHTML** a partir de uma página web local, mas não sabia qual API chamar? Você não está sozinho. Em muitas intranets corporativas, arquivar uma página como um único arquivo autônomo é essencial, e a maneira mais fácil é **converter HTML para MHTML** programaticamente.
@@ -246,8 +242,3 @@ A: The library handles files up to several hundred megabytes, but memory consump
 Agora você tem um padrão sólido e pronto para produção para **criar arquivo MHTML** a partir de qualquer fonte HTML usando Java. As etapas — carregar, configurar, salvar e verificar — cobrem todo o ciclo de vida, e o código funciona tanto para extensões `.mhtml` quanto `.mht`, atendendo aos cenários **convert html to mhtml**, **save html as mhtml** e **export html to mht**.
 
 A seguir, você pode
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

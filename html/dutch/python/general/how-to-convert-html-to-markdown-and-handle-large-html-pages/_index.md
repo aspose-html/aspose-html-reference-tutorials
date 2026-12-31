@@ -73,10 +73,6 @@ title: Hoe HTML naar Markdown te converteren en grote HTML-pagina’s te verwerk
 url: /nl/python/general/how-to-convert-html-to-markdown-and-handle-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML naar Markdown te converteren en grote HTML‑pagina’s te verwerken
 
 Als je **HTML naar Markdown wilt converteren**, laat deze gids je een betrouwbare manier zien om dit te doen met Aspose.HTML voor Python. Wanneer het bronbestand een **grote HTML‑pagina** is, houdt dezelfde aanpak het geheugenverbruik laag en voorkomt prestatieknelpunten.
@@ -102,7 +98,7 @@ De tutorial gaat ervan uit dat je Python 3.8+ geïnstalleerd hebt en basiskenn
 Installeer de bibliotheek met:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Convert HTML to Markdown with Aspose.HTML
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

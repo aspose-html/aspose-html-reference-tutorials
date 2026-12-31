@@ -60,10 +60,8 @@ schemas:
   - answer: Replace the first argument with the URL string, e.g., `HtmlConverter.ConvertHtmlToPdf("https://example.com",
       outputPath, pdfOptions);`. The **how to convert html** process stays unchanged.
     question: What if I need to convert a remote URL instead of a local file?
-  - answer: 'Wrap the conversion call in a `foreach` loop. Keep a single `PdfSaveOptions`
-      instance to avoid recreating objects—this improves performance. ## Full Working
-      Example Recap Putting everything together, here’s the complete program you can
-      copy straight into a new console project: ```csharp using System'
+  - answer: Wrap the conversion call in a `foreach` loop. Keep a single `PdfSaveOptions`
+      instance to avoid recreating objects—this improves performance.
     question: Can I convert multiple HTML files in a batch?
   type: FAQPage
 tags:
@@ -74,10 +72,6 @@ tags:
 title: Wie man Antialiasing in der Aspose HTML‑zu‑PDF‑Konvertierung (C#) aktiviert
 url: /de/net/html-extensions-and-conversions/how-to-enable-antialiasing-in-aspose-html-to-pdf-conversion/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man Antialiasing bei der Aspose HTML‑zu‑PDF‑Konvertierung (C#) aktiviert
 
@@ -272,8 +266,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML zu PDF mit Aspose.HTML – Vollständiger Manipulationsleitfaden](/html/english/)
 - [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Wie man Aspose.HTML verwendet, um Schriftarten für HTML‑zu‑PDF in Java zu konfigurieren](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

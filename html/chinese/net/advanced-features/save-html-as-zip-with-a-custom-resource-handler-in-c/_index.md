@@ -50,10 +50,6 @@ title: 在 C# 中使用自定义资源处理程序将 HTML 保存为 ZIP
 url: /zh/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用自定义资源处理程序将 HTML 保存为 ZIP
 
 如果您需要在 **将 HTML 保存为 ZIP** 的同时控制链接资源的存储方式，本指南提供完整的解决方案。您将学习如何创建自定义资源处理程序、配置 Aspose.HTML 保存选项，并生成包含 HTML 文件及其资产的可移植 ZIP 存档。
@@ -308,8 +304,3 @@ HTML saved as ZIP at: C:\path\to\YOUR_DIRECTORY\output.zip
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

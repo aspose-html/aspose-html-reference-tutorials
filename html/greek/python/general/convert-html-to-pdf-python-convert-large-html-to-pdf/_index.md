@@ -46,10 +46,6 @@ title: μετατροπή html σε pdf python – μετατροπή μεγάλ
 url: /el/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to pdf python – πλήρης οδηγός
 
 Αν χρειάζεστε **convert html to pdf python** για μια διαδικτυακή αναφορά ή τιμολόγιο, αυτός ο οδηγός σας δείχνει πώς να το κάνετε με το Aspose.HTML. Όταν το πηγαίο έγγραφο περιέχει πολλούς ένθετους πόρους, θα μάθετε επίσης πώς να **convert large html to pdf** χωρίς να εξαντλήσετε τη μνήμη ή να φτάσετε τα όρια επανάληψης.
@@ -62,7 +58,7 @@ url: /el/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 - Εγκατεστημένο Python 3.8 ή νεότερο  
 - Ένα ενεργό license του Aspose.HTML for Python (ή δωρεάν δοκιμή)  
-- Το πακέτο `aspose-html` εγκατεστημένο (`pip install aspose-html`)  
+- Το πακέτο `aspose-html` εγκατεστημένο (`pip install aspose-html-net`)  
 - Έναν φάκελο που περιέχει το αρχείο HTML που θέλετε να μετατρέψετε (π.χ., `big.html`)  
 
 Αυτές οι απαιτήσεις διασφαλίζουν ότι ο κώδικας λειτουργεί σε Windows, macOS ή Linux χωρίς πρόσθετη διαμόρφωση.
@@ -73,7 +69,7 @@ url: /el/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -266,8 +262,3 @@ if __name__ == "__main__":
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)  
 - [Πώς να μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

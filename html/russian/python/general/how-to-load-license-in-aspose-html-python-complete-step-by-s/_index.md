@@ -43,10 +43,6 @@ title: Как загрузить лицензию в Aspose.HTML Python – По
 url: /ru/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить лицензию в Aspose.HTML Python – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом **как загрузить лицензию** в Aspose.HTML для Python, не перебирая бесконечные документы? Вы не одиноки. Во многих проектах шаг лицензирования выглядит как черный ящик, но как только вы освоите его, ваш код сможет полностью использовать мощные возможности Aspose по конвертации HTML‑в‑PDF, преобразованию изображений и рендерингу.
@@ -59,7 +55,7 @@ url: /ru/python/general/how-to-load-license-in-aspose-html-python-complete-step-
 
 ## Что вам понадобится
 
-- **Aspose.HTML for Python via .NET** установлен (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** установлен (`pip install aspose-html-net`).  
 - Действительный **файл лицензии Aspose.HTML** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (та же версия, которую вы используете в проекте).  
 - Доступ к установке переменных окружения в вашей ОС (Windows, macOS или Linux).  
@@ -235,14 +231,8 @@ License validation error: System.IO.FileNotFoundException: Could not find file '
 
 ![как загрузить лицензию в Aspose.HTML Python иллюстрация](image.png "как загрузить лицензию в Aspose.HTML Python пример")
 
-
 ## Связанные руководства
 
 - [Применить лицензирование по метрам в .NET с Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Загрузить HTML по URL в .NET с Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Как отрендерить HTML в PNG с Aspose – Полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

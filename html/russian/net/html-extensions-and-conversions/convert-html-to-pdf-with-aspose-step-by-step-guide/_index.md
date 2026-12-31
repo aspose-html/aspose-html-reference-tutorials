@@ -23,10 +23,6 @@ title: Конвертировать HTML в PDF с помощью Aspose – п
 url: /ru/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация HTML в PDF с помощью Aspose – Полный программный walkthrough
 
 Когда‑то вам нужно **конвертировать HTML в PDF**, но вы не знали, какая библиотека обеспечит чёткий, читаемый текст? Вы не одиноки. Многие разработчики сталкиваются с размытым выводом, когда исходный HTML содержит крошечные шрифты или сложные макеты. Хорошая новость в том, что Aspose.HTML делает весь процесс простым, и вы даже можете настроить рендеринг, чтобы **повысить чёткость текста в PDF**.
@@ -224,8 +220,3 @@ foreach (var file in htmlFiles)
 Готовы к следующему шагу? Попробуйте добавить водяной знак, поэкспериментировать с заголовками/колонтитулами страниц или встроить пользовательские шрифты. API Aspose богато, а шаблоны, изученные здесь, пригодятся во всех этих сценариях.
 
 Если этот гид оказался полезным, поставьте звёздочку на GitHub, поделитесь им с коллегами или оставьте комментарий со своими советами. Приятного кодинга и наслаждайтесь кристально‑чёткими PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

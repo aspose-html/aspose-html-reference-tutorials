@@ -31,10 +31,8 @@ schemas:
   - answer: 'Set the background color to transparent in `ImageConversionOptions`:
       ```java conversionOptions.setBackgroundColor(java.awt.Color.TRANSPARENT); ```'
     question: What if I need a transparent background for PNG?
-  - answer: 'Aspose offers a 30‑day free trial with full features. For production
-      use, a paid license removes the evaluation watermark. ## Conclusion We’ve covered
-      everything you need to **create PNG from HTML** using Java: adding the Aspose.HTML
-      dependency, configuring a **set custom resolution**, and invoking '
+  - answer: Aspose offers a 30‑day free trial with full features. For production use,
+      a paid license removes the evaluation watermark.
     question: Is there a license‑free version?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: HTML에서 PNG 만들기 – 맞춤 해상도를 포함한 완전한 Java 가이드
 url: /ko/java/conversion-html-to-various-image-formats/create-png-from-html-complete-java-guide-with-custom-resolut/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML에서 PNG 만들기 – 사용자 지정 해상도를 지원하는 완전한 Java 가이드
 
@@ -242,9 +236,6 @@ Java 로 **HTML에서 PNG를 만들**는 데 필요한 모든 과정을 살펴�
 
 코딩 즐겁게 하시고, 진행 중 문제가 생기면 언제든 댓글로 알려 주세요! 
 
-![Diagram showing HTML input → Aspose rendering engine → PNG output (300 DPI)](image-placeholder.png "Create PNG from HTML workflow – high‑resolution conversion")
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색하는 데 도움이 됩니다.
@@ -252,8 +243,3 @@ Java 로 **HTML에서 PNG를 만들**는 데 필요한 모든 과정을 살펴�
 - [HTML to PNG Java - Aspose.HTML 로 HTML을 PNG 로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose.HTML Message Handlers 로 Java 에서 HTML을 PNG 로 변환](/html/english/java/configuring-environment/use-message-handlers/)
 - [svg to png java – Aspose.HTML for Java 로 SVG 를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

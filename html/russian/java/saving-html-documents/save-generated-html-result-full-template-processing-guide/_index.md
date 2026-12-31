@@ -59,10 +59,6 @@ title: Сохранить сгенерированный HTML‑результа
 url: /ru/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить сгенерированный HTML‑результат – Полное руководство по обработке шаблона
 
 Когда‑нибудь задумывались, как **сохранить сгенерированный HTML‑результат** без потери волос? Вы не одиноки. Будь то создание статического генератора сайтов, движка шаблонов для email‑рассылок или просто необходимость вывести данные на красиво оформленную страницу — шаги удивительно просты, как только их разбить на части.
@@ -266,8 +262,3 @@ public class TemplateRunner {
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何使用 Aspose.Html 將 HTML 轉換為 PNG – 一步一步指南
 url: /zh-hant/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Html 將 HTML 轉換為 PNG – 步驟指南
 
 有沒有想過 **如何將 HTML 轉換為位圖檔案**？在本指南中，我們將示範 **如何將 HTML 轉換為 PNG**，使用 Aspose.Html for .NET。無論您是建立報告服務、為電子郵件產生縮圖，或只是需要快速預覽程式碼片段，將 HTML 轉成圖片都是一個方便的技巧。
@@ -127,8 +123,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 執行程式後，您應該會在指定位置找到 `output.png`。開啟它會看到一個 800 × 600 的白色畫布，中央（或依 HTML 設定左對齊）顯示粗體 **Hello**。以下是一個快速的視覺佔位圖：
 
-![如何將 HTML 轉換為 PNG 範例](https://example.com/placeholder.png "使用 Aspose.Html 將 HTML 轉換為 PNG 的範例")
-
 *圖片說明文字*: **如何渲染 HTML** – 由 Aspose.Html 產生的範例 PNG 輸出。
 
 ## Edge Cases & Common Questions
@@ -216,8 +210,3 @@ class Program
 接下來可以嘗試將 PNG 改為 JPEG（若檔案大小是考量），或是調高 DPI 以取得列印品質，甚至將產生的 PNG 輸入 PDF 產生器，完成完整文件工作流程。API 足夠彈性，能因應上述各種情境。
 
 若在使用過程中遇到任何問題——例如缺字型或版面配置異常——歡迎在下方留言。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Aspose.HTML로 HTML을 이미지로 렌더링 – 완전 C# 가이드
 url: /ko/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML로 HTML을 이미지로 렌더링 – 완전한 C# 가이드
 
 .NET 애플리케이션에서 **render html to image** 를 직접 수행하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—많은 개발자들이 복잡한 웹 페이지를 보고서, 썸네일 또는 이메일 미리보기용 PNG 또는 JPEG로 빠르게 변환할 방법을 필요로 합니다. 이 튜토리얼에서는 HTML을 이미지로 렌더링할 뿐만 아니라 **how to convert html to pdf** 를 보여주고, 원본 리소스를 ZIP으로 압축하며, 몇 가지 성능 최적화 팁도 함께 제공하는 전체 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -273,8 +269,3 @@ class ZipResourceHandler : ResourceHandler
 - [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose로 HTML을 PNG로 렌더링 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML을 사용하여 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

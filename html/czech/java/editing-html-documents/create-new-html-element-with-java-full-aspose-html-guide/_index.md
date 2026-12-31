@@ -24,10 +24,6 @@ title: Vytvořte nový HTML prvek v Javě – Kompletní průvodce Aspose.HTML
 url: /cs/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového html elementu v Javě – Kompletní průvodce Aspose.HTML
 
 Už jste se někdy zamýšleli **jak vytvořit nový html element** v Javě, aniž byste se museli potýkat s nízkoúrovňovými parsery? Nejste v tom sami. Mnoho vývojářů potřebuje **modifikovat html pomocí java** za běhu — například při tvorbě e‑mailových šablon, dynamickém generování reportů nebo jednoduchých úpravách obsahu. V tomto tutoriálu načteme HTML soubor, vložíme nový tag `<p>` a výsledek uložíme, vše pomocí Aspose.HTML pro Java.
@@ -209,8 +205,3 @@ Další kroky? Zkuste načíst HTML dokument z URL, manipulovat s více uzly neb
 Máte další otázky? Zanechte komentář, pohrávejte si s kódem a šťastné programování! 
 
 ![create new html element example](image.png "Screenshot showing a new paragraph added to the HTML page – create new html element")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

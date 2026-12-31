@@ -45,10 +45,6 @@ title: HTML Belgesi Yükleme Java – CSS ve XPath Sorgularıyla Tam Kılavuz
 url: /tr/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesi Java Yükleme – CSS ve XPath Sorgularıyla Tam Kılavuz
 
 Hiç **load HTML document java**'yi yüklemeniz gerektiğinde, hem CSS‑selector gücünü hem de XPath esnekliğini sunacak API'nin hangisi olduğunu bilmiyor muydunuz? Yalnız değilsiniz. Birçok projede—kazıyıcılar, rapor oluşturucular veya basit içerik doğrulayıcıları—sorgulayabileceğiniz bir DOM elde etmek ilk büyük engel gibi hissettirir.  
@@ -255,8 +251,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

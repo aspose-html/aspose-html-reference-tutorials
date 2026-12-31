@@ -34,10 +34,6 @@ title: Настройка обработки ресурсов при загру�
 url: /ru/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка обработки ресурсов при загрузке HTML в Python
 
 Если вам необходимо **настроить обработку ресурсов** для конвейера преобразования HTML, это руководство покажет, как сделать это в Python с использованием Aspose.HTML. Вы также узнаете самый надёжный способ **загрузить HTML‑документ в Python**, чтобы ваш код работал безопасно, даже если источник содержит множество внешних ресурсов.
@@ -48,7 +44,7 @@ url: /ru/python/general/configure-resource-handling-while-loading-html-in-python
 
 * Установлен Python 3.8 или новее.  
 * Действующая лицензия Aspose.HTML for Python (или бесплатная пробная версия) — её можно получить на сайте Aspose.  
-* Пакет `aspose-html`, установленный командой `pip install aspose-html`.  
+* Пакет `aspose-html`, установленный командой `pip install aspose-html-net`.  
 * Папка, содержащая файл `input.html`, который вы хотите обработать.
 
 Эти требования минимальны; учебник работает в любой IDE или редакторе, который вы предпочитаете.
@@ -180,8 +176,3 @@ print("HTML processing complete. Output saved to output.html")
 - [Как использовать параметры ресурсов с Aspose.HTML для Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [Как сохранить HTML‑документ с ограничениями ресурсов – Полное руководство по Python](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Как установить max_handling_depth в Aspose.HTML Python – Полное руководство](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

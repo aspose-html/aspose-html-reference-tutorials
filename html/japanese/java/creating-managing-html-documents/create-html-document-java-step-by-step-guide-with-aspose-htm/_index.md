@@ -61,10 +61,6 @@ title: JavaでHTMLドキュメントを作成 – Aspose.HTMLによるステッ�
 url: /ja/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLドキュメント（Java）作成 – 完全プログラミングガイド
 
 最初から **create HTML document Java** を作成する必要があったが、どこから始めればよいか分からなかったことはありませんか？ あなただけではありません。メールテンプレートを生成したり、静的なウェブページをその場で構築したり、レポート出力を自動化したりする場合でも、Javaでプログラム的にHTMLファイルを組み立てる方法を知っていれば、手作業のコピーペーストに費やす時間を何時間も節約できます。
@@ -247,8 +243,3 @@ public class BuildHtmlDocument {
 - [Aspose.HTML for Java で HTML ドキュメントをファイルに保存](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Aspose.HTML for Java で HTML ドキュメントを保存](/html/english/java/saving-html-documents/save-html-document/)
 - [Aspose.HTML for Java で HTML ドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

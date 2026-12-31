@@ -23,10 +23,6 @@ title: JavaでCSSプロパティを取得する方法 – 要素の背景色を�
 url: /ja/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでCSSプロパティを取得する方法 – 要素の背景色を読む
 
 JavaでHTMLファイルを解析するときに、特定の要素の **CSSプロパティを取得する方法** を考えたことはありませんか？WebスクレイパーやPDFコンバータを作っているか、ページを公開する前にスタイリングルールを検証したいだけかもしれません。良いニュースは、ブラウザを起動したりカスタムパーサーを書いたりする必要はなく、Aspose.HTML for Java がその重い作業を代わりにやってくれます。
@@ -252,8 +248,3 @@ public class ComputedStyleDemo {
 特定の要素に対する **CSS プロパティの取得方法** を解説し、**Java で HTML ドキュメントを読み込む** 方法を実演し、**要素の背景色を読む** 方法を示し、さらに `rgb` と十六進形式の両方で **background-color を抽出する Java** 例も紹介しました。この知識があれば、スタイルを自信を持って検査し、デザイン実装を検証したり、CSS 値を下流の処理パイプラインに渡したりできます。
 
 この例に別の応用がありますか？たとえば段落の `color` やボタンの `border` を取得したい場合は、コメントで教えてください。会話を続けましょう。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

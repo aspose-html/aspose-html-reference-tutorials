@@ -57,10 +57,6 @@ title: Hogyan korlátozhatjuk az erőforrásokat az Aspose.HTML Pythonban
 url: /hu/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk az erőforrásokat az Aspose.HTML Pythonban
 
 Valaha is elgondolkodtál azon, **hogyan korlátozzuk az erőforrásokat**, miközben egy óriási HTML fájlt töltünk be? Nem vagy egyedül. Amikor egy oldal tucatnyi képet, szkriptet és stíluslapot ágyaz be, az alapértelmezett betöltő gyorsabban fogyasztja a memóriát, mint egy gyerek a cukorrohamon. A jó hír? Az Aspose.HTML finomhangolt vezérlést biztosít, és ez az útmutató lépésről lépésre megmutatja, **hogyan korlátozzuk az erőforrásokat**.
@@ -74,7 +70,7 @@ Kitérünk arra is, **hogyan állítsuk be a mélységet** az erőforrás‑keze
 - `aspose-html` csomag telepítve:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ha virtuális környezetet használsz (erősen ajánlott), először aktiváld – semmi gond.
@@ -205,8 +201,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

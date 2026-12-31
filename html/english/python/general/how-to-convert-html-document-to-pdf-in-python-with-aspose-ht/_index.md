@@ -49,10 +49,6 @@ title: How to convert HTML document to PDF in Python with Aspose.HTML
 url: /python/general/how-to-convert-html-document-to-pdf-in-python-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert HTML document to PDF in Python with Aspose.HTML
 
 If you need to **convert HTML document to PDF** on a Python backend, this guide shows you the exact steps. You will learn how to **save HTML as PDF Python**‑style, handle local files, and verify the generated output.
@@ -75,7 +71,7 @@ No additional system dependencies are required because the library bundles the r
 Aspose.HTML for Python is distributed as a wheel that wraps the .NET runtime. Install it with `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The command pulls the latest stable version, which supports PDF, PNG, JPEG, and other output formats. After installation, you can import the library in any Python script.
@@ -140,7 +136,7 @@ Below is the complete, runnable program. Save it as `convert_html_to_pdf.py` and
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter
@@ -230,16 +226,9 @@ Each of these topics builds on the core **python html to pdf converter** pattern
 
 By following this tutorial you have learned how to **save HTML as PDF Python** using Aspose.HTML, how to **convert local HTML file to PDF**, and how to **generate PDF from HTML file** reliably. Experiment with the advanced options, and incorporate the script into your automation pipelines for consistent, high‑quality PDF output.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
 - [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

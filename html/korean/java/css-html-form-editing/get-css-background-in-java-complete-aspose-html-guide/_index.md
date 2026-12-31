@@ -31,10 +31,6 @@ title: Java에서 CSS 배경 가져오기 – 완전한 Aspose.HTML 가이드
 url: /ko/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 CSS 배경 가져오기 – Aspose.HTML 완전 가이드
 
 서버 측에서 HTML을 처리하면서 **CSS 배경을 가져와야** 할 때가 있나요? PDF 생성기, 웹 스크래퍼를 만들거나 스타일을 검증하고 싶을 때 말이죠. Java에서는 Aspose.HTML 라이브러리를 사용하면 이 작업이 아주 간단합니다. 이번 튜토리얼에서는 **HTML 문서 Java 로드**, 계산된 스타일 추출, **배경 색상 가져오기**와 **폰트 크기 가져오기**를 몇 줄의 코드로 구현하는 방법을 보여드립니다.
@@ -264,7 +260,6 @@ CSS에서 `rgba`나 다른 단위를 사용하면 출력도 그에 맞게 조정
 
 ---
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하여 더 깊이 있는 API 활용법과 다양한 구현 방식을 소개합니다. 각각 완전한 실행 코드와 단계별 설명을 포함하고 있어 프로젝트에 바로 적용할 수 있습니다.
@@ -272,8 +267,3 @@ CSS에서 `rgba`나 다른 단위를 사용하면 출력도 그에 맞게 조정
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

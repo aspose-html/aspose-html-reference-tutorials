@@ -56,10 +56,6 @@ title: How to create html document and edit its content in Python
 url: /python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create html document and edit its content in Python
 
 If you need to **create html document** from scratch and change its elements programmatically, this guide shows you exactly how. You’ll see a short, runnable script that creates a file, selects a paragraph with a CSS selector, updates the text, and writes the result back to disk.
@@ -226,17 +222,10 @@ You now know how to **create html document**, use a **select element css** query
 
 Next, explore related topics like **how to edit html** using XPath expressions, generating full HTML pages with Jinja2, or automating batch processing of multiple files. Each of those builds on the core steps demonstrated here and expands your toolkit for programmatic HTML manipulation.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

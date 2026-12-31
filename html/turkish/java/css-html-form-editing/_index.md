@@ -7,10 +7,6 @@ weight: 21
 url: /tr/java/css-html-form-editing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.HTML ile CSS ve HTML Form Düzenleme
 
 ## giriiş
@@ -43,11 +39,6 @@ Bu eğitimde, Java kullanarak HTML dosyasını yükleyip CSS seçicileriyle baş
 
 ### [Get Computed Style Java – HTML'den Arka Plan Rengini Çıkar](./get-computed-style-java-extract-background-color-from-html/)
 Aspose.HTML for Java kullanarak bir HTML öğesinin hesaplanmış stilinden arka plan rengini nasıl alacağınızı öğrenin.
-
-
-
-
-
 
 ### [Java'da Elementin Hesaplanmış Stilini Al – Tam Adım‑Adım Kılavuz](./get-element-computed-style-in-java-full-step-by-step-guide/)
 Aspose.HTML for Java kullanarak bir elementin hesaplanmış stilini nasıl alacağınızı adım adım öğrenin.
@@ -132,8 +123,3 @@ Aspose.HTML for Java kullanarak HTML'den CSS stillerini nasıl okuyacağınızı
 
 ### [Java’da CSS’i okuyup bir HTML dosyasından arka plan rengini çıkarmak](./how-to-read-css-and-extract-background-color-from-an-html-fi/)
 Java’da CSS nasıl okunur ve bir öğenin arka plan rengi nasıl çıkarılır. HTML dosyasını nasıl ayrıştırılır, öğenin stilini nasıl alınır ve arka plan rengi nasıl okunur.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

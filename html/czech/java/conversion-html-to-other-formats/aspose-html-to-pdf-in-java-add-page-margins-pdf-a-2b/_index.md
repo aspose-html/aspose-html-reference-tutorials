@@ -24,10 +24,6 @@ title: aspose html na pdf v Javě – Přidat okraje stránky a PDF/A‑2b
 url: /cs/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf v Java – Přidání okrajů stránky a PDF/A‑2b
 
 Už jste někdy potřebovali **aspose html to pdf**, ale zároveň museli zajistit archivní úroveň souladu s PDF/A‑2b a jednotné okraje? Nejste sami. Mnoho vývojářů narazilo na tento konkrétní problém při převodu webového obsahu do dlouhodobě stabilních PDF.  
@@ -189,8 +185,6 @@ Každý z nich staví na základě, který jsme právě položili, a umožní v�
 
 ---
 
-![příklad konverze aspose html do pdf](https://example.com/images/aspose-html-to-pdf.png "příklad konverze aspose html do pdf")
-
 *Snímek obrazovky výše ukazuje ukázkový soubor PDF/A‑2b vygenerovaný z HTML zdroje, kompletní s 20 pt okraji.*
 
 ---
@@ -198,8 +192,3 @@ Každý z nich staví na základě, který jsme právě položili, a umožní v�
 ### Závěr
 
 Prošli jsme kompletním, samostatným řešením pro **aspose html to pdf** v Java, zahrnujícím **add page margins pdf**, **set pdf page margins** a **convert html to pdfa**. Nyní máte spustitelnou třídu, jasné pochopení, proč je každé nastavení důležité, a sadu tipů osvědčených postupů, které udrží váš kód
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

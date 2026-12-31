@@ -24,10 +24,6 @@ title: HTML extraheren uit MHTML – Complete Java‑gids
 url: /nl/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML uit MHTML extraheren – Complete Java-gids
 
 Heb je ooit **HTML uit MHTML moeten extraheren** maar wist je niet waar je moest beginnen? Misschien heb je een gearchiveerde e‑mail (`.mht`) ontvangen en wil je de schone body voor een webpreview, of je bouwt een migratiescript dat legacy‑archieven omzet in moderne HTML‑pagina's. In beide gevallen is het probleem hetzelfde: je hebt een één‑bestand webarchief en je hebt de ruwe HTML‑markup nodig.
@@ -214,8 +210,3 @@ Voel je vrij om de code aan te passen: verwissel `FileInputStream` voor een `Byt
 - Combineer dit met **Apache POI** om de opgeschoonde HTML in Word‑ of PDF‑documenten in te sluiten.
 
 Heb je vragen over een specifiek randgeval of wil je delen hoe je het script hebt uitgebreid? Laat een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

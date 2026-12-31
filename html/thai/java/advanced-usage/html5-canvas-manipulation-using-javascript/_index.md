@@ -48,10 +48,6 @@ url: /th/java/advanced-usage/html5-canvas-manipulation-using-javascript/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง canvas เป็น PDF ด้วย Aspose.HTML for Java
 
 ประสบการณ์เว็บแบบโต้ตอบมักพึ่งพาองค์ประกอบ **Canvas** ของ HTML5 การวาดกราฟิกด้วย JavaScript ทำให้คุณสามารถสร้างแผนภูมิ ลายเซ็น หรือภาพประกอบแบบกำหนดเองโดยตรงในเบราว์เซอร์ ในหลายกรณีคุณจะต้อง **แปลง canvas เป็น PDF** เพื่อให้กราฟิกสามารถพิมพ์ เก็บเป็นเอกสาร หรือแชร์ได้ บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนการแปลงโดยใช้ JavaScript ร่วมกับ Aspose.HTML for Java ครอบคลุมการสร้าง canvas, การวาดข้อความ, การบันทึกไฟล์ HTML, และการส่งออกเป็นเอกสาร PDF
@@ -185,19 +181,12 @@ A: เอกสารอ้างอิง API เต็มรูปแบบม
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-03  
+**ทดสอบด้วย:** Aspose.HTML for Java 24.11  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [เรนเดอร์ HTML เป็น PDF: การจัดการ Canvas ด้วย Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-code/)
 - [สร้าง PDF จาก Canvas ด้วย Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [วิธีวาด Gradient บน Canvas ด้วย Aspose.HTML for Java](/html/java/html5-canvas-rendering/advanced-canvas-rendering-context/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

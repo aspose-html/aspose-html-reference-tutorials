@@ -24,10 +24,6 @@ title: Executar JavaScript a partir do Java – Definir User-Agent personalizado
 url: /pt/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Execute JavaScript a partir de Java – Defina um User-Agent Personalizado com Aspose.HTML
 
 Já precisou **executar JavaScript a partir de Java** enquanto finge que é um navegador real? Talvez você esteja raspando um site que bloqueia agentes desconhecidos, ou simplesmente queira testar um script sem abrir o Chrome. Neste tutorial mostraremos exatamente como fazer isso, e também abordaremos **como definir o user-agent** para que o servidor remoto pense que está lidando com um navegador desktop comum.
@@ -238,8 +234,6 @@ Execute‑a, observe o console, e você terá **executado JavaScript a partir de
 
 ## ## Ilustração da Imagem
 
-![Execute JavaScript a partir de Java com exemplo de user-agent personalizado](https://example.com/images/run-js-from-java.png "Execute JavaScript a partir de Java com exemplo de user-agent personalizado")
-
 *O diagrama mostra o fluxo: Java → Aspose.HTML `Window` → Execução de JavaScript → Resultado.*
 
 ---
@@ -258,8 +252,3 @@ Cada um desses tópicos se baseia na fundação que estabelecemos aqui: **run ja
 ## ## Conclusão
 
 Percorremos um exemplo completo e executável que mostra como **executar JavaScript a partir de Java**, definir um user‑agent personalizado e **configurar completamente as definições da janela** para **simular navegador java**. A abordagem é leve
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

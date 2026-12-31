@@ -49,10 +49,6 @@ title: Cách tạo sandbox java – hướng dẫn đầy đủ
 url: /vi/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo sandbox java – hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tạo sandbox java** để render nội dung web không đáng tin cậy trong Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một môi trường an toàn nơi HTML có thể được render mà không gây rủi ro cho hệ thống chủ, và Aspose.HTML Sandbox giúp việc này trở nên dễ dàng. Trong hướng dẫn này, chúng ta sẽ đi qua việc thiết lập kích thước màn hình, tắt truy cập mạng, tải tài liệu HTML, và cuối cùng render nó — tất cả trong một môi trường sandbox.
@@ -242,11 +238,3 @@ A: Có — Aspose.HTML yêu cầu giấy phép hợp lệ cho các triển khai 
 - [Cách sử dụng Sandbox cho Html sang Pdf Java Hướng dẫn từng bước](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Tạo Aspose Html Sandbox Hướng dẫn Java đầy đủ](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Cách tạo Sandbox trong Java Hướng dẫn đầy đủ](/html/java/configuring-environment/how-to-create-sandbox-in-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

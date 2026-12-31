@@ -53,10 +53,6 @@ title: Cara mengaktifkan antialiasing saat merender HTML ke PNG
 url: /id/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengaktifkan antialiasing saat merender HTML ke PNG
 
 Jika Anda perlu **cara mengaktifkan antialiasing** saat mengonversi halaman web ke file bitmap, panduan ini menunjukkan langkah‑langkah tepatnya. Pada akhir tutorial Anda akan dapat **merender HTML ke PNG**, menerapkan gaya font tebal‑dan‑miring, dan menghasilkan gambar berkualitas tinggi dari dokumen HTML apa pun.
@@ -236,8 +232,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Cara Merender HTML ke PNG – Panduan Langkah‑per‑Langkah Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [Cara Mengatur DPI Saat Mengonversi HTML ke PNG – Panduan Lengkap](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

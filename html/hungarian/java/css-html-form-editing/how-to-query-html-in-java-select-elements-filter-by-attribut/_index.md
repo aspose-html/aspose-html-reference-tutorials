@@ -25,10 +25,6 @@ title: HTML lekérdezése Java-ban – Elemek kiválasztása, attribútum szerin
 url: /hu/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kérdezzünk le HTML-t Java-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan kérdezzünk le HTML-t**, amikor egy statikus oldalról kell adatot kinyerni? Lehet, hogy árfigyelő eszközt építesz, vagy terméklistákat gyűjtesz egy katalógushoz. Bármelyik esetben hamar rájössz, hogy a megfelelő csomópontok kiválasztása és a szövegük kinyerése a feladat lényege.  
@@ -185,8 +181,3 @@ Futtasd a kódot, finomítsd a szelektort a saját jelölőnyelvedhez, és figye
 ![hogyan kérdezzünk le html példa](/images/query-html-example.png "hogyan kérdezzünk le html példa")
 
 *Az kép a program konzolkimenetét mutatja, bemutatva a kinyert termékcímeket és árakat.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

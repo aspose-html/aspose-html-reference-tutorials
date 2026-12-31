@@ -52,10 +52,6 @@ title: Java'da PDF'ye Yazı Tipi Gömme – Tam Rehber
 url: /tr/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da PDF’ye Yazı Tipi Gömme – Tam Kılavuz
 
 Her makinede belgelerinizin aynı göründüğünden emin olmak için **PDF’ye yazı tipi nasıl gömülür** diye merak ettiniz mi? Java kodu yazıyor ve HTML raporlarını şık PDF’lere dönüştürmeniz gerekiyorsa doğru yerdesiniz. Bu öğreticide ayrıca **HTML to PDF Java** dönüşümünü, doğru sayfa boyutlarını seçmeyi ve çıktı PDF/A‑1b uyumlu hâle getirmeyi Aspose.HTML ile nasıl yapacağınızı göstereceğiz.
@@ -193,8 +189,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve benzer
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

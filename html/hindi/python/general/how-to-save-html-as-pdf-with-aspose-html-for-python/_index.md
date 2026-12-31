@@ -58,10 +58,6 @@ title: Aspose.HTML for Python के साथ HTML को PDF में कै�
 url: /hi/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python के साथ HTML को PDF के रूप में सहेजें
 
 यदि आपको भारी ब्राउज़र स्थापित किए बिना **HTML को PDF के रूप में सहेजना** है, तो Aspose.HTML for Python हल्का, सर्वर‑साइड समाधान प्रदान करता है। चाहे स्रोत फ़ाइल एक साधारण वेब पेज हो या कई मेगाबाइट का बड़ा दस्तावेज़, आप कुछ लाइनों के कोड में इसे PDF में बदल सकते हैं और मेमोरी उपयोग को नियंत्रित कर सकते हैं।
@@ -72,7 +68,7 @@ url: /hi/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 
 * Python 3.8 या उससे नया स्थापित हो।
 * एक सक्रिय Aspose.HTML for Python लाइसेंस (या एक अस्थायी इवैल्यूएशन की)।
-* `aspose-html` पैकेज `pip install aspose-html` के माध्यम से स्थापित हो।
+* `aspose-html` पैकेज `pip install aspose-html-net` के माध्यम से स्थापित हो।
 * वह स्थानीय HTML फ़ाइल जिसकी आप रूपांतरण करना चाहते हैं (ट्यूटोरियल में `huge.html` को प्लेसहोल्डर के रूप में उपयोग किया गया है)।
 
 > **प्रो टिप:** पाथ हैंडलिंग को सरल बनाने के लिए HTML फ़ाइल और आउटपुट PDF को एक ही डायरेक्टरी में रखें, विशेषकर बड़े फ़ाइलों का परीक्षण करते समय।
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
 - [HTML को PDF में बदलने का तरीका Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

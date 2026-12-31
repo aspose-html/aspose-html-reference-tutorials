@@ -35,10 +35,6 @@ title: Hogyan korlátozhatjuk az erőforrásokat HTML-ből PDF-re konvertálásk
 url: /hu/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk az erőforrásokat HTML‑PDF konvertáláskor Pythonban
 
 Ha **hogyan korlátozzuk az erőforrásokat** egy HTML‑to‑PDF átalakítás során, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Az erőforrás‑kezelés konfigurálásával megakadályozhatja a mély linkek lekérését, nagy képek letöltését vagy a végtelen szkript végrehajtást, ami a konverziót gyors és kiszámítható módon tartja.
@@ -56,7 +52,7 @@ Ezeknek a feltételeknek a telepítése biztosítja, hogy a kód további konfig
 ## 1. lépés: Az Aspose.HTML csomag telepítése
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Az `aspose-html` csomag biztosítja a dokumentumok betöltéséhez, konfigurálásához és mentéséhez használt osztályokat. Egyszeri telepítése kielégíti a későbbi importálásokat.
@@ -139,7 +135,7 @@ Nyissa meg a `big_page.pdf`‑et bármely PDF‑olvasóban. Látnia kell az ered
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -199,8 +195,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

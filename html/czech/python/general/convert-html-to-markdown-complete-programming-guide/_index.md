@@ -49,10 +49,8 @@ schemas:
   - answer: Absolutely. Wrap the `convert_html_to_markdown` call in a loop that iterates
       over `os.listdir()` and filters for `.html` extensions.
     question: Can I convert a whole folder of HTML files at once?
-  - answer: 'Set `resource_opts.embed_images = False`. The converter will emit standard
-      markdown image links pointing to the original files. ## Wrap‑Up We’ve just covered
-      **how to convert HTML to markdown** using Aspose.HTML for Python, and we’ve
-      shown the exact steps to **embed images in markdown** so your docu'
+  - answer: Set `resource_opts.embed_images = False`. The converter will emit standard
+      markdown image links pointing to the original files.
     question: What if I need to keep the original image files instead of embedding
       them?
   type: FAQPage
@@ -64,10 +62,6 @@ tags:
 title: Převod HTML na Markdown – Kompletní programovací průvodce
 url: /cs/python/general/convert-html-to-markdown-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Převod HTML na Markdown – Kompletní programovací průvodce
 
@@ -85,7 +79,7 @@ Dobrá zpráva? S několika řádky Pythonu a Aspose.HTML můžete převést lib
 Pokud je už máte, skvělé. Pokud ne, otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ten jediný příkaz stáhne knihovnu **Aspose.HTML for Python via .NET**, která provádí těžkou práci na pozadí.
@@ -271,14 +265,8 @@ Vyzkoušejte to, dolaďte možnosti podle svého projektu a nechte vložené obr
 
 ![Příklad převodu HTML na Markdown](/images/convert-html-to-markdown.png "Screenshot zobrazující výsledek konverze s vloženými obrázky")
 
-
 ## Související tutoriály
 
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Python'da HTML'yi Markdown'a dönüştürürken resimleri nasıl gömebil
 url: /tr/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'a Dönüştürürken Görüntüleri Nasıl Gömülür (Python)
 
 HTML‑to‑Markdown dönüşümü sırasında **görüntüleri nasıl gömeceğinizi** öğrenmek istiyorsanız, bu rehber size tamamen çalıştırılabilir bir çözüm sunar. Aspose.HTML for Python kullanarak görüntüleri Base‑64 dizeleri olarak gömebilir ve ortaya çıkan Markdown dosyasının görüntüleri satır içi (inline) içermesini sağlayabilirsiniz. Bu sayede kırık bağlantılar ortadan kalkar ve belge taşınabilir hâle gelir.
@@ -84,7 +80,7 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.  
 * Geçerli bir Aspose.HTML for Python lisansı (ücretsiz deneme sürümü değerlendirme için yeterlidir).  
-* Sanal ortamınızda `pip install aspose-html` komutunu çalıştırmış olun.  
+* Sanal ortamınızda `pip install aspose-html-net` komutunu çalıştırmış olun.  
 * Yerel veya uzak görüntülere referans veren bir HTML dosyası (`input.html`).
 
 Bu öğelerden herhangi biri eksikse, çalışma zamanı hatalarını önlemek için şimdi kurun.
@@ -218,8 +214,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

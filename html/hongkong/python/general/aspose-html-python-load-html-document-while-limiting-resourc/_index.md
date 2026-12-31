@@ -33,10 +33,6 @@ title: Aspose HTML Python：載入 HTML 文件，同時限制資源
 url: /zh-hant/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python：載入 HTML 文件同時限制資源
 
 如果你需要 **load an HTML document with Aspose HTML Python**，本指南會提供一個完整、可直接執行的解決方案。你將會看到如何設定程式庫，使嵌套資源在達到指定深度後停止，從而 **prevents infinite recursion** 當頁面重複引用自身時。
@@ -58,7 +54,7 @@ url: /zh-hant/python/general/aspose-html-python-load-html-document-while-limitin
 
 | 需求 | 滿足方式 |
 |------|----------|
-| Aspose.HTML for Python 套件 | `pip install aspose-html` |
+| Aspose.HTML for Python 套件 | `pip install aspose-html-net` |
 | 有效授權檔案（評估用可選） | 將 `Aspose.Total.lic` 放在專案根目錄，或以程式方式設定授權。 |
 | 測試用的 HTML 檔案 | 在可參考的資料夾中儲存簡單的 `input.html`，例如 `./samples/input.html`。 |
 | 基本的 Python 知識 | 本教學假設你可以從命令列執行腳本。 |
@@ -172,8 +168,3 @@ Number of processed resources: 4
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

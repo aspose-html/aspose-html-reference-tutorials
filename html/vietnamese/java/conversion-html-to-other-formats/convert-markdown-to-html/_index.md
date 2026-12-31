@@ -23,10 +23,6 @@ url: /vi/java/conversion-html-to-other-formats/convert-markdown-to-html/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Chuyển đổi markdown sang html java với Aspose.HTML cho Java  
 
 ## Giới thiệu  
@@ -145,18 +141,12 @@ Trong tutorial này, chúng tôi đã bao phủ mọi thứ bạn cần để **
 
 ---  
 
-**Last Updated:** 2026-07-28  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-28  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)  
 - [Chuyển đổi HTML sang XPS với Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)  
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/java/saving-html-documents/convert-html-to-markdown/)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< blocks/products/products-backtop-button >}}  
-{{< /blocks/products/pf/main-wrap-class >}}

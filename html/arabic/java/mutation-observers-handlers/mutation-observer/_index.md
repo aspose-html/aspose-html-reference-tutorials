@@ -58,10 +58,6 @@ url: /ar/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند HTML Java باستخدام Aspose.HTML – مراقب التحولات المتقدم
 
 ## مقدمة
@@ -195,9 +191,9 @@ A: يمكنك الاطلاع على [Aspose Documentation](https://reference.asp
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-07-04  
+**تم الاختبار مع:** Aspose.HTML for Java 24.10  
+**المؤلف:** Aspose
 
 ```java
 System.out.println("Waiting for mutation. Press any key to continue...");
@@ -209,11 +205,3 @@ System.in.read();
 - [إضافة عنصر إلى الجسم باستخدام Aspose.HTML for Java مع مراقب تحولات DOM](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [إنشاء مستندات HTML من سلسلة في Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

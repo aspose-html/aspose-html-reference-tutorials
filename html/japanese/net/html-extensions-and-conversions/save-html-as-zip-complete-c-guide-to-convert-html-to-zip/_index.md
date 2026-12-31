@@ -20,10 +20,6 @@ title: HTMLをZIPとして保存 – HTMLをZIPに変換する完全なC#ガイ�
 url: /ja/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を ZIP として保存 – HTML を ZIP に変換する完全 C# ガイド
 
 Ever needed to **save HTML as ZIP** but weren’t sure which API calls to chain together? You’re not alone. Many developers hit a wall when they want to bundle an HTML page together with its CSS, images, and fonts into a single archive—especially when they want the whole thing to stay in memory until they decide what to do with it.  
@@ -280,23 +276,24 @@ public class MyResourceHandler : ResourceHandler
 
 ---
 
-## Frequently Asked Questions (FAQ)
-
 ## よくある質問 (FAQ)
 
 **Q: Does this work with large HTML pages?**  
+
 **Q: 大きな HTML ページでも動作しますか？**  
 
 A: Absolutely. `MemoryStream` expands as needed, but for multi‑megabyte pages you might want to stream directly to a `FileStream` to avoid high memory pressure. Just change `HandleResource` to return `File.Create(Path.Combine("temp", info.FileName))`.  
 A: もちろんです。`MemoryStream` は必要に応じて拡張しますが、数メガバイト規模のページの場合、メモリ負荷を抑えるために直接 `FileStream` にストリームする方が良いかもしれません。`HandleResource` を `File.Create(Path.Combine("temp", info.FileName))` を返すように変更すれば実現できます。  
 
 **Q: Can I encrypt the ZIP?**  
+
 **Q: ZIP を暗号化できますか？**  
 
 A: Aspose.HTML doesn’t provide built‑in encryption, but after you retrieve the `MemoryStream` you can feed it to `System.IO.Compression.ZipArchive` with a password, or use a third‑party library like SharpZipLib.  
 A: Aspose.HTML には組み込みの暗号化機能はありませんが、`MemoryStream` を取得した後、`System.IO.Compression.ZipArchive` にパスワードを設定して渡すか、SharpZipLib のようなサードパーティライブラリを使用して暗号化できます。  
 
 **Q: What about relative URLs inside the HTML?**  
+
 **Q: HTML 内の相対 URL はどう扱いますか？**  
 
 A: The second argument to `HTMLDocument` (`"."`) tells Aspose.HTML to resolve relative paths against the current directory. If your resources live elsewhere, pass the appropriate base path or a custom `UriResolver`.  
@@ -319,10 +316,3 @@ Feel free to experiment: swap `MemoryStream` for a cloud storage stream, add pas
 Got more questions about custom resource handling or other Aspose.HTML features? Drop a comment below, and happy coding!  
 
 カスタム リソース ハンドリングや他の Aspose.HTML 機能についてさらに質問がありますか？下のコメント欄に書き込んでください。コーディングを楽しんで！  
-
-![HTML ソースからメモリ内 ZIP アーカイブへのフローを示す図](placeholder.png "HTML を ZIP として保存 の例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

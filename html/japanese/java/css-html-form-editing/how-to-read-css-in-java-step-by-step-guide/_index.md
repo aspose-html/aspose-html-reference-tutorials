@@ -22,10 +22,6 @@ title: JavaでCSSを読み込む方法 – ステップバイステップガイ�
 url: /ja/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでCSSを読む方法 – 完全プログラミングガイド
 
 Ever wondered **how to read css** from an HTML file while you’re writing Java code? You’re not the only one—developers often hit a wall when they need both the raw style you wrote and the final computed value after the cascade runs.  
@@ -61,8 +57,6 @@ If you haven’t added Aspose.HTML to your project yet, drop the following Maven
 Now, let’s dive in.
 
 さあ、始めましょう。
-
-![CSS読み取りスクリーンショット](https://example.com/placeholder.png "JavaでCSSを読む例")
 
 ## JavaでCSS値を読む方法
 
@@ -305,8 +299,3 @@ All of these ideas build on the core concepts we covered: **load html document j
 *Happy coding! If you ran into any quirks while figuring out **how to read css**, drop a comment below and we’ll troubleshoot together.*
 
 *ハッピーコーディング！ **how to read css** を試す際に何か問題があれば、下にコメントを残してください。一緒にトラブルシューティングします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

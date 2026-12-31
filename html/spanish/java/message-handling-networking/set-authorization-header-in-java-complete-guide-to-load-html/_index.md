@@ -26,10 +26,6 @@ title: Establecer encabezado de autorización en Java – Guía completa para ca
 url: /es/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer encabezado de autorización – Cargar HTML desde URL con Aspose.HTML
 
 ¿Alguna vez necesitaste **establecer el encabezado de autorización** al obtener una página web protegida en Java? Tal vez estés obteniendo un informe de una API interna, o raspando un panel que solo tu token de servicio puede desbloquear. La buena noticia es que no tienes que armar código de bajo nivel con `HttpURLConnection`. Con Aspose.HTML puedes adjuntar encabezados HTTP personalizados—*incluido* el importante encabezado `Authorization`—directamente al cargador de documentos.
@@ -210,8 +206,3 @@ Ahora sabes cómo **establecer el encabezado de autorización**, **establecer el
 A continuación, quizás quieras **agregar encabezados HTTP Java** para solicitudes POST, analizar el DOM recuperado, o integrar este fragmento en un marco de raspado web más grande. Sea lo que sea que elijas, el patrón sigue siendo el mismo: construir un mapa de encabezados, adjuntarlo mediante `HTMLDocumentLoadOptions`, y dejar que Aspose.HTML haga el trabajo pesado.
 
 ¡Feliz codificación, y que tus llamadas HTTP siempre devuelvan los datos que necesitas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

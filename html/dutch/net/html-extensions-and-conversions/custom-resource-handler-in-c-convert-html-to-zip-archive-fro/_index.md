@@ -26,11 +26,6 @@ title: Aangepaste resourcehandler in C# – HTML naar ZIP-archief vanuit het geh
 url: /nl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste resourcehandler – HTML naar ZIP‑archief converteren vanuit het geheugen
 
 Heb je ooit een **custom resource handler** nodig gehad om elke afbeelding, CSS‑bestand of script dat een HTML‑pagina ophaalt, te pakken en vervolgens alles te zippen zonder de schijf aan te raken? Je bent niet de enige. In veel web‑automatisering‑ of e‑mail‑templating‑scenario’s wil je de hele pagina bundelen als één draagbaar pakket, en je houdt er de voorkeur aan alles in RAM te houden voor snelheid en veiligheid.
@@ -267,8 +262,3 @@ Probeer het – vervang `YOUR_DIRECTORY/input.html` door een willekeurige pagina
 ---
 
 *Klaar om een stap hoger te gaan?* Verken vervolgens hoe je **HTML naar PDF** kunt **converteren** met Aspose.HTML, of experimenteer met het versleutelen van de ZIP voor extra veiligheid. De mogelijkheden zijn eindeloos zodra je in‑memory streaming in C# onder de knie hebt. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Aspose.HTML for Python'da lisansı nasıl uygulamalısınız
 url: /tr/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python'da lisansı nasıl uygulamalısınız
 
 Eğer Aspose.HTML for Python'da **lisansı nasıl uygulayacağınızı** öğrenmek istiyorsanız, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm sunar. İlk iki cümlenin sonunda, kütüphanenin deneme‑modu sınırlamaları olmadan çalışması için lisans yolunun nasıl ayarlanacağını tam olarak öğreneceksiniz.
@@ -78,7 +74,7 @@ Bu ön koşullara sahipseniz, doğrudan uygulamaya geçebilirsiniz.
 Aspose.HTML for Python, `pip` aracılığıyla kurduğunuz .NET‑tabanlı bir pakettir. Terminalinizde ya da komut istemcinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Kurulum, gerekli .NET çalışma zamanı bileşenlerini indirir ve `aspose.html` ad alanını Python kodunuzda kullanılabilir hâle getirir. Paketi kurmak tek seferlik bir adımdır; bundan sonra **lisansı nasıl uygulayacağınızı** betiklerinizde odaklanabilirsiniz.
@@ -228,14 +224,8 @@ Bu betiği çalıştırdığınızda:
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF with Aspose HTML – Async Java Guide](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

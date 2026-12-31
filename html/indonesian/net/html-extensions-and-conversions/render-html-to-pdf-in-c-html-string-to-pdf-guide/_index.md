@@ -32,10 +32,6 @@ title: Render HTML ke PDF dalam C# – panduan mengonversi string HTML ke PDF
 url: /id/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PDF dalam C# – Panduan Lengkap
 
 Pernah perlu **render HTML ke PDF** dari sebuah string tetapi tidak ingin menyentuh sistem file? Anda tidak sendirian. Dalam banyak skenario mikro‑service atau server‑less, Anda harus menghasilkan PDF **tanpa pernah membuat file fisik**, dan di sinilah **custom resource handler** menjadi penyelamat.
@@ -290,8 +286,3 @@ Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang 
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ar/java/conversion-html-to-other-formats/convert-html-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى XPS باستخدام Aspose.HTML للـ Java
 
 إذا كنت بحاجة إلى **تحويل HTML إلى XPS** بسرعة وبشكل موثوق، فأنت في المكان الصحيح. في هذا البرنامج التعليمي سنستعرض العملية بالكامل—بدءًا من تحميل ملف HTML في Java، تكوين خيارات حفظ Aspose.HTML، وأخيرًا إنتاج مستند XPS بدقة بكسل يطبع بنفس الشكل على كل جهاز.
@@ -133,9 +129,3 @@ Converter.convertHTML(htmlDocument, options, outputFile);
 **آخر تحديث:** 2026-03-02  
 **تم الاختبار مع:** Aspose.HTML للـ Java 24.12 (أحدث إصدار)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

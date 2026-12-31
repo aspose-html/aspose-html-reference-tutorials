@@ -25,10 +25,6 @@ title: Jak renderować HTML – Kompletny przewodnik z niestandardowym obsługiw
 url: /pl/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderować HTML – Kompletny przewodnik z niestandardowym obsługiwaczem zasobów
 
 Zastanawiałeś się kiedyś **jak renderować HTML** do bitmapy bez samodzielnego obsługiwania silnika przeglądarki? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebują szybkiego zrzutu ekranu dynamicznej strony do e‑maili, raportów lub miniatur. Dobra wiadomość? Dzięki Aspose.HTML możesz zamienić dowolny ciąg HTML na obraz — bez UI, bez headless Chrome, tylko czysty kod C#.
@@ -143,8 +139,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 You’ll get a `demo.png` that looks roughly like:
 
-![przykład wyjścia renderowania html](https://example.com/assets/render-html-output.png "przykład wyjścia renderowania html")
-
 *Tekst alternatywny:* **przykład wyjścia renderowania html** – mała bitmapa pokazująca renderowany fragment HTML.
 
 ## Konwersja HTML na obraz – typowe pułapki i wskazówki
@@ -220,8 +214,3 @@ Omówiliśmy **jak renderować HTML** do bitmapy w całości w pamięci, zbadali
 Gotowy na kolejny krok? Spróbuj zamienić wyjście PNG na JPEG, eksperymentuj z różnymi rozmiarami stron lub podłącz obsługiwacz do warstwy cache, aby powtarzane renderowania były natychmiastowe. Nie ma ograniczeń, gdy kontrolujesz każdy zasób samodzielnie.
 
 Masz pytania lub ciekawy przypadek użycia, którym chcesz się podzielić? zostaw komentarz poniżej i powodzenia w renderowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

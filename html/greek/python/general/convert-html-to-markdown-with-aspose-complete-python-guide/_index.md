@@ -51,10 +51,6 @@ title: Μετατροπή HTML σε Markdown με το Aspose – Πλήρης �
 url: /el/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Markdown με Aspose – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε HTML σε Markdown** χωρίς να γράψετε έναν προσαρμοσμένο parser; Δεν είστε μόνοι. Σε πολλά έργα—γεννήτριες τεκμηρίωσης, pipelines στατικών ιστοτόπων, ακόμη και σενάρια CI/CD—θα χρειαστεί να μετατρέψετε πλούσιες σελίδες HTML σε καθαρό, GitLab‑flavored Markdown γρήγορα και αξιόπιστα.
@@ -90,7 +86,7 @@ url: /el/python/general/convert-html-to-markdown-with-aspose-complete-python-gui
 3. Το **πακέτο Aspose.HTML** εγκατεστημένο μέσω `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αν αντιμετωπίσετε σφάλματα δικαιωμάτων, δοκιμάστε να προσθέσετε `--user` ή να χρησιμοποιήσετε ένα εικονικό περιβάλλον.
@@ -318,8 +314,3 @@ python convert_html_to_markdown.py
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

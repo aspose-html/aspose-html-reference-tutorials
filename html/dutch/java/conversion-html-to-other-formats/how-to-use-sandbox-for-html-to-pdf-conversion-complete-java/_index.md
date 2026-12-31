@@ -54,10 +54,6 @@ title: hoe je sandbox gebruikt voor HTML‑naar‑PDF conversie – Complete Jav
 url: /nl/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe sandbox te gebruiken voor HTML‑naar‑PDF conversie – Complete Java-gids
 
 Heb je je ooit afgevraagd **hoe je sandbox kunt gebruiken** wanneer je een webpagina naar een PDF moet omzetten zonder je hoofdapplicatie bloot te stellen aan riskante scripts? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen **HTML naar PDF te converteren** en zich zorgen maken over kwaadaardige JavaScript of onverwachte netwerkverzoeken.  
@@ -157,8 +153,6 @@ Vervang `YOUR_DIRECTORY` door het absolute of relatieve pad waar je HTML zich be
 
 Na afloop van het programma vind je `responsive.pdf` in de `output`‑map. Open het met een PDF‑viewer en je zou de exacte lay‑out van `responsive.html` moeten zien, gerenderd op een virtueel scherm van 1280 × 800 met een hoge DPI‑factor van 2.0. Alle afbeeldingen, lettertypen en CSS‑media‑queries respecteren de **ingestelde viewport‑grootte** en **aangepaste user‑agent** die we eerder hebben gedefinieerd.
 
-![voorbeeld diagram sandbox-gebruik](https://example.com/images/sandbox-diagram.png "hoe sandbox te gebruiken")
-
 *Afbeeldings‑alt‑tekst:* voorbeeld diagram sandbox‑gebruik – workflow van sandbox
 
 ## Stap 5 – Volledig werkend voorbeeld
@@ -241,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

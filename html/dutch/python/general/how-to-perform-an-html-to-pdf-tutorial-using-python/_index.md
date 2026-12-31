@@ -35,10 +35,6 @@ title: Hoe een HTML-naar-PDF tutorial uit te voeren met Python
 url: /nl/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een html‑naar‑pdf‑tutorial uit te voeren met Python
 
 Als je een **html‑to‑pdf‑tutorial** nodig hebt, laat deze gids je precies zien hoe je een PDF genereert vanuit HTML met slechts een paar regels Python‑code. Of je nu rapporten automatiseert of webinhoud exporteert voor offline lezen, de Aspose.HTML‑bibliotheek maakt de conversie moeiteloos.
@@ -59,7 +55,7 @@ In deze tutorial leer je hoe je de omgeving instelt, het conversiescript schrijf
 Open een terminal en voer het volgende commando uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het `aspose-html`‑wheel bevat de native bibliotheken die nodig zijn voor rendering van hoge kwaliteit, dus er zijn geen extra systeemeisen nodig.
@@ -117,8 +113,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 ```
 
 Open `output.pdf` met een PDF‑viewer. Het document zou er identiek uit moeten zien als de originele HTML‑pagina, inclusief lettertypen, afbeeldingen en basis‑CSS‑opmaak.
-
-![Voorbeeld van gegenereerde PDF](https://example.com/images/pdf-preview.png "Schermafbeelding van gegenereerde PDF vanuit HTML met Python"){: .center-image alt="Schermafbeelding van een PDF gegenereerd vanuit een HTML‑bestand met Python"}
 
 ## Stap 4: Conversie aanpassen (optioneel)
 
@@ -252,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PDF converteren met Aspose.HTML – Volledige stap‑voor‑stap‑gids](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatie‑gids](/html/english/)
 - [Hoe HTML naar PDF converteren in Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: जावा में HTML कैसे लोड करें – CSS �
 url: /hi/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML लोड करने का तरीका – CSS कलर एक्सट्रैक्शन के साथ पूर्ण गाइड
 
 क्या आप कभी सोचते थे **how to load html** को जावा एप्लिकेशन में लोड करने और फिर टेक्स्ट कलर जैसी स्टाइल निकालने के बारे में? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें HTML फ़ाइल पढ़नी होती है, DOM में घूमना होता है, और बिना ब्राउज़र खोले “मैं वास्तव में कौन सा रंग देख रहा हूँ?” पूछना पड़ता है।  
@@ -187,8 +183,3 @@ A: बिल्कुल। `firstParagraph.getStyle().setProperty("color", "blu
 बिना झिझक प्रयोग करें – API लगभग किसी भी स्टैटिक‑एनालिसिस टास्क के लिए पर्याप्त लचीला है जिसे आप कल्पना कर सकते हैं।
 
 **कोई प्रश्न या शानदार उपयोग‑केस है?** नीचे टिप्पणी छोड़ें या अपने स्निपेट्स वाले GitHub रेपो पर इश्यू खोलें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

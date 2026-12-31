@@ -31,10 +31,6 @@ title: Konvertera Markdown till PDF i Java – Fullständig steg‑för‑steg�
 url: /sv/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Markdown till PDF i Java – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man konverterar markdown till pdf** utan att lämna din IDE? Du är inte ensam. Många utvecklare behöver omvandla README‑filer, bloggutkast eller tekniska specifikationer till snyggt formaterade PDF‑filer för delning, och att göra det programatiskt sparar en massa manuellt kopierande och klistrande.
@@ -256,13 +252,6 @@ public class Main {
 ## Bonus: Lägga till ett enkelt sidhuvud/sidfot
 
 Om du behöver sidnummer eller en titel på varje sida, injicera lite CSS och ett HTML‑`<header>`/`<footer>`‑block.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ## Vad du bör lära dig härnäst?
 

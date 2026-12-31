@@ -52,10 +52,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -65,10 +63,6 @@ tags:
 title: Aspose HTML 라이선스 튜토리얼 – Python에서 Aspose.HTML 활성화
 url: /ko/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose HTML 라이선스 튜토리얼 – Python에서 Aspose.HTML 활성화
 
@@ -94,7 +88,7 @@ Aspose의 Python API 사용 경험은 필요 없습니다—기본적인 Python 
 2. **Aspose.HTML for Python via .NET** 패키지가 설치되어 있어야 합니다. 다음 명령으로 설치할 수 있습니다:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. 유효한 **Aspose.HTML 라이선스 파일**(`license.lic`). 아직 없으시다면 Aspose 포털에서 요청하세요.
@@ -258,8 +252,3 @@ License loaded successfully – Aspose.HTML is ready.
 - [Aspose.HTML를 사용한 .NET에서 메터링 라이선스 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML for Java Runtime Service에서 타임아웃 설정 방법](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Java에서 HTML 파일 생성 및 네트워크 서비스 설정 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

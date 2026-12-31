@@ -27,10 +27,6 @@ title: PythonでHTMLを読み込む – SVG画像抽出の完全ガイド
 url: /ja/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLを読み込む – SVG画像抽出の完全ガイド
 
 ページからすべてのSVGグラフィックを取得するために **PythonでHTMLを読み込む** 必要があったことはありませんか？ あなただけではありません。ウェブスクレイパーを作成する場合でも、アセットレポートを生成する場合でも、単にサイトが使用しているアイコンに興味があるだけでも、 **SVG画像を抽出する** 方法を知っていれば、手作業で探す手間が大幅に省けます。
@@ -239,8 +235,3 @@ Saved inline SVG #3 to inline_svg_3.svg
 - [svg to png java – Aspose.HTML for JavaでSVGを画像に変換](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'HTML renderelése Java: Hosszú oldal PNG-re konvertálása'
 url: /hu/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Java renderelése – Hosszú oldal PNG-re konvertálása
 
 Valaha szükséged volt **render HTML Java**-ra, és egy tiszta PNG fájlt szeretnél kapni, de az oldal, amivel dolgozol, örökké nyúlik? Ez egy gyakori probléma, ha egy hosszú jelentés, egy számlalista vagy egy görgethető blogbejegyzés van, amelyet e‑mailhez vagy archiváláshoz szeretnél pillanatképként rögzíteni.  
@@ -220,8 +216,3 @@ A: A renderelő a tartalmat a megadott szélességhez méretezi, megőrizve az a
 ## Összegzés
 
 Most **rendereltük a HTML Java**-t PNG képpé, egy hosszú oldalt kezelhető részre szeleteltünk, és áttekintettük a leggyakoribb finomhangolásokat, amelyekre szükséged lehet. Akár egy CMS-hez generálsz bélyegképeket
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

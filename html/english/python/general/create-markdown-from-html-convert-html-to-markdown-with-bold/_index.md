@@ -48,10 +48,6 @@ title: Create Markdown from HTML – Convert HTML to Markdown with Bold and Link
 url: /python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Markdown from HTML – Quick Guide to Convert HTML to Markdown
 
 Need to **create markdown from html** quickly? In this tutorial you’ll learn how to **convert html to markdown** while preserving bold text, links, and list structures. Whether you’re building a static site generator or just need a one‑off conversion, the steps below get you there without fuss.
@@ -65,8 +61,6 @@ We'll walk through a complete, runnable example using the Aspose.Words for Pytho
 - A basic understanding of HTML tags (lists, `<strong>`, `<a>`)
 
 That’s it—no extra services, no fiddly command‑line tricks. Ready? Let’s dive in.
-
-![Create markdown from html workflow](image-placeholder.png "Diagram showing create markdown from html workflow")
 
 ## Step 1: Create an HTML Document from a String
 
@@ -248,14 +242,8 @@ We’ve covered **how to create markdown from html** step‑by‑step, answered 
 
 Got more questions about converting complex HTML structures? Drop a comment, and we’ll tackle it together. Happy markdown hacking!
 
-
 ## Related Tutorials
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

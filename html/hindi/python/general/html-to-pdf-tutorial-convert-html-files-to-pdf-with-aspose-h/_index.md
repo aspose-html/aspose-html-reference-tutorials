@@ -55,10 +55,8 @@ schemas:
   - answer: Absolutely. Use the overload that accepts `PdfSaveOptions` and set properties
       like `author`, `title`, or `subject`.
     question: Can I set PDF metadata (author, title)?
-  - answer: 'The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
-      Combine them with the `convert` call for secure PDFs. --- ## ## Next Steps and
-      Related Topics Now that you’ve learned how to **generate pdf from html** with
-      Aspose.HTML, you might want to explore: * **Batch conversion** – loop'
+  - answer: The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
+      Combine them with the `convert` call for secure PDFs.
     question: What about password‑protecting the PDF?
   type: FAQPage
 tags:
@@ -68,10 +66,6 @@ tags:
 title: HTML से PDF ट्यूटोरियल – Aspose.HTML के साथ HTML फ़ाइलों को PDF में बदलें
 url: /hi/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML to PDF ट्यूटोरियल – Aspose.HTML के साथ HTML फ़ाइलों को PDF में बदलें
 
@@ -105,7 +99,7 @@ url: /hi/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspo
 आप लाइब्रेरी को एक ही कमांड से इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **प्रो टिप:** यदि आप वर्चुअल एनवायरनमेंट के अंदर काम कर रहे हैं (बहुत अनुशंसित), तो पहले उसे एक्टिवेट करें ताकि डिपेंडेंसीज़ साफ़ रहें।
@@ -305,8 +299,3 @@ else:
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

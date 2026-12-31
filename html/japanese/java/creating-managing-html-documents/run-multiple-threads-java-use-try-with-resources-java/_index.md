@@ -19,10 +19,6 @@ title: Javaで複数スレッドを実行 – try‑with‑resourcesを使用
 url: /ja/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで複数スレッドを実行 – try‑with‑resources を使用
 
 他のスレッドと足踏みしないで **run multiple threads java** を実行する方法を考えたことはありませんか？ あなただけではありません—多くの開発者がスレッド間で可変オブジェクトを共有しようとしたときに同じ壁にぶつかります。 良いニュースは、クリーンでモダンな方法があり、それは `try‑with‑resources` 文から始まります。
@@ -231,8 +227,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - 不安定な I/O に対する高度なエラーハンドリングやリトライロジックを追加する。
 
 実際に動かしてみて、ワーカー数を調整し、コンソール出力が整然と保たれる様子を確認してください—no
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

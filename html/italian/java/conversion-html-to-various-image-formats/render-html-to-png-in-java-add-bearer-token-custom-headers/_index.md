@@ -25,10 +25,6 @@ title: Renderizza HTML in PNG in Java – Aggiungi Token Bearer e Header Persona
 url: /it/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizzare HTML in PNG in Java – Guida Completa
 
 Hai mai avuto bisogno di **renderizzare HTML in PNG** in Java gestendo un endpoint protetto? Con Aspose.HTML puoi caricare una pagina protetta, **aggiungere un token bearer**, e **salvare l'HTML come PNG**—tutto in poche righe di codice.  
@@ -165,8 +161,3 @@ Abbiamo coperto l'intero flusso di lavoro per **renderizzare HTML in PNG** in Ja
 Sentiti libero di modificare la mappa delle intestazioni, sostituire il provider del token, o integrare il codice in un microservizio più ampio. Le possibilità sono praticamente infinite, e il modello di base—**usa intestazioni personalizzate, carica il documento, converti in PNG**—rimane lo stesso.
 
 Buon coding, e che i tuoi screenshot siano sempre cristallini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

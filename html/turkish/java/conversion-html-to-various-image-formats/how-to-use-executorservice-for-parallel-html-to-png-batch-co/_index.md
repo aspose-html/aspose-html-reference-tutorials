@@ -23,10 +23,6 @@ title: ExecutorService'i Paralel HTML‑to‑PNG Toplu Dönüştürme İçin Nas
 url: /tr/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExecutorService'i Paralel HTML‑to‑PNG Toplu Dönüştürme İçin Nasıl Kullanılır
 
 Hiç **ExecutorService'i nasıl kullanılır** diye merak ettiniz mi, bir klasördeki HTML sayfalarının PNG görüntülerine dönüştürülmesi gerektiğinde? Tek thread'li dönüşüm döngüsüyle web‑raporlama hattı takıldığında yalnız değilsiniz—birçok geliştirici bu duvara çarpar.  
@@ -221,10 +217,3 @@ C: Aspose.HTML, `HtmlLoadOptions` ve `ImageSaveOptions` aracılığıyla render 
 Bir sonraki meydan okumaya hazır mısınız? `Converter.convert`'i Aspose'un PDF dışa aktarımıyla değiştirerek **convert html to pdf** deneyin veya bu mantığı, yükle‑ve‑dönüştür isteklerini kabul eden bir Spring Boot mikroservisine entegre edin. Temel fikir—`ExecutorService` kullanarak **run parallel tasks**—aynı kalır ve sayısız toplu‑işleme senaryosunda faydalı bulacaksınız.
 
 Kodlamaktan keyif alın, ve thread'leriniz her zaman canlı kalsın! 
-
-![executorservice'i nasıl kullanılır diyagramı](placeholder.png "Paralel HTML‑to‑PNG dönüşümü için thread havuzu iş akışını gösteren diyagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

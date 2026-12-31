@@ -25,10 +25,6 @@ title: Obtenir le style calculé en Java – Extraire la couleur de fond du HTML
 url: /fr/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir le style calculé Java – Extraire la couleur d’arrière-plan depuis HTML
 
 Vous avez déjà eu besoin de **get computed style java** pour un élément spécifique mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul—les développeurs se heurtent souvent à un mur lorsqu'ils essaient de lire les valeurs CSS finales que le navigateur appliquerait. Dans ce tutoriel, nous allons parcourir le chargement d'un document HTML java, la localisation de l'élément cible, et l'utilisation d'Aspose.HTML pour récupérer son style calculé, y compris la couleur d'arrière-plan insaisissable.
@@ -206,8 +202,6 @@ Vous pouvez diviser la chaîne sur les virgules, enlever les parenthèses et ana
 
 ## Référence visuelle
 
-![Sortie console du style calculé java montrant la couleur d'arrière-plan](https://example.com/images/get-computed-style-java.png "Sortie console du style calculé java montrant la couleur d'arrière-plan")
-
 *La capture d'écran ci‑dessus illustre la sortie console lorsque la couleur d'arrière-plan est correctement extraite.*
 
 ---
@@ -223,8 +217,3 @@ Maintenant que les bases sont en main, pensez à étendre l'exemple :
 - Combiner avec Selenium pour des tests UI de bout en bout où vous vérifiez les propriétés visuelles.
 
 Le ciel est la limite, et le schéma reste le même : charger, localiser, calculer, extraire. Bon codage, et que votre CSS se résolve toujours exactement comme vous l’attendez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: como consultar HTML em Java – carregar HTML, seletor CSS e extrair cabe
 url: /pt/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como consultar html em Java – Tutorial Completo
 
 Já se perguntou **como consultar html** a partir de um arquivo local usando Java puro? Talvez você esteja construindo um monitor de preços, um raspador de conteúdo, ou apenas precise extrair os títulos dos capítulos de um e‑book. Na minha experiência, o maior obstáculo não é a biblioteca — é descobrir a combinação certa de carregamento, seleção e extração de dados sem perder a cabeça.  
@@ -169,8 +165,6 @@ Se as contagens forem zero, verifique novamente a sintaxe do seu seletor e o con
 
 ## Bônus: Visão Geral Visual (Imagem)
 
-![diagrama de como consultar html mostrando carregamento → seletor CSS → extração XPath](https://example.com/images/query-html-diagram.png "diagrama de como consultar html")
-
 *O texto alternativo inclui a palavra‑chave principal, atendendo ao SEO para imagens.*
 
 ## Conclusão
@@ -186,8 +180,3 @@ Se você gostou deste tutorial, experimente os próximos passos:
 * **Combine with Selenium** para páginas dinâmicas que precisam de execução de JavaScript.  
 
 Feliz codificação, e que suas consultas HTML sempre retornem os dados que você precisa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

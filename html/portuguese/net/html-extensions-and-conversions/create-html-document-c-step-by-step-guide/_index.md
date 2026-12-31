@@ -23,10 +23,6 @@ title: Criar Documento HTML C# – Guia Passo a Passo
 url: /pt/net/html-extensions-and-conversions/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento HTML C# – Guia Passo a Passo
 
 Já precisou **criar documento HTML C#** e transformá‑lo em PDF instantaneamente? Você não é o único a enfrentar esse obstáculo—desenvolvedores que criam relatórios, faturas ou modelos de e‑mail frequentemente fazem a mesma pergunta. A boa notícia é que, com Aspose.HTML, você pode gerar um arquivo HTML, estilizar com CSS programaticamente e **renderizar HTML para PDF** em apenas algumas linhas.
@@ -235,8 +231,3 @@ O céu é o limite—uma vez que você tenha a pipeline HTML‑para‑PDF pronta
 ---
 
 *Pronto para evoluir? Baixe a versão mais recente do Aspose.HTML, experimente diferentes propriedades CSS e compartilhe seus resultados nos comentários. Feliz codificação!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

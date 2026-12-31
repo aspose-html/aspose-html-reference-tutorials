@@ -23,10 +23,6 @@ title: C# में कस्टम रिसोर्स हैंडलर –
 url: /hi/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम रिसोर्स हैंडलर – URL से HTML लोड करें और HTML को ZIP के रूप में सहेजें
 
 क्या आपको कभी **custom resource handler** की जरूरत पड़ी है ताकि आप एक लाइव पेज को खींच सकें, हर इमेज, स्क्रिप्ट और स्टाइलशीट को स्टैश कर सकें, और फिर पूरे को एक साफ़ ZIP फ़ाइल के रूप में शिप कर सकें? आप अकेले नहीं हैं। कई ऑटोमेशन प्रोजेक्ट्स—जैसे ऑफ़लाइन रीडर्स, आर्काइव टूल्स, या टेस्टिंग सूट्स—में आप **load HTML from URL** करना चाहते हैं, हर बाहरी एसेट को कैप्चर करना चाहते हैं, और फिर **save HTML as ZIP** बिना डिस्क को छुए।  
@@ -211,8 +207,3 @@ class Program
 अगले कदम? `MemoryStream` को फ़ाइल‑बैक्ड स्ट्रीम से बदलें ताकि बड़े साइट्स को हैंडल किया जा सके, या `HtmlSaveOptions` के साथ आउटपुट लेआउट को कस्टमाइज़ करें। यदि कभी आपको **download HTML with resources** को ZIP की बजाय PDF चाहिए, तो आप Aspose.HTML की PDF कन्वर्ज़न क्षमताओं को भी एक्सप्लोर कर सकते हैं।
 
 कोडिंग का आनंद लें, और आपके आर्काइव हमेशा व्यवस्थित रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

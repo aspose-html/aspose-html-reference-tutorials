@@ -56,10 +56,6 @@ title: Jak uložit SVG soubory z HTML stránky – krok za krokem
 url: /cs/python/general/how-to-save-svg-files-from-an-html-page-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit SVG soubory z HTML stránky – krok za krokem průvodce
 
 Pokud potřebujete **how to save svg** z webové stránky, tento tutoriál vám přesně ukáže, jak na to. Naučíte se převést HTML na SVG, extrahovat SVG z HTML a exportovat SVG z webové stránky pomocí malého Python programu.
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

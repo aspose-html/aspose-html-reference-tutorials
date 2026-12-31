@@ -23,10 +23,6 @@ title: HTML को कैसे रेंडर करें – कस्टम
 url: /hi/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को रेंडर करने का तरीका – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है **HTML को** एक बिटमैप में कैसे रेंडर किया जाए बिना खुद ब्राउज़र इंजन को संभाले? आप अकेले नहीं हैं। कई डेवलपर्स को ईमेल, रिपोर्ट या थंबनेल के लिए डायनामिक पेज की त्वरित स्क्रीनशॉट चाहिए होती है और वे अटक जाते हैं। अच्छी खबर? Aspose.HTML के साथ आप किसी भी HTML स्ट्रिंग को इमेज में बदल सकते हैं—कोई UI नहीं, कोई हेडलेस Chrome नहीं, सिर्फ शुद्ध C# कोड।
@@ -145,8 +141,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 तो आपको एक `demo.png` मिलेगा जो लगभग इस प्रकार दिखेगा:
 
-![how to render html output example](https://example.com/assets/render-html-output.png "how to render html output example")
-
 *Alt text:* **how to render html output example** – एक छोटा बिटमैप जो रेंडर किए गए HTML स्निपेट को दर्शाता है।
 
 ---
@@ -222,8 +216,3 @@ pdf.Save("output.pdf");
 अगला कदम तैयार है? PNG आउटपुट को JPEG में बदलें, विभिन्न पेज साइज के साथ प्रयोग करें, या हैंडलर को कैशिंग लेयर में जोड़ें ताकि बार‑बार रेंडर तुरंत हो। जब आप हर रिसोर्स को खुद नियंत्रित करते हैं, तो संभावनाएँ अनंत हैं।
 
 कोई सवाल या दिलचस्प उपयोग‑केस साझा करना चाहते हैं? नीचे कमेंट करें, और खुशहाल रेंडरिंग! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

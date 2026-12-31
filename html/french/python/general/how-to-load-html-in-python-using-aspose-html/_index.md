@@ -34,10 +34,6 @@ title: Comment charger du HTML en Python avec Aspose.HTML
 url: /fr/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger du HTML en Python avec Aspose.HTML
 
 Si vous avez besoin de **how to load html** dans une application Python, ce guide vous montre les étapes exactes avec Aspose.HTML. Que vous analysiez une page web, extrayiez des données ou affichiez simplement du contenu, vous verrez comment lire un fichier HTML que Python peut traiter et comment créer un objet `HTMLDocument` à partir de celui‑ci.
@@ -57,7 +53,7 @@ Aucune bibliothèque supplémentaire n’est requise ; Aspose.HTML gère l’e
 Avant de pouvoir **load html file python**, installez le package officiel depuis PyPI :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Astuce pro :** Utilisez un environnement virtuel (`python -m venv .venv`) pour isoler les dépendances.
@@ -211,14 +207,8 @@ N’hésitez pas à expérimenter avec différentes sources HTML, options d’en
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

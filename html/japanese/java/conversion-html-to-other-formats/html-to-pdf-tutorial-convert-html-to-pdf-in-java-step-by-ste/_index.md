@@ -43,10 +43,6 @@ title: HTMLからPDFへのチュートリアル – JavaでHTMLをPDFに変換�
 url: /ja/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf チュートリアル – JavaでHTMLをPDFに変換
 
 Ever wondered how to convert html to pdf without wrestling with command‑line tools or browser hacks? You're not the only one. In this **html to pdf tutorial** we’ll show you a clean, programmatic way to turn any HTML file into a nicely formatted PDF using Aspose.HTML for Java.
@@ -72,8 +68,6 @@ By the end you’ll be able to answer “how to convert html” in any Java proj
 * 変換したいシンプルな HTML ファイル（ここでは `sample.html` と呼びます）。  
 
 That’s it. No Docker, no headless Chrome, no PDF‑box gymnastics.
-
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
 
 ## 手順 1 – プロジェクトに Aspose.HTML を追加
 
@@ -270,18 +264,12 @@ import com.aspose.html.saving.HtmlLoadOptions;
  *   • generate pdf from html
  *   • programmatically create pdf with custom options
  */
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF Java – Aspose.HTML の環境設定](/html/english/java/configuring-environment/)
 - [HTML を PDF に変換する Java - Aspose.HTML でページ余白を設定](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Java で EPUB を PDF に変換する – Aspose.HTML を使用](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Πώς να αποδώσετε HTML σε PNG με το Aspose.HTML
 url: /el/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε HTML ως PNG με το Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε HTML** απευθείας σε αρχείο εικόνας χωρίς να χρειάζεται να τραβήξετε στιγμιότυπο οθόνης από το πρόγραμμα περιήγησης; Δεν είστε μόνοι. Είτε δημιουργείτε έναν γεννήτρια μικρογραφιών για ενημερωτικά δελτία είτε χρειάζεστε μια γρήγορη προεπισκόπηση του markup που δημιουργούν οι χρήστες, η μετατροπή HTML σε εικόνα είναι ένα χρήσιμο κόλπο. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία—**convert HTML to image**, **configure image size**, και **set text options**—ώστε να μπορείτε να **save HTML as PNG** με λίγες μόνο γραμμές C#.
@@ -261,8 +257,3 @@ namespace HtmlToPngDemo
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

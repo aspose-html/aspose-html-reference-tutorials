@@ -65,10 +65,6 @@ title: Cách giới hạn độ sâu tài nguyên bằng các tùy chọn xử l
 url: /vi/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn độ sâu tài nguyên với các tùy chọn xử lý tài nguyên
 
 Nếu bạn cần **giới hạn độ sâu tài nguyên** khi xử lý một tệp HTML khổng lồ, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Khi kết thúc bài học, bạn cũng sẽ biết cách **áp dụng xử lý tài nguyên** để thao tác lưu tôn trọng giới hạn độ sâu và tránh việc xử lý không kiểm soát.
@@ -189,8 +185,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Create resource handling options and load an HTML document in Python](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [How to Save HTML with Controlled Depth – Step‑by‑Step Python Guide](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

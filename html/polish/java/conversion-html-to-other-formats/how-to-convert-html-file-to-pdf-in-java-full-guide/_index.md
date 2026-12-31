@@ -56,10 +56,6 @@ title: Jak przekonwertować plik HTML na PDF w Javie – pełny przewodnik
 url: /pl/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować plik HTML na PDF w Javie – Pełny przewodnik
 
 Zastanawiałeś się kiedyś **jak przekonwertować plik HTML na PDF** bez walki z dziesiątką narzędzi wiersza poleceń? Nie jesteś sam. W wielu projektach — systemach rozliczeniowych, pulpitach raportowych czy nawet newsletterach e‑mailowych — potrzebny jest niezawodny sposób na przekształcenie znaczników w dokument gotowy do druku.  
@@ -91,8 +87,6 @@ Bez zewnętrznych usług, bez przeglądarek headless — czysty kod Java, który
 To wszystko. Jeśli masz te trzy elementy, możesz zaczynać.
 
 ---
-
-![Diagram showing how to convert HTML file to PDF in Java](https://example.com/images/convert-html-to-pdf-java.png "How to Convert HTML File to PDF in Java")
 
 *Tekst alternatywny obrazu: Diagram pokazujący, jak przekonwertować plik HTML na PDF w Javie*
 
@@ -295,14 +289,8 @@ Wypróbuj te pomysły, a zamiana HTML‑na‑PDF przestanie być uciążliwym pr
 
 ## Co powinieneś nauczyć się dalej?
 
-
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyczerpującymi wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
 - [Jak przekonwertować HTML na PDF w Javie – używając Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konwersja HTML na PDF w Javie – konfigurowanie środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
 - [Konwersja HTML na PDF w Javie – przewodnik krok po kroku z ustawieniami rozmiaru strony](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

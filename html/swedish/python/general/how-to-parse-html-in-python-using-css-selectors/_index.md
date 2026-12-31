@@ -32,10 +32,6 @@ title: Hur man parsar HTML i Python med CSS‑väljare
 url: /sv/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man parsar HTML i Python med CSS‑selectorer
 
 Om du behöver **how to parse html** i ett Python‑skript, visar den här guiden exakt det. Du kommer att lära dig hur du laddar ett HTML‑dokument, hur du använder selector‑syntax för att hitta element, och hur du extraherar hyperlänkar från html utan att skriva en egen parser.
@@ -216,8 +212,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Hur man parsar HTML i Python – Komplett guide](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [Hur man laddar HTML i Python – Steg‑för‑steg‑guide](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

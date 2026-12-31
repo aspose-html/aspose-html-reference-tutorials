@@ -24,10 +24,6 @@ title: Απόδοση HTML σε PNG σε C# – Πλήρης Οδηγός Βήμ
 url: /el/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **render HTML to PNG** but weren’t sure which library to pick? You’re not alone—many developers hit that wall when they want to generate thumbnails, email previews, or PDFs from a live webpage. The good news? With Aspose.HTML you can convert a webpage to an image in just a handful of lines, and you also get fine‑grained control over background color, image dimensions, and text rendering.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 After running the program, open `output/page.png`. You should see a faithful snapshot of `https://example.com` at 1024 × 768 pixels, with a solid white background. If the image looks blurry, increase the dimensions or enable higher DPI via `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png output](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "απόδοση HTML σε PNG αποτέλεσμα")
-
 *Alt text: απόδοση HTML σε PNG αποτέλεσμα*
 
 ---
@@ -187,8 +181,3 @@ You now have a solid, production‑ready recipe to **render HTML to PNG** using 
 Give it a spin: tweak the dimensions, try a different URL, or output a JPEG instead. The same pattern works for PDFs, SVGs, or even multi‑page TIFFs—just swap the renderer class.  
 
 If you hit any snags or want to explore advanced scenarios like headless JavaScript execution, check out Aspose’s official docs or drop a comment below. Happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

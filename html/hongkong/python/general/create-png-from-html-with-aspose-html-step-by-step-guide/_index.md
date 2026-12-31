@@ -57,10 +57,6 @@ title: 使用 Aspose.HTML 從 HTML 產生 PNG – 步驟指南
 url: /zh-hant/python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 從 HTML 建立 PNG – 步驟說明指南
 
 有沒有曾經需要 **從 HTML 建立 PNG**，卻不確定哪個函式庫能提供像素完美的結果？你並不孤單。在許多網頁自動化專案中，將已樣式化的頁面轉換成高解析度影像是日常工作，第一次就做好可以省下數小時的除錯時間。
@@ -94,7 +90,7 @@ url: /zh-hant/python/general/create-png-from-html-with-aspose-html-step-by-step-
 在終端機中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 如果你身處公司代理伺服器之後，請在指令後加入 `--proxy http://your-proxy:port`。  
@@ -285,14 +281,8 @@ if __name__ == "__main__":
 
 ![從 HTML 建立 PNG 範例](/images/create-png-from-html.png "使用 Aspose.HTML 從 HTML 產生 PNG 的示意圖")
 
-
 ## 相關教學
 
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-forms/convert-html-to-jpeg/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-forms/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -84,10 +84,6 @@ url: /hi/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Canvas पर ग्रेडिएंट कैसे बनाएं Aspose.HTML for Java के साथ
 
 ## परिचय
@@ -232,15 +228,8 @@ document.renderTo(device);
 **परीक्षित संस्करण:** Aspose.HTML for Java (नवीनतम रिलीज)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Create PDF from Canvas using Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

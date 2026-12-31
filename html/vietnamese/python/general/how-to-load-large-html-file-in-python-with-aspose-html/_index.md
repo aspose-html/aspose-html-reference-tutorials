@@ -58,10 +58,6 @@ title: Cách tải tệp HTML lớn trong Python bằng Aspose.HTML
 url: /vi/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tệp HTML lớn trong Python với Aspose.HTML
 
 Nếu bạn cần **load large HTML file** trong Python, Aspose.HTML cung cấp cho bạn một cách nhanh chóng, tiết kiệm bộ nhớ để phân tích và xử lý tài liệu. Hướng dẫn này trình bày quy trình hoàn chỉnh, từ việc cài đặt SDK đến cấu hình xử lý tài nguyên để bạn biết **how to set max depth** cho việc phân tích an toàn.
@@ -89,7 +85,7 @@ Các bước dưới đây hoạt động với Python 3.9+ trên Windows, mac
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói này chứa lớp `HTMLDocument` và kiểu `ResourceHandlingOptions` cần thiết để viết các script **load html document python**.
@@ -233,7 +229,7 @@ Bạn sẽ thấy tiêu đề và một đoạn trích nguồn HTML được in 
 | **Lỗi hết bộ nhớ** khi tệp HTML vượt quá vài trăm megabyte | Aspose.HTML tải toàn bộ DOM vào bộ nhớ | Sử dụng `max_handling_depth` để dừng việc tải tài nguyên sâu, và cân nhắc streaming các tài sản lớn riêng biệt |
 | **Thiếu hình ảnh hoặc CSS bên ngoài** | Giới hạn độ sâu quá thấp, nên tài nguyên bị bỏ qua | Tăng `max_handling_depth` lên `2` hoặc `3` nếu bạn cần các tài nguyên đó |
 | **Đường dẫn tệp không đúng** | Đường dẫn tương đối được giải quyết dựa trên thư mục làm việc hiện tại | Sử dụng đường dẫn tuyệt đối hoặc `os.path.abspath` để chuẩn hoá |
-| **Các tính năng HTML5 không được hỗ trợ** | Các phiên bản Aspose.HTML cũ hơn có thể không hỗ trợ đầy đủ các đặc tả mới nhất | Nâng cấp lên SDK mới nhất (`pip install --upgrade aspose-html`) |
+| **Các tính năng HTML5 không được hỗ trợ** | Các phiên bản Aspose.HTML cũ hơn có thể không hỗ trợ đầy đủ các đặc tả mới nhất | Nâng cấp lên SDK mới nhất (`pip install --upgrade aspose-html-net`) |
 
 **Mẹo chuyên nghiệp:** Khi xử lý nhiều tệp lớn trong một lô, tái sử dụng một thể hiện `ResourceHandlingOptions` duy nhất để tránh việc cấp phát lặp lại.
 
@@ -267,8 +263,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

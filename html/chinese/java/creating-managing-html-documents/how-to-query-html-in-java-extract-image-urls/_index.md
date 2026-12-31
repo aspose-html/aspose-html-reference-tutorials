@@ -23,17 +23,11 @@ title: 如何在 Java 中查询 HTML —— 提取图片 URL
 url: /zh/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中查询 HTML – 提取图片 URL
 
 有没有想过 **如何在 Java 中查询 HTML** 并提取页面上的每张图片？你并不是唯一有此需求的开发者——大家经常需要读取 HTML 文件、抓取图片，然后对这些 URL 做进一步处理。在本教程中，我们将通过一个实用示例，完整演示 **如何查询 HTML**、以 Java 方式读取 HTML 文件，并以 Java 方式获取图片 URL。
 
 我们使用 Aspose.HTML for Java，但其中的概念——XPath、CSS 选择器以及遍历 `NodeList`——同样适用于任何 DOM 库。阅读完本指南后，你将熟悉 **如何提取图片**、了解 **如何遍历 NodeList Java**，并拥有一段可以直接放入项目的可运行代码片段。
-
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
 
 ---
 
@@ -184,8 +178,3 @@ Image src: images/pic2.png
 欢迎根据自己的抓取需求自行改造代码——无论是提取其他属性、处理 `<a>` 标签，还是将 URL 交给下载器，模式都是相同的：加载 → 查询 → 遍历 → 操作。
 
 有问题或想分享有趣的使用案例？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,8 @@ schemas:
   - answer: Absolutely. Use the overload that accepts `PdfSaveOptions` and set properties
       like `author`, `title`, or `subject`.
     question: Can I set PDF metadata (author, title)?
-  - answer: 'The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
-      Combine them with the `convert` call for secure PDFs. --- ## ## Next Steps and
-      Related Topics Now that you’ve learned how to **generate pdf from html** with
-      Aspose.HTML, you might want to explore: * **Batch conversion** – loop'
+  - answer: The `PdfSaveOptions` class includes `encrypt` and `user_password` fields.
+      Combine them with the `convert` call for secure PDFs.
     question: What about password‑protecting the PDF?
   type: FAQPage
 tags:
@@ -66,10 +64,6 @@ tags:
 title: دليل تحويل HTML إلى PDF – تحويل ملفات HTML إلى PDF باستخدام Aspose.HTML
 url: /ar/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspose-h/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # دليل HTML إلى PDF – تحويل ملفات HTML إلى PDF باستخدام Aspose.HTML
 
@@ -103,7 +97,7 @@ url: /ar/python/general/html-to-pdf-tutorial-convert-html-files-to-pdf-with-aspo
 يمكنك تثبيت المكتبة بأمر واحد:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل داخل بيئة افتراضية (مستحسن جداً)، فعّلها أولاً للحفاظ على نظافة الاعتمادات.
@@ -303,8 +297,3 @@ else:
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [إنشاء PDF من HTML باستخدام Aspose.HTML for Java – بيئة معزولة](/html/english/java/configuring-environment/implement-sandboxing/)
 - [تحويل HTML إلى PDF مع Aspose.HTML – دليل شامل للتعامل](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

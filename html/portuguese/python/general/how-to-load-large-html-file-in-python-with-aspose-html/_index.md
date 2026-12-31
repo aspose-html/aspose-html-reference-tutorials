@@ -59,10 +59,6 @@ title: Como carregar um arquivo HTML grande no Python com Aspose.HTML
 url: /pt/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como carregar um arquivo HTML grande em Python com Aspose.HTML
 
 Se você precisa **carregar um arquivo HTML grande** em Python, o Aspose.HTML oferece uma maneira rápida e eficiente em memória de analisar e processar o documento. Este tutorial mostra o fluxo de trabalho completo, desde a instalação do SDK até a configuração do tratamento de recursos, para que você saiba **como definir a profundidade máxima** para uma análise segura.
@@ -90,7 +86,7 @@ As etapas abaixo funcionam com Python 3.9+ no Windows, macOS ou Linux. Nenhuma
 Abra um terminal e execute:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O pacote contém a classe `HTMLDocument` e o tipo `ResourceHandlingOptions` necessários para scripts de **carregar documento html python**.
@@ -234,7 +230,7 @@ Você deverá ver o título e um trecho do código‑fonte HTML impressos no con
 | **Erros de falta de memória** quando o arquivo HTML excede várias centenas de megabytes | Aspose.HTML carrega todo o DOM na memória | Use `max_handling_depth` para interromper a busca profunda de recursos e considere transmitir ativos grandes separadamente |
 | **Imagens ou CSS externos ausentes** | O limite de profundidade está muito baixo, então os recursos são ignorados | Aumente `max_handling_depth` para `2` ou `3` se precisar desses recursos |
 | **Caminho de arquivo incorreto** | Caminhos relativos são resolvidos em relação ao diretório de trabalho atual | Use caminhos absolutos ou `os.path.abspath` para normalizar |
-| **Recursos HTML5 não suportados** | Versões mais antigas do Aspose.HTML podem não suportar totalmente as especificações mais recentes | Atualize para o SDK mais recente (`pip install --upgrade aspose-html`) |
+| **Recursos HTML5 não suportados** | Versões mais antigas do Aspose.HTML podem não suportar totalmente as especificações mais recentes | Atualize para o SDK mais recente (`pip install --upgrade aspose-html-net`) |
 
 **Pro tip:** Ao processar muitos arquivos grandes em lote, reutilize uma única instância de `ResourceHandlingOptions` para evitar alocações repetidas.
 
@@ -268,8 +264,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Carregar documentos HTML a partir de arquivo no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Manipular eventos de carregamento de documento no Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Como definir timeout – Gerenciar timeout de rede no Aspose.HTML para Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

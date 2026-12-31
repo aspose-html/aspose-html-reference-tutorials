@@ -23,10 +23,6 @@ title: HTML을 PDF로 변환하는 튜토리얼 – Java 한 줄로 HTML을 PDF�
 url: /ko/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-one-line-with-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf 튜토리얼 – Java로 한 줄만으로 HTML을 PDF로 변환
 
 실제로 첫 시도부터 작동하는 **html to pdf tutorial**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 문서를 바라보며 간단한 변환이 왜 로켓 과학처럼 느껴지는지 궁금해합니다. 좋은 소식은 Aspose.HTML for Java를 사용하면 **create pdf from html**을 단 한 줄의 코드로 수행할 수 있다는 것입니다.  
@@ -213,8 +209,3 @@ java -Xmx2g -cp yourapp.jar ConvertHtmlToPdfOneLine
 다음 단계는? 서블릿이 생성한 동적 HTML 보고서를 변환해 보거나 `PdfSaveOptions`를 조정해 PDF/A 호환성을 실험해 보세요. 동일한 패턴은 배치 변환에도 적용됩니다—한 줄 코드를 루프에 감싸면 강력한 PDF 생성 파이프라인을 만들 수 있습니다.
 
 엣지 케이스나 라이선스에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

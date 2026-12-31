@@ -27,27 +27,27 @@ schemas:
     executorservice java.
   name: Convert HTML to PDF with Fixed Thread Pool Java
   steps:
-  - name: '## Convert HTML to PDF Using a Fixed Thread Pool'
+  - name: Convert HTML to PDF Using a Fixed Thread Pool
     text: The heart of our solution is a **fixed thread pool java** sized to the number
       of available CPU cores. This ensures we fully utilize the hardware without oversubscribing
       threads, which could actually slow things down.
-  - name: '## Prepare the List for Batch Convert HTML Files'
+  - name: Prepare the List for Batch Convert HTML Files
     text: Next we gather the HTML files we want to process. In a real‑world scenario
       you might read a directory, filter by extension, or pull filenames from a database.
       For clarity we’ll hard‑code a small array.
-  - name: '## Define the Conversion Task for Java Parallel File Processing'
+  - name: Define the Conversion Task for Java Parallel File Processing
     text: Each file gets its own `Runnable`. Inside, we call Aspose.HTML’s `Converter.convert`
       method, passing the source path and a `PdfSaveOptions` instance that points
       to the destination PDF.
-  - name: '## Submit Conversion Tasks to the Executor'
+  - name: Submit Conversion Tasks to the Executor
     text: Now we loop over our file list and hand each job to the thread pool. The
       `submit` call returns a `Future`, but we don’t need it for this simple fire‑and‑forget
       scenario.
-  - name: '## Gracefully Shut Down the ExecutorService (shutdown executorservice java)'
+  - name: Gracefully Shut Down the ExecutorService (shutdown executorservice java)
     text: After queuing every job we must tell the pool to stop accepting new work
       and then wait for the running tasks to finish. This is the proper way to **shutdown
       executorservice java**.
-  - name: '## Verify the Generated PDFs'
+  - name: Verify the Generated PDFs
     text: 'If everything went smoothly, you’ll find a `.pdf` sibling next to each
       original `.html`. A quick sanity check can be done by listing the output directory:'
   type: HowTo
@@ -58,10 +58,6 @@ tags:
 title: Fixed Thread Pool Java를 사용해 HTML을 PDF로 변환
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Fixed Thread Pool Java를 사용하여 HTML을 PDF로 변환하기
 
@@ -220,8 +216,6 @@ Generated PDF files:
 
 ## 전체 소스 코드 (복사‑붙여넣기 준비)
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
@@ -229,8 +223,3 @@ Generated PDF files:
 - [Convert HTML to PDF Java – Aspose.HTML에서 환경 구성](/html/english/java/configuring-environment/)
 - [HTML을 PDF로 변환하는 방법 Java – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Fixed thread pool java – ExecutorService를 이용한 병렬 HTML 정리](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

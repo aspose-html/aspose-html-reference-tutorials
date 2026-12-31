@@ -25,10 +25,6 @@ title: MHTML'den PDF'ye dönüştürürken resimleri nasıl gömülür – Aspos
 url: /tr/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML'den PDF'ye dönüştürürken resimleri nasıl gömmek gerekir – Aspose rehberi
 
 MHTML‑to‑PDF dönüşümü sırasında **resimleri nasıl gömeceğinizi** ve ortaya çıkan dosyanın hafif kalmasını hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, PDF'leri her kaynağın—fontlar, scriptler, hatta küçük ikonların—içine yerleştirilmesi nedeniyle şiştiğinde bir duvara çarpar. İyi haber? Aspose.HTML for Java ile dönüştürücüye **sadece resimleri** gömmesini söyleyebilir, diğer her şeyi dış referans olarak bırakabilirsiniz. Bu tek ayar, PDF boyutunu genellikle dramatik şekilde azaltır.
@@ -196,8 +192,3 @@ Bundan sonra şunları deneyebilirsiniz:
 İster bir raporlama servisi, ister e‑posta‑to‑PDF hattı, ister arşivlenmiş web sayfalarını temizlemek olsun, neyin gömüleceğini kontrol etmek performans ve maliyet açısından kritik bir kaldıraçtır. Deneyin, seçenekleri ayarlayın ve PDF'lerinizin mümkün olduğunca ince kalmasını sağlayın.
 
 *Kodlamanın tadını çıkarın!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

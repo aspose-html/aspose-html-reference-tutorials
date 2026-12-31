@@ -21,10 +21,6 @@ title: ExecutorService を使用した並列 HTML から PNG へのバッチ変�
 url: /ja/java/conversion-html-to-various-image-formats/how-to-use-executorservice-for-parallel-html-to-png-batch-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExecutorService の使用方法：HTML‑to‑PNG バッチ変換を並列で実行する方法
 
 HTML ページが大量に入ったフォルダーを PNG 画像に変換する必要があるとき、**ExecutorService の使い方**を疑問に思ったことはありませんか？ あなただけではありません—多くの開発者が、Web レポーティング パイプラインがシングルスレッドの変換ループで停滞するという壁にぶつかります。
@@ -219,10 +215,3 @@ A: Aspose.HTML では `HtmlLoadOptions` と `ImageSaveOptions` を使用して�
 次のチャレンジに備えましたか？`Converter.convert` を Aspose の PDF エクスポートに置き換えて **html to pdf** に変換してみるか、アップロードと変換リクエストを受け付ける Spring Boot マイクロサービスにこのロジックを組み込んでみてください。核心となる考え方—`ExecutorService` を使って **run parallel tasks** —は変わらず、無数のバッチ処理シナリオで役立つでしょう。
 
 コーディングを楽しんで、スレッドが常に生き続けますように！
-
-![ExecutorService の使用方法図](placeholder.png "並列 HTML‑to‑PNG 変換のためのスレッドプールワークフローを示す図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

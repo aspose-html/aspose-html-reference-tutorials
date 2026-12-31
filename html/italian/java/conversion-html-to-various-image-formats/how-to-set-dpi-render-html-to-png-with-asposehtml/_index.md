@@ -24,10 +24,6 @@ title: Come impostare i DPI – Render HTML in PNG con AsposeHTML
 url: /it/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come impostare dpi – Render HTML to PNG con AsposeHTML
 
 Ti sei mai chiesto **come impostare dpi** per un'immagine simile a uno screenshot generata da una pagina web? Forse ti serve un PNG a 300 DPI per la stampa, o una miniatura a bassa risoluzione per un'app mobile. In entrambi i casi, il trucco è dire al motore di rendering quale DPI logico desideri, quindi lasciarlo fare il lavoro pesante.  
@@ -35,8 +31,6 @@ Ti sei mai chiesto **come impostare dpi** per un'immagine simile a uno screensho
 In questo tutorial prenderemo un URL live, lo renderizzeremo in un file PNG, **imposteremo la dimensione del viewport**, regoleremo il DPI e infine **salveremo l'HTML come PNG** — tutto con Aspose.HTML per Java. Nessun browser esterno, nessuno strumento da riga di comando ingombrante — solo codice Java pulito che puoi inserire in qualsiasi progetto Maven o Gradle.
 
 > **Consiglio:** Se ti serve solo una miniatura veloce, puoi mantenere il DPI a 96 DPI (il valore predefinito per la maggior parte degli schermi). Per risorse pronte per la stampa, aumentalo a 300 DPI o più.
-
-![esempio di come impostare dpi](https://example.com/images/how-to-set-dpi.png "esempio di come impostare dpi")
 
 ## Cosa ti serve
 
@@ -217,8 +211,3 @@ Abbiamo illustrato **come impostare dpi** quando **renderizzi HTML in PNG**, cop
 Da qui puoi sperimentare con diversi valori DPI, viewport più grandi, o anche elaborare in batch un elenco di URL. Vuoi convertire un intero sito web in miniature PNG? Basta iterare su un array di URL e riutilizzare la stessa configurazione sandbox.
 
 Buon rendering, e che i tuoi screenshot siano sempre pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

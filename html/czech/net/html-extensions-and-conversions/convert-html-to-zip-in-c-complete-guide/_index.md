@@ -25,10 +25,6 @@ title: Převod HTML do ZIP v C# – Kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na ZIP v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **convert HTML to ZIP**, ale nevedeli ste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když chtějí zabalit webovou stránku s jejími prostředky pro offline použití nebo pro snadnou distribuci.  
@@ -45,8 +41,6 @@ V tomto tutoriálu vás provedeme praktickým řešením, které **exports HTML 
 Uvidíte, proč je **custom resource handler** často nejflexibilnější volbou, zejména když potřebujete manipulovat nebo filtrovat prostředky před tím, než se dostanou do archivu.
 
 ---
-
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
 
 *Ilustrace výše vizualizuje tok od HTML dokumentu v paměti k ZIP souboru na disku.*
 
@@ -253,8 +247,3 @@ Právě jsme **converted HTML to ZIP** pomocí Aspose.HTML, předvedli **custom 
 Další kroky? Zkuste v `MyHandler` nahradit `MemoryStream` za `FileStream`, abyste zvládli obrázky o velikosti gigabajtů, nebo integrujte tuto logiku do ASP.NET Core endpointu, který vrací ZIP na vyžádání. Můžete také prozkoumat úrovně komprese, ochranu heslem nebo následné zpracování ZIPu pomocí `System.IO.Compression`.  
 
 Klidně experimentujte a dejte nám vědět v komentářích, které varianty fungovaly nejlépe pro váš projekt. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

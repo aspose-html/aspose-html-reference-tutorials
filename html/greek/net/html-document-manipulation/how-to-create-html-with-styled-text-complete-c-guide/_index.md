@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε HTML με μορφοποιημέν
 url: /el/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε HTML με μορφοποιημένο κείμενο – Πλήρης οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε HTML** από C# χωρίς να παλεύετε με τη συνένωση συμβολοσειρών; Δεν είστε μόνοι. Σε πολλά έργα χρειάζεται να δημιουργήσετε ένα μικρό απόσπασμα σήμανσης—ίσως το σώμα ενός email ή μια δυναμική αναφορά—διατηρώντας το στυλ καθαρό και συντηρήσιμο. Τα καλά νέα; Με το Aspose.HTML μπορείτε να το κάνετε προγραμματιστικά, και θα δείτε ακριβώς **πώς να εφαρμόσετε τις ρυθμίσεις γραμματοσειράς**, **να μορφοποιήσετε το κείμενο έντονο πλάγιο**, και **να προσθέσετε στοιχείο παραγράφου** χωρίς να φύγετε από το IDE.
@@ -207,8 +203,3 @@ A: Μπορείτε να ορίσετε `paragraph.ClassName = "myClass"` και
 Δοκιμάστε το, τροποποιήστε την οικογένεια γραμματοσειράς, πειραματιστείτε με άλλες σημαίες `WebFontStyle`, και δείτε πόσο γρήγορα μπορείτε να παράγετε επαγγελματικό HTML από καθαρό κώδικα C#. Καλή προγραμματιστική!
 
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="how to create html screenshot"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

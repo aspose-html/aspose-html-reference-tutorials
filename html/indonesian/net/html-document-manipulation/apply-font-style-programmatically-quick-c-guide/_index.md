@@ -25,10 +25,6 @@ title: Menerapkan Gaya Font Secara Programatis – Panduan Cepat C#
 url: /id/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Gaya Font Secara Programatis – Panduan Cepat C#
 
 Pernahkah Anda perlu **apply font style** ke elemen UI tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kendala itu saat pertama kali bermain dengan pemformatan teks dinamis. Kabar baik? Dalam beberapa menit saja Anda akan tahu persis cara mengubah tampilan label, menghapus underline dari teks, dan mengatur teks tebal secara programatis tanpa harus mencari melalui dokumentasi yang tak berujung.
@@ -232,10 +228,3 @@ Apa selanjutnya? Cobalah menggabungkan pendekatan ini dengan pengaturan yang dip
 Jika Anda menemukan **text formatting tutorial** ini berguna, silakan tinggalkan komentar atau bagikan variasi Anda sendiri. Selamat coding, dan semoga UI Anda selalu terlihat persis seperti yang Anda inginkan! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

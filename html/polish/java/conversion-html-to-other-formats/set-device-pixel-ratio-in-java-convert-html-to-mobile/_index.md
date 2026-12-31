@@ -25,10 +25,6 @@ title: Ustaw współczynnik pikseli urządzenia w Javie – konwertuj HTML na we
 url: /pl/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw współczynnik pikseli urządzenia w Javie – konwertuj HTML na urządzenia mobilne
 
 Zastanawiałeś się kiedyś, jak **set device pixel ratio** w Javie, aby Twój HTML naprawdę wyglądał tak, jak na telefonie? Nie jesteś sam. Wielu programistów napotyka problemy, gdy próbują **convert HTML to mobile** bez rzeczywistego urządzenia i zgadują, czy ich układ naprawdę działa.  
@@ -157,8 +153,3 @@ A: Dołącz linki do czcionek webowych w swoim HTML lub osadź czcionki przy uż
 ## Podsumowanie
 
 Masz teraz solidny przepływ pracy **set device pixel ratio**, który pozwala Ci **convert HTML to mobile**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

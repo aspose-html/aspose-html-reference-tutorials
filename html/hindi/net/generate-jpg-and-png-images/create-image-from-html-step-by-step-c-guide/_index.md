@@ -22,10 +22,6 @@ title: HTML से इमेज बनाएं – चरण‑दर‑चर�
 url: /hi/net/generate-jpg-and-png-images/create-image-from-html-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Image from HTML – Complete C# Tutorial
 
 क्या आपको कभी **HTML से इमेज बनानी** पड़ी है लेकिन सही API कॉल नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब उन्हें थंबनेल के लिए छोटे‑फ़ॉन्ट स्निपेट का PNG या PDF वॉटरमार्क चाहिए होता है। अच्छी खबर यह है कि Aspose.Html के साथ आप इसे कुछ ही लाइनों में कर सकते हैं, और आप सीखेंगे **इमेज साइज सेट करना**, **HTML को PNG में रेंडर करना**, और **फ़ॉन्ट हिन्टिंग सक्षम करना** ताकि परिणाम क्रिस्टल‑क्लियर हों।
@@ -238,8 +234,3 @@ class Program
 <img src="output/hinted.png" alt="फ़ॉन्ट हिन्टिंग के साथ रेंडर किया गया छोटा टेक्स्ट दिखाते हुए HTML से इमेज बनाने का उदाहरण">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

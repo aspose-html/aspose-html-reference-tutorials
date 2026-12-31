@@ -20,10 +20,6 @@ title: JavaでXPathを使用する方法 – HTMLを読み取りテキストを�
 url: /ja/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでXPathを使用する方法 – HTMLを読み取りテキストを抽出する
 
 JavaでHTMLファイルを読み込む際に **xpathの使い方** を疑問に思ったことはありませんか？ あなただけではありません—多くの開発者が、タイトルや見出し、あるいはウェブ生成ページから任意のノードを取得しようとして同じ壁にぶつかります。良いニュースは、数行のコードでブラウザと同じようにDOMをクエリし、必要なテキストを取得できることです。
@@ -195,8 +191,3 @@ Aspose.HTML は HTML の名前空間を自動的に無視しますが、名前�
 次は、より複雑なクエリのために **xpath select element java** を探求したり、複数ノードから **java extract element text** を組み合わせてミニクローラーを構築したりできるでしょう。可能性は無限で、今回書いたコードは信頼できる構成要素となります。
 
 属性や名前空間の扱い、パフォーマンス調整に関する質問があれば、下のコメント欄にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

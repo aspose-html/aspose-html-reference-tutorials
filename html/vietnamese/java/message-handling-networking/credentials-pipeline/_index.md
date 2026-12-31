@@ -77,10 +77,6 @@ url: /vi/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xử lý thông tin xác thực trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -199,11 +195,3 @@ Bây giờ bạn đã biết **how to handle credentials** trong Aspose.HTML cho
 - [Tải tài liệu HTML với thông tin xác thực trong .NET với Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Tải tài liệu HTML bất đồng bộ trong .NET với Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

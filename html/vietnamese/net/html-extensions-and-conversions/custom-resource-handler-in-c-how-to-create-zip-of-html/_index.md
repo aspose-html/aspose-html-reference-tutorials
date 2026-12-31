@@ -61,10 +61,6 @@ title: Xử lý tài nguyên tùy chỉnh trong C# – Cách tạo ZIP của HTM
 url: /vi/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình Xử Lý Tài Nguyên Tùy Chỉnh trong C# – Cách Tạo ZIP của HTML
 
 Bạn đã bao giờ tự hỏi làm sao để tạo một **trình xử lý tài nguyên tùy chỉnh** chuyển đổi tài liệu HTML thành một file ZIP gọn gàng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần đóng gói một trang HTML cùng với CSS, hình ảnh và script để sử dụng ngoại tuyến. Tin tốt? Với Aspose.HTML, bạn có thể thực hiện chỉ với vài dòng code C#—và bạn sẽ có toàn quyền kiểm soát nơi mỗi tài nguyên được lưu.
@@ -306,8 +302,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

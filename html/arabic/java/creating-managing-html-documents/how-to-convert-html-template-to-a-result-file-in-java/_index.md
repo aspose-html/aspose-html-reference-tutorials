@@ -44,10 +44,6 @@ title: كيفية تحويل قالب HTML إلى ملف ناتج في Java
 url: /ar/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل قالب HTML إلى ملف نتيجة في Java
 
 إذا كنت بحاجة إلى **تحويل قالب HTML** إلى ملف HTML نهائي، يوضح لك هذا الدليل كيفية القيام بذلك. سنستعرض تحميل مصدر بيانات JSON، ربطه بالقالب، و**إنشاء HTML من القالب** باستخدام بضع أسطر من كود Java.
@@ -275,7 +271,6 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -283,8 +278,3 @@ HtmlConverter.convertTemplate(templatePath, "result/record123.html", options);
 - [إنشاء مستند HTML باستخدام Java – جلب JSON وتوليد المحتوى](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [كيفية تحويل HTML إلى PDF باستخدام Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى سلسلة باستخدام Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

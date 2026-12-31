@@ -56,10 +56,6 @@ title: HTML mentése ZIP-be C#-val – ZIP archívum létrehozása C#-ban az Asp
 url: /hu/net/advanced-features/save-html-to-zip-with-c-create-zip-archive-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html mentése zip-be C#‑vel – Teljes programozási útmutató
 
 Valaha is elgondolkodtál, hogyan **save html to zip** közvetlenül egy .NET alkalmazásból? Lehet, hogy egy jelentéskészítő eszközt építesz, amelynek egy HTML oldalt kell összecsomagolnia a képekkel, CSS‑sel és JavaScript‑tel egyetlen letölthető csomagba. A jó hír? Nem olyan bonyolult, mint amilyennek hangzik – különösen, ha az Aspose.HTML‑t is bevonod.
@@ -311,10 +307,7 @@ Innen tovább:
 
 Próbáld ki, finomítsd a bejegyzésneveket, vagy adj hozzá titkosítást – a következő funkció csak néhány sorra van. Van kérdésed vagy egy menő felhasználási eseted? Hagyj egy megjegyzést, és tartsuk fenn a beszélgetést. Boldog kódolást!  
 
-
-
 ![Diagram showing HTML document flow into a ZIP archive using a custom resource handler – save html to zip](/images/save-html-to-zip-diagram.png)
-
 
 ## What Should You Learn Next?
 
@@ -323,8 +316,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية تضمين الخطوط في PDF باستخدام Java – د�
 url: /ar/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في ملفات PDF باستخدام Java – دليل شامل
 
 هل تساءلت يومًا **كيف يتم تضمين الخطوط في ملفات PDF** بحيث تبدو مستنداتك متطابقة على كل جهاز؟ إذا كنت تكتب كود Java وتحتاج إلى تحويل تقارير HTML إلى ملفات PDF مصقولة، فأنت في المكان الصحيح. في هذا الدرس سنوضح لك أيضًا **كيفية تحويل HTML إلى PDF باستخدام Java**، اختيار أبعاد الصفحة المناسبة، وجعل ملف PDF الناتج متوافقًا مع معيار PDF/A‑1b — كل ذلك باستخدام Aspose.HTML.
@@ -192,8 +188,3 @@ public class PdfConversionExample {
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

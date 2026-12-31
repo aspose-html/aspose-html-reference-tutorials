@@ -55,10 +55,6 @@ title: 생성된 HTML 결과 저장 – 전체 템플릿 처리 가이드
 url: /ko/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Generated HTML Result – Full Template Processing Guide
 
 생성된 HTML 결과를 **저장**하는 방법을 고민해 본 적 있나요? 머리카락이 빠질 정도로 복잡하게 느껴질 수 있지만, 실제로는 단계별로 나누면 생각보다 간단합니다. 정적 사이트 생성기, 이메일 템플릿 엔진, 혹은 데이터를 깔끔하게 포맷된 페이지에 덤프하고 싶을 때 모두 적용할 수 있는 절차입니다.
@@ -272,8 +268,3 @@ public class TemplateRunner {
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

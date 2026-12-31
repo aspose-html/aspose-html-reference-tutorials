@@ -60,10 +60,6 @@ title: إنشاء مستند SVG – إضافة دائرة وحفظه كـ SVG
 url: /ar/python/general/create-svg-document-add-a-circle-and-save-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند SVG – إضافة دائرة وحفظه كملف SVG
 
 هل احتجت يوماً إلى **إنشاء مستند SVG** من الشيفرة ولكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ يواجه العديد من المطورين هذا العائق عندما يبدؤون أول مرة مع الرسومات المتجهة. في هذا الدرس سنستعرض مثالًا صغيرًا ومستقلاً يوضح لك كيفية **إضافة دائرة إلى SVG**، ثم **حفظ ملف SVG** بحيث يمكنك **تصدير الرسم كملف SVG** للاستخدام على الويب أو في أدوات التصميم.
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

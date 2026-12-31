@@ -64,10 +64,6 @@ title: C#'ta HTML'yi Görsele Dönüştürme – Tam Kılavuz
 url: /tr/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML’yi Görsele Dönüştürme – Tam Kılavuz
 
 Bir .NET uygulamasında **render HTML to image** yapmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Web önizlemeleri için bir küçük resim oluşturucu ya da e-posta şablonlarını paylaşılabilir PNG’lere dönüştürme gibi bir şey yapıyor olun, net grafikler ve okunabilir metin elde etmek çok önemlidir.
@@ -86,8 +82,6 @@ Bu öğreticide, **convert HTML to PNG** işlemini, **improve text clarity** sa�
 - .NET 6+ (kod .NET Framework 4.6+ üzerinde de çalışır).  
 - Kullandığınız HTML render kütüphanesine bir referans (ör. **HtmlRenderer**, **HtmlAgilityPack**, veya `HtmlRenderer.Render` sağlayan herhangi bir kütüphane).  
 - Mevcut bir `HtmlDocument` örneği (dosyadan ya da string’den yüklendiğini varsayacağız).
-
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
 
 ## Adım 1 – Görüntü Render Seçeneklerini (Antialiasing) Yapılandırma
 
@@ -222,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose Kullanarak HTML’yi PNG’ye Render Etme – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML’yi PNG Olarak Render Etme – Tam C# Kılavuzu](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose.HTML ile .NET’te HTML’yi PNG’ye Render Etme](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

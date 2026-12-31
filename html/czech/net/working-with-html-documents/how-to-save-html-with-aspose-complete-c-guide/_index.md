@@ -22,10 +22,6 @@ title: Jak uložit HTML pomocí Aspose – Kompletní průvodce C#
 url: /cs/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML pomocí Aspose – Kompletní průvodce pro C#
 
 **Jak uložit HTML** je běžný úkol, když potřebujete archivovat webovou stránku, předat ji jinému servisu nebo jednoduše prozkoumat její zdroje offline. Už jste se někdy ptali, jak načíst HTML z URL, použít Aspose a zapsat HTML do proudu bez manipulace s dočasnými soubory? V tomto tutoriálu projdeme praktické, end‑to‑end řešení, které to přesně dělá.
@@ -235,8 +231,6 @@ Spusťte jej a uvidíte celý HTML balíček vytištěný do konzole. Nahraďte 
 
 ## Ilustrace obrázku
 
-![how to save html example](https://example.com/placeholder-image.png)
-
 *Alt text:* **how to save html example** – vizualizuje paměťový stream obsahující HTML + zdroje.
 
 ---
@@ -244,8 +238,3 @@ Spusťte jej a uvidíte celý HTML balíček vytištěný do konzole. Nahraďte 
 ## Závěr
 
 Právě jsme ukázali **jak uložit HTML** pomocí výkonného API Aspose, probrali nuance **načítání html z url**, vysvětlili **jak použít Aspose** pro zpracování zdrojů a ukázali čistý způsob **zapsání HTML do proudu**. Přístup je nenáročný, nevyžaduje žádné dočasné soubory a lze jej přizpůsobit pro cloudové funkce, background úlohy,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

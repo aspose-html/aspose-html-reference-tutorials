@@ -22,10 +22,6 @@ title: แปลง HTML เป็น PDF – คู่มือครบถ้�
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF – คู่มือเต็มสำหรับการบันทึก PDF ไปยัง Azure Blob
 
 เคยต้องการ **แปลง HTML เป็น PDF** แล้วเก็บไฟล์ PDF ไว้โดยตรงใน Azure Blob storage หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากเจออุปสรรคเดียวกันเมื่อสร้าง pipeline รายงาน, ตัวสร้างใบแจ้งหนี้, หรือเครื่องมือส่งออกเว็บไซต์แบบสถิต (static‑site). ข่าวดีคือ? ด้วย Aspose HTML Cloud คุณทำได้ด้วยไม่กี่บรรทัดของ Java—ไม่ต้องใช้ไลบรารี PDF ในเครื่อง
@@ -162,8 +158,6 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 
 ---
 
-![แปลง HTML เป็น PDF ด้วย Aspose และ Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "แปลง HTML เป็น PDF ด้วย Aspose และ Azure Blob")
-
 *ข้อความแทนภาพ:* **แปลง html เป็น pdf ด้วย Aspose และ Azure Blob**
 
 ---
@@ -175,8 +169,3 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 ต่อไปทำอะไร? ลองสลับ `PdfSaveOptions` เป็น `ImageSaveOptions` เพื่อสร้าง PNG แทน PDF, หรือเชื่อมฟังก์ชันเข้ากับ Azure Event Grid trigger เพื่อให้ไฟล์ HTML ใหม่ทุกไฟล์ถูกแปลงโดยอัตโนมัติ. ความเป็นไปได้ไม่มีขีดจำกัดเมื่อคุณผสานการจัดเก็บคลาวด์กับการแปลงตามความต้องการ  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และอย่าลังเลที่จะคอมเมนต์หากเจออุปสรรคใด ๆ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

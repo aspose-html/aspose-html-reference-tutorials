@@ -10,10 +10,6 @@ url: /vi/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Màu Nền Hình Ảnh cho Chuyển Đổi EPUB sang Hình Ảnh
 
 Trong các quy trình làm việc hiện đại trên web và tài liệu, **Aspose.HTML for Java** cung cấp cho bạn khả năng chuyển đổi sách điện tử như EPUB thành hình ảnh raster đồng thời cho phép bạn kiểm soát toàn bộ đầu ra trực quan. Bằng cách sử dụng tùy chọn **set image background color** cùng với **custom page size**, bạn có thể tạo ra các hình ảnh khớp hoàn hảo với các thành phần UI, bố cục in ấn, hoặc bất kỳ yêu cầu xử lý nào phía sau. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình — từ các yêu cầu trước đến bước chuyển đổi cuối cùng — để bạn có thể **convert EPUB to image** một cách tự tin.
@@ -128,16 +124,14 @@ Có, Aspose.HTML for Java hỗ trợ nhiều loại chuyển đổi, bao gồm H
 ### 5. Aspose.HTML for Java có phù hợp cho cả người mới và lập trình viên có kinh nghiệm không?
 Chắc chắn! Người mới có thể bắt đầu với các ví dụ đơn giản, trong khi người dùng nâng cao có thể khai thác toàn bộ API cho các quy trình phức tạp.
 
-**Câu hỏi bổ sung**
+### 6. Tôi có thể chuyển đổi nhiều trang EPUB thành các hình ảnh riêng biệt không?
+Có. Sử dụng vòng lặp qua các chỉ số trang, điều chỉnh `options.setPageSetup(pageSetup)` cho mỗi trang, và gọi `Converter.convertEPUB` liên tục.
 
-**Q: Tôi có thể chuyển đổi nhiều trang EPUB thành các hình ảnh riêng biệt không?**  
-A: Có. Sử dụng vòng lặp qua các chỉ số trang, điều chỉnh `options.setPageSetup(pageSetup)` cho mỗi trang, và gọi `Converter.convertEPUB` liên tục.
+### 7. Làm sao để thay đổi chất lượng hình ảnh JPEG?
+Đặt `options.setQuality(90)` (giá trị 0‑100) trước khi thực hiện chuyển đổi.
 
-**Q: Làm sao để thay đổi chất lượng hình ảnh JPEG?**  
-A: Đặt `options.setQuality(90)` (giá trị 0‑100) trước khi thực hiện chuyển đổi.
-
-**Q: Thư viện có hỗ trợ nền trong suốt không?**  
-A: Đối với đầu ra PNG, bạn có thể dùng `options.setBackgroundColor(Color.getTransparent())`.
+### 8. Thư viện có hỗ trợ nền trong suốt không?
+Đối với đầu ra PNG, bạn có thể dùng `options.setBackgroundColor(Color.getTransparent())`.
 
 ## Các chủ đề liên quan bạn có thể khám phá
 - **How to convert EPUB to PNG** – chuyển sang `ImageFormat.Png` và tùy chọn đặt nền trong suốt.  
@@ -155,10 +149,3 @@ Có câu hỏi hoặc cần hỗ trợ? Hãy liên hệ với [cộng đồng As
 **Cập nhật lần cuối:** 2026-03-24  
 **Kiểm tra với:** Aspose.HTML for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

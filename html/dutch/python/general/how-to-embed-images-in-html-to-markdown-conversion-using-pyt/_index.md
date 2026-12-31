@@ -59,10 +59,6 @@ title: Hoe afbeeldingen in HTML-naar-Markdown-conversie in te sluiten met Python
 url: /nl/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen inbedden bij HTML-naar-Markdown conversie met Python
 
 Als je **afbeeldingen moet inbedden** tijdens het converteren van een HTML‑bestand naar Markdown, biedt deze tutorial een complete, kant‑klaar oplossing. Met Aspose.HTML voor Python kun je HTML naar Markdown converteren, elke afbeelding als een Base64‑string inbedden, en het resultaat met één enkele aanroep opslaan.
@@ -71,12 +67,10 @@ Afbeeldingen inbedden als Base64 elimineert externe bestandsafhankelijkheden, wa
 
 > **Vereisten**  
 > • Python 3.8+ geïnstalleerd  
-> • `aspose.html` package (`pip install aspose-html`)  
+> • `aspose.html` package (`pip install aspose-html-net`)  
 > • Een lokaal HTML‑bestand (`sample.html`) dat minstens één `<img>`‑tag bevat  
 
 Aan het einde van deze gids kun je een script uitvoeren dat `embedded_images.md` genereert, een Markdown‑bestand waarin elke afbeelding al is ingebed als een Base64‑data‑URI.
-
-![Hoe afbeeldingen inbedden bij HTML-naar-Markdown conversie met Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot die laat zien hoe je afbeeldingen inbedt bij HTML-naar-Markdown conversie met Python"}
 
 ## Hoe afbeeldingen inbedden bij HTML-naar-Markdown conversie
 
@@ -240,8 +234,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML op te slaan als GIF met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [Hoe HTML naar JPEG te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Hoe HTML naar PDF te converteren met Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

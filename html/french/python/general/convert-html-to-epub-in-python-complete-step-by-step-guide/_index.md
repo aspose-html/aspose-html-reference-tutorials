@@ -46,10 +46,6 @@ title: Convertir le HTML en EPUB avec Python – Guide complet étape par étape
 url: /fr/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en EPUB avec Python – Guide complet étape par étape
 
 Vous êtes‑vous déjà demandé comment **convertir HTML en EPUB** sans vous arracher les cheveux ? Vous n'êtes pas le seul—les développeurs ont constamment besoin de transformer des pages web en livres électroniques pour la lecture hors ligne, et le faire en Python est étonnamment simple. Dans ce tutoriel, nous allons parcourir le chargement d'un fichier HTML en Python, la conversion de ce HTML en EPUB, et même transformer la même source en MHTML pour des archives compatibles avec les e‑mails.
@@ -57,8 +53,6 @@ Vous êtes‑vous déjà demandé comment **convertir HTML en EPUB** sans vous a
 À la fin du guide, vous disposerez d'un script prêt à l'exécution qui prend un seul fichier `sample.html` et génère à la fois `sample.epub` et `sample.mhtml`. Pas de mystère, juste du code clair et des explications.
 
 ---
-
-![Diagramme du pipeline de conversion](https://example.com/images/convert-html-epub.png "Diagramme montrant le flux de conversion html en epub")
 
 ## Ce que vous allez construire
 
@@ -290,8 +284,6 @@ Vous avez maintenant à la fois `sample.epub` et `sample.mhtml` côte à côte.
 
 Voici le script complet, prêt à l'exécution, qui combine tout. Enregistrez-le sous le nom `convert_html.py` et remplacez `YOUR_DIRECTORY` par le chemin contenant votre `sample.html`.
 
-
-
 ## Ce que vous devriez apprendre ensuite
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -299,8 +291,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment convertir HTML en MHTML avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Comment convertir EPUB en PDF avec Java – En utilisant Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Comment convertir EPUB en images avec Aspose.HTML pour Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

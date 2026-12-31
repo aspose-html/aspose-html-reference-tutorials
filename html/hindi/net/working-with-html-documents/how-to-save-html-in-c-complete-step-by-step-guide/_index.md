@@ -22,10 +22,6 @@ title: C# में HTML कैसे सहेजें – पूर्ण च
 url: /hi/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML कैसे सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आप कभी सोचते रहे हैं **how to save html** को `HTMLDocument` से फ़ाइल सिस्टम को छुए बिना सहेजने के बारे में? शायद आप एक वेब‑सेवा बना रहे हैं जिसे उत्पन्न मार्कअप को प्रतिक्रिया के रूप में लौटाना है, या आप सिर्फ परीक्षण के लिए सब कुछ मेमोरी में रखना चाहते हैं। किसी भी तरह, आप सही जगह पर हैं।
@@ -237,8 +233,3 @@ A: बहुत बड़े दस्तावेज़ों के लिए 
 क्या आपके पास और परिदृश्य हैं जिनके बारे में आप जिज्ञासु हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें! 
 
 ![HTML सहेजने का उदाहरण](/images/save-html.png "HTML सहेजने का चित्रण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

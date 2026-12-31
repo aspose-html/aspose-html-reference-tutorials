@@ -15,10 +15,6 @@ url: /zh-hant/java/converting-html-to-various-image-formats/convert-html-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 將 HTML 轉換為 JPG
 
 在本教學中，您將學習 **如何將 HTML 轉換為 JPG**，使用功能強大的 Aspose.HTML 程式庫 for Java。無論是產生縮圖、建立影像報表，或將網頁存檔為圖片，HTML 轉 JPG 在現代應用程式中都是常見需求。我們將說明前置條件、匯入必要套件，並將轉換流程拆解為清晰、易於管理的步驟，讓您快速掌握整個工作流程。
@@ -156,10 +152,3 @@ Aspose.HTML for Java 讓 **convert html to jpg** 工作流程變得簡單且可�
 **最後更新：** 2026-03-31  
 **測試環境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: ePub PDF útmutató – Konvertáld e‑könyveidet Java‑val percek ala
 url: /hu/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-your-ebooks-with-java-in-minute/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub to pdf útmutató – Konvertálja e‑könyveit Java‑val
 
 Valaha szüksége volt egy **epub to pdf tutorial**‑ra, mert a kedvenc olvasója csak PDF‑et támogat? Nem egyedül van. Sok fejlesztő ütközik ebbe a problémába, amikor e‑könyveket szeretne beágyazni webportálokba, mobilalkalmazásokba vagy vállalati képzési platformokra. A jó hír? Néhány Java sorral és az Aspose.HTML könyvtárral bármely EPUB‑ot átalakíthat egy kifinomult PDF‑évé – gyorsan, megbízhatóan és manuális másolás‑beillesztés nélkül.
@@ -258,8 +254,3 @@ Ne feledje: a `Converter.convert` hívás végzi a nehéz munkát, de a betűtí
 További kérdései vannak – például „Hozzáadhatok vízjelet?” vagy „Mi a helyzet a DRM‑védett e‑könyvekkel?” – nyugodtan nézze meg az Aspose dokumentációját vagy hagyjon megjegyzést alább. Boldog konvertálást! 
 
 ![Diagram illustrating the epub to pdf conversion flow – primary step-by-step process](/images/epub-to-pdf-flow.png "epub to pdf tutorial diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

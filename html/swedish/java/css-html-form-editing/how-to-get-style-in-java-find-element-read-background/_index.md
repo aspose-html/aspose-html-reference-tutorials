@@ -23,10 +23,6 @@ title: Hur man får stil i Java – Hitta element och läs bakgrund
 url: /sv/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hämtar stil i Java – Komplett guide
 
 Har du någonsin undrat **hur man får stil** på ett DOM‑element när du arbetar med Java? Kanske bygger du en web‑scraper, en PDF‑generator, eller bara behöver verifiera en sidas utseende och känsla. I så fall har du hamnat på rätt ställe. Den här handledningen visar dig **hur man får stil** med Aspose.HTML, från att ladda HTML‑filen till att läsa bakgrundsfärgen på ett specifikt `<div>`.
@@ -190,8 +186,3 @@ Du bör se den beräknade bakgrundsfärgen skriven till konsolen, vilket bekräf
 - **Multiple CSS files** – Aspose.HTML laddar automatiskt externa stilmallar som refereras via `<link>`‑taggar. Se bara till att `href`‑sökvägarna är åtkomliga från filsystemet eller URL:en.
 - **Inline vs. External** – Inline‑`style`‑attribut har högre prioritet, men den beräknade stilen tar redan hänsyn till kaskaden, så du behöver ingen extra logik.
 - **Transparency handling** – If the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

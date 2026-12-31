@@ -24,10 +24,6 @@ title: Hogyan állítsuk be a DPI-t HTML‑ből PNG‑re konvertáláskor – Ja
 url: /hu/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a DPI‑t HTML‑ről PNG‑re konvertáláskor – Java útmutató
 
 A DPI beállítása gyakran hiányzó láncszem, amikor éles PNG‑t szeretnénk egy HTML‑oldalból. Elmosódott képernyőképet kapsz? A megoldás általában olyan egyszerű, hogy a DPI‑t módosítod, mielőtt exportálnád. Ebben a tutorialban megtanulod, **hogyan állítsd be a DPI‑t**, **hogyan konvertálj HTML‑t PNG‑re**, és még néhány változatot is megvizsgálunk, például **hogyan generáljunk PNG** fájlokat jelentésekhez vagy dokumentációhoz.  
@@ -227,8 +223,3 @@ Innen tovább felfedezheted a **HTML‑t PNG‑ként exportálás** lehetőség�
 Ha hasznosnak találtad ezt az útmutatót, csillagozd a GitHub‑on, oszd meg a csapattársaiddal, vagy kísérletezz a DPI‑értékekkel, hogy lásd, hogyan befolyásolják a nyomtatási minőséget. Boldog kódolást!  
 
 ![dpi beállításának példája](example.png){alt="dpi beállításának példája"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

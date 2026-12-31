@@ -44,10 +44,6 @@ title: Java에서 HTML을 WebP로 변환하기 – 완전 단계별 가이드
 url: /ko/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 WebP로 변환 – 완전 단계별 가이드
 
 머리카락을 뽑지 않고 **convert html to webp** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 반응형 사이트나 저대역폭 이메일 뉴스레터를 위해 *save html as webp* 해야 할 때 벽에 부딪히곤 합니다.
@@ -227,8 +223,3 @@ public class ConvertHtmlToWebP {
 - [HTML to Image Java – Aspose.HTML로 HTML을 TIFF로 변환](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg to png java – Aspose.HTML for Java를 사용해 SVG를 이미지로 변환](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML for Java를 사용해 EPUB을 이미지로 변환 – 사용자 정의 페이지 크기 설정](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

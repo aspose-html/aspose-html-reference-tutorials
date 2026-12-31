@@ -46,10 +46,6 @@ title: Konwertuj EPUB na PNG w Javie – Kompletny przewodnik Aspose HTML
 url: /pl/java/converting-between-epub-and-image-formats/convert-epub-to-png-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie EPUB do PNG w Javie – Kompletny przewodnik Aspose HTML
 
 Czy kiedykolwiek potrzebowałeś **konwertować EPUB do PNG**, ale nie byłeś pewien, która biblioteka zapewni Ci wyniki piksel‑perfekcyjne? Nie jesteś sam. Wielu programistów Javy napotyka ten problem przy budowaniu podglądów e‑booków lub generowaniu miniatur dla cyfrowych bibliotek.  
@@ -191,8 +187,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Po uruchomieniu programu powinieneś zobaczyć plik PNG odzwierciedlający pierwszą stronę EPUB‑a. Otwórz go w dowolnym przeglądarce obrazów — Windows Photos, macOS Preview lub nawet w przeglądarce internetowej. Wymiary będą odpowiadały rozmiarowi viewportu zdefiniowanemu w CSS‑ie EPUB‑a, a tekst powinien być zaznaczalny, jeśli później uruchomisz krok OCR.
 
-![convert epub to png example output](https://example.com/images/epub-page1.png "convert epub to png example output")
-
 *Alt text:* **convert epub to png** example output showing a rendered e‑book page.
 
 ---
@@ -223,8 +217,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB to XPS using Aspose.HTML for Java](/html/english/java/converting-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

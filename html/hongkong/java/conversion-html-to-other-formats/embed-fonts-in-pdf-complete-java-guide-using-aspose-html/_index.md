@@ -52,10 +52,6 @@ title: 在 PDF 中嵌入字型 – 使用 Aspose HTML 的完整 Java 指南
 url: /zh-hant/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 中嵌入字型 – 使用 Aspose HTML 的完整 Java 指南
 
 需要在使用 Java 轉換 HTML 時 **embed fonts in PDF** 嗎？您來對地方了。無論是產生發票、報告或行銷傳單，缺少字型都會讓本來精美的文件在收件者的機器上變成亂碼。於本教學中，我們將一步步示範完整、端對端的 **aspose convert html to pdf** 工作流程，確保字型保持在您指定的位置。
@@ -216,15 +212,8 @@ byte[] pdfBytes = outputStream.toByteArray();
 
 ## 完整可執行範例（所有程式碼彙集於此）
 
-
-
 ## 相關教學
 
 - [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 配置字型](/html/english/java/configuring-environment/configure-fonts/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何在將 EPUB 轉換為 PDF 時嵌入字型（Java）](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

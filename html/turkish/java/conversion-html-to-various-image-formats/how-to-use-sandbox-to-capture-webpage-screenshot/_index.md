@@ -24,10 +24,6 @@ title: Sandbox'ı Kullanarak Web Sayfasının Ekran Görüntüsünü Almak
 url: /tr/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sandbox Kullanarak Web Sayfası Ekran Görüntüsü Alma
 
 Sandbox kullanarak web sayfası ekran görüntüsü alma, duyarlı bir sayfanın piksel‑tam ön izlemesini gerektiğinde sıkça karşılaşılan bir gereksinimdir. Bu rehberde ayrıca Aspose.HTML for Java kullanarak **HTML’yi PNG olarak kaydetmeyi** gösterecek, *html to image conversion* ve *html to png conversion* süreçlerini tek, tekrarlanabilir bir örnekle ele alacağız.
@@ -197,8 +193,3 @@ Artık **sandbox nasıl kullanılır** sorusunun cevabını biliyorsunuz: bir we
 Sırada ne var? PNG çıktısını PDF’ye dönüştürmeyi deneyin, Retina ekranları taklit etmek için farklı device pixel ratio değerleriyle oynayın veya onlarca URL’nin toplu işlenmesini otomatikleştirin. Aynı sandbox tekniği, CI boru hatlarında, görsel regresyon testlerinde veya bir içerik yönetim sistemi için küçük resim üretiminde **html to png conversion** amacıyla da yeniden kullanılabilir.
 
 Herhangi bir sorunla karşılaşırsanız yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

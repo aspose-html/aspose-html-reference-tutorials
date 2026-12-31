@@ -49,10 +49,6 @@ title: เพิ่มย่อหน้าใน HTML ด้วย fixed thread
 url: /th/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มย่อหน้าใน HTML ด้วย Fixed Thread Pool สำหรับการแปลงเป็น PDF
 
 หากคุณต้องการ **add paragraph to HTML** ขณะแปลงชุดหน้าเว็บจำนวนมากเป็น PDF, **fixed thread pool** จะให้ประสิทธิภาพที่คาดการณ์ได้และหลีกเลี่ยงการทำให้ CPU ทำงานหนักเกินไป ในบทแนะนำนี้คุณจะเห็นว่า `ExecutorService` ของ Java ทำงานร่วมกับ Aspose.HTML อย่างไรเพื่อโหลดไฟล์ HTML แต่ละไฟล์, แทรกแท็ก `<p>` และบันทึกผลลัพธ์เป็น PDF — ทั้งหมดนี้โดยไม่เสียความเสถียร ที่จบคุณจะมีตัวอย่างพร้อมใช้งานที่สามารถขยายตามจำนวนคอร์ตรอจิตของเครื่องใดก็ได้
@@ -80,8 +76,6 @@ url: /th/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * กลยุทธ์เพื่อ **process multiple files concurrently** พร้อมการคาดการณ์การใช้หน่วยความจำ.  
 * เคล็ดลับเร็วในการ **add paragraph HTML** ให้แต่ละเอกสารเพื่อดูการแปลง.  
 * ขั้นตอนที่แน่นอนในการ **save HTML as PDF** และทำความสะอาด thread pool.
-
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
 
 [Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram")
 
@@ -270,10 +264,3 @@ public class ParallelConversion {
 - [แปลง Html เป็น Pdf ใน Java ด้วย Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [บทแนะนำ Java Thread Pool แปลงหลายไฟล์ Html เป็น Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [สร้าง Fixed Thread Pool สำหรับการแปลง Html เป็น Pdf แบบแบช](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

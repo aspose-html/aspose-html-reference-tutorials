@@ -25,10 +25,6 @@ title: HTML ZIP-be mentése C#-ban – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be – Teljes útmutató
 
 Valaha szükséged volt **HTML mentése ZIP-be**, de nem tudtad, mely osztályokat kell használni? Nem vagy egyedül. Sok web‑automatizálási projektben egy HTML fájl plusz képek, CSS és szkriptek keletkeznek, amelyeket együtt kell szállítani. A jó hír, hogy néhány C# sorral minden erőforrást közvetlenül egy ZIP fájlba streamelhetsz – ideiglenes mappák nélkül.  
@@ -238,8 +234,3 @@ Most bemutattuk, hogyan **save HTML to ZIP** C#‑ban az Aspose.Html erőforrás
 Innen tovább:
 
 - Explore streaming large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

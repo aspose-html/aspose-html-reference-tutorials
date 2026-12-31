@@ -50,10 +50,6 @@ title: Πώς να μετατρέψετε το HTML σε Markdown με συνδ�
 url: /el/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε HTML σε Markdown με συνδέσμους σε Python
 
 Αν χρειάζεστε να **μετατρέψετε HTML σε Markdown** γρήγορα, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα για να το κάνετε ενώ διατηρείτε τους υπερσυνδέσμους και τη δομή των παραγράφων. Θα ανακαλύψετε επίσης **πώς να συμπεριλάβετε συνδέσμους** ώστε το παραγόμενο markdown να διαβάζεται φυσικά.  
@@ -69,7 +65,7 @@ url: /el/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 Μπορείτε να εγκαταστήσετε το πακέτο Aspose.HTML με pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv venv`) για να διατηρήσετε τις εξαρτήσεις απομονωμένες.
@@ -240,8 +236,3 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 - [Πώς να χρησιμοποιήσετε το Aspose – Μετατροπή HTML σε Markdown και εξαγωγή συνδέσμων](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [Πώς να εξάγετε συνδέσμους: Μετατροπή HTML σε Markdown με Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Μετατροπή HTML σε Markdown με Aspose – Πλήρης οδηγός Python](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Hogyan használjuk a SaveOptions‑t az Aspose.HTML‑ben (Python)
 url: /hu/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a SaveOptions-t az Aspose.HTML-ben (Python)
 
 Az Aspose.HTML for Python SaveOptions használata sok fejlesztő kérdése, amikor hatalmas HTML fájlokkal dolgoznak. Ha **nagy HTML oldal** átalakítására van szükséged, miközben szoros kontrollt tartasz a **resource handling alkalmazásában**, jó helyen vagy.  
@@ -67,7 +63,7 @@ Ebben az útmutatóban egy valós példán keresztül mutatjuk be: egy nehéz HT
 ## Amire szükséged lesz
 
 - **Python 3.8+** (a kód típusjelöléseket használ, de bármely friss verzión működik)  
-- **Aspose.HTML for Python via .NET** – telepítés: `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – telepítés: `pip install aspose-html-net`  
 - Egy **nagy HTML fájl**, amelyet le szeretnél kicsinyíteni vagy átalakítani (a példában `big_page.html`)  
 - Egy kis mennyiségű lemezhely a kimeneti fájl számára  
 
@@ -231,7 +227,6 @@ Nyisd meg a feldolgozott fájlt; egy soványabb oldal jelenik meg, amely még mi
 
 Most már alaposan ismered, **hogyan kell használni a SaveOptions‑t** az Aspose.HTML‑ben
 
-
 ## Mit érdemes még megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
@@ -239,8 +234,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,17 +45,11 @@ title: Mengonversi HTML ke EPUB dengan Python – Panduan Lengkap Langkah demi L
 url: /id/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke EPUB dengan Python – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya bagaimana cara **mengonversi HTML ke EPUB** tanpa membuat rambut Anda rontok? Anda bukan satu-satunya—para pengembang terus-menerus perlu mengubah halaman web menjadi e‑book untuk dibaca secara offline, dan melakukannya dengan Python ternyata sangat mudah. Dalam tutorial ini kami akan menjelaskan cara memuat file HTML di Python, mengonversi HTML tersebut ke EPUB, dan bahkan mengubah sumber yang sama menjadi MHTML untuk arsip yang ramah email.
 
 Pada akhir panduan, Anda akan memiliki skrip siap‑jalankan yang mengambil satu file `sample.html` dan menghasilkan baik `sample.epub` maupun `sample.mhtml`. Tidak ada misteri, hanya kode yang jelas dan penjelasan.
-
-![Diagram alur konversi](https://example.com/images/convert-html-epub.png "Diagram yang menunjukkan alur kerja mengonversi html ke epub")
 
 ## Apa yang Akan Anda Bangun
 
@@ -275,8 +269,6 @@ Sekarang Anda memiliki `sample.epub` dan `sample.mhtml` berdampingan.
 
 Berikut adalah skrip lengkap yang siap dijalankan yang menggabungkan semuanya. Simpan sebagai `convert_html.py` dan ganti `YOUR_DIRECTORY` dengan jalur yang berisi `sample.html` Anda.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -284,8 +276,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengonversi HTML ke MHTML dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [Cara Mengonversi EPUB ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

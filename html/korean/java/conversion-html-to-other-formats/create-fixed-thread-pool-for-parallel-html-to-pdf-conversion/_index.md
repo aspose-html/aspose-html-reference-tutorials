@@ -49,10 +49,6 @@ title: fixed thread pool PDF 변환에서 HTML에 단락 추가
 url: /ko/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고정 스레드 풀 PDF 변환에서 HTML에 단락 추가
 
 대량의 페이지를 PDF로 변환하면서 **HTML에 단락을 추가**해야 하는 경우, **고정 스레드 풀**은 예측 가능한 성능을 제공하고 CPU 과부하를 방지합니다. 이 튜토리얼에서는 Java의 `ExecutorService`가 Aspose.HTML과 함께 작동하여 각 HTML 파일을 로드하고 `<p>` 태그를 삽입한 뒤 결과를 PDF로 저장하는 방법을 보여줍니다—안정성을 희생하지 않고 말이죠. 끝까지 진행하면 모든 머신의 논리 코어 수에 맞게 확장 가능한 바로 실행 가능한 예제를 얻게 됩니다.
@@ -78,8 +74,6 @@ url: /ko/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * 메모리 사용량을 예측 가능하게 유지하면서 **여러 파일을 동시에 처리**하는 전략.  
 * 각 문서에 **HTML 단락을 추가**하는 간단한 트릭으로 변환 과정을 확인하는 방법.  
 * **HTML을 PDF로 저장**하고 스레드 풀을 정리하는 정확한 단계.
-
-![고정 스레드 풀 다이어그램 만들기](https://example.com/fixed-thread-pool.png "고정 스레드 풀 다이어그램 만들기"){alt="고정 스레드 풀 다이어그램 만들기"}
 
 [고정 스레드 풀 다이어그램 만들기](https://example.com/fixed-thread-pool.png "고정 스레드 풀 다이어그램 만들기")
 
@@ -151,11 +145,6 @@ executor.awaitTermination(1, TimeUnit.HOURS);
 **마지막 업데이트:** 2026-11-05  
 **테스트 환경:** Aspose.HTML 24.11 for Java  
 **작성자:** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -272,11 +261,3 @@ public class ParallelConversion {
 - [Java 병렬 고정 스레드 풀 가이드에서 HTML을 PDF로 변환](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Java 스레드 풀 튜토리얼: 여러 HTML 파일을 PDF로 변환](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [배치 HTML을 PDF로 변환하기 위한 고정 스레드 풀 만들기](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

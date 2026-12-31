@@ -23,10 +23,6 @@ title: C#'ta Dizeden HTML Oluşturma – Bellek Akışıyla Tam Kılavuz
 url: /tr/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Dizeden HTML Oluşturma – Bellek Akışıyla Tam Kılavuz
 
 Hiç **create HTML from string**'i kullanarak ve dosya sistemine dokunmadan her şeyi bellekte tutmanız gerekti mi? Tek başınıza değilsiniz. Birçok geliştirici, dinamik işaretlemeyi anında—örneğin bir e-posta şablonu veya PDF dönüşümü için—oluşturmak istediklerinde bu engelle karşılaşıyor, ancak geçici bir dosyanın diske yayılmasını istemiyor.  
@@ -270,8 +266,3 @@ C#'ta **create HTML from string**'i nasıl yapacağınızı, sonucu bir **custom
 Bu desen, e-posta şablonlaması, PDF oluşturma veya anlık HTML işaretlemesi gerektiği herhangi bir senaryo için yeterince esnektir. Sonraki adımda, görselleri Base64 olarak gömmeyi, `HtmlSaveOptions`'ı küçültme için ayarlamayı veya string'i PDF dönüşümü için Aspose.PDF'ye beslemeyi keşfedebilirsiniz.
 
 Kaynakları yönetme, kodlama veya performans hakkında daha fazla sorunuz mu var? Aşağıya bir yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

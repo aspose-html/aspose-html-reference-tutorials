@@ -23,10 +23,6 @@ title: Cách lưu HTML trong C# – Trình xử lý tài nguyên tùy chỉnh & 
 url: /vi/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu HTML trong C# – Trình xử lý tài nguyên tùy chỉnh & ZIP
 
 Bạn đã bao giờ tự hỏi **cách lưu HTML** trong C# mà không cần chạm tới hệ thống tệp? Có thể bạn cần markup cho một mẫu email, hoặc bạn muốn truyền trực tiếp nó tới trình duyệt. Dù sao, vấn đề vẫn giống nhau: bạn có một đối tượng `HTMLDocument`, nhưng không biết đầu ra sẽ được lưu ở đâu.
@@ -285,8 +281,3 @@ Khi bạn sử dụng `MemoryResourceHandler`, mọi thứ tồn tại trong RAM
 ## Conclusion
 
 Bạn giờ đã biết **cách lưu HTML** trong C# bằng cách sử dụng một `MemoryResourceHandler` tùy chỉnh, và đã thấy một triển khai cụ thể của **cách tạo ZIP** bằng một `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

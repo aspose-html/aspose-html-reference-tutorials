@@ -51,10 +51,6 @@ title: Wie man Antialiasing deaktiviert, um schärfere Bilder zu erhalten – Sc
 url: /de/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Antialiasing für schärfere Bilder deaktiviert – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Antialiasing** beim Rendern von HTML zu einem Bild deaktiviert? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn ihre Symbole oder Diagramme unscharf werden, weil der Renderer standardmäßig jede Kante glättet. Die gute Nachricht? Das Ausschalten von Antialiasing ist ein Einzeiler und verbessert sofort die **Bildschärfe** für pixelperfekte Szenarien.
@@ -221,8 +217,3 @@ Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie ihm einen Daumen‑hoch, tei
 - [Wie man HTML zu PNG mit Aspose rendert – Komplett‑Leitfaden](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML5‑ und Canvas‑Rendering mit Aspose.HTML für Java](/html/english/java/html5-canvas-rendering/)
 - [Wie man Aspose.HTML für Java verwendet – HTML5‑Canvas‑Rendering meistern](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

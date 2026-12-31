@@ -24,10 +24,6 @@ title: jak ustawić dpi – renderowanie HTML do PNG przy użyciu AsposeHTML
 url: /pl/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak ustawić dpi – renderowanie HTML do PNG przy użyciu AsposeHTML
 
 Zastanawiałeś się kiedyś **jak ustawić dpi** dla obrazu w stylu zrzutu ekranu generowanego ze strony internetowej? Może potrzebujesz PNG o 300 DPI do druku lub niskiej rozdzielczości miniaturki do aplikacji mobilnej. W obu przypadkach sztuczka polega na poinformowaniu silnika renderującego, jaką logiczną wartość DPI chcesz, a następnie pozwolić mu wykonać ciężką pracę.  
@@ -35,8 +31,6 @@ Zastanawiałeś się kiedyś **jak ustawić dpi** dla obrazu w stylu zrzutu ekra
 W tym samouczku pobierzemy żywy URL, wyrenderujemy go do pliku PNG, **ustawimy rozmiar viewportu**, dostosujemy DPI i w końcu **zapiszemy HTML jako PNG** — wszystko przy użyciu Aspose.HTML dla Javy. Bez zewnętrznych przeglądarek, bez nieporęcznych narzędzi wiersza poleceń — po prostu czysty kod Java, który możesz wkleić do dowolnego projektu Maven lub Gradle.
 
 > **Pro tip:** Jeśli potrzebujesz tylko szybkiej miniaturki, możesz pozostawić DPI na 96 DPI (domyślne dla większości ekranów). Dla zasobów gotowych do druku podnieś je do 300 DPI lub wyżej.
-
-![how dpi example](https://example.com/images/how-to-set-dpi.png "how to set dpi example")
 
 ## Czego będziesz potrzebować
 
@@ -217,8 +211,3 @@ Przeszliśmy przez **jak ustawić dpi** przy **renderowaniu HTML do PNG**, omów
 Od tego miejsca możesz eksperymentować z różnymi wartościami DPI, większymi viewportami lub nawet przetwarzać wsadowo listę URLi. Chcesz przekonwertować całą witrynę na miniaturki PNG? Po prostu iteruj po tablicy URLi i ponownie użyj tej samej konfiguracji sandbox.
 
 Szczęśliwego renderowania i niech Twoje zrzuty ekranu zawsze będą perfekcyjnie pikselowe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

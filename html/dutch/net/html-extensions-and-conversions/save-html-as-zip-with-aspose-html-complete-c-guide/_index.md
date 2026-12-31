@@ -50,10 +50,6 @@ title: HTML opslaan als ZIP met Aspose.HTML – Complete C#‑gids
 url: /nl/net/html-extensions-and-conversions/save-html-as-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als ZIP met Aspose.HTML – Complete C#-gids
 
 Heb je ooit **HTML als ZIP** moeten opslaan maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer ze een HTML‑pagina samen met de afbeeldingen, CSS en lettertypen willen bundelen. Het goede nieuws? Aspose.HTML maakt het hele proces een fluitje van een cent, en met een kleine aangepaste *resource handler* kun je precies bepalen waar elk extern bestand in het archief terechtkomt.
@@ -342,8 +338,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

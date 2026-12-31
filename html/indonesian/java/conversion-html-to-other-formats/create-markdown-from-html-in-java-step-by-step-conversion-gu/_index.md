@@ -23,10 +23,6 @@ title: Buat markdown dari HTML di Java – Panduan Konversi Langkah demi Langkah
 url: /id/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat markdown dari html di Java – Panduan Langkah‑demi‑Langkah Lengkap
 
 Pernah perlu **membuat markdown dari html** tetapi tidak yakin harus mulai dari mana di Java? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama ketika mereka mencoba memasukkan konten web ke dalam generator situs statis atau pipeline dokumentasi. Kabar baiknya? Dengan beberapa baris kode dan pustaka yang tepat, Anda dapat mengonversi html ke markdown dalam sekejap.
@@ -47,8 +43,6 @@ Memiliki prasyarat ini akan menghindarkan Anda dari masalah “Tidak dapat menem
 ---
 
 ## Gambaran Umum: Membuat markdown dari html dengan Aspose.HTML
-
-![Diagram membuat markdown dari html](https://example.com/create-markdown-from-html.png "Diagram yang menunjukkan Input HTML → Konverter Aspose.HTML → Output Markdown")
 
 Gambar di atas (teks alt mencakup kata kunci utama) menggambarkan alur:
 
@@ -206,8 +200,3 @@ Kami memulai dengan tujuan untuk **membuat markdown dari html** dalam lingkungan
 - **Baca lebih lanjut tentang Aspose.HTML** – dokumen resmi (https://docs.aspose.com/html/java/) berisi opsi lanjutan seperti penangan tag khusus dan rendering yang sadar CSS.
 
 Ada pertanyaan tentang **java html to markdown** atau menemukan potongan HTML yang aneh? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

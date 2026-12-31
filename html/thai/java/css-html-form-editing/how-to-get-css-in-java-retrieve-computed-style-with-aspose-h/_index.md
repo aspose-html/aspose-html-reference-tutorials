@@ -23,10 +23,6 @@ title: วิธีดึง CSS ใน Java – ดึงสไตล์ที�
 url: /th/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึง CSS ใน Java – ดึงค่า Computed Style ด้วย Aspose.HTML
 
 เคยสงสัย **วิธีการดึง CSS** จากเอกสาร HTML ขณะเขียนโค้ด Java หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องอ่านค่า style ที่ถูกคำนวณโดยเอนจินของเบราว์เซอร์ โดยเฉพาะเมื่อ CSS ดั้งเดิมอยู่ในไฟล์สไตล์ชีตภายนอก  
@@ -265,8 +261,6 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 
 ## สรุปภาพรวม
 
-![วิธีการดึง CSS ใน Java – แผนภาพการโหลด HTML, เข้าถึง window, ดึง element, และดึง style](placeholder-image.png "วิธีการดึง CSS ใน Java")
-
 *Alt text:* *วิธีการดึง CSS ใน Java – แผนภาพแสดงขั้นตอนการดึง computed style.*
 
 ---
@@ -282,8 +276,3 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 * **Integrating** วิธีนี้เข้าสู่ pipeline การดึงข้อมูลเว็บที่ใหญ่ขึ้น.
 
 ลองทำดู, ทำให้พัง, แล้วสร้างใหม่—การเรียนรู้ด้วยการทำเป็นทางที่เร็วที่สุดสู่ความเชี่ยวชาญ หากคุณเจออุปสรรคใด ๆ ฝากคอมเมนต์ด้านล่าง; โค้ดให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

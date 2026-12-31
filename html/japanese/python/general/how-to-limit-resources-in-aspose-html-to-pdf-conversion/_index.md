@@ -59,10 +59,6 @@ title: Aspose の HTML から PDF 変換でリソースを制限する方法
 url: /ja/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF 変換でリソースを制限する方法
 
 AsposeでHTMLをPDFに変換するときに **リソースを制限する方法** を考えたことがありますか？ あなた一人ではありません—複雑なページが無限にスタイルやスクリプト、画像を取得しようとすると、変換がハングしたりメモリが枯渇したりします。 良いニュースは、Asposeに外部アセットをどの程度まで追跡するかを正確に指示でき、処理を高速かつ予測可能にできることです。
@@ -77,7 +73,7 @@ Before we dive in, make sure you have:
 
 - Python 3.8+ がインストールされていること（コードは公式の Aspose.HTML for Python ライブラリを使用します）。
 - Aspose.HTML for Python のライセンスまたは有効な評価キーを取得していること。
-- `aspose-html` パッケージがインストールされていること（`pip install aspose-html`）。
+- `aspose-html` パッケージがインストールされていること（`pip install aspose-html-net`）。
 - 外部 CSS/JS/画像を参照するサンプル HTML ファイル（`complex_page.html`）—通常は深いリソース再帰を引き起こすもの。
 
 以上です—重いフレームワークや Docker の魔法は不要です。純粋な Python と Aspose だけです。
@@ -87,7 +83,7 @@ Before we dive in, make sure you have:
 まずは PyPI からライブラリを取得します。ターミナルを開いて次のコマンドを実行してください：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用すると、プロジェクトの依存関係が整理された状態を保てます。
@@ -231,8 +227,6 @@ else:
 
 まだ問題のある HTML ページがありますか？ 下にコメントを残してください。一緒にトラブルシューティングします。変換を楽しんでください！ 
 
-![Aspose HTML to PDF 変換時にリソースを制限する方法を示す図](https://example.com/limit-resources-diagram.png "リソースを制限する方法")
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -240,8 +234,3 @@ else:
 - [Aspose.HTML を使用して HTML‑to‑PDF Java のフォントを設定する方法](/html/english/java/configuring-environment/configure-fonts/)
 - [HTML を PDF に変換する Java – Aspose.HTML for Java を使用する方法](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java で HTML を PDF に変換する – ページサイズ設定付きステップバイステップガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /ar/net/rendering-html-documents/render-multiple-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض مستندات متعددة في .NET باستخدام Aspose.HTML
 
 في عالم تطوير الويب ومعالجة المستندات السريع الخطى، يعد امتلاك الأدوات المناسبة أمرًا ضروريًا. Aspose.HTML for .NET هي مكتبة قوية تمكن المطورين من معالجة مستندات HTML وعرضها بسهولة. في هذا البرنامج التعليمي، سنتعمق في عرض مستندات متعددة باستخدام Aspose.HTML for .NET.
@@ -97,10 +93,3 @@ Aspose.HTML for .NET هي مكتبة .NET تتيح للمطورين التعام
 
 ### 5. أين يمكنني الحصول على الدعم لـ Aspose.HTML لـ .NET؟
  يمكنك العثور على الدعم ومناقشات المجتمع على[منتدى Aspose.HTML](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

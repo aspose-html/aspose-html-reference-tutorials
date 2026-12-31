@@ -7,10 +7,6 @@ weight: 28
 url: /pl/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edycja dokumentów HTML w Aspose.HTML dla Java
 
 ## Wstęp
@@ -88,10 +84,3 @@ Dowiedz się, jak manipulować DOM w Javie oraz jak wykonywać JavaScript w Javi
 
 ### [Jak otworzyć linki w nowej karcie w Javie](./how-to-open-links-in-a-new-tab-with-java/)
 Dowiedz się, jak otwierać linki w nowej karcie, parsując HTML w Javie, znajdując linki zewnętrzne i dodając atrybut target="_blank".
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

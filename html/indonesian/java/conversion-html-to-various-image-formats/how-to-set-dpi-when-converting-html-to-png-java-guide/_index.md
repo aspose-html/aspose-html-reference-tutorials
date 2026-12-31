@@ -24,10 +24,6 @@ title: Cara Mengatur DPI Saat Mengonversi HTML ke PNG – Panduan Java
 url: /id/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur DPI Saat Mengonversi HTML ke PNG – Panduan Java
 
 Cara mengatur DPI sering menjadi bagian yang hilang ketika Anda membutuhkan PNG yang sangat tajam dari halaman HTML. Kesulitan mendapatkan tangkapan layar yang buram? Jawabannya biasanya sesederhana menyesuaikan pengaturan DPI sebelum mengekspor. Dalam tutorial ini Anda akan belajar **cara mengatur DPI**, **mengonversi HTML ke PNG**, dan bahkan menjelajahi beberapa variasi seperti **cara menghasilkan file PNG** untuk laporan atau dokumentasi.  
@@ -227,8 +223,3 @@ Dari sini Anda dapat mengeksplorasi **mengekspor HTML sebagai PNG** untuk pembua
 Jika Anda merasa panduan ini membantu, beri bintang di GitHub, bagikan kepada rekan tim, atau coba ubah nilai DPI untuk melihat bagaimana pengaruhnya pada kualitas cetak. Selamat coding!  
 
 ![contoh cara mengatur dpi](example.png){alt="contoh cara mengatur dpi"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Batasi Kedalaman Sumber Daya HTML dengan Aspose.HTML untuk Python – Pan
 url: /id/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batasi Kedalaman Sumber Daya HTML dengan Aspose.HTML untuk Python – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membatasi kedalaman sumber daya HTML** saat mengonversi atau memproses halaman web di Python? Anda tidak sendirian. Banyak pengembang mengalami kendala ketika aset eksternal seperti gambar, skrip, atau gaya menurun jauh melampaui apa yang sebenarnya mereka butuhkan, menyebabkan proses build lebih lambat dan output yang bengkak.  
@@ -83,7 +79,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 Jika ada yang belum familiar, jeda sejenak dan dapatkan paket resmi Aspose.HTML untuk Python:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java](/html/english/java/message-handling-networking/)
 - [Penanganan Data dan Manajemen Stream di Aspose.HTML untuk Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

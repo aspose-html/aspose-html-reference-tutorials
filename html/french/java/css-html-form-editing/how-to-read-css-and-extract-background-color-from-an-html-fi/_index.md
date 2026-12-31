@@ -50,10 +50,6 @@ title: Comment lire le CSS et extraire la couleur d’arrière‑plan d’un fic
 url: /fr/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire le CSS et extraire la couleur d'arrière-plan d'un fichier HTML en Java
 
 Si vous avez besoin de **how to read css** depuis un document HTML statique, ce guide vous fournit une solution complète et exécutable. Vous apprendrez à **parse html file**, localiser un élément par son ID, récupérer le style calculé, et **extract background color** sans quitter votre code Java.
@@ -259,8 +255,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Étape 4 : Assembler le tout – exemple complet et exécutable
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -268,8 +262,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment obtenir une propriété CSS en Java – Lire la couleur d'arrière-plan d'un élément](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [Comment utiliser getcomputedstyle en Java – Extraire la couleur d'arrière-plan et d'autres CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [Comment lire le CSS en Java – Extraire les styles calculés étape par étape](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

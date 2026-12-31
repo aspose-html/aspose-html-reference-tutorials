@@ -57,10 +57,6 @@ title: Buat PDF dari HTML dengan Aspose.HTML di Python – panduan langkah demi 
 url: /id/python/general/create-pdf-from-html-with-aspose-html-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML dengan Aspose.HTML di Python – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **create PDF from HTML** dalam proyek Python, tutorial ini menunjukkan secara tepat cara melakukannya menggunakan library Aspose.HTML. Anda akan mendapatkan **html to pdf example** yang siap dijalankan yang menyimpan halaman HTML sebagai file PDF hanya dalam tiga baris kode.
@@ -80,7 +76,7 @@ Tidak diperlukan alat pihak ketiga tambahan—SDK menangani CSS, gambar, dan fon
 Aspose.HTML didistribusikan melalui PyPI, sehingga instalasinya hanya satu perintah `pip`.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Jalankan perintah di dalam lingkungan virtual untuk menjaga ketergantungan terisolasi dari proyek lain.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Create PDF from HTML in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [Create PDF from HTML in C# – Complete Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

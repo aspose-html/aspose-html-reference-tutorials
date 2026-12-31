@@ -22,10 +22,6 @@ title: 将HTML渲染为图像——HTML转JPEG完整指南
 url: /zh/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML as Image – Full C# Tutorial
 
 是否曾经需要 **将 HTML 渲染为图像**，却不确定该选哪个库？你并不孤单。许多开发者在想把网页片段转换为 JPEG（用于邮件缩略图、PDF 或报表仪表盘）时都会卡住。好消息是：使用 Aspose.HTML，你只需几行 C# 代码就能 **将 HTML 渲染为图像**，同时还能学习如何 **将 HTML 转换为 JPEG**、**将 HTML 保存为 JPG**，以及 **从 HTML 文档生成图像**，而且全部在 IDE 中完成。
@@ -212,8 +208,3 @@ using (FileStream fs = new FileStream(outputPath, FileMode.Create))
 接下来可以尝试将输出格式切换为 PNG，实验不同的 DPI 设置，或将代码集成到 ASP.NET Core 接口中，让你的 Web 应用实时返回 JPEG 预览。可能性无限，而凭借刚刚掌握的知识，你已经准备好大展拳脚。
 
 祝编码愉快，愿你的图像始终渲染清晰！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe antialiasing inschakelen – Document exporteren naar afbeelding met 
 url: /nl/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing in te schakelen – Document exporteren naar afbeelding in C#
 
 Heb je je ooit afgevraagd **hoe je antialiasing kunt inschakelen** terwijl je een document naar een afbeelding omzet? Misschien heb je een snelle `Save`‑aanroep geprobeerd en zag het resultaat er gekarteld uit, vooral bij diagonale lijnen. Het goede nieuws is dat je geen grafische tovenaar nodig hebt—slechts een paar regels C# en de juiste opties.
@@ -217,8 +213,3 @@ Vervolgens kun je watermerken toevoegen, DPI aanpassen voor afdruk‑kwaliteit, 
 Veel plezier met coderen, en geniet van die scherpe, antialias‑afbeeldingen! 
 
 ![Gerenderde PNG met antialiasing ingeschakeld](output.png "Gerenderde PNG met antialiasing ingeschakeld")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

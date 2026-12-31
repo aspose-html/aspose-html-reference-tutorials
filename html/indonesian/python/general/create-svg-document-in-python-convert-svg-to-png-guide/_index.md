@@ -29,10 +29,6 @@ title: Buat Dokumen SVG dengan Python – Panduan Mengonversi SVG ke PNG
 url: /id/python/general/create-svg-document-in-python-convert-svg-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen SVG di Python – Panduan Mengonversi SVG ke PNG
 
 Pernah butuh **create SVG document** di Python tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang terus bertanya, “Bagaimana cara mengubah gambar vektor menjadi PNG tanpa harus mengutak‑atik alat eksternal?” Kabar baiknya, dengan Aspose.HTML untuk Python Anda dapat membuat SVG, **save SVG file**, dan **export SVG as PNG** hanya dalam beberapa baris kode.
@@ -55,7 +51,7 @@ source venv/bin/activate   # on Windows use `venv\Scripts\activate`
 Kemudian instal paket Aspose.HTML:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Wheel `aspose-html` menyertakan semua binary native, jadi Anda tidak memerlukan pustaka sistem tambahan.
@@ -199,9 +195,6 @@ Selanjutnya, Anda mungkin ingin menjelajahi fitur lanjutan seperti menambahkan l
 
 Punya SVG unik yang sulit Anda tangani? Tinggalkan komentar, dan kami akan membantu memecahkannya bersama. Selamat coding, dan nikmati mengubah vektor tersebut menjadi PNG yang tajam!
 
-![Diagram showing create SVG document workflow](https://example.com/images/svg-to-png-workflow.png "Diagram showing create SVG document workflow")
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -209,8 +202,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Konversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render Dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

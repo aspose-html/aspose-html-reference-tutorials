@@ -50,10 +50,6 @@ title: HTML konvertálása képre C#-ban – Lépésről lépésre útmutató
 url: /hu/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása képpé C#-ban – Teljes útmutató
 
 Valaha is szükséged volt **HTML képpé konvertálására**, de nem tudtad, melyik könyvtár adja a pixel‑pontos eredményt? Nem vagy egyedül. Akár bélyegkép‑szolgáltatást építesz, weboldalt archiválsz, vagy közösségi média előnézeteket generálsz, egy élő oldal PNG‑vé alakítása hasznos trükk a szerszámtáradban.
@@ -288,15 +284,8 @@ Készen állsz a következő kihívásra? Próbálj meg teljes képernyős képe
 
 Ha elakadsz, vagy van egy menő felhasználási eset, oszd meg a megjegyzésben. Boldog kódolást!  
 
-![HTML konvertálása képpé példa kimenet](https://example.com/placeholder-output.png "HTML konvertálása képpé példa kimenet")
-
 ## Kapcsolódó bemutatók
 
 - [HTML to PNG Java – HTML konvertálása PNG‑be Aspose.HTML‑el](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML konvertálása PNG‑be .NET‑ben Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Hogyan renderelj HTML‑t PNG‑be Aspose‑al – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

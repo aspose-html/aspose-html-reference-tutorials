@@ -35,10 +35,6 @@ title: Cách mở liên kết trong tab mới bằng Java
 url: /vi/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách mở liên kết trong tab mới bằng Java
 
 Nếu bạn cần **mở liên kết trong tab mới** từ một tệp HTML tĩnh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách **phân tích HTML trong Java**, **tìm các liên kết bên ngoài**, **thêm target blank**, và **lưu HTML đã chỉnh sửa** mà không rời khỏi IDE.
@@ -226,8 +222,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

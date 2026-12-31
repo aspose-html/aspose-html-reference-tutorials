@@ -32,10 +32,6 @@ title: Convertir HTML a PDF en C# – establecer el estilo de fuente programáti
 url: /es/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-set-font-style-programmatically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PDF en C# – establecer estilo de fuente programáticamente
 
 Si necesitas **convertir HTML a PDF** en una aplicación .NET, este tutorial te guía a través de una solución completa y lista para producción. Verás cómo **establecer el estilo de fuente programáticamente**, mejorar la renderización de imágenes y habilitar el hinting de texto, todo sin salir de tu código C#.
@@ -233,8 +229,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir HTML a PDF en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convertir SVG a PDF en .NET con Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: เปิดใช้งานการดำเนินสคริป�
 url: /th/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งานการดำเนินสคริปต์ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **เปิดใช้งานการดำเนินสคริปต์** อย่างไรเมื่อประมวลผลไฟล์ HTML ใน Java? บางทีคุณอาจกำลังสร้างเรนเดอร์ฝั่งเซิร์ฟเวอร์, หรือคุณแค่ต้องการดึงค่าที่สร้างโดย JavaScript ขณะทำงาน ในบทแนะนำนี้คุณจะได้เห็นวิธีเปิดใช้งานการดำเนินสคริปต์, **ตั้งค่าเวลาหมดของสคริปต์**, และดึงสีพื้นหลังที่คำนวณได้จากองค์ประกอบแบบไดนามิก—ทั้งหมดด้วย Aspose.HTML.
@@ -208,8 +204,3 @@ A: แน่นอน. อ็อบเจกต์ `ComputedStyle` เปิด�
 ---
 
 ![Screenshot showing enable script execution in Aspose.HTML](/images/enable-script-execution.png "Enable script execution in Aspose.HTML example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,17 +60,11 @@ title: Πώς να χρησιμοποιήσετε το Aspose για μετατ�
 url: /el/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Aspose για Μετατροπή HTML σε PDF – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** όταν χρειάζεται να μετατρέψετε μια τεράστια αναφορά HTML σε ένα κομψό PDF; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν προβλήματα προσπαθώντας να **μετατρέψετε HTML σε PDF** χωρίς να εξαντλήσουν τη μνήμη, ειδικά όταν το αρχείο προέλευσης είναι αρκετά megabytes.  
 
 Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα ένα πρακτικό παράδειγμα που δείχνει ακριβώς **πώς να χρησιμοποιήσετε το Aspose** για **αποθήκευση HTML ως PDF**, ενεργοποίηση streaming, και επαλήθευση ότι το αποτέλεσμα φαίνεται σωστό. Στο τέλος θα έχετε ένα επαναχρησιμοποιήσιμο απόσπασμα κώδικα που μπορείτε να ενσωματώσετε σε οποιοδήποτε έργο Python.
-
-![ροή μετατροπής με χρήση aspose](placeholder-image.png)
 
 ## Τι Καλύπτει Αυτός ο Οδηγός
 
@@ -87,7 +81,7 @@ url: /el/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Απαίτηση | Γιατί είναι σημαντικό |
 |-------------|----------------|
 | Python 3.8+ | Τα wheels του Aspose.HTML στοχεύουν στην έκδοση 3.8 και νεότερες. |
-| `aspose.html` package (`pip install aspose-html`) | Η βασική βιβλιοθήκη που εκτελεί τη βαριά δουλειά. |
+| `aspose.html` package (`pip install aspose-html-net`) | Η βασική βιβλιοθήκη που εκτελεί τη βαριά δουλειά. |
 | Ένα έγκυρο αρχείο HTML (`huge_report.html`) | Η πηγή που θα μετατρέψετε. |
 | Δικαίωμα εγγραφής στο φάκελο εξόδου | Απαιτείται για **αποθήκευση HTML ως PDF**. |
 
@@ -98,7 +92,7 @@ url: /el/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 Πρώτα απ' όλα. Χρειάζεστε τη βιβλιοθήκη στο εικονικό σας περιβάλλον. Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Μόλις εγκατασταθεί, εισάγετε τις κλάσεις με τις οποίες θα δουλέψετε:
@@ -281,8 +275,3 @@ options.pdf_security.user_password = "user456"
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να Χρησιμοποιήσετε το Aspose.HTML για Διαμόρφωση Γραμματοσειρών για HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Μετατροπή HTML σε PDF – Εκτέλεση Web Request στο Aspose.HTML για Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

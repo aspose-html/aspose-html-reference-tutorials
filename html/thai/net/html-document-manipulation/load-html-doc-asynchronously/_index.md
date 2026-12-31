@@ -7,12 +7,7 @@ weight: 10
 url: /th/net/html-document-manipulation/load-html-doc-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสาร HTML แบบอะซิงโครนัสใน .NET ด้วย Aspose.HTML
-
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การสร้างและจัดการเอกสาร HTML ถือเป็นข้อกำหนดพื้นฐานสำหรับแอปพลิเคชันซอฟต์แวร์จำนวนมาก Aspose.HTML สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยให้นักพัฒนาสามารถทำงานกับเอกสาร HTML ได้อย่างง่ายดาย ในคู่มือทีละขั้นตอนนี้ เราจะสำรวจวิธีการนำเข้าเนมสเปซที่จำเป็น และเราจะให้ตัวอย่างต่างๆ มากมาย โดยแบ่งแต่ละตัวอย่างออกเป็นขั้นตอนที่จัดการได้
 
@@ -157,9 +152,3 @@ A2: ใช่ Aspose.HTML สำหรับ .NET มีคุณลักษณ
 ### คำถามที่ 5: ฉันสามารถขอความช่วยเหลือและการสนับสนุนสำหรับ Aspose.HTML สำหรับ .NET ได้จากที่ไหน
 
  A5: คุณสามารถค้นหาชุมชนผู้ใช้และผู้เชี่ยวชาญได้ที่[ฟอรั่ม Aspose](https://forum.aspose.com/) เพื่อถามคำถามและรับการสนับสนุน
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

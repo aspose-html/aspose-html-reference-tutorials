@@ -59,10 +59,6 @@ url: /de/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein HTML-Dokument in Java mit Aspose.HTML erstellt – Erweiterter Mutation Observer
 
 ## Einführung
@@ -210,11 +206,3 @@ System.in.read();
 - [Element an Body anhängen mit Aspose.HTML für Java unter Verwendung eines DOM Mutation Observers](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [HTML-Dokumente aus String in Aspose.HTML für Java erstellen](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Dokumenten‑Lade‑Ereignisse in Aspose.HTML für Java behandeln](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

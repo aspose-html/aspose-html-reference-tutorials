@@ -22,10 +22,6 @@ title: How to Bold Heading with CSS & C# – Complete Step‑by‑Step Guide
 url: /net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Bold Heading – Full Guide for CSS & C#
 
 Ever wondered **how to bold heading** in a web page without digging through endless docs? You're not the only one. Most developers hit that snag when they need a quick visual tweak, especially when they’re mixing HTML, CSS, and a little C# to drive the UI.  
@@ -285,8 +281,3 @@ Bold and italic are visual cues, not semantic ones. For screen readers, consider
 ## Conclusion
 
 We’ve covered everything you need to know about **how to bold heading** and **how to apply italic**, plus the trick to **apply bold and italic** together and **set heading font weight** programmatically from C#. By using a tiny HTML page, a WinForms WebView2 host, and a handful of `ExecuteScriptAsync` calls,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

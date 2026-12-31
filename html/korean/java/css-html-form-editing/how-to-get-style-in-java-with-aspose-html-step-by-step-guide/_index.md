@@ -22,10 +22,6 @@ title: Aspose.HTML를 사용한 Java에서 스타일 가져오기 – 단계별 
 url: /ko/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to get style in Java with Aspose.HTML – Complete Programming Tutorial
 
 서버 측에서 HTML을 파싱할 때 **스타일을 가져오는 방법**이 궁금하셨나요? 버튼의 색상을 브랜드 사양에 맞추고 싶거나 PDF 렌더링 파이프라인을 위해 정확한 폰트 크기가 필요할 수도 있습니다. 요컨대, 여러 외부 파일에서 CSS를 가져올 수 있는 페이지에서 **배경색을 추출**하고 **폰트 크기를 추출**하는 신뢰할 수 있는 방법이 필요합니다.  
@@ -176,8 +172,3 @@ CSS가 색상을 16진수(`#2196F3`)로 정의했더라도 Aspose.HTML은 이를
 다른 CSS 속성, 미디어 쿼리, 혹은 동적 HTML 문자열(`new HTMLDocument("<html>…</html>")`)도 자유롭게 실험해 보세요. 동일한 패턴이 적용됩니다: 로드 → 대기 → 선택 → 계산 → 추출.
 
 특정 엣지 케이스에 대한 질문이 있거나 CSS 변수 처리 방법을 보고 싶다면 아래에 댓글을 남겨 주세요. 기꺼이 더 깊이 파고들겠습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

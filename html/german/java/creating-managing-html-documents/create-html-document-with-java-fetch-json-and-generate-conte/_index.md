@@ -24,10 +24,6 @@ title: HTML-Dokument mit Java erstellen – JSON abrufen und Inhalt generieren
 url: /de/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument erstellen – Vollständiges Java-Tutorial
 
 Haben Sie jemals **HTML-Dokument erstellen** müssen, während das Programm läuft, waren sich aber nicht sicher, wie Sie entfernte Daten einbinden können? Sie sind nicht allein. In vielen Projekten möchten Sie JSON mit JavaScript abrufen, das Ergebnis in eine Seite einfügen und dann das endgültige Markup als statische Datei speichern. Dieser Leitfaden zeigt Ihnen genau, wie das mit Aspose.HTML für Java funktioniert.
@@ -216,8 +212,3 @@ Sie wissen jetzt, wie man programmgesteuert in Java **HTML-Dokument erstellen**,
 Als Nächstes können Sie das Skript erweitern, um über ein Array von Objekten zu iterieren, CSS‑Styling hinzuzufügen oder mehrere Seiten mit derselben Technik zu erstellen. Sie könnten auch die `fetch`‑URL durch Ihre eigene API ersetzen, um dynamische Daten in statische Schnappschüsse zu verwandeln – ideal für SEO‑freundliches Pre‑Rendering.
 
 Viel Spaß beim Coden und teilen Sie gerne Ihre Experimente in den Kommentaren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

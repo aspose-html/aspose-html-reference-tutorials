@@ -22,10 +22,6 @@ title: 使用 Aspose.HTML 從 HTML 產生圖像 – 完整逐步指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 從 HTML 建立影像 – 完整逐步指南
 
 有沒有曾經需要 **從 HTML 建立影像**，卻不確定哪個函式庫能在沒有瀏覽器引擎的情況下完成？你並不孤單。許多開發者在想把網頁的微小快照嵌入 PDF 報告、電子郵件或桌面小工具時，都會碰到這個問題。
@@ -266,8 +262,3 @@ document.Save(stream, options); // Renders container only
 ---
 
 ![生成的 StyledSpan.png 截圖，顯示粗斜體文字](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Crea Font Grassetto Italico in C# – Guida Completa
 url: /it/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Font Grassetto Italic in C# – Guida Completa
 
 Hai mai avuto bisogno di **create font bold italic** in un progetto di rendering web C#, ma non sapevi quale API chiamare? Non sei l'unico—molti sviluppatori incontrano lo stesso ostacolo quando iniziano a usare Aspose.Html. La buona notizia è che puoi **create font bold italic** in sole due righe di codice, e imparerai anche come **apply multiple font styles** e **set font size family** mentre ci sei.
@@ -175,9 +171,6 @@ Cosa fare dopo? Prova a cambiare la famiglia `Font`, sperimenta con `WebFontStyl
 
 Sentiti libero di modificare l'esempio, inserirlo in una pipeline di generazione web più ampia, o condividere le tue modifiche nei commenti. Buon coding! 
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -185,8 +178,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come combinare i font programmaticamente in C# – Guida passo passo](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Crea PDF da HTML – Imposta foglio di stile utente in Aspose.HTML per Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Come incorporare i font durante la conversione di EPUB in PDF in Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

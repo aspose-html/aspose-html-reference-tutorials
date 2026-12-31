@@ -22,10 +22,6 @@ title: รับเวอร์ชันของ Assembly ใน C# – คู�
 url: /th/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับเวอร์ชัน Assembly ใน C# – คู่มือสั้น
 
 เคยต้อง **รับเวอร์ชัน assembly** ของ DLL ของบุคคลที่สามแต่ไม่รู้ว่าจะเริ่มต้นจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องดีบักหรือบันทึกรายละเอียดของไลบรารี ข่าวดีคือ .NET มี API การสะท้อนที่เรียบร้อยซึ่งทำให้คุณ **วิธีการรับเวอร์ชัน** ได้โดยไม่ต้องเพิ่มแพ็กเกจเพิ่มเติม
@@ -227,8 +223,6 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="ขั้นตอนการรับเวอร์ชัน Assembly ใน C#"}
 
-*ข้อความ alt ของรูปภาพมีคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับ SEO*
-
 ---
 
 ## สรุป
@@ -238,8 +232,3 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 ด้วยสแนปพท์เหล่านี้ คุณสามารถตอบคำถาม “**วิธีรับเวอร์ชัน**” สำหรับไลบรารี .NET ใดก็ได้ ไม่ว่าจะเป็น Aspose.HTML, Newtonsoft.Json, หรือปลั๊กอินที่คุณพัฒนาขึ้นเอง ขั้นต่อไป? ลองบันทึกเวอร์ชันเมื่อแอปเริ่มทำงาน, หรือสร้างหน้า diagnostics เล็ก ๆ ที่แสดงรายการ assembly ทั้งหมดที่โหลดและเวอร์ชันของมัน—เป็นประโยชน์สำหรับตั๋วสนับสนุนและการตรวจสอบความสอดคล้อง
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และจำไว้ว่า การเรียก reflection ครั้งสั้น ๆ มักเพียงพอที่จะ **ดึงเวอร์ชันไลบรารี** และทำให้ซอฟต์แวร์ของคุณโปร่งใส 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: HTMLバナーを作成しPNGにレンダリングする – 完全なJava
 url: /ja/java/conversion-html-to-various-image-formats/create-html-banner-and-render-to-png-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLバナーを作成してPNGにレンダリング – 完全なJavaガイド
 
 画像に変換したときに**HTMLバナー**がまったく同じ見た目になる必要はありませんか？メールテンプレートやソーシャルメディアのプレビュー、PDFの表紙ページを作成していて、最終的なビジュアルをPNGファイルにしたいときに便利です。良いニュースは、Aspose.HTML for Javaのおかげで、ブラウザを使わずに純粋なJavaだけでこれらすべてが実現できることです。
@@ -187,8 +183,3 @@ Aspose.HTML for Java を使って、**HTMLバナーを作成**し、**HTML内で
 次のチャレンジはどうですか？バナーに CSS アニメーションを追加したり、出力を PDF に切り替えて印刷用アセットを作成したり。どんな選択をしても、**ロード → スクリプト → レンダリング** のパターンがワークフローをシンプルかつ効率的に保ちます。
 
 コーディングを楽しんで、オプションをいろいろ試してみてください。最高の解決策はしばしば少しの試行錯誤から生まれます！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

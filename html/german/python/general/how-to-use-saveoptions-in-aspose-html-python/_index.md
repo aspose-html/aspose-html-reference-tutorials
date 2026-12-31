@@ -50,10 +50,6 @@ title: Wie man SaveOptions in Aspose.HTML (Python) verwendet
 url: /de/python/general/how-to-use-saveoptions-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SaveOptions in Aspose.HTML (Python) verwendet
 
 Wie man SaveOptions in Aspose.HTML für Python verwendet, ist eine Frage, die viele Entwickler stellen, wenn sie mit riesigen HTML‑Dateien arbeiten. Wenn Sie eine **große HTML‑Seite konvertieren** müssen, während Sie die **Ressourcenverarbeitung anwenden** genau im Griff behalten, sind Sie hier genau richtig.  
@@ -67,7 +63,7 @@ In diesem Tutorial führen wir Sie durch ein praxisnahes Szenario: Wir nehmen ei
 ## Was Sie benötigen
 
 - **Python 3.8+** (der Code verwendet Typ‑Hinweise, läuft aber auf jeder aktuellen Version)  
-- **Aspose.HTML for Python via .NET** – installieren Sie mit `pip install aspose-html`  
+- **Aspose.HTML for Python via .NET** – installieren Sie mit `pip install aspose-html-net`  
 - Eine **große HTML‑Datei**, die Sie verkleinern oder transformieren möchten (im Beispiel wird `big_page.html` verwendet)  
 - Ein bescheidener Speicherplatz für die Ausgabedatei  
 
@@ -238,8 +234,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Wie man HTML zu MHTML mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Wie man Aspose verwendet, um HTML zu PNG zu rendern – Schritt‑für‑Schritt‑Anleitung](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

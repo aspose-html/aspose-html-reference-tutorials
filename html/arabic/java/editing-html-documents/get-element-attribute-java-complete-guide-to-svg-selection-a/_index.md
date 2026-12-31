@@ -43,10 +43,6 @@ title: الحصول على سمة العنصر في جافا – دليل شام
 url: /ar/java/editing-html-documents/get-element-attribute-java-complete-guide-to-svg-selection-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على سمة العنصر Java – دليل كامل لاختيار SVG وXPath
 
 هل احتجت يومًا إلى **get element attribute java** لكن لم تكن متأكدًا أي API تستخدم؟ لست وحدك—التعامل مع SVG في Java قد يشعرك كأنك تتجول في متاهة بدون خريطة. في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية يتيح لك **get element attribute java** باستخدام Aspose.HTML، مع إظهار كيفية **xpath select element id** و**select svg elements java** في مثال واحد متكامل.
@@ -254,8 +250,3 @@ Second rect width: 200
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

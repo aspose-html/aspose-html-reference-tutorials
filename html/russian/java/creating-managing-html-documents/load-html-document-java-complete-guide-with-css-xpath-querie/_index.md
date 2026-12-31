@@ -45,10 +45,6 @@ title: Загрузка HTML‑документа в Java – полное ру
 url: /ru/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка HTML‑документа Java – Полное руководство с CSS и XPath запросами
 
 Когда‑нибудь вам нужно было **load HTML document java**, но вы не были уверены, какой API предоставит одновременно мощность CSS‑селекторов и гибкость XPath? Вы не одиноки. Во многих проектах — скраперах, генераторах отчетов или простых валидаторах контента — получение DOM, который можно запросить, кажется первой большой преградой.  
@@ -257,8 +253,3 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 - [Загрузка HTML‑документов из URL в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Загрузка HTML‑документов из потока с Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

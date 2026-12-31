@@ -56,10 +56,6 @@ title: AsposeでHTMLからPNGを作成 – HTMLをPNGにレンダリング
 url: /ja/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から PNG を作成 – Aspose.HTML を使用した完全な C# ガイド
 
 Ever wondered how to **create png from html** without juggling a bunch of command‑line tools? You're not alone. Many developers hit a wall when they need a quick image snapshot of a piece of HTML—maybe for an email thumbnail, a report preview, or a social‑media card. The good news? With Aspose.HTML you can **render html to png** in a few lines of code, and you’ll stay fully inside the .NET ecosystem.
@@ -74,8 +70,6 @@ In this tutorial we’ll walk through everything you need to **convert html to i
 - PNG を保存するフォルダーへの書き込み権限
 
 That’s it—no extra binaries or system fonts required because Aspose bundles its own rendering engine. Ready? Let’s get started.
-
-![create png from html example](placeholder.png "create png from html example")
 
 ## HTML から PNG を作成 – ステップバイステップガイド
 
@@ -220,15 +214,10 @@ class Program
 
         // Step 2: Set rendering options (font, DPI, etc.).
         var renderingOptions =
-
+```
 
 ## 関連チュートリアル
 
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML を使用した .NET での HTML の PNG へのレンダリング](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

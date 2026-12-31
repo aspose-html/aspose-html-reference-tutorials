@@ -54,10 +54,6 @@ title: Hogyan készítsünk PNG-t SVG‑ből Pythonban – teljes lépésről‑
 url: /hu/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk PNG-t SVG-ből Pythonban – teljes lépésről‑lépésre útmutató
 
 Ha **gyorsan PNG-t szeretnél létrehozni SVG‑ből**, ez az útmutató pontosan megmutatja, hogyan teheted meg Python segítségével. Akár egy webszolgáltatást építesz, amely bélyegképeket szolgáltat, akár mobilalkalmazás számára készítesz eszközöket, megtanulod, hogyan **konvertálj SVG‑t PNG‑re** néhány kódsorral.
@@ -80,7 +76,7 @@ Emellett megismered a gyakori buktatókat, amikor **SVG‑t PNG‑re konvertáls
 - `aspose.svg` csomag (fejlesztéshez ingyenes). Telepítsd a következővel:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Egy minta SVG‑fájl (pl. `vector.svg`) egy ismert könyvtárban.  
@@ -248,8 +244,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [svg to png java – SVG kép konvertálása Aspose.HTML for Java segítségével](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [PNG készítése SVG‑ből Java‑ban – Teljes lépésről‑lépésre útmutató](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [SVG dokumentum renderelése PNG‑ként .NET‑ben az Aspose.HTML segítségével](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

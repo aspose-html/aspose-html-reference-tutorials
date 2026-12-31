@@ -24,10 +24,6 @@ title: कस्टम रिसोर्स हैंडलर के साथ
 url: /hi/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम रिसोर्स हैंडलर के साथ HTML कैसे सेव करें
 
 क्या आपने कभी सोचा है कि **how to save html** को सीधे स्ट्रिंग से डिस्क को छुए बिना कैसे सेव किया जाए? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब उन्हें तुरंत रिपोर्ट जेनरेट करनी होती है या ब्राउज़र में कंटेंट स्ट्रीम करना होता है। अच्छी बात यह है कि Aspose.HTML पूरी प्रक्रिया को बहुत आसान बनाता है, और आप एक कस्टम रिसोर्स हैंडलर के साथ अपनी स्टोरेज लॉजिक भी जोड़ सकते हैं।
@@ -235,8 +231,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **क्या मैं एन्कोडिंग बदल सकता हूँ?**  
   हाँ—`saveOptions.Encoding = Encoding.UTF8` (या कोई अन्य) सेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

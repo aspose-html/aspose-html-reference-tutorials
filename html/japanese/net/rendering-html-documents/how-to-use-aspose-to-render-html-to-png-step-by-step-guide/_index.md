@@ -23,10 +23,6 @@ title: Aspose を使用して HTML を PNG にレンダリングする方法 –
 url: /ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使用方法 – C# で HTML を PNG にレンダリングする
 
 小さな HTML スニペットを鮮明な PNG ファイルに変換するために **Aspose の使い方** を疑問に思ったことはありませんか？ あなただけではありません。Linux サーバーや CI パイプライン内で *HTML を PNG にレンダリング* する必要がある開発者は多く、結局車輪の再発明をしてしまいます。
@@ -43,8 +39,6 @@ url: /ja/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-st
 - NuGet パッケージ `Aspose.Html`（最初のステップでインストールします）
 
 以上です—外部ブラウザや重厚なレンダリングエンジンは不要です。準備はいいですか？さっそく始めましょう。
-
-![Aspose のレンダリング例の使い方](https://example.com/placeholder.png "Aspose のレンダリング例の使い方")
 
 ## ステップ 1 – Aspose.HTML NuGet パッケージのインストール
 
@@ -192,8 +186,3 @@ A: `Encoder.Compression` エンコーダーを使用した `System.Drawing.Imagi
 - `Bitmap` にレンダリングし、PNG（または必要な他のフォーマット）として保存する。  
 
 ここからは、より高い DPI 設定やマルチページレンダリング、あるいは PNG を PDF ジェネレータにパイプしてフルドキュメントのワークフローを構築するなど、様々な実験が可能です。Aspose.HTML の柔軟性により、サムネイルサービス、レポートジェネレータ、ヘッドレススクリーンショットツールなど、可能性は無限です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

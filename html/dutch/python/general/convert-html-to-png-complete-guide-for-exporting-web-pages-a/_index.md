@@ -52,10 +52,6 @@ title: HTML naar PNG converteren – Complete gids voor het exporteren van webpa
 url: /nl/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PNG converteren – Complete gids voor het exporteren van webpagina's als afbeeldingen
 
 Heb je ooit **HTML naar PNG moeten converteren** maar wist je niet welke bibliotheek het werk kon doen zonder een miljoen afhankelijkheden? Je bent niet de enige. Of je nu een thumbnail‑service bouwt, bonnen genereert vanuit web‑receipts, of gewoon snel een screenshot nodig hebt voor documentatie, het beheersen van **HTML naar afbeelding converteren** is een handige vaardigheid in de toolbox van elke ontwikkelaar.
@@ -202,17 +198,10 @@ Klaar voor de volgende uitdaging? Probeer `ImageFormat.PNG` te vervangen door `I
 
 Happy coding, en moge je screenshots altijd pixel‑perfect zijn!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [HTML naar PNG Java – HTML naar PNG converteren met Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML naar afbeelding Java – HTML naar TIFF converteren met Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [HTML naar PNG converteren met Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

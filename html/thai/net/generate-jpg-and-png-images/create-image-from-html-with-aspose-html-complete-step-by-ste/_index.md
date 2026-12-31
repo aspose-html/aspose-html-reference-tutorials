@@ -22,10 +22,6 @@ title: สร้างภาพจาก HTML ด้วย Aspose.HTML – ค�
 url: /th/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพจาก HTML ด้วย Aspose.HTML – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **สร้างภาพจาก HTML** แต่ไม่แน่ใจว่าห้องสมุดไหนทำได้โดยไม่ต้องใช้เอนจินเบราว์เซอร์หรือไม่? คุณไม่ได้เป็นคนเดียวที่ประสบปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องฝังภาพย่อของหน้าเว็บลงในรายงาน PDF, อีเมล, หรือวิดเจ็ตบนเดสก์ท็อป  
@@ -266,8 +262,3 @@ document.Save(stream, options); // Renders container only
 ---
 
 ![ภาพหน้าจอของ StyledSpan.png ที่แสดงข้อความตัวหนา‑เอียง](/images/styled-span.png "ตัวอย่างการสร้างภาพจาก html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

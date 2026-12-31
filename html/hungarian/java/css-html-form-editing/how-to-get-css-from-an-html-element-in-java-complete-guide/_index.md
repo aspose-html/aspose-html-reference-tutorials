@@ -48,10 +48,6 @@ title: Hogyan szerezhetünk CSS-t egy HTML elemtől Java-ban – Teljes útmutat
 url: /hu/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapjuk meg a CSS-t egy HTML elemről Java‑ban – Teljes útmutató
 
 A CSS lekérése egy HTML elemből gyakori kérdés sok Java fejlesztő számára, amikor programozott módon kell a stílusokat ellenőrizni. Ebben az útmutatóban egy konkrét példán keresztül mutatjuk be, hogyan **kapjuk meg a CSS‑t** anélkül, hogy böngészőt nyitnánk meg, és a végeredményt közvetlenül a konzolra írjuk ki.
@@ -200,8 +196,6 @@ A **számított stílus lekérése** gyors áttekintése:
 
 Mindent összevonva, itt a teljes, azonnal futtatható program. Illeszd be egy `CssInspector.java` nevű fájlba, add hozzá a `jsoup` függőséget, és győződj meg róla, hogy a JavaFX a modulútvonaladon van (vagy használj egy olyan JDK‑t, amely már tartalmazza).
 
-
-
 ## Mit érdemes következőként megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -209,8 +203,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [elem kiválasztása osztály alapján Java‑ban – Teljes How‑To útmutató](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java‑ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszünk CSS‑t – Fejlett külső CSS szerkesztés Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

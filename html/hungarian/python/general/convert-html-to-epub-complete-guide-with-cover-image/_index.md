@@ -44,10 +44,6 @@ title: HTML átalakítása EPUB formátummá – Teljes útmutató borítóképp
 url: /hu/python/general/convert-html-to-epub-complete-guide-with-cover-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása EPUB‑ra – Teljes útmutató borítóképpel
 
 Gondolkodtál már azon, hogyan **konvertálj HTML‑t EPUB‑ra** anélkül, hogy tucatnyi eszközt kellene keresgélned? Nem vagy egyedül. Sok fejlesztőnek megbízható módra van szüksége, hogy weboldalakat vagy statikus HTML‑fájlokat rendezett e‑könyvekké alakítson, és közben egy szép borítóképet is szeretne, hogy a fájl professzionálisnak tűnjön.  
@@ -222,17 +218,10 @@ Boldog e‑könyv építést! 🚀
 
 ![Diagram a HTML‑t EPUB‑ra konvertáló munkafolyamatot mutat, a forrás HTML‑től az EPUB kimenetig opcionális borítóképpel](convert-html-to-epub-workflow.png)
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Hogyan konvertáljunk EPUB‑t PDF‑re Java‑val – Aspose.HTML használatával](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [EPUB konvertálása PDF‑re és képekre Aspose.HTML for Java segítségével](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose HTML Java – EPUB konvertálása XPS‑re Tutorial](/html/english/java/conversion-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

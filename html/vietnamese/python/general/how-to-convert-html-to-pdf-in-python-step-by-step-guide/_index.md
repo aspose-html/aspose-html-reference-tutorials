@@ -56,10 +56,6 @@ title: Cách chuyển đổi HTML sang PDF trong Python – Hướng dẫn từn
 url: /vi/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi HTML Sang PDF trong Python – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi html sang pdf** mà không phải vật lộn với hàng tá công cụ dòng lệnh chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo, tự động hóa hoá đơn, hay chỉ cần một bản PDF gọn gàng của một trang web, việc chuyển HTML thành PDF bằng Python có thể giống như tìm kim trong đống cỏ khô.
@@ -79,14 +75,12 @@ Bạn không cần kinh nghiệm trước với Aspose; chỉ cần kiến thứ
 
 ---
 
-![Ví dụ cách chuyển đổi html sang pdf trong Python](https://example.com/convert-html-pdf.png "How to convert html to pdf in Python")
-
 ## Bước 1: Cài Đặt Aspose.HTML cho Python
 
 Đầu tiên, bạn cần thư viện. Gói được gọi là `aspose-html`. Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv .venv`) để phụ thuộc được cô lập khỏi các site‑packages toàn cục của bạn.
@@ -269,14 +263,8 @@ Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn hiển thị đ
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

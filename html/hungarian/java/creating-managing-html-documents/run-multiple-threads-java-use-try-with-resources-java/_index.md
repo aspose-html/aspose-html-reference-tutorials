@@ -23,10 +23,6 @@ title: Több szál futtatása Java-ban – try-with-resources használata Java-b
 url: /hu/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # több szál futtatása Java‑ban – try‑with‑resources használata Java‑ban
 
 Gondolkodtál már azon, hogyan **futtathatsz több szálat Java‑ban** anélkül, hogy egymás lábára lépnél? Nem vagy egyedül – a legtöbb fejlesztő ugyanarra a falra ütközik, amikor megpróbál egy módosítható objektumot megosztani a szálak között. A jó hír? Van egy tiszta, modern megoldás, és ez a `try‑with‑resources` utasítással kezdődik.
@@ -251,8 +247,3 @@ Innen tovább felfedezheted:
 - Bonyolultabb hibakezelést vagy újrapróbálkozási logikát ingadozó I/O esetén.
 
 Próbáld ki, változtasd a munkavállalók számát, és figyeld, hogy a konzol kimenete rendezett marad – semmi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

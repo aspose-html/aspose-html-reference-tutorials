@@ -22,10 +22,6 @@ title: كيفية تمكين التنعيم في C# – دليل كامل لأن
 url: /ar/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين مضاد التعرج في C# – دليل كامل لأنماط الخط
 
 هل تساءلت يومًا **كيفية تمكين مضاد التعرج** عند رسم النص في تطبيق .NET؟ لست وحدك. يواجه معظم المطورين مشكلة عندما يبدو واجهة المستخدم متعرجة على شاشات عالية الدقة DPI، وغالبًا ما يكون الحل مخفيًا خلف بعض تبديلات الخصائص. في هذا الدرس سنستعرض الخطوات الدقيقة لتفعيل مضاد التعرج، **كيفية تطبيق الخط العريض**، وحتى **كيفية استخدام التلميح** لجعل الشاشات منخفضة الدقة تبدو حادة. في النهاية ستتمكن من **تعيين نمط الخط برمجيًا** ودمج **أنماط خطوط متعددة** دون عناء.
@@ -243,8 +239,3 @@ public class FullStyleDemo : Form
 - إضافة **واجهة مستخدم قابلة للتحكم** (مربعات اختيار لمضاد التعرج/التلميح) لرؤية التأثير في الوقت الحقيقي.
 
 لا تتردد في تعديل فئة `TextOptions`، تغيير الخطوط، أو دمج هذه المنطق في تطبيق WPF أو WinUI. المبادئ تبقى نفسها: اضبط الـ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

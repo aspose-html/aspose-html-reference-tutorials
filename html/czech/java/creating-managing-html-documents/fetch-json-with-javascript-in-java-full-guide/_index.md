@@ -28,10 +28,6 @@ title: Načíst JSON pomocí JavaScriptu v Javě – Kompletní průvodce
 url: /cs/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení JSON pomocí JavaScriptu v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **fetch json with javascript** během běhu v Java aplikaci? Nejste jediní. V mnoha integračních scénářích budete chtít stáhnout vzdálená data, nechat skript je zpracovat a poté zachytit vygenerované HTML — bez spouštění prohlížeče.  
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytváření HTML dokumentů asynchronně v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Zpracování událostí načtení dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Vytvoření sandboxu pro HTML v Javě – krok za krokem](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

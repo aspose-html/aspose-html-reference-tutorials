@@ -49,10 +49,6 @@ title: 'دليل تحويل HTML إلى PDF: محول Aspose بسطر واحد'
 url: /ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-one-line-aspose-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل HTML إلى PDF: محول Aspose سطر واحد
 
 هل تساءلت يومًا كيف تحول صفحة HTML ثابتة إلى ملف PDF أنيق دون كتابة مئات الأسطر من الشيفرة؟ هذا هو بالضبط ما يحله **html to pdf tutorial**. في سطر واحد فقط من Java يمكنك **generate pdf from html** والحصول على مستند جاهز للمشاركة على القرص.
@@ -223,8 +219,6 @@ public class ConvertHtmlToPdfOneLine {
 PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 ```
 
-![مخطط يوضح التدفق من ملف HTML إلى مخرجات PDF في دليل html إلى pdf](https://example.com/diagram.png "مخطط دليل HTML إلى PDF")
-
 *نص بديل الصورة يتضمن الكلمة الرئيسية، مما يلبي متطلبات تحسين محركات البحث.*
 
 ## الخاتمة
@@ -242,8 +236,3 @@ PDF generated successfully at: YOUR_DIRECTORY/output.pdf
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
 - [تحويل HTML إلى PDF – تنفيذ طلب ويب في Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

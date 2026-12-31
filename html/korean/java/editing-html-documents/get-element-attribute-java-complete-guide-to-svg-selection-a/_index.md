@@ -43,10 +43,6 @@ title: Java에서 요소 속성 가져오기 – SVG 선택 및 XPath 완전 가
 url: /ko/java/editing-html-documents/get-element-attribute-java-complete-guide-to-svg-selection-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Element Attribute Java – SVG 선택 및 XPath 완전 가이드
 
 SVG를 Java에서 다룰 때 어떤 API를 사용해야 할지 몰라 **get element attribute java**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—Java에서 SVG를 다루는 것은 지도 없이 미로를 헤매는 느낌일 수 있습니다. 이 튜토리얼에서는 Aspose.HTML을 사용해 **get element attribute java**를 수행하는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 살펴보면서, **xpath select element id**와 **select svg elements java**를 하나의 일관된 예제로 보여드립니다.
@@ -252,8 +248,3 @@ Second rect width: 200
 - [Java에서 클래스별 요소 선택 – 완전 가이드](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [DOM Mutation Observer를 사용해 Aspose.HTML for Java로 요소를 Body에 추가](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Aspose.HTML for Java로 SVG를 XPS로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

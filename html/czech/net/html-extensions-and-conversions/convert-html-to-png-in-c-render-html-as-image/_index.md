@@ -22,10 +22,6 @@ title: Převod HTML na PNG v C# – Vykreslení HTML jako obrázku
 url: /cs/net/html-extensions-and-conversions/convert-html-to-png-in-c-render-html-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PNG v C# – Vykreslení HTML jako obrázku
 
 Už jste někdy potřebovali **převést HTML na PNG** v C#, ale nebyli jste si jisti, která knihovna vám poskytne ostrý výsledek? Nejste v tom sami. Ať už exportujete dynamický graf, převádíte e‑mailovou šablonu na miniaturu, nebo jen potřebujete statický snímek webové stránky, schopnost **vykreslit HTML jako obrázek** je užitečný trik v každé vývojářské sadě nástrojů.
@@ -209,8 +205,3 @@ Spusťte program a uvidíte potvrzovací zprávu následovanou rozměry obrázku
 ## Závěr
 
 Nyní máte solidní,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

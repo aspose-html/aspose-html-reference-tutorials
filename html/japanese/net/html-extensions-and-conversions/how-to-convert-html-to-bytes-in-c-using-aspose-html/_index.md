@@ -51,10 +51,6 @@ title: Aspose.Html を使用して C# で HTML をバイトに変換する方法
 url: /ja/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.Html を使用して HTML をバイトに変換する方法
 
 .NET アプリケーションで **HTML をバイトに変換** したい場合、このガイドが全工程を案内します。**HTML をストリームとして保存** し、**カスタム リソース ハンドラ** を組み込み、最終的にバイト配列を取得して保存・送信・埋め込みできるようになります。
@@ -246,8 +242,3 @@ Happy coding!
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

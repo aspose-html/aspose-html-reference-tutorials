@@ -61,10 +61,6 @@ title: Jak omezit vnořené zdroje při zpracování HTML pomocí Aspose.HTML pr
 url: /cs/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit vnořené zdroje při zpracování HTML pomocí Aspose.HTML pro Python
 
 Pokud potřebujete **omezit vnořené zdroje** při vykreslování nebo konverzi HTML, tento průvodce vám ukáže přesné kroky pro konfiguraci Aspose.HTML pro Python. Řízení hloubky zpracování zdrojů zabraňuje nekontrolované rekurzi, když stránka obsahuje mnoho vrstev CSS, JavaScriptu nebo odkazů na obrázky.
@@ -97,7 +93,7 @@ Níže je kompletní, spustitelný příklad, který demonstruje celý pracovní
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -237,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

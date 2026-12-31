@@ -51,10 +51,6 @@ title: Cách chuyển đổi HTML sang PDF trong Python bằng Aspose.HTML
 url: /vi/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang PDF trong Python bằng Aspose.HTML
 
 Nếu bạn cần **chuyển đổi HTML sang PDF** nhanh chóng và đáng tin cậy, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Python. Sau hai câu đầu tiên, bạn sẽ biết các bước đơn giản để **chuyển đổi một tài liệu HTML sang PDF** mà không rời khỏi môi trường phát triển của mình. Dù bạn đang xây dựng dịch vụ báo cáo hay tự động tạo hoá đơn, giải pháp này hoạt động với bất kỳ tệp HTML cục bộ nào.
@@ -100,7 +96,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Gói này bao gồm các binary gốc, vì vậy lần cài đặt đầu tiên có thể mất vài giây.*  
@@ -180,7 +176,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------------|----------------|
 | Hình ảnh không hiển thị | Đường dẫn `src` tương đối trỏ ra ngoài thư mục làm việc | Sử dụng đường dẫn tuyệt đối hoặc sao chép tài nguyên vào cùng thư mục với tệp HTML |
 | CSS bị thiếu | URL stylesheet bên ngoài bị tường lửa chặn | Tải stylesheet về máy và tham chiếu bằng đường dẫn tương đối |
-| Converter gây ra `ImportError` | Aspose.HTML chưa được cài đặt trong môi trường hiện tại | Chạy lại `pip install aspose-html` trong môi trường ảo đang hoạt động |
+| Converter gây ra `ImportError` | Aspose.HTML chưa được cài đặt trong môi trường hiện tại | Chạy lại `pip install aspose-html-net` trong môi trường ảo đang hoạt động |
 | PDF lớn hơn mong đợi | Phông chữ được nhúng không được subset | Đặt `options.embed_fonts = False` nếu bạn chỉ cần các phông chữ tiêu chuẩn |
 
 **Mẹo chuyên nghiệp:** Khi chuyển đổi nhiều tệp trong một lô, bao quanh lời gọi chuyển đổi bằng khối `try / except` để ghi lại lỗi mà không dừng toàn bộ quá trình.
@@ -212,8 +208,6 @@ Bây giờ bạn đã có một giải pháp hoàn chỉnh, sẵn sàng cho sả
 
 Tiếp theo, khám phá các chủ đề liên quan như **chuyển đổi tài liệu HTML sang PDF với tiêu đề/chân trang tùy chỉnh**, **nhúng PDF vào tệp đính kèm email**, hoặc **sử dụng khả năng chuyển HTML‑to‑DOCX của Aspose.HTML**. Thử nghiệm với các bố cục CSS khác nhau, bảng dữ liệu lớn và biểu đồ động để xem bộ chuyển đổi giữ nguyên độ chính xác trên nhiều loại nội dung. Chúc bạn lập trình vui vẻ!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="convert html to pdf example"}
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -221,8 +215,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn thao tác đầy đủ](/html/english/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

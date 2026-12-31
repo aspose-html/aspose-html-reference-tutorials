@@ -50,10 +50,6 @@ title: كيفية تحويل HTML إلى PDF في بايثون باستخدام 
 url: /ar/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **تحويل HTML إلى PDF** بسرعة وبشكل موثوق، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في بايثون. بنهاية الجملتين الأوليين ستعرف الخطوات البسيطة **لتحويل مستند HTML إلى PDF** دون مغادرة بيئة التطوير الخاصة بك. سواء كنت تبني خدمة تقارير أو تقوم بأتمتة إنشاء الفواتير، فإن الحل يعمل مع أي ملف HTML محلي.
@@ -101,7 +97,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 افتح الطرفية وشغّل:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *الحزمة تتضمن ملفات ثنائية أصلية، لذا قد تستغرق عملية التثبيت الأولى بضع ثوانٍ.*  
@@ -180,7 +176,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | عدم ظهور الصور | مسارات `src` النسبية تشير إلى خارج مجلد العمل | استخدم مسارات مطلقة أو انسخ الأصول إلى نفس دليل ملف HTML |
 | غياب أنماط CSS | حظر عنوان URL لورقة الأنماط الخارجية بواسطة جدار الحماية | حمّل ورقة الأنماط محليًا وأشر إليها بمسار نسبي |
-| المحول يرمي `ImportError` | لم يتم تثبيت Aspose.HTML في البيئة الحالية | أعد تشغيل `pip install aspose-html` داخل البيئة الافتراضية النشطة |
+| المحول يرمي `ImportError` | لم يتم تثبيت Aspose.HTML في البيئة الحالية | أعد تشغيل `pip install aspose-html-net` داخل البيئة الافتراضية النشطة |
 | حجم PDF أكبر من المتوقع | الخطوط المضمنة غير مقصوصة | عيّن `options.embed_fonts = False` إذا كنت تحتاج فقط إلى الخطوط القياسية |
 
 **نصيحة احترافية:** عند تحويل ملفات متعددة دفعة واحدة، احيط استدعاء التحويل بكتلة `try / except` لتسجيل الأخطاء دون إيقاف العملية بالكامل.
@@ -212,8 +208,6 @@ for html_file in html_files:
 
 بعد ذلك، استكشف المواضيع ذات الصلة مثل **تحويل مستند HTML إلى PDF مع رؤوس/تذييلات مخصصة**، **دمج ملفات PDF كمرفقات بريد إلكتروني**، أو **استخدام إمكانيات Aspose.HTML للتحويل من HTML إلى DOCX**. جرّب تخطيطات CSS مختلفة، جداول بيانات كبيرة، ومخططات ديناميكية لترى كيف يحافظ المحول على الدقة عبر مجموعة متنوعة من المحتويات. Happy coding!  
 
-![مثال تحويل html إلى pdf](https://example.com/convert-html-to-pdf.png){alt="مثال تحويل html إلى pdf"}
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
@@ -221,8 +215,3 @@ for html_file in html_files:
 - [تحويل HTML إلى PDF باستخدام Aspose.HTML – دليل التلاعب الكامل](/html/english/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [تحويل HTML إلى PDF في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

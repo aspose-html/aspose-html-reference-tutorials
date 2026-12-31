@@ -24,10 +24,6 @@ title: HTML in PDF konvertieren – Vollständige Anleitung zum Speichern von PD
 url: /de/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF konvertieren – Vollständige Anleitung zum Speichern von PDFs in Azure Blob
 
 Haben Sie schon einmal **HTML in PDF konvertieren** müssen und das PDF anschließend direkt in Azure Blob Storage ablegen wollen? Sie sind nicht allein. Viele Entwickler stoßen genau auf dieses Problem, wenn sie Reporting‑Pipelines, Rechnungsgeneratoren oder Static‑Site‑Exporter bauen. Die gute Nachricht? Mit Aspose HTML Cloud können Sie das in wenigen Zeilen Java erledigen – ohne lokale PDF‑Bibliotheken.
@@ -164,8 +160,6 @@ Ist die Größe null, überprüfen Sie den Pfad des Quell‑HTMLs und die `PdfSa
 
 ---
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convert html to pdf using Aspose and Azure Blob")
-
 *Bild‑Alt‑Text:* **convert html to pdf using Aspose and Azure Blob**
 
 ---
@@ -177,8 +171,3 @@ Sie haben nun ein komplettes, produktionsreifes Muster für **convert html to pd
 Was kommt als Nächstes? Ersetzen Sie `PdfSaveOptions` durch `ImageSaveOptions`, um PNGs statt PDFs zu erzeugen, oder binden Sie die Funktion in einen Azure Event Grid‑Trigger ein, sodass jede neue HTML‑Datei automatisch konvertiert wird. Der Himmel ist das Limit, wenn Sie Cloud‑Speicher mit On‑Demand‑Konvertierung kombinieren.
 
 Viel Spaß beim Coden, und hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

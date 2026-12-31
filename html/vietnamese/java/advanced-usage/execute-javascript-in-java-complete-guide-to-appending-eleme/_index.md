@@ -25,10 +25,6 @@ title: Thực thi JavaScript trong Java – Hướng dẫn đầy đủ về cá
 url: /vi/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực thi JavaScript trong Java – Hướng dẫn đầy đủ về việc Thêm phần tử vào Body
 
 Bạn đã bao giờ cần **thực thi JavaScript trong Java** nhưng không biết cách kết nối hai môi trường này? Bạn không phải là người duy nhất. Nhiều lập trình viên Java gặp khó khăn khi muốn thực hiện **JavaScript DOM manipulation** mà không khởi chạy một trình duyệt đầy đủ. Tin tốt là gì? Với Aspose.HTML, bạn có thể chạy một script, **thêm phần tử vào body**, và lưu lại markup đã thay đổi—tất cả chỉ bằng mã Java thuần túy.
@@ -201,8 +197,3 @@ Nếu bạn quan tâm tới **chạy JavaScript từ Java** cho mục đích ki�
 ---
 
 *Chúc lập trình vui! Đừng ngại để lại bình luận nếu bạn gặp khó khăn hoặc muốn chia sẻ cách mở rộng ví dụ này.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

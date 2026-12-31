@@ -43,10 +43,6 @@ title: Как добавить префикс к заголовкам HTML с п
 url: /ru/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить префикс к заголовкам HTML с помощью Python – Полный учебник
 
 Как добавить префикс к заголовкам HTML с помощью Python — это распространённая потребность, когда вы поддерживаете сайт, который часто обновляется. В этом руководстве мы пройдёмся по выбору нескольких заголовков, изменению HTML‑заголовков и сохранению изменённого HTML — всё без выхода из редактора.  
@@ -267,8 +263,3 @@ for html_path in source_dir.glob("*.html"):
 - [Как редактировать HTML с помощью Aspose.HTML для Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Как добавить CSS – Inline CSS в HTML‑документы с Aspose.HTML для Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Как выполнять запросы к HTML в Java – Полный учебник](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Renderuj HTML do PDF i spakuj go – Kompletny przewodnik C#
 url: /pl/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie HTML do PDF i spakowanie do ZIP – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **renderować HTML do PDF** w locie, a następnie wysłać plik do klienta jako pojedynczy archiwum? Być może tworzysz usługę raportowania, która pobiera bieżącą stronę internetową, zamienia ją na PDF i przechowuje wynik w zipie dla łatwego pobrania. W tym samouczku przejdziemy krok po kroku przez dokładnie to – renderowanie zdalnej strony internetowej do PDF, a potem **kompresję PDF w zipie** bez zapisywania czegokolwiek na dysku.
@@ -228,8 +224,3 @@ Jeśli uruchomisz program, a zip będzie pusty, sprawdź, czy URL jest dostępny
 ## Podsumowanie
 
 Pokazaliśmy, jak **renderować HTML do PDF**, **przekształcić URL do PDF**, **generować PDF ze strony internetowej**, i w końcu **spakować plik PDF** – wszystko w czystym, pamięciowym przepływie pracy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

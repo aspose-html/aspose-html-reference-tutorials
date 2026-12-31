@@ -51,10 +51,6 @@ title: Aspose HTML से PDF (Python) में संसाधनों को
 url: /hi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML को PDF (Python) में संसाधनों को सीमित करने का तरीका
 
 क्या आपने कभी सोचा है **संसाधनों को सीमित करने का तरीका** जब एक विस्तृत वेब पेज को एक साफ़ PDF में बदलते हैं? आप अकेले नहीं हैं—कई डेवलपर्स को समस्या आती है जब बाहरी CSS, इमेजेज, या स्क्रिप्ट्स अपेक्षा से गहरी स्तर तक पहुँचते हैं, जिससे फ़ाइल का आकार बढ़ जाता है या यहाँ तक कि रूपांतरण विफल हो जाता है।  
@@ -78,7 +74,7 @@ url: /hi/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 सबसे पहले। यदि आपने अभी तक नहीं किया है, तो PyPI से पैकेज प्राप्त करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** एक वर्चुअल एनवायरनमेंट (`python -m venv venv`) का उपयोग करें ताकि निर्भरताएँ अलग रहें। यह संस्करण टकराव को रोकता है, विशेष रूप से जब आप कई PDF लाइब्रेरीज़ को संभालते हैं।
@@ -259,11 +255,6 @@ python convert.py
 
 क्या आपके पास प्रश्न हैं या कोई कठिन साइट है जो सहयोग नहीं कर रही? नीचे टिप्पणी छोड़ें, और चलिए साथ में समस्या हल करते हैं। कोडिंग का आनंद लें!  
 
-
-
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
@@ -271,8 +262,3 @@ python convert.py
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

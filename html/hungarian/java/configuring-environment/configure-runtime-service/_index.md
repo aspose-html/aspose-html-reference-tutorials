@@ -56,10 +56,6 @@ url: /hu/java/configuring-environment/configure-runtime-service/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk be időkorlátot az html png konverzióhoz az Aspose.HTML for Java Runtime Service-ben
 
 ## Bevezetés
@@ -190,15 +186,8 @@ A: Természetesen – módosítsd a `TimeSpan.fromSeconds()` argumentumát a szi
 **Q: Hol találok segítséget, ha problémába ütközöm?**  
 A: Látogasd meg az [Aspose.HTML fórumot](https://forum.aspose.com/c/html/29) a közösségi és szakértői támogatásért.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [HTML fájl létrehozása Java‑val és hálózati szolgáltatás beállítása (Aspose.HTML)](/html/java/configuring-environment/setup-network-service/)
 - [Hogyan állítsunk be időkorlátot – Hálózati időkorlát kezelése az Aspose.HTML for Java‑ban](/html/java/message-handling-networking/network-timeout/)
 - [HTML konvertálása PNG-re az Aspose.HTML for Java‑val](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

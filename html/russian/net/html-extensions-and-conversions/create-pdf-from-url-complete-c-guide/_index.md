@@ -25,10 +25,6 @@ title: Создание PDF из URL – Полное руководство п
 url: /ru/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из URL – Полное руководство на C#
 
 Когда‑то вам нужно **создать PDF из URL**, но вы не знаете, какую библиотеку выбрать? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда хотят архивировать веб‑страницу, генерировать счета из онлайн‑шаблона или просто добавить кнопку «скачать как PDF» на свой сайт.
@@ -194,8 +190,3 @@ class CreatePdfFromUrlDemo
 - Использование **Aspose.PDF** для объединения нескольких PDF, сгенерированных из разных URL, в один отчёт.
 
 Есть вопросы? Оставляйте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

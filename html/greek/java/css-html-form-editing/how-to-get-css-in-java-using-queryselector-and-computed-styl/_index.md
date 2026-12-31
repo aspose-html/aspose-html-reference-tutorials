@@ -25,10 +25,6 @@ title: Πώς να λάβετε CSS σε Java – Χρησιμοποιώντας
 url: /el/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε CSS σε Java – Χρησιμοποιώντας querySelector και Computed Style
 
 Έχετε αναρωτηθεί ποτέ **πώς να λάβετε CSS** από έναν κόμβο HTML ενώ γράφετε κώδικα Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν χρειάζονται το πραγματικό αποδομένο στυλ—όπως το τελικό `color` ενός `<p>` που έχει πολλούς κανόνες καταρράκτη. Τα καλά νέα; Με το Aspose.HTML μπορείτε να ερωτήσετε το DOM, να ζητήσετε από τη μηχανή το *computed* στυλ, και να εξάγετε ακριβώς ό,τι χρειάζεστε.
@@ -205,8 +201,3 @@ HTMLDocument htmlDoc = new HTMLDocument("file:///YOUR_DIRECTORY/sample.html");
 Καλύψαμε **πώς να λάβετε CSS** σε Java χρησιμοποιώντας το Aspose.HTML, παρουσιάσαμε τη πλήρη ροή εργασίας **query selector java**, και σας δείξαμε πώς να **get computed style** και να διαβάσετε οποιαδήποτε ιδιότητα θέλετε. Με αυτό το μοτίβο, η εξαγωγή CSS από HTML γίνεται παιχνιδάκι—χωρίς να χρειάζεται να μαντεύετε ποιος κανόνας κερδίζει την κατάρρευση.
 
 Δοκιμάστε το, τροποποιήστε τον selector, εξάγετε διαφορετικές ιδιότητες, και θα δείτε γρήγορα γιατί αυτή η προσέγγιση είναι η προτιμώμενη για έλεγχο στυλ από την πλευρά του διακομιστή. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

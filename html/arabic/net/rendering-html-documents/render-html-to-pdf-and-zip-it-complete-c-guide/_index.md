@@ -24,10 +24,6 @@ title: تحويل HTML إلى PDF وضغطه – دليل C# الكامل
 url: /ar/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF وضغطه – دليل C# كامل
 
 هل احتجت يوماً إلى **تحويل HTML إلى PDF** في الوقت الفعلي ثم إرسال الملف إلى العميل كأرشيف واحد؟ ربما تقوم بإنشاء خدمة تقارير تسحب صفحة ويب حية، تحولها إلى PDF، وتخزن النتيجة في ملف zip لتسهيل التحميل. في هذا الشرح سنستعرض ذلك بالضبط—تحويل صفحة ويب عن بُعد إلى PDF، ثم **ضغط الـ PDF داخل ملف zip** دون لمس القرص الصلب أبداً.
@@ -226,8 +222,3 @@ class Program
 ## الخلاصة
 
 لقد أظهرنا لك كيفية **تحويل HTML إلى PDF**، **تحويل URL إلى PDF**، **إنشاء PDF من موقع ويب**، وأخيرًا **ضغط ملف PDF**—كل ذلك في تدفق نظيف داخل الذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

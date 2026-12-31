@@ -22,10 +22,6 @@ title: モバイルビューポートでHTMLからPDFを作成する – 完全J
 url: /ja/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからPDFを作成（モバイルビューポート対応） – 完全なJavaガイド
 
 デスクトップページが小さな電話画面にそのまま表示されてしまう **HTMLからPDFを作成** した経験はありませんか？ あなただけではありません。レスポンシブなウェブサイトをPDFに変換すると、デフォルトのビューポートがモバイルのブレークポイントを無視し、狭苦しい結果になりがちです。  
@@ -224,8 +220,6 @@ A: はい。変換前に `PdfSaveOptions.setDpi(300)` を使用します。DPI �
 以下は最終的な PDF ページ（モバイルビューポートをシミュレート）を示すイラストです。  
 ![iPhoneサイズのレイアウトを示すHTMLからPDFへの変換デモで生成されたPDFのスクリーンショット]  
 
-*画像の alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ---
 
 ## 結論
@@ -237,8 +231,3 @@ A: はい。変換前に `PdfSaveOptions.setDpi(300)` を使用します。DPI �
 コーディングを楽しんで、あなたの PDF が紙面でもスマートフォンの画面でも常に鮮明に映えることを願っています！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

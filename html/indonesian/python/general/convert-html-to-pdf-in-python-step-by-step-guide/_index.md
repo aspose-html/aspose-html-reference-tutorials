@@ -50,10 +50,6 @@ title: Mengonversi HTML ke PDF dengan Python – panduan langkah demi langkah
 url: /id/python/general/convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF dengan Python – panduan langkah demi langkah
 
 Jika Anda perlu **mengonversi HTML ke PDF** dengan cepat, tutorial ini menunjukkan solusi lengkap dalam Python. Anda akan melihat cara menghasilkan PDF dari HTML, menyimpan HTML sebagai PDF, dan mengendalikan proses konversi tanpa meninggalkan kode Anda.
@@ -240,7 +236,7 @@ OPTIONS = {
     "margin-right": "0.75in",
     "margin-bottom": "0.75in",
     "margin-left":
-
+```
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Cara Mengonversi HTML ke PDF Java – Mengatur Margin Halaman dengan Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

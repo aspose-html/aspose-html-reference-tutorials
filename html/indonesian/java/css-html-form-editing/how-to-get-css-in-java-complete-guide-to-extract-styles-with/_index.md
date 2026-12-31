@@ -25,10 +25,6 @@ title: Cara Mengambil CSS di Java – Panduan Lengkap untuk Mengekstrak Gaya den
 url: /id/java/css-html-form-editing/how-to-get-css-in-java-complete-guide-to-extract-styles-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan CSS di Java – Panduan Lengkap untuk Mengekstrak Gaya dengan Aspose.HTML
 
 Pernah bertanya‑tanya **cara mendapatkan CSS** dari file HTML saat Anda menulis kode Java? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka harus membaca properti CSS di Java, terutama ketika gaya tersebut merupakan hasil dari aturan cascading bukan nilai inline sederhana.  
@@ -243,8 +239,3 @@ Jika Anda siap untuk tantangan berikutnya, coba ekstrak beberapa properti sekali
 - Selami lebih dalam opsi **memuat dokumen HTML java**, seperti mengatur base URL khusus atau menangani eksekusi script.
 
 Silakan bereksperimen, pecahkan masalah, dan perbaiki—karena itulah cara Anda benar‑benar memahami **cara mendapatkan CSS** dalam lingkungan Java. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

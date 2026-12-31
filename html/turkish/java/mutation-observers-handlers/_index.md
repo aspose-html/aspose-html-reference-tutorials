@@ -35,10 +35,6 @@ url: /tr/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java'da Mutation Observer'lar ve Handler'lar ile DOM'u Nasıl İzlersiniz
 
 ## Giriş
@@ -114,15 +110,8 @@ C: Aspose.HTML, bellek kullanımını düşük tutmak için değişiklikleri ak�
 **Test Edilen:** Aspose.HTML for Java 24.10  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [DOM Mutation Observer Kullanarak Aspose.HTML for Java ile Element'i Body'ye Ekle](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Aspose.HTML for Java ile Gelişmiş Mutation Observer](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Aspose.HTML for Java'da Credential Handler Kullanımı](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

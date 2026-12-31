@@ -53,10 +53,6 @@ title: Python'da HTML Nasıl Ayrıştırılır – Tam Kılavuz
 url: /tr/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da HTML Nasıl Ayrıştırılır – Tam Kılavuz
 
 Hiç **HTML nasıl ayrıştırılır** diye bir Python betiğinde ağır bir tarayıcı kullanmadan merak ettiniz mi? Yalnız değilsiniz. Çoğumuz sadece **HTML dosyasını yüklemek**, birkaç başlık kazımak ve belki bir iki indirme bağlantısı çekmek istiyoruz. Bu öğreticide tam olarak bunu göstereceğim—küçük bir kütüphane, bir CSS seçici ve bir XPath contains örneği kullanarak **href özniteliğini almak**.
@@ -233,8 +229,6 @@ Betik çalıştırıldığında öncekiyle aynı çıktı elde edilir, ancak şi
 
 ![HTML nasıl ayrıştırılır akış diyagramı, dosya yükleme → CSS seçici → XPath contains → href özniteliğini alma](how-to-parse-html-flow.png "HTML nasıl ayrıştırılır akış diyagramı")
 
-*Alt metin, SEO'yu karşılamak için birincil anahtar kelimeyi içerir.*
-
 ---
 
 ## Sonuç
@@ -254,8 +248,3 @@ Keyifli ayrıştırmalar, ve unutmayın—bu temelleri öğrendikten sonra HTML 
 - [Aspose.HTML for Java’da Dosyadan HTML Belgelerini Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java’da HTML Belgelerine CSS – Satır İçi CSS Ekleme](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

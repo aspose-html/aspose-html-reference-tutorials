@@ -30,10 +30,6 @@ title: Trình xử lý tài nguyên tùy chỉnh trong C# – Chuyển đổi HT
 url: /vi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trình xử lý tài nguyên tùy chỉnh trong C# – Chuyển đổi HTML sang Stream
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trình xử lý tài nguyên tùy chỉnh** giúp bạn chuyển đổi HTML mà không cần ghi ra đĩa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần *chuyển đổi HTML sang stream* mà không chạm tới hệ thống tệp, đặc biệt trong môi trường cloud‑native hoặc sandbox.
@@ -254,8 +250,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

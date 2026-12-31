@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드
 url: /ko/net/rendering-html-documents/how-to-render-html-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드
 
 브라우저를 사용하지 않고 **HTML을 직접 PNG 파일**로 렌더링하는 방법이 궁금하셨나요? 이메일에 웹페이지의 작은 스냅샷을 삽입해야 할 수도 있고, CMS용 썸네일 서비스를 구축하고 있을 수도 있습니다. 어느 경우든 문제는 마크업을 저장하거나 제공할 수 있는 비트맵으로 변환하는 것입니다.  
@@ -213,10 +209,3 @@ class Program
 차원 값을 조정하거나 다른 HTML 스니펫을 시도해 보세요. 혹은 이 코드를 웹 API에 통합해 실시간으로 PNG 미리보기를 제공할 수도 있습니다. **HTML을 프로그래밍 방식으로 렌더링**하는 방법을 알면 가능성은 무한합니다.
 
 ---
-
-![HTML을 PNG로 렌더링하는 방법 예시](https://example.com/placeholder.png "HTML을 PNG로 렌더링 – 샘플 출력")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

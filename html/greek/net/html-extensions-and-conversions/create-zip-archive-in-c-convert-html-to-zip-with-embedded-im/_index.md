@@ -24,10 +24,6 @@ title: Δημιουργία αρχείου Zip σε C# – Μετατροπή HT
 url: /el/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αρχείου Zip σε C# – Μετατροπή HTML σε ZIP με Ενσωματωμένες Εικόνες
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αρχείο zip** από μια σελίδα HTML αλλά δεν ήσασταν σίγουροι πώς να συσσωρεύσετε το HTML, τα στυλ του και ένα αποδιδόμενο στιγμιότυπο σε ένα αρχείο; Δεν είστε μόνοι. Σε πολλές περιπτώσεις web‑to‑desktop θέλετε να αποστείλετε ένα αυτόνομο πακέτο που περιλαμβάνει το αρχικό markup **και** μια εικόνα προεπισκόπησης — σκεφτείτε offline έγγραφα, συνημμένα email ή φορητές επιδείξεις.
@@ -295,8 +291,3 @@ public class ZipHandler : IResourceHandler, IDisposable
 ```
 
 Και το `result.zip` περιέχει το αρχείο HTML, το ενσωματωμένο CSS, τυχόν αρχικά assets, και ένα `preview.png` που αντανακλά το έντονο‑υπογραμμισμένο `<h1>`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,8 +52,7 @@ schemas:
     question: What if my HTML contains JavaScript?
   - answer: 'Absolutely. Replace the file path with the URL string: `Converter.convert_html_to_pdf("https://example.com/report.html",
       "report.pdf")`. Just be aware of network latency and possible authentication
-      requirements. ## Full Working Example Recap Below is the entire script—including
-      imports, conversion l'
+      requirements.'
     question: Can I convert a remote URL directly?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Δημιουργία PDF από HTML σε Python – Πλήρης Οδηγός Aspose.HTML
 url: /el/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Δημιουργία PDF από HTML σε Python – Πλήρης Οδηγός Aspose.HTML
 
@@ -98,7 +93,7 @@ url: /el/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 Πρώτα απ’ όλα—ας πάρουμε τη βιβλιοθήκη στο σύστημά σας. Ανοίξτε ένα τερματικό και τρέξτε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αυτή η εντολή κατεβάζει το πιο πρόσφατο wheel του Aspose.HTML και τα αντίστοιχα native binaries. Αν χρησιμοποιείτε εικονικό περιβάλλον (συνιστάται έντονα), βεβαιωθείτε ότι είναι ενεργό πριν εκτελέσετε την εγκατάσταση.
@@ -298,8 +293,3 @@ if __name__ == "__main__":
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Μετασχηματισμού](/html/english/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

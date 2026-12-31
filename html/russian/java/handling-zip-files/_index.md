@@ -40,10 +40,6 @@ url: /ru/java/handling-zip-files/
 weight: 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить файлы из zip с помощью Aspose.HTML for Java
 
 ## Введение
@@ -122,15 +118,8 @@ A: Операция выполняется в памяти и записывае
 **Тестировано с:** Aspose.HTML for Java 24.12  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие учебники
 
 - [ZIP Archive Message Handler в Aspose.HTML for Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [Convert ZIP to PDF with Aspose.HTML for Java](/html/java/message-handling-networking/zip-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

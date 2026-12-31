@@ -30,10 +30,6 @@ title: CSS 선택자 비활성화되지 않은 버튼 – Java HTML 파싱 가�
 url: /ko/java/css-html-form-editing/css-selector-not-disabled-button-java-html-parsing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # css selector not disabled button – 완전한 Java HTML 파싱 튜토리얼
 
 Java에서 HTML 파일을 파싱하면서 **css selector not disabled button** 하는 방법이 궁금하셨나요? 당신만이 머리를 싸매는 것이 아닙니다. 웹 스크래퍼를 만들든, UI 컴포넌트를 테스트하든, 정적 페이지에서 데이터를 추출하든, Java에서 XPath와 CSS 선택자를 모두 마스터하는 것은 생산성을 크게 높여줍니다.
@@ -185,8 +181,3 @@ NodeList visibleSpecialLinks = specialLinks.querySelectorAll("a:not([hidden])");
 - [CSS 추가 방법 – Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 적용](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [CSS 편집 방법 - Aspose.HTML for Java를 사용한 고급 외부 CSS 편집](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Aspose.HTML를 사용하여 내부 CSS가 포함된 html 문서 java 생성](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

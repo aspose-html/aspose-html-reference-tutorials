@@ -24,10 +24,6 @@ title: Chuyển đổi HTML sang PNG trong C# – Hướng dẫn chi tiết từ
 url: /vi/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML sang PNG trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **render HTML to PNG** nhưng không chắc nên chọn thư viện nào chưa? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi muốn tạo thumbnail, xem trước email, hoặc PDF từ một trang web trực tiếp. Tin tốt là gì? Với Aspose.HTML bạn có thể chuyển đổi một trang web thành hình ảnh chỉ trong vài dòng code, và bạn còn có thể kiểm soát chi tiết màu nền, kích thước ảnh và việc render văn bản.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Sau khi chạy chương trình, mở `output/page.png`. Bạn sẽ thấy một ảnh chụp faithful của `https://example.com` với kích thước 1024 × 768 pixel, nền trắng đặc. Nếu ảnh bị mờ, tăng kích thước hoặc bật DPI cao hơn qua `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: kết quả render html sang png*
 
 ---
@@ -187,8 +181,3 @@ Bạn giờ đã có một công thức vững chắc, sẵn sàng cho môi trư
 Hãy thử: điều chỉnh kích thước, thử một URL khác, hoặc xuất ra JPEG thay vì PNG. Cùng một mẫu cũng hoạt động cho PDF, SVG, hoặc thậm chí TIFF đa trang—chỉ cần đổi lớp renderer.  
 
 Nếu gặp bất kỳ vấn đề nào hoặc muốn khám phá các kịch bản nâng cao như thực thi JavaScript không giao diện, hãy xem tài liệu chính thức của Aspose hoặc để lại bình luận bên dưới. Chúc bạn render vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

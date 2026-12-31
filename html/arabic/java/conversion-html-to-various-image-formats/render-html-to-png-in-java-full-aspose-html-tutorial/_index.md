@@ -52,10 +52,6 @@ title: تحويل HTML إلى PNG في Java – دليل Aspose HTML الكام�
 url: /ar/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PNG في جافا – دليل Aspose HTML الكامل
 
 هل تساءلت يومًا كيف **تحويل HTML إلى PNG** مباشرةً من جافا؟ لست وحدك—المطورون يحتاجون باستمرار إلى تحويل صفحات الويب الحية إلى صور للتقارير، المصغرات، أو معاينات البريد الإلكتروني. في هذا الدليل سنستعرض تحويل صفحة ويب عن بُعد إلى ملف PNG باستخدام Aspose.HTML لجافا، وسنغطي كل شيء من ضبط حجم الـ viewport إلى تعديل DPI للحصول على نتائج واضحة كالكريستال.
@@ -269,8 +265,3 @@ public class HtmlToPngDemo {
 - [HTML إلى PNG جافا - تحويل HTML إلى PNG باستخدام Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [تحويل HTML إلى PNG باستخدام Aspose.HTML لجافا](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [تحويل HTML إلى PNG باستخدام معالجات الرسائل Aspose.HTML في جافا](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Mengonversi HTML ke PDF dengan font tebal‑miring menggunakan Aspose.HTM
 url: /id/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF dengan font tebal‑miring menggunakan Aspose.HTML
 
 Jika Anda perlu **mengonversi HTML ke PDF** dan menginginkan output mempertahankan teks tebal dan miring, panduan ini menunjukkan cara melakukannya dengan Aspose.HTML. Anda akan belajar cara *menyimpan HTML sebagai PDF* sambil mengonfigurasi opsi rendering untuk gambar yang halus dan teks yang jelas.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Convert HTML to PDF in Java – Complete Guide with Font Embedding](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

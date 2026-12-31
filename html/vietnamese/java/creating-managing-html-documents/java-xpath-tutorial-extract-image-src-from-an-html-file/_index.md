@@ -36,10 +36,6 @@ title: 'Hướng dẫn Java XPath: trích xuất src hình ảnh từ tệp HTML
 url: /vi/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Java XPath – trích xuất src của hình ảnh từ tệp HTML
 
 Nếu bạn cần một **java xpath tutorial**, hướng dẫn này sẽ chỉ cho bạn cách đọc một tệp HTML, tải tài liệu HTML và trích xuất thuộc tính `src` của mỗi hình ảnh bằng XPath. Bạn sẽ thấy một chương trình hoàn chỉnh, sẵn sàng biên dịch và hiểu tại sao mỗi bước lại quan trọng.
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tải tài liệu HTML Java – Hướng dẫn đầy đủ với XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Lặp qua NodeList Java – Đọc HTML & Lấy src hình ảnh](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Cách sử dụng XPath trong Java – Đọc HTML và Trích xuất Văn bản](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

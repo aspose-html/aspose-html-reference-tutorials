@@ -20,10 +20,6 @@ title: HTML 轉圖教學 – 使用 Aspose.HTML 在 C# 中將 HTML 轉換為 PNG
 url: /zh-hant/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 轉圖教學 – 使用 Aspose.HTML 將 HTML 渲染為 PNG
 
 有沒有曾經需要一個實際可用的 **html to image tutorial**，從頭到尾都能正常運作？也許你已經建立了報表儀表板，現在想要一個靜態快照用於電郵，或是為 CMS 產生縮圖。無論哪種情況，將 HTML 轉成 PNG 並非高深技術——但你確實需要正確的步驟與一些程式碼。
@@ -231,8 +227,6 @@ Aspose.HTML 的渲染引擎 **不會** 執行 JavaScript。對於動態內容，
 
 ## 視覺概覽
 
-![說明 html to image 教學工作流程的圖示 – 載入 HTML、設定選項、渲染並儲存 PNG](https://example.com/placeholder.png "html to image 教學圖示")
-
 *上圖概述了本教學中所描述的端對端流程。*
 
 ## 結論
@@ -242,8 +236,3 @@ Aspose.HTML 的渲染引擎 **不會** 執行 JavaScript。對於動態內容，
 **下一步：** 嘗試不同的 `TextOptions`（例如自訂網路字型）、探索 `PdfRenderingOptions` 類別以同時產生 PDF，或將此邏輯整合到 ASP.NET Core 端點，提供即時截圖。上述主題皆自然延伸 **render html to png** 工作流程，並深化你對 Aspose.HTML 的掌握。
 
 祝程式開發順利，願你的影像永遠渲染完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

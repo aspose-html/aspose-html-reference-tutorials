@@ -51,10 +51,6 @@ title: Python에서 SVG를 PNG로 변환 – 고해상도 내보내기 가이드
 url: /ko/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG를 PNG로 변환 – 고해상도 내보내기 가이드
 
 SVG를 PNG로 변환하면서 선명한 벡터 품질을 유지하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—디자이너, 데이터 과학자, 웹 개발자 모두 보고서, 대시보드, 인쇄물에 픽셀 단위로 완벽한 래스터 이미지가 필요할 때 이 문제에 직면합니다.  
@@ -241,14 +237,8 @@ $ python convert_svg_to_png.py ./assets/vector_image.svg ./output/vector_image.p
 
 행복한 래스터화 되세요, 문제 발생 시 언제든 댓글 남겨 주세요! 🚀
 
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML을 사용한 .NET에서 SVG 문서를 PNG로 렌더링](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML을 사용한 .NET에서 SVG 문서를 PNG로 렌더링 (독일어)](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML을 사용한 .NET에서 SVG 문서를 PNG 형식으로 변환](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

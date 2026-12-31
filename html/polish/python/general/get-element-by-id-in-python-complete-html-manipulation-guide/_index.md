@@ -54,10 +54,6 @@ title: Pobierz element po identyfikatorze w Pythonie – Kompletny przewodnik po
 url: /pl/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get element by id w Pythonie – Kompletny przewodnik po manipulacji HTML
 
 Czy kiedykolwiek potrzebowałeś **get element by id** z strony HTML podczas pisania szybkiego skryptu w Pythonie? Nie jesteś sam — większość programistów napotyka dokładnie ten problem, gdy zaczyna przeszukiwać witryny lub modyfikować lokalne raporty. Dobre wieści? Kilka linijek kodu pozwala odczytać tekst elementu, zmienić jego kolor tła i nawet ustawić nowe atrybuty, wszystko bez opuszczania edytora.
@@ -279,8 +275,3 @@ Teraz, gdy opanowałeś podstawy, rozważ następujące kolejne kroki:
 - [Jak edytować HTML przy użyciu Aspose.HTML dla Javy](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Jak zapytać HTML w Javie – Kompletny tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak konwertować HTML do PDF w Javie – przy użyciu Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

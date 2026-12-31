@@ -35,10 +35,6 @@ title: HTML in Markdown konvertieren mit dem GitLab‑Markdown‑Flavor
 url: /de/python/general/convert-html-to-markdown-with-gitlab-markdown-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Markdown konvertieren mit GitLab-Markdown-Flavor
 
 Wenn Sie **HTML in Markdown konvertieren** müssen, zeigt Ihnen diese Anleitung eine komplette Lösung, die den **GitLab-Markdown-Flavor** aktiviert. Sie lernen, wie Sie GitLab-spezifische Markdown‑Funktionen aktivieren und eine HTML‑Datei in ein sauberes `README.md` umwandeln, das für GitLab‑Repositories bereit ist.
@@ -54,7 +50,7 @@ Das Tutorial deckt alles ab, was Sie benötigen: die Installation der erforderli
 Die einzige externe Abhängigkeit ist **Aspose.HTML for Python via .NET**. Installieren Sie sie mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Profi‑Tipp:** Überprüfen Sie die Installation, indem Sie `python -c "import aspose.html"` ausführen; keine Fehlermeldung bedeutet, dass das Paket bereit ist.
@@ -237,6 +233,7 @@ if __name__ == "__main__":
 ```)
 
 Das Ausführen des Skripts erzeugt `README.md`, das die **GitLab‑Markdown‑Features** berücksichtigt und direkt in ein GitLab‑Repository eingecheckt werden kann.
+```
 
 ## Fazit
 
@@ -251,8 +248,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML in Markdown konvertieren mit Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML in Markdown konvertieren mit .NET und Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

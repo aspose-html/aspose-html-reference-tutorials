@@ -42,10 +42,6 @@ title: Μετατροπή HTML σε PNG – Πλήρης Οδηγός με Πρ�
 url: /el/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG – Πλήρης Οδηγός με Προσαρμοσμένους Διαχειριστές & Επιλογές
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML σε PNG** αλλά δεν ήσασταν σίγουροι ποιες κλήσεις API να κάνετε; Δεν είστε ο μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δημιουργούν ενημερωτικά δελτία, μικρογραφίες ή προεπισκοπήσεις τύπου PDF. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να **μετατρέψετε HTML σε εικόνα** άμεσα, και ακόμη να ρυθμίσετε *επιλογές απόδοσης εικόνας* για εξαιρετικά καθαρά αποτελέσματα.
@@ -284,8 +280,3 @@ class Program
 - [Πώς να Αποδώσετε HTML ως PNG – Πλήρης Οδηγός C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Πώς να Χρησιμοποιήσετε Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Δημιουργία PNG από HTML – Πλήρης Οδηγός Απόδοσης C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

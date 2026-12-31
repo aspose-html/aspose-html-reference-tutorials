@@ -31,10 +31,6 @@ title: JavaScript végrehajtása Java-ban az Aspose.HTML segítségével – Tel
 url: /hu/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript futtatása – Teljes körű útmutató
 
 Gondoltad már, hogyan **execute JavaScript in Java**-t futtathatsz böngésző nélkül? Nem vagy egyedül. Sok Java fejlesztő akad el, amikor kliens‑oldali szkripteket kell futtatni—például egy űrlapot dinamikusan kitölteni vagy olyan értékeket olvasni, amelyeket csak a JavaScript képes kiszámolni.  
@@ -253,7 +249,6 @@ Van egy bonyolult szituáció vagy licencelési kérdésed? Írj egy megjegyzés
 
 ![Java-ban JavaScript futtatás diagram](execute-javascript-in-java.png "Diagram, amely bemutatja a Java-ban JavaScript futtatás folyamatát az Aspose.HTML segítségével")
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -261,8 +256,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan kérdezzünk le HTML-t Java-ban – Teljes útmutató](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Hogyan szerkesszük a HTML dokumentumfát az Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hogyan szerkesszük a HTML-t az Aspose.HTML for Java segítségével](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

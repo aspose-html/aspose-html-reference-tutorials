@@ -25,10 +25,6 @@ title: HTML renderelése PNG-re és ZIP-re memóriában – Teljes C# útmutató
 url: /hu/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-re és ZIP-re memóriában – Teljes C# útmutató
 
 Valaha is szükséged volt **HTML PNG-re renderelésére** menet közben, és a forrást az eszközeivel együtt csomagolni? Lehet, hogy egy bélyegkép‑szolgáltatást, egy e‑mail előnézet generátort vagy egy jelentéskészítő eszközt építesz, amely egy önálló HTML csomagot szállít. Bármelyik forgatókönyv is legyen, a fő probléma általában ugyanaz: van egy jelölőnyelvi karakterláncod, stílusozni akarod, raster képre van szükséged, és szeretnéd mindent zip‑elni anélkül, hogy a fájlrendszert érintenéd.
@@ -243,8 +239,3 @@ class Program
 Végigvezettük a teljes **render html to png** munkafolyamatot, miközben egyszerre **create zip in memory**, **load html from string**, **add bold style html**, és **save html as zip** műveleteket hajtottuk végre. A kód önálló, csak az Aspose.HTML‑t és a .NET alaposztálykönyvtárat használja, és bemutatja mind a raster, mind az archiválási kimeneteket.
 
 Mi a következő lépés? Próbáld ki a PNG helyett JPEG‑re cserélni, kísérletezz CSS transzformációkkal, vagy stream‑eld a ZIP‑et közvetlenül egy HTTP válaszba letöltési végponthoz. Beágyazhatsz több HTML oldalt is ugyanabba az archívumba – egyszerűen hozz létre további `Document` objektumokat, és hívd meg a `doc.Save`‑t ugyanazzal a `resourceHandler`‑rel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

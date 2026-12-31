@@ -61,10 +61,6 @@ url: /sv/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man använder aspose: Avancerade CSS‑förlängningstekniker med Aspose.HTML för Java
 
 ## Introduktion
@@ -95,10 +91,8 @@ Klasserna `Configuration`, `UserAgent`, `HTMLDocument` och `XpsDevice` krävs f�
 
 Klassen `Configuration` är Aspose.HTML:s centrala objekt som lagrar renderingsinställningar såsom resurshämtning och CSS‑injicering.
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Steg 1: Ställa in konfigurationen
@@ -108,11 +102,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration är det centrala objektet som innehåller renderingsalternativ såsom JavaScript‑ och CSS‑aktivering.
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Steg 2: Åtkomst till User Agent‑tjänsten
@@ -122,11 +114,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent är tjänsten som styr resurshämtning och möjliggör anpassad stilmalls‑injicering.
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Steg 3: Definiera anpassad CSS för sidmarginaler
@@ -134,7 +124,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 CSS‑strängen skickas till `setUserStyleSheet`, vilket säkerställer att reglerna tillämpas innan dokumentet renderas.
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +144,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Steg 4: Initiera HTML‑dokumentet
 **Direkt svar:** Instansiera `HTMLDocument` med ett enkelt HTML‑snutt och den förberedda `Configuration`; detta kopplar din anpassade CSS till dokumentets innehåll.
 
 `HTMLDocument` representerar en enskild HTML‑fil i minnet; den parsar markupen, tillämpar den injicerade stilmallen och förbereder DOM för rendering.
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Steg 5: Ställa in utmatningsenheten
@@ -174,11 +160,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Enheten abstraherar utdataformatet, hanterar paginering, teckensnitts‑inbäddning och bild‑rasterisering automatiskt.
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Steg 6: Rendera dokumentet
@@ -186,11 +170,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` strömmar de renderade sidorna direkt till enheten, minimerar minnesanvändning och säkerställer snabb generering även för stora dokument.
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Vanliga problem och lösningar
@@ -232,11 +214,3 @@ Du vet nu **hur du använder Aspose.HTML för Java** för att tillämpa avancera
 - [Hur man redigerar CSS - Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Skapa HTML‑dokument java med intern CSS med Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Skapa PDF från HTML – Ställ in användarstilmall i Aspose.HTML för Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

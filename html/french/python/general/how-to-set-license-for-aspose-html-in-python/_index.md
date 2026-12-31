@@ -58,10 +58,6 @@ title: Comment définir la licence pour Aspose.HTML en Python
 url: /fr/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la licence pour Aspose.HTML en Python
 
 Si vous avez besoin de **définir la licence** pour Aspose.HTML lors de l'utilisation de Python, ce guide vous fournit une solution complète, prête à l'exécution. En suivant les étapes, vous **supprimerez le filigrane d'évaluation** qui apparaît sur chaque sortie HTML ou PDF générée.
@@ -83,7 +79,7 @@ Ces exigences garantissent que le processus **appliquer la licence aspose** peut
 La première tâche consiste à installer la bibliothèque officielle Aspose.HTML pour Python. Le package est distribué sous forme d’un wrapper basé sur .NET, de sorte que la commande d’installation récupère les binaires requis.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 L'exécution de cette commande ajoute le module `aspose.html` à votre environnement, rendant les classes de licence disponibles à l'importation.
@@ -182,7 +178,7 @@ En réunissant tous les éléments, voici un script complet que vous pouvez copi
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -224,8 +220,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

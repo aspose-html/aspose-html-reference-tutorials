@@ -23,10 +23,6 @@ title: C# में HTML से इमेज बनाएं – पूर्ण
 url: /hi/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML से इमेज बनाना – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **HTML से इमेज बनानी** पड़ी लेकिन सही लाइब्रेरी चुनने में दुविधा हुई? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब वे वेब‑स्टाइल्ड रिपोर्ट को ई‑मेल अटैचमेंट या थंबनेल के लिए PNG में बदलना चाहते हैं।  
@@ -226,8 +222,3 @@ HTML rendered and saved to memory stream.
 अब आप जानते हैं **C# में Aspose.HTML का उपयोग करके HTML से इमेज कैसे बनाएं**, **HTML को इमेज में रेंडर करें**, **HTML को PNG में बदलें**, और **स्ट्रीम को फ़ाइल में बिना मध्यवर्ती डिस्क राइट्स के लिखें**। यह तरीका साफ़, पूरी तरह मैनेज्ड, और प्लेटफ़ॉर्म‑इंडिपेंडेंट है।  
 
 इसे आज़माएँ, डाइमेंशन बदलें, JPEG ट्राय करें, या कोड को वेब सर्विस में इंटीग्रेट करें – संभावनाएँ अनंत हैं। यदि कोई समस्या आती है, तो टिप्पणी छोड़ें; हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

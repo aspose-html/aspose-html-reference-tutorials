@@ -68,10 +68,6 @@ title: Πώς να διαβάσετε CSS σε Java – Πλήρης οδηγό�
 url: /el/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαβάσετε CSS σε Java – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαβάσετε CSS** από ένα αρχείο HTML ενώ γράφετε κώδικα Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να ελέγξουν τα στυλ προγραμματιστικά, ειδικά αν εργάζονται με παλαιές σελίδες ή δημιουργούν δυναμικά PDF.
@@ -87,8 +83,6 @@ url: /el/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html
 - Ένα απλό αρχείο HTML (θα το ονομάσουμε `sample.html`) που περιέχει τουλάχιστον ένα στοιχείο με κλάση ή id που θέλετε να ελέγξετε.  
 
 Αυτό είναι όλο—χωρίς βαριές browsers, χωρίς Selenium, μόνο καθαρή Java.
-
-![Screenshot showing a Java IDE loading an HTML file – how to read css](https://example.com/images/java-read-css.png "how to read css in Java example")
 
 ## Πώς να Διαβάσετε CSS σε Java – Βήμα‑βήμα
 
@@ -230,14 +224,8 @@ public class ComputedStyleExample {
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε δυσκολίες—ίσως ένα λείπον CSS αρχείο ή ένα απρόσμενο null pointer—αφήστε ένα σχόλιο παρακάτω. Η κοινότητα (και εγώ) είμαστε εδώ για να σας βοηθήσουμε να κατακτήσετε την απόκτηση υπολογισμένου στυλ στοιχείου σε στυλ Java.*
 
-
 ## Σχετικά Tutorials
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Chuyển đổi HTML sang PDF với Fixed Thread Pool Java – Hướng d
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF với Fixed Thread Pool Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang PDF** nhưng cảm thấy cách tiếp cận đơn luồng của mình là một nút thắt? Bạn không phải là người duy nhất. Trong nhiều kịch bản xử lý hàng loạt—như bản tin, hoá đơn, hoặc xây dựng trang tĩnh—tốc độ rất quan trọng, và một fixed thread pool có thể mang lại sức mạnh bạn cần.  
@@ -260,8 +256,6 @@ public class ParallelConversionTutorial {
 
 ## Minh họa hình ảnh
 
-![ví dụ chuyển đổi html sang pdf](https://example.com/convert-html-to-pdf-diagram.png "Sơ đồ cho thấy việc chuyển đổi song song các tệp HTML sang PDF bằng fixed thread pool")
-
 [ví dụ chuyển đổi html sang pdf](https://example.com/convert-html-to-pdf-diagram.png "Sơ đồ cho thấy việc chuyển đổi song song các tệp HTML sang PDF bằng fixed thread pool")
 
 *Sơ đồ (văn bản thay thế bao gồm từ khóa chính) minh họa cách mỗi luồng lấy một tệp HTML, thực hiện chuyển đổi và ghi ra tệp PDF.*
@@ -305,11 +299,6 @@ Bạn cứ tự do thử nghiệm, chia sẻ kết quả, hoặc đặt câu h�
 **Kiểm tra với:** Aspose.HTML 24.12 cho Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- Maven -->
 <dependency>
@@ -324,11 +313,3 @@ Bạn cứ tự do thử nghiệm, chia sẻ kết quả, hoặc đặt câu h�
 - [Tạo Fixed Thread Pool cho Chuyển đổi Html sang Pdf Song song](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Lưu Html thành Pdf với Java – Hướng dẫn đầy đủ sử dụng Thread Pool](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [Chuyển đổi Html sang Pdf trong Java – Đặt kích thước trang PDF và độ phân giải](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

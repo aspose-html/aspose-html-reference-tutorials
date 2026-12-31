@@ -24,10 +24,6 @@ title: जावा में मार्कडाउन से पीडीए
 url: /hi/java/conversion-html-to-other-formats/create-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में मार्कडाउन से PDF बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपको **मार्कडाउन से PDF बनाना** पड़ा है लेकिन सही लाइब्रेरी नहीं मिली? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब वे अपनी डॉक्यूमेंटेशन या README फ़ाइलों से सीधे सुंदर‑स्टाइल्ड PDF बनाना चाहते हैं। अच्छी खबर? कुछ ही लाइनों के जावा कोड और शक्तिशाली Aspose.HTML लाइब्रेरी के साथ, `.md` फ़ाइल को एक परिष्कृत PDF में बदलना बहुत आसान है।
@@ -275,8 +271,3 @@ Converter.convert(doc, pdfPath, new PdfSaveOptions());
 अब जब आप **मार्कडाउन को विश्वसनीय रूप से कन्वर्ट** कर सकते हैं, तो आप संबंधित कार्यों को भी एक्सप्लोर कर सकते हैं—शायद **वेब सर्विस में मार्कडाउन को PDF के रूप में सहेजें**, या जेनरेटेड PDFs को ईमेल वर्कफ़्लो में एम्बेड करें। चाहे जो भी हो, मूल पैटर्न वही रहता है: मार्कडाउन को Aspose.HTML को फीड करें, उसे रेंडर होने दें, और PDF लिखें।
 
 क्या आपके पास कोई ट्विस्ट है जिसे आप शेयर करना चाहते हैं? शायद आपको प्रत्येक PDF में वाटरमार्क जोड़ना है या कई PDFs को मर्ज करना है। कमेंट करें, और बातचीत जारी रखें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

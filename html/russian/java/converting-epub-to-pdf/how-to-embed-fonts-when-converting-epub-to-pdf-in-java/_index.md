@@ -24,10 +24,6 @@ title: Задать размер страницы PDF и встроить шри
 url: /ru/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить размер страницы PDF и внедрить шрифты при конвертации EPUB в PDF на Java
 
 Если вам нужно **set PDF page size** во время **convert EPUB to PDF** и гарантировать, что полученный документ выглядит точно так же, как исходный, вы попали в нужное место. В этом руководстве мы пройдем полный, готовый к продакшну пример на Java, который показывает, как **embed fonts pdf**, выбрать **custom pdf page size** и выполнить конвертацию с помощью Aspose.HTML. К концу у вас будет готовая к запуску программа, которая каждый раз создает точный PDF.
@@ -214,17 +210,8 @@ A: Бесплатная оценочная лицензия подходит д�
 
 Happy coding, and may your PDFs always look exactly as you intended! 
 
-![Как внедрять шрифты при конвертации PDF](https://example.com/images/embed-fonts.png "Как внедрять шрифты при конвертации PDF")
-
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-04-12  
+**Тестировано с:** Aspose.HTML for Java 23.10  
+**Автор:** Aspose

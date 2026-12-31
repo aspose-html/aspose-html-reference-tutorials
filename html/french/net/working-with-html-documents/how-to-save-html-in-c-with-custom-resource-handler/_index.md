@@ -24,10 +24,6 @@ title: Comment enregistrer du HTML en C# avec un gestionnaire de ressources pers
 url: /fr/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML en C# avec un gestionnaire de ressources personnalisé
 
 Vous vous êtes déjà demandé **comment enregistrer du html** directement à partir d'une chaîne sans toucher d'abord au disque ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils doivent générer des rapports à la volée ou diffuser du contenu vers un navigateur. La bonne nouvelle, c'est qu'Aspose.HTML rend tout le processus très simple, et vous pouvez même brancher votre propre logique de stockage avec un gestionnaire de ressources personnalisé.
@@ -235,8 +231,3 @@ Ouvrez `result.html` dans n'importe quel navigateur et vous verrez « Hello, A
 
 - **Puis-je changer l'encodage ?**  
   Oui—définissez `saveOptions.Encoding = Encoding.UTF8` (ou tout autre)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

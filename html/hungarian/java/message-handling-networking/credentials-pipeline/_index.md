@@ -77,10 +77,6 @@ url: /hu/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kezeljük a hitelesítő adatokat az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -198,11 +194,3 @@ Most már tudja, **hogyan kezeljük a hitelesítő adatokat** az Aspose.HTML for
 - [Hitelesítő adatokkal HTML dokumentumok betöltése .NET-ben az Aspose.HTML segítségével](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [HTML betöltése URL-ről .NET-ben az Aspose.HTML segítségével](/html/net/html-document-manipulation/load-html-using-url/)
 - [HTML dokumentumok aszinkron betöltése .NET-ben az Aspose.HTML segítségével](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

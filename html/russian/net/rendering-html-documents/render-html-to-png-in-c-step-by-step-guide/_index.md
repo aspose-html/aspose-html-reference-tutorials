@@ -23,10 +23,6 @@ title: Рендеринг HTML в PNG на C# – пошаговое руков
 url: /ru/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PNG на C# – Полный программный обзор
 
 Когда‑то вам нужно было **преобразовать HTML в PNG**, но вы не знали, какая библиотека даст пиксель‑идеальный результат? Вы не одиноки. Во многих конвейерах «web‑to‑image» разработчики сталкиваются с отсутствием шрифтов, размытым текстом или страшным вопросом «как захватить HTML, не записывая его на диск сначала?»
@@ -139,14 +135,6 @@ Console.WriteLine("Rendered image saved.");
 
 Если запустить программу, вы увидите файл `output.png` в рабочем каталоге. В нём будет заголовок `<h1>`, отрисованный с жирным курсивом.
 
-### Ожидаемый результат
-
-| Описание | Скриншот |
-|----------|----------|
-| Отрисованный PNG, показывающий «Aspose.HTML demo – render html to png» жирным курсивом | ![пример вывода render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Текст alt изображения:** *пример вывода render html to png* – это удовлетворяет SEO‑требованиям к атрибуту alt.
-
 ---
 
 ## Шаг 5: Полный рабочий пример  
@@ -258,8 +246,3 @@ Rendered image saved.
 - **Конвертация в PDF:** Замените `ImageRenderer` на `PdfRenderer`, если понадобится **convert html to pdf** вместо PNG.  
 
 Экспериментируйте с различными параметрами рендеринга, меняйте формат вывода или интегрируйте код в веб‑API, которое будет возвращать изображения «на лету». Если возникнут проблемы, оставляйте комментарий ниже – удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

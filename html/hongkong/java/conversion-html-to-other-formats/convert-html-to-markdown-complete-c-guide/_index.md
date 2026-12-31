@@ -64,10 +64,6 @@ title: Html 轉 markdown c# – 步驟式轉換指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 轉 markdown c# – 步驟式轉換指南
 
 是否曾需要**將 HTML 轉換為 markdown**，卻不知從何開始？你並不孤單。無論你是要遷移部落格、供應靜態網站產生器，或只是清理內容，將 HTML 轉換為整潔的 markdown 都是許多開發者常見的痛點。  
@@ -330,10 +326,3 @@ A: 是的。YAML 區塊遵循兩者共用的標準格式，直接放入內容資
 - [從檔案載入 HTML 文件（Aspose.HTML for Java）](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Markdown 轉 HTML（Java）- 使用 Aspose.HTML 轉換](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [完整 C 語言指南：將 Html 轉換為 Markdown](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

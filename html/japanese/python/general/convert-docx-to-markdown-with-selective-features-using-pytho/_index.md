@@ -49,10 +49,6 @@ title: Pythonで選択的機能を使用してdocxをMarkdownに変換
 url: /ja/python/general/convert-docx-to-markdown-with-selective-features-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して選択的機能で docx を Markdown に変換する
 
 **docx を Markdown に変換**し、リンクや段落など特定の要素だけを残したい場合、本ガイドでその手順を詳しく解説します。Aspose.Words for Python を使って **word を markdown としてエクスポート**する完全な実行可能スクリプトを示し、各設定がなぜ重要かを説明します。
@@ -217,8 +213,3 @@ options.features = [
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert Markdown to PDF in Java – Complete Guide](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

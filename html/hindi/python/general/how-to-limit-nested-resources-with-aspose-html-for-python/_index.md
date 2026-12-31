@@ -37,10 +37,6 @@ title: Aspose.HTML for Python के साथ नेस्टेड संस�
 url: /hi/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python के साथ नेस्टेड रिसोर्सेज को सीमित कैसे करें
 
 यदि आपको बड़े HTML पेज को लोड करते समय **नेस्टेड रिसोर्सेज को सीमित** करना है, तो यह गाइड Aspose.HTML for Python का उपयोग करके गहरी पुनरावृत्ति को रोकने का विश्वसनीय तरीका दिखाता है। `ResourceHandlingOptions` को कॉन्फ़िगर करके आप पार्सर को अनंत फ़्रेम, iframe या CSS इम्पोर्ट्स का पीछा करने से रोक सकते हैं, जो अन्यथा मेमोरी उपयोग को बढ़ा देंगे।
@@ -52,7 +48,7 @@ url: /hi/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 शुरू करने से पहले सुनिश्चित करें कि आपके पास है:
 
 * Python 3.8 या उससे नया संस्करण स्थापित हो।
-* **Aspose.HTML for Python via .NET** पैकेज (`aspose.html`) स्थापित हो (`pip install aspose-html`)।
+* **Aspose.HTML for Python via .NET** पैकेज (`aspose.html`) स्थापित हो (`pip install aspose-html-net`)।
 * वह स्थानीय HTML फ़ाइल जिसकी आपको लोडिंग करनी है (उदाहरण के लिए `large_page.html`)।
 * Python में एक्सेप्शन हैंडलिंग की बुनियादी समझ।
 
@@ -61,7 +57,7 @@ url: /hi/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 पहले, यदि अभी तक नहीं किया है तो लाइब्रेरी इंस्टॉल करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 फिर उन क्लासेज़ को इम्पोर्ट करें जिनका आप उपयोग करेंगे। `ResourceHandlingOptions` क्लास **नेस्टेड रिसोर्सेज को सीमित** करने की कुंजी है, जबकि `HTMLDocument` वास्तविक लोडिंग करता है।
@@ -200,8 +196,3 @@ Applied nesting limit: 5
 अब आप जानते हैं कि Aspose.HTML for Python के साथ HTML लोड करते समय **नेस्टेड रिसोर्सेज़ को कैसे सीमित** किया जाए। `ResourceHandlingOptions` ऑब्जेक्ट बनाकर, `max_handling_depth` सेट करके, और उसे `HTMLDocument` को पास करके आप अपने एप्लिकेशन को अनियंत्रित पुनरावृत्ति से बचा सकते हैं, जबकि आवश्यक रिसोर्सेज़ अभी भी प्रोसेस हो सकते हैं। अपनी परफ़ॉर्मेंस और पूर्णता आवश्यकताओं के अनुसार गहराई को समायोजित करें, और इस तकनीक को Aspose.HTML की अन्य सुविधाओं के साथ मिलाकर पूर्ण‑फ़ीचर HTML प्रोसेसिंग पाइपलाइन बनाएं।
 
 और अधिक HTML प्रोसेस करने के लिए तैयार हैं? `ResourceLoadingMode` के साथ प्रयोग करें ताकि इमेज और स्क्रिप्ट्स कैसे फ़ेच होते हैं, इसे नियंत्रित कर सकें, या लोडेड दस्तावेज़ को PDF कन्वर्ज़न API में चैन करें ताकि स्वचालित रिपोर्ट जेनरेशन हो सके।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

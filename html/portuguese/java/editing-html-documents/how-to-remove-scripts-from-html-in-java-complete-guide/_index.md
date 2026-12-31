@@ -23,10 +23,6 @@ title: Como remover scripts de HTML em Java – Guia completo
 url: /pt/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Remover Scripts de HTML em Java – Guia Completo
 
 Já se perguntou **como remover scripts** de uma página que você acabou de buscar? Talvez você esteja coletando dados para um agregador de notícias, ou precise de uma cópia limpa de um site para análise offline. A boa notícia é que, com algumas linhas de Java e a biblioteca Aspose.HTML, você pode eliminar JavaScript de HTML, carregar HTML a partir de uma URL e percorrer cada nó em um NodeList sem quebrar a estrutura do documento.
@@ -177,8 +173,3 @@ Cobremos **como remover scripts** de um documento HTML usando Java, demonstramos
 Pronto para o próximo desafio? Experimente estender o exemplo para remover manipuladores de eventos inline, ou combine‑o com uma whitelist de tags permitidas para uma sanitização HTML completa. O céu é o limite, e agora você tem uma base sólida para construir.
 
 Feliz codificação, e que seu HTML permaneça sempre livre de scripts!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Chuyển đổi HTML thành hình ảnh trong C# – Hướng dẫn lập
 url: /vi/net/rendering-html-documents/render-html-to-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML thành Hình ảnh trong C# – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **render HTML to image** trực tiếp từ một ứng dụng C# chưa? Bạn không phải là người duy nhất. Dù bạn cần một thumbnail cho bản xem trước email, một ảnh chụp nhanh của báo cáo động, hay chỉ một PNG nhanh của một đoạn văn được định dạng, việc chuyển HTML thành PNG thực sự rất dễ dàng với Aspose.HTML. Trong hướng dẫn này, chúng ta sẽ đi qua cách tạo một tài liệu HTML trong C#, áp dụng kiểu chữ in đậm‑nghiêng một cách lập trình, và cuối cùng **save HTML as PNG**—tất cả chỉ trong vài dòng code.
@@ -237,8 +233,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

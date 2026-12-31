@@ -22,10 +22,6 @@ title: HTML에서 오디오 추출 – 미디어와 비디오를 추출하는 �
 url: /ko/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 오디오 추출 – 풀스택 미디어 추출 튜토리얼
 
 HTML에서 **오디오를 추출**해야 할 때, 어떤 라이브러리가 무거운 작업을 처리할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 웹 페이지에 비디오나 팟캐스트가 삽입되어 있을 때, 오프라인 처리를 위해 원본 파일이 필요해 벽에 부딪히는 개발자들이 많습니다.  
@@ -193,8 +189,3 @@ public class ExtractMedia {
 다음 단계는? 모든 미디어 요소를 순회해 보거나, 다양한 출력 포맷을 실험하거나, 추출기를 더 큰 웹 크롤링 파이프라인에 통합해 보세요. 가능성은 웹만큼 무한합니다.
 
 질문이 있거나 특이한 상황을 만나면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 如何使用 Java 模板引擎將模板轉換為 HTML
 url: /zh-hant/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 模板引擎將模板轉換為 HTML
 
 如果您需要 **how to convert template** 成為可直接提供的 HTML 頁面，本指南提供完整解決方案。您將會看到如何 **generate HTML from template** 檔案、使用 **how to use foreach** 來啟用迴圈，並逐步說明一個可處理 XML 或 JSON 資料來源的 **java template engine example**。
@@ -213,8 +209,6 @@ Template conversion completed: src/main/resources/result.html
 
 以下是一個獨立的 Java 類別，將所有步驟整合在一起。將其儲存為 `TemplateConverter.java`，然後在 IDE 或命令列執行。
 
-
-
 ## 接下來您應該學習什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -222,8 +216,3 @@ Template conversion completed: src/main/resources/result.html
 - [如何使用 Java 將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML for Java 編輯 HTML](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為字串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

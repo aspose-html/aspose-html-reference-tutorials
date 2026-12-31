@@ -53,10 +53,6 @@ title: Python में संसाधन प्रबंधन विकल्
 url: /hi/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Resource handling options in Python – Full Guide
 
 क्या आपने कभी सोचा है कि **resource handling options** को एक बड़े HTML पेज के लिए कैसे बनाएं बिना मेमोरी को भरते हुए? आप अकेले नहीं हैं। जब आप एक विशाल दस्तावेज़ को parser में डालते हैं, तो frames, iframes, या linked CSS जैसी नेस्टेड resources जल्दी ही नियंत्रण से बाहर हो सकती हैं।  
@@ -241,8 +237,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

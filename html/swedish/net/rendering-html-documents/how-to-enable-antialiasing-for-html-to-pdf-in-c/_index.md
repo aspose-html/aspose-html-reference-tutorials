@@ -25,10 +25,6 @@ title: Hur man aktiverar kantutjämning för HTML‑till‑PDF i C#
 url: /sv/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning för HTML‑till‑PDF i C#
 
 Har du någonsin undrat **hur man aktiverar kantutjämning** när du omvandlar en HTML‑sida till en PDF? Du är inte ensam—många utvecklare stöter på samma problem när resultatet ser hackigt ut, särskilt i Linux‑baserade CI‑pipelines. Den goda nyheten? Med några rader Aspose.Html‑kod kan du mjuka upp kanterna, applicera fet stil och få en ren PDF utan ansträngning.
@@ -187,8 +183,3 @@ Men när du behöver modifiera ett dokument i farten—t.ex. baserat på använd
 Vi har gått igenom **hur man aktiverar kantutjämning** när du **renderar HTML PDF** i C#, demonstrerat **hur man applicerar fet** stil, och gått igenom **hur man konverterar HTML** med Aspose.Html. Den kompletta kodsnutten ovan är redo att släppas in i vilket .NET‑projekt som helst, och de valfria varianterna ger dig en solid grund för mer komplexa scenarier som streaming eller Docker‑baserade byggen.
 
 Nästa steg? Prova att byta `PdfSaveOptions` mot `PngSaveOptions` för att generera högupplösta skärmbilder, eller experimentera med anpassad CSS för att driva dynamisk varumärkesprofilering. Om du är nyfiken på andra utdata
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

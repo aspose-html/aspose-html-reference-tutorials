@@ -24,10 +24,6 @@ title: Buat HTML dari String di C# – Panduan Penangan Sumber Daya Kustom
 url: /id/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat HTML dari String di C# – Panduan Custom Resource Handler
 
 Pernah perlu **membuat html dari string** dalam aplikasi .NET tetapi tidak yakin bagaimana menangkap outputnya tanpa menulis file sementara? Anda tidak sendirian. Dalam banyak skenario otomatisasi Anda akan ingin **mengonversi html ke string**, mengalirkannya langsung ke buffer memori, dan mungkin **menampilkan html di console** untuk debugging.  
@@ -43,8 +39,6 @@ Dalam panduan ini kami akan membahas solusi lengkap dari awal hingga akhir yang 
 - Cara cepat **menampilkan html console** untuk verifikasi singkat.  
 
 Tanpa layanan eksternal, tanpa I/O file, hanya kode C# murni yang dapat Anda sisipkan ke proyek console atau ASP.NET apa pun.
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *Teks alt gambar: Contoh membuat HTML dari string yang menampilkan potongan kode dan output console.*
 
@@ -236,8 +230,3 @@ Kami telah membahas seluruh siklus mengubah potongan HTML mentah menjadi string 
 Cobalah di microservice, unit test, atau skrip cepat Anda berikutnya. Pola ini skalabel, tetap berperforma tinggi, dan menjaga basis kode Anda tetap rapi.  
 
 Jika Anda menemukan kendala atau memiliki ide untuk pengembangan lebih lanjut, tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

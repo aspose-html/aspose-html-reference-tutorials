@@ -24,10 +24,6 @@ title: Πώς να χρησιμοποιήσετε το Sandbox για τη λή�
 url: /el/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Sandbox για Λήψη Στιγμιότυπου Ιστοσελίδας
 
 Η χρήση του sandbox για λήψη στιγμιότυπου ιστοσελίδας είναι μια συχνή απαίτηση όταν χρειάζεστε μια τέλεια προεπισκόπηση μιας ανταποκρινόμενης σελίδας. Σε αυτόν τον οδηγό θα σας δείξουμε επίσης πώς να **αποθηκεύσετε HTML ως PNG** χρησιμοποιώντας το Aspose.HTML for Java, καλύπτοντας τα πάντα από *html to image conversion* έως *html to png conversion* σε ένα ενιαίο, επαναλήψιμο παράδειγμα.
@@ -197,8 +193,3 @@ A: Ορίστε το ύψος του `DeviceInfo` στο scroll height της σ
 Τι έπεται; Δοκιμάστε να αλλάξετε την έξοδο PNG σε PDF, πειραματιστείτε με διαφορετικά device pixel ratios για να μιμηθείτε Retina displays, ή αυτοματοποιήστε την επεξεργασία δεκάδων URLs. Η ίδια τεχνική sandbox μπορεί επίσης να επαναχρησιμοποιηθεί για **html to png conversion** σε CI pipelines, visual regression testing, ή δημιουργία μικρογραφιών για σύστημα διαχείρισης περιεχομένου.
 
 Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε δυσκολίες, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

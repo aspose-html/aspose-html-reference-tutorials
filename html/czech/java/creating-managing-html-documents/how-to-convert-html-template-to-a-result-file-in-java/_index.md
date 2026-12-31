@@ -44,10 +44,6 @@ title: Jak převést HTML šablonu na výsledný soubor v Javě
 url: /cs/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML šablonu na výstupní soubor v Javě
 
 Pokud potřebujete **převést HTML šablonu** na finální HTML soubor, tento návod vám ukáže, jak na to. Provedeme načtení zdroje dat ve formátu JSON, připojení těchto dat k šabloně a **generování HTML ze šablony** pomocí několika řádků Java kódu.
@@ -277,17 +273,10 @@ Nyní máte pevný základ pro úlohy **převodu HTML šablony** v Javě. Experi
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Vytvořit HTML dokument v Javě – Načíst JSON a generovat obsah](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Jak převést HTML na PDF v Javě – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Převést HTML na řetězec pomocí Aspose.HTML pro Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: HTML-Elemente in Java extrahieren – Komplettes Tutorial
 url: /de/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Elemente in Java extrahieren – Komplettes Tutorial
 
 Haben Sie sich jemals gefragt, **wie man HTML-Elemente** aus einem Java‑Programm extrahiert, ohne sich die Haare auszuzupfen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie Daten aus einem statischen Katalog ziehen oder eine einfache Seite scrapen wollen, und die üblichen DOM‑Tricks wirken umständlich.  
@@ -57,8 +53,6 @@ Aspose.HTML bietet eine **einzige, gut dokumentierte API**, die sowohl CSS‑Sel
 - Anwendung von CSS‑Selektoren, einschließlich **mehrerer CSS‑Klassen auswählen**.  
 - **Elemente in Java programmgesteuert zählen**.  
 - Tipps, Stolperfallen und Varianten für reale Szenarien.
-
-![Beispiel für HTML-Abfrage](https://example.com/images/query-html.png "Screenshot, der zeigt, wie man HTML mit Java abfragt")
 
 ## Wie man HTML abfragt – Laden des Dokuments
 
@@ -252,8 +246,3 @@ Haben Sie einen kniffligen Selektor oder einen Randfall, den Sie nicht lösen k�
 **Zuletzt aktualisiert:** 2026-04-23  
 **Getestet mit:** Aspose.HTML für Java 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

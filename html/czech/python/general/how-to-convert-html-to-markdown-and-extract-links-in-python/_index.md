@@ -50,10 +50,6 @@ title: Jak převést HTML na Markdown a extrahovat odkazy v Pythonu
 url: /cs/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na Markdown a extrahovat odkazy v Pythonu
 
 Pokud potřebujete **převést HTML na Markdown**, tento tutoriál vám poskytne kompletní, připravené řešení. Uvidíte, jak extrahovat odkazy z HTML, vybrat formátovač Markdown ve stylu GitLab a uložit výsledek pomocí jen několika řádků kódu.
@@ -69,7 +65,7 @@ Průvodce pokrývá vše, co potřebujete: požadované balíčky, načítání 
 Knihovnu můžete nainstalovat pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí, aby byly závislosti izolovány.
@@ -238,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v Pythonu – extrahovat odkazy a odstavce](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Převod HTML na Markdown v Pythonu – průvodce ve stylu GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Převod HTML na Markdown s Pythonem – kompletní průvodce](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

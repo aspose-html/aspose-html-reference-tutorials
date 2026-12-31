@@ -22,10 +22,6 @@ title: Конвертировать HTML в Markdown на Java — Сохран�
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-preserve-original-formattin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в Markdown в Java – Сохранение исходного форматирования
 
 Когда‑нибудь вам нужно было **convert HTML to markdown**, но вы боялись потерять отступы, таблицы или встроенные теги? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда пытаются перенести содержимое веб‑страницы в чистый формат, удобный для систем контроля версий. Хорошая новость? С несколькими строками Java и Aspose HTML вы можете **generate markdown file**, который выглядит точно так же, как исходный, включая пробелы.
@@ -198,8 +194,3 @@ HTMLDocument doc = new HTMLDocument("<html>...</html>", "about:blank");
 - Интеграцию этого подхода в шаг CI/CD, который автоматически обновляет вашу документацию при изменении исходного HTML.
 
 Экспериментируйте, оставляйте комментарии, если столкнётесь с проблемами. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

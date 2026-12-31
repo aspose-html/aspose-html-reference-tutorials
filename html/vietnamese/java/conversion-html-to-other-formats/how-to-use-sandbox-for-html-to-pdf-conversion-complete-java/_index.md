@@ -54,10 +54,6 @@ title: cách sử dụng sandbox để chuyển đổi HTML‑to‑PDF – Hư�
 url: /vi/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng sandbox để chuyển đổi HTML‑to‑PDF – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to use sandbox** khi cần chuyển một trang web thành PDF mà không để lộ ứng dụng chính của mình cho các script rủi ro chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố **convert HTML to PDF** và lo ngại về JavaScript độc hại hoặc các cuộc gọi mạng không mong muốn.  
@@ -157,8 +153,6 @@ Thay `YOUR_DIRECTORY` bằng đường dẫn tuyệt đối hoặc tương đố
 
 Sau khi chương trình kết thúc, bạn sẽ tìm thấy `responsive.pdf` trong thư mục `output`. Mở nó bằng bất kỳ trình xem PDF nào và bạn sẽ thấy bố cục chính xác của `responsive.html` như được render trên màn hình ảo 1280 × 800 với hệ số DPI cao 2.0. Tất cả hình ảnh, phông chữ và các truy vấn media CSS sẽ tuân theo **set viewport size** và **custom user agent** mà chúng ta đã định nghĩa trước.
 
-![hình ví dụ cách sử dụng sandbox](https://example.com/images/sandbox-diagram.png "cách sử dụng sandbox")
-
 *Văn bản thay thế hình ảnh:* cách sử dụng sandbox – sơ đồ quy trình sandbox
 
 ## Bước 5 – Ví dụ hoàn chỉnh
@@ -241,8 +235,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML cho Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

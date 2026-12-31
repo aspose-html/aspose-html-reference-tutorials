@@ -16,10 +16,6 @@ url: /de/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML-Dateien in Java mit Aspose.HTML lädt
 
 ## Einleitung
@@ -103,31 +99,23 @@ Sie finden Unterstützung im [Aspose‑Forum](https://forum.aspose.com/c/html/29
 ### Wie kann ich eine Lizenz für Aspose.HTML erwerben?
 Sie können eine Lizenz auf der [Aspose‑Kaufseite](https://purchase.aspose.com/buy) erwerben.
 
-## Häufig gestellte Fragen
-**Q: Kann ich einen HTML‑String anstelle einer Datei laden?**  
-A: Ja, Sie können `HTMLDocument` mit einem `String` oder einem `InputStream`, der das HTML‑Markup enthält, instanziieren.
+### Kann ich einen HTML‑String anstelle einer Datei laden?
+Ja, Sie können `HTMLDocument` mit einem `String` oder einem `InputStream`, der das HTML‑Markup enthält, instanziieren.
 
-**Q: Unterstützt Aspose.HTML die Ausführung von CSS und JavaScript?**  
-A: Es analysiert CSS vollständig für Layout‑Berechnungen, führt jedoch kein JavaScript aus. Verwenden Sie einen Headless‑Browser, falls die Skriptausführung erforderlich ist.
+### Unterstützt Aspose.HTML die Ausführung von CSS und JavaScript?
+Es analysiert CSS vollständig für Layout‑Berechnungen, führt jedoch kein JavaScript aus. Verwenden Sie einen Headless‑Browser, falls die Skriptausführung erforderlich ist.
 
-**Q: Wie kann ich das geladene HTML in PDF konvertieren?**  
-A: Nach dem Laden verwenden Sie `com.aspose.html.rendering.pdf.PdfSaveOptions` zusammen mit der Methode `document.save()`, um eine PDF‑Datei zu erzeugen.
+### Wie kann ich das geladene HTML in PDF konvertieren?
+Nach dem Laden verwenden Sie `com.aspose.html.rendering.pdf.PdfSaveOptions` zusammen mit der Methode `document.save()`, um eine PDF‑Datei zu erzeugen.
 
-**Q: Ist es möglich, das DOM nach dem Laden zu ändern?**  
-A: Absolut. Sie können Standard‑DOM‑Methoden wie `getElementById`, `createElement` und `appendChild` auf dem `HTMLDocument`‑Objekt verwenden.
+### Ist es möglich, das DOM nach dem Laden zu ändern?
+Absolut. Sie können Standard‑DOM‑Methoden wie `getElementById`, `createElement` und `appendChild` auf dem `HTMLDocument`‑Objekt verwenden.
 
-**Q: Welche Speicherüberlegungen gibt es für große HTML‑Dateien?**  
-A: Bei sehr großen Dateien sollten Sie in Erwägung ziehen, das Dokument im Streaming‑Modus zu laden oder die JVM‑Heap‑Größe zu erhöhen.
+### Welche Speicherüberlegungen gibt es für große HTML‑Dateien?
+Bei sehr großen Dateien sollten Sie in Erwägung ziehen, das Dokument im Streaming‑Modus zu laden oder die JVM‑Heap‑Größe zu erhöhen.
 
 ---
 
 **Zuletzt aktualisiert:** 2026-05-04  
 **Getestet mit:** Aspose.HTML for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

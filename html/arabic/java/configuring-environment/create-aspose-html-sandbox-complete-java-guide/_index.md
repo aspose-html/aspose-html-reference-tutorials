@@ -48,10 +48,6 @@ title: كيفية إنشاء Aspose sandbox java – دليل كامل
 url: /ar/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء رملية Aspose java – دليل كامل
 
 هل احتجت إلى **إنشاء رملية Aspose HTML** لكن لم تكن متأكدًا من كيفية عزل الصفحة المحملة عن JVM الرئيسي الخاص بك؟ ربما تقوم ببناء أداة استخراج ويب، أو بيئة اختبار، أو تريد فقط تجربة الصفحات البعيدة دون المخاطرة بالآثار الجانبية. في هذا الدرس سنستعرض ذلك بالضبط، وسنظهر لك أيضًا **كيفية استرجاع عنوان الصفحة java** من داخل الرملة.  
@@ -249,10 +245,3 @@ Title inside sandbox: Example Domain
 - [كيفية استخدام رملية لتحويل HTML إلى PDF في Java دليل خطوة بخطوة](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [إنشاء PDF من HTML باستخدام Aspose.HTML for Java – رملية](/html/java/configuring-environment/implement-sandboxing/)
 - [تمكين تنفيذ السكريبت في Java دليل Aspose HTML كامل](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

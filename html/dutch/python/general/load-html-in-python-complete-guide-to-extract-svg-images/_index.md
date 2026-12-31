@@ -30,10 +30,6 @@ title: HTML laden in Python – Complete gids voor het extraheren van SVG‑afbe
 url: /nl/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML laden in Python – Complete gids voor het extraheren van SVG-afbeeldingen
 
 Heb je ooit **HTML in Python moeten laden** alleen maar om elke SVG-afbeelding van een pagina te halen? Je bent niet de enige. Of je nu een web‑scraper bouwt, een asset‑rapport genereert, of gewoon nieuwsgierig bent naar de iconen die een site gebruikt, weten hoe je **SVG-afbeeldingen kunt extraheren** bespaart je veel handmatig zoeken.
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [svg to png java – Converteer SVG naar afbeelding met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

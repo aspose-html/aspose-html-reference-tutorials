@@ -31,10 +31,6 @@ title: SVG kinyerése HTML‑ből Python segítségével – Teljes útmutató
 url: /hu/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG kinyerése HTML-ből Python‑nal – Teljes útmutató
 
 Ever wondered how to **extract SVG from HTML** without manually copying the markup? You're not alone—developers often need to pull vector graphics out of web pages for reuse, reporting, or design tweaks. The good news is that with a few lines of Python and the Aspose.HTML library, you can automate the whole process, **save SVG as file**, and even treat each graphic as its own standalone document.
@@ -44,7 +40,7 @@ In this tutorial we'll walk through everything you need: loading an HTML page, l
 ## Előfeltételek
 
 - Python 3.8+ telepítve (bármely friss verzió működik).
-- `aspose.html` csomag. Telepítsd a `pip install aspose-html` paranccsal.
+- `aspose.html` csomag. Telepítsd a `pip install aspose-html-net` paranccsal.
 - A helyi másolat a HTML fájlról, amely a kinyerni kívánt SVG grafikákat tartalmazza.
 - Alapvető ismeretek a Pythonról – semmi különös, csak a képesség, hogy egy szkriptet futtass.
 
@@ -204,8 +200,6 @@ You can now open any of the generated `.svg` files in Inkscape, Illustrator, or 
 
 Below is a quick diagram of the data flow—from the source HTML file to the individual SVG files on disk.
 
-![SVG kinyerése HTML-ből folyamat diagram](https://example.com/diagram.png "SVG kinyerése HTML-ből munkafolyamat")
-
 *Alt szöveg: Diagram, amely bemutatja, hogyan lehet SVG-t kinyerni HTML-ből Python és Aspose.HTML használatával.*
 
 ## A megoldás bővítése
@@ -231,8 +225,3 @@ Got questions about **how to export SVG files** in a different environment, or n
 - [SVG konvertálása képpé .NET-ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [SVG konvertálása PDF-re .NET-ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [SVG dokumentumok létrehozása és kezelése Aspose.HTML Java-ban](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

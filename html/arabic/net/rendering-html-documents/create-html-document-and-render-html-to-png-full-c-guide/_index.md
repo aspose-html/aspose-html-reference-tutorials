@@ -22,10 +22,6 @@ title: إنشاء مستند HTML وتحويل HTML إلى PNG – دليل C# �
 url: /ar/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML وتحويل HTML إلى PNG – دليل C# الكامل
 
 هل احتجت يومًا إلى **إنشاء مستند html** برمجيًا ثم تحويله إلى صورة يمكنك تضمينها في تقرير؟ لست وحدك. في العديد من لوحات التحكم، النشرات البريدية، أو خطوط أنابيب الاختبار الآلية، يجب على المطورين **تحويل html إلى png** في الوقت الفعلي.  
@@ -224,8 +220,3 @@ namespace HtmlToPngDemo
 جرّبه، عدّل الأبعاد، غيّر العلامات، وسترى مدى سهولة تحويل أي مقتطف HTML إلى صورة PNG واضحة. إذا واجهت أي صعوبة، راجع جدول “الأسئلة الشائعة” أو اترك تعليقًا—برمجة سعيدة!  
 
 ![إنشاء مستند html تم تحويله إلى PNG](images/create-html-doc.png "إنشاء مستند html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

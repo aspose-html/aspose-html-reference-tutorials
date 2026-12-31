@@ -62,10 +62,8 @@ schemas:
   - answer: 'Yes—wrap the logic inside a `for (File htmlFile : folder.listFiles(...))`
       loop and change the output filename accordingly.'
     question: Can I convert multiple files in a batch?
-  - answer: 'Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
-      flavors out of the box. ## Wrap‑Up We’ve shown you **how to save HTML as markdown**
-      using Aspose.HTML for Java, covered the *GitHub flavor* specifics, and highlighted
-      the little gotchas that can trip up a first‑time conversi'
+  - answer: Use `mdOpts.setFlavor(MarkdownFlavor.COMMONMARK);`. Aspose supports several
+      flavors out of the box.
     question: What if I need a different Markdown flavor (e.g., CommonMark)?
   type: FAQPage
 tags:
@@ -75,10 +73,6 @@ tags:
 title: HTML mentése Markdown formátumban Java-ban – Teljes Aspose útmutató
 url: /hu/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-aspose-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML mentése Markdown formátumba Java‑ban – Teljes Aspose útmutató
 
@@ -265,9 +259,6 @@ Megmutattuk, **hogyan mentheted a HTML‑t Markdown‑ba** az Aspose.HTML for Ja
 
 Van egy ötleted, amit megosztanál? Írj egy megjegyzést, vagy forkold a példát a GitHub‑on, és nyiss egy pull request‑et. Boldog kódolást!
 
-![Diagram, amely bemutatja a HTML → Aspose.HTML → GitHub‑flavored Markdown folyamatot](https://example.com/diagram.png "HTML mentése Markdown munkafolyamat")
-
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat, és alternatív megvalósítási megközelítéseket felfedezni saját projektjeidben.
@@ -275,8 +266,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Markdown to HTML Java – Konvertálás Aspose.HTML‑vel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML konvertálása Markdown‑ra .NET‑ben az Aspose.HTML‑vel](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML konvertálása Markdown‑ra Aspose.HTML for Java‑ban](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

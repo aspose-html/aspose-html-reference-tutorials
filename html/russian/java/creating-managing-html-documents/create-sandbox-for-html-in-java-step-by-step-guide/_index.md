@@ -20,10 +20,6 @@ title: Как блокировать HTML в Java — создать песо�
 url: /ru/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как блокировать HTML в Java – Полный учебник
 
 Если вам когда‑нибудь нужно было **заблокировать HTML** при обработке сторонних страниц в Java‑приложении, вы знаете, как неприятны неожиданные сетевые запросы и выполнение скриптов. В этом учебнике мы покажем, как точно создать песочницу, **безопасно открыть HTML‑файл в песочнице** и **получить заголовок HTML в Java**, не позволяя внешним ресурсам просочиться. Шаги коротки, код готов к запуску, и вы поймёте, почему каждое настройка важна.
@@ -178,8 +174,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxDemo
 **Последнее обновление:** 2026-04-12  
 **Тестировано с:** Aspose.HTML for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

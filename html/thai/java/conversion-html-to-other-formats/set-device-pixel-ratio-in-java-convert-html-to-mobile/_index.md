@@ -24,10 +24,6 @@ title: ตั้งค่าอัตราส่วนพิกเซลขอ�
 url: /th/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าอัตราส่วนพิกเซลของอุปกรณ์ใน Java – แปลง HTML เป็นมือถือ
 
 เคยสงสัยไหมว่า **set device pixel ratio** ใน Java ทำอย่างไรให้ HTML ของคุณดูเหมือนบนโทรศัพท์จริง? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพยายาม **convert HTML to mobile** โดยไม่มีอุปกรณ์จริงและต้องเดาว่าเลย์เอาต์ของพวกเขาทำงานจริงหรือไม่  
@@ -168,8 +164,3 @@ A: ใส่ลิงก์เว็บ‑ฟอนต์ใน HTML หรื�
 ## สรุป
 
 คุณมีเวิร์กโฟลว์ **set device pixel ratio** ที่มั่นคงแล้ว ซึ่งช่วยให้คุณ **convert HTML to mobile** ได้อย่างง่ายดาย.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

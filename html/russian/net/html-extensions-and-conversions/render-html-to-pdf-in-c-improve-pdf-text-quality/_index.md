@@ -54,10 +54,9 @@ schemas:
       font files are accessible to the renderer. The `TextOptions` will respect the
       font’s own hinting tables.
     question: Can I embed custom fonts?
-  - answer: 'For multi‑page HTML, the library automatically paginates. However, you
+  - answer: For multi‑page HTML, the library automatically paginates. However, you
       may want to increase the `DPI` or tweak page margins in `PdfRenderingOptions`
-      to avoid content overflow. ## Next Steps & Related Topics - **Add Images & Vector
-      Graphics:** Explore `PdfImage` and `PdfGraphics` for richer PDFs. {{<'
+      to avoid content overflow.
     question: What about large documents?
   type: FAQPage
 tags:
@@ -68,10 +67,6 @@ tags:
 title: Преобразование HTML в PDF на C# – улучшение качества текста PDF
 url: /ru/net/html-extensions-and-conversions/render-html-to-pdf-in-c-improve-pdf-text-quality/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Преобразование HTML в PDF на C# – Улучшение качества текста в PDF
 
@@ -243,14 +238,8 @@ namespace HtmlToPdfDemo
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

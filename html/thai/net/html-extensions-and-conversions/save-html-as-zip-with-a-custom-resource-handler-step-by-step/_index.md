@@ -22,10 +22,6 @@ title: บันทึก HTML เป็นไฟล์ ZIP ด้วยตั�
 url: /th/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save html as zip – Complete Tutorial
 
 เคยต้อง **save html as zip** เพื่อให้คุณสามารถส่งหน้าเว็บทั้งหมดพร้อมรูปภาพ, CSS, และสคริปต์ในแพคเกจเดียวที่เรียบร้อยหรือไม่? บางทีคุณอาจกำลังสร้าง crawler ที่เก็บบทความ, หรือคุณแค่ต้องการปุ่ม “download html as zip” อย่างรวดเร็วสำหรับผู้ใช้ของคุณ ไม่ว่ากรณีใด คุณคงสงสัยว่าจะทำอย่างไรโดยไม่ต้องเขียนโค้ด file‑IO จำนวนล้านบรรทัด
@@ -231,8 +227,3 @@ class Program
 *Image alt text:* **แผนภาพการทำงาน save html as zip – จากการโหลด URL ไปจนถึงการสร้างไฟล์ ZIP**
 
 ถ้าคุณพบว่าบทเรียนนี้เป็นประโยชน์ อย่าลืมแสดงความคิดเห็น, แชร์กับเพื่อนร่วมทีม, หรือกดดาวที่รีโปที่คุณเก็บสคริปต์ยูทิลิตี้ของคุณ ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

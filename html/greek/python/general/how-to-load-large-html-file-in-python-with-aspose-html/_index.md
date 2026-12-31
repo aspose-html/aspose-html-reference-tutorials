@@ -58,10 +58,6 @@ title: Πώς να φορτώσετε μεγάλο αρχείο HTML σε Python
 url: /el/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε μεγάλο αρχείο HTML σε Python με το Aspose.HTML
 
 Αν χρειάζεστε να **φορτώσετε μεγάλο αρχείο HTML** σε Python, το Aspose.HTML σας παρέχει έναν γρήγορο, αποδοτικό σε μνήμη τρόπο για την ανάλυση και επεξεργασία του εγγράφου. Αυτό το tutorial δείχνει τη πλήρη ροή εργασίας, από την εγκατάσταση του SDK μέχρι τη διαμόρφωση του χειρισμού πόρων, ώστε να γνωρίζετε **πώς να ορίσετε το μέγιστο βάθος** για ασφαλή ανάλυση.
@@ -89,7 +85,7 @@ url: /el/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Το πακέτο περιλαμβάνει την κλάση `HTMLDocument` και τον τύπο `ResourceHandlingOptions` που απαιτούνται για σενάρια **load html document python**.
@@ -233,7 +229,7 @@ python load_large_html_file.py
 | **Σφάλματα έλλειψης μνήμης** όταν το αρχείο HTML ξεπερνά μερικές εκατοντάδες megabytes | Το Aspose.HTML φορτώνει ολόκληρο το DOM στη μνήμη | Χρησιμοποιήστε `max_handling_depth` για να σταματήσετε την ανάκτηση πόρων σε βάθος, και εξετάστε τη ροή (streaming) μεγάλων assets ξεχωριστά |
 | **Απουσία εξωτερικών εικόνων ή CSS** | Το όριο βάθους είναι πολύ χαμηλό, οπότε οι πόροι αγνοούνται | Αυξήστε το `max_handling_depth` σε `2` ή `3` αν χρειάζεστε αυτούς τους πόρους |
 | **Λανθασμένη διαδρομή αρχείου** | Οι σχετικές διαδρομές λύνουν ως προς τον τρέχοντα φάκελο εργασίας | Χρησιμοποιήστε απόλυτες διαδρομές ή `os.path.abspath` για κανονικοποίηση |
-| **Μη υποστηριζόμενα χαρακτηριστικά HTML5** | Παλαιότερες εκδόσεις του Aspose.HTML μπορεί να μην υποστηρίζουν πλήρως τις τελευταίες προδιαγραφές | Αναβαθμίστε στο πιο πρόσφατο SDK (`pip install --upgrade aspose-html`) |
+| **Μη υποστηριζόμενα χαρακτηριστικά HTML5** | Παλαιότερες εκδόσεις του Aspose.HTML μπορεί να μην υποστηρίζουν πλήρως τις τελευταίες προδιαγραφές | Αναβαθμίστε στο πιο πρόσφατο SDK (`pip install --upgrade aspose-html-net`) |
 
 **Pro tip:** Όταν επεξεργάζεστε πολλά μεγάλα αρχεία σε batch, επαναχρησιμοποιήστε ένα ενιαίο αντικείμενο `ResourceHandlingOptions` για να αποφύγετε επαναλαμβανόμενες κατανομές μνήμης.
 
@@ -267,8 +263,3 @@ python load_large_html_file.py
 - [Φόρτωση εγγράφων HTML από αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Διαχείριση συμβάντων φόρτωσης εγγράφου στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Πώς να ορίσετε χρόνο λήξης – Διαχείριση χρόνου δικτύου στο Aspose.HTML για Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

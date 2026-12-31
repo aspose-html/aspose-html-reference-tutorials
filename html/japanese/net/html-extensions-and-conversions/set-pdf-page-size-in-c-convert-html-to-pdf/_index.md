@@ -20,10 +20,6 @@ title: C#でPDFページサイズを設定 – HTMLをPDFに変換
 url: /ja/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF ページサイズを設定 – HTML を PDF に変換
 
 HTML を PDF に変換する際に **PDF ページサイズを設定** したいのに、出力が中心からずれて見えることはありませんか？ あなただけではありません。このチュートリアルでは、Aspose.HTML を使って **PDF ページサイズを設定** し、HTML を PDF として保存し、さらに A4 PDF をテキストヒンティング付きで生成する方法を詳しく解説します。
@@ -177,8 +173,6 @@ ConvertHtmlToPdf(
 
 ![HTML コンテンツが Aspose.HTML に流れ込み、TextOptions でレンダリングされ、指定したページサイズで PDF として保存される様子](/images/set-pdf-page-size-diagram.png)
 
-*画像の alt テキストには主要キーワードが含まれ、SEO 効果を高めます。*
-
 ## 結論
 
 Aspose.HTML を使用して C# で **HTML を PDF に変換** する際の **PDF ページサイズの設定** 手順をすべて解説しました。**HTML を PDF として保存**、テキストヒンティングで出力を鮮明にし、正確な寸法で **A4 PDF を生成** する方法を学びました。再利用可能なヘルパーメソッドは、プロジェクト間で **C# HTML to PDF** 変換をシンプルに行う手段を提供します。
@@ -186,8 +180,3 @@ Aspose.HTML を使用して C# で **HTML を PDF に変換** する際の **PDF
 次のステップは、A4 の代わりにカスタムレシートサイズを試したり、`TextOptions`（例: `FontEmbeddingMode`）をいろいろ変えてみたり、複数の HTML フラグメントを結合してマルチページ PDF を作成したりすることです。ライブラリは柔軟なので、ぜひ色々挑戦してみてください。
 
 このガイドが役に立ったら、GitHub でスターを付けたり、チームと共有したり、コメントで独自のコツを教えてください。コーディングを楽しみながら、完璧なサイズの PDF を手に入れましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

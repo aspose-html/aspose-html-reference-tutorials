@@ -33,10 +33,6 @@ title: HTML képpé konvertálás útmutató – HTML fájlok konvertálása PNG
 url: /hu/java/converting-html-to-various-image-formats/html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image tutorial – HTML oldalak PNG vagy JPEG képekké alakítása Java-ban
 
 Valaha is bámultál egy *html to image tutorial*-ra, és azon tűnődtél, miért olyan féligkésznek tűnnek a példák? Lehet, hogy egy weboldal pillanatképét kell beágyaznod egy jelentésbe, vagy bélyegképeket kell generálnod egy galériához, és egyszerűen nem találsz egyértelmű, vég‑től‑végig útmutatót. **Jó hír:** ez a cikk végigvezet egy teljes, azonnal futtatható megoldáson, amely **HTML‑t PNG‑re konvertál**, lehetővé teszi a **HTML PNG‑ként mentését** egyedi tömörítéssel, és még azt is megmutatja, hogyan **konvertálj HTML‑t JPEG‑re**, miközben **beállítod a JPEG minőséget** a méret és a tisztaság tökéletes egyensúlyához.
@@ -240,8 +236,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

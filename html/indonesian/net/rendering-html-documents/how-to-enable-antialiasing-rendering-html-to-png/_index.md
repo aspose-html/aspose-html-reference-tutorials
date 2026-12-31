@@ -63,10 +63,6 @@ title: Cara Mengaktifkan Antialiasing Saat Merender HTML ke PNG
 url: /id/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Antialiasing saat Merender HTML ke PNG
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan antialiasing** saat mengubah halaman web menjadi gambar PNG yang tajam? Anda tidak sendirian—banyak pengembang mengalami masalah ketika output terlihat bergerigi atau buram. Kabar baiknya, dengan Aspose.HTML Anda dapat menghaluskan tepi‑tepi tersebut hanya dengan beberapa baris kode. Dalam tutorial ini kami akan membahas langkah‑langkah tepat untuk merender HTML ke PNG, mengonversi HTML ke gambar, dan akhirnya **menyimpan HTML sebagai PNG** dengan antialiasing diaktifkan.
@@ -202,8 +198,6 @@ Anda kini dapat memanggil `SaveHtmlAsPng("<html>…</html>", @"C:\temp\output.pn
 
 Di bawah ini adalah aplikasi konsol mandiri yang menggabungkan semuanya. Salin‑tempel, sesuaikan placeholder `YOUR_DIRECTORY`, dan jalankan dengan .NET 6 atau yang lebih baru.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -211,8 +205,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML sebagai PNG di .NET dengan Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

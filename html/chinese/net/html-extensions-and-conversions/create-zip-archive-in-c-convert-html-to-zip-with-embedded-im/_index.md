@@ -22,10 +22,6 @@ title: 在 C# 中创建 Zip 存档 – 将 HTML 转换为带嵌入图像的 ZIP
 url: /zh/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Zip 压缩包 – 将 HTML 转换为包含嵌入图片的 ZIP
 
 是否曾经需要**创建 zip 压缩包**来保存一个 HTML 页面，却不确定如何将 HTML、其样式以及渲染后的快照全部打包在一个文件中？你并不孤单。在许多 Web‑到‑桌面场景中，你希望交付一个自包含的包，其中既包含原始标记**又**包含预览图片——比如离线文档、电子邮件附件或可移植演示。
@@ -294,8 +290,3 @@ public class ZipHandler : IResourceHandler, IDisposable
 ```
 
 并且 `result.zip` 将包含 HTML 文件、注入的 CSS、所有原始资产，以及一张反映加粗‑下划线 `<h1>` 的 `preview.png`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

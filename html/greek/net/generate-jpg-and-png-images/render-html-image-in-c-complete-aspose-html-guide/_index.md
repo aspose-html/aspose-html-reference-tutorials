@@ -24,10 +24,6 @@ title: Απόδοση εικόνας HTML σε C# – Πλήρης οδηγός 
 url: /el/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση εικόνας HTML σε C# – Πλήρης Οδηγός Aspose.Html
 
 Κάποτε χρειάστηκε να **αποδώσετε εικόνα HTML** από ένα κομμάτι markup αλλά δεν ήξερατε ποιο API να χρησιμοποιήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να μετατρέψουν δυναμικό HTML σε PNG ή JPEG σε πραγματικό χρόνο. Τα καλά νέα; Το Aspose.Html το κάνει παιχνιδάκι, και μπορείτε ακόμη να προσθέσετε έναν προσαρμοσμένο handler για να ελέγχετε πού θα αποθηκευτούν οι πόροι.
@@ -257,10 +253,3 @@ class Program
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αλλάξετε το `ImageSaveOptions` σε JPEG για μικρότερα αρχεία, ή εξερευνήστε το `PdfRendererSettings` για ενσωμάτωση γραμματοσειρών για συμμόρφωση PDF/A. Μπορείτε επίσης να συνδέσετε το `MyHandler` σε ένα endpoint web API για να επιστρέφετε εικόνες κατ' απαίτηση—ιδανικό για υπηρεσίες μικρογραφιών ή pipelines απόδοσης email.
 
 Αν αντιμετωπίσετε κάποιο πρόβλημα ή έχετε ιδέες για βελτιώσεις, αφήστε ένα σχόλιο. Καλό προγραμματισμό και απολαύστε τη μετατροπή HTML σε pixel!
-
-![Diagram showing render html image workflow](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

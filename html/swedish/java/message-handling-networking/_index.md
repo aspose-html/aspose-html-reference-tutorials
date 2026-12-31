@@ -7,10 +7,6 @@ weight: 25
 url: /sv/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meddelandehantering och nätverk i Aspose.HTML för Java
 
 ## Introduktion
@@ -66,10 +62,3 @@ Lär dig hur du hämtar JSON-data med JavaScript i Java med Aspose HTML i denna 
 Lär dig hur du sätter auktoriseringshuvuden i Java för att ladda HTML från en URL med Aspose.HTML.
 ### [Hämta API-data i Java med Aspose.HTML – Komplett guide](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Lär dig hur du hämtar data från API:er i Java med Aspose.HTML i en komplett steg-för-steg-guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

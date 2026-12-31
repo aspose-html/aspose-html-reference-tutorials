@@ -40,7 +40,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -50,10 +50,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: HTML'den markdown oluşturma – Tam Python Rehberi (Aspose.HTML)
 url: /tr/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML'den markdown oluşturma – Tam Python Rehberi (Aspose.HTML)
 
@@ -97,7 +92,7 @@ Başlamadan önce şunların olduğundan emin olun:
 Kütüphaneyi tek bir pip komutuyla kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Sanal ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), bağımlılıkları düzenli tutmak için önce ortamı etkinleştirin.
@@ -263,7 +258,7 @@ Onay mesajını görmeli ve `sample.md` dosyasını kaynak dosyanızın yanında
 ## Sık Sorulan Sorular (SSS)
 
 **S: Bu Windows, macOS ve Linux'ta çalışır mı?**  
-C: Evet. Aspose.HTML saf Python'dur ve tüm büyük platformlar için yerel ikili dosyalar içerir. Tek yapmanız gereken doğru tekerleği (`pip install aspose-html` bunu halleder) edinmek.
+C: Evet. Aspose.HTML saf Python'dur ve tüm büyük platformlar için yerel ikili dosyalar içerir. Tek yapmanız gereken doğru tekerleği (`pip install aspose-html-net` bunu halleder) edinmek.
 
 **S: HTML'im DOM'u manipüle eden JavaScript içeriyorsa ne olur?**  
 C: Aspose.HTML sadece statik işaretlemi ayrıştırır; script çalıştırmaz. Dinamik içerik için önce bir headless tarayıcıda (ör. Playwright) sayfayı render edip elde edilen HTML'i dönüştürücüye verin.
@@ -307,17 +302,10 @@ Denemekten çekinmeyin—seçenekleri değiştirin, farklı HTML kaynakları den
 *Görsel: Dönüşüm sonucunun (sample.md) temiz Markdown gösteren bir ekran görüntüsü, Aspose.HTML for Python kullanılarak oluşturulmuş.*  
 **Alt metin:** *HTML'den markdown oluşturma – Aspose.HTML for Python tarafından üretilen örnek Markdown dosyası*
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

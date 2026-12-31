@@ -27,10 +27,6 @@ title: 如何在 Python 中使用 SaveOptions — 修剪 HTML 页面
 url: /zh/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 SaveOptions – 修剪 HTML 页面
 
 是否曾想过 **如何使用 SaveOptions** 在不破坏任何内容的情况下压缩巨大的 HTML 文件？你并不是唯一有此疑问的人。当你抓取一个包含数十个嵌套资源的页面——比如 CSS、JS，甚至其他 HTML 片段时，输出文件可能会失控般膨胀。
@@ -190,8 +186,6 @@ if __name__ == "__main__":
 
 下面是一张快速示意图，展示了从加载文档、资源处理到保存修剪结果的流程。
 
-![如何使用 SaveOptions 示例](https://example.com/placeholder.png "展示如何使用 SaveOptions 修剪 HTML 页面 的示意图")
-
 *替代文字:* **如何使用 SaveOptions 示例** – 展示加载、配置、保存 HTML 文档的三步流程。
 
 ---
@@ -230,8 +224,3 @@ if __name__ == "__main__":
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cara membuat dokumen SVG dan mengekspornya sebagai gambar di Python
 url: /id/python/general/how-to-create-svg-document-and-export-it-as-an-image-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat dokumen SVG dan mengekspornya sebagai gambar di Python
 
 Jika Anda perlu **membuat dokumen SVG** secara programatis, tutorial ini menunjukkan secara tepat cara melakukannya dengan Python. Anda akan melihat skrip lengkap yang membangun sebuah lingkaran sederhana, menyimpan SVG ke file, dan menghasilkan gambar SVG yang dapat diekspor dan disisipkan di mana saja.
@@ -201,17 +197,10 @@ Anda kini tahu cara **membuat dokumen SVG** di Python, **menyimpan SVG ke file**
 
 Selanjutnya, jelajahi topik **tutorial SVG Python** tambahan seperti menggambar path, menerapkan gradien, dan menganimasikan elemen. Mengintegrasikan teknik‑teknik ini akan memungkinkan Anda menghasilkan grafik vektor dinamis yang didorong data langsung dari aplikasi Python Anda. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Buat dan Kelola Dokumen SVG di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Konversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

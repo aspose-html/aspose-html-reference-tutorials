@@ -25,10 +25,6 @@ title: 'Tutorial multithreading Java: Jalankan Tugas Secara Paralel dengan Fixed
 url: /id/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial multithreading java – Eksekusi Paralel yang Sederhana
 
 Pernah bertanya-tanya bagaimana cara **run tasks parallel** di Java tanpa tenggelam dalam manajemen thread tingkat rendah? Dalam **java multithreading tutorial** ini kami akan memandu Anda langkah demi langkah: menggunakan **fixed thread pool java**, mencetak nama setiap thread, dan dengan bersih **shutdown executorservice** ketika pekerjaan selesai.  
@@ -40,8 +36,6 @@ Kami akan membahas semua yang Anda butuhkan—tanpa dokumentasi eksternal, hanya
 > **Prerequisites**: Java 8+ (paket `java.util.concurrent` telah stabil selama bertahun‑tahun), sebuah IDE atau baris perintah sederhana `javac`/`java`, dan pemahaman dasar tentang OOP. Tidak ada pustaka tambahan yang diperlukan selain jar Aspose HTML for Java yang sudah Anda miliki.
 
 ---
-
-![diagram tutorial multithreading java yang menunjukkan sebuah thread pool memberi tugas](https://example.com/images/java-multithreading-tutorial.png "diagram tutorial multithreading java")
 
 ## tutorial multithreading java – Menyiapkan Fixed Thread Pool
 
@@ -141,8 +135,3 @@ Anda kini memiliki **java multithreading tutorial** yang solid yang menunjukkan 
 Apa selanjutnya? Cobalah mengganti `HTMLDocument` dengan klien HTTP Anda sendiri, bereksperimen dengan ukuran pool yang berbeda, atau mengintegrasikan `CompletionService` untuk mengumpulkan hasil saat selesai. Anda juga dapat menjelajahi `java.util.concurrent.Flow` untuk aliran reaktif jika Anda membutuhkan penanganan back‑pressure di luar antrian sederhana.
 
 Selamat coding, dan ingat: dengan strategi thread‑pool yang tepat, concurrency menjadi *piece of cake*, bukan sumber bug. Jika Anda memiliki pertanyaan, jangan ragu meninggalkan komentar—saya selalu siap mengobrol tentang concurrency Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

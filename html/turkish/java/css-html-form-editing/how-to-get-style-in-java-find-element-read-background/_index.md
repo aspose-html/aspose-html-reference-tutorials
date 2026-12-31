@@ -23,10 +23,6 @@ title: Java'da Stili Nasıl Alırsınız – Öğeyi Bul ve Arka Planı Oku
 url: /tr/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Style Nasıl Alınır – Tam Kılavuz
 
 Java ile çalışırken bir DOM öğesinin **style** değerini nasıl alacağınızı hiç merak ettiniz mi? Belki bir web‑scraper, bir PDF oluşturucu geliştiriyorsunuz ya da sadece bir sayfanın görünümünü doğrulamanız gerekiyor. Bu durumda doğru yerdesiniz. Bu öğreticide Aspose.HTML kullanarak **style** nasıl alınır, HTML dosyasını yüklemekten belirli bir `<div>` öğesinin arka‑plan‑rengini okumaya kadar her adımı gösteriyoruz.
@@ -190,8 +186,3 @@ Konsolda hesaplanmış arka‑plan‑renginin yazdırıldığını görmelisiniz
 - **Multiple CSS files** – Aspose.HTML, `<link>` etiketleriyle referans verilen dış stil sayfalarını otomatik olarak yükler. `href` yollarının dosya sisteminden veya URL’den erişilebilir olduğundan emin olun.
 - **Inline vs. External** – Satır içi `style` öznitelikleri daha yüksek önceliğe sahiptir, ancak hesaplanmış stil zaten katmanı (cascade) dikkate alır, bu yüzden ekstra mantığa ihtiyacınız yok.
 - **Transparency handling** – Eğer
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

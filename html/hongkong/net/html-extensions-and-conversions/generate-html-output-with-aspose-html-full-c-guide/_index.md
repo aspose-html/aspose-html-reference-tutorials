@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 產生 HTML 輸出 – 完整 C# 指南
 url: /zh-hant/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 產生 HTML 輸出 – 完整 C# 指南
 
 有沒有想過如何在不觸碰檔案系統的情況下，從範本 **產生 HTML 輸出**？你並不是唯一有此需求的人。在許多伺服器端情境下，你需要將 HTML 以串流形式取得──可能是要壓縮、透過 HTTP 傳送，或嵌入其他文件中。  
@@ -236,8 +232,3 @@ class Program
 * **將結果串流至 ASP.NET Core 端點**，即時轉換為 PDF。  
 
 試試看這些做法，你會立刻感受到 Aspose.HTML 渲染引擎的彈性。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

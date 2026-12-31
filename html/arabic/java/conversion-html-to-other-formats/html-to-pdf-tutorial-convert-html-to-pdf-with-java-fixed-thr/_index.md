@@ -26,10 +26,6 @@ title: دليل تحويل HTML إلى PDF – تحويل HTML إلى PDF باس
 url: /ar/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل html إلى pdf – التحويل المتوازي باستخدام مجموعة خيوط ثابتة في Java
 
 هل تساءلت يومًا كيف يمكنك تحويل مجموعة من عشرات صفحات HTML إلى ملفات PDF دون استهلاك كبير للمعالج؟ في **html to pdf tutorial** ستكتشف بسرعة أن الحلقة البسيطة يمكن أن تتحول إلى كابوس أداء، خاصةً عندما يتعامل كل تحويل مع القرص ومحرك Aspose.
@@ -244,8 +240,3 @@ Converted: YOUR_DIRECTORY/d.html → YOUR_DIRECTORY/d.pdf
 الآن لديك مقتطف شفرة قابل لإعادة الاستخدام، وفهم لــ **aspose pdf save options**، وخريطة طريق لتوسيع الحل إلى دفعات أكبر. جرّب تعديل حجم المجموعة، أو تعديل `PdfSaveOptions`، أو دمج المنطق في خدمة ويب—تحدي توليد PDF التالي لك على بعد بضع أسطر فقط.
 
 *تحويل موفق، ولا تتردد في مشاركة تعديلاتك في التعليقات!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

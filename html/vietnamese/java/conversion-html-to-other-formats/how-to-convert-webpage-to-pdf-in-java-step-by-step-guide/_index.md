@@ -26,10 +26,6 @@ title: Cách chuyển đổi trang web sang PDF trong Java – Hướng dẫn t�
 url: /vi/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi Trang Web Thành PDF trong Java – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi trang web thành pdf** mà không cần dùng các dịch vụ bên ngoài hay cấu hình trình duyệt không đầu không? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù bạn đang xây dựng một engine báo cáo, một công cụ tạo hoá đơn, hay một nút “tải về PDF” đơn giản—bạn sẽ gặp nhu cầu biến một trang HTML thành tệp PDF di động.
@@ -61,8 +57,6 @@ Tin tốt là Aspose.HTML cho Java làm cho toàn bộ quá trình trở nên d�
 ```
 
 ---
-
-![How to convert webpage to pdf example](https://example.com/images/convert-webpage-to-pdf.png "Illustration of converting a webpage to PDF using Aspose.HTML in Java")
 
 ## Bước 1 – Thiết Lập Sandbox Render (Từ Khóa Chính Đang Hoạt Động)
 
@@ -234,8 +228,3 @@ Tất cả các mở rộng này dựa trên mẫu cốt lõi mà chúng ta vừ
 Chúng tôi đã trình bày một cách tiếp cận hoàn chỉnh, sẵn sàng cho production để **how to convert webpage to pdf** trong Java bằng engine render có sandbox của Aspose.HTML. Hướng dẫn đã giải thích lý do và cách thực hiện từng bước, cung cấp ví dụ đầy đủ, và nêu các mẹo thực tiễn cho **save pdf file java**, **generate pdf from url java**, **convert html to pdf java**, và **convert html document to pdf**. Hãy thử, điều chỉnh các thiết lập sandbox cho phù hợp với thiết bị mục tiêu, và bạn sẽ có một pipeline tạo PDF đáng tin cậy trong vài phút.
 
 Nếu có bất kỳ vấn đề nào hoặc ý tưởng cải tiến, hãy để lại bình luận. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

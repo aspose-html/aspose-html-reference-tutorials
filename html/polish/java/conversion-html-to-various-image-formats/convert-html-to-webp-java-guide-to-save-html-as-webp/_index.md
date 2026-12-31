@@ -22,10 +22,6 @@ title: Konwertuj HTML na WebP – Przewodnik Java, jak zapisać HTML jako WebP
 url: /pl/java/conversion-html-to-various-image-formats/convert-html-to-webp-java-guide-to-save-html-as-webp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj HTML do WebP – Przewodnik Java po zapisaniu HTML jako WebP
 
 Potrzebujesz **konwertować HTML do WebP**, aby przyspieszyć ładowanie stron? Jesteś we właściwym miejscu. W tym samouczku pokażemy Ci dokładnie, jak **zapisać HTML jako WebP** przy użyciu kilku linijek kodu Java, bez skomplikowanych trików wiersza poleceń.
@@ -180,8 +176,3 @@ Właśnie nauczyłeś się, jak **konwertować HTML do WebP** przy użyciu Java 
 Co dalej? Spróbuj eksperymentować z różnymi formatami obrazów (PNG, JPEG), zamieniając `ImageFormat.WEBP` na inną wartość wyliczeniową, lub zintegrować ten kod z endpointem REST w Spring Boot, aby Twój serwis internetowy mógł zwracać migawki WebP na żądanie. Możliwości są praktycznie nieograniczone.
 
 Masz pytania dotyczące **jak konwertować html** w środowisku chmurowym lub potrzebujesz porady w zakresie skalowania tego rozwiązania dla tysięcy stron? Dodaj komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 將 HTML 轉換為 PDF（C#）– HTML 字串轉 PDF 指南
 url: /zh-hant/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為 PDF – 完整教學
 
 有沒有曾經需要從字串 **渲染 HTML 為 PDF**，但又不想觸及檔案系統？你並不孤單。在許多微服務或無伺服器的情境下，你必須產生 **不會產生實體檔案** 的 PDF，而這時 **自訂資源處理程式** 就能救命。
@@ -269,8 +265,3 @@ Debug PDF saved as debug_output.pdf
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [在 .NET 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [在 .NET 中使用 Aspose.HTML 轉換 SVG 為 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

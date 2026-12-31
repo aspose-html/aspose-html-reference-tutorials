@@ -51,10 +51,6 @@ title: Generování html z markdown – průvodce pro Java s výstupem PDF
 url: /cs/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generovat HTML z Markdown – Java průvodce s výstupem PDF
 
 Pokud potřebujete **generate html from markdown** uvnitř Java aplikace a zároveň vytvořit tisknutelný PDF, jste na správném místě. Převod souborů README, technických specifikací nebo návrhů blogů na web‑připravené stránky a PDF dokumenty je běžnou požadavkou v dokumentačních pipelinech, CI/CD reportingu a automatizovaném publikování. Tento tutoriál vás provede kompletním, připraveným řešením, které používá Aspose.HTML for Java k načtení souboru `.md`, vytvoření souboru `.html` a následnému vytvoření odpovídajícího `.pdf`. Žádné externí skripty, žádné hacky v příkazové řádce — pouze čistý Java kód, který můžete vložit do libovolného Maven nebo Gradle projektu.
@@ -270,20 +266,12 @@ Probrali jsme vše, co potřebujete k **generate html from markdown** a **create
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-19  
+**Testováno s:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [How To Generate Pdf From Markdown In Java Step By Step Guide](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create Pdf From Html In Java Complete Step By Step Guide](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

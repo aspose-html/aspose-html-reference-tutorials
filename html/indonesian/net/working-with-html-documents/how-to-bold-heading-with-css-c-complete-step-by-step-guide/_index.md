@@ -24,10 +24,6 @@ title: Cara Membuat Heading Tebal dengan CSS & C# – Panduan Langkah demi Langk
 url: /id/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Heading Tebal – Panduan Lengkap untuk CSS & C#
 
 Pernah bertanya-tanya **cara membuat heading tebal** di halaman web tanpa harus menyelami dokumen yang tak berujung? Anda bukan satu-satunya. Kebanyakan pengembang mengalami masalah ini ketika mereka membutuhkan penyesuaian visual cepat, terutama saat mereka menggabungkan HTML, CSS, dan sedikit C# untuk mengendalikan UI.  
@@ -287,8 +283,3 @@ Tebal dan miring adalah isyarat visual, bukan semantik. Untuk pembaca layar, per
 ## Kesimpulan
 
 Kami telah membahas semua yang perlu Anda ketahui tentang **cara membuat heading tebal** dan **cara menerapkan miring**, plus trik untuk **menerapkan tebal dan miring** bersamaan serta **mengatur berat font heading** secara programatik dari C#. Dengan menggunakan halaman HTML kecil, host WinForms WebView2, dan beberapa panggilan `ExecuteScriptAsync`, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

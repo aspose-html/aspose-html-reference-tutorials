@@ -22,10 +22,6 @@ title: Java에서 HTML을 PDF로 변환할 때 JavaScript를 활성화하는 방
 url: /ko/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 변환할 때 JavaScript 활성화 방법
 
 Ever wondered **how to enable javascript** during an HTML‑to‑PDF conversion? Maybe you tried to render a dashboard, but the charts stayed blank because the page’s scripts never ran. That’s a common snag—JavaScript is off by default for security, so dynamic content gets lost.  
@@ -147,8 +143,3 @@ A: 물론 가능합니다. 각 변환 호출 전에 `loadOptions.setScriptTimeou
 ---
 
 ![Aspose HTML to PDF 변환에서 JavaScript 활성화 방법](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

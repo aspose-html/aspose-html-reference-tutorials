@@ -25,10 +25,6 @@ title: Aspose HTML'de Özel Kaynak İşleyicisi – Akışa Kaydetme Kılavuzu
 url: /tr/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Kaynak İşleyici – Aspose HTML ile HTML Çıktısını Yakalama
 
 Hiç **custom resource handler**'a ihtiyacınız oldu mu, Aspose HTML bir dönüşüm sırasında yazdığı her dosyayı yakalamak için? Belki HTML, resimleri veya CSS'i doğrudan diske yazmak yerine belleğe yönlendirmek istediniz. Bu, durum bilgisiz kalması gereken bir web‑servis oluştururken ya da sadece **save HTML to stream** yapmak ve daha sonra işlemek istediğinizde çok yaygın bir senaryodur.
@@ -263,8 +259,3 @@ Sonraki adımda şunları keşfedebilirsiniz:
 - **Streaming directly to an HTTP response** in ASP.NET Core (anında indirme için doğrudan HTTP yanıtına akıtma).
 
 Bunları deneyin, ve gerçek dünyadaki senaryolarda özelleştirilmiş bir **custom resource handler**'ın ne kadar güçlü olabileceğini göreceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

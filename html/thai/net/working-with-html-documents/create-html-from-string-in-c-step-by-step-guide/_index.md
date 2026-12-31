@@ -22,10 +22,6 @@ title: สร้าง HTML จากสตริงใน C# – คู่ม�
 url: /th/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTML จากสตริงใน C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้อง **สร้าง HTML จากสตริง** ในแอป .NET แล้วไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องสร้างหน้าเว็บแบบไดนามิก, เนื้อหาอีเมล, หรือมาร์กอัปที่พร้อมแปลงเป็น PDF แบบเรียลไทม์ ข่าวดีคือ ด้วย Aspose.HTML คุณสามารถแปลงสตริงดิบให้เป็นเอกสาร HTML ที่สมบูรณ์, กำหนดวิธีการบันทึกได้อย่างแม่นยำ, และแม้กระทั่งส่งผลลัพธ์ตรงไปยัง MemoryStream ได้ ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด—**วิธีบันทึก HTML**, **แปลง HTML เป็นสตรีม**, และเชื่อมต่อ **ตัวจัดการทรัพยากรแบบกำหนดเอง** ด้วย `HtmlSaveOptions`.
@@ -40,8 +36,6 @@ url: /th/net/working-with-html-documents/create-html-from-string-in-c-step-by-st
 - Visual Studio, Rider, หรือเครื่องมือแก้ไขที่คุณชอบ
 
 เท่านี้แค่นั้น ไม่ต้องบริการเสริม, ไม่ต้องไฟล์ภายนอก, มีแค่โค้ด
-
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
 
 ## ขั้นตอนที่ 1 – ตั้งค่าโปรเจกต์และติดตั้ง Aspose.HTML
 
@@ -215,8 +209,3 @@ A: มี ตั้งค่า `saveOptions.EmbeddedResources = true;` เพ�
 ### TL;DR
 
 ตอนนี้คุณรู้วิธี **สร้าง HTML จากสตริง** ใน C#, ควบคุม **วิธีบันทึก HTML**, **แปลง HTML เป็นสตรีม**, และเชื่อมต่อ **ตัวจัดการทรัพยากรแบบกำหนดเอง** ผ่าน `Aspose.HtmlSaving.HtmlSaveOptions` โค้ดพร้อมรัน, คำอธิบายครอบคลุมทั้ง *what* และ *why*, พร้อมเคล็ดลับสำหรับกรณีใช้งานจริง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

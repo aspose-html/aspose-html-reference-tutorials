@@ -24,10 +24,6 @@ title: Vytvořte PNG z HTML v C# – Vykreslete HTML do PNG
 url: /cs/net/generate-jpg-and-png-images/create-png-from-html-in-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z HTML v C# – Renderování HTML do PNG
 
 Už jste někdy potřebovali **vytvořit PNG z HTML** v .NET aplikaci? Nejste sami – převod HTML úryvků na ostré PNG obrázky je běžný úkol pro reporty, generování náhledů nebo náhledy e‑mailů. V tomto tutoriálu projdeme celý proces, od instalace knihovny až po vykreslení finálního obrázku, takže **renderovat HTML do PNG** můžete pomocí několika řádků kódu.
@@ -213,10 +209,3 @@ Nyní přesně víte, jak **vytvořit PNG z HTML** v C# pomocí Aspose.Html. Od 
 Dále můžete zkoumat přidání vlastních fontů, generování více‑stránkových PDF ze stejného HTML nebo integraci této logiky do ASP.NET Core API, které bude na požádání poskytovat PNG. Možnosti jsou neomezené a základ, který jste si zde vytvořili, vám dobře poslouží.
 
 Máte další otázky? Zanechte komentář, pohrávejte si s možnostmi a šťastné programování! 
-
-![vytvořit png z html příklad](placeholder-image.png "vytvořit png z html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Απόδοση HTML σε PDF και Συμπίεση – Πλήρης Ο�
 url: /el/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PDF και Συμπίεση – Πλήρης Οδηγός C# 
 
 Έχετε ποτέ χρειαστεί να **αποδώσετε HTML σε PDF** άμεσα και στη συνέχεια να στείλετε το αρχείο σε έναν πελάτη ως ένα ενιαίο αρχείο; Ίσως δημιουργείτε μια υπηρεσία αναφορών που αντλεί μια ζωντανή ιστοσελίδα, τη μετατρέπει σε PDF και αποθηκεύει το αποτέλεσμα σε zip για εύκολη λήψη. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό—απόδοση μιας απομακρυσμένης ιστοσελίδας σε PDF, και στη συνέχεια **συμπίεση του PDF σε zip** χωρίς ποτέ να αγγίξουμε το δίσκο.
@@ -228,8 +224,3 @@ class Program
 ## Συμπεράσματα
 
 Μόλις σας δείξαμε πώς να **αποδώσετε HTML σε PDF**, **μετατρέψετε URL σε PDF**, **δημιουργήσετε PDF από ιστοσελίδα**, και τελικά **συμπιέσετε αρχείο PDF**—όλα σε μια καθαρή, εν‑μνήμη διαδικασία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

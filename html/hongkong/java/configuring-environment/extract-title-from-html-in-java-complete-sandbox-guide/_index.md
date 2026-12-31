@@ -20,10 +20,6 @@ title: 在 Java 中從 HTML 提取標題 – 完整沙盒指南
 url: /zh-hant/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 HTML 提取標題 – 完整沙盒指南
 
 有沒有曾經需要 **從 HTML 提取標題**，但不確定如何安全地執行頁面？  
@@ -36,8 +32,6 @@ url: /zh-hant/java/configuring-environment/extract-title-from-html-in-java-compl
 > - 使用 Aspose HTML **在 Java 中載入 HTML 文件** 的完整步驟。  
 > - 如何 **設定腳本逾時**，讓惡意腳本不會卡住你的應用程式。  
 > - 如何在腳本執行完畢（或逾時）後讀取產生的 `<title>` 標籤。
-
-![從 HTML 提取標題的沙盒](image-placeholder.png "使用 Java 沙盒從 HTML 提取標題")
 
 ## 概覽：為何在提取 HTML 標題時需要沙盒
 
@@ -193,8 +187,3 @@ sandbox 預設會阻止所有網路請求，這些腳本將不會執行。若真
 若遇到奇怪的情況，歡迎留言或參考 Aspose HTML for Java 官方文件——裡面有大量處理 frames、SVG 等情境的範例。
 
 祝開發順利，願你的標題永遠精準無誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

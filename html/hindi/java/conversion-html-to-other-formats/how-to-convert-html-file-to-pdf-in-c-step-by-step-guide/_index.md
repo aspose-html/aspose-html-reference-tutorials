@@ -57,10 +57,6 @@ title: C# में HTML फ़ाइल को PDF में कैसे ब�
 url: /hi/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML फ़ाइल को PDF में कैसे बदलें – पूर्ण प्रोग्रामिंग मार्गदर्शिका
 
 क्या आप कभी सोचते थे कि **HTML फ़ाइल को PDF में कैसे बदलें** C# का उपयोग करके बिना सिरदर्द के? आप अकेले नहीं हैं। चाहे आप रिपोर्ट जेनरेटर, इनवॉइस इंजन, या स्थैतिक‑साइट एक्सपोर्टर बना रहे हों, HTML को एक पॉलिश्ड PDF में बदलना अक्सर आवश्यक होता है।
@@ -299,7 +295,7 @@ class Program
                 PreserveHyperlinks = true,
                 RenderPrintMedia = true,
                 BaseUri = new Uri(sourceFolder + Path.DirectorySeparatorChar),
-
+```
 
 ## अब आप क्या सीखें?
 
@@ -308,8 +304,3 @@ class Program
 - [Aspose.HTML के साथ .NET में HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML के साथ .NET में EPUB को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

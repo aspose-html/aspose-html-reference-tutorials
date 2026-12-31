@@ -25,10 +25,6 @@ title: Extrahujte CSS z HTML v Javě – průvodce krok za krokem
 url: /cs/java/css-html-form-editing/extract-css-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat CSS z HTML v Javě – Kompletní tutoriál
 
 Už jste někdy potřebovali **extrahovat CSS z HTML** při psaní Java kódu? Extrahování CSS z HTML může připomínat hledání jehly v kupce sena, zejména když potřebujete i konečné vypočítané hodnoty po provedení kaskády. Dobrou zprávou je, že s Aspose.HTML to můžete udělat během několika řádků, pomocí známé syntaxe `query selector java` a jednoduchých getterů vlastností.  
@@ -268,8 +264,3 @@ Pokud by odstavec neměl explicitní `font-weight`, pomocná metoda by vytiskla 
 ## Závěr
 
 Nyní už víte, jak **extrahovat CSS z HTML** v Javě pomocí Aspose.HTML, využívajíc `query selector java` k určení prvků a následně voláním `get css property java` na *specifikovaném* i 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Comment créer du markdown à partir de HTML à l'aide d'un script simple
 url: /fr/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer du markdown à partir de HTML avec un script simple
 
 Si vous devez **créer du markdown à partir de HTML**, ce guide vous fournit une solution complète, prête à l’emploi. Que vous documentiez un site statique, migriez des articles de blog ou automatisiez des pipelines de contenu, vous verrez exactement comment convertir du HTML en markdown en seulement trois lignes de code.
@@ -50,7 +46,7 @@ Le processus fonctionne avec n’importe quel fichier HTML standard et produit u
 Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8+ installé (le script utilise le package `aspose.html`, mais toute bibliothèque avec une API similaire fonctionne).
-* Le package `aspose.html` installé : `pip install aspose-html`.
+* Le package `aspose.html` installé : `pip install aspose-html-net`.
 * Un fichier HTML que vous souhaitez transformer, par ex. `article.html` dans un dossier que vous pouvez référencer.
 
 > **Astuce :** Si vous préférez un environnement virtuel, créez‑en un avec `python -m venv venv` et activez‑le avant d’installer le package.
@@ -64,7 +60,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Cela crée un environnement isolé afin que le **script de conversion HTML en markdown** n’interfère pas avec d’autres projets. Après l’installation, vous êtes prêt à écrire le code de conversion.
@@ -194,8 +190,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en Markdown avec Aspose.HTML pour Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML en Markdown en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convertir markdown en html – Guide Java avec sortie PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

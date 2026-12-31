@@ -51,10 +51,6 @@ title: Create bold italic font in C# – step‑by‑step guide
 url: /net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create bold italic font in C# – step‑by‑step guide
 
 If you need to **create bold italic font** in C#, this guide shows you exactly how to do it. You’ll see a complete, runnable example that also demonstrates how to **create font in C#** using the standard .NET `Font` class.
@@ -244,17 +240,10 @@ Next, you might explore:
 
 Feel free to experiment with different families, sizes, and style combinations. If you run into issues, revisit the “Common pitfalls” table or check the official [.NET documentation for System.Drawing.Font](https://learn.microsoft.com/dotnet/api/system.drawing.font). Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

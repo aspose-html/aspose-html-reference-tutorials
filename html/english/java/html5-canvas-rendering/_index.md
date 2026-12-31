@@ -8,10 +8,6 @@ url: /java/html5-canvas-rendering/
 date: 2026-02-17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose.HTML for Java: HTML5 Canvas Rendering
 
 ## Introduction
@@ -80,9 +76,3 @@ A: A commercial license is required for production deployments, including cloud 
 **Last Updated:** 2026-02-17  
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

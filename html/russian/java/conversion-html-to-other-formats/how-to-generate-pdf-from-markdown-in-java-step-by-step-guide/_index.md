@@ -53,10 +53,6 @@ title: Как создать pdf из markdown в Java – полный учеб
 url: /ru/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF из markdown в Java — полное руководство
 
 Если вам нужно **создать PDF из markdown** без использования сторонних инструментов, вы попали по адресу. Многие разработчики Java получают документацию, отчёты или файлы README в формате markdown и должны предоставить отшлифованный PDF заинтересованным сторонам. Aspose.HTML for Java делает эту конверсию бесшовной: он парсит markdown, генерирует чистый HTML, а затем создаёт PDF с титульной страницой, полученной из необязательного front‑matter — всё это на чистом Java‑коде.
@@ -305,7 +301,6 @@ We’ve demonstrated **how to create pdf from markdown** using Aspose.HTML for J
 
 *Счастливого кодинга!*
 
-![пример генерации pdf](https://example.com/images/pdf-generation-diagram.png "Диаграмма, показывающая поток markdown → HTML → PDF")
 [пример генерации pdf](https://example.com/images/pdf-generation-diagram.png "Диаграмма, показывающая поток markdown → HTML → PDF")
 
 ## Часто задаваемые вопросы
@@ -336,10 +331,3 @@ A: Да — используйте `PdfSaveOptions.setEmbedFonts(true)` и ук�
 - [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Как конвертировать HTML в PDF Java — Используя Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Конвертация HTML в PDF Java — Настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

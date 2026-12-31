@@ -25,10 +25,6 @@ title: Comment zipper du HTML en C# – guide du gestionnaire de ressources pers
 url: /fr/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment zipper du HTML en C# – guide du gestionnaire de ressources personnalisé
 
 Vous vous êtes déjà demandé **comment zipper du HTML** directement depuis votre code C# sans d'abord copier les fichiers sur le disque ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent empaqueter une page HTML avec son CSS, ses images et ses polices pour une distribution hors ligne, et ils finissent par écrire du code de système de fichiers ad‑hoc qui devient rapidement un cauchemar de maintenance.
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Variations courantes et cas limites
 
 | Scénario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

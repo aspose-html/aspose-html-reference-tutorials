@@ -33,10 +33,6 @@ title: Hur man skapar alternativ för resurshantering med Python
 url: /sv/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar resurshanteringsalternativ med Python
 
 Om du behöver **skapa resurshanteringsalternativ** för en Markdown-export, ger den här guiden en komplett lösning. Du kommer att se exakt **hur man ställer in max hanteringsdjup** så att nästlade resurser slutar bearbetas efter önskad nivå.
@@ -184,8 +180,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Hur man zippar HTML i C# – Handledning för anpassad resurshanterare](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [Hur man skapar anpassad schemahanterare med Aspose.HTML för Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

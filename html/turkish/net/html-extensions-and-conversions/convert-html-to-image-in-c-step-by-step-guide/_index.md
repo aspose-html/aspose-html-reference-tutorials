@@ -50,10 +50,6 @@ title: C#'ta HTML'yi Görsele Dönüştür – Adım Adım Kılavuz
 url: /tr/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Görsele Dönüştürme C#'ta – Tam Kılavuz
 
 Hiç **HTML'yi görsele dönüştürmek** isteyip, hangi kütüphanenin piksel‑tam sonuçlar vereceğinden emin olamadınız mı? Tek başınıza değilsiniz. İster bir küçük resim hizmeti oluşturuyor olun, bir web sayfasını arşivliyor olun ya da sosyal medya ön izlemeleri üretiyor olun, canlı bir siteyi PNG'ye dönüştürmek araç kutunuzda bulunması gereken kullanışlı bir hiledir.
@@ -288,16 +284,8 @@ Bir sonraki meydan okumaya hazır mısınız? Tam ekran ekran görüntüsü alma
 
 Bir sorunla karşılaşırsanız ya da paylaşmak istediğiniz ilginç bir kullanım senaryonuz varsa, aşağıya yorum bırakın. Mutlu kodlamalar!  
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
-
 ## İlgili Öğreticiler
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

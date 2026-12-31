@@ -54,10 +54,6 @@ title: 'Wie man Links exportiert: HTML in Markdown mit Aspose.Words konvertieren
 url: /de/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Links exportiert: HTML in Markdown konvertieren mit Aspose.Words
 
 Haben Sie sich jemals gefragt, **wie man Links** von einer HTML‑Seite exportiert, ohne einen eigenen Parser zu schreiben? Sie sind nicht allein. Viele Entwickler müssen Web‑Inhalte in sauberes Markdown umwandeln, wollen dabei jedoch nur die Hyperlinks und den Absatztext – nichts weiter. In diesem Tutorial zeigen wir Ihnen genau das, mit Aspose.Words für Python. Am Ende kennen Sie die **html to markdown**‑Konvertierung, wie man **extract links from html** durchführt und den kompletten **convert document to markdown**‑Workflow.
@@ -262,8 +258,6 @@ Jedes dieser Themen folgt einem ähnlichen Muster: laden, Optionen konfigurieren
 
 ---
 
-![Diagramm, das zeigt, wie HTML geladen, nach Links und Absätzen gefiltert und als Markdown gespeichert wird – veranschaulicht, wie man Links exportiert](https://example.com/diagram.png "Diagramm zum Exportieren von Links von HTML nach Markdown")
-
 *Bild‑Alt‑Text:* **Diagramm zum Exportieren von Links**
 
 ---
@@ -281,8 +275,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML in Markdown konvertieren in Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML in Markdown konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

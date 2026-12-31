@@ -58,10 +58,6 @@ title: Převod HTML na Markdown a uložení souboru Markdown v Pythonu
 url: /cs/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown a uložení souboru markdown v Pythonu
 
 Pokud potřebujete **převést HTML na markdown**, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte přesně, jak povolit zpracování externích zdrojů a jak **uložit soubor markdown** bez opuštění vašeho Python prostředí. Ať už migrujete blog, generujete dokumentaci nebo budujete pipeline pro statické stránky, níže uvedené kroky pokrývají celý workflow **html to markdown python**.
@@ -82,7 +78,7 @@ Není vyžadována žádná předchozí znalost Aspose.HTML – stačí funkčn�
 Než začnete, ujistěte se, že máte:
 
 * Python 3.8 nebo novější nainstalovaný  
-* Přístup k internetu pro stažení balíčku Aspose.HTML (`pip install aspose-html`)  
+* Přístup k internetu pro stažení balíčku Aspose.HTML (`pip install aspose-html-net`)  
 * HTML soubor, který chcete převést (např. `sample.html`)  
 
 Pokud plánujete zpracovávat mnoho souborů, zvažte zabalení kódu do funkce nebo CLI skriptu – tento průvodce se zaměřuje na jediný převod pro přehlednost.
@@ -94,7 +90,7 @@ Pokud plánujete zpracovávat mnoho souborů, zvažte zabalení kódu do funkce 
 API pro převod se nachází v balíčku `aspose.html`. Nainstalujte jej jednou a poté importujte třídy, které budete používat.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown – krok za krokem Python průvodce](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [Převod HTML na Markdown s Pythonem – kompletní průvodce](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [Převod HTML na Markdown v Pythonu – uložení HTML jako Markdown s Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

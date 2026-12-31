@@ -52,10 +52,6 @@ title: Преобразовать docx в markdown с выборочными ф�
 url: /ru/python/general/convert-docx-to-markdown-with-selective-features-using-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование docx в markdown с выборочными функциями с помощью Python
 
 Если вам нужно **преобразовать docx в markdown**, сохраняя только определённые элементы, такие как ссылки и абзацы, это руководство покажет, как это сделать. Вы увидите полностью готовый, исполняемый скрипт, который **экспортирует word как markdown** с помощью Aspose.Words for Python и объясняет, почему каждый параметр важен.
@@ -220,8 +216,3 @@ options.features = [
 
 - [Markdown в HTML Java — преобразование с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Преобразование Markdown в PDF на Java — полное руководство](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

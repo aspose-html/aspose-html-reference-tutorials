@@ -46,10 +46,6 @@ title: Znajdź element po id w Pythonie – Kompletny przewodnik po modyfikacji 
 url: /pl/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # znajdź element po id w Python – Kompletny przewodnik modyfikacji HTML
 
 Kiedykolwiek potrzebowałeś **znaleźć element po id** w pliku HTML i natychmiast zaktualizować tytuł strony? Nie jesteś sam. Niezależnie od tego, czy automatyzujesz migrację statycznej witryny, czy dopracowujesz szablon przed wdrożeniem, możliwość **zmiany tytułu html** programowo oszczędza godziny ręcznego kopiowania‑wklejania.
@@ -266,19 +262,10 @@ Co dalej? Spróbuj zamienić element `title` na tag `<meta>`, albo rozbuduj skry
 
 Masz własny pomysł, którym chcesz się podzielić? zostaw komentarz poniżej i powodzenia w kodowaniu!  
 
-![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
-
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Zapisywanie dokumentu HTML do pliku w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Zaawansowane ładowanie plików dla dokumentów HTML w Aspose.HTML dla Javy](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

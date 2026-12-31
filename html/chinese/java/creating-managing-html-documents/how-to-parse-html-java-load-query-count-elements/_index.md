@@ -20,12 +20,6 @@ title: 如何在 Java 中解析 HTML – 加载、查询和计数元素
 url: /zh/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中解析 HTML – 加载、查询和计数元素
 
 是否曾经想过在需要抓取产品数据或分析网页时，**如何在 Java 中解析 HTML**？你并不是唯一的——开发者经常在读取静态 HTML 文件并提取所需部分时遇到瓶颈。  
@@ -172,8 +166,3 @@ Aspose.HTML 包含容错解析器，会自动修复大多数损坏的标签。�
 如果你觉得本指南有帮助，请点个赞，分享给团队成员，或在下方留下你的使用案例评论。祝你解析愉快！  
 
 ![如何解析 HTML Java 示例](/images/how-to-parse-html-java.png)<!-- alt: 如何解析 html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

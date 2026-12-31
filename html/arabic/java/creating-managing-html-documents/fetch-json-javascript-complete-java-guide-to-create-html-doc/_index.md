@@ -55,10 +55,6 @@ title: جلب JSON جافاسكريبت – الدليل الكامل لجافا
 url: /ar/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – دليل Java الكامل لإنشاء مستند HTML
 
 هل تساءلت يومًا كيف **fetch json javascript** من API عام وتضمين النتيجة مباشرةً في ملف HTML ثابت يتم إنشاؤه بواسطة Java؟ لست الوحيد الذي يحاول حل هذه المشكلة. في العديد من المشاريع—فكر في لوحات التحكم السريعة أو مولدات التقارير الآلية—تحتاج إلى سحب بيانات JSON و **display json html** دون تشغيل خادم ويب كامل.
@@ -311,8 +307,3 @@ public class JsExecution {
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

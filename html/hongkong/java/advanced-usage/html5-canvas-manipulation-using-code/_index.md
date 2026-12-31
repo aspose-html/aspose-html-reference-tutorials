@@ -15,10 +15,6 @@ url: /zh-hant/java/advanced-usage/html5-canvas-manipulation-using-code/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 將 Canvas 匯出為 PDF
 
 在本教學中，您將學習如何使用 Aspose.HTML for Java **export canvas as PDF**，將客戶端的 Canvas 繪圖轉換為高品質的 PDF 文件。HTML5 的 **Canvas** 元素為開發者提供了在瀏覽器內部的強大繪圖表面，而 **Aspose.HTML for Java** 讓您將該 Canvas 內容 **render HTML to PDF** 於伺服器端。您將看到如何建立空的 HTML 文件、加入 Canvas、繪製形狀與文字、套用漸層筆刷，最後將 Canvas 匯出為 PDF 檔案。完成後，您只需幾行 Java 程式碼即可 **export canvas as PDF**。
@@ -182,10 +178,3 @@ A: 可以，您可渲染至記憶體串流，然後直接將 PDF 位元組傳送
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.HTML for Java 24.11（撰寫時的最新版本）  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Tutorial de multihilos en Java: ejecutar tareas en paralelo con un pool 
 url: /es/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de multihilos en java – Ejecución paralela simplificada
 
 ¿Alguna vez te has preguntado cómo **ejecutar tareas en paralelo** en Java sin ahogarte en la gestión de hilos de bajo nivel? En este **java multithreading tutorial** te guiaremos paso a paso: usando un **fixed thread pool java**, imprimiendo el nombre de cada hilo y cerrando limpiamente el **shutdown executorservice** cuando el trabajo haya terminado.  
@@ -39,8 +35,6 @@ Cubrirémos todo lo que necesitas—sin documentación externa, solo código Jav
 > **Prerequisitos**: Java 8+ (el paquete `java.util.concurrent` ha sido estable durante años), un IDE o la simple línea de comandos `javac`/`java`, y una comprensión básica de OOP. No se requieren bibliotecas adicionales más allá del jar Aspose HTML for Java que ya tienes.
 
 ---
-
-![diagrama del tutorial de multihilos en java que muestra un pool de hilos alimentando tareas](https://example.com/images/java-multithreading-tutorial.png "diagrama del tutorial de multihilos en java")
 
 ## java multithreading tutorial – Configura un Fixed Thread Pool
 
@@ -136,8 +130,3 @@ Ahora tienes un sólido **java multithreading tutorial** que demuestra cómo **r
 ¿Qué sigue? Prueba reemplazar `HTMLDocument` por tu propio cliente HTTP, experimenta con diferentes tamaños de pool, o integra un `CompletionService` para recopilar resultados a medida que terminan. También podrías explorar `java.util.concurrent.Flow` para flujos reactivos si necesitas manejo de retropresión más allá de una cola simple.
 
 ¡Feliz codificación, y recuerda: con la estrategia adecuada de thread‑pool, la concurrencia se vuelve un *pan comido*, no una fuente de errores. Si tienes preguntas, no dudes en dejar un comentario—¡siempre estoy dispuesto a charlar sobre concurrencia en Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

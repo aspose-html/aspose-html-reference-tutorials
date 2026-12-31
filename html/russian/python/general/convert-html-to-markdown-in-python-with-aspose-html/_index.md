@@ -32,10 +32,6 @@ title: Конвертировать HTML в Markdown в Python с помощью
 url: /ru/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в Markdown в Python с помощью Aspose.HTML
 
 Когда‑то вам нужно было **преобразовать html в markdown**, но вы не знали, какая библиотека даст тонкий контроль? Вы не одиноки. Будь то парсинг контента для статического генератора сайта или извлечение документации из устаревшей системы, превращение HTML в чистый Markdown — частая боль.
@@ -44,12 +40,10 @@ url: /ru/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 
 ---
 
-![Диаграмма рабочего процесса преобразования html в markdown с использованием Aspose.HTML](https://example.com/convert-html-to-markdown-workflow.png "convert html to markdown workflow")
-
 ## Что понадобится
 
 - Python 3.8+ (код работает на 3.9, 3.10 и новее)
-- пакет `aspose.html` — установите его через `pip install aspose-html`
+- пакет `aspose.html` — установите его через `pip install aspose-html-net`
 - Текстовый редактор или IDE (VS Code, PyCharm или даже старый добрый блокнот)
 
 И всё. Никаких внешних сервисов, никаких громоздких регулярок. Переходим сразу к коду.
@@ -59,7 +53,7 @@ url: /ru/python/general/convert-html-to-markdown-in-python-with-aspose-html/
 Сначала получим библиотеку из PyPI. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 После установки импортируем необходимые классы:
@@ -188,8 +182,3 @@ print(f"✅ Markdown saved to {output_path}")
 - [Преобразование HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Преобразование HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown в HTML Java — конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Python에서 Aspose.HTML을 사용하여 HTML을 PDF로 만들기 – 단
 url: /ko/python/general/create-pdf-from-html-with-aspose-html-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.HTML을 사용하여 HTML을 PDF로 만들기 – 단계별 가이드
 
 If you need to **create PDF from HTML** in a Python project, this tutorial shows you exactly how to do it using the Aspose.HTML library. You’ll get a ready‑to‑run **html to pdf example** that saves an HTML page as a PDF file in just three lines of code.
@@ -83,7 +79,7 @@ We’ll cover everything you need to know: installing the SDK, writing the conve
 Aspose.HTML은 PyPI를 통해 배포되므로 설치는 단일 `pip` 명령으로 이루어집니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경 내에서 명령을 실행하여 종속성을 다른 프로젝트와 격리하세요.
@@ -270,8 +266,3 @@ verify_pdf(output_pdf)
 - [Java에서 HTML을 PDF로 만들기 – 완전한 단계별 가이드](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [C#에서 HTML을 PDF로 만들기 – 완전한 단계별 가이드](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
 - [Aspose.HTML를 사용하여 HTML‑to‑PDF Java용 폰트 구성 방법](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

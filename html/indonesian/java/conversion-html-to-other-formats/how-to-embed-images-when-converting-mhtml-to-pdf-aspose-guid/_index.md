@@ -24,10 +24,6 @@ title: Cara menyematkan gambar saat mengonversi MHTML ke PDF – Panduan Aspose
 url: /id/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan gambar saat mengonversi MHTML ke PDF – Panduan Aspose
 
 Pernah bertanya-tanya **cara menyematkan gambar** selama konversi MHTML‑ke‑PDF dan menjaga file hasil tetap ringan? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika PDF mereka membengkak karena setiap sumber daya—font, skrip, bahkan ikon kecil—dimasukkan ke dalamnya. Kabar baiknya? Dengan Aspose.HTML untuk Java Anda dapat memberi tahu konverter untuk menyematkan **hanya gambar**, meninggalkan yang lainnya sebagai referensi eksternal. Penyesuaian tunggal ini sering kali memangkas ukuran PDF secara dramatis.
@@ -195,8 +191,3 @@ Selanjutnya Anda dapat:
 Apakah Anda membangun layanan pelaporan, pipeline email‑ke‑PDF, atau sekadar merapikan halaman web yang diarsipkan, mengendalikan apa yang disematkan adalah tuas utama untuk kinerja dan biaya. Cobalah, sesuaikan opsi, dan biarkan PDF Anda tetap ramping.
 
 *Selamat coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

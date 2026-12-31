@@ -22,10 +22,6 @@ title: 从HTML创建PDF – C# 步骤指南
 url: /zh/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PDF – C# 步骤指南
 
 是否曾经需要 **从 HTML 创建 PDF**，却不确定哪个库能够提供清晰的排版并完全控制页面尺寸？你并不孤单。在许多网页转文档的流水线中，最大的问题往往是让渲染后的 PDF 与浏览器视图完全一致——尤其是在 Linux 上，hinting（微调）会直接影响文字的清晰度。  
@@ -185,8 +181,3 @@ namespace HtmlToPdfDemo
 有想法想尝试吗？在评论区分享，或在下面的 GitHub gist 提交 Pull Request。祝编码愉快，享受清晰的 PDF！  
 
 ![Create PDF from HTML example](image.png "Create PDF from HTML – rendered output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

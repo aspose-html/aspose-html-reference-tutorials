@@ -83,10 +83,6 @@ title: Dinamikus HTML konvertálása PDF-be Java-ban az Aspose HTML segítségé
 url: /hu/java/conversion-html-to-other-formats/convert-dynamic-html-pdf-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus HTML PDF‑vé konvertálása Java‑ban az Aspose HTML segítségével
 
 Szükséged volt már **dinamikus HTML PDF‑vé konvertálására**, de az oldal, amivel dolgozol, JavaScript‑re támaszkodik a táblázatok, diagramok vagy menük felépítéséhez? Nem vagy egyedül. Sok valós projektben a kapott HTML nem statikus – a szkriptek futnak, a DOM‑csomópontok megjelennek, és csak ezután néz ki az oldal úgy, ahogy elvárod.  
@@ -271,9 +267,9 @@ Ha bármilyen problémába ütköztél vagy van ötleted a fejlesztésre, hagyj 
 
 ![convert dynamic html pdf example](/images/convert-dynamic-html-pdf.png "Screenshot showing a PDF generated from dynamic HTML using Aspose HTML for Java")
 
-**Last Updated:** 2026-10-14  
-**Tested with:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-14  
+**Tesztelve:** Aspose.HTML for Java 23.10  
+**Szerző:** Aspose
 
 ```java
 import com.aspose.html.*;
@@ -325,10 +321,3 @@ mvn compile exec:java -Dexec.mainClass=RunJsBeforeConversion
 - [HTML PDF konvertálás Java – Környezet beállítása az Aspose.HTML-ben](/html/java/configuring-environment/)
 - [Hogyan konvertáljunk HTML‑t PDF‑vé Java‑ban – Az Aspose.HTML for Java használata](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hogyan konvertáljunk HTML‑t PDF‑vé Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

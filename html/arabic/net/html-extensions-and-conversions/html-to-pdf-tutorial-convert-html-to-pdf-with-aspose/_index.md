@@ -22,10 +22,6 @@ title: دليل تحويل HTML إلى PDF – تحويل HTML إلى PDF باس
 url: /ar/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل HTML إلى PDF – تحويل HTML إلى PDF باستخدام Aspose
 
 هل تساءلت يومًا كيف تحول صفحة ويب فوضوية إلى ملف PDF واضح دون أن تمزق شعرك؟ أنت لست وحدك. في هذا **html to pdf tutorial** سنوضح لك بالضبط كيفية **render html as pdf** باستخدام Aspose HTML for .NET، مع تنفيذ JavaScript وتنعيم الحواف حتى يبدو الناتج احترافيًا.
@@ -174,8 +170,6 @@ class Program
 
 **الناتج المتوقع:** ملف اسمه `output.pdf` موجود بجانب `input.html`. افتحه، وسترى تمثيل PDF دقيق للصفحة الأصلية، مع أي محتوى تم إنشاؤه بواسطة JavaScript.
 
-![معاينة مخرجات دليل HTML إلى PDF](https://example.com/preview.png "دليل HTML إلى PDF – نتيجة PDF المُعَرض")
-
 *نص بديل للصورة:* **html to pdf tutorial** معاينة تُظهر صفحة PDF المعروضة.
 
 ## الخلاصة  
@@ -185,8 +179,3 @@ class Program
 ما الخطوة التالية؟ جرّب إمداد المحول بعنوان URL بدلاً من ملف محلي، جرب استعلامات وسائط CSS للطباعة، أو دمج الشيفرة في نقطة نهاية ASP.NET Core حتى يتمكن المستخدمون من تنزيل PDFs مباشرة. السماء هي الحد عندما تجمع بين مرونة Aspose وفهم قوي لخط أنابيب العرض.
 
 هل لديك أسئلة حول الحالات الخاصة، الترخيص، أو الأداء؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

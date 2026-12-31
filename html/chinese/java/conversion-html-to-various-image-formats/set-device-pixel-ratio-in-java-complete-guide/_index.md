@@ -22,10 +22,6 @@ title: 在 Java 中设置设备像素比 – 完整指南
 url: /zh/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置设备像素比 – 完整指南
 
 是否曾想过在 Java 中渲染网页时如何 **set device pixel ratio**？您并非唯一有此需求的开发者。许多开发者需要模拟高 DPI 的移动屏幕，以便截图清晰，尤其是在随后 **save html as image** 用于报告或营销素材时。本教程将通过一个实战示例一步步演示如何实现——同时展示如何 **set custom user agent**、**get page title java**，以及使用 Aspose.HTML **convert html to png**。
@@ -194,8 +190,3 @@ public class SandboxDemo {
 如果您觉得本指南有帮助，建议进一步了解相关主题，如 **PDF generation with Aspose.HTML**、**headless Chrome alternatives** 或 **batch rendering of multiple URLs**。祝编码愉快，愿您的截图始终锐利如刀！
 
 ![在 Java sandbox 中设置设备像素比](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

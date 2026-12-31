@@ -61,10 +61,6 @@ title: Пользовательский обработчик ресурсов в
 url: /ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский обработчик ресурсов в C# – Как создать ZIP из HTML
 
 Когда‑нибудь задумывались, как создать **пользовательский обработчик ресурсов**, который превратит HTML‑документ в аккуратный ZIP‑файл? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно собрать HTML‑страницу вместе с её CSS, изображениями и скриптами для офлайн‑использования. Хорошая новость? С Aspose.HTML это можно сделать всего в несколько строк кода C# — и вы получаете полный контроль над тем, куда помещается каждый ресурс.
@@ -305,8 +301,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

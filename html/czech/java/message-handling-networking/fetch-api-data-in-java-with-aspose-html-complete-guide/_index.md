@@ -47,10 +47,6 @@ title: Načtení dat API v Javě s Aspose.HTML – kompletní průvodce
 url: /cs/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # načtení dat z API v Javě s Aspose.HTML – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **fetch api data** v Javě získat, aniž byste opustili pohodlí svého IDE? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují zavolat vzdálenou službu z HTML stránky vykreslené pomocí Aspose.HTML a poté výsledek přenést zpět do Javy.  
@@ -106,8 +102,6 @@ Nejprve vytvořte minimální HTML soubor, který bude hostovat async funkci. Ne
 ```
 
 Uložte tento soubor na nějaké přístupné místo, např. `C:/temp/async-page.html`. Tato cesta bude použita v Javě.
-
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
 
 *Alt text obrázku: fetch api data example ukazující výstup konzole s počtem hvězd na GitHubu.*
 
@@ -275,8 +269,3 @@ Každý z nich staví na stejných základních myšlenkách: **execute async ja
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

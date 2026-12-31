@@ -23,10 +23,6 @@ title: Come zippare HTML con Aspose.HTML – Guida passo passo
 url: /it/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come comprimere HTML con Aspose.HTML – Guida passo‑passo
 
 Ti sei mai chiesto **come comprimere HTML** senza dover ricorrere a uno strumento da riga di comando o scrivere una montagna di codice boiler‑plate? Non sei l'unico. Molti sviluppatori hanno bisogno di raggruppare una pagina HTML insieme alle sue immagini, CSS e script per poterla distribuire come un unico archivio—pensa a un pacchetto web portatile che puoi inviare via email o archiviare nel cloud.
@@ -154,8 +150,6 @@ Quando questo blocco termina, `output.zip` conterrà:
 - `sample.html` (il documento principale)
 - Tutte le immagini, i file CSS, i file JavaScript, ecc. di riferimento, mantenendo la loro gerarchia di cartelle.
 
-![esempio di come comprimere html](https://example.com/placeholder.png "esempio di come comprimere html")
-
 *L'immagine sopra illustra la struttura delle cartelle all'interno del ZIP generato.*
 
 ---
@@ -199,8 +193,3 @@ Se manca qualche risorsa, assicurati che l'HTML originale utilizzi percorsi rela
 | **I nomi file Unicode si rompono** | I caratteri non ASCII non vengono codificati correttamente. | Assicurati che il progetto usi UTF‑8 e imposta `entry.NameEncoding = Encoding.UTF8`. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

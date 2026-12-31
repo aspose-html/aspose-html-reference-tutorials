@@ -20,10 +20,6 @@ title: JavaでHTMLをクエリする方法 – HTMLの読み込み、CSSセレ�
 url: /ja/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをクエリする方法 – フル機能チュートリアル
 
 ローカルファイルからプレーンなJavaで **how to query html** を実行したことがありますか？価格ウォッチャーやコンテンツスクレイパーを作成しているか、あるいは電子書籍から章タイトルを取得したいだけかもしれません。私の経験では、最大のハードルはライブラリではなく、ロード、セレクト、データ抽出の適切な組み合わせを見つけることです。
@@ -163,8 +159,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## ボーナス: ビジュアル概要 (画像)
 
-![ロード → CSSセレクタ → XPath抽出 を示す how to query html 図](https://example.com/images/query-html-diagram.png "how to query html 図")
-
 *Altテキストには主要キーワードが含まれており、画像のSEO要件を満たしています。*
 
 ## 結論
@@ -180,8 +174,3 @@ Java で Aspose.HTML を使用した **how to query html** の手順を解説し
 * JavaScript 実行が必要な動的ページに対して **Selenium と組み合わせ**。
 
 コーディングを楽しんで、HTML クエリが常に必要なデータを返すことを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

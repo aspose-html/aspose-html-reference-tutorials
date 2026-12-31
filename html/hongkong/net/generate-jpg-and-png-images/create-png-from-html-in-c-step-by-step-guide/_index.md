@@ -22,10 +22,6 @@ title: 使用 C# 從 HTML 產生 PNG – 步驟指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 HTML 建立 PNG – 完整程式教學
 
 是否曾經需要在 .NET 應用程式中 **從 HTML 建立 PNG**，卻不知從何下手？你並不孤單——許多開發者在嘗試將網頁轉成位圖（用於電子郵件、報表或縮圖）時，都會卡在這裡。好消息是，只要使用 Aspose.HTML，您只需幾行程式碼即可將 HTML 渲染成 PNG，且能取得高品質的抗鋸齒與文字微調（text hinting）效果。
@@ -50,8 +46,6 @@ dotnet add package Aspose.HTML
 ```
 
 就這樣——不需要額外的原生二進位檔或系統層級安裝。
-
-![從 HTML 產生的 PNG 圖片 – create png from html](placeholder.png "從 HTML 產生的 PNG 圖片 – create png from html")
 
 *(alt text: “從 HTML 產生的 PNG 圖片 – create png from html”)*
 
@@ -187,8 +181,3 @@ class Program
 - **Save HTML as PNG**，保留透明度以供覆蓋圖層使用。
 
 以上變形皆基於相同核心程式碼，您可以快速調整。若遇到資源載入失敗或記憶體激增等問題，請回顧上表的例外處理方式。祝渲染順利，讓您的 PNG 永遠保持像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

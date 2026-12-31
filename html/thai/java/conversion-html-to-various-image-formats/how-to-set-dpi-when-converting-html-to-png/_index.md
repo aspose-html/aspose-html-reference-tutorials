@@ -23,10 +23,6 @@ title: วิธีตั้งค่า DPI เมื่อแปลง HTML �
 url: /th/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า DPI เมื่อแปลง HTML เป็น PNG
 
 เคยสงสัย **วิธีตั้งค่า DPI** สำหรับภาพเรสเตอร์ที่คุณสร้างจากหน้าเว็บหรือไม่? บางทีคุณอาจกำลังสร้างเครื่องมือรายงาน, บริการรูปย่อ, หรือสายงานสินค้าพร้อมพิมพ์—สถานการณ์เหล่านี้มักเริ่มต้นด้วยเอกสาร HTML ที่ต้องแปลงเป็น PNG ความละเอียดสูง.  
@@ -59,8 +55,6 @@ url: /th/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-conve
 ---
 
 ## วิธีตั้งค่า DPI สำหรับการแปลง HTML เป็น PNG
-
-![แผนภาพแสดงการตั้งค่า DPI ในโค้ด – วิธีตั้งค่า dpi เมื่อแปลง HTML เป็น PNG](https://example.com/images/dpi-setting.png)
 
 **ขั้นตอนหลัก** ที่ควบคุมความคมของภาพคือคุณสมบัติ `Resolution` ของ `ImageSaveOptions`. ด้านล่างเราจะแบ่งกระบวนการเป็นขั้นตอนย่อย ๆ
 
@@ -198,8 +192,3 @@ for (Path htmlPath : Files.newDirectoryStream(Paths.get("batch_html"))) {
 ขั้นตอนต่อไป? ลองเปลี่ยนรูปแบบ PNG เป็น JPEG เพื่อดูว่าการบีบอัดทำงานร่วมกับ DPI อย่างไร, หรือทดลองประมวลผลเป็นชุดเพื่อ **แปลง HTML เป็น PNG** ในปริมาณมาก. คุณอาจสำรวจการเพิ่มลายน้ำหรือเมตาดาต้าตามต้องการ—ทั้งสองได้รับการสนับสนุนโดย API ที่ครอบคลุมของ Aspose.HTML.
 
 มีสถานการณ์ที่ซับซ้อนที่ไม่ได้กล่าวถึง? แสดงความคิดเห็นมาได้, เราจะหาทางแก้ด้วยกัน. โค้ดให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

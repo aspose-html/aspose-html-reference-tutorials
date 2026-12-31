@@ -25,10 +25,6 @@ title: Applicare lo stile del carattere programmaticamente – Guida rapida C#
 url: /it/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica lo stile del font programmaticamente – Guida rapida C#
 
 Ti è mai capitato di dover **applicare lo stile del font** a un elemento UI ma non sapevi da dove cominciare? Non sei l'unico—la maggior parte degli sviluppatori incappa in questo ostacolo quando si avvicina per la prima volta alla formattazione dinamica del testo. La buona notizia? In pochi minuti saprai esattamente come modificare l'aspetto di un'etichetta, rimuovere la sottolineatura dal testo e impostare il testo in grassetto programmaticamente senza dover cercare tra infinite documentazioni.
@@ -232,10 +228,3 @@ Cosa fare dopo? Prova a combinare questo approccio con impostazioni guidate dall
 Se hai trovato utile questo **tutorial di formattazione del testo**, sentiti libero di lasciare un commento o condividere le tue varianti. Buona programmazione, e che la tua UI abbia sempre l'aspetto esattamente come lo desideri! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

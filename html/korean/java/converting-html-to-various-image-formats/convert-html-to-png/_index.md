@@ -39,10 +39,6 @@ url: /ko/java/converting-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTML to Image: Aspose.HTML를 사용하여 HTML을 PNG로 변환
 
 현대 Java 웹 서비스에서는 **java html to image** 변환이 자주 필요합니다—섬네일 생성기 구축, 웹 페이지 아카이빙, 이메일용 그래픽 제작 등 다양한 경우에 사용됩니다. Aspose.HTML for Java는 순수 Java 기반의 고충실도 엔진을 제공하여 브라우저 없이도 모든 HTML 문서를 렌더링하고 직접 PNG 이미지로 내보낼 수 있습니다. 이 튜토리얼에서는 변환을 수행하는 정확한 방법, 조정 가능한 옵션 및 일반적인 함정을 피하는 방법을 살펴봅니다.
@@ -71,62 +67,50 @@ Load your HTML with `HTMLDocument` and call `document.save("output.png", ImageSa
 
 ### 패키지 가져오기
 `HTMLDocument`, `ImageSaveOptions`, `ImageFormat` 클래스는 변환 API의 핵심입니다. `HTMLDocument`는 메모리 내에서 단일 HTML 파일을 나타내는 Aspose.HTML의 최상위 객체입니다. `ImageSaveOptions`는 형식 및 해상도와 같은 렌더링된 이미지를 저장하기 위한 매개변수를 정의합니다. `ImageFormat`은 PNG 및 JPEG와 같은 지원되는 이미지 포맷을 열거합니다. `Converter`는 실제 HTML‑to‑image 변환을 수행하는 정적 메서드를 제공합니다.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### HTML 콘텐츠 준비
 원시 HTML을 제공하거나 파일에서 읽거나 실시간 URL을 지정할 수 있습니다. 이 예제에서는 명확성을 위해 간단한 HTML 문자열을 `document.html`에 기록합니다.  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### HTML을 파일에 저장 (선택 사항)
 `java.io.FileWriter`는 스트림을 사용하여 문자 데이터를 파일에 씁니다.  
 HTML을 파일에 지속하면 렌더링 문제를 디버깅하기가 더 쉬워집니다.  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
 ```
-```
 
 ### HTML 문서 초기화
 `HTMLDocument`는 렌더링을 위해 HTML 파일을 로드하고 구문 분석합니다.  
 방금 저장한 파일에서 `HTMLDocument` 인스턴스를 생성합니다. 이 객체는 마크업을 파싱하고 DOM을 구축하며 렌더링을 위한 리소스를 준비합니다.  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### HTML을 PNG로 변환
 `ImageSaveOptions`는 형식 및 DPI와 같은 출력 이미지 속성을 구성합니다. `Converter`는 `HTMLDocument`를 지정된 이미지 파일로 변환합니다.  
 `ImageSaveOptions`를 구성하십시오 – DPI, 배경 색상 및 출력 형식을 설정할 수 있습니다. 그런 다음 PNG 옵션으로 `document.save`를 호출합니다.  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
-```
 ```
 
 ### 정리
 `dispose()`는 `HTMLDocument` 인스턴스가 보유한 네이티브 리소스를 해제합니다.  
 `HTMLDocument`를 폐기하여 네이티브 리소스를 해제하고 열린 스트림을 닫습니다.  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 축하합니다! 이제 **java html to image** 변환이 Java 애플리케이션에서 작동합니다. 생성된 PNG는 저장하거나 HTTP를 통해 전송하거나 보고서에 삽입할 수 있습니다.
@@ -163,13 +147,7 @@ A: 파일 목록을 반복하면서 각 변환에 동일한 `ImageSaveOptions` �
 **테스트 환경:** Aspose.HTML for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 - [HTML to Image Java – Aspose.HTML를 사용하여 HTML을 TIFF로 변환](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Aspose Html와 함께하는 HTML을 WebP로 변환하는 완전한 Java 가이드](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [HTML을 다양한 이미지 포맷으로 변환](/html/java/converting-html-to-various-image-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

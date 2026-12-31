@@ -24,10 +24,6 @@ title: Kép létrehozása HTML‑ből az Aspose.HTML‑el – Teljes lépésről
 url: /hu/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép létrehozása HTML-ből az Aspose.HTML segítségével – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **create image from HTML**-re, de nem tudtad, melyik könyvtár tudja ezt böngészőmotor nélkül? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor egy weboldal apró pillanatképét szeretné PDF jelentésbe, e‑mailbe vagy asztali widgetbe beágyazni.  
@@ -268,8 +264,3 @@ Ha hasznosnak találtad ezt az útmutatót, csillagozd a GitHub‑on, oszd meg a
 ---
 
 ![Screenshot of the generated StyledSpan.png showing bold‑italic text](/images/styled-span.png "create image from html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

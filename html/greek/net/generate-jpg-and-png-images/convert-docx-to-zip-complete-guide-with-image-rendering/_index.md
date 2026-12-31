@@ -51,10 +51,6 @@ title: Μετατροπή docx σε zip – Πλήρης Οδηγός με Απ�
 url: /el/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή docx σε zip – Πλήρης Εκπαιδευτική Οδηγία με Εξαγωγή PNG
 
 Έχετε αναρωτηθεί ποτέ πώς να **μετατρέψετε docx σε zip** ενώ ταυτόχρονα λαμβάνετε κάθε σελίδα ως καθαρή εικόνα PNG; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται να πάρουν ένα αρχείο Word, να το συσκευάσουν και στη συνέχεια να αποδώσουν κάθε σελίδα για προεπισκόπηση ή δημιουργία μικρογραφιών—ιδιαίτερα όταν εργάζονται σε διακομιστές Linux όπου η διαλειτουργικότητα του Office δεν είναι επιλογή.
@@ -283,7 +279,6 @@ FontSettings.GetInstance().SetFontsFolder("/usr/share/fonts/truetype", true);
 
 ![παράδειγμα μετατροπής docx σε zip που εμφανίζει έξοδο PNG](/images/convert-docx-to-zip.png "convert docx to zip – rendered PNG pages")
 
-
 ## Τι Θα Μάθεις Στη Σύντομη Μελλοντική Σου;
 
 Τα παρακάτω tutorials καλύπτουν στενά συνδεδεμένα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -291,8 +286,3 @@ FontSettings.GetInstance().SetFontsFolder("/usr/share/fonts/truetype", true);
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

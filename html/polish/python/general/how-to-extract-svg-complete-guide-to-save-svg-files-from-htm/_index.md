@@ -37,10 +37,6 @@ title: Jak wyodrębnić SVG – Kompletny przewodnik, jak zapisać pliki SVG z H
 url: /pl/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić SVG – Kompletny przewodnik po zapisywaniu plików SVG z HTML
 
 Zastanawiałeś się kiedyś, **jak wyodrębnić SVG** ze strony internetowej bez ręcznego kopiowania kodu? Nie jesteś sam. Programiści często muszą wyciągać grafiki wektorowe z dokumentów HTML — czy to w celu stworzenia biblioteki zasobów projektowych, czy do masowego przetwarzania ikon. W tym samouczku pokażemy szybki i niezawodny sposób na **wyodrębnienie SVG z HTML**, zapisanie każdej grafiki jako osobnego pliku oraz konwersję fragmentów SVG w HTML do samodzielnych zasobów.
@@ -275,8 +271,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

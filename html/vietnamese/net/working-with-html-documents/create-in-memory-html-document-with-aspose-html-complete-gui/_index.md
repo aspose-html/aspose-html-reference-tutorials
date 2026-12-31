@@ -66,10 +66,6 @@ title: Tạo tài liệu HTML trong bộ nhớ với Aspose.HTML – Hướng d�
 url: /vi/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài Liệu HTML Trong Bộ Nhớ với Aspose.HTML – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo tài liệu HTML trong bộ nhớ** nhưng không muốn làm bừa bãi đĩa cứng với các tệp tạm thời chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine mẫu email, một công cụ chuyển đổi PDF, hay một trình duyệt không giao diện, việc xử lý HTML hoàn toàn trong bộ nhớ giúp mọi thứ nhanh hơn và gọn gàng hơn. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước **tạo tài liệu HTML trong bộ nhớ** bằng Aspose.HTML cho .NET và sau đó **chuyển đổi HTML sang stream** để bạn có thể truyền trực tiếp vào API khác—không cần I/O tệp.
@@ -249,7 +245,7 @@ namespace InMemoryHtmlDemo
             doc.Save(handler, saveOptions);
 
             //
-
+```
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
@@ -258,8 +254,3 @@ Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan
 - [Bộ Cung Cấp Memory Stream trong .NET với Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Tạo Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Tạo Tài Liệu HTML với Văn Bản Định Dạng và Xuất ra PDF – Hướng Dẫn Toàn Diện](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

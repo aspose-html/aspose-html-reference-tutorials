@@ -51,10 +51,6 @@ title: สร้างตัวจัดการทรัพยากรแบ�
 url: /th/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตัวจัดการทรัพยากรแบบกำหนดเองใน C# สำหรับการโหลด HTML
 
 หากคุณต้องการ **create custom resource handler** สำหรับไฟล์ HTML คำแนะนำนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณจะได้เรียนรู้การดักจับรูปภาพ, CSS, และทรัพยากรอื่น ๆ ขณะโหลดเอกสาร HTML โดยใช้ `HTMLLoadOptions` และสตรีมที่อยู่ในหน่วยความจำ
@@ -293,8 +289,3 @@ All resources processed.
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

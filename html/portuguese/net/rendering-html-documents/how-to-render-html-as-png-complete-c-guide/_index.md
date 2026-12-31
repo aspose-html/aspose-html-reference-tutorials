@@ -24,10 +24,6 @@ title: Como Renderizar HTML como PNG – Guia Completo de C#
 url: /pt/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Renderizar HTML como PNG – Guia Completo em C#
 
 Já se perguntou **como renderizar HTML** diretamente para um arquivo de imagem sem precisar lidar com um motor de navegador? Você não está sozinho. Muitos desenvolvedores precisam **salvar HTML como PNG** para relatórios, miniaturas ou pré‑visualizações de e‑mail, e os truques habituais de captura de tela simplesmente não servem para automação.  
@@ -209,8 +205,3 @@ Agora você pode **salvar HTML como PNG**, **converter HTML em imagem**, e incor
 Próximos passos? Experimente renderizar tamanhos de página diferentes, teste a saída JPEG, ou integre essa lógica em uma API ASP .NET para que seu serviço web possa retornar pré‑visualizações de imagens em tempo real. As possibilidades são infinitas, e o código que você acabou de aprender escala muito bem.
 
 Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

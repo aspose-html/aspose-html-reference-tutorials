@@ -15,10 +15,6 @@ url: /es/java/converting-html-to-various-image-formats/convert-html-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a JPG con Aspose.HTML para Java
 
 En este tutorial aprenderá **cómo convertir HTML a JPG** usando la poderosa biblioteca Aspose.HTML para Java. Ya sea que necesite generar miniaturas, crear informes de imágenes o archivar páginas web como imágenes, convertir HTML a JPG es un requisito común en aplicaciones modernas. Revisaremos los requisitos previos, importaremos los paquetes necesarios y desglosaremos el proceso de conversión en pasos claros y manejables para que pueda dominar el flujo de trabajo rápidamente.
@@ -150,13 +146,6 @@ Si tiene más preguntas o necesita soporte, no dude en visitar la [documentació
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última actualización:** 2026-03-31  
+**Probado con:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

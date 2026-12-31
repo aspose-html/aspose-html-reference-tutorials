@@ -7,10 +7,6 @@ weight: 28
 url: /ar/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير مستندات HTML في Aspose.HTML لـ Java
 
 ## مقدمة
@@ -86,9 +82,3 @@ url: /ar/java/editing-html-documents/
 
 ### [كيفية فتح الروابط في علامة تبويب جديدة باستخدام جافا](./how-to-open-links-in-a-new-tab-with-java/)
 تعلم كيفية فتح الروابط في علامة تبويب جديدة عن طريق تحليل HTML في جافا، والعثور على الروابط الخارجية وإضافة `target="_blank"`.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

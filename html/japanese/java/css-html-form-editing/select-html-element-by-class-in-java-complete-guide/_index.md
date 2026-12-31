@@ -43,10 +43,6 @@ title: JavaでクラスによるHTML要素の選択 – 完全ガイド
 url: /ja/java/css-html-form-editing/select-html-element-by-class-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでクラスでHTML要素を選択する – 完全ガイド
 
 Ever needed to **select HTML element by class in Java** but weren’t sure where to begin? You're not the only one—many developers hit this snag when building scrapers, testing UI components, or generating reports from static pages. In this walkthrough we’ll load an HTML file, parse the document, and **extract the CSS color property** of a targeted element, all using pure Java code.
@@ -300,8 +296,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.HTML for JavaでファイルからHTMLドキュメントを読み込む](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する方法](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for JavaでHTMLドキュメントにCSS（インラインCSS）を追加する方法](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

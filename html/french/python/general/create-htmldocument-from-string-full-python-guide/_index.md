@@ -52,10 +52,6 @@ title: Créer un HTMLDocument à partir d'une chaîne – Guide complet Python
 url: /fr/python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer HTMLDocument à partir d'une chaîne – Guide complet Python
 
 Vous vous êtes déjà demandé comment **créer HTMLDocument à partir d'une chaîne** sans toucher d'abord au système de fichiers ? Dans de nombreux scripts d’automatisation, vous recevez du HTML brut – peut‑être d’une API ou d’un moteur de templates – et vous devez le traiter comme un vrai document. Bonne nouvelle : vous pouvez instancier un objet `HTMLDocument` directement depuis cette chaîne, intégrer un **SVG en ligne dans du HTML**, puis tout enregistrer en un seul appel.  
@@ -246,17 +242,10 @@ Nous venons de **créer HTMLDocument à partir d'une chaîne**, d’intégrer un
 
 Des questions sur la gestion de gros modèles ou l’intégration avec Jinja2 ? Laissez un commentaire, et bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

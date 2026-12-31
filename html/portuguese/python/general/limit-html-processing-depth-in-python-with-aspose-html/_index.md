@@ -54,10 +54,6 @@ title: Limitar a profundidade de processamento de HTML em Python com Aspose.HTML
 url: /pt/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limitar a profundidade de processamento de HTML em Python com Aspose.HTML
 
 Se você precisa **limitar a profundidade de processamento de HTML em Python**, o Aspose.HTML oferece uma maneira simples de fazer isso. Controlar a profundidade do tratamento de CSS e JavaScript impede que cadeias de recursos profundamente aninhadas consumam memória excessiva, o que é essencial para páginas grandes ou trabalhos em lote no lado do servidor.
@@ -80,7 +76,7 @@ Antes de começar, certifique‑se de que você tem:
 A biblioteca é distribuída via PyPI. Execute o seguinte comando no seu terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A instalação traz os binários nativos principais para a plataforma atual, portanto nenhum pacote de sistema adicional é necessário.
@@ -185,17 +181,10 @@ Agora você sabe como **limitar a profundidade de processamento de HTML em Pytho
 
 Feliz codificação e mantenha seus pipelines de HTML enxutos!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

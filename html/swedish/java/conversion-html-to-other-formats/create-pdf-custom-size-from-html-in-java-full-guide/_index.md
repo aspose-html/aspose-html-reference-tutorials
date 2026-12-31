@@ -52,10 +52,6 @@ title: Hur man ställer in PDF-sidstorlek vid konvertering av HTML till PDF i Ja
 url: /sv/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in PDF-sidstorlek vid konvertering av HTML till PDF i Java
 
 Har du någonsin behövt **skapa PDF med anpassad storlek** från en HTML‑källa men varit osäker på hur du kontrollerar dimensionerna eller bildskärpan? Du är inte ensam—många utvecklare stöter på detta när standard‑A4‑utdata ser felaktig ut för deras fakturamallar eller marknadsföringsflygblad.  
@@ -188,8 +184,6 @@ Kompilera klassen, kör den och öppna `output.pdf`. Du bör se HTML renderad p�
 ## Visuell referens
 Nedan är en snabb skärmdump av den genererade PDF‑filen (A5 stående). Alt‑texten innehåller medvetet huvudnyckelordet för SEO‑ändamål.
 
-![Exempel på att skapa PDF med anpassad storlek](https://example.com/images/create-pdf-custom-size.png "Exempel på att skapa PDF med anpassad storlek")
-
 ## Sammanfattning: vad vi uppnådde
 Vi **skapade ett Java‑program som konverterar HTML till PDF**, uttryckligen **ställer in en anpassad sidstorlek** och **ökar DPI** för skarpare output. Lösningen är fristående, använder endast Aspose.HTML och kan infogas i vilket Maven‑baserat projekt som helst.
 
@@ -230,10 +224,3 @@ A: En kommersiell Aspose.HTML‑licens krävs för produktion; en gratis utvärd
 - [Konvertera HTML till PDF Java – Konfigurera miljö i Aspose.HTML](/html/java/configuring-environment/)
 - [Hur man konverterar HTML till PDF Java – Ställ in sidmarginaler med Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Konvertera Canvas till PDF med Aspose.HTML för Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

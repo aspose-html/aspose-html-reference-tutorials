@@ -23,10 +23,6 @@ title: C#에서 HTML을 ZIP으로 저장하기 – 완전 가이드
 url: /ko/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 ZIP으로 저장 – 완전 가이드
 
 HTML을 **ZIP으로 저장**해야 할 때, 어떤 클래스를 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑자동화 프로젝트에서 HTML 파일과 이미지, CSS, 스크립트가 모두 함께 이동해야 합니다. 좋은 소식은 몇 줄의 C# 코드만으로 모든 리소스를 바로 ZIP 파일로 스트리밍할 수 있어 임시 폴더가 필요 없다는 것입니다.  
@@ -238,8 +234,3 @@ class ZipResourceHandler : ResourceHandler
 - 대용량 파일 스트리밍 최적화
 - 사용자 정의 압축 레벨 및 암호화 적용
 - 웹 서비스에서 실시간으로 HTML을 ZIP으로 반환
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

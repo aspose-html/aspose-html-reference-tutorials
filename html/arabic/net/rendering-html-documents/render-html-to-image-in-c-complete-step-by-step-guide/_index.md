@@ -22,10 +22,6 @@ title: تحويل HTML إلى صورة في C# – دليل كامل خطوة ب
 url: /ar/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى صورة – دليل C# الكامل
 
 هل احتجت يوماً إلى **تحويل HTML إلى صورة** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. في العديد من سيناريوهات أتمتة الويب أو إعداد التقارير قد تحصل على صفحة حية تريد أرشفتها كملف PNG أو JPEG أو حتى BMP. الخبر السار هو أن Aspose.HTML يجعل ذلك سهلًا للغاية، حيث يمكنك **تحويل صفحة ويب إلى PNG** ببضع أسطر من الشيفرة فقط.
@@ -278,8 +274,3 @@ foreach (var url in urls)
 ---
 
 ![لقطة شاشة لصفحة تم تصييرها تُظهر نتيجة تحويل HTML إلى صورة](/images/render-html-to-image-example.png "مثال على تحويل HTML إلى صورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

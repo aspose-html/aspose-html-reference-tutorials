@@ -41,7 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -51,10 +51,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Markdown létrehozása HTML-ből – Teljes Python útmutató (Aspose.HTML)
 url: /hu/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Markdown létrehozása HTML‑ből – Teljes Python útmutató (Aspose.HTML)
 
@@ -98,7 +93,7 @@ Mielőtt elkezdenénk, győződj meg róla, hogy a következőkkel rendelkezel:
 A könyvtárat egyetlen pip paranccsal telepítheted:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), először aktiváld, hogy a függőségek rendezettek maradjanak.
@@ -264,7 +259,7 @@ Látnod kell a megerősítő üzenetet, és a `sample.md` fájlt a forrásfájl 
 ## Gyakran Ismételt Kérdések (GYIK)
 
 **Q: Működik ez Windows, macOS és Linux rendszereken?**  
-A: Igen. Az Aspose.HTML tiszta Python, natív binárisokkal minden főbb platformhoz. Csak győződj meg róla, hogy a megfelelő wheel‑t használod (`pip install aspose-html` kezeli).
+A: Igen. Az Aspose.HTML tiszta Python, natív binárisokkal minden főbb platformhoz. Csak győződj meg róla, hogy a megfelelő wheel‑t használod (`pip install aspose-html-net` kezeli).
 
 **Q: Mi van, ha a HTML‑em JavaScriptet tartalmaz, amely manipulálja a DOM‑ot?**  
 A: Az Aspose.HTML csak a statikus markup‑ot elemzi; nem hajtja végre a szkripteket. Dinamikus tartalom esetén először rendereld az oldalt egy headless böngészőben (pl. Playwright), majd add át a kapott HTML‑t a konverternek.
@@ -306,17 +301,10 @@ Nyugodtan kísérletezz—cseréld ki a beállításokat, próbálj ki különb�
 *Kép: A konverzió eredményének képernyőképe (sample.md), amely tiszta Markdown‑ot mutat az Aspose.HTML használata után.*  
 **Alt text:** *markdown létrehozása HTML‑ből – példaként szolgáló Markdown fájl, amelyet az Aspose.HTML for Python generált*
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [HTML konvertálása Markdown‑ra Aspose.HTML for Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown‑ra .NET‑ben az Aspose.HTML‑del](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown HTML‑re Java - Konvertálás az Aspose.HTML‑del](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

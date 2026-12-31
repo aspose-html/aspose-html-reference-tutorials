@@ -57,10 +57,6 @@ title: كيفية تضمين الصور في تحويل HTML إلى Markdown ب�
 url: /ar/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في تحويل HTML إلى Markdown باستخدام Python
 
 إذا كنت بحاجة إلى **كيفية تضمين الصور** أثناء تحويل ملف HTML إلى Markdown، فإن هذا الدرس يقدم لك حلًا كاملاً وجاهزًا للتنفيذ. باستخدام Aspose.HTML for Python يمكنك تحويل HTML إلى Markdown، وتضمين كل صورة كسلسلة Base64، وحفظ النتيجة بنداء واحد فقط.
@@ -69,12 +65,10 @@ url: /ar/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 > **المتطلبات المسبقة**  
 > • Python 3.8+ مثبت  
-> • حزمة `aspose.html` (`pip install aspose-html`)  
+> • حزمة `aspose.html` (`pip install aspose-html-net`)  
 > • ملف HTML محلي (`sample.html`) يحتوي على علامة `<img>` واحدة على الأقل  
 
 بنهاية هذا الدليل ستتمكن من تشغيل سكريبت ينتج ملف `embedded_images.md`، وهو ملف Markdown يحتوي على كل صورة مدمجة مسبقًا كسلسلة Base64 URI.
-
-![كيفية تضمين الصور في تحويل HTML إلى Markdown باستخدام Python](https://example.com/placeholder-image.png){.align-center width=600 alt="لقطة شاشة توضح كيفية تضمين الصور في تحويل HTML إلى Markdown باستخدام Python"}
 
 ## كيفية تضمين الصور في تحويل HTML إلى Markdown
 
@@ -238,8 +232,3 @@ python embed_html_to_markdown.py
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

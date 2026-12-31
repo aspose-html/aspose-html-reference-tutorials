@@ -23,10 +23,6 @@ title: كيفية استعلام XPath في Java باستخدام Aspose – د�
 url: /ar/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعلام xpath في Java باستخدام Aspose – دليل كامل
 
 هل تساءلت يومًا **كيفية استعلام xpath** داخل برنامج Java دون استدعاء مكتبة DOM ثقيلة؟ لست وحدك. يحتاج العديد من المطورين إلى قراءة ملف HTML java، وتحديد عناصر معينة، ثم عد الروابط أو التكرار عبر NodeList java—كل ذلك بطريقة نظيفة وآمنة من النوع.  
@@ -216,8 +212,3 @@ NodeList matches = htmlDoc.querySelectorAll(
 الخطوات التالية؟ جرّب استخراج سمات أخرى (مثل `data-id`)، أو غيّر المحدد لاستهداف عناصر `<section>`، أو جرب وظائف XPath مثل `position()` لتقسيم النتائج إلى صفحات. نفس النمط يتوسع من مقتطفات صغيرة إلى أدوات استخراج ويب كاملة.
 
 هل لديك تعديل ترغب في مشاركته؟ اترك تعليقًا، أو قم بعمل Fork للمقتطف على GitHub وقدم طلب سحب. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

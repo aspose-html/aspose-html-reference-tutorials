@@ -64,10 +64,6 @@ title: Python'da Aspose.HTML ile iç içe kaynak derinliğini nasıl sınırlars
 url: /tr/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose.HTML ile iç içe kaynak derinliğini sınırlama
 
 Aspose.HTML ile HTML dönüştürürken **iç içe kaynak derinliğini sınırlamanız** gerekiyorsa, bu kılavuz Python'da bunu tam olarak nasıl yapacağınızı gösterir. `max_handling_depth` özelliğini kontrol etmek, bir sayfanın çerçeveler veya bağlı stil sayfaları gibi derinlemesine iç içe kaynaklar içermesi durumunda kontrolsüz özyinelemeyi önler.
@@ -79,7 +75,7 @@ Ayrıca bir derinlik sınırı ayarlamanın neden önemli olduğunu öğrenecek,
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8 ve üzeri yüklü  
-- `aspose.html` paketi (`pip install aspose-html`)  
+- `aspose.html` paketi (`pip install aspose-html-net`)  
 - Aspose.HTML dönüşüm iş akışı hakkında temel bilgi  
 
 Bu öğeler, aşağıdaki örnekler için tek bağımlılıklardır.
@@ -200,7 +196,6 @@ Daha fazlasını keşfetmeye hazır mısınız? Derinlik sınırını `max_resou
 --- 
 
 *Python'da iç içe kaynak derinliği ayarını gösteren ekran görüntüsü (isteğe bağlı):*  
-![Python'da iç içe kaynak derinliği ayarını gösteren ekran görüntüsü](placeholder.png "iç içe kaynak derinliği sınırı")
 
 ## Sonra Ne Öğrenmelisiniz?
 
@@ -209,8 +204,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose HTML'de Özel Kaynak İşleyicisi – Akışa Kaydetme Kılavuzu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [C#'ta HTML Nasıl Kaydedilir – Özel Kaynak İşleyicisi Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose.HTML'de Java için Mesaj İşleme ve Ağ Yönetimi](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

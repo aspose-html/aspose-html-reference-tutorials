@@ -7,10 +7,6 @@ weight: 10
 url: /zh/net/canvas-and-image-manipulation/manipulating-canvas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 .NET 中操作画布
 
 # 关于使用 Aspose.HTML for .NET 的深入教程
@@ -137,10 +133,3 @@ A2：是的，Aspose.HTML for .NET 可以在各种环境中使用，包括 Windo
 ### 问题 5：使用 Aspose.HTML for .NET 我可以将 HTML 文档导出为哪些文件格式？
 
 A5：Aspose.HTML for .NET 支持导出为各种格式，包括 XPS、PDF 等。查看文档以获取详细信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

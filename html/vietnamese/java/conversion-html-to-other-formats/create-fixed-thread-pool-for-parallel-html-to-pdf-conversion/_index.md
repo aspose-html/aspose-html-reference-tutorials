@@ -51,10 +51,6 @@ title: Thêm đoạn văn vào HTML trong chuyển đổi PDF bằng fixed threa
 url: /vi/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đoạn văn vào HTML trong chuyển đổi PDF bằng pool luồng cố định
 
 Nếu bạn cần **thêm đoạn văn vào HTML** khi chuyển đổi một loạt lớn các trang sang PDF, một **pool luồng cố định** sẽ mang lại hiệu năng dự đoán được và tránh làm quá tải CPU. Trong hướng dẫn này, bạn sẽ thấy cách `ExecutorService` của Java hoạt động cùng với Aspose.HTML để tải mỗi tệp HTML, chèn thẻ `<p>`, và lưu kết quả dưới dạng PDF — tất cả mà không làm giảm độ ổn định. Khi kết thúc, bạn sẽ có một ví dụ sẵn sàng chạy, mở rộng theo số lõi logic trên bất kỳ máy nào.
@@ -80,8 +76,6 @@ Trong vài phút tới, chúng ta sẽ đề cập tới:
 * Các chiến lược **xử lý nhiều tệp đồng thời** trong khi giữ việc sử dụng bộ nhớ dự đoán được.  
 * Một mẹo nhanh để **thêm đoạn văn HTML** vào mỗi tài liệu để bạn có thể thấy sự biến đổi.  
 * Các bước chính để **lưu HTML thành PDF** và dọn dẹp pool luồng.
-
-![Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram"){alt="Create fixed thread pool diagram"}
 
 [Create fixed thread pool diagram](https://example.com/fixed-thread-pool.png "Create fixed thread pool diagram")
 
@@ -153,11 +147,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao, chia s
 **Cập nhật lần cuối:** 2026-11-05  
 **Kiểm tra với:** Aspose.HTML 24.11 for Java  
 **Tác giả:** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -274,11 +263,3 @@ public class ParallelConversion {
 - [Convert Html To Pdf In Java Parallel Fixed Thread Pool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Java Thread Pool Tutorial Convert Multiple Html Files To Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Create Fixed Thread Pool For Batch Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

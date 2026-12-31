@@ -33,10 +33,6 @@ title: วิธีส่งออกลิงก์ขณะแปลง HTML �
 url: /th/python/general/how-to-export-links-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกลิงก์ขณะแปลง HTML เป็น Markdown
 
 หากคุณต้องการ **how to export links** จากหน้า HTML และแปลงผลลัพธ์เป็น **ไฟล์ html to markdown** ที่สะอาด คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอน คุณยังจะค้นพบ **how to extract paragraphs** เพื่อให้ผลลัพธ์ markdown มีเนื้อหาหลักที่คุณต้องการ ในตอนท้ายของบทเรียนคุณจะสามารถตอบคำถาม “**how to convert html** to markdown” ด้วยสคริปต์ที่พร้อมใช้งาน
@@ -247,8 +243,3 @@ Visit [our site](https://example.com) for more info.
 - [วิธีตั้งค่า Offset เมื่อแปลง HTML เป็น Markdown ใน Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [แปลง HTML เป็น Markdown – คู่มือ C# ฉบับสมบูรณ์](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

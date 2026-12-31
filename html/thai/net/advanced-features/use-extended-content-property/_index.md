@@ -7,12 +7,7 @@ weight: 14
 url: /th/net/advanced-features/use-extended-content-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้คุณสมบัติเนื้อหาขยายใน .NET ด้วย Aspose.HTML
-
 
 ในโลกของการพัฒนาเว็บ การทำงานกับ HTML ถือเป็นทักษะพื้นฐาน Aspose.HTML สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่จะช่วยให้คุณทำงานที่เกี่ยวข้องกับ HTML ได้ง่ายและมีประสิทธิภาพมากขึ้น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับขั้นตอนต่างๆ เพื่อเริ่มต้นใช้งาน Aspose.HTML สำหรับ .NET รวมถึงข้อกำหนดเบื้องต้น การนำเข้าเนมสเปซ และการแบ่งตัวอย่างแต่ละตัวอย่างออกเป็นขั้นตอนที่ทำตามได้ง่าย
 
@@ -128,11 +123,3 @@ using (XpsDevice device = new XpsDevice(dataDir + "output_out.xps"))
 
 ### มีทรัพยากรหรือบทช่วยสอนเพิ่มเติมสำหรับ Aspose.HTML สำหรับ .NET หรือไม่
     ใช่ คุณสามารถค้นหาบทช่วยสอนและเอกสารเพิ่มเติมได้ที่[เว็บไซต์ Aspose.HTML](https://reference.aspose.com/html/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

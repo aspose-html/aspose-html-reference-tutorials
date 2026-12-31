@@ -11,12 +11,6 @@ url: /pt/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir Timeout – Gerenciar Timeout de Rede no Aspose.HTML para Java
 
 ## Introdução
@@ -133,10 +127,3 @@ Seguindo as etapas acima, você agora sabe **como definir timeout** e **configur
 **Última atualização:** 2026-02-23  
 **Testado com:** Aspose.HTML for Java 23.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

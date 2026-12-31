@@ -22,10 +22,6 @@ title: html to pdf conversion – Complete Guide to Batch Convert Files with Asp
 url: /java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – Full‑Featured Batch Conversion Tutorial
 
 Ever needed **html to pdf conversion** for dozens of files and wondered whether you have to run a separate process for each one?  That's a common pain point, especially when the same project also requires turning SVG graphics into PNG images or converting e‑books into Word documents.  In this guide we’ll show you **how to batch convert** a mixed set of documents with a single, clean Java program.  
@@ -236,8 +232,6 @@ Aspose.HTML writes diagnostic messages to the console by default.  You can redir
 
 ## Visual Overview
 
-![html to pdf conversion batch diagram](https://example.com/batch-diagram.png "Diagram showing how html to pdf conversion, svg to png conversion, and epub to docx conversion are queued and processed together")
-
 *Image alt text:* **html to pdf conversion** batch diagram illustrating multiple file types processed in one run.
 
 ---
@@ -249,8 +243,3 @@ You now have a complete, production‑ready example that demonstrates **html to 
 Ready for the next step? Try adding PDF watermarking, compressing the PNG output, or integrating this batch job into a Spring Boot microservice.  The same pattern scales—just keep queuing jobs and let the batch engine do the heavy lifting.
 
 If you hit any snags or have ideas for further enhancements, feel free to drop a comment below.  Happy coding, and enjoy the simplicity of batch conversion!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

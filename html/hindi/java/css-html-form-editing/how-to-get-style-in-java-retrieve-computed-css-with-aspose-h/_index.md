@@ -26,10 +26,6 @@ title: जावा में स्टाइल कैसे प्राप्
 url: /hi/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में स्टाइल प्राप्त करें – Aspose.HTML के साथ Computed CSS प्राप्त करें
 
 क्या आपने कभी जावा में HTML प्रोसेस करते समय किसी विशिष्ट एलिमेंट की **स्टाइल कैसे प्राप्त करें** के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स तब अटक जाते हैं जब उन्हें सटीक रेंडर की गई CSS चाहिए—जैसे हाइलाइटेड div का बैकग्राउंड कलर—बिना ब्राउज़र खोले।  
@@ -198,8 +194,3 @@ String fontSize = computedStyle.getPropertyValue("font-size");
 कोडिंग का आनंद लें, और आपकी CSS एक्सट्रैक्शन हमेशा सटीक रहे!
 
 ![How to get style in Java screenshot](/images/how-to-get-style-java.png "how to get style in Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

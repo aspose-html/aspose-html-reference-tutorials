@@ -35,10 +35,6 @@ title: Cách chuyển đổi HTML sang PDF với Aspose.HTML trong Python
 url: /vi/python/general/how-to-convert-html-to-pdf-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang PDF với Aspose.HTML trong Python
 
 Nếu bạn cần **chuyển đổi HTML sang PDF** trong một dự án Python, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Sử dụng Aspose.HTML, bạn có thể tạo PDF từ HTML chỉ bằng một lời gọi phương thức duy nhất, loại bỏ nhu cầu sử dụng công cụ bên ngoài hoặc các quy trình phức tạp.
@@ -59,7 +55,7 @@ Những mục này đảm bảo quá trình chuyển đổi chạy mà không g�
 Bước đầu tiên chuẩn bị môi trường của bạn. Chạy lệnh sau trong terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói `aspose-html` wheel chứa lớp `Converter` thực hiện việc chuyển đổi. Cài đặt nó toàn cục hoặc trong môi trường ảo đều hoạt động tương tự.
@@ -197,8 +193,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn đầy đủ từng bước](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn thao tác đầy đủ](/html/english/)
 - [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

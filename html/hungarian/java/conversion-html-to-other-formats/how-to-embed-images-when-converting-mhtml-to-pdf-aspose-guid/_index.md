@@ -25,10 +25,6 @@ title: Hogyan ágyazzuk be a képeket MHTML PDF-re konvertálásakor – Aspose 
 url: /hu/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket MHTML‑ról PDF‑re konvertáláskor – Aspose útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be képeket** egy MHTML‑ról PDF‑re konvertálás során, miközben a kapott fájl karcsú marad? Nem vagy egyedül. Sok fejlesztő szembesül azzal, hogy a PDF‑jeik felrobban, mert minden erőforrás—betűkészletek, szkriptek, még a kis ikonok is—belekerül. A jó hír? Az Aspose.HTML for Java segítségével megmondhatod a konvertálónak, hogy **csak a képeket** ágyazza be, a többit külső hivatkozásként hagyja. Ez az egyetlen módosítás gyakran drámaian csökkenti a PDF méretét.
@@ -194,8 +190,3 @@ Innen tovább:
 Akár jelentéskészítő szolgáltatást építesz, akár e‑mail‑PDF csővezetéket, vagy csak archivált weboldalakat tisztítasz, a beágyazott elemek szabályozása kulcsfontosságú a teljesítmény és a költségek szempontjából. Próbáld ki, finomítsd a beállításokat, és tedd a PDF‑eidet a lehető legkarcsúbbá.
 
 *Boldog kódolást!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

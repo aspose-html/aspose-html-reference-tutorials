@@ -59,10 +59,6 @@ title: Comment intégrer des images dans la conversion de HTML en Markdown avec 
 url: /fr/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des images lors de la conversion HTML vers Markdown avec Python
 
 Si vous avez besoin de **comment intégrer des images** lors de la conversion d'un fichier HTML en Markdown, ce tutoriel vous fournit une solution complète, prête à l'emploi. En utilisant Aspose.HTML pour Python, vous pouvez convertir HTML en Markdown, intégrer chaque image sous forme de chaîne Base64, et enregistrer le résultat en un seul appel.
@@ -71,12 +67,10 @@ Intégrer les images en Base64 élimine les dépendances de fichiers externes, c
 
 > **Pré-requis**  
 > • Python 3.8+ installé  
-> • package `aspose.html` (`pip install aspose-html`)  
+> • package `aspose.html` (`pip install aspose-html-net`)  
 > • Un fichier HTML local (`sample.html`) contenant au moins une balise `<img>`  
 
 À la fin de ce guide, vous pourrez exécuter un script qui produit `embedded_images.md`, un fichier Markdown avec chaque image déjà intégrée sous forme d'URI de données Base64.
-
-![Comment intégrer des images lors de la conversion HTML vers Markdown avec Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Capture d'écran montrant comment intégrer des images lors de la conversion HTML vers Markdown avec Python"}
 
 ## Comment intégrer des images lors de la conversion HTML vers Markdown
 
@@ -240,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment enregistrer HTML en GIF avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [Comment convertir HTML en JPEG avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Comment convertir HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

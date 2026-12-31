@@ -23,10 +23,6 @@ title: Simpan dokumen sebagai PDF di C# – Panduan Lengkap dengan Dukungan ZIP
 url: /id/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menyimpan dokumen sebagai pdf di C# – Panduan Lengkap dengan Dukungan ZIP
 
 Pernah perlu **menyimpan dokumen sebagai pdf** dari aplikasi C# tetapi tidak yakin kelas mana yang harus digabungkan? Anda bukan satu‑satunya—para pengembang terus menanyakan cara mengubah data dalam memori menjadi file PDF yang tepat dan, kadang‑kala, menyimpan file itu langsung ke dalam arsip ZIP.
@@ -297,8 +293,3 @@ namespace PdfZipDemo
 **Hasil yang diharapkan:**  
 - `output.pdf` berisi satu halaman dengan teks salam.  
 - `output.zip` berisi `Report.pdf`, yang menampilkan salam yang sama tetapi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

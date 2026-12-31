@@ -61,10 +61,6 @@ title: Fixed thread pool java – Paralelní čištění HTML s ExecutorService
 url: /cs/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pevný thread pool java – Paralelní čištění HTML pomocí ExecutorService
 
 Už jste někdy potřebovali **fixed thread pool java** pro zrychlení hromadného zpracování HTML? Nejste v tom sami. Když máte desítky – nebo dokonce stovky – HTML souborů posetých elementy `<script>`, provádění práce sekvenčně může připomínat sledování, jak schne barva.  
@@ -310,23 +306,14 @@ Vyzkoušejte ho, upravte velikost poolu nebo přidejte další pravidla čiště
 
 ---
 
-![Ilustrace pevného thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustrace pevného thread pool java")
-
 [Ilustrace pevného thread pool java](https://example.com/fixed-thread-pool-java.png "Ilustrace pevného thread pool java")
 
 **Poslední aktualizace:** 2026-06-24  
 **Testováno s:** Aspose.HTML 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit HTML dokumenty asynchronně v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Jak dotazovat HTML v Javě – kompletní tutoriál](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -23,10 +23,6 @@ title: Wyodrębnij tytuł z HTML w Javie – Kompletny przewodnik po sandboxie
 url: /pl/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tytuł z HTML w Javie – Kompletny przewodnik po sandboxie
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tytuł z HTML**, ale nie wiedziałeś, jak bezpiecznie uruchomić stronę?  
@@ -41,8 +37,6 @@ W tym tutorialu pokażemy Ci niezawodny sposób na **wyodrębnienie tytułu z HT
 > - Jak odczytać wynikowy znacznik `<title>` po zakończeniu (lub przekroczeniu limitu) skryptu.
 
 ---
-
-![Wyodrębnij tytuł z HTML w sandboxie](image-placeholder.png "Wyodrębnij tytuł z HTML przy użyciu sandboxa Java")
 
 ## Przegląd: Dlaczego sandbox ma znaczenie przy wyodrębnianiu tytułu z HTML
 
@@ -198,8 +192,3 @@ Przeszliśmy przez kompletną, samodzielną metodę **wyodrębniania tytułu z H
 Jeśli napotkasz problemy, zostaw komentarz lub zajrzyj do dokumentacji Aspose HTML for Java — znajdziesz tam mnóstwo przykładów dotyczących ramek, SVG i nie tylko.
 
 Miłego kodowania i niech Twoje tytuły zawsze będą trafne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

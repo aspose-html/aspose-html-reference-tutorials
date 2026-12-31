@@ -50,10 +50,6 @@ title: Hoe je een Aspose‑licentie toepast in Python – Complete stapsgewijze 
 url: /nl/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose-licentie toe te passen in Python – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je een Aspose-licentie** in een Python‑project toepast zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer de eerste aanroep naar een Aspose‑API een licentie‑exception gooit, en de oplossing is verrassend eenvoudig zodra je de juiste stappen kent.
@@ -77,7 +73,7 @@ Dit alles gaat ervan uit dat je al een geldig Aspose.HTML‑licentiebestand (`As
 Voordat je **een Aspose‑licentie kunt toepassen**, moet de onderliggende bibliotheek aanwezig zijn. De eenvoudigste manier is `pip` te gebruiken met het Aspose‑HTML‑wheel dat de .NET‑assemblies omsluit.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Als je binnen een virtuele omgeving werkt (sterk aanbevolen), activeer deze dan eerst. Dit houdt je afhankelijkheden geïsoleerd en voorkomt versieconflicten met andere projecten.
@@ -273,8 +269,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Metered‑licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hoe HTML naar PNG te renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

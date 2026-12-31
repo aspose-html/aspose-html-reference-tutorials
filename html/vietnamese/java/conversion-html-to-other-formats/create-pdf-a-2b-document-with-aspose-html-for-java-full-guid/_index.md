@@ -46,10 +46,6 @@ title: Tạo tài liệu PDF/A-2b bằng Aspose HTML cho Java – Hướng dẫn
 url: /vi/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF/A-2b với Aspose HTML cho Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **create PDF/A-2b document** từ một hoá đơn HTML nhưng không chắc thư viện nào sẽ giúp bạn tuân thủ các tiêu chuẩn lưu trữ? Bạn không phải là người duy nhất. Trong nhiều ngành công nghiệp được quy định—như tài chính, y tế, hoặc pháp lý—tuân thủ PDF/A‑2b không phải là tùy chọn; đó là yêu cầu bắt buộc.  
@@ -234,7 +230,7 @@ public class HtmlToPdfA2b {
         html.save("YOUR_DIRECTORY/invoice_pdfa2b.pdf", pdfaOpts);
 
         System.out.println("PDF/A‑2b
-
+```
 
 ## Bạn nên học gì tiếp theo?
 
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Tạo PDF từ HTML – Đặt bảng kiểu người dùng trong Aspose.HTML cho Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Tạo PDF từ HTML bằng Aspose.HTML cho Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

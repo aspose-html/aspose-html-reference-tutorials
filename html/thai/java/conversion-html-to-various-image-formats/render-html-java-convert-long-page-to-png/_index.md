@@ -21,10 +21,6 @@ title: 'เรนเดอร์ HTML Java: แปลงหน้าเว็บ
 url: /th/java/conversion-html-to-various-image-formats/render-html-java-convert-long-page-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML Java – แปลงหน้าที่ยาวเป็น PNG
 
 เคยต้อง **render HTML Java** แล้วได้ไฟล์ PNG คมชัด แต่หน้าที่คุณกำลังทำงานอยู่ยืดออกไปไม่มีที่สิ้นสุดหรือไม่? นี่เป็นปัญหาที่พบบ่อยเมื่อคุณมีรายงานยาว รายการใบแจ้งหนี้ หรือบล็อกโพสต์ที่เลื่อนลงยาว ๆ ที่คุณต้องการจับภาพเพื่อส่งอีเมลหรือเก็บเป็นเอกสารเก่า  
@@ -218,8 +214,3 @@ A: The renderer scales the content to fit the specified width, preserving aspect
 ## Wrap‑Up
 
 เราเพิ่ง **rendered HTML Java** ไปเป็นภาพ PNG, สไลซ์หน้าที่ยาวให้เป็นชิ้นที่จัดการได้ง่าย, และครอบคลุมการปรับแต่งที่พบบ่อยที่สุด ไม่ว่าคุณจะสร้างรูปย่อสำหรับ CMS  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

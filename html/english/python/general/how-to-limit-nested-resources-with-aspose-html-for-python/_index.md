@@ -36,10 +36,6 @@ title: How to limit nested resources with Aspose.HTML for Python
 url: /python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to limit nested resources with Aspose.HTML for Python
 
 If you need to **limit nested resources** while loading a large HTML page, this guide shows you a reliable way to stop deep recursion using Aspose.HTML for Python. By configuring `ResourceHandlingOptions` you can prevent the parser from chasing endless frames, iframes, or CSS imports that would otherwise blow up memory usage.
@@ -51,7 +47,7 @@ This tutorial covers everything you need to know: the required imports, creating
 Before you start, make sure you have:
 
 * Python 3.8 or newer installed.
-* The **Aspose.HTML for Python via .NET** package (`aspose.html`) installed (`pip install aspose-html`).
+* The **Aspose.HTML for Python via .NET** package (`aspose.html`) installed (`pip install aspose-html-net`).
 * A local copy of the HTML file you want to load (e.g., `large_page.html`).
 * Basic familiarity with Python exception handling.
 
@@ -60,7 +56,7 @@ Before you start, make sure you have:
 First, install the library if you haven’t already:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Then import the classes you’ll use. The `ResourceHandlingOptions` class is the key to **limit nested resources**, while `HTMLDocument` performs the actual loading.
@@ -199,8 +195,3 @@ If the file cannot be found or another error occurs, the script prints the excep
 You now know how to **limit nested resources** when loading HTML with Aspose.HTML for Python. By creating a `ResourceHandlingOptions` object, setting `max_handling_depth`, and passing it to `HTMLDocument`, you protect your application from runaway recursion while still handling the resources you need. Adjust the depth to suit your performance and completeness requirements, and combine this technique with other Aspose.HTML features for full‑featured HTML processing pipelines.
 
 Ready to process more HTML? Try experimenting with `ResourceLoadingMode` to control how images and scripts are fetched, or chain the loaded document into the PDF conversion API for automated report generation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

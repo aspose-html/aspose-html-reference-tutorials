@@ -7,10 +7,6 @@ weight: 20
 url: /hi/java/html5-canvas-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.HTML के साथ HTML5 और कैनवास रेंडरिंग
 
 ## परिचय
@@ -32,10 +28,3 @@ Java के लिए Aspose.HTML के साथ HTML5 कैनवस बन�
 जानें कि Aspose.HTML for Java का उपयोग करके HTML5 कैनवास को PDF में कैसे बनाया और परिवर्तित किया जाए। यह गाइड उन डेवलपर्स के लिए एकदम सही है जो अपने वेब प्रोजेक्ट को बेहतर बनाना चाहते हैं।
 ### [Aspose.HTML के साथ iPhone का अनुकरण – पूर्ण गाइड](./how-to-emulate-iphone-complete-guide-with-aspose-html/)
 Aspose.HTML का उपयोग करके iPhone का अनुकरण करने की पूरी गाइड, जिसमें सेटअप, रेंडरिंग और परीक्षण शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

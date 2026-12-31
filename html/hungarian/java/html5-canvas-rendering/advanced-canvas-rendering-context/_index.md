@@ -86,10 +86,6 @@ url: /hu/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk színátmenetet a Canvas-ra az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -230,19 +226,12 @@ Most már megtanultad, **hogyan rajzolj színátmenetet** egy HTML5 Canvas-ra az
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.HTML for Java (legújabb kiadás)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-08-12  
+**Tesztelve:** Aspose.HTML for Java (legújabb kiadás)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 
 - [HTML konvertálása PDF-re Java – Környezet beállítása az Aspose.HTML-ben](/html/java/configuring-environment/)
 - [PDF létrehozása Canvas-ból az Aspose.HTML for Java használatával](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Hogyan használjuk az Aspose.HTML for Java-t – HTML5 Canvas renderelés mestersége](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

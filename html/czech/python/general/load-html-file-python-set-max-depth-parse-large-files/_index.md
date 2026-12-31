@@ -49,10 +49,6 @@ title: Načíst HTML soubor v Pythonu – nastavit maximální hloubku a zpracov
 url: /cs/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst HTML soubor v Pythonu – Nastavit maximální hloubku a parsovat velké soubory
 
 Už jste se někdy zamýšleli, jak **load html file python** při zachování kontrolované spotřeby paměti? Nejste sami — mnoho vývojářů narazí na problém, když obrovská HTML stránka rozbije jejich parser nebo způsobí pád skriptu. Dobrou zprávou je, že nastavením *max handling depth* můžete parseru říct, aby nepokračoval příliš hluboko, což vám umožní **parse large html file** bez přetížení vašeho počítače.
@@ -219,7 +215,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
-
+```
 
 ## Co byste se měli naučit dál?
 
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Pokročilé načítání souborů pro HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

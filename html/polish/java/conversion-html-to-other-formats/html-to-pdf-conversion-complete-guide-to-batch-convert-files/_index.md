@@ -25,10 +25,6 @@ title: Konwersja HTML do PDF – Kompletny przewodnik po konwersji plików wsado
 url: /pl/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – Pełny samouczek konwersji wsadowej
 
 Czy kiedykolwiek potrzebowałeś **html to pdf conversion** dla dziesiątek plików i zastanawiałeś się, czy musisz uruchamiać osobny proces dla każdego z nich? To powszechny problem, szczególnie gdy ten sam projekt wymaga także konwersji grafiki SVG do obrazów PNG lub przekształcania e‑booków w dokumenty Word. W tym przewodniku pokażemy Ci **how to batch convert** zestaw mieszany dokumentów przy użyciu jednego, czystego programu w Javie.  
@@ -219,8 +215,6 @@ Aspose.HTML domyślnie zapisuje komunikaty diagnostyczne na konsolę. Możesz je
 
 ## Przegląd wizualny
 
-![diagram konwersji wsadowej html to pdf](https://example.com/batch-diagram.png "Diagram pokazujący, jak konwersje html to pdf, svg to png i epub do docx są kolejowane i przetwarzane razem")
-
 *Tekst alternatywny obrazu:* **html to pdf conversion** diagram konwersji wsadowej ilustrujący przetwarzanie wielu typów plików w jednym uruchomieniu.
 
 ## Zakończenie
@@ -230,8 +224,3 @@ Masz teraz kompletny, gotowy do produkcji przykład, który demonstruje **html t
 Gotowy na kolejny krok? Spróbuj dodać znak wodny PDF, skompresować wyjście PNG lub zintegrować ten wsad z mikroserwisem Spring Boot. Ten sam wzorzec skaluje się — po prostu kolejkuj zadania i pozwól silnikowi wsadu wykonać ciężką pracę.
 
 Jeśli napotkasz problemy lub masz pomysły na dalsze ulepszenia, śmiało zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się prostotą konwersji wsadowej!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

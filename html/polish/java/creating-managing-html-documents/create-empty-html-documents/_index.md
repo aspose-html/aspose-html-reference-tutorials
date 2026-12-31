@@ -13,10 +13,6 @@ url: /pl/java/creating-managing-html-documents/create-empty-html-documents/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # utwórz pusty html java przy użyciu Aspose.HTML
 
 ## Wprowadzenie
@@ -98,10 +94,3 @@ Tak, możesz ponownie otworzyć zapisany dokument i zmodyfikować jego zawartoś
 **Ostatnia aktualizacja:** 2026-04-03  
 **Testowano z:** Aspose.HTML for Java 23.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

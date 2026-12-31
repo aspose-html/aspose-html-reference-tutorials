@@ -22,10 +22,6 @@ title: 'java html to pdf: Aspose kullanarak HTML''yi PDF/A''ya dönüştür'
 url: /tr/java/conversion-html-to-other-formats/java-html-to-pdf-convert-html-to-pdf-a-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – HTML'den PDF/A'ya Tam‑yığın Kılavuz
 
 Hiç **java html to pdf**'i sonsuz forum dizileri arasında aramadan nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, arşivlenebilir ve orijinal web sayfasıyla görsel olarak aynı olan bir PDF/A‑2u belgesine ihtiyaç duyduğunda bir duvara çarpar.
@@ -189,8 +185,6 @@ Is PDF/A‑2u compliant? true
 
 ## Görsel Genel Bakış
 
-![java html to pdf dönüşüm akış şeması](https://example.com/java-html-to-pdf-flow.png "java html to pdf dönüşüm diyagramı")
-
 Yukarıdaki diyagram, akış hattını özetler: **java html to pdf** → `PdfSaveOptions` yapılandır → `Converter` çalıştır → opsiyonel doğrulama.
 
 ## Sonuç
@@ -200,8 +194,3 @@ Yukarıdaki diyagram, akış hattını özetler: **java html to pdf** → `PdfSa
 Sonraki adımlar? Gömülü PDF/A‑3 özelliklerine ihtiyacınız varsa `PDF_A_2U` yerine `PDF_A_3B` deneyin veya `saveOptions.getFontEmbeddingMode().setEmbedAllFonts(true);` çağırarak özel fontlarla deney yapın. Aynı desen toplu işleme, CI pipeline'ları veya “HTML → PDF/A” uç noktası sunan mikro‑servisler için de çalışır.
 
 PDF/A, Aspose veya Java dosya işlemleri hakkında daha fazla sorunuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

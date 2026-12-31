@@ -52,10 +52,6 @@ title: Vytvořte SVG dokument – krok za krokem průvodce pro začátečníky
 url: /cs/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření SVG dokumentu – krok za krokem pro začátečníky
 
 Už jste se někdy zamýšleli, jak **vytvořit SVG dokument** bez otevření grafického editoru? Nejste v tom sami. Ať už potřebujete malou ikonu pro webovou stránku nebo dynamický graf generovaný za běhu, schopnost **vytvořit SVG dokument** programově šetří čas a umožňuje mít vše pod verzovacím řízením.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit SVG dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Vytváření a správa SVG dokumentů v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Převod SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

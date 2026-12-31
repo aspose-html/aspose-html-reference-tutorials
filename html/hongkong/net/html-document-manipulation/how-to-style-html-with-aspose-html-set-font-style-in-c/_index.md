@@ -20,10 +20,6 @@ title: 如何使用 Aspose.Html 為 HTML 設定樣式 – 在 C# 中設定字型
 url: /zh-hant/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Html 以 C# 設定字體樣式來樣式化 HTML
 
 有沒有想過 **如何以程式方式樣式化 HTML** 而不必觸碰 CSS 檔案？也許你正在建立一個即時產生 HTML 的報告引擎，或是需要在數十個產生的頁面上強制執行公司統一的視覺風格。無論哪種情況，你都會需要一個可靠的方式來 **載入 HTML 文件**、微調其外觀，並將結果儲存——全部在 C# 中完成。
@@ -138,10 +134,6 @@ htmlDoc.Save(outputPath);
 
 在任何瀏覽器中開啟 `styled.html`。你應該會看到所有文字皆以 **粗體且斜體** 呈現（除非被更具體的 CSS 覆寫）。如果你為 `h1` 加入規則，則只有那些標題會顯示結合後的樣式。
 
-![如何樣式化 HTML 範例](https://example.com/placeholder.png "如何樣式化 HTML 範例")
-
-*圖片的 alt 文字已包含主要關鍵字以利 SEO。*
-
 ## 完整可執行範例
 
 將所有步驟整合起來，以下是可直接複製貼上至 Console 應用程式的完整程式碼：
@@ -231,8 +223,3 @@ defaultStyleSheet.FontFamily = "MyFont";
 盡情試驗吧——或許你會加入公司標誌、插入浮水印，或更換字體。可能性無窮，而 API 讓一切變得輕而易舉。
 
 有任何問題或有趣的使用案例嗎？在下方留言，我們一起討論。祝你樣式化愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

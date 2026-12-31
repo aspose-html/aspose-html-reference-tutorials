@@ -69,10 +69,6 @@ title: C# ile HTML'yi Görsele Dönüştür – Tam Aspose.HTML Kılavuzu
 url: /tr/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML'yi Görüntüye Dönüştür – Tam Aspose.HTML Rehberi
 
 HTML'yi **render** etmeniz gerektiğinde, hangi kütüphanenin piksel‑tam sonuçlar vereceğinden emin olmadığınız oldu mu? Tek başınıza değilsiniz—birçok geliştirici, canlı bir web sayfasını raporlar, küçük resimler veya e‑posta ön izlemeleri için PNG'ye dönüştürmeye çalışırken bu engelle karşılaşıyor.
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Rehber](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose ile HTML'yi PNG'ye Render Etme – Tam Rehber](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [.NET'te Aspose.HTML ile HTML'yi PNG Olarak Render Et](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

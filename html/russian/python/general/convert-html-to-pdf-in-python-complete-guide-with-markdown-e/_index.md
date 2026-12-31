@@ -35,10 +35,6 @@ title: Конвертация HTML в PDF на Python — полное руко�
 url: /ru/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация HTML в PDF на Python – полное руководство с экспортом в Markdown
 
 Если вам нужно **конвертировать HTML в PDF на Python**, это руководство покажет готовое решение, которое можно сразу запустить. Вы также узнаете, как **сохранить HTML как PDF** и **экспортировать HTML в Markdown** с помощью библиотеки Aspose.HTML, чтобы генерировать как PDF‑отчёты, так и документацию под контролем версий из одного исходного файла.
@@ -50,7 +46,7 @@ url: /ru/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 Перед началом убедитесь, что у вас есть:
 
 * Python 3.8 или новее.
-* Пакет `aspose.html` (`pip install aspose-html`) — это официальный Aspose.HTML SDK для Python via .NET.
+* Пакет `aspose.html` (`pip install aspose-html-net`) — это официальный Aspose.HTML SDK для Python via .NET.
 * Действительный файл лицензии Aspose.HTML (необязательно в режиме оценки).  
 * HTML‑файл (`large_page.html`), который вы хотите конвертировать.
 
@@ -62,7 +58,7 @@ url: /ru/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -238,8 +234,3 @@ Happy coding!
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

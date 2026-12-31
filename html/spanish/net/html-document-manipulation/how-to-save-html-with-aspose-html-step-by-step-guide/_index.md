@@ -20,10 +20,6 @@ title: Cómo guardar HTML con Aspose.Html – Guía paso a paso
 url: /es/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML con Aspose.Html – Guía paso a paso
 
 ¿Alguna vez te has preguntado **cómo guardar html** desde una aplicación C# sin volverte loco? No eres el único. Muchos desarrolladores necesitan generar una página al vuelo—quizá una factura, un informe o una plantilla de correo electrónico dinámica—y luego escribir esa página en disco. La buena noticia es que Aspose.Html hace que todo el proceso sea sorprendentemente sencillo.
@@ -225,10 +221,3 @@ Hemos cubierto **cómo guardar html** usando Aspose.Html, comenzando desde el pa
 ¿Listo para experimentar? Prueba cambiando el marcado para incluir un bloque CSS, o ajusta el manejador para escribir recursos en una subcarpeta llamada `assets`. La flexibilidad de Aspose.Html significa que puedes adaptar la misma lógica central a cualquier cosa, desde plantillas de correo electrónico hasta generadores de informes completos.
 
 Si encontraste útil esta guía, dale un pulgar arriba, compártela con un compañero o deja un comentario con tus propias variaciones. ¡Feliz codificación!
-
-![Diagrama que muestra el flujo desde la cadena HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (cómo guardar html)](image-placeholder.png "diagrama del flujo de cómo guardar html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

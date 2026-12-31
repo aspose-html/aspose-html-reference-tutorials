@@ -24,10 +24,6 @@ title: Αποθήκευση HTML ως Markdown σε Java – Πλήρης Οδη
 url: /el/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση HTML ως Markdown σε Java – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε HTML ως markdown** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές Java συναντούν εμπόδιο όταν χρειάζεται να *εξάγουν html σε markdown* για γεννήτριες στατικών ιστοσελίδων ή δίαυλους τεκμηρίωσης.  
@@ -178,8 +174,3 @@ Welcome to **my website**. This paragraph was originally in HTML.
 Έτοιμοι να προχωρήσετε περαιτέρω; Δοκιμάστε να μετατρέψετε έναν κατάλογο σελίδων, πειραματιστείτε με τις άλλες σημαίες `MarkdownSaveOptions`, ή ενσωματώστε τη διαδικασία σε μια CI/CD pipeline. Ό,τι και να επιλέξετε, έχετε τώρα μια σταθερή, αξιόπιστη βάση για εξαγωγή HTML σε markdown σε οποιοδήποτε έργο Java.
 
 Καλή προγραμματιστική, και το Markdown σας να παραμένει πάντα καθαρό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

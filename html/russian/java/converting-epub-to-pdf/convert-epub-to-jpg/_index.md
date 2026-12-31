@@ -10,10 +10,6 @@ url: /ru/java/converting-epub-to-pdf/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать EPUB в JPG с помощью Aspose.HTML for Java
 
 В этом пошаговом руководстве вы узнаете, как **конвертировать epub в jpg** изображения с помощью мощной библиотеки Aspose.HTML for Java. Независимо от того, создаёте ли вы просмотрщик электронных книг, генерируете миниатюры для цифровой библиотеки или вам нужно извлечь графику уровня страниц, это руководство проведёт вас через весь процесс — от предварительных требований до окончательного вызова конвертации.
@@ -97,23 +93,6 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 - **Missing fonts** – убедитесь, что встроенные шрифты доступны; Aspose.HTML автоматически их извлекает, но пользовательские шрифты могут потребовать добавления в classpath.  
 - **Incorrect image orientation** – проверьте CSS исходного EPUB; при необходимости можно повернуть изображения после конвертации с помощью стандартных Java‑библиотек для работы с изображениями.
 
-## Часто задаваемые вопросы (FAQ)
-
-### Бесплатно ли использовать Aspose.HTML for Java?
-Aspose.HTML for Java – коммерческая библиотека, но её можно изучать с помощью [free trial](https://releases.aspose.com/).
-
-### Могу ли я конвертировать другие форматы файлов с помощью Aspose.HTML for Java?
-Да, Aspose.HTML for Java поддерживает конвертацию различных форматов, включая HTML, EPUB и другие.
-
-### Как получить временную лицензию для Aspose.HTML for Java?
-Вы можете получить временную лицензию по ссылке [here](https://purchase.aspose.com/temporary-license/).
-
-### Есть ли всесторонние ресурсы документации для Aspose.HTML for Java?
-Да, подробную документацию можно найти по адресу [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
-
-### Где можно приобрести полную лицензию для Aspose.HTML for Java?
-Полную лицензию можно приобрести по ссылке [here](https://purchase.aspose.com/buy).
-
 ## Дополнительные часто задаваемые вопросы
 
 **Q: Можно ли задать пользовательский размер изображения для каждой страницы?**  
@@ -136,13 +115,21 @@ A: Вы можете задать `options.setPageIndex(startIndex)` и `options
 
 Если возникнут проблемы или появятся дополнительные вопросы, не стесняйтесь обращаться за помощью к сообществу Aspose на [Aspose Forums](https://forum.aspose.com/).
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-03-24  
+**Тестировано с:** Aspose.HTML for Java 23.12  
+**Автор:** Aspose  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
+**Q: Бесплатно ли использовать Aspose.HTML for Java?**  
+A: Aspose.HTML for Java – коммерческая библиотека, но её можно изучать с помощью [free trial](https://releases.aspose.com/).
 
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+**Q: Могу ли я конвертировать другие форматы файлов с помощью Aspose.HTML for Java?**  
+A: Да, Aspose.HTML for Java поддерживает конвертацию различных форматов, включая HTML, EPUB и другие.
 
-{{< blocks/products/products-backtop-button >}}
+**Q: Как получить временную лицензию для Aspose.HTML for Java?**  
+A: Вы можете получить временную лицензию по ссылке [here](https://purchase.aspose.com/temporary-license/).
+
+**Q: Есть ли всесторонние ресурсы документации для Aspose.HTML for Java?**  
+A: Да, подробную документацию можно найти по адресу [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
+
+**Q: Где можно приобрести полную лицензию для Aspose.HTML for Java?**  
+A: Полную лицензию можно приобрести по ссылке [here](https://purchase.aspose.com/buy).

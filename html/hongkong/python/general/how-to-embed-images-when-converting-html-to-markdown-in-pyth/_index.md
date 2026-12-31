@@ -60,10 +60,6 @@ title: 在 Python 中將 HTML 轉換為 Markdown 時如何嵌入圖片
 url: /zh-hant/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中將 HTML 轉換為 Markdown 時嵌入圖像的方法
 
 如果您需要在 HTML 轉 Markdown 的過程中 **嵌入圖像**，本指南提供完整、可直接執行的解決方案。使用 Aspose.HTML for Python，您可以將圖像以 Base‑64 字串嵌入，讓產生的 Markdown 檔案內嵌圖像。這樣可避免斷裂的連結，並使文件具備可攜性。
@@ -82,7 +78,7 @@ url: /zh-hant/python/general/how-to-embed-images-when-converting-html-to-markdow
 
 * 已安裝 Python 3.8 或更新版本。  
 * 有效的 Aspose.HTML for Python 授權（免費試用版可用於評估）。  
-* 在您的虛擬環境中執行 `pip install aspose-html`。  
+* 在您的虛擬環境中執行 `pip install aspose-html-net`。  
 * 一個引用本機或遠端圖像的 HTML 檔案（`input.html`）。
 
 如果缺少上述任一項，請立即安裝，以免執行時發生錯誤。
@@ -216,8 +212,3 @@ for filename in os.listdir(input_dir):
 - [如何在 Java 中將 HTML 轉換為 Markdown 時設定偏移量](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [將 Markdown 轉換為 HTML – Java 教學（含 PDF 輸出）](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown 轉 HTML（Java） - 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

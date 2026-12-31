@@ -54,10 +54,6 @@ title: C#'ta HTML Nasıl Kaydedilir – Özel Çıktı Depolama ile Tam Rehber
 url: /tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML Kaydetme – Özel Çıktı Depolama ile Tam Kılavuz
 
 C# uygulamasından **HTML nasıl kaydedilir** diye hiç merak ettiniz mi, dosyaların dağınık kalması ya da akışların kilitlenmesi olmadan? Tek başınıza değilsiniz. Birçok projede—e‑posta şablonları, anlık rapor oluşturma ya da küçük bir CMS gibi—bir HTML dizesini veya dosyasını temiz, taşınabilir bir çıktıya dönüştürmeniz gerekir. İyi haber? Aspose.HTML bunu zahmetsiz hâle getiriyor ve özel bir `ResourceHandler` ile sonucun nereye kaydedileceği üzerinde tam kontrol sağlıyorsunuz.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

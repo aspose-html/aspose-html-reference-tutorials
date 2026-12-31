@@ -34,10 +34,6 @@ title: Cara mengonfigurasi penanganan sumber daya HTML di Python dan memuat doku
 url: /id/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonfigurasi penanganan sumber daya HTML di Python dan memuat dokumen HTML
 
 Jika Anda perlu **mengonfigurasi penanganan sumber daya HTML** saat bekerja dengan file HTML di Python, panduan ini menunjukkan cara melakukannya secara tepat. Anda juga akan mempelajari cara terbaik untuk **load HTML document python** menggunakan pustaka Aspose.HTML for Python, sehingga Anda dapat memproses sumber daya bersarang dengan aman dan efisien.
@@ -49,7 +45,7 @@ Pemrosesan HTML sering melibatkan sumber daya eksternal seperti gambar, CSS, ata
 Sebelum memulai, pastikan Anda memiliki:
 
 - Python 3.8 atau yang lebih baru terpasang.
-- Paket `aspose.html` (pasang dengan `pip install aspose-html`).
+- Paket `aspose.html` (pasang dengan `pip install aspose-html-net`).
 - File HTML input yang berada di direktori yang diketahui (misalnya, `YOUR_DIRECTORY/input.html`).
 
 Prasyarat ini memastikan kode dapat berjalan tanpa pengaturan tambahan.
@@ -172,7 +168,7 @@ Variasi ini memungkinkan Anda menyesuaikan **configure html resource handling** 
 
 ## Daftar periksa pemecahan masalah
 
-- **ImportError** – Pastikan `aspose-html` terpasang (`pip install aspose-html`).
+- **ImportError** – Pastikan `aspose-html` terpasang (`pip install aspose-html-net`).
 - **FileNotFoundError** – Periksa kembali bahwa `input_path` mengarah ke file yang ada.
 - **Kehilangan sumber daya yang tidak terduga** – Jika sumber daya menghilang, tingkatkan `max_handling_depth` atau aktifkan flag `handle_*` tertentu.
 - **Kekhawatiran kinerja** – Turunkan kedalaman atau nonaktifkan handler yang tidak diperlukan (misalnya, JavaScript) untuk mempercepat pemrosesan.
@@ -185,17 +181,10 @@ Anda kini tahu cara **mengonfigurasi penanganan sumber daya HTML** di Python dan
 
 Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta bellek akışı oluşturma – Özel akış oluşturma rehberi
 url: /tr/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memory stream c# oluşturma – Özel akış oluşturma rehberi
 
 Hiç **create memory stream c#** oluşturmanız gerektiğinde hangi API'yi seçeceğinizden emin olmadınız mı? Tek başınıza değilsiniz. Birçok eski projede `IOutputStorage` bulabilirsiniz, yeni kod tabanları ise `ResourceHandler` tercih ediyor. Her iki durumda da amaç aynı: çerçevenizin tüketebileceği bir `Stream` üretmek.
@@ -152,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Görsel açıklama
 
-![create memory stream c# sürecini gösteren diyagram](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt metin:* create memory stream c# sürecini gösteren diyagram
 
 ## Tam Çalıştırılabilir Örnek
@@ -259,8 +253,3 @@ C: Modern `ResourceHandler` ekstra temel‑sınıf mantığı nedeniyle çok kü
 Artık **create memory stream c#**'i her açıdan ele aldık. Hem eski `IOutputStorage` desenini hem de yeni `ResourceHandler` sınıfını kullanarak **how to create stream**'i nasıl yapacağınızı biliyorsunuz, ayrıca **how to handle resources**'ı sorumlu bir şekilde yönetmek ve büyük dosyalar ya da async senaryolar için **custom stream creation** ile deseni genişletmek için pratik ipuçlarını gördünüz.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

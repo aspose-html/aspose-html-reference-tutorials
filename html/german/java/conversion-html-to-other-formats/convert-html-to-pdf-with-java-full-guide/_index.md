@@ -24,10 +24,6 @@ title: HTML mit Java in PDF konvertieren – Vollständige Anleitung
 url: /de/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF mit Java konvertieren – Vollständige Anleitung
 
 Möchten Sie **HTML in PDF** mit Java konvertieren? Dann sind Sie hier genau richtig. In diesem Tutorial führen wir Sie durch die Konvertierung von HTML zu PDF mithilfe der Aspose.HTML‑Bibliothek und behandeln außerdem, wie Sie **JavaScript‑PDF aktivieren**, ein **hochauflösendes PDF** erzeugen, **PDF‑DPI anpassen** und **einheitliche Seitenränder** anwenden – alles in einem einzigen, leicht auszuführenden Beispiel.
@@ -163,8 +159,6 @@ public class ConvertHtmlToPdfWithOptions {
 - Text und Bilder erscheinen dank der 300 DPI‑Einstellung scharf.  
 - Die Ränder sind auf allen Seiten identisch, was dem Dokument ein sauberes, professionelles Aussehen verleiht.
 
-![convert html to pdf example output](https://example.com/convert-html-to-pdf.png "convert html to pdf example output")
-
 *Der obige Screenshot zeigt ein Beispiel‑PDF, das durch den Code erzeugt wurde – beachten Sie die einheitlichen Ränder und die scharfe Darstellung.*
 
 ## Häufige Fragen & Sonderfälle
@@ -192,8 +186,3 @@ Wir haben gerade alles behandelt, was Sie benötigen, um **HTML in PDF** mit Jav
 Was kommt als Nächstes? Versuchen Sie, die DPI auf 600 zu erhöhen für Druckerei‑Qualität, experimentieren Sie mit Querformat oder verketten Sie mehrere HTML‑Dateien zu einem einzigen PDF mithilfe der `PdfDocument`‑Klasse von Aspose. Die Bibliothek ist flexibel genug für Stapelverarbeitung, Wasserzeichen oder sogar digitale Signaturen.
 
 Wenn Sie auf ein Problem stoßen, prüfen Sie, ob das Aspose.HTML‑JAR zu Ihrer JDK‑Version passt, und stellen Sie sicher, dass die HTML‑Datei und ihre Ressourcen erreichbar sind. Viel Spaß beim Programmieren, und mögen Ihre PDFs stets exakt so rendern, wie Sie es sich vorgestellt haben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Získání hodnoty zobrazení elementu v Javě – Průvodce Aspose HTML 
 url: /cs/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání hodnoty display prvku v Java – Průvodce Aspose HTML Sandbox
 
 Už jste se někdy zamýšleli, jak **získat hodnotu display prvku** z živé HTML stránky, když se tváříte, že jste na telefonu? Nejste sami. V mnoha testovacích nebo automatizačních scénářích potřebujete vědět, zda je navigační lišta skrytá, zobrazena nebo přepínána pomocí CSS media queries. Tento tutoriál vás provede přesně tím – pomocí sandbox funkce Aspose.HTML pro Java načtete HTML dokument, nakonfigurujete uživatelský agent podobný mobilnímu, dotážete se na prvek pomocí selektoru a nakonec přečtete jeho vypočtený styl.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dotazovat HTML v Java – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Kompletní How‑To průvodce](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

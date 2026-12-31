@@ -22,10 +22,6 @@ title: Aspose.HTML를 사용하여 HTML을 MHTML로 변환 – 완전한 Java �
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML를 사용한 HTML을 MHTML로 변환 – 완전한 Java 가이드
 
 웹 페이지를 오프라인에서 보거나 이메일에 삽입하기 위해 **HTML을 MHTML로 변환**해야 할 때, 어디서부터 시작해야 할지 막막했던 적이 있나요? 많은 개발자들이 이 문제에 부딪히곤 합니다. 좋은 소식은 Aspose.HTML를 사용하면 몇 줄의 코드만으로도 변환이 가능하다는 점이며, 이 튜토리얼에서는 **HTML을 실시간으로 변환**하는 방법을 정확히 알려드립니다.
@@ -144,8 +140,6 @@ public class HtmlToMhtml {
 
 > **예상 출력:** 프로그램을 실행하면 `output` 폴더 안에 `sample.mhtml` 파일이 생성됩니다. Chrome, Edge, Firefox 등 브라우저에서 열면 저장 당시 HTML과 동일하게 표시됩니다.
 
-![HTML을 MHTML로 변환 예시 다이어그램](https://example.com/convert-html-to-mhtml-diagram.png "HTML 파일에서 MHTML 출력으로 흐르는 과정을 보여주는 다이어그램")
-
 ---
 
 ## HTML 변환 – 환경 설정 방법
@@ -203,8 +197,3 @@ System.out.println("File size: " + converted.length + " bytes");
 다음 단계는? AJAX로 데이터를 가져오는 동적 페이지를 먼저 렌더링한 뒤, 동일한 컨버터에 전달해 보세요. 혹은 `ConversionFormat.MHTML`을 `ConversionFormat.PDF` 혹은 `ConversionFormat.PNG` 등으로 바꾸면 PDF나 이미지 형식으로도 손쉽게 변환할 수 있습니다. 가능성은 무궁무진하며, 핵심 로직은 언제든 재활용할 수 있습니다.
 
 궁금한 점이 있거나 멋진 팁을 발견했다면 아래 댓글에 공유해 주세요. 즐거운 코딩 되시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

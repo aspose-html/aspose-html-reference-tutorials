@@ -22,10 +22,6 @@ title: 從 HTML 建立 PNG – 使用執行緒池快速批量轉換
 url: /zh-hant/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PNG – 使用執行緒池的快速批次轉換
 
 是否曾需要 **從 HTML 建立 PNG**，卻覺得過程緩慢得令人痛苦？你並非唯一遇到這種情況的人——開發者在需要光柵化數十頁時常會卡住。好消息是，只要幾行 Java 程式碼加上功能強大的 Aspose.HTML 函式庫，你就能 **將 HTML 轉換為 PNG**，以平行方式執行，顯著 **加速轉換**，並 **批次轉換 HTML 檔案**，而不必自行編寫影像處理引擎。
@@ -227,8 +223,3 @@ Converter.convert(htmlPath, pngPath, options);
 祝程式開發順利，願你的轉換總在咖啡變冷前完成！ 
 
 ![從 HTML 建立 PNG 示意圖](image.png "展示平行轉換管線以從 HTML 建立 PNG 的圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

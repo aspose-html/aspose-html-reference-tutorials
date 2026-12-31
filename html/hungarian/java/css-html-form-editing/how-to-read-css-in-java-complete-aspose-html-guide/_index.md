@@ -68,10 +68,6 @@ title: Hogyan olvassuk a CSS-t Java-ban – Teljes Aspose.HTML útmutató
 url: /hu/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a CSS-t Java-ban – Teljes Aspose.HTML útmutató
 
 Gondoltad már valaha, **hogyan olvassuk a CSS-t** egy HTML fájlból, miközben Java kódot írsz? Nem vagy egyedül. Sok fejlesztő akad el, amikor programozottan kell megvizsgálni a stílusokat, különösen, ha régi oldalakon dolgozik vagy dinamikus PDF-eket generál.
@@ -85,8 +81,6 @@ Ebben az útmutatóban végigvezetünk egy HTML dokumentum betöltésén Java-ba
 - Egy egyszerű HTML fájl (nevezzük `sample.html`-nek), amely legalább egy olyan elemet tartalmaz, amelynek van osztálya vagy azonosítója, amit ellenőrizni szeretnél.  
 
 Ennyi—nincs nehéz böngésző, nincs Selenium, csak tiszta Java.
-
-![Képernyőkép, amely egy Java IDE-t mutat, ahogy egy HTML fájlt tölt be – hogyan olvassuk a CSS-t](https://example.com/images/java-read-css.png "hogyan olvassuk a CSS-t Java példában")
 
 ## Hogyan olvassuk a CSS-t Java-ban – Lépésről‑lépésre
 
@@ -233,8 +227,3 @@ Ezek a kiegészítések mind ugyanazokra az alapvető koncepciókra épülnek, a
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszünk CSS‑t – Haladó külső CSS szerkesztés Aspose.HTML for Java-val](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Hogyan kérdezzünk le HTML-t Java‑ban – Teljes oktatóanyag](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

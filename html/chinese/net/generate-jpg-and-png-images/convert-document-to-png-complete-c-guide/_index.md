@@ -20,10 +20,6 @@ title: 将文档转换为 PNG – 完整 C# 指南
 url: /zh/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文档转换为 PNG – 完整 C# 指南
 
 是否曾经需要**将文档转换为 PNG**，却不确定哪些设置能让输出既清晰又尺寸合适？你并不孤单。在许多项目中——报告、缩略图或网页预览——获得正确的图像尺寸和质量至关重要，下面的代码正好演示了如何做到这一点。
@@ -239,8 +235,3 @@ class ConvertToPngDemo
 现在你已经掌握了在 C# 中**将文档转换为 PNG**的完整流程，能够精准**设置图像尺寸**、**调整图像质量**，并高效**保存渲染图像**。无论是生成单个缩略图还是完整的页面画廊，本文展示的模式都能让你对输出结果拥有完全控制。
 
 下一步？尝试交换 `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

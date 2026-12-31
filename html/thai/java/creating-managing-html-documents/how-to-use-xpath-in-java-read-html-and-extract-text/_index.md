@@ -22,10 +22,6 @@ title: วิธีใช้ XPath ใน Java – อ่าน HTML และ�
 url: /th/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ XPath ใน Java – อ่านไฟล์ HTML และดึงข้อความ
 
 เคยสงสัย **how to use xpath** เมื่อคุณต้องการอ่านไฟล์ HTML ใน Java หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องดึงชื่อเรื่อง, หัวข้อ, หรือโหนดอื่น ๆ จากหน้าเว็บที่สร้างขึ้น ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของโค้ดคุณสามารถสอบถาม DOM ได้เช่นเดียวกับในเบราว์เซอร์ แล้วดึงข้อความที่ต้องการออกมา
@@ -195,8 +191,3 @@ We’ve just shown **how to use xpath** in Java to read an HTML file, select an 
 Next, you might explore **xpath select element java** for more complex queries, or combine this approach with **java extract element text** from multiple nodes to build a mini‑crawler. The possibilities are endless, and the code you’ve just written will serve as a reliable building block.
 
 Got questions about handling attributes, namespaces, or performance tweaks? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

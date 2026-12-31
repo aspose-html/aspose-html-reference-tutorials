@@ -20,10 +20,6 @@ title: C#でHTMLからPDFを作成 – フォントを埋め込んでPDFに変�
 url: /ja/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML から PDF を作成 – フォント埋め込みと PDF 変換
 
 **HTML から PDF を作成**したいけど、カスタムフォントをきれいに保つ方法が分からない…という経験はありませんか？同じ悩みを抱える開発者は多いです。Aspose.HTML を使えば、ウェブフォントを埋め込み、HTML を PDF に変換し、さらに **HTML を PDF として保存** するのが数行の C# で可能です。
@@ -235,8 +231,3 @@ class FontStyleDemo
 <img src="assets/create-pdf-from-html-diagram.png" alt="Create PDF from HTML example with embedded font">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

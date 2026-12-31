@@ -7,12 +7,7 @@ weight: 29
 url: /vi/net/rendering-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị tài liệu HTML
-
 
 Bạn có muốn nâng cao chuyên môn trong việc dựng tài liệu HTML bằng Aspose.HTML cho .NET không? Không cần tìm đâu xa! Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn từng bước trong quy trình, đảm bảo bạn trở nên thành thạo trong việc dựng HTML bằng Aspose.HTML.
 
@@ -165,10 +160,3 @@ Học cách chuyển đổi HTML thành hình ảnh trong C# bằng Aspose.HTML,
 Học cách bật khử răng cưa để cải thiện chất lượng hình ảnh khi render HTML thành PNG trong C# bằng Aspose.HTML.
 ### [Cách cải thiện độ rõ nét của văn bản trong Aspose.HTML bằng hinting](./how-to-improve-text-clarity-in-aspose-html-with-hinting/)
 Học cách sử dụng hinting để tăng độ rõ nét của văn bản trong Aspose.HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

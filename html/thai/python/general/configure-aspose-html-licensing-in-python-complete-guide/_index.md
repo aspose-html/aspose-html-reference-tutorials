@@ -44,10 +44,8 @@ schemas:
   - answer: Absolutely. As long as the .NET runtime is present and the **license file
       path** points to a readable location inside the container, the license is applied.
     question: Does the license work with Linux containers?
-  - answer: 'Just replace the `.lic` file and re‑run the `set_license` call. No code
-      changes required. ## Conclusion You’ve now mastered how to **configure Aspose
-      HTML licensing** in Python, from installing the package to verifying that the
-      **apply Aspose license** step succeeded. By handling the **license file '
+  - answer: Just replace the `.lic` file and re‑run the `set_license` call. No code
+      changes required.
     question: What if I need to switch between a trial and a full license?
   type: FAQPage
 tags:
@@ -57,10 +55,6 @@ tags:
 title: กำหนดค่าใบอนุญาต Aspose HTML ใน Python – คู่มือฉบับสมบูรณ์
 url: /th/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # กำหนดค่าใบอนุญาต Aspose HTML ใน Python – คู่มือฉบับสมบูรณ์
 
@@ -84,7 +78,7 @@ url: /th/python/general/configure-aspose-html-licensing-in-python-complete-guide
 สิ่งแรกที่คุณต้องการคือ wrapper อย่างเป็นทางการของ Aspose.HTML ที่ทำให้ Python สามารถสื่อสารกับไลบรารี .NET ด้านล่างได้ รันคำสั่งต่อไปนี้ภายใน virtual environment ของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **ทำไมเรื่องนี้สำคัญ:** แพ็กเกจจะดึง .NET assemblies แบบเนทีฟมาโดยอัตโนมัติ ซึ่งหมายความว่าคุณสามารถใช้กลไกการกำหนดใบอนุญาตเดียวกับที่ใช้ในโครงการ C#—แต่ทำจาก Python
@@ -265,8 +259,3 @@ A: เพียงแทนที่ไฟล์ `.lic` แล้วเรีย
 - [ใช้ใบอนุญาต Metered ใน .NET กับ Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [บทเรียนและตัวอย่างครบถ้วนของ Aspose.HTML สำหรับ .NET](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

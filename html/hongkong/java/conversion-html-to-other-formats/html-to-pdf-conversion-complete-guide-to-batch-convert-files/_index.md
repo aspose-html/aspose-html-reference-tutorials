@@ -20,10 +20,6 @@ title: HTML 轉 PDF 轉換 – 使用 Aspose.HTML 批量轉換檔案的完整指
 url: /zh-hant/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf conversion – 完整功能批次轉換教學
 
 是否曾經需要為數十個檔案執行 **html to pdf conversion**，卻不想為每個檔案都啟動一次獨立程序？這是常見的痛點，尤其是同一個專案同時需要把 SVG 圖形轉成 PNG，或把電子書轉成 Word 文件時。本文將示範如何使用單一、乾淨的 Java 程式 **批次轉換** 混合類型的文件。
@@ -234,8 +230,6 @@ Aspose.HTML 預設會把診斷訊息寫入主控台。你可以透過設定 `jav
 
 ## 視覺化概覽
 
-![html to pdf conversion batch diagram](https://example.com/batch-diagram.png "Diagram showing how html to pdf conversion, svg to png conversion, and epub to docx conversion are queued and processed together")
-
 *圖片說明文字：* **html to pdf conversion** 批次圖示，說明多種檔案類型在一次執行中被排程與處理。
 
 ---
@@ -247,8 +241,3 @@ Aspose.HTML 預設會把診斷訊息寫入主控台。你可以透過設定 `jav
 接下來想挑戰什麼？可以嘗試加入 PDF 加浮水印、壓縮 PNG 輸出，或把此批次工作整合進 Spring Boot 微服務。相同的模式可無縫擴展——只要持續排入工作，讓批次引擎負責繁重的處理。
 
 如果在實作過程中遇到問題，或有進一步優化的想法，歡迎在下方留言討論。祝開發順利，享受批次轉換的簡潔與高效！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

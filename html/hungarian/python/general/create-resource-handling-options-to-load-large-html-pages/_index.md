@@ -36,10 +36,6 @@ title: Erőforrás-kezelési lehetőségek létrehozása nagy HTML oldalak betö
 url: /hu/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre erőforrás‑kezelési beállításokat nagy HTML oldalak betöltéséhez
 
 Ha **create resource handling options**-t kell létrehoznia egy hatalmas HTML fájlhoz, ez az útmutató pontosan megmutatja, hogyan állíthatja be őket, majd **load large HTML page** tartalmat tölthet be biztonságosan. A nagy oldalak gyakran tartalmaznak mélyen beágyazott szkripteket, képeket vagy külső erőforrásokat, amelyek a parsert végtelen rekurzióba taszítják. Az automatikus betöltési mélység korlátozásával a memóriahasználat előre látható marad, és elkerülhetők a timeoutok.
@@ -187,8 +183,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

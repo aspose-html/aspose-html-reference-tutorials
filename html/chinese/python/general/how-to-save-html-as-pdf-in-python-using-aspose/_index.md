@@ -53,10 +53,6 @@ title: 如何使用 Aspose 在 Python 中将 HTML 保存为 PDF
 url: /zh/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose 将 HTML 保存为 PDF
 
 如果您需要 **快速将 HTML 保存为 PDF**，Aspose.HTML for Python 提供了简洁的单行 API。无论是构建报表服务还是归档网页，本指南都将向您展示如何以 Python 方式将 HTML 转换为 PDF，并在处理大文档时避免内存耗尽。
@@ -85,7 +81,7 @@ url: /zh/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 Aspose.HTML 以纯 Python wheel 形式发布。使用 pip 安装：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 该包已包含所有本机二进制文件，无需额外的运行时环境。
@@ -260,8 +256,3 @@ print(f"Conversion complete: '{OUTPUT_PATH}' has been created.")
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

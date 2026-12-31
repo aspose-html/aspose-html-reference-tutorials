@@ -20,10 +20,6 @@ title: HTMLをPNGに変換する方法 – 完全C#ガイド
 url: /ja/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG にレンダリングする方法 – 完全 C# ガイド
 
 低レベルのグラフィック API と格闘せずに、**HTML をレンダリングする方法**で鮮明な PNG 画像にしたいと思ったことはありませんか？ あなただけではありません。メールプレビュー用のサムネイル、テストスイート用のスナップショット、UI モックアップ用の静的アセットが必要な場合など、HTML をビットマップに変換することは、ツールボックスに入れておくと便利なテクニックです。
@@ -204,8 +200,3 @@ class RenderTextWithNewOptions
 次の課題に挑戦したいですか？マルチページレポートのレンダリングやフォントの変更、出力形式を JPEG や BMP に切り替えるなどを試してみてください。同じパターンが適用できるので、簡単にこのソリューションを拡張できるはずです。
 
 コーディングを楽しんで、スクリーンショットが常にピクセル単位で完璧でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

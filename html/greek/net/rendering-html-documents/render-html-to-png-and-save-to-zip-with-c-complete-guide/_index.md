@@ -23,10 +23,6 @@ title: Απόδοση HTML σε PNG και αποθήκευση σε ZIP με C#
 url: /el/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PNG και Αποθήκευση σε ZIP με C# – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **render HTML to PNG** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε την εικόνα και το αρχικό markup μαζί; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν δημιουργούν εργαλεία αναφοράς, μικρογραφίες email ή πακέτα εκτός σύνδεσης τεκμηρίωσης.
@@ -272,8 +268,3 @@ A: Το ενσωματωμένο `ZipArchive` δεν υποστηρίζει κρ
 ## Συμπέρασμα
 
 Τώρα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

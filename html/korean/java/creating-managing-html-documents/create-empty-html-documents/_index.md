@@ -13,10 +13,6 @@ url: /ko/java/creating-managing-html-documents/create-empty-html-documents/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML을 사용하여 빈 HTML Java 만들기
 
 ## 소개
@@ -94,13 +90,6 @@ Aspose.HTML는 무료 체험판을 제공하지만, 장기 사용을 위해서�
 
 ---
 
-**Last Updated:** 2026-04-03  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-03  
+**테스트 환경:** Aspose.HTML for Java 23.12  
+**작성자:** Aspose  

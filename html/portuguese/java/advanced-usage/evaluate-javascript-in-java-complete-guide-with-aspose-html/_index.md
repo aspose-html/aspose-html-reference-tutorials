@@ -21,10 +21,6 @@ title: Avaliar JavaScript em Java – Guia Completo com Aspose.HTML
 url: /pt/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avaliar JavaScript em Java – Guia Completo com Aspose.HTML
 
 Já precisou **avaliar JavaScript em Java** mas não tinha certeza de qual API poderia fazer a ponte? Você não está sozinho; muitos desenvolvedores Java encontram essa barreira ao tentar manipular HTML ou executar lógica do lado do cliente no servidor. A boa notícia? Aspose.HTML fornece um motor de script que permite **executar JavaScript a partir de Java**, alterar o DOM e chamar funções — tudo sem um navegador.
@@ -116,8 +112,6 @@ Finalmente, demonstramos **definir innerHTML JavaScript** executando um trecho q
 > **O que esperar:**  
 > Após a execução do `eval`, o `<body>` do documento em memória agora contém `<p>Hello</p>`. A expressão então lê `document.body.textContent`, que o motor retorna ao Java como uma string. Isso demonstra o poder de **executar JavaScript a partir de Java** mantendo tudo com segurança de tipo.
 
-![exemplo de avaliação de javascript em java – mostra um console Java imprimindo resultados](https://example.com/images/eval-js-in-java.png)
-
 *Texto alternativo da imagem: exemplo de avaliação de javascript em java – mostra um console Java imprimindo resultados*
 
 ## Variações Comuns e Casos de Borda
@@ -206,8 +200,3 @@ A partir daqui você pode explorar:
 Sinta-se à vontade para experimentar — troque a função `add` por algo mais complexo, ou alimente strings JSON no script e analise-as de volta em Java. As possibilidades são tão abertas quanto o console de um navegador, mas com a segurança e desempenho de um processo Java server‑side.
 
 Tem perguntas ou encontrou algum problema? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment prendre une capture d'écran d’une page Web avec Aspose HTML �
 url: /fr/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment capturer une capture d'écran d'une page web avec Aspose HTML – guide Java
 
 Vous vous êtes déjà demandé **comment capturer une capture d'écran** d'une page web dynamique sans ouvrir de navigateur ? Vous n'êtes pas le seul. Dans de nombreux projets—tests, surveillance ou archivage de contenu—vous avez besoin d'une méthode fiable pour transformer du HTML en fichier bitmap. Bonne nouvelle : Aspose.HTML pour Java rend cela très simple.
@@ -161,10 +157,3 @@ Vous disposez maintenant d’une solution solide, de bout en bout, pour **commen
 N’hésitez pas à expérimenter : modifiez le DPI pour des actifs imprimables, remplacez le PNG par du JPEG si la taille du fichier compte, ou intégrez ce code dans une pipeline CI pour des tests de régression UI automatisés.  
 
 Des questions sur **comment convertir html** dans d’autres environnements, ou besoin d’aide pour des astuces d’authentification ? Laissez un commentaire ci‑dessous, et bon codage !  
-
-![comment capturer une capture d'écran d'une page web avec Aspose HTML Java](https://example.com/assets/screenshot-demo.png "comment capturer une capture d'écran d'une page web avec Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tworzenie PDF z HTML w Javie – Przewodnik po równoległej konwersji ws
 url: /pl/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z HTML – Równoległa konwersja wsadowa w Javie
 
 Kiedykolwiek potrzebowałeś **create PDF from HTML**, ale czułeś się przytłoczony ręcznym przetwarzaniem dziesiątek plików po kolei? Nie jesteś jedyny. W wielu projektach — generatorach faktur, archiwizatorach statycznych stron czy automatycznych pipeline'ach raportowych — zamiana stosu stron HTML na PDF-y to codzienna praca.  
@@ -220,8 +216,6 @@ Każda konwersja ładuje cały dokument HTML do pamięci. Jeśli pracujesz z ogr
 
 ## Przegląd wizualny
 
-![Diagram pokazujący pliki HTML → ThreadPool → Konwersję Aspose → pliki PDF](https://example.com/diagram.png "przepływ tworzenia pdf z html")
-
 *Tekst alternatywny obrazu:* **przepływ tworzenia pdf z html**
 
 ## Zakończenie
@@ -233,8 +227,3 @@ Pamiętaj, że podstawowe pomysły — **convert html to pdf**, **how to use thr
 Gotowy na kolejny krok? Spróbuj dodać własne `PdfSaveOptions`, eksperymentuj z dynamicznym skanowaniem katalogów lub zintegrować ten fragment kodu w mikroserwisie Spring Boot, który przyjmuje przesyłanie HTML przez REST. Nie ma granic, a teraz masz solidną podstawę do dalszego rozwoju.
 
 Szczęśliwego kodowania i niech Twoje PDF-y zawsze renderują się perfekcyjnie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

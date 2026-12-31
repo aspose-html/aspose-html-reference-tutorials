@@ -23,10 +23,6 @@ title: Как получить вычисленный стиль в Java – П�
 url: /ru/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить вычисленный стиль в Java – Полное руководство по Aspose.HTML
 
 Вы когда‑нибудь задавались вопросом **how to get computed style** для узла DOM, когда работаете с Java? Возможно, вы создаёте генератор PDF, веб‑скрейпер или просто хотите проверить окончательный вид страницы — в любом случае вам понадобятся точные значения CSS после применения каскада.  
@@ -242,8 +238,3 @@ for (String prop : props) {
 - Комбинирование Aspose.HTML с конвертацией в PDF для встраивания стилизованного контента непосредственно в PDF‑файлы.
 
 Попробуйте, измените селектор, получайте разные свойства и наблюдайте, как меняются вычисленные значения. Приятного кодинга, и не стесняйтесь оставлять комментарий, если столкнётесь с проблемами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

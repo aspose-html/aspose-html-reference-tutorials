@@ -10,12 +10,6 @@ url: /ru/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить тайм‑аут – Управление сетевым тайм‑аутом в Aspose.HTML для Java
 
 ## Введение
@@ -132,10 +126,3 @@ A: Вы можете запросить временную лицензию дл
 **Последнее обновление:** 2026-02-23  
 **Тестировано с:** Aspose.HTML for Java 23.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

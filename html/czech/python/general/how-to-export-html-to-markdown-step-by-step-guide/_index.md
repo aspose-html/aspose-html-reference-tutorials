@@ -30,7 +30,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -50,10 +50,9 @@ schemas:
   - answer: 'Add `MarkdownFeatures.HEADING` to the feature list. Example: `include_features=[MarkdownFeatures.LINK,
       MarkdownFeatures.PARAGRAPH, MarkdownFeatures.HEADING]`.'
     question: What if I need to keep headings (`<h1>`, `<h2>`) as well?
-  - answer: 'No. Inline styles are stripped because Markdown has no native styling.
+  - answer: No. Inline styles are stripped because Markdown has no native styling.
       If you need to preserve styling, consider converting to HTML first, then using
       a CSS‑in‑Markdown approach, but that goes beyond simple **html to markdown conversion**.
-      --- ## Conclusion We’ve just walked through **how to export h'
     question: Does the converter handle inline CSS?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Jak exportovat HTML do Markdownu – krok za krokem
 url: /cs/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak exportovat HTML do Markdown – Kompletní Python tutoriál
 
@@ -86,7 +81,7 @@ V tomto průvodci vám ukážeme praktický způsob, jak **převést html na mar
 
 - Python 3.8 nebo novější nainstalovaný na vašem počítači.
 - Základní znalost příkazové řádky.
-- Balíček `aspose.html` (nebo podobný), který poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `MarkdownFeatures`. Pokud jej ještě nemáte, můžete jej nainstalovat pomocí `pip install aspose-html`.
+- Balíček `aspose.html` (nebo podobný), který poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `MarkdownFeatures`. Pokud jej ještě nemáte, můžete jej nainstalovat pomocí `pip install aspose-html-net`.
 
 > **Pro tip:** Pokud používáte virtuální prostředí (vysoce doporučeno), aktivujte jej před instalací balíčku, aby byly vaše závislosti přehledné.
 
@@ -98,7 +93,7 @@ Nejprve si přidejme knihovnu. Níže uvedený příklad kódu ukazuje přesné 
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -186,7 +181,7 @@ Spojením všech částí získáte připravený skript, který zahrnuje instala
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys
@@ -260,8 +255,3 @@ Jste připraveni na další výzvu? Zkuste přidat podporu pro obrázky (`Markdo
 - [Převést HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Převést HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

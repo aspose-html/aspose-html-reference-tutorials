@@ -50,10 +50,6 @@ title: Uložte webovou stránku jako MHTML pomocí Aspose HTML pro Java – krok
 url: /cs/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit webovou stránku jako mhtml – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **uložit webovou stránku jako mhtml**, ale nebyli jste si jisti, která knihovna to udělá za vás? Nejste v tom sami. Mnoho vývojářů narazí na problém, když chtějí jednosouborový snímek živé stránky — zejména když potřebují mít všechny obrázky, CSS a skripty zabalené dohromady.
@@ -238,17 +234,10 @@ Vyzkoušejte to, upravte nastavení a dejte nám vědět, jak vám to funguje ve
 
 ![save webpage as mhtml example](images/save-webpage-as-mhtml.png "Illustration of a saved MHTML file opened in a browser")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní přístupy ve svých projektech.
 
 - [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

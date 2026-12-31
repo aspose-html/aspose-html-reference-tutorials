@@ -25,10 +25,6 @@ title: Manejador de recursos personalizado – Convertir página web a ZIP en C#
 url: /es/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # controlador de recursos personalizado – Convertir página web a ZIP en C#
 
 ¿Alguna vez necesitaste un **custom resource handler** para obtener una página en vivo y almacenar cada recurso en un único archivo ZIP? Sí, es un escenario que muchos de nosotros enfrentamos cuando queremos archivar una página de destino de marketing o enviar una copia offline de un artículo de ayuda. ¿La buena noticia? Con Aspose.HTML puedes **convert URL to zip** en solo unas pocas líneas de C# — sin herramientas externas, sin crear el ZIP manualmente.
@@ -271,8 +267,3 @@ Ejecuta con `dotnet run`. Después de unos segundos verás `output.zip` en la ca
 ## Conclusión
 
 Acabamos de mostrar cómo un **custom resource handler** puede convertir cualquier URL en vivo en un paquete ZIP ordenado — esencialmente una utilidad **download webpage zip** construida con unas pocas líneas de C#. El enfoque es
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

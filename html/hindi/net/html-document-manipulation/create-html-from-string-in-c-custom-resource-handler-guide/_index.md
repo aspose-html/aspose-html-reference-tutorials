@@ -24,10 +24,6 @@ title: C# में स्ट्रिंग से HTML बनाएं – क
 url: /hi/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML from String in C# – Custom Resource Handler Guide
 
 क्या आपको कभी **create html from string** करने की ज़रूरत पड़ी है .NET ऐप में, लेकिन अस्थायी फ़ाइल लिखे बिना आउटपुट कैप्चर करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई ऑटोमेशन परिदृश्यों में आप **convert html to string** करना चाहेंगे, इसे सीधे मेमोरी बफ़र में पाइप करेंगे, और शायद **output html console** डिबगिंग के लिए दिखाएँगे।  
@@ -43,8 +39,6 @@ url: /hi/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 - तेज़ **output html console** के लिए एक त्वरित तरीका।  
 
 कोई बाहरी सर्विस नहीं, कोई फ़ाइल I/O नहीं, सिर्फ शुद्ध C# कोड जिसे आप किसी भी कंसोल या ASP.NET प्रोजेक्ट में डाल सकते हैं।
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
@@ -236,8 +230,3 @@ class Program
 इसे अपने अगले माइक्रोसर्विस, यूनिट टेस्ट, या त्वरित‑स्क्रिप्ट में आज़माएँ। पैटर्न स्केलेबल, परफ़ॉर्मेंट, और कोडबेस को साफ़ रखता है।  
 
 यदि आपको कोई समस्या मिली या आपके पास एक्सटेंशन के आइडिया हैं, तो नीचे कमेंट करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

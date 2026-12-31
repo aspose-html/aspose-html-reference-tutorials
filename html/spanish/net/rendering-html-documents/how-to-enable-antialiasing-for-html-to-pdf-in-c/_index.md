@@ -25,10 +25,6 @@ title: Cómo habilitar el antialiasing para HTML‑a‑PDF en C#
 url: /es/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar el antialiasing para HTML‑to‑PDF en C#
 
 ¿Alguna vez te has preguntado **cómo habilitar el antialiasing** al convertir una página HTML en PDF? No estás solo: muchos desarrolladores se topan con el mismo problema cuando el resultado se ve dentado, sobre todo en pipelines CI basados en Linux. ¿La buena noticia? Con unas pocas líneas de código de Aspose.Html puedes suavizar esos bordes, aplicar estilo en negrita y obtener un PDF limpio sin esfuerzo.
@@ -187,8 +183,3 @@ Pero cuando necesitas modificar un documento sobre la marcha —por ejemplo, seg
 Hemos cubierto **cómo habilitar el antialiasing** al **renderizar HTML PDF** en C#, demostrado **cómo aplicar negrita** al estilo, y recorrido **cómo convertir HTML** usando Aspose.Html. El fragmento de código completo anterior está listo para integrarse en cualquier proyecto .NET, y las variaciones opcionales te proporcionan una base sólida para escenarios más complejos como streaming o compilaciones basadas en Docker.
 
 ¿Próximos pasos? Prueba cambiar `PdfSaveOptions` por `PngSaveOptions` para generar capturas de pantalla de alta resolución, o experimenta con CSS personalizado para impulsar una marca dinámica. Si tienes curiosidad por otras salidas
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

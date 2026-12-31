@@ -47,10 +47,8 @@ schemas:
   - answer: WebP supports alpha channel out of the box, so any transparent regions
       in the SVG will stay transparent in the WebP output.
     question: What if I need a transparent background?
-  - answer: 'Wrap the conversion logic in a loop that iterates over a directory of
-      `.svg` files. Remember to change the output filename for each iteration. ##
-      Wrap‑Up We’ve just **convert svg to webp** using a clean, end‑to‑end Java solution.
-      By following the steps above you can also **convert animated svg to we'
+  - answer: Wrap the conversion logic in a loop that iterates over a directory of
+      `.svg` files. Remember to change the output filename for each iteration.
     question: How do I batch‑convert multiple SVGs?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: convertir svg en webp – Guide complet Java pour les SVG animés
 url: /fr/java/conversion-html-to-various-image-formats/convert-svg-to-webp-full-java-guide-for-animated-svgs/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # convertir svg en webp – Guide complet Java pour les SVG animés
 
@@ -248,8 +242,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir html en webp – Guide complet Java avec Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [svg en png java – Convertir SVG en image avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Comment convertir SVG en XPS avec Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

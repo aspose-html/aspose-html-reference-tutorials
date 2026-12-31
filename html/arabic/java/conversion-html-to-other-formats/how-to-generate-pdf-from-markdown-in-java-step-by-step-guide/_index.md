@@ -52,10 +52,6 @@ title: كيفية إنشاء pdf من markdown في Java – دليل كامل
 url: /ar/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء pdf من markdown في Java – دليل كامل
 
 إذا كنت بحاجة إلى **إنشاء pdf من markdown** دون التعامل مع أدوات الطرف الثالث، فأنت في المكان الصحيح. يتلقى العديد من مطوري Java وثائق، تقارير، أو ملفات readme بصيغة markdown ويجب عليهم تقديم PDF مصقول لأصحاب المصلحة. تجعل Aspose.HTML for Java عملية التحويل سلسة: فهي تحلل markdown، تُنشئ HTML نظيف، ثم تُنتج PDF مع صفحة عنوان مستمدة من front‑matter اختياري — كل ذلك في شفرة Java صافية.
@@ -302,7 +298,6 @@ PDF generated – output/sample-document.pdf
 
 برمجة سعيدة!
 
-![how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 [how to generate pdf example](https://example.com/images/pdf-generation-diagram.png "Diagram showing markdown → HTML → PDF flow")
 
 ## الأسئلة المتكررة
@@ -322,19 +317,12 @@ PDF generated – output/sample-document.pdf
 **س: هل من الممكن تضمين خطوط غير مثبتة على الخادم؟**  
 ج: نعم — استخدم `PdfSaveOptions.setEmbedFonts(true)` ووفّر ملفات الخط عبر `setFontFolderPath`.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-14  
+**تم الاختبار مع:** Aspose.HTML for Java 23.10  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

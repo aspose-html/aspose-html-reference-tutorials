@@ -47,10 +47,6 @@ title: كيفية تمكين Clear Type – تمكين وضع التنعيم ف�
 url: /ar/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين Clear Type – تمكين وضع Smoothing Mode في .NET
 
 هل تساءلت يومًا **كيف يمكنك تمكين clear type** لواجهة .NET الخاصة بك وجعل النص يبدو حادًا كالشفرة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما تبدو تسميات تطبيقهم غير واضحة على شاشات عالية الدقة DPI، والحل بسيط بشكل مفاجئ. في هذا الدرس سنستعرض الخطوات الدقيقة لتمكين clear type **و** تمكين وضع التنعيم حتى تحصل الرسومات على لمسة نهائية مصقولة.
@@ -204,8 +200,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 فيما يلي مقتطف مشروع WinForms مستقل يمكنك لصقه في فئة نموذج جديدة. يتضمن جميع الأجزاء التي ناقشناها، من توجيهات using إلى طريقة `OnPaint`.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -213,8 +207,3 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 - [كيفية تمكين مضاد التعرج في C# – حواف ناعمة](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [كيفية تمكين مضاد التعرج عند تحويل DOCX إلى PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [كيفية تصيير HTML كـ PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

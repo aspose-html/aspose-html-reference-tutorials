@@ -66,10 +66,6 @@ title: Δημιουργήστε sandbox για HTML σε Java – Πλήρης �
 url: /el/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία sandbox για HTML σε Java – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε ποτέ χρειαστεί να **create sandbox for HTML** σε μια εφαρμογή Java αλλά δεν ήξερες πώς να κρατήσεις τα κακόβουλα scripts μακριά; Δεν είστε ο μόνος. Στις σύγχρονες web‑κεντρικές εφαρμογές Java, η φόρτωση τρίτου‑μέρους HTML χωρίς κατάλληλη απομόνωση είναι συνταγή για προβλήματα.  
@@ -267,8 +263,3 @@ Document loaded with CSP enforcement.
 - [Δημιουργία PDF από HTML χρησιμοποιώντας Aspose.HTML για Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Δημιουργία Κενών Εγγράφων HTML στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

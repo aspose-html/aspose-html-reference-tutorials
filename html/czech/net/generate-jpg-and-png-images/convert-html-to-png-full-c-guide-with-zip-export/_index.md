@@ -23,10 +23,6 @@ title: Převod HTML na PNG – Kompletní průvodce C# s exportem ZIP
 url: /cs/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PNG – Kompletní průvodce v C# s exportem do ZIP
 
 Už jste někdy potřebovali **převést HTML na PNG**, ale nebyli jste si jisti, která knihovna to zvládne bez použití headless prohlížeče? Nejste v tom sami. V mnoha projektech – náhledy e‑mailů, ukázky dokumentace nebo rychlé náhledy obrázků – je převod webové stránky na statický obrázek reálnou potřebou.  
@@ -227,8 +223,3 @@ Jste připraveni na další krok? Zkuste změnit velikost renderování, experim
 Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komentář níže. Šťastné programování! 
 
 ![convert html to png example](example.png "convert html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

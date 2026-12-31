@@ -25,10 +25,6 @@ title: Egyéni felhasználói ügynök beállítása Java-ban – Weboldal betö
 url: /hu/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi felhasználói ügynök beállítása Java-ban – Weboldal betöltése sandboxban
 
 Valaha szükséged volt **egyedi felhasználói ügynök beállítására Java-ban**, de nem tudtad, hogyan tudod a céloldalt azt hinni, hogy mobil böngésző vagy? Nem vagy egyedül. Sok oldal más HTML-t szolgáltat, vagy akár blokkolja a kéréseket, ha az *User‑Agent* fejléc nem ismerős. A jó hír? Az Aspose.HTML segítségével **egyedi felhasználói ügynököt állíthatsz be** egy sandboxon belül, betöltheted az oldalt, és a DOM-mal úgy dolgozhatsz, mintha egy valódi eszköz renderelte volna.
@@ -43,8 +39,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, futtatható példán, amely m
 - Internetkapcsolat a példában szereplő URL‑hez (`https://example.com`)
 
 Ennyi—nincsenek extra szerverek, nincs headless böngésző, csak néhány sor tiszta Java.
-
-![Egyedi felhasználói ügynök beállítása példa](https://example.com/image.png "egyedi felhasználói ügynök beállítása Java sandboxban")
 
 ## 1. lépés: A sandbox konfigurálása – a hely, ahol **egyedi felhasználói ügynököt állítasz be**
 
@@ -191,8 +185,3 @@ Ezután gondold meg a példa kibővítését specifikus elemek kinyerésére (`h
 Nyugodtan kísérletezz különböző eszközkarakterláncokkal, képernyőméretekkel vagy akár egyedi fejlécekkel. Minél többet játszol velük, annál jobban megérted, hogyan reagálnak a szerverek a különböző ügynökökre – ez egy kulcsfontosságú képesség a webes automatizálás, tesztelés és adatkinyerés terén.
 
 Boldog kódolást, és legyenek a kéréseid mindig szívesen fogadva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 使用 Java 將 HTML 轉換為 PDF – 並行批次指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 轉換 HTML 為 PDF – 平行批次指南
 
 曾經需要 **convert HTML to PDF** 但感到被大量檔案搞得手忙腳亂嗎？你並不是唯一——許多開發者在構建報表產生器或發票匯出工具時都會碰到這個瓶頸。好消息是？只要幾行 Java 程式碼加上一個聰明的執行緒池，你就能 **batch convert HTML to PDF**，**save HTML document as PDF**，甚至在工作完成後 **shutdown ExecutorService gracefully**。
@@ -198,8 +194,6 @@ public class HTMLDocument {
 
 以下是完整程式碼，你可以直接複製貼上至單一的 `HtmlToPdfBatch.java` 檔案。只需在 `pom.xml` 或 Gradle 建置檔中加入 OpenHTMLtoPDF（或你偏好的函式庫）相依，即可執行。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -207,8 +201,3 @@ public class HTMLDocument {
 - [如何在 Java 中使用 Aspose.HTML 轉換 HTML 為 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java 轉換 HTML 為 PDF – 在 Aspose.HTML 中設定環境](/html/english/java/configuring-environment/)
 - [Java 轉換 HTML 為 PDF – 逐步指南與頁面尺寸設定](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

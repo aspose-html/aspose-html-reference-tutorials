@@ -23,10 +23,6 @@ title: Mengonversi HTML ke PDF – Panduan Lengkap Menyimpan PDF ke Azure Blob
 url: /id/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF – Panduan Lengkap Menyimpan PDF ke Azure Blob
 
 Pernah perlu **mengonversi HTML ke PDF** dan kemudian langsung menaruh PDF tersebut ke penyimpanan Azure Blob? Anda tidak sendirian. Banyak pengembang mengalami kendala ini saat membangun pipeline pelaporan, generator faktur, atau pengekspor situs statis. Kabar baiknya? Dengan Aspose HTML Cloud Anda dapat melakukannya dalam beberapa baris Java—tanpa memerlukan pustaka PDF lokal.
@@ -163,8 +159,6 @@ Jika ukuran file nol, periksa kembali jalur HTML sumber dan `PdfSaveOptions`. Ke
 
 ---
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "convert html to pdf using Aspose and Azure Blob")
-
 *Teks alt gambar:* **convert html to pdf using Aspose and Azure Blob**
 
 ---
@@ -176,8 +170,3 @@ Anda kini memiliki pola lengkap yang siap produksi untuk **mengonversi html ke p
 Apa selanjutnya? Coba ganti `PdfSaveOptions` dengan `ImageSaveOptions` untuk menghasilkan PNG alih-alih PDF, atau hubungkan fungsi ini dengan pemicu Azure Event Grid sehingga setiap file HTML baru otomatis dikonversi. Kemungkinannya tak terbatas ketika Anda menggabungkan penyimpanan cloud dengan konversi on‑demand.
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemukan kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,7 +39,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -49,10 +49,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: إنشاء ماركداون من HTML – دليل بايثون الكامل (Aspose.HTML)
 url: /ar/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # إنشاء markdown من html – دليل Python الكامل (Aspose.HTML)
 
@@ -96,7 +91,7 @@ url: /ar/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 يمكنك تثبيت المكتبة بأمر pip واحد:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل داخل بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا للحفاظ على نظافة الاعتمادات.
@@ -262,7 +257,7 @@ python convert.py
 ## الأسئلة المتكررة (FAQs)
 
 **س: هل يعمل هذا على Windows و macOS و Linux؟**  
-ج: نعم. Aspose.HTML مكتبة Python صافية مع ملفات ثنائية أصلية لجميع الأنظمة الرئيسية. فقط تأكد من وجود الحزمة المناسبة (`pip install aspose-html` يتولى الأمر).
+ج: نعم. Aspose.HTML مكتبة Python صافية مع ملفات ثنائية أصلية لجميع الأنظمة الرئيسية. فقط تأكد من وجود الحزمة المناسبة (`pip install aspose-html-net` يتولى الأمر).
 
 **س: ماذا لو كان HTML يحتوي على JavaScript يُغيّر DOM؟**  
 ج: Aspose.HTML يحلل العلامات الثابتة فقط؛ لا ينفّذ السكريبتات. للمحتوى الديناميكي، احرص على تصييره أولًا في متصفح بلا رأس (مثل Playwright) ثم مرّر HTML الناتج إلى المحوّل.
@@ -306,7 +301,6 @@ Converter.convert_html(doc, "inline.md", MarkdownSaveOptions())
 *صورة: لقطة شاشة لنتيجة التحويل (sample.md) تُظهر Markdown نظيف بعد استخدام Aspose.HTML.*  
 **النص البديل:** *إنشاء markdown من html – مثال ملف Markdown تم إنشاؤه بواسطة Aspose.HTML للـ Python*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -314,8 +308,3 @@ Converter.convert_html(doc, "inline.md", MarkdownSaveOptions())
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

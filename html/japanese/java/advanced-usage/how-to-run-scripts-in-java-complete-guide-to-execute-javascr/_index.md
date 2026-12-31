@@ -68,10 +68,6 @@ title: スクリプトの実行方法 – JavaScript を実行してデータを
 url: /ja/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スクリプトの実行方法 – JavaScript を実行してデータを抽出する
 
 If you need to **how to run scripts** that are embedded in an HTML page from a plain Java application, you’ve come to the right place. Many web‑scraping or automation scenarios fail because the data only appears after the page’s JavaScript has executed. In this tutorial you’ll learn a complete, production‑ready way to **run scripts**, then **get element by id**, and finally **extract inner text** using Aspose.HTML for Java. We’ll also touch on **how to execute javascript** in other environments and why **run javascript in java** can be a game‑changer for headless automation.
@@ -342,11 +338,3 @@ A: `.lic` ファイルをクラスパスに配置するか、API を使用する
 - [Java でのスクリプト実行有効化 完全 Aspose HTML ガイド](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java での JavaScript 実行 完全 Aspose HTML ガイド](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Aspose HTML for Java を使用した HTML での JavaScript 実行 完全ガイド](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

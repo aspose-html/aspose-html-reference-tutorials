@@ -25,10 +25,6 @@ title: Java ile Hesaplanmış Stili Al – HTML'den Arka Plan Rengini Çıkar
 url: /tr/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java’yı Al – HTML’den Arka Plan Rengini Çıkar
 
 Belirli bir öğe için **computed style java** almanız gerektiğinde nereden başlayacağınızı bilemediğiniz oldu mu? Tek başınıza değilsiniz—geliştiriciler, tarayıcının uygulayacağı son CSS değerlerini okumaya çalışırken sık sık bir duvara çarparlar. Bu öğreticide bir HTML belgesi java’yı nasıl yükleyeceğimizi, hedef öğeyi nasıl bulacağımızı ve Aspose.HTML kullanarak hesaplanmış stilini, özellikle de zor bulunan arka plan rengini nasıl alacağımızı adım adım göstereceğiz.
@@ -202,8 +198,6 @@ String’i virgüllere göre bölüp parantezleri temizleyerek sayıları ayrı�
 
 ## Görsel Referans
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *Yukarıdaki ekran görüntüsü, arka plan renginin başarıyla çıkarıldığı konsol çıktısını göstermektedir.*
 
 ---
@@ -219,8 +213,3 @@ Temelleri kavradığınıza göre örneği genişletebilirsiniz:
 - Selenium ile birleştirerek uç‑uç UI testlerinde görsel özellikleri doğrulayın.
 
 Yükle, bul, hesapla, çıkar. Kodlamanız keyifli olsun, CSS’niz her zaman beklediğiniz gibi çözülsün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

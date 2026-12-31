@@ -59,11 +59,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Πώς να καλέσετε Java από JavaScript, async fetch και JS engine"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να καλέσετε Java από JavaScript async fetch και μηχανή JS
 
@@ -311,8 +308,3 @@ A: Χρησιμοποιήστε τη μέθοδο `JavaScriptEngine.setDebugMode
 - [Κλήση Java από Javascript Προσθήκη Host Object και Εκτέλεση Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Πώς να Εκτελέσετε Javascript σε Java – Πλήρης Οδηγός](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Ενεργοποίηση Εκτέλεσης Script σε Java – Πλήρης Οδηγός Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

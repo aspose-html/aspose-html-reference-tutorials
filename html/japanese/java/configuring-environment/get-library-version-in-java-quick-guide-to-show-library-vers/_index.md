@@ -49,10 +49,6 @@ title: javaでjarバージョンを取得する方法 – クイックガイド
 url: /ja/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでライブラリのバージョンを取得 – ライブラリバージョンを表示するクイックガイド
 
 デバッグ中に **get library version** が必要になったことはありませんか？どこを見ればいいか分からないことも多いでしょう。多くの開発者がビルドが「ミステリーボックス」的になる壁にぶつかります。良いニュースは、バージョン取得はとても簡単で、1回の呼び出しでコンソールに **show library version** を表示できることです。このガイドでは Aspose.HTML の **print library version java** の方法も紹介するので、実際にどの JAR が実行されているか迷うことはありません。
@@ -198,15 +194,6 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ## よくある質問
 
-- **Does this work with Maven/Gradle?**  
-  Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
-- **Can I retrieve the version of my own library?**  
-  Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
-
-## FAQ
-
 **Q: Will this approach work on Java 8?**  
 A: Yes, the `Version` utility is compatible with Java 8 and newer runtimes.
 
@@ -221,6 +208,15 @@ A: The call reads a single manifest entry and is negligible (<1 ms) even for l
 
 **Q: How often should I check the version in production?**  
 A: Typically once at application startup or during a health‑check endpoint; repeated checks add no measurable overhead.
+
+**Q: Does this work with Maven/Gradle?**  
+A: Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
 
 ## 結論
 
@@ -251,11 +247,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Get Library Version In Java Quick Guide To Show Library Vers](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

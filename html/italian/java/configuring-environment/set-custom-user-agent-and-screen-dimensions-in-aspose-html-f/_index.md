@@ -38,10 +38,6 @@ title: Imposta agente utente personalizzato e dimensioni dello schermo in Aspose
 url: /it/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta user agent personalizzato e dimensioni dello schermo in Aspose.HTML per Java
 
 Se hai bisogno di **impostare un user agent personalizzato** durante il rendering di HTML con Aspose.HTML per Java, questa guida ti mostra esattamente come farlo. Configurando un sandbox ottieni anche la possibilità di **impostare la dimensione virtuale dello schermo**, garantendo che il layout corrisponda a una viewport reale del browser.
@@ -186,8 +182,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Rendering ad alta DPI in Java – Cattura screenshot di pagine web con User Agent personalizzato](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [Come caricare HTML, impostare DPI del dispositivo e leggere il colore di sfondo](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Creare file HTML Java e configurare il servizio di rete (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

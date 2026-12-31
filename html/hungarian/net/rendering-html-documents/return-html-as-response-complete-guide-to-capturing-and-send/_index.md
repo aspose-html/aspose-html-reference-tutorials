@@ -36,10 +36,8 @@ schemas:
       extra copy, which matters for very large HTML payloads.
     question: Can I stream the bytes directly without loading the whole array into
       memory?
-  - answer: 'Absolutely. The same classes exist in the full framework assembly; just
-      reference the appropriate NuGet version. ## Best Practices & Tips - **Dispose
-      wisely:** `MemoryStream` implements `IDisposable`. In a high‑throughput API
-      you may want to wrap the handler in a `using` block or pool streams to red'
+  - answer: Absolutely. The same classes exist in the full framework assembly; just
+      reference the appropriate NuGet version.
     question: Does this work in .NET Framework?
   type: FAQPage
 tags:
@@ -51,10 +49,6 @@ title: HTML visszaküldése válaszként – Teljes útmutató a HTML rögzíté
   az Aspose.HTML segítségével
 url: /hu/net/rendering-html-documents/return-html-as-response-complete-guide-to-capturing-and-send/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML visszaküldése válaszként – Teljes útmutató a HTML rögzítéséhez és küldéséhez az Aspise.HTML segítségével
 
@@ -247,8 +241,3 @@ Boldog kódolást, és nyugodtan hagyj kommentet, ha elakadsz!
 - [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML PNG‑re renderelése Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Adatkezelés és adatfolyam-kezelés az Aspose.HTML‑ben Java‑hoz](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как читать CSS в Java — пошаговое руководст
 url: /ru/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать CSS в Java – Полное руководство
 
 Когда‑нибудь задавались вопросом **как читать CSS** из HTML‑файла, пока пишете код на Java? Вы не одиноки — разработчики часто сталкиваются с проблемой, когда им нужны как исходный стиль, который вы написали, так и окончательное вычисленное значение после применения каскада.  
@@ -53,8 +49,6 @@ url: /ru/java/css-html-form-editing/how-to-read-css-in-java-step-by-step-guide/
 ```
 
 А теперь погрузимся.
-
-![скриншот как читать css](https://example.com/placeholder.png "пример как читать css в Java")
 
 ## Как читать значения CSS в Java
 
@@ -222,8 +216,3 @@ Computed color : rgb(255, 102, 0)
 ---
 
 *Счастливого кодинга! Если вы столкнулись с какими‑либо странностями при разборе **how to read css**, оставьте комментарий ниже, и мы вместе решим проблему.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

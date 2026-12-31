@@ -20,10 +20,6 @@ title: JavaでPDFページサイズを設定する – 完全なHTMLからPDFへ
 url: /ja/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDFページサイズを設定 – 完全なHTMLからPDFへのガイド
 
 JavaでHTMLファイルをPDFに変換する際に **PDFページサイズを設定** したことがありますか？ あなただけではありません。ほとんどの開発者が同じ問題に直面します。デフォルトのページ寸法がブラウザで設計したレイアウトと合わず、結果が詰まって見えたりはみ出したりします。
@@ -224,8 +220,3 @@ license.setLicense("Aspose.Total.Java.lic");
 **html file to pdf** 変換についてさらに質問がある、またはフォント埋め込みの方法を見たい場合は、コメントを残してください。会話を続けましょう。ハッピーコーディング！
 
 ![PDFページサイズ設定の変換フローを示す図](/images/set-pdf-page-size.png "PDFページサイズ設定例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

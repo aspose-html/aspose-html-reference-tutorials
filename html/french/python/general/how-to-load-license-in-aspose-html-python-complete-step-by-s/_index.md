@@ -44,10 +44,6 @@ title: Comment charger une licence dans Aspose.HTML Python – Guide complet ét
 url: /fr/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger une licence dans Aspose.HTML Python – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment charger une licence** dans Aspose.HTML pour Python sans fouiller dans d'innombrables documents ? Vous n'êtes pas seul. Dans de nombreux projets, l'étape de licence ressemble à une boîte noire, mais une fois maîtrisée, votre code peut exploiter pleinement les puissantes fonctionnalités de conversion HTML‑vers‑PDF, d'image et de rendu d'Aspose.
@@ -60,7 +56,7 @@ Dans ce tutoriel, nous allons parcourir **comment charger une licence** en indiq
 
 ## Ce dont vous avez besoin
 
-- **Aspose.HTML for Python via .NET** installé (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** installé (`pip install aspose-html-net`).  
 - Un fichier de licence **Aspose.HTML valide** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (la même version que vous utilisez pour votre projet).  
 - Un accès pour définir des variables d’environnement sur votre OS (Windows, macOS ou Linux).  
@@ -236,14 +232,8 @@ Des questions ou un problème ? Laissez un commentaire ci‑dessous, et bon co
 
 ![how to load license in Aspose.HTML Python illustration](image.png "how to load license in Aspose.HTML Python example")
 
-
 ## Tutoriels associés
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

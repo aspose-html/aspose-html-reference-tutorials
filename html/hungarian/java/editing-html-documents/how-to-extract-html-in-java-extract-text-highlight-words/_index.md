@@ -23,10 +23,6 @@ title: HTML kinyerése Java-ban – Szöveg kinyerése és szavak kiemelése
 url: /hu/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki HTML-t Java-ban – Szöveg kinyerése és szavak kiemelése
 
 Gondolkodtál már azon, **hogyan vonjunk ki html** egy hatalmas fájlból anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Amikor egyszerű szöveget kell kinyerni meghatározott oldalakról, minden előfordulását meg kell jelölni egy kifejezésnek, majd egy kiemelt verziót menteni, a folyamat úgy érezhető, mintha kések között egyensúlyoznál.  
@@ -45,8 +41,6 @@ A tutorial végére egy futtatható programod lesz, amely:
 Előfeltételek? Csak egy friss JDK (8 vagy újabb) és az Aspose.HTML for Java könyvtár a classpath-odban. Ha még sosem használtad az Aspose-t, gondolj rá úgy, mint egy svájci bicskára a HTML manipulációhoz – gyors, megbízható és teljesen dokumentált.
 
 ---
-
-![how to extract html példa, amely a betöltéstől a mentésig terjedő munkafolyamatot mutatja.](https://example.com/placeholder.png "how to extract html example")
 
 *Image alt text: how to extract html example showing workflow from loading to saving.*
 
@@ -203,8 +197,3 @@ Ezeknek a finomságoknak a ismerete a **how to extract html** munkafolyamatodat 
 Most megmutattuk, hogyan **how to extract html** az Aspose.HTML for Java-val, bemutattuk, hogyan **extract text from html**, egy tiszta módot a **highlight word in html**-ra, és elmagyaráztuk, hogyan **how to search html** bármely számodra fontos kifejezésre. A teljes példa mindent összevon, így most azonnal másolhatod, beillesztheted és futtathatod.
 
 Következő lépések? Próbáld megcserélni a pirosat
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

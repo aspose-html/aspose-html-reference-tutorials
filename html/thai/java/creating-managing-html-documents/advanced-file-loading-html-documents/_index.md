@@ -15,10 +15,6 @@ url: /th/java/creating-managing-html-documents/advanced-file-loading-html-docume
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – การโหลดไฟล์ขั้นสูงสำหรับเอกสาร HTML ใน Aspose.HTML for Java
 
 ## บทนำ
@@ -105,13 +101,6 @@ Aspose.HTML for Java เป็น API ที่ทรงพลังที่ช
 ### สามารถใช้ Aspose.HTML for Java โดยไม่ต้องมีลิขสิทธิ์ได้หรือไม่?
 ได้, แต่เวอร์ชันฟรีมีข้อจำกัดบางอย่าง เพื่อเปิดใช้งานคุณสมบัติทั้งหมด คุณต้องซื้อไลเซนส์หรือรับลิขสิทธิ์ชั่วคราวจาก [Aspose’s website](https://purchase.aspose.com/temporary-license/).
 
-**Last Updated:** 2026-04-12  
+**อัปเดตล่าสุด:** 2026-04-12  
 **ทดสอบกับ:** Aspose.HTML for Java 23.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

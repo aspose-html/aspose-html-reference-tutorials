@@ -22,10 +22,6 @@ title: วิธีบีบอัด HTML ด้วย Aspose.HTML – คู�
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP ด้วย Aspose.HTML – คู่มือขั้นตอนต่อขั้นตอน
 
 เคยสงสัยไหมว่า **วิธีบีบอัดไฟล์ HTML** อย่างไรโดยไม่ต้องใช้เครื่องมือบรรทัดคำสั่งหรือเขียนโค้ดซ้ำซ้อนหลายบรรทัด? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการรวมหน้า HTML กับรูปภาพ, CSS, และสคริปต์ของมันไว้ในไฟล์เดียวเพื่อส่งต่อ—เหมือนกับแพ็คเกจเว็บเพจพกพาที่คุณสามารถส่งอีเมลหรือเก็บไว้บนคลาวด์ได้
@@ -154,8 +150,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html` (เอกสารหลัก)
 - รูปภาพ, ไฟล์ CSS, ไฟล์ JavaScript ที่อ้างอิงทั้งหมด ฯลฯ, คงโครงสร้างโฟลเดอร์ไว้
 
-![ตัวอย่างการบีบอัด HTML เป็น ZIP](https://example.com/placeholder.png "ตัวอย่างการบีบอัด HTML เป็น ZIP")
-
 *ภาพด้านบนแสดงโครงสร้างโฟลเดอร์ภายในไฟล์ ZIP ที่สร้างขึ้น*
 
 ---
@@ -199,8 +193,3 @@ Files inside the generated ZIP:
 | **ชื่อไฟล์ยูนิโค้ดเสีย** | อักขระที่ไม่ใช่ ASCII ไม่ได้เข้ารหัสอย่างถูกต้อง | ตรวจสอบว่าโครงการใช้ UTF‑8 และตั้งค่า `entry.NameEncoding = Encoding.UTF8` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

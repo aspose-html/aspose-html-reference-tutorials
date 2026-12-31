@@ -32,10 +32,6 @@ title: Hogyan engedélyezzük az antialiasingot HTML PNG-re történő renderel�
 url: /hu/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot HTML‑ről PNG‑re rendereléskor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan engedélyezhető az antialiasing** az HTML‑ről PNG‑re átalakító folyamatodban? Nem vagy egyedül. Amikor egy HTML‑oldalt képként renderelsz, a lépcsőzetes élek és a homályos szöveg elronthat egy egyébként kifinomult megjelenést. A jó hír? Néhány Aspose.HTML sorral kisimíthatod ezeket a vonalakat, növelheted az olvashatóságot, sőt egy lépésben alkalmazhatsz félkövér‑dőlt betűstílust is.
@@ -236,7 +232,6 @@ Ha elakadsz, vagy ötleteid vannak a bővítésekhez, írj egy megjegyzést alul
 
 ![Rendered PNG showing antialiased heading and clear paragraph – how to enable antialiasing when rendering HTML to PNG](rendered-output.png "how to enable antialiasing when rendering HTML to PNG")
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess a saját projektjeidben.
@@ -244,8 +239,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in . .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

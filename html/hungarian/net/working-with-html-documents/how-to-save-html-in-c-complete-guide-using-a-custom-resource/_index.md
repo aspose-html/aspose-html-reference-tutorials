@@ -25,10 +25,6 @@ title: HTML mentése C#-ban – Teljes útmutató egy egyedi erőforráskezelő 
 url: /hu/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk HTML-t C#‑ban – Teljes útmutató egy egyedi erőforráskezelő használatával
 
 Gondolkodtál már azon, **hogyan menthetünk HTML-t** anélkül, hogy a fájlrendszert érintenénk? Lehet, hogy egy felhő‑natív szolgáltatást építesz, amelynek futás közben kell egy HTML‑oldalt generálnia, zip‑elnie, vagy közvetlenül visszaküldenie a kliensnek. Ebben az esetben egy kizárólag memóriában működő megközelítés pontosan azt nyújtja, amire szükséged van.  
@@ -258,8 +254,3 @@ Ez a megközelítés könnyű, teszt‑barát, és tökéletes felhő‑első ar
 - Az eredmény közvetlen stream‑ként küldése HTTP válaszként ASP.NET Core‑ban.
 
 Próbáld ki, testre szabhatod a kezelőt a saját igényeid szerint, és hagyd, hogy a memória‑varázslat leegyszerűsítse a HTML‑feldolgozási folyamatodat. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

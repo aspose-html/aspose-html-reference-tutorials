@@ -22,10 +22,6 @@ title: 在 Java 中將子元素附加到 body – 完整 Aspose.HTML 教程
 url: /zh-hant/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中向 body 附加子節點 – 完整 Aspose.HTML 指南
 
 有沒有曾經在 Java 中需要 **append child to body** HTML 檔案，但不知從何下手？你並不孤單。許多開發者在想要即時 **add paragraph to html**，尤其是處理電子郵件範本或動態網頁時，常會碰到同樣的問題。
@@ -138,8 +134,6 @@ HTML edited and saved.
 
 請注意在閉合 `</body>` 標籤前新增的 `<p>`——這正是我們想要達成的 **append child to body** 效果。
 
-![示意圖：段落節點被附加至 body 元素 – append child to body](https://example.com/append-child-body.png "append child to body 範例")
-
 *圖片替代文字：**append child to body** 示意圖*
 
 ## 常見問題與注意事項
@@ -184,8 +178,3 @@ Aspose.HTML 也提供串流 API（`HtmlDocument.open` 搭配 `FileStream`）以�
 如果你已跟著操作完畢，現在已具備在 Java 中動態產生 HTML 的堅實基礎。歡迎自行調整範例、結合其他函式庫，或整合至更大型的 Web 服務中。沒有任何限制。
 
 祝程式開發順利，願你的 DOM 操作永遠順暢！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

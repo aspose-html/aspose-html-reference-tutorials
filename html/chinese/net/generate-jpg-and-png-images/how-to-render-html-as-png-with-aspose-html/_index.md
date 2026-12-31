@@ -52,10 +52,6 @@ title: 如何使用 Aspose.HTML 将 HTML 渲染为 PNG
 url: /zh/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 将 HTML 渲染为 PNG
 
 是否曾想过 **直接将 HTML 渲染为图像文件**，而不必截取浏览器截图？你并不孤单。无论是为新闻稿生成缩略图，还是需要快速预览用户生成的标记，将 HTML 转换为图像都是一个实用技巧。在本教程中，我们将完整演示——**将 HTML 转换为图像**、**配置图像尺寸**、以及**设置文本选项**——让你只用几行 C# 代码就能 **将 HTML 保存为 PNG**。
@@ -258,8 +254,3 @@ namespace HtmlToPngDemo
 - [如何使用 Aspose 完整指南将 HTML 渲染为 PNG](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose 渲染 HTML 为 PNG 的逐步指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [在 C# 中保存 HTML 的完整指南（使用自定义资源处理器）](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

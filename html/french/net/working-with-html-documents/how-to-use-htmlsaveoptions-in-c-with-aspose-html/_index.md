@@ -61,10 +61,6 @@ title: Comment utiliser HtmlSaveOptions en C# avec Aspose.HTML
 url: /fr/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser HtmlSaveOptions en C# avec Aspose.HTML
 
 Si vous devez contrôler la façon dont Aspose.HTML enregistre un document HTML, **apprendre à utiliser HtmlSaveOptions est essentiel**. Ce tutoriel vous montre étape par étape comment utiliser HtmlSaveOptions pour activer les styles de police web en gras et en italique lors de l’enregistrement d’un document.
@@ -299,7 +295,6 @@ Vous savez maintenant **comment utiliser HtmlSaveOptions** pour contrôler l’i
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -307,8 +302,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer du HTML avec Aspose.Html – Guide complet C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Comment utiliser Aspose pour rendre du HTML en PNG en C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Comment utiliser Aspose pour rendre du HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

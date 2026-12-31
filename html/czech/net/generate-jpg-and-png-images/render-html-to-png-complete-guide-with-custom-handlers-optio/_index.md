@@ -42,10 +42,6 @@ title: Vykreslení HTML do PNG – Kompletní průvodce s vlastními handlery a 
 url: /cs/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PNG – Kompletní průvodce s vlastními handlery a možnostmi
 
 Už jste někdy potřebovali **renderovat HTML do PNG**, ale nebyli jste si jisti, které API volání použít? Nejste v tom sami — mnoho vývojářů narazí na tento problém při tvorbě newsletterů, miniatur nebo náhledů podobných PDF. Dobrá zpráva? S několika řádky C# můžete **převést HTML na obrázek** za běhu a dokonce doladit *možnosti renderování obrázku* pro ostré výsledky.
@@ -284,8 +280,3 @@ Vyzkoušejte to, upravte nastavení a nechte vykreslené obrázky mluvit za vás
 - [Jak renderovat HTML jako PNG – Kompletní C# průvodce](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Jak použít Aspose k renderování HTML do PNG – Krok za krokem průvodce](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Vytvořit PNG z HTML – Kompletní C# průvodce renderováním](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

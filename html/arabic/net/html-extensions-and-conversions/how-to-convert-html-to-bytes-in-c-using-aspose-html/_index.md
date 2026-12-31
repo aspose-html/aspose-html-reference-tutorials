@@ -52,10 +52,6 @@ title: كيفية تحويل HTML إلى بايتات في C# باستخدام A
 url: /ar/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى بايتات في C# باستخدام Aspose.Html
 
 إذا كنت بحاجة إلى **تحويل HTML إلى بايتات** في تطبيق .NET، فإن هذا الدليل سيرشدك خلال العملية بالكامل. ستتعرف على كيفية **حفظ HTML كتيار**، وإدراج **معالج موارد مخصص**، وأخيرًا استرجاع مصفوفة بايتات يمكنك تخزينها أو نقلها أو تضمينها في مكان آخر.
@@ -247,8 +243,3 @@ Byte array written to output.html (10234 bytes)
 - [معالج موارد مخصص في C# – دليل تحويل HTML إلى ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [كيفية عرض HTML – دليل كامل مع معالج موارد مخصص](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

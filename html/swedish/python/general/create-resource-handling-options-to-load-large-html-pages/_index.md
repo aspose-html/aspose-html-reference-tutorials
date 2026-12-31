@@ -35,10 +35,6 @@ title: Skapa alternativ för resurshantering för att ladda stora HTML‑sidor
 url: /sv/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa resurshanteringsalternativ för att ladda stora HTML‑sidor
 
 Om du behöver **create resource handling options** för en massiv HTML‑fil, visar den här guiden exakt hur du konfigurerar dem och sedan **load large HTML page**‑innehåll på ett säkert sätt. Stora sidor innehåller ofta djupt nästlade skript, bilder eller externa resurser som kan få en parser att rekursivt gå i oändlighet. Genom att begränsa den automatiska laddningsdjupet håller du minnesanvändningen förutsägbar och undviker time‑outs.
@@ -186,8 +182,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man renderar HTML – Komplett guide med anpassad resurshanterare](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Hur man sparar HTML i C# – Komplett guide med en anpassad resurshanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Anpassad resurshanterare i Aspose HTML – Guide för att spara till stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

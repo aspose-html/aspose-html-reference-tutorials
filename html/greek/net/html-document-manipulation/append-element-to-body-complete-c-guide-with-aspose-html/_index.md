@@ -26,10 +26,6 @@ title: Προσθήκη Στοιχείου στο Σώμα – Πλήρης Οδ
 url: /el/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Στοιχείου στο Σώμα – Πλήρης Οδηγός C# με Aspose.HTML
 
 Έχετε ποτέ χρειαστεί να **append element to body** ενός εγγράφου HTML από C# και αναρωτηθήκατε γιατί τα παραδείγματα φαίνονται πάντα ημιτελή; Δεν είστε μόνοι. Σε πολλά γρήγορα παραδείγματα βλέπετε ότι προστίθεται μια παράγραφος, αλλά οι λεπτομέρειες στυλ—όπως το να κάνετε το κείμενο **set font weight bold** ή να χρησιμοποιήσετε **set font family arial**—παραλείπονται.  
@@ -268,8 +264,3 @@ paragraph.SetAttribute("data-id", "12345");
 <img src="append-element-to-body.png" alt="παράδειγμα προσθήκης στοιχείου στο σώμα" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

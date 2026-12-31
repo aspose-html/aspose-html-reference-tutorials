@@ -48,10 +48,6 @@ title: วิธีการใช้ไลเซนส์ใน Aspose.HTML ส
 url: /th/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการใช้ใบอนุญาตใน Aspose.HTML สำหรับ Python
 
 หากคุณต้องการ **วิธีการใช้ใบอนุญาต** ใน Aspose.HTML สำหรับ Python คู่มือนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน ตั้งแต่ตอนท้ายของสองประโยคแรกคุณจะรู้วิธีตั้งค่าเส้นทางใบอนุญาตอย่างแม่นยำเพื่อให้ไลบรารีทำงานโดยไม่มีข้อจำกัดของโหมดทดลอง
@@ -73,7 +69,7 @@ url: /th/python/general/how-to-apply-license-in-aspose-html-for-python/
 Aspose.HTML สำหรับ Python แจกจ่ายเป็นแพ็กเกจที่อิง .NET ซึ่งคุณติดตั้งผ่าน `pip` ให้เรียกใช้คำสั่งต่อไปนี้ในเทอร์มินัลหรือคอมมานด์พรอมต์ของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ตัวติดตั้งจะดึงส่วนประกอบ .NET runtime ที่จำเป็นและทำให้เนมสเปซ `aspose.html` พร้อมใช้งานในโค้ด Python ของคุณ การติดตั้งแพ็กเกจเป็นขั้นตอนเพียงครั้งเดียว; หลังจากนั้นคุณสามารถมุ่งเน้นที่ **วิธีการใช้ใบอนุญาต** ในสคริปต์ของคุณ
@@ -226,8 +222,3 @@ Running this script will:
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF with Aspose HTML – Async Java Guide](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

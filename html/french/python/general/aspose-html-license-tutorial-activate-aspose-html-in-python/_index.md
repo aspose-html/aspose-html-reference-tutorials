@@ -54,10 +54,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: Tutoriel de licence Aspose HTML – Activer Aspose.HTML en Python
 url: /fr/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutoriel de licence Aspose HTML – Activer Aspose.HTML en Python
 
@@ -94,7 +88,7 @@ Aucune expérience préalable avec l'API Python d'Aspose n'est requise — juste
 2. Le package **Aspose.HTML for Python via .NET** installé. Vous pouvez l'obtenir avec:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Un fichier de licence **Aspose.HTML** valide (`license.lic`). Si vous n'en avez pas encore, demandez-le sur le portail Aspose.
@@ -258,8 +252,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Appliquer une licence mesurée en .NET avec Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Comment définir le délai d’attente dans Aspose.HTML pour le service d’exécution Java](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Créer un fichier HTML Java & configurer le service réseau (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

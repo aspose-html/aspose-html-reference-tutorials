@@ -35,10 +35,6 @@ title: Cách giới hạn tài nguyên khi chuyển đổi HTML sang PDF trong P
 url: /vi/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên khi chuyển đổi HTML sang PDF trong Python
 
 Nếu bạn cần **cách giới hạn tài nguyên** trong quá trình chuyển đổi HTML‑to‑PDF, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Bằng cách cấu hình việc xử lý tài nguyên, bạn ngăn việc theo dõi liên kết sâu, tải ảnh lớn, hoặc thực thi script vô hạn, giúp quá trình chuyển đổi nhanh chóng và dự đoán được.
@@ -56,7 +52,7 @@ Có đầy đủ các yêu cầu này sẽ đảm bảo mã chạy mà không c�
 ## Bước 1: Cài đặt gói Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Gói `aspose-html` cung cấp các lớp dùng để tải, cấu hình và lưu tài liệu. Cài đặt một lần sẽ đáp ứng mọi import sau này.
@@ -139,7 +135,7 @@ Mở `big_page.pdf` bằng bất kỳ trình xem PDF nào. Bạn sẽ thấy b�
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -199,8 +195,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

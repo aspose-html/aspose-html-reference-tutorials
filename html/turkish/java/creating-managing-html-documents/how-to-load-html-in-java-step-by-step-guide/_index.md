@@ -22,10 +22,6 @@ title: Java'da HTML Nasıl Yüklenir – Adım Adım Rehber
 url: /tr/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Nasıl Yüklenir – Tam Programlama Kılavuzu
 
 Hiç **HTML nasıl yüklenir** diye Java uygulamasında saçınızı yolmak zorunda kalmadan merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, statik bir sayfayı okumak, birkaç bağlantıyı çekmek ya da kaç tane resim olduğunu saymak gerektiğinde bir duvara çarpar. İyi haber? Aspose.HTML ile tüm bunları—ve daha fazlasını—sadece birkaç satırda yapabilirsiniz.
@@ -39,8 +35,6 @@ Bu öğreticide bir HTML dosyasını yüklemeyi, CSS seçicileriyle öğeleri se
 - Örnek bir HTML dosyası (`sample.html`) referans alabileceğiniz bir klasörde, ör. `C:/myproject/resources/`.
 
 IntelliJ IDEA veya Eclipse gibi temel bir IDE ile rahat iseniz hazırsınız. Aksi takdirde, basit bir `javac`/`java` komut satırı da işinizi görecektir.
-
-![how to load html example](placeholder.png){alt="HTML nasıl yüklenir"}
 
 ## How to Load HTML and Access Its Content
 
@@ -198,8 +192,3 @@ Sayılarınız `sample.html` içeriğine bağlı olarak değişecektir, ancak ya
 Bir sonraki adım için hazır mısınız? Her `src` özniteliğini bir CDN’ye yönlendiren bir rutin ekleyin ya da DOM’u derinlemesine dolaşan küçük bir site‑haritası oluşturucu geliştirin. Temelleri kavradığınızda sınır yoktur.
 
 Bu rehberi faydalı bulduysanız, paylaşın, kendi kullanım senaryonuzla ilgili bir yorum bırakın veya Aspose’un PDF dönüşümü ya da ekran görüntüsü oluşturma gibi diğer HTML manipülasyon özelliklerini keşfedin. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

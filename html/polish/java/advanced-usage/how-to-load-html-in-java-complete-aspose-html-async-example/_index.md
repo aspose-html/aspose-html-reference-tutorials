@@ -25,10 +25,6 @@ title: Jak załadować HTML w Javie – Kompletny asynchroniczny przykład Aspos
 url: /pl/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować HTML w Javie – Kompletny przykład asynchroniczny Aspose.HTML
 
 Zastanawiałeś się kiedyś **jak ładować HTML** w programie Java bez uruchamiania pełnej przeglądarki? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy muszą ocenić mały skrypt — na przykład asynchroniczną funkcję pobierającą dane — w środowisku bez interfejsu graficznego. Dobra wiadomość? Dzięki Aspose.HTML możesz utworzyć `HTMLDocument`, przekazać mu ciąg znaków i pozwolić wbudowanemu JavaScriptowi wykonać się do końca.  
@@ -249,8 +245,3 @@ Masz teraz solidne podstawy do osadzania mini‑stron internetowych, oceny logik
 Wypróbuj te pomysły i szybko zobaczysz, jak wszechstronne jest to podejście. Masz własny pomysł? Dodaj komentarz poniżej — uwielbiamy słuchać, jak programiści przesuwają granice.
 
 Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

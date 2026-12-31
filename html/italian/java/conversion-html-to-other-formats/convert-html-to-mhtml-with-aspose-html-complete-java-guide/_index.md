@@ -23,10 +23,6 @@ title: Converti HTML in MHTML con Aspose.HTML – Guida completa Java
 url: /it/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti HTML in MHTML con Aspose.HTML – Guida Completa Java
 
 Hai mai avuto bisogno di **convertire HTML in MHTML** ma non sapevi da dove cominciare? Non sei solo—molti sviluppatori si trovano in questa situazione quando hanno bisogno di un archivio a file unico di una pagina web per la visualizzazione offline o l'inserimento in email. La buona notizia? Con Aspose.HTML puoi farlo in poche righe, e questo tutorial ti mostrerà esattamente **come convertire HTML** al volo.
@@ -133,8 +129,6 @@ public class HtmlToMhtml {
 
 > **Output previsto:** Dopo aver eseguito il programma, troverai `sample.mhtml` nella cartella `output`. Aprirlo in un browser (Chrome, Edge o Firefox) dovrebbe mostrare la pagina originale esattamente come appariva quando hai salvato l'HTML.
 
-![diagramma di esempio conversione html in mhtml](https://example.com/convert-html-to-mhtml-diagram.png "Diagramma che mostra il flusso dal file HTML all'output MHTML")
-
 ---
 
 ## Come Convertire HTML – Preparare il Tuo Ambiente
@@ -192,8 +186,3 @@ Ora hai una ricetta completa, pronta per la produzione, per **convertire HTML in
 Cosa fare dopo? Prova a convertire una pagina dinamica che recupera dati via AJAX—prima ottieni l'HTML renderizzato, poi lo passi allo stesso convertitore. Oppure esplora altri formati come PDF o PNG sostituendo `ConversionFormat.MHTML` con `ConversionFormat.PDF`. Le possibilità sono infinite, e la stessa logica di base ti sarà utile.
 
 Hai domande, o hai scoperto un trucco intelligente? Lascia un commento qui sotto, condividi la tua esperienza, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML 문서 로드 aspose – 페이지 제목을 가져오는 빠른 Jav
 url: /ko/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load html document aspose – Java 페이지 제목 가져오기 튜토리얼
 
 Java 애플리케이션에서 **load html document aspose**가 필요했지만, 포함된 스크립트가 실행되는지 확신이 서지 않으셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 파일을 단순히 읽는 것만으로는 JavaScript가 실행되지 않아 DOM이 완전하지 않은 상태가 된다는 것을 알게 되고 난관에 부딪히곤 합니다.  
@@ -199,8 +195,3 @@ System.out.println("Heading: " + heading);
 다음 단계가 준비되셨나요? API에서 데이터를 가져오는 페이지를 로드해 보거나 `document.querySelectorAll`을 사용해 요소 목록을 수집해 보세요. 동일한 패턴이 적용됩니다—로드하고, Aspose가 실행하도록 한 뒤, 읽어옵니다.
 
 코딩을 즐기세요, 문제가 발생하면 주저하지 말고 댓글을 남겨 주세요. 여러분의 피드백은 이 가이드를 최신 상태로 유지하고 전체 커뮤니티에 유용하게 만드는 데 도움이 됩니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

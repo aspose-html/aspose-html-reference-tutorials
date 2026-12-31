@@ -46,10 +46,6 @@ title: 从HTML创建Markdown – 将HTML转换为带粗体和链接的Markdown
 url: /zh/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 Markdown – 将 HTML 转换为 Markdown 的快速指南
 
 需要快速**create markdown from html**吗？在本教程中，您将学习如何**convert html to markdown**，同时保留粗体文本、链接和列表结构。无论您是构建静态站点生成器，还是只需要一次性转换，下面的步骤都能轻松实现。
@@ -63,8 +59,6 @@ url: /zh/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 - 对 HTML 标签的基本了解（列表、`<strong>`、`<a>`）
 
 就这些——无需额外服务，也不需要繁琐的命令行技巧。准备好了吗？让我们开始吧。
-
-![Create markdown from html workflow](image-placeholder.png "Diagram showing create markdown from html workflow")
 
 ## 步骤 1：从字符串创建 HTML 文档
 
@@ -251,8 +245,3 @@ print(f"✅ Markdown successfully created at: {output_path}")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

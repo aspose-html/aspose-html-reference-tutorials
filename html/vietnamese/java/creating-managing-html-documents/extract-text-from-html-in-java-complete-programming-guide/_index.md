@@ -20,10 +20,6 @@ title: Trích xuất văn bản từ HTML trong Java – Hướng dẫn lập tr
 url: /vi/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ HTML trong Java – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ HTML** nhưng không chắc thư viện nào sẽ cho kết quả sạch sẽ, đáng tin cậy? Bạn không đơn độc—hầu hết các nhà phát triển Java bắt đầu bằng cách tìm kiếm “extract text from html” và cuối cùng phải vật lộn với các regex dễ gãy hoặc các trình duyệt nặng.  
@@ -218,8 +214,3 @@ Hãy tự do thử nghiệm các ý tưởng này, và để mã phát triển p
 Việc trích xuất văn bản từ HTML không cần phải là một công việc nặng nhọc. Bằng cách **load the HTML document Java** với Aspose.HTML và tận dụng XPath, bạn có được một giải pháp ngắn gọn, dễ bảo trì và có khả năng mở rộng từ đoạn mã nhỏ đến việc trích xuất dữ liệu cấp doanh nghiệp. Hãy thử ngay, tùy chỉnh XPath cho cấu trúc markup của riêng bạn, và bạn sẽ thấy mình có thể biến những trang web lộn xộn thành dữ liệu sạch, có thể sử dụng được.
 
 Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

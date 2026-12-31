@@ -25,10 +25,6 @@ title: Cách nén HTML thành ZIP trong C# – Xuất trang web thành ZIP với
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML thành ZIP trong C# – Xuất Trang Web thành ZIP với Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** trực tiếp từ ứng dụng C# của mình chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, chúng ta cần **xuất nội dung trang web**, lấy mọi hình ảnh, CSS và script, sau đó gói chúng lại thành một tệp lưu trữ duy nhất để sử dụng offline hoặc phân phối.  
@@ -240,8 +236,3 @@ Mở `output.zip` và bạn sẽ thấy một bản sao offline hoạt động �
 ## Kết luận
 
 Chúng tôi vừa trình bày **cách nén HTML** trong C# từ đầu đến cuối, cho bạn thấy cách **xuất tài nguyên trang web**, **tải xuống tài nguyên trang web**, và **lưu HTML dưới dạng zip** bằng cách sử dụng một `ResourceHandler` tùy chỉnh. Cách tiếp cận này đủ linh hoạt để xử lý các tệp lớn, các trang yêu cầu xác thực
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

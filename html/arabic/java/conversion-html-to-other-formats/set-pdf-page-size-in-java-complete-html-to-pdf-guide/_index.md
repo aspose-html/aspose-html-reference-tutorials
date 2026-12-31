@@ -22,10 +22,6 @@ title: تحديد حجم صفحة PDF في جافا – دليل كامل لتح
 url: /ar/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط حجم صفحة PDF في جافا – دليل كامل لتحويل HTML إلى PDF
 
 هل احتجت يومًا إلى **ضبط حجم صفحة PDF** عند تحويل ملف HTML إلى PDF باستخدام جافا؟ لست وحدك. معظم المطورين يواجهون نفس المشكلة: أبعاد الصفحة الافتراضية لا تتطابق مع التصميم الذي أنشأوه في المتصفح، والنتيجة تظهر مضغوطة أو متجاوزة.
@@ -226,8 +222,3 @@ license.setLicense("Aspose.Total.Java.lic");
 هل لديك أسئلة إضافية حول **تحويل html file to pdf**، أو تريد معرفة كيفية تضمين الخطوط؟ اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة! 
 
 ![Diagram showing the conversion flow with set pdf page size](/images/set-pdf-page-size.png "set pdf page size example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

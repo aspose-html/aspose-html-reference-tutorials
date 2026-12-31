@@ -33,10 +33,6 @@ title: วิธีสร้างองค์ประกอบ HTML ใน Jav
 url: /th/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง HTML element ใน Java ด้วย Aspose.HTML
 
 หากคุณต้องการ **สร้าง HTML element** ในแอปพลิเคชัน Java คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธี **เพิ่มย่อหน้า**, ตั้งค่าข้อความ, และ **ต่อ element ไปยัง body** ของไฟล์ HTML ที่มีอยู่ด้วย Aspose.HTML  
@@ -178,8 +174,3 @@ public class DomManipulation {
 - [สร้าง html element ใหม่ด้วย Java – คู่มือเต็ม Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [ต่อ child ไปยัง body ใน Java – บทเรียนเต็ม Aspose.HTML](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [ต่อ Element ไปยัง Body ด้วย Aspose.HTML for Java โดยใช้ DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

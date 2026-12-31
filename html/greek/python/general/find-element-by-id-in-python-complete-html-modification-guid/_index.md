@@ -47,10 +47,6 @@ title: Εύρεση στοιχείου κατά ID σε Python – Πλήρης 
 url: /el/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # find element by id in Python – Complete HTML Modification Guide
 
 Έχετε χρειαστεί ποτέ να **find element by id** σε ένα αρχείο HTML και να ενημερώσετε άμεσα τον τίτλο της σελίδας; Δεν είστε ο μόνος. Είτε αυτοματοποιείτε τη μεταφορά ενός στατικού ιστότοπου είτε προσαρμόζετε ένα πρότυπο πριν την ανάπτυξη, η δυνατότητα **change html title** προγραμματιστικά εξοικονομεί ώρες χειροκίνητης αντιγραφής‑επικόλλησης.
@@ -270,8 +266,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 Έχετε κάποιο δικό σας κόλπο που θέλετε να μοιραστείτε; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!  
 
-![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
-
 ## What Should You Learn Next?
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -279,8 +273,3 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 - [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Αποθήκευση Εγγράφου HTML σε Αρχείο στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Προηγμένη Φόρτωση Αρχείων για Έγγραφα HTML στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

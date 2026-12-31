@@ -25,10 +25,6 @@ title: Antialiasing'i Nasıl Etkinleştirirsiniz – Belgeyi C# ile Görüntü O
 url: /tr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Antialiasing'i Etkinleştirme – C#'ta Belgeyi Görüntü Olarak Dışa Aktarma
 
 Bir belgeyi resme dönüştürürken **antialiasing'i nasıl etkinleştireceğinizi** hiç merak ettiniz mi? Belki hızlı bir `Save` çağrısı yaptınız ve sonuç, özellikle çapraz çizgilerde tırtıklı göründü. İyi haber şu ki bir grafik sihirbazına ihtiyacınız yok—sadece birkaç satır C# ve doğru seçenekler yeterli.
@@ -218,8 +214,3 @@ Sonraki adım olarak filigran eklemeyi, baskı kalitesi için DPI ayarlamayı ve
 Kodlamanın tadını çıkarın ve o keskin, antialiasing uygulanmış görüntülerin keyfini sürün! 
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

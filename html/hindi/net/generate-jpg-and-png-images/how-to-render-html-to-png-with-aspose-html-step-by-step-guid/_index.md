@@ -24,10 +24,6 @@ title: Aspose.Html के साथ HTML को PNG में रेंडर �
 url: /hi/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html के साथ HTML को PNG में रेंडर कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **how to render html** को बिटमैप फ़ाइल में बदलना? इस गाइड में हम आपको **how to render html** को PNG में Aspose.Html for .NET का उपयोग करके दिखाएंगे। चाहे आप रिपोर्टिंग सेवा बना रहे हों, ईमेल के लिए थंबनेल जेनरेट कर रहे हों, या सिर्फ़ किसी स्निपेट का त्वरित दृश्य चाहिए, HTML को इमेज में बदलना एक उपयोगी ट्रिक है।
@@ -127,8 +123,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 प्रोग्राम चलाने के बाद, आपको `output.png` उस लोकेशन पर मिलना चाहिए जहाँ आपने निर्दिष्ट किया था। इसे खोलने पर एक सफ़ेद 800 × 600 कैनवास दिखेगा जिसमें **Hello** शब्द बोल्ड, सेंटर (या आपके HTML के अनुसार लेफ़्ट‑एलाइन्ड) में रेंडर हुआ होगा। यहाँ एक त्वरित विज़ुअल प्लेसहोल्डर है:
 
-![HTML को रेंडर करने का उदाहरण](https://example.com/placeholder.png "Aspose.Html का उपयोग करके HTML को PNG में रेंडर करना")
-
 *Image alt text*: **how to render html** – Aspose.Html द्वारा जेनरेट किया गया उदाहरण आउटपुट PNG।
 
 ## किनारे के मामलों और सामान्य प्रश्न
@@ -216,8 +210,3 @@ class Program
 अब आगे क्या? यदि फ़ाइल साइज मायने रखता है तो PNG फ़ॉर्मेट को JPEG से बदलें, प्रिंट‑क्वालिटी आउटपुट के लिए हाई DPI सेटिंग्स के साथ प्रयोग करें, या जेनरेटेड PNG को PDF जेनरेटर में फीड करके एक फुल‑डॉक्यूमेंट वर्कफ़्लो बनाएं। API इन सभी परिदृश्यों को संभालने के लिए पर्याप्त लचीला है।
 
 यदि आपको कोई समस्या आती है—शायद कोई फ़ॉन्ट मिसिंग हो या लेआउट अनपेक्षित हो—तो नीचे कमेंट छोड़ें। हैप्पी रेंडरिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

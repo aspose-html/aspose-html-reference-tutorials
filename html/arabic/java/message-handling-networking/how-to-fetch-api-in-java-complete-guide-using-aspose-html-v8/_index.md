@@ -25,10 +25,6 @@ title: كيفية جلب API في جافا – دليل شامل باستخدا�
 url: /ar/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية جلب API في جافا – دليل كامل باستخدام محرك Aspose HTML V8
 
 هل تساءلت يومًا **كيفية جلب API** من جافا دون استدعاء عميل HTTP ثقيل؟ أنت لست الوحيد. كثير من المطورين يلجؤون إلى Apache HttpClient أو OkHttp، ثم يحدقون في الكود المتكرر ويفكرون، “يجب أن يكون هناك طريقة أنظف.”  
@@ -193,8 +189,3 @@ mvn exec:java -Dexec.mainClass=AsyncJsExecution
 لا تتردد في التجربة—استبدل الـ API التجريبي بواجهة خاصة بك، عدّل استخراج الـ JSON، أو حتى قم بعرض البيانات المسترجعة في قالب HTML باستخدام ميزات تعديل DOM في Aspose HTML. السماء هي الحد عندما تجمع بين صلابة جافا ومرونة جافاسكريبت.
 
 برمجة سعيدة، واستمتع ببساطة جلب الـ APIs بطريقة **كيفية جلب API**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

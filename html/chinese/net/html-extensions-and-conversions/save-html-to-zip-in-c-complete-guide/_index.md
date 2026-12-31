@@ -22,10 +22,6 @@ title: 在 C# 中将 HTML 保存为 ZIP – 完整指南
 url: /zh/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 保存为 ZIP – 完整指南
 
 是否曾需要 **将 HTML 保存为 ZIP**，却不确定该使用哪些类？你并不孤单。在许多网页自动化项目中，你会得到一个 HTML 文件以及图片、CSS 和脚本，这些都需要一起打包。好消息是，只需几行 C# 代码，就可以将每个资源直接流式写入 ZIP 文件——无需临时文件夹。
@@ -235,7 +231,3 @@ class ZipResourceHandler : ResourceHandler
 接下来，你可以：
 
 - 探索对大文件的流式处理  
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

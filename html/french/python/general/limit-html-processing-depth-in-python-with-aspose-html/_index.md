@@ -55,10 +55,6 @@ title: Limiter la profondeur de traitement HTML en Python avec Aspose.HTML
 url: /fr/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limiter la profondeur de traitement HTML en Python avec Aspose.HTML
 
 Si vous devez **limiter la profondeur de traitement HTML en Python**, Aspose.HTML offre une méthode simple pour le faire. Contrôler la profondeur du traitement du CSS et du JavaScript empêche les chaînes de ressources fortement imbriquées de consommer une mémoire excessive, ce qui est essentiel pour les pages volumineuses ou les travaux batch côté serveur.
@@ -81,7 +77,7 @@ Avant de commencer, assurez‑vous d’avoir :
 La bibliothèque est distribuée via PyPI. Exécutez la commande suivante dans votre terminal :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 L’installation récupère les binaires natifs principaux pour la plateforme actuelle, aucune dépendance système supplémentaire n’est requise.
@@ -193,8 +189,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Fournisseur de flux mémoire en .NET avec Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Comment utiliser Aspose pour rendre HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convertir HTML en PDF avec Aspose.HTML – Guide complet étape par étape](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

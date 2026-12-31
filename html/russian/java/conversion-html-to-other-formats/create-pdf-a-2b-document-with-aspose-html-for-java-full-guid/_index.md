@@ -46,10 +46,6 @@ title: Создание PDF/A-2b документа с помощью Aspose HTM
 url: /ru/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF/A-2b документа с Aspose HTML for Java – Полное руководство
 
 Когда‑нибудь вам нужно было **создать PDF/A-2b документ** из HTML‑счета, но вы не были уверены, какая библиотека обеспечит соответствие архивным стандартам? Вы не одиноки. Во многих регулируемых отраслях — финансовой, медицинской или юридической — соответствие PDF/A‑2b не является опциональным; это жёсткое требование.  
@@ -246,18 +242,12 @@ public class HtmlToPdfA2b {
         html.save("YOUR_DIRECTORY/invoice_pdfa2b.pdf", pdfaOpts);
 
         System.out.println("PDF/A‑2b
-
+```
 
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как конвертировать HTML в PDF на Java – с использованием Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Создание PDF из HTML – установка пользовательской таблицы стилей в Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Создание PDF из HTML с помощью Aspose.HTML for Java – Песочница](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Java 템플릿 엔진으로 템플릿을 HTML로 변환하는 방법
 url: /ko/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 템플릿 엔진을 사용하여 템플릿을 HTML로 변환하는 방법
 
 템플릿을 **템플릿 변환 방법**을 사용해 준비된 HTML 페이지로 변환해야 한다면, 이 가이드는 완전한 솔루션을 제공합니다. **템플릿에서 HTML 생성** 파일을 어떻게 생성하는지, **foreach 사용 방법** 로 루프를 활성화하는 방법, 그리고 XML 또는 JSON 데이터 소스와 함께 작동하는 **Java 템플릿 엔진 예제** 를 살펴볼 것입니다.
@@ -329,7 +325,7 @@ class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
                                        Template
-
+```
 
 ## 다음에 배울 내용은?
 
@@ -338,8 +334,3 @@ class Template {
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java를 사용하여 HTML 편집하기](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Aspose.HTML for Java를 사용하여 HTML을 문자열로 변환하기](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

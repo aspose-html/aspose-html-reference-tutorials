@@ -24,10 +24,6 @@ title: Πώς να συμπιέσετε HTML σε C# – Εκπαιδευτικ�
 url: /el/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συμπιέσετε HTML σε ZIP με C# – Tutorial Προσαρμοσμένου Διαχειριστή Πόρων
 
 Έχετε σκεφτεί ποτέ **πώς να συμπιέσετε HTML** απευθείας από την εφαρμογή .NET χωρίς να αγγίξετε το σύστημα αρχείων; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να συσκευάσουν ένα έγγραφο HTML μαζί με τους πόρους του — εικόνες, CSS, scripts — σε ένα ενιαίο αρχείο ZIP για εύκολη μεταφορά ή αποθήκευση.  
@@ -234,8 +230,3 @@ ZIP created – 1234 bytes
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να επεκτείνετε τον handler ώστε να συμπιέζει περαιτέρω την έξοδο με `System.IO.Compression.GZipStream`, ή ενσωματώστε το σε έναν ASP.NET Core controller που επιστρέφει το ZIP απευθείας στον browser. Ο ουρανός είναι το όριο, και τώρα έχετε τη βάση για να χτίσετε πάνω του.
 
 Καλή προγραμματιστική! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

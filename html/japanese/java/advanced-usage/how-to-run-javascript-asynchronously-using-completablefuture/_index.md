@@ -47,11 +47,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "CompletableFuture を使用して Java で JavaScript を実行する方法"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # CompletableFuture を使用した Java での JavaScript 実行方法
 
@@ -151,7 +148,6 @@ public class JsAsyncDemo {
 > **`get()` を呼び出す理由:** 実際のアプリケーションでは他の場所で処理を続行することが多いでしょう。ここでは例を自立させるためにブロックしています。
 
 ## ビジュアル概要
-![CompletableFuture を使用した JavaScript の非同期実行フローを示す図](https://example.com/diagram.png "JavaScript の実行方法 – 非同期フロー")
 
 [CompletableFuture を使用した JavaScript の非同期実行フローの図](https://example.com/diagram.png "JavaScript の実行方法 – 非同期フロー")
 
@@ -230,10 +226,3 @@ A: はい。評価前に `scriptEngine.put("myObject", javaObject)` を使用す
 - [CompletableFuture を使用した JavaScript の非同期実行方法](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Java でのスクリプト実行を有効化 – 完全 Aspose HTML ガイド](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java で JavaScript を実行する完全ガイド](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

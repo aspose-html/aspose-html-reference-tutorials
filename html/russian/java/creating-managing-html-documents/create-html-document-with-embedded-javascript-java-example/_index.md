@@ -48,10 +48,6 @@ title: Создать HTML‑документ с внедрённым JavaScript
 url: /ru/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑документа с встроенным JavaScript – пример на Java
 
 Ever needed to **create HTML document** from Java code and wonder how to embed JavaScript inside it? In this guide we'll show you exactly that, step by step, and you’ll end up with a working script engine example that prints the final counter value.  
@@ -218,8 +214,6 @@ That confirms the **increment counter javascript** logic worked and we successfu
 
 Putting everything together, here’s the complete, ready‑to‑run Java class:
 
-
-
 ## Что вам стоит изучить дальше?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -227,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Создание пустых HTML‑документов в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Создание HTML‑документов из строки в Aspose.HTML для Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Сохранение HTML‑документа в Aspose.HTML для Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

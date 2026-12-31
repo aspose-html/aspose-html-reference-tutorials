@@ -24,10 +24,6 @@ title: C#'te HTML'yi PDF olarak kaydet – Fontlarla Tam Kılavuz
 url: /tr/net/html-extensions-and-conversions/save-html-as-pdf-in-c-complete-guide-with-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML as PDF in C# – Complete Guide with Fonts
 
 HTML'i bir C# uygulamasından **PDF olarak kaydetmeniz** gerektiğinde ama hangi kütüphaneyi seçeceğinizi bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok geliştirici, faturaları, raporları veya doğrudan web içeriğinden yazdırılabilir makbuzları göndermek istediğinde bu sorunu yaşıyor.  
@@ -269,8 +265,3 @@ By following this guide you can also **convert HTML to PDF**, **generate PDF fro
 - Integrate this workflow into an ASP.NET Core API so your web service can return PDFs on demand.  
 
 Got questions about edge cases or need help tweaking the rendering pipeline? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

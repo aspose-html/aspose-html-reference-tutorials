@@ -53,10 +53,6 @@ title: PDF létrehozása HTML-ből Java-ban – HTML PDF-re konvertálása egy s
 url: /hu/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből Java-ban – HTML PDF-re konvertálása egy sorban
 
 Ha azonnal **PDF-et kell létrehozni HTML-ből**, ez a tutorial pontosan megmutatja, hogyan teheted meg az Aspose.HTML for Java segítségével. Néhány másodperc alatt megtanulod, hogyan konvertálj egy helyi vagy távoli `.html` fájlt magas hűségű PDF-be egyetlen API hívással. Ez a megközelítés megszünteti a headless böngészők, külső parancssori eszközök vagy manuális utófeldolgozás szükségességét.
@@ -254,10 +250,3 @@ Converter.convert(inputHtmlPath, outputPdfPath, options);
 - [HTML PDF-re konvertálása Java – Környezet beállítása az Aspose.HTML-ben](/html/java/configuring-environment/)
 - [Hogyan konvertáljunk HTML-t PDF-re Java - Oldalmargók beállítása az Aspose.HTML segítségével](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [PDF létrehozása HTML-ből az Aspose.HTML for Java használatával – Sandbox](/html/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

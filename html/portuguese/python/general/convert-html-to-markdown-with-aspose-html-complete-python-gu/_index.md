@@ -53,10 +53,6 @@ title: Converter HTML para Markdown com Aspose.HTML – Guia Completo de Python
 url: /pt/python/general/convert-html-to-markdown-with-aspose-html-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para Markdown com Aspose.HTML – Guia Completo em Python
 
 Já se perguntou como **converter HTML para Markdown** sem escrever um analisador personalizado? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam transformar conteúdo web rico em Markdown leve — especialmente quando a plataforma de destino espera a sintaxe com sabor de GitLab. A boa notícia? Com Aspose.HTML para Python você pode fazer isso em três etapas simples, e ainda aprenderá **como habilitar opções de markdown** que correspondem às particularidades do GitLab.
@@ -65,7 +61,7 @@ Neste tutorial percorreremos todo o processo: carregar um arquivo HTML, configur
 
 > **Pré-requisitos**  
 > • Python 3.8+ instalado  
-> • Pacote `aspose.html` (`pip install aspose-html`)  
+> • Pacote `aspose.html` (`pip install aspose-html-net`)  
 > • Um arquivo HTML simples que você deseja converter (vamos chamá‑lo de `input.html`)  
 
 Se você já tem esses requisitos, vamos mergulhar.
@@ -229,6 +225,7 @@ print("Hello, world!")
 ``` 
 
 Observe o bloco de código delimitado e a sintaxe em negrito — exatamente o que o GitLab espera.
+```
 
 ## Armadilhas Comuns e Como Evitá‑las
 
@@ -265,8 +262,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Converter HTML para Markdown no Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

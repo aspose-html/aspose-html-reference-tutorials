@@ -36,10 +36,6 @@ title: Comment limiter les ressources lors de la conversion de HTML en PDF avec 
 url: /fr/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources lors de la conversion HTML en PDF avec Python
 
 Si vous devez **limiter les ressources** lors d’une transformation HTML‑vers‑PDF, ce guide fournit une solution complète, prête à l’emploi. En configurant la gestion des ressources, vous évitez le suivi de liens profonds, le téléchargement d’images volumineuses ou l’exécution infinie de scripts, ce qui maintient la conversion rapide et prévisible.
@@ -57,7 +53,7 @@ Disposer de ces prérequis installés garantit que le code s’exécute sans con
 ## Étape 1 : Installer le package Aspose.HTML
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package `aspose-html` fournit les classes utilisées pour charger, configurer et enregistrer des documents. Une installation unique suffit pour tous les imports ultérieurs.
@@ -140,7 +136,7 @@ Ouvrez `big_page.pdf` dans n’importe quel lecteur PDF. Vous devriez voir la mi
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -200,8 +196,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Créer un document HTML avec texte stylisé et exporter en PDF – Guide complet](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

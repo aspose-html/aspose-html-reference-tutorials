@@ -73,10 +73,6 @@ url: /cs/java/converting-between-epub-and-image-formats/convert-epub-to-image-sp
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EPUB na obrázek s vlastními rozměry stránky
 
 V moderním digitálním publikování vám možnost převést soubor EPUB na vysoce kvalitní obrázek poskytuje flexibilitu pro náhledy, ukázky a marketingové materiály. **Aspose.HTML for Java** usnadňuje tuto konverzi a můžete přesně řídit výstup nastavením vlastních rozměrů stránky obrázku. Tento tutoriál vás provede celým procesem – od nastavení prostředí až po vykreslení finálního JPEG nebo PNG – a vysvětlí, proč je každé nastavení důležité.
@@ -206,20 +202,12 @@ Po přečtení tohoto návodu nyní víte, jak **převést EPUB na obrázek** p�
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-17  
+**Testováno s:** Aspose.HTML for Java 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Jak převést stránky EPUB na obrázky pomocí Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Převod EPUB na BMP a další obrázky – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
 - [Nastavení barvy pozadí obrázku pro konverzi EPUB na obrázek](/html/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

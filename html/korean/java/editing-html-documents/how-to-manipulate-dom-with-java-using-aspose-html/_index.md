@@ -57,10 +57,6 @@ title: Aspose.HTML를 사용하여 Java로 DOM을 조작하는 방법
 url: /ko/java/editing-html-documents/how-to-manipulate-dom-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.HTML을 사용하여 DOM 조작하기
 
 If you need to **how to manipulate DOM with Java**, this guide shows you the exact steps to load an HTML file, run JavaScript, and save the updated content. You’ll also see **how to execute JavaScript in Java** so that dynamic page elements are processed correctly on the server side.
@@ -310,18 +306,7 @@ DOM manipulation completed. Check afterScript.html.
 </body>
 ```
 
-## Frequently asked questions
-
 ## 자주 묻는 질문
-
-* **Can I run multiple scripts sequentially?**  
-  Yes. Call `engine.eval` repeatedly; each call works against the current DOM state.
-
-* **Do I need a full browser engine?**  
-  No. Aspose.HTML’s `ScriptEngine` implements the ECMAScript 5.1 standard and core DOM APIs, which is sufficient for most server‑side transformations.
-
-* **What about CSS manipulation?**  
-  You can modify `document.styleSheets` or element `style` attributes via JavaScript, and the changes will be saved with the document.
 
 * **여러 스크립트를 순차적으로 실행할 수 있나요?**  
   예. `engine.eval`을 반복 호출하면 각 호출이 현재 DOM 상태에 적용됩니다.
@@ -367,8 +352,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java DOM에서 자식 요소 추가하기 – 완전한 Aspose.HTML 가이드](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
 - [Java에서 JavaScript 활성화하기 – 완전한 Aspose.HTML 가이드](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
 - [Aspose.HTML for Java를 사용한 HTML 편집](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java 스레드를 사용하여 HTML에서 PDF 만들기 – 전체 가이
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 만들기 – Java 스레드 활용 전체 가이드
 
 HTML에서 **PDF를 만들** 필요를 느꼈지만, 단일 스레드 변환이 느리게 진행되는 모습을 보며 답답했나요? 당신만 그런 것이 아닙니다. 많은 웹 애플리케이션 상황에서 수십 개의 HTML 보고서를 번개처럼 빠르게 PDF로 변환해야 하는데, 하나의 변환 스레드만으로는 부족합니다.
@@ -288,8 +284,3 @@ public class ParallelPdfConverter {
 ## Conclusion
 
 우리는 방금 보여주었습니다
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

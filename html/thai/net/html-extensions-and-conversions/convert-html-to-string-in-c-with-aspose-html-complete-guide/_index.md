@@ -21,10 +21,6 @@ title: แปลง HTML เป็นสตริงใน C# ด้วย Aspos
 url: /th/net/html-extensions-and-conversions/convert-html-to-string-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น String ใน C# – บทเรียนเต็ม Aspose.HTML
 
 เคยต้องการ **convert HTML to string** อย่างรวดเร็ว แต่ไม่แน่ใจว่า API ตัวไหนจะให้ผลลัพธ์ที่สะอาดและใช้หน่วยความจำอย่างมีประสิทธิภาพหรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปที่เน้นเว็บหลายๆ ตัว—เทมเพลตอีเมล, การสร้าง PDF, หรือการตอบสนอง API—คุณจะพบว่าต้องการนำ DOM มาหมุนเป็น string แล้วส่งต่อไปที่อื่น  
@@ -268,8 +264,3 @@ Console.WriteLine(generatedHtml);
 ---
 
 *Happy coding! หากคุณเจอปัญหาใดๆ ขณะพยายาม **write html to stream** หรือ **generate html programmatically**, ฝากคอมเมนต์ด้านล่างได้เลย ฉันยินดีช่วยแก้ไข.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

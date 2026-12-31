@@ -62,10 +62,6 @@ title: Hur man bäddar in bilder när man konverterar HTML till Markdown i Pytho
 url: /sv/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bilder när man konverterar HTML till Markdown i Python
 
 Om du behöver **bädda in bilder** under en HTML‑till‑Markdown‑konvertering, ger den här guiden en komplett, färdig‑att‑köra lösning. Med Aspose.HTML för Python kan du bädda in bilder som Base‑64‑strängar så att den resulterande Markdown‑filen innehåller bilderna inline. Detta eliminerar brutna länkar och gör dokumentet portabelt.
@@ -84,7 +80,7 @@ Innan du börjar, se till att du har:
 
 * Python 3.8 eller nyare installerat.  
 * En giltig Aspose.HTML för Python‑licens (gratis provversion fungerar för utvärdering).  
-* `pip install aspose-html` körd i din virtuella miljö.  
+* `pip install aspose-html-net` körd i din virtuella miljö.  
 * En HTML‑fil (`input.html`) som refererar till lokala eller fjärrbilder.
 
 Om någon av dessa saknas, installera dem nu för att undvika körfel.
@@ -218,8 +214,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in offset när man konverterar HTML till Markdown i Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Konvertera markdown till html – Java‑guide med PDF‑utdata](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

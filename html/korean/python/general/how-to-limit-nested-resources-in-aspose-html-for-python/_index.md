@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -49,10 +49,6 @@ title: Python용 Aspose.HTML에서 중첩 리소스를 제한하는 방법
 url: /ko/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python에서 중첩 리소스 제한하는 방법
 
 HTML 문서를 Aspose.HTML로 로드할 때 **중첩 리소스를 제한**해야 하는 경우, 이 가이드는 정확한 방법을 보여줍니다. 리소스 처리 깊이를 제어하면 CSS, 스크립트 또는 이미지가 페이지 자체를 참조할 때 발생할 수 있는 **무한 재귀**를 방지할 수 있습니다.
@@ -69,7 +65,7 @@ HTML 문서를 Aspose.HTML로 로드할 때 **중첩 리소스를 제한**해야
 ### 사전 요구 사항
 
 * Python 3.8 이상.
-* Aspose.HTML for Python 설치 (`pip install aspose-html`).
+* Aspose.HTML for Python 설치 (`pip install aspose-html-net`).
 * 여러 단계의 연결된 리소스를 포함하는 로컬 HTML 파일 (예: CSS → @import → 다른 CSS).
 
 ---
@@ -225,17 +221,10 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 ![Diagram illustrating limit nested resources setting in Aspose.HTML](limit_nested_resources.png "limit nested resources diagram")
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

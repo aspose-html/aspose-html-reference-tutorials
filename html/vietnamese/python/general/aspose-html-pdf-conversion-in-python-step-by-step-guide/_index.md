@@ -50,10 +50,8 @@ schemas:
   - answer: Absolutely. Wrap the conversion call in a loop, or use `multiprocessing`
       for parallelism. Just remember to respect licensing limits.
     question: Can I convert multiple files in a batch?
-  - answer: 'Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
-      into the PDF automatically, provided the font files are accessible. ## Conclusion
-      We’ve covered everything you need to know to **aspose html pdf** conversion
-      in Python—from installing the library, loading a license, and invokin'
+  - answer: Embed custom fonts in your CSS with `@font-face`. Aspose will embed them
+      into the PDF automatically, provided the font files are accessible.
     question: What about fonts that aren’t installed on the server?
   type: FAQPage
 tags:
@@ -64,10 +62,6 @@ tags:
 title: Chuyển đổi HTML sang PDF bằng Aspose trong Python – Hướng dẫn từng bước
 url: /vi/python/general/aspose-html-pdf-conversion-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Chuyển Đổi Aspose HTML PDF trong Python – Hướng Dẫn Từng Bước
 
@@ -89,7 +83,7 @@ Không cần gói hệ thống bổ sung nào; Aspose.HTML đã bao gồm mọi 
 Trước hết, bạn cần thư viện này. Gói chính thức nằm trên PyPI, vì vậy một lệnh `pip` đơn giản là đủ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Chạy lệnh trong môi trường ảo để giữ các phụ thuộc gọn gàng. Nếu bạn quên, sẽ gặp xung đột phiên bản sau này.
@@ -295,8 +289,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển Đổi HTML sang PDF với Aspose.HTML – Hướng Dẫn Toàn Diện](/html/english/)
 - [Cách Chuyển Đổi HTML sang PDF Java – Sử Dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Chuyển Đổi HTML sang PDF trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: حفظ صفحة الويب كملف MHTML باستخدام Aspose HTML fo
 url: /ar/java/saving-html-documents/save-webpage-as-mhtml-with-aspose-html-for-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صفحة ويب كـ mhtml – دليل Java كامل
 
 هل احتجت يوماً إلى **save webpage as mhtml** لكنك لم تكن متأكدًا أي مكتبة ستقوم بالعمل الشاق؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يرغبون في الحصول على لقطة ملف واحد لموقع حي—خاصةً عندما يحتاجون جميع الصور، CSS، والسكريبتات مدمجة معًا.
@@ -237,7 +233,6 @@ Webpage saved successfully as MHTML at: output/example.mhtml
 
 ![مثال على حفظ صفحة ويب كـ mhtml](images/save-webpage-as-mhtml.png "توضيح لملف MHTML محفوظ يُفتح في المتصفح")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -245,8 +240,3 @@ Webpage saved successfully as MHTML at: output/example.mhtml
 - [Save HTML to MHTML in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-mhtml/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

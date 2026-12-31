@@ -24,10 +24,6 @@ title: Создание PNG из HTML в C# – Полное руководст
 url: /ru/net/generate-jpg-and-png-images/create-png-from-html-in-c-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из HTML на C# – Полное руководство Aspose.HTML
 
 Когда‑то вам нужно **создать PNG из HTML**, но вы не знали, какая библиотека даст пиксель‑точные результаты? Вы не одиноки. Многие разработчики сталкиваются с проблемой при попытке превратить динамическую веб‑страницу в статическое изображение, особенно в Linux, где безголовые браузеры могут вести себя капризно.  
@@ -221,8 +217,3 @@ RUN apt-get update && apt-get install -y \
 Следующий шаг? Интегрировать этот рендерер в веб‑API, чтобы пользователи могли загружать HTML и получать PNG «на лету», или сочетать его с библиотекой PDF для генерации многостраничных отчётов, включающих отрендеренные HTML‑разделы. Возможности практически безграничны.
 
 Счастливого кодинга, и пусть ваши скриншоты всегда остаются чёткими! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

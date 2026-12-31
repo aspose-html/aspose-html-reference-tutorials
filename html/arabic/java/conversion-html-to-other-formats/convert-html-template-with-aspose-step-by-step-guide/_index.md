@@ -56,10 +56,6 @@ title: تحويل قالب HTML باستخدام Aspose – دليل خطوة ب
 url: /ar/java/conversion-html-to-other-formats/convert-html-template-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل قالب HTML باستخدام Aspose – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تحويل قالب HTML** إلى ملف HTML مملوء، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. من خلال تحميل بيانات XML واستخدام Aspose HTML Converter for Java، يمكنك أتمتة إنشاء HTML من XML دون كتابة كود مخصص لمعالجة السلاسل.
@@ -279,8 +275,3 @@ public class PopulateTemplateFromXml {
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

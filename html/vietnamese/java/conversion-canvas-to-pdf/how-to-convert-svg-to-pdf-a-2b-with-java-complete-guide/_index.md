@@ -23,10 +23,6 @@ title: Cách chuyển đổi SVG sang PDF/A‑2b bằng Java – Hướng dẫn 
 url: /vi/java/conversion-canvas-to-pdf/how-to-convert-svg-to-pdf-a-2b-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi SVG sang PDF/A‑2b bằng Java – Hướng Dẫn Đầy Đủ  
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi SVG** thành một tệp PDF đáp ứng tiêu chuẩn lưu trữ nghiêm ngặt PDF/A‑2b chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi cần một PDF đáng tin cậy, sẵn sàng cho việc lưu trữ lâu dài từ một sơ đồ SVG. Tin tốt là gì? Chỉ với vài dòng Java và thư viện Aspose.HTML, toàn bộ quá trình trở nên vô cùng đơn giản.  
@@ -196,8 +192,3 @@ Hãy thử, điều chỉnh các tùy chọn cho phù hợp với quy trình là
 ---  
 
 ![How to convert SVG diagram to PDF/A‑2b](/images/how-to-convert-svg.png "How to convert SVG to PDF/A‑2b")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

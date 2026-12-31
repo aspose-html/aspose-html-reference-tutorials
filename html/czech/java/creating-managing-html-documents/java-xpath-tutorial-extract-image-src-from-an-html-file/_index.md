@@ -36,10 +36,6 @@ title: 'Java XPath tutoriál: extrahovat src obrázku z HTML souboru'
 url: /cs/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath tutoriál – extrahování src obrázku z HTML souboru
 
 Pokud potřebujete **java xpath tutorial**, tento průvodce vám ukáže, jak načíst HTML soubor, načíst HTML dokument a extrahovat atribut `src` každého obrázku pomocí XPath. Uvidíte kompletní, připravený ke kompilaci program a pochopíte, proč je každý krok důležitý.
@@ -201,8 +197,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Load HTML Document Java – Kompletní průvodce s XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Iterate NodeList Java – Načíst HTML a získat src obrázku](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [How to Use XPath in Java – Načíst HTML a extrahovat text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Java에서 XHTML 파일 읽는 방법 – XPath 네임스페이스 예제
 url: /ko/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 XHTML 파일 읽기 – XPath 네임스페이스 예제
 
 XHTML 파일을 **읽고** 모든 링크를 추출해야 했지만 XML 네임스페이스 때문에 어려움을 겪은 적이 있나요? 당신만 그런 것이 아닙니다. 웹 스크래핑 및 문서 처리 작업을 일상적으로 하면서 `xmlns` 속성을 마주치는 경우가 흔한 장애물입니다—특히 `href` 값을 빠르게 목록으로 얻고 싶을 때 말이죠.  
@@ -254,10 +250,3 @@ System.out.println(resolved);
 - **Add unit tests** 를 JUnit으로 추가해 XPath 표현식이 예상된 링크 수를 반환하는지 검증하세요.
 
 코딩을 즐기세요, 네임스페이스에 발목 잡히지 마세요!  
-
-![Diagram showing how the Java program reads an XHTML file, applies a namespace‑aware XPath, and prints href values – how to read xhtml file](https://example.com/images/xhtml-read-diagram.png "how to read xhtml file")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

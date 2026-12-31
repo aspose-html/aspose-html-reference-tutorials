@@ -45,10 +45,6 @@ title: Java’da EPUB’yi PNG’ye Dönüştür – Tam Aspose HTML Kılavuzu
 url: /tr/java/converting-between-epub-and-image-formats/convert-epub-to-png-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da EPUB’u PNG’ye Dönüştürme – Tam Aspose HTML Kılavuzu
 
 Hiç **EPUB’u PNG’ye dönüştürmek** gerektiğinde, hangi kütüphanenin pikselle mükemmel sonuçlar vereceğinden emin olmadınız mı? Yalnız değilsiniz. Birçok Java geliştiricisi, e‑kitap önizleme araçları oluştururken veya dijital kütüphaneler için küçük resimler üretirken bu sorunla karşılaşıyor.  
@@ -188,8 +184,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Programı çalıştırdıktan sonra, EPUB'un ilk sayfasını yansıtan bir PNG dosyası görmelisiniz. Dosyayı herhangi bir görüntü görüntüleyiciyle açın—Windows Photos, macOS Preview veya bir web tarayıcısı. Boyutlar, EPUB'un CSS'inde tanımlanan görünüm alanı (viewport) boyutuyla eşleşecek ve daha sonra bir OCR adımı çalıştırırsanız metin seçilebilir olacaktır.
 
-![convert epub to png örnek çıktısı](https://example.com/images/epub-page1.png "convert epub to png örnek çıktısı")
-
 *Alt metin:* **convert epub to png** örnek çıktısı, render edilmiş bir e‑kitap sayfasını gösterir.
 
 ---
@@ -220,8 +214,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.HTML for Java Kullanarak EPUB’u Görüntüye Dönüştür – Özel Sayfa Boyutu Ayarla](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Java ile EPUB’u PDF’ye Dönüştürme – Aspose.HTML Kullanarak](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose.HTML for Java Kullanarak EPUB’u XPS’ye Dönüştürme](/html/english/java/converting-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

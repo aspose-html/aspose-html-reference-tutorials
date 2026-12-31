@@ -53,10 +53,6 @@ title: HTML'yi C#'ta ZIP olarak kaydet – Özel Depolama için Tam Kılavuz
 url: /tr/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP olarak kaydet C#'ta – Özel Depolama için Tam Kılavuz
 
 Bir .NET uygulamasında **HTML'yi ZIP olarak kaydetmek** mi gerekiyor? Bu sorunla yalnız başınıza mücadele etmiyorsunuz. Bu öğreticide, **HTML'yi ZIP olarak kaydetmek** için küçük bir özel depolama sınıfı uygulayarak, HTML‑to‑ZIP işlem hattına bağlayarak ve `MemoryStream` kullanarak bellek içi işleme nasıl yapılacağını adım adım göstereceğiz.
@@ -283,8 +279,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [HTML'yi ZIP olarak kaydet C# – Tam Bellek İçinde Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [HTML'yi C#'ta Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML'yi C#'ta Zipleme – HTML'yi ZIP olarak Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

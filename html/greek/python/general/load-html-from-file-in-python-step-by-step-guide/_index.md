@@ -38,10 +38,6 @@ title: Φόρτωση html από αρχείο σε Python – οδηγός βή
 url: /el/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση html από αρχείο σε Python – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε να **φορτώσετε html από αρχείο σε Python**, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε επίσης πώς να **διαβάσετε html αρχείο χρησιμοποιώντας python**, να φορτώσετε html από url, και **να δημιουργήσετε htmldocument από string** ώστε να μπορείτε να διαχειριστείτε οποιαδήποτε πηγή περιεχομένου HTML.
@@ -206,8 +202,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

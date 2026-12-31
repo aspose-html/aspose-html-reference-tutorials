@@ -46,10 +46,6 @@ title: HTML naar WebP converteren in Java – Complete stapsgewijze gids
 url: /nl/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar WebP converteren in Java – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **html naar webp kunt converteren** zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *html als webp moeten opslaan* voor responsieve sites of e‑mailnieuwsbrieven met lage bandbreedte.
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar afbeelding Java – Converteer HTML naar TIFF met Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Converteer EPUB naar afbeelding met Aspose.HTML voor Java – Stel aangepaste paginagrootte in](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

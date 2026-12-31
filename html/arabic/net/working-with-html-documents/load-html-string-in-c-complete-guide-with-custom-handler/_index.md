@@ -65,10 +65,6 @@ title: تحميل سلسلة HTML في C# – دليل شامل مع معالج 
 url: /ar/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل سلسلة HTML في C# – دليل كامل مع معالج مخصص
 
 إذا كنت بحاجة إلى **load html string** في تطبيق C#، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك وكيفية **create custom handler** لإدارة الموارد. ستتعلم أيضًا **how to save htmldocument** باستخدام **custom resource handling** بحيث يتم كتابة كل صورة أو ملف CSS أو سكريبت في المكان الذي تريده بالضبط.
@@ -324,8 +320,3 @@ Console.WriteLine(resultHtml);
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

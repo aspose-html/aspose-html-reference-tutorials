@@ -53,10 +53,6 @@ title: Obtenir le titre de la page java – set device pixel ratio dans le tutor
 url: /fr/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir le titre de la page java – définir le ratio de pixels du dispositif dans le tutoriel sandbox Java
 
 Vous avez déjà eu besoin de **définir le ratio de pixels du dispositif** lors du test d’un site réactif en Java ? Vous n’êtes pas le seul. De nombreux développeurs se heurtent à un problème lorsque la page est parfaite sur le bureau mais se casse sur les téléphones à haute résolution DPI. Bonne nouvelle ? Avec le sandbox d’Aspose.HTML, vous pouvez émuler un iPhone X (ou tout autre appareil) directement depuis votre code Java—sans navigateur requis.
@@ -222,8 +218,6 @@ R : Chaque instance de `Sandbox` est isolée, mais vous devez éviter de parta
 
 ## Vue d’ensemble visuelle
 
-![Diagramme montrant la définition du ratio de pixels du dispositif dans le sandbox mobile](https://example.com/images/sandbox-diagram.png "diagramme du ratio de pixels du dispositif")
-
 [Diagramme montrant la définition du ratio de pixels du dispositif dans le sandbox mobile](https://example.com/images/sandbox-diagram.png "diagramme du ratio de pixels du dispositif")
 
 *L’illustration ci‑dessus montre le flux depuis la configuration de `SandboxOptions` (incluant **définir la largeur et la hauteur de l’écran** et **définir le ratio de pixels du dispositif**) jusqu’au chargement d’une URL et à l’extraction du titre.*
@@ -247,10 +241,3 @@ Bon codage, et que vos mises en page mobiles restent toujours nettes—quelle qu
 - [Obtenir le titre HTML Java – rendre la page dans le sandbox avec largeur d’écran](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Créer le sandbox Aspose Html – guide complet Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Définir le ratio de pixels du dispositif en Java – guide complet](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

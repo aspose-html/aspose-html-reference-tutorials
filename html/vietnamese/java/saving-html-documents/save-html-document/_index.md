@@ -81,10 +81,6 @@ url: /vi/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tài liệu HTML trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -218,15 +214,8 @@ Bạn đã nắm vững **cách lưu html** bằng Aspose.HTML cho Java. Bằng 
 **Kiểm thử với:** Aspose.HTML for Java 23.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo tài liệu HTML trống trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Tải tài liệu HTML từ URL trong Aspose.HTML cho Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

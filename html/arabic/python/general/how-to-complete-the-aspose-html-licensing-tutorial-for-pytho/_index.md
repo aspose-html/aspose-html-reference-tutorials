@@ -49,10 +49,6 @@ title: كيفية إكمال برنامج تعليمي لتراخيص Aspose HTM
 url: /ar/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج Aspose HTML لتفعيل الترخيص – تفعيل الترخيص في Python
 
 إذا كنت تبحث عن **دروس ترخيص Aspose HTML**، فقد وصلت إلى المكان الصحيح. يوضح هذا الدليل الخطوات الدقيقة لتحميل وتفعيل ترخيص Aspose.HTML عندما تعمل مع Python على بيئة .NET. في نهاية المقال ستحصل على بيئة مرخصة بالكامل وطريقة سريعة للتحقق من تطبيق الترخيص بشكل صحيح.
@@ -65,7 +61,7 @@ url: /ar/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-p
 
 * ملف ترخيص Aspose.HTML صالح (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 أو أحدث مثبت على جهاز يحتوي على بيئة تشغيل .NET (يفترض الدرس .NET 6+).  
-* حزمة `aspose.html` مثبتة عبر `pip install aspose-html`.  
+* حزمة `aspose.html` مثبتة عبر `pip install aspose-html-net`.  
 * إلمام أساسي باستيراد الوحدات في Python ومعالجة الاستثناءات.
 
 > **نصيحة احترافية:** احفظ ملف الترخيص خارج دليل التحكم في المصدر لتجنب كشف المفتاح عن طريق الخطأ.
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

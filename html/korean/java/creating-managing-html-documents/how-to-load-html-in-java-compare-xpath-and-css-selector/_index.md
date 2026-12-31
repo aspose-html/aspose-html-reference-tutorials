@@ -22,10 +22,6 @@ title: Java에서 HTML 로드하는 방법 – XPath와 CSS 선택자 비교
 url: /ko/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 로드하기 – XPath와 CSS 선택자 비교
 
 Ever needed to **HTML을 로드하는 방법** in a Java app but weren’t sure which query method to pick? You're not the only one—most developers hit this wall when they first tackle HTML scraping or DOM manipulation. The good news? With Aspose.HTML you can load an HTML file in a single line and then decide whether XPath or a CSS selector gives you the cleanest results.
@@ -173,8 +169,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 Java 中将 SVG 转换为 PNG – 批量转换指南
 url: /zh/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 SVG 转换为 PNG（Java） – 批量转换指南
 
 是否曾经需要**将 SVG 转换为 PNG**，但却不知道如何一次性处理数十个文件？你并不孤单。许多开发者在面对满是矢量图标的文件夹时，都遇到过同样的难题——想要获得清晰的光栅图像，却不想手动打开每一个文件。  
@@ -231,8 +227,3 @@ public class BatchSvgToImage {
 - **将转换嵌入 Spring Boot REST 服务**，以便其他应用实时请求 PNG。  
 - **使用 `PngOptions` 优化 PNG 输出大小**，通过调整压缩级别来减小体积——在向 Web 交付资源时非常有用。  
 - **使用 Maven 或 Gradle 插件自动化图像资产流水线**，调用
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

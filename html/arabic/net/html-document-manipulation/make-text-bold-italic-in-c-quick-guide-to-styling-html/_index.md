@@ -23,10 +23,6 @@ title: اجعل النص عريضًا ومائلًا في C# – دليل سري
 url: /ar/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اجعل النص عريضًا مائلًا في C# – دليل سريع لتنسيق HTML
 
 هل احتجت يومًا إلى **جعل النص عريضًا مائلًا** في ملف HTML من تطبيق C#؟ لست وحدك؛ فهذا طلب شائع عند إنشاء تقارير أو رسائل بريد إلكتروني أو مقاطع ويب ديناميكية. الخبر السار؟ يمكنك تحقيق ذلك في بضع أسطر فقط باستخدام Aspose.HTML.
@@ -222,8 +218,3 @@ firstParagraph.Style.TextDecoration = TextDecoration.Underline;
 ---
 
 ![اجعل النص عريضًا مائلًا مثال](image.png "لقطة شاشة تُظهر فقرة مُعرضة بخط عريض ومائل بعد تطبيق النمط")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: htmlsaveoptions チュートリアル：ストリーム HTML の保存と
 url: /ja/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions チュートリアル – ストリーム HTML 保存 & エクスポート
 
 大容量のHTMLファイルをメモリを使い切らずに処理する方法を **htmlsaveoptions tutorial** で考えたことがありますか？ あなただけではありません。HTMLをストリーミング形式でエクスポートする必要があるとき、通常の `save()` 呼び出しはギガバイトサイズのページで詰まってしまうことがあります。  
@@ -58,7 +54,7 @@ url: /ja/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - `aspose.html` パッケージ（または `HTMLSaveOptions`、`HTMLDocument`、`ResourceHandlingOptions` を提供する任意のライブラリ）。以下でインストールします：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 処理したい大きなHTMLファイル（例では `YOUR_DIRECTORY` フォルダー内の `input.html` を使用）
@@ -202,8 +198,6 @@ python stream_save_example.py
 
 ## ビジュアル概要
 
-![htmlsaveoptions チュートリアル図](https://example.com/diagram.png "htmlsaveoptions チュートリアル")
-
 *Alt text:* **htmlsaveoptions チュートリアル図** – 大きなHTMLファイルのロード、リソースハンドリングの適用、ストリーミング保存のフローを示しています。
 
 ## このアプローチが推奨される理由
@@ -239,8 +233,3 @@ python stream_save_example.py
 - [HTML を ZIP として保存 – 完全な C# チュートリアル](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C# で HTML を ZIP にする方法 – HTML を ZIP に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

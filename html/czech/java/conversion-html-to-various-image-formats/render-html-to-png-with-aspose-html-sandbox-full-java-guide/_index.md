@@ -24,10 +24,6 @@ title: Převod HTML na PNG pomocí Aspose.HTML Sandbox – Kompletní Java prův
 url: /cs/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # render html to png s Aspose.HTML Sandbox – Kompletní Java průvodce
 
 Už jste někdy potřebovali **render html to png**, ale nebyli jste si jisti, která knihovna vám poskytne pixel‑dokonalé výsledky? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když se snaží převést živou webovou stránku na statický obrázek pro náhledy, e‑mailové ukázky nebo generování PDF.  
@@ -201,8 +197,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Vizualizační potvrzení  
 
-![příklad výstupu render html to png](https://example.com/assets/rendered-example.png "příklad výstupu render html to png")
-
 *Obrázek výše ukazuje PNG vytvořené úryvkem kódu, potvrzující, že stránka byla vykreslena přesně podle očekávání.*
 
 ---
@@ -214,8 +208,3 @@ Nyní máte robustní end‑to‑end řešení pro **render html to png** pomoc�
 Další kroky? Vyzkoušejte dynamický dashboard místo URL, experimentujte s různými rozměry viewportu pro mobilní snímky, nebo zapojte tento kód do pipeline pro generování PDF. Možnosti jsou neomezené a díky izolaci sandboxu se nemusíte obávat vedlejších efektů na hlavní aplikaci.
 
 Máte další otázky? Zanechte komentář, experimentujte a šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

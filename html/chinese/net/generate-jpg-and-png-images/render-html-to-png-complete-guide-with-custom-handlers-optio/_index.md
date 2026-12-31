@@ -38,10 +38,6 @@ title: 将HTML渲染为PNG – 完整指南，包含自定义处理程序和选�
 url: /zh/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 渲染为 PNG – 完整指南，包含自定义处理程序和选项
 
 是否曾经需要**将 HTML 渲染为 PNG**，但不确定该调用哪个 API？您并非唯一遇到此问题的人——许多开发者在构建新闻通讯、缩略图或类似 PDF 的预览时都会碰到这堵墙。好消息是？只需几行 C#，您就可以**即时将 HTML 转换为图像**，甚至还能微调*图像渲染选项*，获得锐利的效果。
@@ -280,8 +276,3 @@ class Program
 - [如何将 HTML 渲染为 PNG – 完整 C# 指南](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [从 HTML 创建 PNG – 完整 C# 渲染指南](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta PDF Sayfa Boyutunu Ayarla – HTML'yi PDF'ye Dönüştür
 url: /tr/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF Sayfa Boyutunu Ayarlama – HTML'yi PDF'ye Dönüştürme
 
 HTML'yi PDF'ye *dönüştürürken* **PDF sayfa boyutunu ayarlamaya** hiç ihtiyaç duydunuz mu ve çıktının neden sürekli merkezin dışına kaydığını merak ettiniz mi? Yalnız değilsiniz. Bu öğreticide, Aspose.HTML kullanarak **PDF sayfa boyutunu ayarlamayı**, HTML'yi PDF olarak kaydetmeyi ve hatta keskin metin ipuçlarıyla bir A4 PDF oluşturmayı tam olarak göstereceğiz.
@@ -189,8 +185,3 @@ Aspose.HTML'i C# içinde kullanarak **html'yi pdf'ye dönüştürürken** **pdf 
 Sırada ne var? A4 boyutlarını özel bir fiş boyutuyla değiştirin, farklı `TextOptions` (ör. `FontEmbeddingMode`) ile deney yapın veya birden fazla HTML parçasını birleştirerek çok sayfalı PDF oluşturun. Kütüphane esnek—bu yüzden sınırları zorlamaktan çekinmeyin.
 
 Bu rehberi faydalı bulduysanız, GitHub'da yıldız verin, ekip arkadaşlarınızla paylaşın veya kendi ipuçlarınızı yorum olarak bırakın. İyi kodlamalar ve mükemmel boyutlu PDF'lerin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Tạo tài liệu HTML với JavaScript nhúng – Ví dụ Java
 url: /vi/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu HTML với JavaScript Nhúng – Ví dụ Java
 
 Bạn đã bao giờ cần **tạo tài liệu HTML** từ mã Java và tự hỏi cách nhúng JavaScript vào trong đó chưa? Trong hướng dẫn này chúng tôi sẽ chỉ cho bạn cách thực hiện, từng bước một, và bạn sẽ có một ví dụ về engine script hoạt động, in ra giá trị cuối cùng của bộ đếm.  
@@ -290,7 +286,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
-
+```
 
 ## Bạn nên học gì tiếp theo?
 
@@ -299,8 +295,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo tài liệu HTML trống trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Lưu tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

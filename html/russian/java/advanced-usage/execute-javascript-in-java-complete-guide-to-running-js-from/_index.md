@@ -52,10 +52,6 @@ title: Выполнение JavaScript в Java – Полное руководс
 url: /ru/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение JavaScript в Java – полное руководство по запуску JS из Java
 
 Запуск клиентского JavaScript внутри Java‑приложения раньше напоминал хождение по канату: один некорректный скрипт мог зависнуть JVM или открыть уязвимости в безопасности. С помощью песочницы Aspose.HTML вы получаете изолированную среду, ограничивающую время выполнения, использование памяти и доступ к файловой системе. В этом руководстве вы узнаете, как **загрузить HTML‑файл в Java**, безопасно **вызвать JavaScript из Java** и получить результат — всё это при сохранении стабильности и безопасности вашего сервера.
@@ -241,9 +237,9 @@ A: По умолчанию песочница отключает внешние 
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML 23.10 for Java  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-22  
+**Тестировано с:** Aspose.HTML 23.10 for Java  
+**Автор:** Aspose  
 
 ```javascript
 function add(a, b) { return a + b; }
@@ -254,10 +250,3 @@ function add(a, b) { return a + b; }
 - [Создать полное руководство по Aspose Html Sandbox для Java](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Как включить JavaScript в Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Включить выполнение скриптов в Java: полное руководство Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

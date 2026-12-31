@@ -24,10 +24,6 @@ title: Как эмулировать iPhone – Полное руководст�
 url: /ru/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как эмулировать iPhone – Полное руководство с Aspose.HTML
 
 Когда‑то задавались вопросом **как эмулировать iPhone** при локальном тестировании веб‑страницы? Возможно, вы отлаживаете адаптивный макет, а настольный браузер просто не подходит. Хорошая новость: вам не нужен физический девайс — `DocumentSandbox` из Aspose.HTML позволяет имитировать экран iPhone, user‑agent и device‑pixel‑ratio (DPR) всего несколькими строками Java.  
@@ -44,8 +40,6 @@ url: /ru/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 Никаких внешних библиотек, кроме Aspose.HTML, не требуется, а код работает в любой среде Java 17+.
 
 ---
-
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
 
 ## Как эмулировать iPhone с помощью Aspose.HTML Sandbox
 
@@ -163,8 +157,3 @@ Sandbox configured with DPR=2 and iPhone user-agent.
 Попробуйте — измените размеры экрана, поиграйте с разными user‑agent’ами и посмотрите, как реагируют ваши страницы. Овладев этими настройками, отладка адаптивного дизайна станет простой задачей, а вы сэкономите кучу часов, гоняясь за багами на реальных устройствах.
 
 Есть вопросы или хотите поделиться своими вариантами? Оставляйте комментарий ниже, и удачной эмуляции!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

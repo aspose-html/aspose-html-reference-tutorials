@@ -24,10 +24,6 @@ title: Πώς να συμπιέσετε HTML σε Zip με C# – Αποθήκε
 url: /el/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συμπιέσετε HTML σε Zip με C# – Αποθήκευση HTML σε Zip
 
 Η συμπίεση HTML σε Zip με C# είναι μια συχνή ανάγκη όταν θέλετε να συσκευάσετε ιστοσελίδες για χρήση εκτός σύνδεσης. Είτε δημιουργείτε ένα μόνο αρχείο με τις εικόνες του είτε εξάγετε ολόκληρο τον ιστότοπο, η **αποθήκευση HTML σε zip** κρατά όλα οργανωμένα και φορητά. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πλήρη, έτοιμη‑για‑εκτέλεση λύση που όχι μόνο συμπιέζει το HTML markup αλλά και ρέει κάθε αναφερόμενο πόρο κατευθείαν στο αρχείο.
@@ -222,8 +218,3 @@ image.png
 Αν αποσυμπιέσετε το αρχείο και ανοίξετε το `index.html` σε έναν browser, η εικόνα θα εμφανιστεί σωστά επειδή η σχετική διαδρομή διατηρείται.
 
 ## Συχνές Ερωτήσεις
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

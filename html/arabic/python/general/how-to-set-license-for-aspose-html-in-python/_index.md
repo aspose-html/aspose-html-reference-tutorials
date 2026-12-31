@@ -56,10 +56,6 @@ title: كيفية تعيين الترخيص لـ Aspose.HTML في بايثون
 url: /ar/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين رخصة Aspose.HTML في بايثون
 
 إذا كنت بحاجة إلى **كيفية تعيين رخصة** لـ Aspose.HTML عند استخدام بايثون، فإن هذا الدليل يقدم لك حلاً كاملاً جاهزًا للتنفيذ. باتباع الخطوات ستتمكن أيضًا من **إزالة علامة التقييم** التي تظهر على كل مخرجات HTML أو PDF المُولدة.
@@ -81,7 +77,7 @@ url: /ar/python/general/how-to-set-license-for-aspose-html-in-python/
 المهمة الأولى هي تثبيت مكتبة Aspose.HTML الرسمية لبايثون. الحزمة موزعة كغلاف مبني على .NET، لذا أمر التثبيت يجلب الثنائيات المطلوبة.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تنفيذ هذا الأمر يضيف وحدة `aspose.html` إلى بيئتك، مما يجعل فئات الترخيص متاحة للاستيراد.
@@ -180,7 +176,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

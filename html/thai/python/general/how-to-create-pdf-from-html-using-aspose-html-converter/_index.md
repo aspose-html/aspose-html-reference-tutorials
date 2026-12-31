@@ -53,10 +53,6 @@ title: วิธีสร้าง PDF จาก HTML ด้วย Aspose HTML C
 url: /th/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF จาก HTML ด้วย Aspose HTML Converter
 
 หากคุณต้องการ **สร้าง PDF จาก HTML** ในโครงการ Python คำแนะนำนี้จะแสดงขั้นตอนทั้งหมด คุณจะได้เรียนรู้วิธีแปลง HTML เป็น PDF, บันทึก HTML เป็น PDF, และจัดการกับกรณีขอบที่พบบ่อยด้วยไลบรารี Aspose HTML Converter
@@ -78,7 +74,7 @@ url: /th/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 Aspose HTML Converter แจกจ่ายเป็นแพ็กเกจ NuGet ที่ทำงานผ่านสะพาน `pythonnet` ติดตั้งทั้ง `aspose.html` และ `pythonnet` ด้วยคำสั่งเดียว:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 การรันคำสั่งนี้จะดาวน์โหลดไลบรารี, ลงทะเบียน .NET runtime, และทำให้แพ็กเกจ Python `aspose.html` พร้อมใช้งาน หากพบข้อผิดพลาดเรื่องสิทธิ์ ให้เพิ่ม `--user` หรือรันคำสั่งในสภาพแวดล้อมเสมือน
@@ -200,7 +196,7 @@ for filename in os.listdir(folder):
 * **Pro tip:** ควรใช้เส้นทางแบบ absolute เสมอเมื่อสคริปต์ทำงานเป็นงานที่กำหนดเวลาไว้ เส้นทางแบบ relative อาจทำให้เกิดข้อผิดพลาดหากไดเรกทอรีทำงานเปลี่ยนแปลง.  
 * **Pitfall:** การพยายามแปลงไฟล์ HTML ที่อ้างอิงทรัพยากรภายนอก (ฟอนต์, รูปภาพ) ที่โฮสต์บนเครือข่ายส่วนตัวจะล้มเหลือเว้นแต่สคริปต์มีการเข้าถึงเครือข่าย ดาวน์โหลดทรัพยากรเหล่านั้นล่วงหน้าหรือฝังเป็น data URIs.  
 * **Pro tip:** ตั้งค่า `pdf_options.optimize_output = True` สำหรับเอกสารขนาดใหญ่เพื่อลดขนาดไฟล์โดยไม่สูญเสียคุณภาพ.  
-* **Pitfall:** การใช้เวอร์ชันเก่าของ Aspose HTML อาจทำให้เกิดความแตกต่างในการเรนเดอร์ ควรอัปเดตไลบรารีด้วย `pip install -U aspose.html`.
+* **Pitfall:** การใช้เวอร์ชันเก่าของ Aspose HTML อาจทำให้เกิดความแตกต่างในการเรนเดอร์ ควรอัปเดตไลบรารีด้วย `pip install -U aspose-html-net`.
 
 ## สรุป
 
@@ -215,8 +211,3 @@ for filename in os.listdir(folder):
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีใช้ Aspose – แปลง HTML เป็น PDF เป็นชุดใน Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [แปลง HTML เป็น PDF ด้วย Aspose.HTML – คู่มือการจัดการเต็มรูปแบบ](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

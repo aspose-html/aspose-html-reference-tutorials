@@ -25,12 +25,6 @@ title: Пользовательский обработчик ресурсов в
 url: /ru/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский обработчик ресурсов – Преобразование HTML в ZIP‑архив из памяти
 
 Когда‑нибудь вам нужен был **custom resource handler**, чтобы собрать каждое изображение, CSS‑файл или скрипт, которые загружает HTML‑страница, а затем упаковать всё в zip, не касаясь диска? Вы не одиноки. Во многих сценариях веб‑автоматизации или шаблонизации электронных писем вам нужен весь документ в виде единого, переносимого пакета, и вы предпочли бы держать всё в ОЗУ для скорости и безопасности.
@@ -267,8 +261,3 @@ class Program
 ---
 
 *Готовы к следующему уровню?* Далее изучите, как **convert HTML to PDF** с помощью Aspose.HTML, или поэкспериментируйте с шифрованием ZIP для дополнительной безопасности. Возможности безграничны, когда вы освоите потоковую обработку в памяти в C#. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

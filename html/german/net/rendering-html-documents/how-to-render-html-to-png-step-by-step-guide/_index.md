@@ -24,10 +24,6 @@ title: Wie man HTML zu PNG rendert – Schritt‑für‑Schritt‑Anleitung
 url: /de/net/rendering-html-documents/how-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML zu PNG rendert – Komplettes C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man HTML** in eine Bilddatei umwandelt, ohne manuell einen Browser zu starten? Vielleicht müssen Sie Miniaturansichten für E‑Mails erzeugen, eine Seite aus Compliance‑Gründen archivieren oder einfach einen dynamischen Bericht in ein teilbares Bild verwandeln. Was auch immer der Grund ist, die gute Nachricht ist, dass Sie dies programmatisch mit wenigen Zeilen C# erledigen können.
@@ -238,8 +234,3 @@ Wir haben **wie man HTML** in eine PNG‑Datei rendert, die Feinheiten des **Web
 Nächste Schritte? Tauschen Sie `ImageFormat.Jpeg` gegen ein kleineres Dateiformat aus, experimentieren Sie mit `Width = 1200` für hochauflösende Social‑Previews oder integrieren Sie diese Routine in einen ASP.NET‑Endpoint, der Screenshots auf Abruf liefert. Der Himmel ist die Grenze, sobald Sie die Grundlagen beherrschen.
 
 Haben Sie weitere Fragen oder ein cooles Anwendungsbeispiel, das Sie teilen möchten? Hinterlassen Sie unten einen Kommentar — viel Spaß beim Rendern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cómo cargar un documento HTML con streaming en Python
 url: /es/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar documento html con streaming en Python
 
 Si necesitas **cargar documento html** archivos que tengan varios cientos de megabytes o más, rápidamente te encontrarás con problemas de uso de memoria. Esta guía te muestra una solución completa, lista para ejecutar, que utiliza **HTML streaming** para mantener bajo el consumo de memoria mientras te brinda acceso total al contenido del documento.
@@ -74,7 +70,7 @@ Aprenderás a configurar `HtmlSaveOptions`, habilitar el streaming y guardar el 
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.
-* La biblioteca `aspose.html` (`pip install aspose-html`) – esta proporciona `HTMLDocument` y `HtmlSaveOptions`.
+* La biblioteca `aspose.html` (`pip install aspose-html-net`) – esta proporciona `HTMLDocument` y `HtmlSaveOptions`.
 * Un directorio que contiene el archivo HTML grande con el que deseas trabajar (p. ej., `large.html`).
 
 Estos requisitos son mínimos, por lo que puedes centrarte en la lógica principal de cargar un documento HTML de manera eficiente.
@@ -232,8 +228,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cargar documento HTML Java – Guía completa con XPath y CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Cargar HTML usando URL en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Cómo habilitar JavaScript en Aspose HTML – Cargar HTML y obtener texto](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

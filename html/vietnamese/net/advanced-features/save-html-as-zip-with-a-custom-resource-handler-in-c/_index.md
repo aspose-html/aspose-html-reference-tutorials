@@ -55,10 +55,6 @@ title: Lưu HTML dưới dạng ZIP với trình xử lý tài nguyên tùy ch�
 url: /vi/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML dưới dạng ZIP với trình xử lý tài nguyên tùy chỉnh trong C#
 
 Nếu bạn cần **lưu HTML dưới dạng ZIP** đồng thời kiểm soát cách các tài nguyên được liên kết được lưu trữ, hướng dẫn này cung cấp giải pháp đầy đủ. Bạn sẽ học cách tạo một trình xử lý tài nguyên tùy chỉnh, cấu hình các tùy chọn lưu của Aspose.HTML, và tạo một tệp ZIP di động chứa tệp HTML và các tài nguyên của nó.
@@ -311,8 +307,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Lưu HTML trong C# – Hướng Dẫn Hoàn Chỉnh Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Trình Xử Lý Tài Nguyên Tùy Chỉnh trong C# – Hướng Dẫn Chuyển HTML sang ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Cách Render HTML – Hướng Dẫn Hoàn Chỉnh với Trình Xử Lý Tài Nguyên Tùy Chỉnh](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

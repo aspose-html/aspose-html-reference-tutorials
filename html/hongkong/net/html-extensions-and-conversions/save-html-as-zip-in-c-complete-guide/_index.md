@@ -22,10 +22,6 @@ title: 在 C# 中將 HTML 儲存為 ZIP – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML as ZIP in C# – 完整指南
 
 是否曾需要 **將 HTML 儲存為 ZIP**，卻不確定該使用哪個 .NET 類別？你並非唯一遇到這個問題的開發者——許多人在想要將網頁連同資源打包成離線或可分發的檔案時，都會卡在這裡。好消息是？只要使用內建的 `System.IO.Compression.ZipArchive`，只需幾行程式碼，就能完成，同時還能清楚控制每個資源的寫入方式。
@@ -243,8 +239,3 @@ class Program
 4. **安全性** – 若 ZIP 需要加密或防止未授權存取，可在寫入完成後使用第三方加密函式庫（如 `SharpZipLib`）重新加密檔案，或在 `ZipArchive` 建立時自行實作加密流。  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

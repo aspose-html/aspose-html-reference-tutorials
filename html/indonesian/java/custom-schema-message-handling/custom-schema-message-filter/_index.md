@@ -58,10 +58,6 @@ url: /id/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memfilter HTML Menggunakan Filter Skema Kustom (Java)
 
 ## Pendahuluan
@@ -201,11 +197,3 @@ A: Hubungi melalui [forum dukungan Aspose](https://forum.aspose.com/c/html/29) u
 - [Filter Skema Kustom dan Penanganan Pesan di Aspose.HTML untuk Java](/html/java/custom-schema-message-handling/)
 - [Cara Membuat Penangan Skema Kustom dengan Aspose.HTML untuk Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Penanganan Pesan dan Jaringan di Aspose.HTML untuk Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /hu/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok konfigurálása HTML‑to‑PDF Java-hoz az Aspose.HTML segítségével
 
 ## Bevezetés
@@ -192,10 +188,3 @@ A: Az ideiglenes licenc eltávolítja a kiértékelési módban megjelenő 10‑
 **Legutóbb frissítve:** 2026-04-05  
 **Tesztelve:** Aspose.HTML for Java 24.12 (legújabb a írás időpontjában)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

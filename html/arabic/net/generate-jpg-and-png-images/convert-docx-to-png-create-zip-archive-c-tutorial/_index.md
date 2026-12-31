@@ -24,10 +24,6 @@ title: تحويل docx إلى png – إنشاء أرشيف zip دليل C#
 url: /ar/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert docx to png – create zip archive c# tutorial
 
 هل احتجت إلى **convert docx to png** وفي نفس الوقت حزم الملف الأصلي في أرشيف ZIP؟ لست وحدك. يواجه العديد من المطورين هذا السيناريو بالضبط عند بناء خدمات معالجة المستندات لتطبيقات الويب، خطوط أنابيب CI، أو الخدمات المصغرة القائمة على Linux.  
@@ -194,8 +190,3 @@ Console.WriteLine($"PNG size: {pngInfo.Length / 1024} KB");
 - **Multiple pages:** حلقة `for (int i = 0; i < doc.PageCount; i++)` وسمّ كل PNG بـ `output_page_{i}.png`.  
 - **Different image formats:** استبدل `ImageFormat.Jpeg` أو `ImageFormat.Bmp` في `RenderToStream`.  
 - **Password‑protected ZIP:** استخدم `System.IO.Compression.ZipArchive` مع
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

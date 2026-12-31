@@ -24,10 +24,6 @@ title: iPhone Nasıl Emüle Edilir – Aspose.HTML ile Tam Rehber
 url: /tr/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # iPhone'ı Emüle Etme – Aspose.HTML ile Tam Kılavuz
 
 Yerel olarak bir web sayfasını test ederken **iPhone'ı nasıl emüle ederim** diye hiç merak ettiniz mi? Belki duyarlı bir tasarımı hata ayıklıyorsunuz ve masaüstü tarayıcı yeterli gelmiyor. İyi haber şu ki fiziksel bir cihaza ihtiyacınız yok—Aspose.HTML'in `DocumentSandbox`'ı, birkaç Java satırıyla iPhone'un ekranını, kullanıcı aracısını ve cihaz‑piksel‑oranını (DPR) taklit etmenizi sağlıyor.  
@@ -44,8 +40,6 @@ Bu öğreticide **custom user agent** ayarlama, **device pixel ratio** yapıland
 Aspose.HTML dışındaki hiçbir ek kütüphane gerekmez ve kod herhangi bir Java 17+ ortamında çalışır.
 
 ---
-
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
 
 ## Aspose.HTML Sandbox ile iPhone'ı Emüle Etme
 
@@ -163,8 +157,3 @@ Aspose.HTML'in `DocumentSandbox`'ını kullanarak **iPhone'ı nasıl emüle eder
 Deneyin—ekran boyutlarını değiştirin, farklı user‑agent'lar deneyin ve sayfalarınızın nasıl tepki verdiğini izleyin. Bu ayarları ustalaştığınızda, duyarlı tasarımları hata ayıklamak çocuk oyuncağı olur ve gerçek cihazlarda saatlerce süren hata takibinden tasarruf edersiniz.
 
 Sorularınız mı var ya da kendi varyasyonlarınızı paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi emülasyonlar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

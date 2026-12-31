@@ -75,10 +75,6 @@ title: Cách render HTML trong C# – Hướng dẫn từng bước
 url: /vi/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách render html trong C# – hướng dẫn từng bước
 
 Bạn có bao giờ tự hỏi **cách render html** trong một ứng dụng .NET mà không cần tích hợp một engine trình duyệt đầy đủ không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ tạo thumbnail, một bản xem trước email, hay chỉ cần một ảnh chụp nhanh của một trang web, việc thành thạo kỹ thuật này có thể tiết kiệm cho bạn hàng giờ làm việc.
@@ -276,8 +272,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Cách render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

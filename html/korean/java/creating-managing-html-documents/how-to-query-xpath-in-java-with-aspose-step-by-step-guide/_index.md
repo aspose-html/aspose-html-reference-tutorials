@@ -23,10 +23,6 @@ title: Aspose를 사용한 Java에서 XPath 쿼리 방법 – 단계별 가이�
 url: /ko/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose를 사용한 XPath 쿼리 방법 – 완전 가이드
 
 한 번이라도 **XPath를 쿼리하는 방법**을 Java 프로그램 안에서 무거운 DOM 라이브러리를 사용하지 않고 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 HTML 파일 java를 읽고, 특정 요소를 찾아낸 뒤, 링크를 세거나 NodeList java를 반복해야 합니다 — 모두 깔끔하고 타입‑안전한 방식으로.  
@@ -214,8 +210,3 @@ Aspose는 문서를 한 번 전체 파싱한 뒤 DOM을 캐시합니다. XPath �
 다음 단계는? 다른 속성(예: `data-id`)을 추출하거나, 선택자를 `<section>` 요소로 바꾸거나, `position()` 같은 XPath 함수를 사용해 페이지네이션을 구현해 보세요. 같은 패턴이 작은 스니펫부터 대규모 웹 스크래핑 유틸리티까지 확장됩니다.
 
 공유하고 싶은 트릭이 있나요? 댓글을 남기거나 GitHub에서 스니펫을 포크하고 풀 리퀘스트를 제출하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

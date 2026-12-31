@@ -64,10 +64,6 @@ title: تحويل html إلى png – دليل التحويل الدفعي
 url: /ar/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل html إلى png – دليل التحويل الجماعي
 
 هل احتجت يومًا إلى **convert html to png** لكن كان لديك عدد قليل فقط من الملفات المتوفرة؟ لست وحدك—المطورون يواجهون نفس المعضلة عند إنشاء الصور المصغرة، معاينات البريد الإلكتروني، أو التقارير الآلية. الخبر السار هو أنه ببضع أسطر من Java ومكتبة Aspose.HTML يمكنك **save html as png** بالجملة، دون الحاجة للنقر اليدوي.
@@ -75,8 +71,6 @@ url: /ar/java/conversion-html-to-various-image-formats/convert-html-to-png-batch
 في هذا الدرس سنستعرض حلًا كاملًا جاهزًا للتنفيذ يوضح **how to batch convert** عشرات الصفحات في ثوانٍ. بنهاية الدرس ستعرف كيف **convert multiple html files**، أين تُحفظ ملفات PNG، وما الذي يجب تعديله إذا احتوت صفحاتك على موارد خارجية. لا إطالة، فقط الخطوات العملية التي يمكنك نسخها ولصقها في مشروعك.
 
 ---
-
-![مخطط يوضح التدفق من مجلد HTML → محول جافا الدفعي → مجلد إخراج PNG (تحويل html إلى png)](https://example.com/convert-html-to-png-flow.png "تدفق تحويل html إلى png")
 
 *نص بديل للصورة: مخطط يوضح كيفية تحويل html إلى png باستخدام عملية دفعية في Java.*
 
@@ -288,20 +282,12 @@ new ConversionJob(
 
 ---
 
-**Last updated:** 2026-09-19  
-**Tested with:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-19  
+**تم الاختبار مع:** Aspose.HTML 23.9 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [دليل التحويل الجماعي لتحويل Html إلى Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [دليل Java الكامل لتحويل Html إلى Webp باستخدام Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [دليل تحويل Html إلى Pdf في Java باستخدام مجموعة خيوط ثابتة متوازية](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

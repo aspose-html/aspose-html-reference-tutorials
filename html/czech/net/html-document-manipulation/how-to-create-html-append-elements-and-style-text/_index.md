@@ -23,10 +23,6 @@ title: Jak vytvořit HTML – přidávat prvky a stylovat text
 url: /cs/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit HTML – Přidávat elementy a stylovat text
 
 Už jste se někdy zamýšleli **jak vytvořit HTML** z C# bez použití StringBuilderu? Nejste v tom sami. V mnoha scénářích web‑automatizace nebo generování e‑mailů potřebujete čistý, DOM‑založený přístup, který vám umožní přidat element do těla, stylovat jej a zachovat typovou bezpečnost.  
@@ -219,8 +215,3 @@ Pokud vám tento vzor vyhovuje, můžete jej rozšířit na generování plnohod
 - **Exportní možnosti:** Předávejte `HTMLDocument` přímo do Aspose.PDF nebo Aspose.Words a vytvářejte PDF nebo DOCX soubory bez mezikroku řetězce.
 
 Klidně experimentujte, rozbíjejte věci a pak je opravujte – to je nejrychlejší cesta, jak si osvojit DOM programování v C#. Máte otázky nebo jiný případ použití? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

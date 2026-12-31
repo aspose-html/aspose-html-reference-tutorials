@@ -50,10 +50,6 @@ title: HTML fájl betöltése Pythonban – Maximális mélység beállítása �
 url: /hu/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML fájl betöltése Pythonban – Maximális mélység beállítása és nagy fájlok feldolgozása
 
 Valaha is elgondolkodtál azon, hogyan **load html file python** úgy, hogy a memóriahasználatot kordában tartsd? Nem vagy egyedül – sok fejlesztő akad el, amikor egy óriási HTML‑oldal felrobbantja a parserüket vagy összeomlasztja a szkriptet. A jó hír, hogy a *max handling depth* beállításával megmondhatod a parsernek, hogy ne ásson túl mélyre, így **parse large html file** anélkül, hogy a géped összeomlana.
@@ -220,7 +216,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
-
+```
 
 ## Mit érdemes legközelebb megtanulni?
 
@@ -229,8 +225,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

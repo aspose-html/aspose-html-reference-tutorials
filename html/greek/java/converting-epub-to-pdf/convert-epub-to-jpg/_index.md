@@ -10,10 +10,6 @@ url: /el/java/converting-epub-to-pdf/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή EPUB σε JPG με Aspose.HTML για Java
 
 Σε αυτόν τον οδηγό βήμα‑βήμα, θα μάθετε πώς να **μετατρέψετε epub σε jpg** εικόνες χρησιμοποιώντας τη δυνατή βιβλιοθήκη Aspose.HTML για Java. Είτε δημιουργείτε έναν προβολέα ηλεκτρονικών βιβλίων, παράγετε μικρογραφίες για μια ψηφιακή βιβλιοθήκη, είτε χρειάζεστε εξαγωγή γραφικών σε επίπεδο σελίδας, αυτό το tutorial σας καθοδηγεί σε όλη τη διαδικασία — από τις προαπαιτήσεις μέχρι την τελική κλήση μετατροπής.
@@ -97,23 +93,6 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 - **Λείπουν γραμματοσειρές** — Βεβαιωθείτε ότι οι ενσωματωμένες γραμματοσειρές είναι προσβάσιμες· το Aspose.HTML τις εξάγει αυτόματα, αλλά προσαρμοσμένες γραμματοσειρές μπορεί να χρειαστεί να προστεθούν στο classpath.  
 - **Λανθασμένος προσανατολισμός εικόνας** — Ελέγξτε το CSS του πηγαίου EPUB· μπορείτε να περιστρέψετε τις εικόνες μετά τη μετατροπή με τυπικές βιβλιοθήκες εικόνας Java αν χρειάζεται.
 
-## Συχνές Ερωτήσεις (FAQs)
-
-### Είναι το Aspose.HTML για Java δωρεάν;
-Το Aspose.HTML για Java είναι εμπορική βιβλιοθήκη, αλλά μπορείτε να το δοκιμάσετε με μια [δωρεάν δοκιμή](https://releases.aspose.com/).
-
-### Μπορώ να μετατρέψω άλλα μορφότυπα αρχείων με Aspose.HTML για Java;
-Ναι, το Aspose.HTML για Java υποστηρίζει τη μετατροπή διαφόρων μορφών, συμπεριλαμβανομένων HTML, EPUB και άλλων.
-
-### Πώς μπορώ να αποκτήσω προσωρινή άδεια για Aspose.HTML για Java;
-Μπορείτε να αποκτήσετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-### Υπάρχουν ολοκληρωμένοι πόροι τεκμηρίωσης για Aspose.HTML για Java;
-Ναι, μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
-
-### Πού μπορώ να αγοράσω πλήρη άδεια για Aspose.HTML για Java;
-Μπορείτε να αγοράσετε πλήρη άδεια από [εδώ](https://purchase.aspose.com/buy).
-
 ## Πρόσθετες Συχνές Ερωτήσεις
 
 **Ε: Μπορώ να ορίσω προσαρμοσμένο μέγεθος εικόνας για κάθε σελίδα;**  
@@ -128,6 +107,21 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 **Ε: Υποστηρίζει το API τη μετατροπή μόνο επιλεγμένων σελίδων;**  
 Α: Μπορείτε να ορίσετε `options.setPageIndex(startIndex)` και `options.setPageCount(count)` για να περιορίσετε τη μετατροπή.
 
+**Ε: Είναι το Aspose.HTML για Java δωρεάν;**  
+Α: Το Aspose.HTML για Java είναι εμπορική βιβλιοθήκη, αλλά μπορείτε να το δοκιμάσετε με μια [δωρεάν δοκιμή](https://releases.aspose.com/).
+
+**Ε: Μπορώ να μετατρέψω άλλα μορφότυπα αρχείων με Aspose.HTML για Java;**  
+Α: Ναι, το Aspose.HTML για Java υποστηρίζει τη μετατροπή διαφόρων μορφών, συμπεριλαμβανομένων HTML, EPUB και άλλων.
+
+**Ε: Πώς μπορώ να αποκτήσω προσωρινή άδεια για Aspose.HTML για Java;**  
+Α: Μπορείτε να αποκτήσετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
+
+**Ε: Υπάρχουν ολοκληρωμένοι πόροι τεκμηρίωσης για Aspose.HTML για Java;**  
+Α: Ναι, μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
+
+**Ε: Πού μπορώ να αγοράσω πλήρη άδεια για Aspose.HTML για Java;**  
+Α: Μπορείτε να αγοράσετε πλήρη άδεια από [εδώ](https://purchase.aspose.com/buy).
+
 ---
 
 **Συμπέρασμα**
@@ -139,10 +133,3 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 **Τελευταία ενημέρωση:** 2026-03-24  
 **Δοκιμάστηκε με:** Aspose.HTML for Java 23.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose HTML을 사용하여 HTML을 PDF로 변환하는 방법 – 비동
 url: /ko/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML을 사용한 HTML을 PDF로 변환하는 방법 – 비동기 Java 가이드
 
 애플리케이션을 차단하지 않고 **HTML을 PDF로 변환하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 변환에 몇 초가 걸릴 수 있고 UI나 웹 요청이 멈추는 것을 원하지 않을 때, 즉석에서 PDF를 생성해야 하는 상황에서 난관에 부딪히곤 합니다.  
@@ -284,8 +280,3 @@ Aspose HTML을 사용해 Java에서 **HTML을 PDF로 변환하는 방법**을 
 - **Spring Boot와 통합** – `conversionFuture` 가 완료되면 `ResponseEntity<Resource>` 반환.
 
 다양한 환경에서 “HTML을 PDF로 변환하는 방법”에 대한 추가 질문이 있나요? 언제든지 남겨 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

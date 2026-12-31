@@ -24,10 +24,6 @@ title: HTML दस्तावेज़ C# बनाना – चरण‑द�
 url: /hi/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ C# बनाना – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **create HTML document C#** को शून्य से बनाना पड़ा और फिर एक पैराग्राफ की दिखावट को बदलना पड़ा? आप अकेले नहीं हैं। कई वेब‑ऑटोमेशन प्रोजेक्ट्स में आप एक HTML फ़ाइल बनाते हैं, उसके ID से टैग खोजते हैं, और फिर कुछ स्टाइल लागू करते हैं—आमतौर पर बोल्ड + इटैलिक—बिना ब्राउज़र को छुए।  
@@ -183,8 +179,3 @@ System.IO.File.WriteAllText("output.html", result);
 अगले कदम के लिए तैयार हैं? `WebFontStyle` को `Underline` जैसे अन्य एनेम से बदलने या कई स्टाइल्स को मैन्युअली मिलाने की कोशिश करें। या बाहरी HTML फ़ाइल लोड करके उसी तकनीक को सैकड़ों एलीमेंट्स पर लागू करने का प्रयोग करें। संभावनाएँ असीम हैं, और अब आपके पास निर्माण के लिए एक ठोस आधार है।
 
 कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

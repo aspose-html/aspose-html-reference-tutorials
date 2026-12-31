@@ -22,10 +22,6 @@ title: 如何將 HTML 渲染為 PNG – Java 開發者完整指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 HTML 渲染為 PNG – Java 開發者完整指南
 
 是否曾好奇 **如何渲染 HTML** 並在不開啟瀏覽器的情況下取得完美的 PNG 快照？你並非唯一有此需求的人。許多開發者需要 **捕捉網頁截圖** 用於報告、電郵或自動化測試，但啟動完整的瀏覽器堆疊實在過於繁重。在本教學中，我們將逐步說明一個簡潔、端到端的解決方案，使用 Aspose.HTML 函式庫 **將 HTML 轉換為 PNG**、**將 HTML 儲存為 PNG**，最終 **從 HTML 產生影像**。
@@ -152,10 +148,6 @@ public class JsExecution {
 
 執行程式會產生大致如下的 PNG：
 
-![如何渲染 html 範例截圖](https://example.com/assets/render-html-example.png "如何渲染 html 截圖")
-
-*Image alt text: “如何渲染 html 範例截圖”* – 主要關鍵字出現在 alt 屬性中，符合影像 SEO 要求。
-
 ## 常見變化與邊緣案例
 
 ### 渲染複雜頁面
@@ -221,8 +213,3 @@ renderOptions.setPageSize(htmlDocument.getDocumentElement().getScrollWidth(),
 快去試試看，玩弄不同的標記，讓函式庫幫你完成繁重的工作。若遇到問題，請參考上方 FAQ，或深入 Aspose 官方文件——渲染選項的世界等你探索。
 
 祝程式開發順利，享受那些清晰的截圖吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

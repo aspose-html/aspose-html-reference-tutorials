@@ -48,10 +48,6 @@ title: 画像を鮮明にするためのアンチエイリアス無効化方法 
 url: /ja/net/rendering-html-documents/how-to-disable-antialiasing-for-sharper-images-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アンチエイリアシングを無効にして画像をシャープにする – ステップバイステップガイド
 
 HTML を画像にレンダリングするときに **アンチエイリアシングを無効にする方法** を考えたことはありますか？ あなたは一人ではありません。デフォルトでレンダラがすべてのエッジを滑らかにするため、アイコンや図面がぼやけてしまう壁に多くの開発者がぶつかります。良いニュースは、アンチエイリアシングをオフにするのはたった一行で、ピクセル単位で完璧なシナリオで **画像のシャープさを向上** させます。
@@ -213,14 +209,8 @@ Aspose.HTML のレンダリングで **アンチエイリアシングを無効�
 
 ![アンチエイリアシング無効化例](/images/disable-antialiasing.png "アンチエイリアシング無効化例")
 
-
 ## 関連チュートリアル
 
 - [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose.HTML for Java を使用した HTML5 と Canvas のレンダリング](/html/english/java/html5-canvas-rendering/)
 - [Aspose.HTML for Java の使い方 - HTML5 Canvas レンダリングのマスター](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

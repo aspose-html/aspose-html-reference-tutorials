@@ -24,10 +24,6 @@ title: Penangan Sumber Daya Kustom di Aspose HTML – Panduan Menyimpan ke Str
 url: /id/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penangan Sumber Daya Kustom – Menangkap Output HTML dengan Aspose HTML
 
 Pernahkah Anda membutuhkan **custom resource handler** untuk mencegat setiap file yang ditulis Aspose HTML selama konversi? Mungkin Anda ingin menyalurkan HTML, gambar, atau CSS langsung ke memori alih‑alih ke disk. Itu adalah skenario yang sangat umum ketika Anda membangun layanan web yang harus tetap stateless atau ketika Anda hanya ingin **save HTML to stream** untuk diproses nanti.
@@ -280,8 +276,3 @@ Selanjutnya, Anda dapat menjelajahi:
 - **Streaming langsung ke respons HTTP** di ASP.NET Core untuk unduhan instan.
 
 Cobalah hal‑hal tersebut, dan Anda akan melihat betapa kuatnya **custom resource handler** yang disesuaikan dalam skenario dunia nyata. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

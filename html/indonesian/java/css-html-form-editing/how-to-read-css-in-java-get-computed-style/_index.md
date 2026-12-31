@@ -23,10 +23,6 @@ title: Cara Membaca CSS di Java – Dapatkan Gaya Terhitung
 url: /id/java/css-html-form-editing/how-to-read-css-in-java-get-computed-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca CSS di Java – Dapatkan Computed Style
 
 Pernah bertanya-tanya **bagaimana cara membaca CSS** dari file HTML saat Anda menulis kode Java? Anda tidak sendirian—banyak pengembang mengalami hambatan ini ketika mereka membutuhkan logika yang sadar gaya atau menghasilkan laporan yang mencerminkan tampilan halaman. Kabar baiknya, dengan beberapa API modern Anda dapat mengambil nilai terhitung yang tepat yang Anda butuhkan, seperti warna latar belakang sebuah div, tanpa harus mengurai stylesheet mentah secara manual.
@@ -189,8 +185,3 @@ public class CssReader {
 ```
 
 **Output yang diharapkan** (asumsi `sample.html` berisi `<div id="myDiv" style="background-color: #ff6600
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

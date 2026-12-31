@@ -55,10 +55,6 @@ title: 'लिंक्स निर्यात कैसे करें: Aspo
 url: /hi/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Links: Convert HTML to Markdown with Aspose.Words
 
 क्या आप कभी **लिंक निर्यात करने** के बारे में सोचते रहे हैं बिना कस्टम पार्सर लिखे? आप अकेले नहीं हैं। कई डेवलपर्स वेब कंटेंट को साफ़ Markdown में बदलना चाहते हैं, लेकिन उन्हें केवल हाइपरलिंक और पैराग्राफ टेक्स्ट चाहिए—और कुछ नहीं। इस ट्यूटोरियल में हम यही दिखाएंगे, Aspose.Words for Python का उपयोग करके। अंत तक आप **html to markdown** कन्वर्ज़न, **extract links from html** कैसे करें, और पूरी **convert document to markdown** वर्कफ़्लो को समझ जाएंगे।
@@ -263,8 +259,6 @@ for hl in hyperlinks:
 
 ---
 
-![Diagram showing how HTML is loaded, filtered for links and paragraphs, and saved as Markdown – illustrating how to export links](https://example.com/diagram.png "How to export links from HTML to Markdown diagram")
-
 *Image alt text:* **how to export links diagram**
 
 ---
@@ -275,17 +269,10 @@ for hl in hyperlinks:
 
 क्या आपके पास इस वर्कफ़्लो में कोई ट्विस्ट है? शायद आपको टेबल या कोड ब्लॉक भी रखना है—सिर्फ संबंधित फ़्लैग जोड़ दें। प्रयोग करें, और कोडिंग का आनंद लें!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

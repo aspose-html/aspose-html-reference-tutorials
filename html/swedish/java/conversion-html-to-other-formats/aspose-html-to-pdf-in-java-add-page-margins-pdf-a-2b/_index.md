@@ -24,10 +24,6 @@ title: aspose html till pdf i Java – Lägg till sidmarginaler & PDF/A‑2b
 url: /sv/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf i Java – Lägg till sidomarginaler & PDF/A‑2b
 
 Har du någonsin behövt **aspose html to pdf** men också behövt garantera arkivklassad PDF/A‑2b‑kompatibilitet och enhetliga marginaler? Du är inte ensam. Många utvecklare stöter på exakt detta hinder när de omvandlar webbinnehåll till långsiktigt stabila PDF‑filer.  
@@ -189,15 +185,8 @@ Nu när du har bemästrat **aspose html to pdf** med anpassade marginaler och PD
 
 Var och en av dessa bygger på grunden vi just lagt, så att du kan leverera robusta, standard‑kompatibla dokument från vilken Java‑applikation som helst.
 
-![aspose html till pdf konverteringsexempel](https://example.com/images/aspose-html-to-pdf.png "aspose html till pdf konverteringsexempel")
-
 *Skärmdumpen ovan visar en exempel‑PDF/A‑2b‑fil genererad från en HTML‑källa, komplett med 20 pt‑marginaler.*
 
 ### Sammanfattning
 
 Vi har gått igenom en komplett, självständig lösning för **aspose html to pdf** i Java, som täcker **add page margins pdf**, **set pdf page margins** och **convert html to pdfa**. Du har nu en körbar klass, en klar förståelse för varför varje inställning är viktig, och en samling bästa‑praxis‑tips för att hålla din kod
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

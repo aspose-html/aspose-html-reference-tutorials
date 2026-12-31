@@ -25,10 +25,6 @@ title: Jak osadzić czcionki przy konwertowaniu EPUB na PDF – przewodnik Java
 url: /pl/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy konwersji EPUB do PDF – przewodnik Java
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki**, gdy musisz przekształcić plik EPUB w elegancki PDF? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy powstały PDF wygląda jak domyślny zestaw czcionek systemowych zamiast pięknej typografii oryginalnej e‑książki.  
@@ -185,8 +181,6 @@ Uruchomienie programu wypisuje linię potwierdzającą i tworzy `output.pdf` ze 
 
 ## Podsumowanie wizualne
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *Powyższy obrazek przedstawia przepływ: EPUB → HTMLDocument → PdfSaveOptions (osadzanie czcionek + marginesy) → Converter → PDF.*
 
 ---
@@ -202,8 +196,3 @@ Następnie możesz chcieć zbadać:
 - Eksperymentowanie z różnymi wartościami marginesów, aby dopasować je do konkretnych rozmiarów stron (`set pdf margins` dla docelowej drukarki).
 
 Śmiało modyfikuj kod, wypróbuj różne czcionki lub połącz to z innymi funkcjami Aspose, takimi jak szyfrowanie PDF. Szczęśliwego kodowania i niech Twoje PDF‑y zawsze zachowują doskonałą typografię!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

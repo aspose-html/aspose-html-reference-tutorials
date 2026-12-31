@@ -35,10 +35,6 @@ title: HTML in Markdown konvertieren mit Python – HTML als Markdown speichern 
 url: /de/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Markdown konvertieren in Python – HTML als Markdown speichern mit Aspose.HTML
 
 Wenn Sie **HTML in Markdown konvertieren** in einem Python‑Projekt benötigen, zeigt Ihnen dieser Leitfaden eine sofort einsatzbereite Lösung. Sie lernen außerdem, wie Sie **HTML als Markdown** auf der Festplatte **speichern** können, ohne eigene Parser zu schreiben. Das Beispiel verwendet die offizielle **Aspose.HTML for Python via .NET**‑Bibliothek, die einen voll ausgestatteten Markdown‑Formatter und eine feinkörnige Kontrolle über den Konvertierungsprozess unterstützt.
@@ -48,7 +44,7 @@ Das Konvertieren von HTML zu Markdown ist üblich, wenn Sie reichhaltige Inhalte
 ## Was Sie benötigen
 
 - Python 3.8+ (das Aspose.HTML‑Paket funktioniert mit jeder unterstützten Version)
-- `aspose.html`‑Bibliothek installiert via `pip install aspose-html`
+- `aspose.html`‑Bibliothek installiert via `pip install aspose-html-net`
 - Grundlegendes Verständnis von Python‑Funktionen und Dateipfaden
 - (Optional) Eine virtuelle Umgebung, um Abhängigkeiten zu isolieren
 
@@ -173,8 +169,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML in Markdown konvertieren in Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML in Markdown konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML in Markdown – Vollständiger C#‑Leitfaden](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

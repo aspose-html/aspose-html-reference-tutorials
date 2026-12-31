@@ -26,10 +26,6 @@ title: Cara Zip HTML di C# – Muat HTML & Gunakan Penangan Kustom
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres HTML menjadi ZIP di C# – Panduan Lengkap End‑to‑End
 
 Pernah bertanya-tanya **bagaimana cara mengompres HTML** sambil tetap dapat mengedit file asli dan bahkan merendernya sebagai gambar? Mungkin Anda sedang membangun alat pelaporan yang perlu mengemas halaman web beserta asetnya, atau Anda hanya ingin mengirim situs statis sebagai satu arsip. Bagaimanapun, Anda berada di tempat yang tepat.
@@ -244,10 +240,3 @@ Kami telah membahas **cara mengompres HTML** di C# dari awal hingga akhir: memua
 Langkah selanjutnya? Coba kompres beberapa halaman menjadi satu arsip, atau hasilkan PDF alih‑alih PNG menggunakan opsi rendering PDF perpustakaan. Anda juga dapat mengeksplorasi enkripsi ZIP atau menambahkan file manifest untuk versioning.
 
 Selamat coding, dan nikmati kemudahan mengemas konten web dengan C#!
-
-![Diagram yang menunjukkan alur mulai dari memuat HTML, menerapkan custom handler, mengompres, dan merender ke PNG](https://example.com/placeholder.png "diagram contoh cara mengompres html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 HTML 中標示文字 – 搜尋文字並以 <mark> 取代
 url: /zh-hant/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中標註 – 搜尋文字並以 `<mark>` 取代
 
 有沒有想過 **如何在 HTML 中標註** 當某個詞彙出現多次時？也許你正在建構文件站點、部落格引擎，或只是想在靜態頁面中強調品牌名稱。好消息是？只要懂得如何在 HTML 中搜尋文字並以 `<mark>` 元素包住結果，整個流程其實相當簡單。
@@ -193,8 +189,3 @@ public class HighlightAspose {
 這些變化能加深你對 Aspose.HTML API 以及一般文字處理模式的理解。
 
 如果在實作過程中遇到問題或有進一步的改進想法，歡迎在下方留言。祝你標註順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 30
 url: /zh-hant/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中儲存 HTML 文檔
 
 ## 介紹
@@ -58,10 +54,3 @@ url: /zh-hant/java/saving-html-documents/
 透過這個包含範例的簡單逐步指南，了解如何使用 Aspose.HTML for Java 儲存 SVG 文件。
 ### [在 Aspose.HTML for Java 中儲存產生的 HTML 結果 – 完整範本處理指南](./save-generated-html-result-full-template-processing-guide/)
 本指南說明如何使用 Aspose.HTML for Java 生成完整的 HTML 範本並將結果儲存至檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

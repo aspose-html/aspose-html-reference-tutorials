@@ -26,10 +26,6 @@ title: Készülék pixelarány beállítása Java-ban – Teljes útmutató
 url: /hu/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eszköz pixelarány beállítása Java-ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **állítsd be az eszköz pixelarányt** weboldal Java-ból történő renderelésekor? Nem vagy egyedül. Sok fejlesztőnek szüksége van a magas DPI‑ú mobil képernyők emulálására, hogy a képernyőképek élesek legyenek, különösen akkor, amikor később **html-t képként mentik** jelentésekhez vagy marketing anyagokhoz. Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan lehet ezt pontosan megtenni—miközben azt is megmutatjuk, hogyan **állíts be egyedi felhasználói ügynököt**, **kapd meg a oldal címét Java-ban**, és **konvertáld a html-t png-re** az Aspose.HTML segítségével.
@@ -198,8 +194,3 @@ Nyugodtan kísérletezz—állítsd a DPR-t 3.0-ra, cseréld le a felhasználói
 Ha hasznosnak találtad ezt az útmutatót, érdemes megtekinteni a kapcsolódó témákat, például **PDF generálás Aspose.HTML‑del**, **headless Chrome alternatívák**, vagy **több URL kötegelt renderelése**. Boldog kódolást, és legyenek a képernyőképeid mindig élesek!
 
 ![set device pixel ratio in Java sandbox](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

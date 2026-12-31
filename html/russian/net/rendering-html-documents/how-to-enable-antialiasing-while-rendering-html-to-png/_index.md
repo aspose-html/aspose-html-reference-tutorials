@@ -53,10 +53,6 @@ title: Как включить сглаживание при рендеринг�
 url: /ru/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание при рендеринге HTML в PNG
 
 Если вам нужно **как включить сглаживание** при преобразовании веб-страниц в растровые файлы, это руководство покажет вам точные шаги. К концу урока вы сможете **рендерить HTML в PNG**, применять полужирный и курсивный стили шрифтов и создавать изображение высокого качества из любого HTML‑документа.
@@ -236,8 +232,3 @@ ConvertHtmlToPng("sample.html", "output.png");
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [How to Set DPI When Converting HTML to PNG – Complete Guide](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

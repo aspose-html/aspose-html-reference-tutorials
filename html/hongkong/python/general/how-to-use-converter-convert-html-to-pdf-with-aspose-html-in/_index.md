@@ -27,10 +27,6 @@ title: 如何使用轉換器 – 使用 Aspose.HTML 在 Python 中將 HTML 轉�
 url: /zh-hant/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-html-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Converter – 使用 Aspose.HTML 在 Python 中將 HTML 轉換為 PDF
 
 有沒有想過 **how to use converter** 如何將龐大的 HTML 頁面轉換成精美的 PDF 檔案？你並不孤單。許多開發者在需要 **convert html to pdf** 時會卡住，卻不確定哪些 API 設定能讓過程既快速又節省記憶體。於本教學中，我會完整示範如何使用 Aspose.HTML for Python 的 **how to use converter**，一步步說明載入 HTML 文件、調整資源處理，最後儲存為 PDF。完成後，你將擁有一個可直接執行的腳本，並清楚了解每個選項的意義。
@@ -50,13 +46,13 @@ url: /zh-hant/python/general/how-to-use-converter-convert-html-to-pdf-with-aspos
 
 * 已安裝 Python 3.8+（程式碼使用型別提示，但在較早的 3.x 版本亦可運作）。  
 * 擁有有效的 Aspose.HTML for Python 授權（可先使用免費試用版）。  
-* `pip install aspose-html` 安裝的 Aspose.HTML 套件。  
+* `pip install aspose-html-net` 安裝的 Aspose.HTML 套件。  
 * 欲轉換的本機 HTML 檔案（範例使用 `huge_page.html`）。  
 
 如果尚未安裝套件，請執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 就這樣——不需要其他任何東西。
@@ -175,8 +171,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## 圖片：How to Use Converter 圖解
 
-![how to use converter 範例圖](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **how to use converter** – 從載入 HTML 到儲存 PDF 的視覺流程。
 
 ## 常見問題解答
@@ -219,8 +213,3 @@ doc = HTMLDocument(stream)
 - [如何在 Java 中將 HTML 轉換為 PDF – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML 為 Java 的 HTML‑to‑PDF 設定字型](/html/english/java/configuring-environment/configure-fonts/)
 - [在 Java 中將 HTML 轉換為 PDF – 含頁面尺寸設定的逐步指南](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

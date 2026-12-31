@@ -20,10 +20,6 @@ title: C#でHTMLを画像にレンダリングする方法 – 完全ガイド
 url: /ja/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を画像にレンダリングする方法 – 完全ガイド
 
 重いブラウザエンジンを導入せずに **HTML をビットマップにレンダリング** したいと思ったことはありませんか？ あなたは一人ではありません。スニペットの PNG、フルページ、あるいは ZIP にパックされた HTML ドキュメントがすぐに必要になると、多くの開発者が壁にぶつかります。このチュートリアルでは、**アンチエイリアスを有効化**し、**HTML ファイルを読み込む**ことを可能にし、**文字列からの HTML** をサポートし、**太字フォントスタイル** を適用する方法を、純粋な C# で実演します。
@@ -238,10 +234,3 @@ class Program
 次のステップは？ `WebFontStyle.Bold` を `Italic` やカスタムフォントファミリーに置き換えてみたり、さまざまな `Width`/`Height` の組み合わせを試したり、ASP.NET Core エンドポイントに組み込んでオンデマンドで PNG を返すパイプラインを構築したりしてください。可能性は無限です。
 
 HTML レンダリング、アンチエイリアスのコツ、ZIP パッケージングについてさらに質問があればコメントを残してください。ハッピーコーディング！
-
-![HTML をレンダリングする例](image-placeholder.png "HTML をレンダリングする例 – アンチエイリアスと太字テキストでレンダリングされた PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

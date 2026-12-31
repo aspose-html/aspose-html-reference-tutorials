@@ -41,7 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -51,10 +51,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Vytvořte markdown z HTML – kompletní průvodce Pythonem (Aspose.HTML)
 url: /cs/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Vytvoření markdown z HTML – Kompletní průvodce pro Python (Aspose.HTML)
 
@@ -96,7 +91,7 @@ Ponořme se – bez zbytečného balastu, jen praktický kód, který můžete z
 Knihovnu můžete nainstalovat jedním pip příkazem:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Pokud pracujete ve virtuálním prostředí (vřele doporučeno), nejprve jej aktivujte, aby byly závislosti přehledné.
@@ -262,7 +257,7 @@ Měli byste vidět potvrzovací zprávu a najít `sample.md` vedle vašeho zdroj
 ## Často kladené otázky (FAQ)
 
 **Q: Funguje to na Windows, macOS a Linuxu?**  
-A: Ano. Aspose.HTML je čistý Python s nativními binárními soubory pro všechny hlavní platformy. Stačí zajistit, že máte správný wheel (`pip install aspose-html` to zařídí).
+A: Ano. Aspose.HTML je čistý Python s nativními binárními soubory pro všechny hlavní platformy. Stačí zajistit, že máte správný wheel (`pip install aspose-html-net` to zařídí).
 
 **Q: Co když moje HTML obsahuje JavaScript, který manipuluje s DOM?**  
 A: Aspose.HTML parsuje pouze statický markup; nespouští skripty. Pro dynamický obsah nejprve vykreslete stránku v headless prohlížeči (např. Playwright) a poté předávejte vzniklé HTML konvertoru.
@@ -311,8 +306,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown na HTML v Java – převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

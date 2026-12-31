@@ -53,10 +53,9 @@ schemas:
       function inside the promise’s `.then()` handler. The table updates once the
       data arrives.
     question: What if my data source is an API that returns data asynchronously?
-  - answer: 'Pagination is a separate concern. Render only the slice of the collection
+  - answer: Pagination is a separate concern. Render only the slice of the collection
       you want to show, then re‑render the table when the user navigates to another
-      page. ## Conclusion You now have a complete guide to **html table data binding**
-      that shows **how to merge data**, **loop through collection**, and '
+      page.
     question: Does this method support pagination?
   type: FAQPage
 tags:
@@ -66,10 +65,6 @@ tags:
 title: HTML 表格数据绑定教程 – 创建动态 HTML 表格
 url: /zh/java/creating-managing-html-documents/html-table-data-binding-tutorial-create-a-dynamic-html-table/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # html table data binding – 完整编程指南
 
@@ -265,7 +260,6 @@ A: 分页是另一个关注点。只渲染需要显示的集合切片，用户�
 
 欢迎将此模式应用于其他数据结构，尝试添加更多列，或将表格集成到更大的单页应用中。祝编码愉快！
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -273,8 +267,3 @@ A: 分页是另一个关注点。只渲染需要显示的集合切片，用户�
 - [Merge HTML with Json in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-json/)
 - [Merge HTML with XML in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/merge-html-with-xml/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

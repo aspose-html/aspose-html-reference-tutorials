@@ -22,10 +22,6 @@ title: إنشاء HTML من سلسلة في C# – دليل معالج المو�
 url: /ar/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من سلسلة في C# – دليل معالج الموارد المخصص
 
 هل احتجت يوماً إلى **إنشاء html من سلسلة** في تطبيق .NET لكن لم تكن متأكدًا من كيفية التقاط الناتج دون كتابة ملف مؤقت؟ لست وحدك. في العديد من سيناريوهات الأتمتة ستحتاج إلى **تحويل html إلى سلسلة**، وتمريرها مباشرة إلى مخزن ذاكرة، وربما **إخراج html إلى وحدة التحكم** لأغراض التصحيح.  
@@ -41,8 +37,6 @@ url: /ar/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 - طريقة سريعة لـ **إخراج html إلى وحدة التحكم** للتحقق السريع.  
 
 لا خدمات خارجية، لا عمليات إدخال/إخراج ملفات، فقط كود C# نقي يمكنك وضعه في أي مشروع Console أو ASP.NET.
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *نص بديل للصورة: مثال على إنشاء HTML من سلسلة يُظهر مقتطف الكود ومخرجات وحدة التحكم.*
 
@@ -234,8 +228,3 @@ class Program
 جرّبه في الميكروسيرفيس التالي، اختبار الوحدة، أو سكريبت سريع. النمط قابل للتوسع، عالي الأداء، ويحافظ على نظافة قاعدة الشيفرة.  
 
 إذا واجهت أي صعوبات أو لديك أفكار لتوسعات، اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

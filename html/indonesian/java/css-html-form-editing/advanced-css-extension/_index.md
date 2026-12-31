@@ -61,10 +61,6 @@ url: /id/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan aspose: Teknik Ekstensi CSS Lanjutan dengan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -95,10 +91,8 @@ Kelas `Configuration`, `UserAgent`, `HTMLDocument`, dan `XpsDevice` diperlukan u
 
 Kelas `Configuration` adalah objek pusat Aspose.HTML yang menyimpan pengaturan rendering seperti pemuatan sumber daya dan penyuntikan CSS.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Langkah 1: Menyiapkan Konfigurasi
@@ -108,11 +102,9 @@ Objek `Configuration` memungkinkan Anda mengaktifkan atau menonaktifkan fitur se
 
 Configuration adalah objek pusat yang menyimpan opsi rendering seperti pengaktifan JavaScript dan CSS.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Langkah 2: Mengakses Layanan User Agent
@@ -122,11 +114,9 @@ Layanan `UserAgent` adalah jembatan Aspose.HTML ke pemrosesan CSS, memungkinkan 
 
 UserAgent adalah layanan yang mengontrol pemuatan sumber daya dan memungkinkan penyuntikan stylesheet khusus.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Langkah 3: Mendefinisikan CSS Khusus untuk Margin Halaman
@@ -134,7 +124,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 String CSS diteruskan ke `setUserStyleSheet`, yang memastikan aturan diterapkan sebelum dokumen dirender.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +144,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Langkah 4: Menginisialisasi Dokumen HTML
 **Jawaban langsung:** Buat instance `HTMLDocument` dengan potongan HTML sederhana dan `Configuration` yang telah disiapkan; ini mengaitkan CSS khusus Anda dengan konten dokumen.  
 
 `HTMLDocument` mewakili satu file HTML dalam memori; ia mem-parsing markup, menerapkan stylesheet yang disuntikkan, dan menyiapkan DOM untuk rendering.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Langkah 5: Menyiapkan Perangkat Output
@@ -174,11 +160,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Perangkat ini mengabstraksi format output, menangani paginasi, penyematan font, dan rasterisasi gambar secara otomatis.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Langkah 6: Merender Dokumen
@@ -186,11 +170,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` mengalirkan halaman yang dirender langsung ke perangkat, meminimalkan penggunaan memori dan memastikan generasi cepat bahkan untuk dokumen besar.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Masalah Umum dan Solusinya
@@ -230,10 +212,3 @@ Anda kini mengetahui **cara menggunakan Aspose.HTML untuk Java** untuk menerapka
 - [Cara Mengedit CSS - Penyuntingan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Buat dokumen html java dengan CSS internal menggunakan Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Buat PDF dari HTML – Atur User Style Sheet di Aspose.HTML untuk Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

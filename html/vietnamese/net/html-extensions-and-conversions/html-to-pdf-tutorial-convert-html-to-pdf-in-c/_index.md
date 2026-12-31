@@ -23,10 +23,6 @@ title: Hướng dẫn HTML sang PDF – Chuyển đổi HTML sang PDF trong C#
 url: /vi/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn html sang pdf – Chuyển đổi HTML sang PDF trong C#
 
 Bạn đã bao giờ cần một **hướng dẫn html sang pdf** mà không để bạn phải đoán mò? Bạn không đơn độc—nhiều nhà phát triển hỏi, *“Làm sao tôi có thể tạo pdf từ html mà không phải rối rắm?”* Tin tốt: với Aspose.Html bạn có thể **tạo pdf từ html** chỉ trong vài dòng mã. Trong hướng dẫn này, chúng tôi sẽ đi qua mọi thứ bạn cần, từ cài đặt thư viện đến xử lý các trường hợp đặc biệt, để bạn có thể một cách đáng tin cậy **chuyển đổi pdf trang web** ngay từ dự án C# của mình.
@@ -262,8 +258,3 @@ Chúng tôi vừa hoàn thành một **hướng dẫn html sang pdf** cho bạn 
 Từ đây bạn có thể khám phá **tạo pdf từ html** với các tính năng bổ sung như metadata, xử lý bất đồng bộ, hoặc tùy chọn render tùy chỉnh. Nếu bạn cần **chuyển đổi pdf trang web** ngay trong một dịch vụ web, chỉ cần thay thế lời gọi đồng bộ bằng phiên bản bất đồng bộ và bạn đã sẵn sàng.
 
 Có thêm câu hỏi về **c# pdf generation** không? Có lẽ bạn muốn biết về việc hợp nhất nhiều PDF hoặc thêm watermark—đó là các bước tiếp theo tự nhiên. Hãy khám phá tài liệu của Aspose, thử nghiệm với mã, và để thư viện lo phần công việc nặng. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

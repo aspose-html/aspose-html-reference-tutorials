@@ -23,10 +23,6 @@ title: Üst seviye await örneği – JavaScript'te await gecikmesi kullanma
 url: /tr/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # top level await örneği – JavaScript'te await delay kullanımı
 
 Modül yürütmesini her şeyi bir async IIFE içine sarmadan nasıl duraklatabileceğinizi hiç merak ettiniz mi? İşte **top level await örneği** tam da bunu yapmanızı sağlıyor. Bu öğreticide, işi ertelemek için `await delay javascript` kullanan küçük bir web sayfasını adım adım inceleyecek, ardından **public class fields javascript**'ı kullanan bir `increment counter class` oluşturacağız. Sonunda, modern bir tarayıcıda çalıştırabileceğiniz tam, kopyala‑yapıştır bir snippet elde edeceksiniz.
@@ -163,8 +159,3 @@ Artık `await delay javascript`, bir **increment counter class** ve **public cla
 Buradan daha karmaşık async akışlarla deneyler yapabilir, gecikmeyi gerçek bir API çağrısıyla değiştirebilir ya da sınıfa ek metodlar ekleyebilirsiniz. Modern JavaScript, modülleri birinci sınıf async varlıklar olarak ele almanıza izin verir—ekstra sarmalayıcılara gerek yok.
 
 Kodlamanın tadını çıkarın ve varyasyonlarınızı yorumlarda paylaşın. Bu rehberi faydalı bulduysanız, async desenlerle hâlâ mücadele eden bir ekip arkadaşınızla paylaşın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

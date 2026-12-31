@@ -31,10 +31,6 @@ title: HTML को PNG में रेंडर करते समय एं�
 url: /hi/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में रेंडर करते समय एंटीएलियासिंग कैसे सक्षम करें – पूर्ण गाइड
 
 क्या आपने कभी **how to enable antialiasing** को अपने HTML‑to‑PNG पाइपलाइन में सक्षम करने के बारे में सोचा है? आप अकेले नहीं हैं। जब आप एक HTML पेज को इमेज के रूप में रेंडर करते हैं, तो खुरदुरे किनारे और धुंधला टेक्स्ट एक otherwise polished लुक को बिगाड़ सकते हैं। अच्छी खबर? कुछ ही लाइनों के Aspose.HTML कोड से आप उन लाइनों को स्मूद कर सकते हैं, पठनीयता बढ़ा सकते हैं, और एक ही बार में बोल्ड‑इटैलिक फ़ॉन्ट स्टाइल भी लागू कर सकते हैं।
@@ -242,8 +238,3 @@ namespace HtmlToPngDemo
 - [HTML को PNG में रेंडर करने के लिए Aspose का उपयोग कैसे करें – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose के साथ HTML को PNG में रेंडर कैसे करें – पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [.NET में Aspose.HTML के साथ HTML को PNG के रूप में रेंडर करें](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

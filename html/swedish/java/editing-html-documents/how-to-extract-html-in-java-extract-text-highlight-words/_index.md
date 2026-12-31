@@ -21,10 +21,6 @@ title: Hur man extraherar HTML i Java – Extrahera text och markera ord
 url: /sv/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar HTML i Java – Extrahera text & markera ord
 
 Har du någonsin undrat **how to extract html** från en massiv fil utan att rycka ur håret? Du är inte ensam. När du behöver hämta ren text från specifika sidor, flagga varje förekomst av ett uttryck, och sedan spara en markerad version, kan processen kännas som att jonglera knivar.  
@@ -41,8 +37,6 @@ Den goda nyheten? Med Aspose.HTML för Java kan du göra allt detta på bara nå
 Förkunskaper? Bara en nyare JDK (8 eller senare) och Aspose.HTML för Java‑biblioteket på din classpath. Om du aldrig har använt Aspose förut, tänk på det som en schweizisk armékniv för HTML‑manipulation—snabb, pålitlig och fullt dokumenterad.
 
 ---
-
-![diagram för hur man extraherar html](https://example.com/placeholder.png "exempel på hur man extraherar html")
 
 *Bildtext: exempel på hur man extraherar html som visar arbetsflödet från laddning till sparning.*
 
@@ -199,8 +193,3 @@ Att vara medveten om dessa nyanser gör ditt **how to extract html**‑arbetsfl�
 Vi har precis gått igenom **how to extract html** med Aspose.HTML för Java, visat dig hur du **extract text from html**, demonstrerat ett rent sätt att **highlight word in html**, och förklarat **how to search html** för vilket uttryck du än bryr dig om. Det kompletta exemplet binder ihop allt, så att du kan kopiera, klistra in och köra det direkt nu.
 
 Nästa steg? Prova att byta den röda
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hitelesítési fejléc beállítása Java-ban – Teljes útmutató a HTM
 url: /hu/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Authorization fejléc beállítása – HTML betöltése URL-ről az Aspose.HTML segítségével
 
 Valaha is szükséged volt **authorization fejléc beállítására**, amikor egy védett weboldalt húztál le Java-ban? Lehet, hogy egy jelentést kérsz le egy belső API-ból, vagy egy irányítópultat kapargózol, amelyet csak a szolgáltatási tokened tud feloldani. A jó hír, hogy nem kell alacsony szintű `HttpURLConnection` kódot összevarrni. Az Aspose.HTML segítségével egyéni HTTP fejléceket csatolhatsz—*beleértve* a nagyon fontos `Authorization` fejlécet—közvetlenül a dokumentum betöltőhöz.
@@ -210,8 +206,3 @@ Most már tudod, hogyan **állítsd be az authorization fejlécet**, **állítsd
 A következő lépésként **HTTP fejléceket adhatsz hozzá Java**‑ban POST kérésekhez, feldolgozhatod a lekért DOM‑ot, vagy beépítheted ezt a kódrészletet egy nagyobb web‑kaparó keretrendszerbe. Bármit is választasz, a minta ugyanaz marad: építs egy fejléc map‑et, csatold a `HTMLDocumentLoadOptions`‑hoz, és hagyd, hogy az Aspose.HTML végezze a nehéz munkát.
 
 Boldog kódolást, és legyenek a HTTP hívásaid mindig sikeresek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

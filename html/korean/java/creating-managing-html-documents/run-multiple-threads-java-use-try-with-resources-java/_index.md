@@ -21,10 +21,6 @@ title: Java에서 여러 스레드 실행 – Java에서 try‑with‑resources 
 url: /ko/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 여러 스레드 실행 java – try with resources java 사용
 
 다른 스레드와 충돌하지 않고 **run multiple threads java**를 수행하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 스레드 간에 가변 객체를 공유하려 할 때 같은 벽에 부딪힙니다. 좋은 소식은? 이를 위한 깔끔하고 현대적인 방법이 있으며, 이는 `try‑with‑resources` 문으로 시작합니다.
@@ -247,8 +243,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - 불안정한 I/O에 대한 보다 정교한 오류 처리 또는 재시도 로직 추가하기.
 
 실행해 보고, 워커 수를 조정하면서 콘솔 출력이 정돈된 상태를 유지하는지 확인하세요—no
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

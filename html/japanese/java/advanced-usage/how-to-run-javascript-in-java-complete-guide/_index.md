@@ -48,10 +48,6 @@ title: JavaでJavaScriptを実行する方法 – 完全ガイド
 url: /ja/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでJavaScriptを実行する方法 – 完全ガイド
 
 フルブラウザを起動せずに **JavaでJavaScriptを実行** したい場合、ここが適切な場所です。サーバーサイドのHTML操作、動的メール生成、そして自動テストでは、Javaプロセス内でのJavaScript実行が必要になることがよくあります。このチュートリアルでは、JavaスタイルでHTMLドキュメントを作成し、軽量スクリプトエンジンを添付し、**modify html java** のスニペットを実行し、最後に **get outer html java** の結果を取得してさらに利用する方法を説明します。
@@ -345,11 +341,3 @@ jsEngine.put("data", data);
 - [Javaでスクリプト実行を有効にする 完全 Aspose HTML ガイド](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Javaで非同期JavaScriptを実行 完全ステップバイステップガイド](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [JavaでHTML用サンドボックスを作成 ステップバイステップガイド](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

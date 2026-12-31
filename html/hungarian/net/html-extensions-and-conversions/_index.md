@@ -7,12 +7,7 @@ weight: 20
 url: /hu/net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-bővítmények és -konverziók
-
 
 Szívesen fejleszti webfejlesztési készségeit, és felszabadítja a HTML-bővítmények és -konverziók erejét? Ne keressen tovább! Ebben az átfogó útmutatóban elmélyülünk a HTML-bővítmények és az Aspose.HTML for .NET-hez való konverziós oktatóanyagok világában.
 
@@ -37,7 +32,6 @@ Készen állsz az indulásra? Az Aspose.HTML for .NET oktatóanyaga kezdőknek �
 Az Aspose.HTML for .NET nem csak egy könyvtár; ez egy változás a webfejlesztés világában. A funkciók és eszközök széles skáláját kínálja, amelyek leegyszerűsítik a HTML-lel kapcsolatos feladatokat. Ezeknek az oktatóanyagoknak a végére fel lesz szerelve azokkal a tudással és készségekkel, amelyekkel maximalizálhatja az Aspose.HTML .NET-hez való lehetőségét.
 
 ## HTML-kiterjesztések és -konverziók oktatóanyagok
-
 
 ### [PDF létrehozása URL-ből – Teljes C# útmutató](./create-pdf-from-url-complete-c-guide/)
 ### [Konvertálja a HTML-t PDF-be .NET-ben az Aspose.HTML-lel](./convert-html-to-pdf/)
@@ -248,9 +242,3 @@ HTML mentése zipként az Aspose.HTML segítségével C#-ban. Tanulja meg, hogya
 Összefoglalva, a HTML-kiterjesztések és -konverziók a modern webfejlesztés elengedhetetlen elemei. Az Aspose.HTML for .NET leegyszerűsíti a folyamatot, és minden szinten elérhetővé teszi a fejlesztők számára. Ha követi oktatóanyagainkat, jó úton halad afelé, hogy széles készségekkel rendelkező, gyakorlott webfejlesztővé váljon.
 
 Szóval, mire vársz? Vágjunk bele erre az izgalmas utazásra a HTML-bővítmények és -konverziók felfedezésére az Aspose.HTML for .NET használatával. Webfejlesztési projektjei soha nem lesznek ugyanazok!
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

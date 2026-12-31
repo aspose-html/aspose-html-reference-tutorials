@@ -55,10 +55,6 @@ title: Περιορίστε το βάθος επεξεργασίας HTML σε P
 url: /el/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιορισμός βάθους επεξεργασίας HTML σε Python με Aspose.HTML
 
 Αν χρειάζεστε **να περιορίσετε το βάθος επεξεργασίας HTML σε Python**, το Aspose.HTML παρέχει έναν απλό τρόπο για να το κάνετε. Ο έλεγχος του βάθους της διαχείρισης CSS και JavaScript αποτρέπει τις βαθιά ενσωματωμένες αλυσίδες πόρων από το να καταναλώνουν υπερβολική μνήμη, κάτι που είναι απαραίτητο για μεγάλες σελίδες ή εργασίες παρτίδας στο διακομιστή.
@@ -79,7 +75,7 @@ url: /el/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 Η βιβλιοθήκη διανέμεται μέσω PyPI. Εκτελέστε την παρακάτω εντολή στο τερματικό σας:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Η εγκατάσταση κατεβάζει τα βασικά εγγενή δυαδικά αρχεία για την τρέχουσα πλατφόρμα, έτσι δεν απαιτούνται επιπλέον πακέτα συστήματος.
@@ -191,8 +187,3 @@ Processed HTML saved to processed.html
 - [Πάροχος Memory Stream σε .NET με Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Πώς να χρησιμοποιήσετε το Aspose για απόδοση HTML σε PNG – Οδηγός βήμα‑βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης οδηγός βήμα‑βήμα](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: EPUB naar PDF converteren met aangepaste lettergrootte – Java-gids
 url: /nl/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB naar PDF converteren met aangepaste lettergrootte – Java‑gids
 
 Heb je ooit **epub naar pdf** moeten converteren, maar zag de resulterende PDF er piepklein uit op het scherm? Dat is een veelvoorkomend probleem—EPUB‑bestanden worden vaak geleverd met een zeer klein standaardlettertype, en de conversiebibliotheken behouden dat. Het goede nieuws is dat je kunt ingrijpen vóór de conversie, een CSS‑regel injecteren en een grotere basis‑lettergrootte afdwingen. In deze gids lopen we de exacte stappen door, laten we de volledige Java‑code zien en leggen we *waarom* elk onderdeel belangrijk is, zodat je een PDF krijgt die echt leesbaar is.
@@ -178,8 +174,6 @@ A: Plaats de code in een lus, wijzig de invoer‑/uitvoer‑paden per iteratie, 
 
 ## 🎨 Visueel overzicht
 
-![EPUB naar PDF converteren met grotere basis‑lettergrootte – Java‑illustratie](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *Het diagram toont de stroom: EPUB laden → CSS injecteren → converteren → PDF met vergrote lettergrootte.*
 
 ---
@@ -200,8 +194,3 @@ Experimenteer met verschillende `font-size`‑waarden, combineer `line-height`�
 We hebben zojuist een nette, end‑to‑end‑methode getoond om **epub naar pdf** te converteren terwijl je de visuele weergave via CSS beheert. Door de EPUB te laden als een `HTMLDocument`, een `<style>`‑element te injecteren om **de basis‑lettergrootte in te stellen**, en vervolgens `Converter.convertEpubToPdf` aan te roepen, krijg je een PDF die jouw typografische voorkeuren respecteert. Het patroon is herbruikbaar, werkt met elke door Aspose.HTML ondersteunde versie, en kan worden uitgebreid om marges, kleuren of zelfs watermerken te behandelen.
 
 Probeer het met je eigen EPUB‑collectie, pas de `font-size` aan tot het goed voelt, en ga daarna verder met geavanceerdere styling. Veel programmeerplezier, en moge je PDF‑s altijd leesbaar zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /zh-hant/java/conversion-epub-to-image-and-pdf/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 轉換 EPUB 為 PDF 與圖片
 
 您是否想 **將 EPUB 轉換為 PDF** 或將電子書轉成高品質圖片？您來對地方了！在本完整教學中，我們將使用 **Aspose.HTML for Java**——一個頂級的 **epub conversion library**，輕鬆完成 **convert epub to pdf** 與 **convert epub to image** 的工作。
@@ -112,10 +108,3 @@ A: 使用 `ImageSaveOptions.setResolution(desiredDpi)`，例如 `setResolution(3
 **最後更新：** 2026-02-17  
 **測試環境：** Aspose.HTML for Java 24.10  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -47,10 +45,6 @@ tags:
 title: 'Converteer HTML-markdown met Python: HTML naar Markdown Python-gids'
 url: /nl/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML naar Markdown converteren met Python: html naar markdown python gids
 
@@ -63,12 +57,12 @@ HTML naar Markdown converteren is een veelvoorkomende taak wanneer je lichte doc
 | Vereiste | Waarom het belangrijk is |
 |----------|--------------------------|
 | Python 3.8+ | De Aspose.HTML SDK richt zich op moderne Python‑runtime‑omgevingen. |
-| `aspose-html` package | Biedt `HTMLDocument`, `Converter` en `MarkdownSaveOptions`. Installeer het met `pip install aspose-html`. |
+| `aspose-html` package | Biedt `HTMLDocument`, `Converter` en `MarkdownSaveOptions`. Installeer het met `pip install aspose-html-net`. |
 | Een HTML‑bestand om te converteren | De broninhoud die je naar Markdown zult omzetten. |
 | Schrijfrechten voor de doelmap | Vereist om het gegenereerde `.md`‑bestand op te slaan. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden.
@@ -238,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown naar HTML Java - Converteren met Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

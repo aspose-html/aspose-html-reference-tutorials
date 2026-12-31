@@ -23,10 +23,6 @@ title: Získání vypočteného stylu v Javě – kompletní průvodce
 url: /cs/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vypočteného stylu v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **get computed style** prvku, ale nebyli jste si jisti, kterou API zavolat? Nejste v tom sami – mnoho vývojářů Java narazí na tento problém při práci s dynamickým HTML.  
@@ -207,8 +203,3 @@ Dále můžete chtít:
 Neváhejte experimentovat – změňte selektor, upravte CSS nebo připojte výsledek k většímu zpracovatelskému řetězci. API je dostatečně flexibilní pro rychlé skripty i plnohodnotné aplikace.
 
 Šťastné programování a ať se vaše styly vždy správně vypočítají!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

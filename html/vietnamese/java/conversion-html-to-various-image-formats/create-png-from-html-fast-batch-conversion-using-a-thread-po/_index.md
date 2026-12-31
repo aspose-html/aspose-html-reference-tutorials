@@ -24,10 +24,6 @@ title: Tạo PNG từ HTML – Chuyển đổi hàng loạt nhanh chóng bằng 
 url: /vi/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML – Chuyển Đổi Hàng Loạt Nhanh Sử Dụng Thread Pool
 
 Bạn đã bao giờ cần **create PNG from HTML** nhưng cảm thấy quá trình này chậm đến mức đau đớn? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi phải rasterize hàng chục trang. Tin tốt là với vài dòng Java và thư viện mạnh mẽ Aspose.HTML, bạn có thể **convert HTML to PNG** song song, tăng đáng kể **speed up conversion** và **batch convert HTML files** mà không cần viết một engine xử lý ảnh tùy chỉnh.
@@ -229,8 +225,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thêm giao diện dòng lệnh �
 Chúc lập trình vui vẻ, và hy vọng các chuyển đổi của bạn luôn hoàn thành trước khi ly cà phê của bạn nguội!
 
 ![create png from html illustration](image.png "Diagram showing parallel conversion pipeline for creating PNG from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

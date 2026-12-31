@@ -25,10 +25,6 @@ title: Hogyan formázzuk az HTML-t és rendereljük PNG‑ként – Teljes C# ú
 url: /hu/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan formázzuk a HTML-t – HTML renderelése PNG-be C#-al
 
 Valaha is elgondolkodtál **hogyan formázzuk a HTML-t**, majd azt a formázott jelölést képpé alakítani, amit beszúrhatsz egy jelentésbe vagy e‑mailbe? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors PNG‑re van szüksége egy bekezdésről egy egyedi betűtípussal, félkövér‑dőlt keverékkel és pontos mérettel – anélkül, hogy böngészőt nyitna meg.
@@ -179,8 +175,3 @@ Ugyanaz a stíluskód változtatás nélkül működik, ami bizonyítja, mennyir
 - Fedezd fel a kötegelt feldolgozást: renderelj egy HTML‑részletgyűjteményt PNG‑galériává.  
 
 Van kérdésed a megoldás skálázásával vagy egy ASP.NET Core API‑ba való integrálásával kapcsolatban? Írj kommentet, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

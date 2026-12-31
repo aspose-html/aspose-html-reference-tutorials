@@ -24,10 +24,6 @@ title: Set Authorization Header in Java – Complete Guide to Load HTML from URL
 url: /java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Authorization Header – Load HTML from URL with Aspose.HTML
 
 Ever needed to **set authorization header** when pulling a protected web page in Java? Maybe you’re pulling a report from an internal API, or scraping a dashboard that only your service token can unlock. The good news is you don’t have to hack together low‑level `HttpURLConnection` code. With Aspose.HTML you can attach custom HTTP headers—*including* the all‑important `Authorization` header—directly to the document loader.
@@ -208,8 +204,3 @@ You now know how to **set authorization header**, **set accept header**, and **c
 Next, you might want to **add HTTP headers Java** for POST requests, parse the retrieved DOM, or integrate this snippet into a larger web‑scraping framework. Whatever you choose, the pattern stays the same: build a header map, attach it via `HTMLDocumentLoadOptions`, and let Aspose.HTML do the heavy lifting.
 
 Happy coding, and may your HTTP calls always return the data you need!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

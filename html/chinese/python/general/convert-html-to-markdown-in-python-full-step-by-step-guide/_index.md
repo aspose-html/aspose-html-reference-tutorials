@@ -51,10 +51,6 @@ title: 在 Python 中将 HTML 转换为 Markdown – 完整的逐步指南
 url: /zh/python/general/convert-html-to-markdown-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中将 HTML 转换为 Markdown – 完整分步指南
 
 有没有想过 **如何将 HTML** 转换为干净的、Git 风格的 markdown 而不抓狂？你并不孤单。在本教程中，我们将使用一个小巧的 Python 脚本，逐步演示完整的 **convert html to markdown** 过程，让你能够在几秒钟内将已保存的 `.html` 文件转换为可直接提交的 `.md`。
@@ -74,7 +70,7 @@ url: /zh/python/general/convert-html-to-markdown-in-python-full-step-by-step-gui
 如果尚未安装，请安装提供 `HTMLDocument` 和 `MarkdownSaveOptions` 的库。在终端中运行一次以下命令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 使用虚拟环境（`python -m venv .venv`），使该包与全局 site‑packages 隔离。
@@ -189,7 +185,7 @@ This is a paragraph extracted from the original HTML file.
 
 ## 步骤回顾
 
-1. **安装** `aspose-html` → `pip install aspose-html`。
+1. **安装** `aspose-html` → `pip install aspose-html-net`。
 2. 使用 `HTMLDocument` **加载**你的 HTML 文档文件。
 3. 使用 `git = True` **配置** `MarkdownSaveOptions`。
 4. 使用 `Converter.convert_html` **转换**并**保存**。
@@ -207,8 +203,6 @@ This is a paragraph extracted from the original HTML file.
 
 *准备好自动化你的文档流水线了吗？获取脚本，指向你的 HTML 源文件，让转换来完成繁重工作。如果遇到问题，欢迎在下方留言——祝编码愉快！*
 
-![显示从 HTML 文件 → HTMLDocument → MarkdownSaveOptions（Git‑flavored） → Converter → Markdown 文件的流程图](image-placeholder.png "HTML 转 Markdown 转换流程图")
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例以及分步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方法。
@@ -216,8 +210,3 @@ This is a paragraph extracted from the original HTML file.
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 转 HTML（Java） - 使用 Aspose.HTML 转换](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

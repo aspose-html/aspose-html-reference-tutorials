@@ -49,10 +49,6 @@ title: Criar Markdown a partir de HTML – Converter HTML para Markdown com negr
 url: /pt/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Markdown a partir de HTML – Guia Rápido para Converter HTML em Markdown
 
 Precisa **criar markdown a partir de html** rapidamente? Neste tutorial você aprenderá como **converter html para markdown** preservando texto em negrito, links e estruturas de lista. Seja construindo um gerador de site estático ou apenas precisando de uma conversão pontual, os passos abaixo levam você até lá sem complicações.
@@ -66,8 +62,6 @@ Vamos percorrer um exemplo completo e executável usando a biblioteca Aspose.Wor
 - Um entendimento básico de tags HTML (listas, `<strong>`, `<a>`)
 
 É isso — sem serviços extras, sem truques complicados de linha de comando. Pronto? Vamos mergulhar.
-
-![Fluxo de criação de markdown a partir de html](image-placeholder.png "Diagrama mostrando o fluxo de criação de markdown a partir de html")
 
 ## Etapa 1: Criar um Documento HTML a partir de uma String
 
@@ -254,8 +248,3 @@ Tem mais perguntas sobre converter estruturas HTML complexas? Deixe um comentár
 - [Converter HTML para Markdown no Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

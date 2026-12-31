@@ -71,10 +71,6 @@ url: /hu/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON feldolgozás Java-ban HTML betöltése közben – űrlap kitöltés automatizálása
 
 A modern Java back‑end szolgáltatásokban gyakran szükség van a **JSON Java-ban történő feldolgozására** miután programozott módon interakcióba léptünk egy weboldallal. Az Aspose.HTML for Java segítségével betölthet egy HTML dokumentumot, kitöltheti a `<form>` elemeit, elküldheti a kérést, majd **json parsing java** a szerver JSON payloadját – mindezt fej nélküli böngésző nélkül. Ez az útmutató minden lépésen végigvezet, a lap betöltésétől a JSON válasz kinyeréséig, így közvetlenül beágyazhatja az űrlap automatizálást Java alkalmazásaiba.
@@ -226,11 +222,3 @@ A: Technikai támogatásért látogassa meg az Aspose.HTML támogatási fórumot
 - [HTML dokumentumok betöltése URL-ről az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Űrlap beküldés ellenőrzése – HTML űrlap szerkesztés és beküldés az Aspose.HTML for Java-val](/html/java/css-html-form-editing/html-form-editing/)
 - [Dokumentum betöltési események kezelése az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

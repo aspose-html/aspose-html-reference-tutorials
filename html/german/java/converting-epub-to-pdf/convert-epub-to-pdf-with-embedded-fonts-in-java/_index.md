@@ -24,10 +24,6 @@ title: EPUB in PDF mit eingebetteten Schriftarten in Java konvertieren
 url: /de/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB in PDF mit eingebetteten Schriftarten in Java konvertieren
 
 Haben Sie jemals **EPUB in PDF** konvertieren müssen, aber befürchtet, dass die resultierende Datei ihre schöne Typografie verliert? Sie sind nicht allein. Viele Entwickler stoßen auf dieses Problem, wenn das PDF auf generische Schriftarten zurückgreift und das Leseerlebnis ruiniert.
@@ -44,8 +40,6 @@ Am Ende dieser Anleitung haben Sie ein sofort ausführbares Java‑Programm, das
 - Eine ordentliche IDE (IntelliJ IDEA, Eclipse oder sogar VS Code).  
 
 Das war’s. Wenn Sie bereits ein Maven‑ oder Gradle‑Projekt haben, fügen Sie einfach die Aspose.HTML‑Abhängigkeit hinzu und Sie können loslegen.
-
-![EPUB in PDF mit eingebetteten Schriftarten konvertieren](image-placeholder.png "Illustration der Konvertierung einer EPUB-Datei in ein PDF mit eingebetteten Schriftarten")
 
 ## Schritt 1: Projekt einrichten und Aspose.HTML hinzufügen
 
@@ -202,8 +196,3 @@ Experimentieren Sie mit den obigen Optionen, und Sie werden schnell sicher im Um
 Wir haben ein vollständiges, ausführbares Beispiel durchgearbeitet, das **convert epub to pdf** ermöglicht, während **embed fonts in pdf**, **how to embed fonts pdf**, **subset fonts in pdf** und **enable font embedding pdf** umgesetzt werden – alles mit nur wenigen Zeilen Java‑Code. Die zentrale Erkenntnis? Aktivieren Sie `setEmbedFonts` und `setSubsetFonts`, um die Typografie zu bewahren und die Dateigrößen im Rahmen zu halten.  
 
 Probieren Sie es mit Ihren eigenen EPUBs aus, passen Sie die Konvertierungsoptionen an, und Sie erhalten eine robuste Pipeline, die jedes Mal wunderschön gerenderte PDFs liefert. Haben Sie Fragen oder ein kniffliges EPUB, das nicht mitarbeiten will? Hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

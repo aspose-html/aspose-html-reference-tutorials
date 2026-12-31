@@ -23,10 +23,6 @@ title: Jak používat ZipArchive – Uložit HTML a zdroje do ZIP souboru
 url: /cs/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat ZipArchive – Uložit HTML a zdroje do ZIP souboru
 
 Už jste se někdy zamýšleli **jak používat ZipArchive** k zabalení HTML stránky spolu s jejími obrázky, CSS a dalšími soubory? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují doručit samostatný HTML balíček, zejména pokud stránka odkazuje na externí zdroje. Dobrá zpráva? Několika řádky C# a Aspose.HTML můžete **převést HTML do ZIP**, **uložit HTML do ZIP** a dokonce **komprimovat obrázky v HTML** přímo v IDE.
@@ -272,8 +268,3 @@ Další kroky, které můžete zkusit:
 - **Integrovat s ASP.NET Core** a streamovat zip přímo do prohlížeče klienta (`FileStreamResult`).
 
 Máte další otázky ohledně zipování HTML, práce s fonty nebo optimalizace velikosti obrázků? Napište komentář nebo mě kontaktujte na Stack Overflow. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

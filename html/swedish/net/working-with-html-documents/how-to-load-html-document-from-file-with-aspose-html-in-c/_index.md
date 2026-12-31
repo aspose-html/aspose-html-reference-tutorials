@@ -35,10 +35,6 @@ title: Hur man laddar HTML-dokument från fil med Aspose.HTML i C#
 url: /sv/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar HTML‑dokument från fil med Aspose.HTML i C#
 
 Om du behöver **ladda HTML‑dokument från fil** och kontrollera dess rendering, visar den här handledningen en komplett, färdig‑att‑köra lösning. Du får se hur du konfigurerar bildrendering, aktiverar text‑hinting och tillhandahåller en anpassad resurshanterare som returnerar tomma strömmar för externa resurser. I slutet av guiden kan du spara den bearbetade HTML‑koden i ett minnes‑stream eller någon annan destination du föredrar.
@@ -221,17 +217,10 @@ Nästa steg kan vara att utforska **HTML‑till‑bild‑konvertering** genom at
 
 Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 De följande handledningarna behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

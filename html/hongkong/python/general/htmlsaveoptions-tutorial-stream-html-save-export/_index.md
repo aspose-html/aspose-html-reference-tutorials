@@ -41,10 +41,6 @@ title: htmlsaveoptions 教學：串流 HTML 儲存與匯出
 url: /zh-hant/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions 教學 – 串流 HTML 儲存與匯出
 
 有沒有想過要 **htmlsaveoptions 教學** 你的方式來處理巨大的 HTML 檔案而不會耗盡記憶體？你並不是唯一有此困擾的人。當你需要以串流方式匯出 HTML 時，傳統的 `save()` 呼叫在處理 GB 級的頁面時會卡住。
@@ -59,7 +55,7 @@ url: /zh-hant/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - `aspose.html` 套件（或任何提供 `HTMLSaveOptions`、`HTMLDocument` 與 `ResourceHandlingOptions` 的函式庫）。使用以下指令安裝：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - 一個你想處理的大型 HTML 檔案（範例使用位於 `YOUR_DIRECTORY` 資料夾下的 `input.html`）。  
@@ -205,8 +201,6 @@ python stream_save_example.py
 
 ## 視覺概覽
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *替代文字:* **htmlsaveoptions 教學圖解** – 說明從載入大型 HTML 檔案、套用資源處理，到串流儲存操作的整體流程。
 
 ---
@@ -239,7 +233,6 @@ python stream_save_example.py
 
 祝程式開發順利！ 🚀
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能進一步延伸本指南中示範的技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -247,8 +240,3 @@ python stream_save_example.py
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية تحويل HTML إلى ماركداون بنكهة GitLab
 url: /ar/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى markdown بنكهة GitLab
 
 إذا كنت بحاجة إلى **تحويل HTML إلى markdown**، فإن هذا الدليل يشرح لك حلاً كاملاً بلغة Python باستخدام مكتبة Aspose.HTML. سنظهر لك أيضًا **كيفية استخراج الروابط من HTML** وإنشاء ملف **markdown بنكهة GitLab** في خطوة واحدة.
@@ -74,7 +70,7 @@ url: /ar/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 | المتطلب | السبب |
 |-------------|--------|
 | Python ≥ 3.8 | مطلوب لحزمة Aspose.HTML للغة Python. |
-| `aspose.html` package | توفر `HTMLDocument` و `MarkdownSaveOptions` و `Converter`. تثبيت باستخدام `pip install aspose-html`. |
+| `aspose.html` package | توفر `HTMLDocument` و `MarkdownSaveOptions` و `Converter`. تثبيت باستخدام `pip install aspose-html-net`. |
 | An HTML source file (e.g., `article.html`) | الملف الذي تريد تحويله. |
 | Write permission to the output directory | سيقوم السكريبت بإنشاء `article.md`. |
 
@@ -83,7 +79,7 @@ url: /ar/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ## تثبيت حزمة Aspose.HTML للغة Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تُضمّن الحزمة الثنائيات الأصلية لأنظمة Windows و macOS و Linux، لذا لا تحتاج إلى مكتبات نظام إضافية.
@@ -243,8 +239,3 @@ print(md_file.read_text().splitlines()[:10])  # Show first 10 lines
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل markdown إلى html – دليل Java مع مخرجات PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

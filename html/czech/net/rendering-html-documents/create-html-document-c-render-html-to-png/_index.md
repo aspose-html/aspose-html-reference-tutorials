@@ -24,10 +24,6 @@ title: Vytvořit HTML dokument v C# – převést HTML na PNG
 url: /cs/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu C# – Renderování HTML do PNG
 
 Už jste někdy potřebovali **create HTML document C#** a okamžitě jej převést na PNG obrázek? Možná budujete nástroj pro reportování, který potřebuje náhledy miniatur, nebo jen chcete rychlý způsob, jak generovat grafiku z markup. V každém případě jste na správném místě. V tomto tutoriálu projdeme kompletním, připraveným k spuštění příkladem, který **creates an HTML document C#**, styluje odstavec a **renders HTML to PNG** pomocí Aspose.HTML.
@@ -43,8 +39,6 @@ Také přidáme další klíčová slova, která možná hledáte — **convert 
   ```
 - Oblíbené IDE (Visual Studio, Rider nebo VS Code)  
 - Oprávnění k zápisu do složky, kde bude PNG uloženo
-
-![Příklad vytvoření HTML dokumentu C#](https://example.com/placeholder.png "příklad vytvoření html dokumentu c#")
 
 *(Text alternativního obrázku: create html document c# example – ukazuje jednoduchý odstavec vykreslený jako PNG)*
 
@@ -210,8 +204,3 @@ Každý z těchto nápadů vychází ze stejného základního principu — **cr
 Nyní víte, jak **create HTML document C#**, stylovat elementy a **render HTML to PNG** pomocí Aspose.HTML. Kompletní kód výše pokrývá celý workflow **convert HTML to image**, od vytvoření dokumentu až po uložení PNG souboru. Klidně experimentujte s fonty, barvami a úpravami rozvržení — nakonec je jediným omezením vaše představivost.
 
 Šťastné programování a ať jsou vaše screenshoty vždy pixel‑dokonalé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

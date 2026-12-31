@@ -51,10 +51,6 @@ title: Run javascript in Java met Aspose.HTML volledige gids
 url: /nl/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript uitvoeren in Java met Aspose.HTML volledige gids
 
 Als je **JavaScript in Java** moet uitvoeren terwijl je HTML op de server verwerkt, biedt Aspose.HTML je een lichtgewicht engine die scripts uitvoert zonder een volledige browser te starten. In deze tutorial leer je hoe je een HTML‑bestand laadt, de scriptenigne inschakelt en vervolgens de berekende waarde van een element op basis van zijn ID leest. Aan het einde kun je **JavaScript in Java** uitvoeren, **element op ID lezen**, en **de inner‑tekst van een element ophalen** in slechts een paar regels code.
@@ -234,11 +230,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Scriptuitvoering inschakelen in Java volledige Aspose HTML-gids](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Hoe JavaScript inschakelen in Aspose HTML Laad HTML Haal tekst op](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Hoe JavaScript sandboxen volledige Aspose HTML-gids](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

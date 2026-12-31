@@ -48,10 +48,6 @@ title: PythonでHTMLをMarkdownに変換 – GitLabフレーバーガイド
 url: /ja/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で HTML を Markdown に変換 – GitLab フレーバー ガイド
 
 HTML を **Markdown に変換** する方法で、髪の毛が抜けるほど悩んだことはありませんか？ あなただけではありません。GitLab の wiki にドキュメントを流し込む場合でも、静的サイトジェネレータ用にクリーンな Markdown ダンプが必要な場合でも、HTML から Markdown への変換を正しく行うことは重要です。
@@ -71,7 +67,7 @@ HTML を **Markdown に変換** する方法で、髪の毛が抜けるほど悩
 まず最初に、HTML を解析して Markdown に変換できるライブラリが必要です。Aspose.HTML は商用グレードのパッケージですが、学習に十分な無料トライアルが提供されています。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境内で作業している場合（強く推奨）、`pip install` を実行する前に環境をアクティブにしてください。グローバルの site‑packages が汚染されるのを防げます。
@@ -190,15 +186,8 @@ for html_file in html_files:
 
 以下はコピー＆ペーストしやすいようにまとめた全スクリプトです。`convert_to_gitlab_md.py` として保存し、`python convert_to_gitlab_md.py` で実行してください。
 
-
-
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Markdown から HTML への変換（Java） - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET で Aspose.HTML を使用して HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: تحويل EPUB إلى PDF بحجم خط مخصص – دليل جافا
 url: /ar/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل EPUB إلى PDF بحجم خط مخصص – دليل Java
 
 هل احتجت يومًا إلى **convert epub to pdf** لكن ملف PDF الناتج يبدو صغيرًا على الشاشة؟ هذه مشكلة شائعة—غالبًا ما تُصدر ملفات EPUB بخطوط افتراضية صغيرة، وتقوم مكتبات التحويل بالحفاظ على ذلك. الخبر السار هو أنه يمكنك التدخل قبل حدوث التحويل، وإدخال قاعدة CSS، وإجبار حجم الخط الأساسي على أن يكون أكبر. في هذا الدليل سنستعرض الخطوات الدقيقة، ونُظهر لك الكود الكامل بلغة Java، ونشرح *لماذا* كل جزء مهم، حتى تحصل على PDF قابل للقراءة فعليًا.
@@ -176,8 +172,6 @@ styleElement.setTextContent(
 
 ## 🎨 نظرة بصرية
 
-![تحويل EPUB إلى PDF بحجم خط أساسي أكبر – توضيح Java](https://example.com/convert-epub-to-pdf-diagram.png "تحويل epub إلى pdf")
-
 ---
 
 ## الخطوات التالية والمواضيع ذات الصلة
@@ -196,8 +190,3 @@ styleElement.setTextContent(
 لقد أظهرنا لك للتو طريقة نظيفة وشاملة لـ **convert epub to pdf** مع التحكم في المظهر البصري عبر CSS. من خلال تحميل EPUB كـ `HTMLDocument`، وإدخال عنصر `<style>` لت **set base font size**، ثم استدعاء `Converter.convertEpubToPdf`، ستحصل على PDF يحترم تفضيلاتك الطباعية. النمط قابل لإعادة الاستخدام، يعمل مع أي نسخة مدعومة من Aspose.HTML، ويمكن توسيعه لتغطية الهوامش، الألوان، أو حتى العلامات المائية.
 
 جرّبه مع مجموعة EPUB الخاصة بك، عدّل `font-size` حتى يصبح مناسبًا، ثم انتقل إلى تنسيقات أكثر تقدمًا. برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا قابلة للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

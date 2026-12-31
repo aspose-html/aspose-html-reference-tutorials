@@ -25,10 +25,6 @@ title: Elem hozzáadása a body-hoz – Teljes C# útmutató az Aspose.HTML-hez
 url: /hu/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elem hozzáadása a body-hoz – Teljes C# útmutató az Aspose.HTML használatával
 
 Valaha is szükséged volt **append element to body** egy HTML dokumentumra C#‑ből, és azon tűnődtél, miért néznek a példák mindig félkésznek? Nem vagy egyedül. Sok gyorsindító kódrészletben látsz egy bekezdést hozzáadva, de a stílus részletek – például a szöveg **set font weight bold** beállítása vagy a **set font family arial** használata – hiányoznak.  
@@ -279,8 +275,3 @@ Volt egy saját megoldásod? Oszd meg a kommentekben, és jó kódolást!
 <img src="append-element-to-body.png" alt="elem hozzáadása a body-hoz példa" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

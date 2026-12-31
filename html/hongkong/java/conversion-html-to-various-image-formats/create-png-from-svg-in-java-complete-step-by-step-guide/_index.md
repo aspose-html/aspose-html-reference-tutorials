@@ -21,10 +21,6 @@ title: 在 Java 中將 SVG 轉換為 PNG – 完整逐步指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中從 SVG 建立 PNG – 完整步驟指南
 
 曾經需要 **從 SVG 建立 PNG**，但不確定哪個函式庫能保持向量的透明度嗎？你並不孤單。在許多從網頁到桌面的工作流程中，SVG 標誌必須轉換為光柵 PNG，以供舊版瀏覽器、電子郵件電子報或 PDF 報告使用。
@@ -181,8 +177,3 @@ Aspose.HTML 以串流方式處理渲染管線，因而記憶體消耗保持在�
 接下來，您可以探索相關主題，例如 **svg to png java** 批次處理、將 PNG 嵌入 PDF 報告，或使用 Aspose.HTML 以多種解析度光柵化 SVG 以供響應式網頁資產使用。沒有極限——盡情實驗、測量效能，並將程式碼整合到您自己的工作流程中。
 
 對此工作流程有其他想法嗎？留下評論、分享您的經驗，或詢問特定的邊緣情況。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

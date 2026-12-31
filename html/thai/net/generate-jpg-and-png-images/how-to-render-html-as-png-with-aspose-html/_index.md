@@ -54,10 +54,6 @@ title: วิธีแปลง HTML เป็น PNG ด้วย Aspose.HTML
 url: /th/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแปลง HTML เป็น PNG ด้วย Aspose.HTML
 
 เคยสงสัย **วิธีการแปลง HTML** โดยตรงเป็นไฟล์รูปภาพโดยไม่ต้องถ่ายภาพหน้าจอของเบราว์เซอร์หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างตัวสร้างภาพขนาดย่อสำหรับจดหมายข่าวหรือจำเป็นต้องดูตัวอย่างอย่างรวดเร็วของ markup ที่ผู้ใช้สร้าง การแปลง HTML เป็นรูปภาพเป็นเทคนิคที่มีประโยชน์ ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมด—**แปลง HTML เป็นภาพ**, **กำหนดขนาดภาพ**, และ **ตั้งค่าตัวเลือกข้อความ**—เพื่อให้คุณ **บันทึก HTML เป็น PNG** ได้ในไม่กี่บรรทัดของ C#  
@@ -260,8 +256,3 @@ namespace HtmlToPngDemo
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

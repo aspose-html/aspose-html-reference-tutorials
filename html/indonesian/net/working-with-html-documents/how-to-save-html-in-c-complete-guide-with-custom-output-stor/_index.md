@@ -53,10 +53,6 @@ title: Cara Menyimpan HTML di C# – Panduan Lengkap dengan Penyimpanan Output K
 url: /id/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan HTML di C# – Panduan Lengkap dengan Penyimpanan Output Kustom
 
 Pernah bertanya-tanya **cara menyimpan HTML** dari aplikasi C# tanpa berakhir dengan file yang tersebar atau stream yang terkunci? Anda tidak sendirian. Dalam banyak proyek—misalnya templat email, pembuatan laporan secara langsung, atau CMS kecil—Anda perlu mengubah string atau file HTML menjadi output yang bersih dan dapat dipindahkan. Kabar baiknya? Aspose.HTML membuatnya mudah, dan dengan `ResourceHandler` kustom Anda mendapatkan kontrol penuh atas tempat hasil disimpan.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menyimpan HTML di C# – Panduan Lengkap Menggunakan Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cara Meng-zip HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

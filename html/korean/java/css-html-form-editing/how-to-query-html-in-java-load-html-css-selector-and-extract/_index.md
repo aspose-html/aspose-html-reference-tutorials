@@ -22,10 +22,6 @@ title: Java에서 HTML 쿼리하기 – HTML 로드, CSS 선택자 사용, 헤�
 url: /ko/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 쿼리하기 – 전체‑기능 튜토리얼
 
 로컬 파일에서 **HTML을 쿼리하는 방법**이 궁금하셨나요? 가격 감시기, 콘텐츠 스크래퍼를 만들거나 전자책에서 챕터 제목을 추출하고 싶을 때가 있죠. 제 경험상 가장 큰 난관은 라이브러리가 아니라, 로드, 선택, 데이터 추출을 올바르게 조합하는 방법을 찾는 것입니다.  
@@ -179,10 +175,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## Bonus: Visual Overview (Image)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
-*Alt text includes the primary keyword, satisfying SEO for images.*
-
 ---
 
 ## Conclusion
@@ -198,8 +190,3 @@ Heading 2: Chapter 2 – Getting Started
 * Selenium과 결합해 JavaScript가 필요한 동적 페이지 처리
 
 코딩을 즐기시고, HTML 쿼리가 언제나 원하는 데이터를 반환하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

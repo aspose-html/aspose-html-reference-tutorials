@@ -23,10 +23,6 @@ title: PDF 맞춤 크기 만들기 – Aspose로 HTML을 PDF로 변환
 url: /ko/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 사용자 정의 크기 만들기 – Aspose를 사용해 HTML을 PDF로 변환
 
 HTML 파일에서 **PDF 사용자 정의 크기**를 만들어야 했던 적이 있나요? 이 튜토리얼에서는 **HTML을 PDF로 변환**하고 Aspose.HTML for Java를 사용해 PDF 페이지 크기를 설정하는 방법을 보여드립니다.  
@@ -186,8 +182,3 @@ PDF 뷰어(Adobe Reader, Chrome 등)로 파일을 열어 확인하세요.
 자유롭게 실험해 보세요—`PageSize.LETTER`를 법적 크기로 바꾸거나, 여백을 조정하거나, 자체 폰트를 임베드할 수 있습니다. 다음으로는 **워터마크 추가**, **PDF 암호화**, 혹은 **여러 HTML 파일을 일괄 처리** 등을 탐색해 볼 수 있습니다. 이 모든 주제는 방금 다룬 핵심 개념을 기반으로 합니다.
 
 특정 엣지 케이스에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 문제 해결을 도와드리겠습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

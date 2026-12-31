@@ -37,10 +37,6 @@ title: Jak změnit barvu pozadí v JavaScriptu pomocí Javy
 url: /cs/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit barvu pozadí javascript pomocí Javy
 
 Pokud potřebujete **change background color javascript** v existujícím souboru HTML, můžete to provést kompletně z Javy bez otevírání prohlížeče. Tento tutoriál vám ukáže, jak **load html in java**, spustit malý úryvek JavaScriptu a poté **modify html with java**, aby se pozadí stránky aktualizovalo.  
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

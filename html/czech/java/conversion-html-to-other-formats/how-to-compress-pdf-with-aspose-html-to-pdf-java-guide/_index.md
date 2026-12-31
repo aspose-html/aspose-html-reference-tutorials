@@ -23,10 +23,6 @@ title: Jak komprimovat PDF pomocí Aspose HTML to PDF – Java průvodce
 url: /cs/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak komprimovat PDF pomocí Aspose HTML to PDF – průvodce pro Javu
 
 Už jste se někdy zamysleli, **jak komprimovat pdf** soubory za běhu při převodu HTML stránek do PDF? Nejste jediní. Mnoho vývojářů narazí na problém, když se jejich PDF po konverzi nafouknou, zejména na mobilně‑prvních stránkách, kde je šířka pásma důležitá. Dobrá zpráva? S Aspose.HTML pro Javu můžete tyto PDF zmenšit — a také můžete konvertoru říci, aby stránku vykreslil, jako by byla zobrazena na zařízení s vlastním rozměrem.
@@ -194,10 +190,6 @@ A: Použijte `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` p�
 
 ## Vizualní přehled
 
-![diagram ukazující příklad komprese pdf](https://example.com/images/compress-pdf-diagram.png "Diagram ukazující konverzní pipeline od HTML → Sandbox (vlastní obrazovka) → PDF možnosti (komprese) → Výstupní PDF")
-
-*Alt text obsahuje primární klíčové slovo pro splnění SEO požadavků.*
-
 ## Závěr
 
 Probrali jsme **jak komprimovat pdf** soubory při převodu HTML do PDF v Javě, předvedli **převod html do pdf** workflow s Aspose.HTML a ukázali, jak **nastavit vlastní obrazovku** pro mobilně‑přátelská rozvržení. Výše uvedený kód je připravený k spuštění a vysvětlení vám poskytují „proč“ za každým řádkem — takže můžete řešení přizpůsobit svým projektům.
@@ -205,8 +197,3 @@ Probrali jsme **jak komprimovat pdf** soubory při převodu HTML do PDF v Javě,
 Další kroky? Vyzkoušejte různé velikosti obrazovky, dolaďte `setImageQuality` pro ještě těsnější kompresi, nebo řetězte konverzi s krokem podepisování PDF. Můžete také prozkoumat další výstupní formáty Aspose (např. DOCX nebo PNG) pomocí stejné sandbox techniky.
 
 Šťastné programování a užívejte si ty štíhlejší PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

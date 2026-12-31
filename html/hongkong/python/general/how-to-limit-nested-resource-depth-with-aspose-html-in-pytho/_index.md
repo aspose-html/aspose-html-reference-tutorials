@@ -62,10 +62,6 @@ title: 如何在 Python 中使用 Aspose.HTML 限制嵌套資源深度
 url: /zh-hant/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 限制巢狀資源深度
 
 如果您在使用 Aspose.HTML 轉換 HTML 時需要 **限制巢狀資源深度**，本指南將一步步教您在 Python 中完成設定。透過控制 `max_handling_depth` 屬性，可防止頁面因深層巢狀資源（例如 frames 或連結的樣式表）而產生無止盡的遞迴。
@@ -77,7 +73,7 @@ url: /zh-hant/python/general/how-to-limit-nested-resource-depth-with-aspose-html
 在開始之前，請確保您已具備：
 
 - 已安裝 Python 3.8 或更新版本  
-- 已安裝 `aspose.html` 套件（`pip install aspose-html`）  
+- 已安裝 `aspose.html` 套件（`pip install aspose-html-net`）  
 - 具備 Aspose.HTML 轉換工作流程的基本認識  
 
 上述項目即為以下範例唯一的相依性。
@@ -198,7 +194,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *說明深度限制設定的示意圖（可選）：*  
-![Screenshot showing limit nested resource depth setting in Python](placeholder.png "limit nested resource depth")
 
 ## 接下來該學什麼？
 
@@ -207,8 +202,3 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

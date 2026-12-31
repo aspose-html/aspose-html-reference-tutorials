@@ -26,10 +26,6 @@ title: Enregistrer le HTML en zip avec un gestionnaire de ressources personnalis
 url: /fr/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # enregistrer html en zip – Tutoriel complet
 
 Vous avez déjà eu besoin de **enregistrer html en zip** afin de livrer une page entière avec ses images, son CSS et ses scripts dans un seul paquet bien ordonné ? Peut‑être construisez‑vous un crawler qui archive des articles, ou vous voulez simplement un bouton « télécharger html en zip » rapide pour vos utilisateurs. Dans tous les cas, vous vous demandez probablement comment le faire sans écrire des millions de lignes de code d’E/S de fichiers.
@@ -235,8 +231,3 @@ N’hésitez pas à expérimenter — stockez les flux sur disque, dans le c
 *Texte alternatif de l’image :* **diagramme du flux de travail « enregistrer html en zip »**
 
 Si ce tutoriel vous a été utile, laissez un commentaire, partagez‑le avec un collègue, ou ajoutez une étoile au dépôt où vous conservez vos scripts utilitaires. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

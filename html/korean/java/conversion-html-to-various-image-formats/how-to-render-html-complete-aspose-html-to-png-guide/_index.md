@@ -29,10 +29,6 @@ title: HTML 렌더링 방법 – Aspose HTML을 PNG로 변환하는 완전 가�
 url: /ko/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 렌더링하는 방법 – Aspose HTML to PNG 완전 가이드
 
 HTML을 **렌더링**해서 깔끔한 이미지로 만들고 싶었지만 머리카락이 빠질 정도로 복잡하다고 생각한 적 있나요? 당신만 그런 것이 아닙니다. 웹 크롤러용 썸네일이 필요하든, 보고서를 위한 오프라인 스냅샷이 필요하든, 아니면 방대한 페이지를 PNG로 빠르게 변환하고 싶든, Aspose.HTML for Java 라이브러리를 사용하면 놀라울 정도로 쉽게 할 수 있습니다.
@@ -47,8 +43,6 @@ HTML을 **렌더링**해서 깔끔한 이미지로 만들고 싶었지만 머리
 - 선호하는 IDE 또는 간단한 텍스트 편집기 + 커맨드라인 빌드 도구
 
 추가 네이티브 라이브러리, Chrome headless 등은 필요 없으며, Aspose만으로 모든 작업을 수행합니다.
-
-![Aspose HTML for Java를 사용해 HTML을 PNG로 렌더링하는 흐름도](https://example.com/diagram.png "HTML을 PNG로 렌더링하는 흐름도")
 
 *이미지 대체 텍스트: Aspose HTML for Java를 사용해 HTML을 PNG로 렌더링하는 흐름도*
 
@@ -152,8 +146,3 @@ PNG가 생성되면 다음과 같은 작업을 할 수 있습니다:
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

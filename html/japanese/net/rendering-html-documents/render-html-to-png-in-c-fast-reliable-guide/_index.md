@@ -22,10 +22,6 @@ title: C#でHTMLをPNGにレンダリング – 速くて信頼できるガイ�
 url: /ja/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG にレンダリング – 完全 C# チュートリアル
 
 HTML を **PNG にレンダリング** したいと思ったことはありますか、しかしどのライブラリがピクセル単位で完璧な結果を提供するか分からなかったことはありませんか？ あなたは一人ではありません。多くの開発者がウェブページを静的画像に変換することに苦労しています—特にレポート、サムネイル、またはメールプレビュー用に出力が必要な場合です。  
@@ -229,8 +225,6 @@ namespace HtmlToPngDemo
 
 `dotnet run` を実行するとコンソールに成功が表示されます。`output.png` を開くと、`input.html` と同じビジュアルが正確に表現されているはずです。
 
-![render html to png example](https://example.com/render-html-to-png.png "Example of render html to png output")
-
 *画像の代替テキスト:* **render html to png example** – HTML ファイルから生成された PNG を示しています。
 
 ## よくある質問
@@ -253,8 +247,3 @@ C# で Aspose.Html を使用して **HTML を PNG にレンダリング** する
 次の課題に挑戦する準備はできましたか？ カスタム圧縮で JPEG にエクスポートしたり、印刷用グラフィック向けに動的 DPI 設定を試したりしてみてください。同じ API がこれらのシナリオにも対応できるので、画像レンダリングツールボックスをレベルアップする準備は整っています。
 
 コーディングを楽しんで、PNG が常に鮮明でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

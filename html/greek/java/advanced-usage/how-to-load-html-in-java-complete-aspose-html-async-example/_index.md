@@ -25,10 +25,6 @@ title: Πώς να φορτώσετε HTML σε Java – Πλήρες παράδ
 url: /el/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε HTML σε Java – Πλήρες Παράδειγμα Async με Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να φορτώσετε HTML** σε ένα πρόγραμμα Java χωρίς να εκκινήσετε έναν πλήρη περιηγητή; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να αξιολογήσουν ένα μικρό script—π.χ., μια async λειτουργία που φέρνει δεδομένα—μέσα σε ένα headless περιβάλλον. Τα καλά νέα; Με το Aspose.HTML μπορείτε να δημιουργήσετε ένα `HTMLDocument`, να του δώσετε μια συμβολοσειρά και να αφήσετε το ενσωματωμένο JavaScript να εκτελεστεί μέχρι το τέλος.  
@@ -249,8 +245,3 @@ document.getWindow().setConsole(new Console() {
 Δοκιμάστε αυτές τις ιδέες και θα δείτε πόσο ευέλικτη είναι η προσέγγιση. Έχετε κάποιο δικό σας twist; Αφήστε ένα σχόλιο παρακάτω—μας αρέσει να ακούμε πώς οι προγραμματιστές σπρώχνουν τα όρια.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

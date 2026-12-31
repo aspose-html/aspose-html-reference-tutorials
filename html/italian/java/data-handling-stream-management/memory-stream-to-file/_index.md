@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -63,10 +63,6 @@ title: Converti HTML in JPEG e salva lo stream di memoria su file usando Aspose.
 url: /it/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Convertire HTML in JPEG e salvare lo stream di memoria su file usando Aspose.HTML per Java
 
@@ -144,8 +140,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Passo 5: Scrivere lo stream su un file fisico
 Infine, usa `FileOutputStream` insieme a `Files.copy` per persistere i byte JPEG su disco come `output.jpg`. Questo passo è l'unico punto in cui il file system viene toccato.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Problemi comuni e soluzioni
 - **Errori Out‑Of‑Memory su HTML di grandi dimensioni** – Aumenta l'heap JVM (`-Xmx2g`) o passa a output diretto su file usando `FileStreamProvider`.  
 - **Font o CSS mancanti** – Assicurati che i file dei font siano accessibili nel classpath o specifica un `ResourceResolver` personalizzato.  
@@ -177,17 +171,11 @@ Ora hai imparato come **convert HTML to JPEG** usando Aspose.HTML per Java, catt
 **Testato con:** Aspose.HTML 23.12 for Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Gestione dei dati e stream in Aspose.HTML per Java](/html/java/data-handling-stream-management/)
 - [Convertire HTML in PNG con i Message Handlers di Aspose.HTML in Java](/html/java/configuring-environment/use-message-handlers/)
 - [Salvare documento HTML su file in Aspose.HTML per Java](/html/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

@@ -48,10 +48,6 @@ title: Převod HTML do PDF pomocí C# – Kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/convert-html-to-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF pomocí C# – Kompletní průvodce
 
 Pokud potřebujete **převést HTML do PDF** rychle, Aspose.HTML pro .NET to usnadňuje. V tomto tutoriálu také odpovíme na otázku **jak vykreslit HTML do PDF v C#** s plnou kontrolou nad možnostmi vykreslování, takže nebudete hádat.
@@ -250,8 +246,3 @@ Co dál? Zkuste přidat:
 - [Převod HTML do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Převod EPUB do PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Převod SVG do PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

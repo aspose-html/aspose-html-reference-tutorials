@@ -51,10 +51,6 @@ title: Ανάγνωση αρχείου markdown σε Python – Πλήρης ο�
 url: /el/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση αρχείου markdown σε Python – Πλήρης Οδηγός με Aspose.HTML
 
 Ποτέ χρειάστηκε να **διαβάσετε αρχείο markdown** από ένα script και να εξάγετε αυτόματα τον τίτλο; Δεν είστε οι μόνοι. Είτε χτίζετε έναν static‑site generator, έναν ελεγκτή τεκμηρίωσης, είτε απλώς ένα γρήγορο εργαλείο, η εξαγωγή του πρώτου `<h1>` μπορεί να σας εξοικονομήσει πολύ χειροκίνητη δουλειά.
@@ -86,7 +82,7 @@ url: /el/python/general/read-markdown-file-in-python-full-guide-with-aspose-html
 Πρώτα απ’ όλα: χρειάζεστε το πακέτο Aspose.HTML. Διανέμεται μέσω PyPI, οπότε μια εντολή `pip` αρκεί.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν χρησιμοποιείτε εικονικό περιβάλλον (συνιστάται ανεπιφύλακτα), ενεργοποιήστε το πριν τρέξετε την εντολή εγκατάστασης. Αυτό διατηρεί το global Python σας καθαρό.
@@ -268,8 +264,3 @@ First heading: My Awesome Project
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

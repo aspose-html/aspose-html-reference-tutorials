@@ -56,10 +56,6 @@ title: 在 Python 中将 HTML 转换为 Markdown 并保存 Markdown 文件
 url: /zh/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown 并在 Python 中保存 markdown 文件
 
 如果你需要 **将 HTML 转换为 markdown**，本指南提供了一个完整、可直接运行的解决方案。你将看到如何启用外部资源处理以及如何 **在不离开 Python 环境的情况下保存 markdown 文件**。无论是迁移博客、生成文档，还是构建静态站点流水线，下面的步骤都涵盖了整个 **html to markdown python** 工作流。
@@ -80,7 +76,7 @@ url: /zh/python/general/convert-html-to-markdown-and-save-markdown-file-in-pytho
 开始之前，请确保你具备：
 
 * 已安装 Python 3.8 或更高版本  
-* 能够访问互联网以下载 Aspose.HTML 包（`pip install aspose-html`）  
+* 能够访问互联网以下载 Aspose.HTML 包（`pip install aspose-html-net`）  
 * 一个待转换的 HTML 文件（例如 `sample.html`）  
 
 如果你计划处理大量文件，建议将代码封装为函数或 CLI 脚本——本教程为清晰起见，仅演示单个文件的转换。
@@ -92,7 +88,7 @@ url: /zh/python/general/convert-html-to-markdown-and-save-markdown-file-in-pytho
 转换 API 位于 `aspose.html` 包中。先安装一次，然后导入后续会使用的类。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -201,7 +197,6 @@ print(html_from_md[:200])
 
 祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南密切相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -209,8 +204,3 @@ print(html_from_md[:200])
 - [Convert HTML to Markdown – Step‑by‑Step Python Guide](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [Convert HTML to Markdown in Python – save HTML as Markdown with Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

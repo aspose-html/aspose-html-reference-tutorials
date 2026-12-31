@@ -24,10 +24,6 @@ title: Wie man HTML in Java lädt – Vergleich von XPath und CSS-Selektor
 url: /de/java/creating-managing-html-documents/how-to-load-html-in-java-compare-xpath-and-css-selector/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in Java lädt – Vergleich von XPath und CSS‑Selektor
 
 Haben Sie jemals **how to load html** in einer Java‑App benötigt, waren sich aber nicht sicher, welche Abfragemethode Sie wählen sollen? Sie sind nicht allein – die meisten Entwickler stoßen auf dieses Problem, wenn sie zum ersten Mal HTML‑Scraping oder DOM‑Manipulation angehen. Die gute Nachricht? Mit Aspose.HTML können Sie eine HTML‑Datei in einer einzigen Zeile laden und dann entscheiden, ob XPath oder ein CSS‑Selektor die saubersten Ergebnisse liefert.
@@ -175,8 +171,3 @@ public class QueryDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

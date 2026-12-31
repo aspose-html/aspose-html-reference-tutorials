@@ -34,10 +34,6 @@ title: Set license path aspose.html in Python – complete guide
 url: /python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set license path aspose.html in Python – complete guide
 
 If you need to **set license path aspose.html** for your Python project, this guide shows you exactly how to load the Aspose.HTML license file. You’ll avoid evaluation‑mode restrictions and unlock the full feature set of the **Aspose.HTML Python** SDK.
@@ -62,7 +58,7 @@ You can obtain a trial or full license from the [Aspose HTML for Python product 
 The SDK is distributed via PyPI. Run the following command in your terminal or command prompt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The command pulls the latest **Aspose HTML SDK** version, which includes the `License` class used later in the tutorial.
@@ -184,17 +180,10 @@ Feel free to experiment with different license locations and integrate the snipp
 
 ![set license path aspose.html example diagram](license_path_diagram.png)
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

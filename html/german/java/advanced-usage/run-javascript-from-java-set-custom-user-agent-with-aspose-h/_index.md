@@ -24,10 +24,6 @@ title: JavaScript aus Java ausführen – Benutzerdefinierten User‑Agent mit A
 url: /de/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript aus Java ausführen – Benutzerdefinierten User-Agent mit Aspose.HTML festlegen
 
 Haben Sie jemals **JavaScript aus Java ausführen** müssen, während Sie so tun, als wären Sie ein echter Browser? Vielleicht scrapen Sie eine Seite, die unbekannte Agenten blockiert, oder Sie möchten einfach ein Skript testen, ohne Chrome zu öffnen. In diesem Tutorial zeigen wir Ihnen genau, wie das geht, und wir behandeln außerdem **wie man den User-Agent festlegt**, sodass der entfernte Server denkt, er habe es mit einem normalen Desktop‑Browser zu tun.
@@ -238,8 +234,6 @@ Führen Sie sie aus, beobachten Sie die Konsole, und Sie haben erfolgreich **Jav
 
 ## ## Bildillustration
 
-![JavaScript aus Java ausführen – Beispiel für benutzerdefinierten User‑Agent](https://example.com/images/run-js-from-java.png "JavaScript aus Java ausführen – Beispiel für benutzerdefinierten User‑Agent")
-
 *Das Diagramm zeigt den Ablauf: Java → Aspose.HTML `Window` → JavaScript‑Ausführung → Ergebnis.*
 
 ---
@@ -258,8 +252,3 @@ Jedes dieser Themen baut auf dem hier gelegten Fundament auf: **JavaScript aus J
 ## ## Fazit
 
 Wir haben ein vollständiges, ausführbares Beispiel durchgearbeitet, das zeigt, wie Sie **JavaScript aus Java ausführen**, einen benutzerdefinierten User-Agent setzen und vollständig **Fenstereinstellungen konfigurieren**, um **Browser-Java**‑Verhalten zu simulieren. Der Ansatz ist leichtgewichtig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

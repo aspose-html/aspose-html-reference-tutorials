@@ -22,10 +22,6 @@ title: Aspose HTMLでPDFページサイズを設定する – 完全なJavaガ�
 url: /ja/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTMLでPDFページサイズを設定 – 完全なJavaガイド
 
 ライブのウェブページを印刷可能なドキュメントに変換するときに **PDFページサイズを設定** したことがありますか？ あなただけではありません—開発者はレポート、請求書、アーカイブ用に **ウェブページをPDFに変換** する際、余白、DPI、ページ寸法と常に格闘しています。
@@ -202,8 +198,3 @@ public class ConvertWithOptions {
 **aspose html to pdf** に関するさらなる質問や特定のエッジケースでのサポートが必要な場合は、コメントを残すか公式ドキュメントを参照してください。コーディングを楽しみながら、思い通りに PDF が描画されることを願っています！
 
 ![Set PDF page size illustration](set-pdf-page-size.png "PDFページサイズ設定例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

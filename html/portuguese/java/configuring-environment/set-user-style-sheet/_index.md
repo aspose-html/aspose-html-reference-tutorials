@@ -17,10 +17,6 @@ url: /pt/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF a partir de HTML – Definir Folha de Estilo do Usuário no Aspose.HTML para Java
 
 ## Introdução
@@ -152,13 +148,6 @@ A: Sim, Aspose.HTML suporta conversão para XPS, TIFF, PNG, JPEG e mais usando a
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-04-05  
+**Testado com:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  

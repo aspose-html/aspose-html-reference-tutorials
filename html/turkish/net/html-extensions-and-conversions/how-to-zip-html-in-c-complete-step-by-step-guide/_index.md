@@ -25,10 +25,6 @@ title: C#'ta HTML Nasıl Sıkıştırılır – Tam Adım Adım Rehber
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML Nasıl Ziplenir – Tam Adım‑Adım Kılavuz
 
 C# uygulamanızdan dış sıkıştırma araçları kullanmadan **HTML nasıl ziplenir** diye hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir HTML dosyasını varlıkları (CSS, görseller, betikler) ile tek bir arşivde paketlemesi gerektiğinde bir engelle karşılaşıyor.  
@@ -236,8 +232,3 @@ C#'ta **HTML nasıl ziplenir** sorusunu baştan sona ele aldık; **HTML'i zip ol
 Artık bu deseni web API'lerine, masaüstü yardımcı programlarına ya da dokümantasyonu çevrim dışı paketlemek için otomatikleştirilmiş derleme hatlarına entegre edebilirsiniz. Daha ileri gitmek ister misiniz? ZIP'e şifreleme ekleyebilir ya da birden fazla HTML sayfasını tek bir arşivde birleştirerek e‑kitap oluşturabilirsiniz.
 
 HTML zipleme, köşe durumları veya diğer .NET kütüphaneleriyle entegrasyon hakkında daha fazla sorunuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

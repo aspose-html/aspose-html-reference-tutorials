@@ -53,10 +53,6 @@ title: Comment utiliser CSS en Java – Charger le HTML, compter les liens et é
 url: /fr/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser CSS en Java – Charger du HTML, compter les liens et évaluer XPath
 
 Vous vous êtes déjà demandé **comment utiliser les sélecteurs CSS** lors du traitement d'un fichier HTML en Java ? Peut‑être que vous construisez un web‑crawler, un scraper, ou que vous avez simplement besoin d’auditer un site statique. Bonne nouvelle ? Vous n’avez pas besoin d’écrire un analyseur personnalisé à partir de zéro—les bibliothèques modernes vous permettent de combiner les sélecteurs CSS4 avec les expressions XPath 3.1 dans un flux de travail unique et propre.
@@ -264,8 +260,6 @@ Prêt à expérimenter ? Essayez de remplacer le sélecteur CSS par `section a
 
 Si vous avez trouvé ce guide utile, n’hésitez pas à le partager, à mettre une étoile au dépôt, ou à laisser un commentaire avec vos propres cas d’utilisation. Bon codage !
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
 ## Que devriez‑vous apprendre ensuite ?
@@ -275,8 +269,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Comment modifier le CSS - Édition avancée de CSS externe avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Comment modifier l’arbre du document HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

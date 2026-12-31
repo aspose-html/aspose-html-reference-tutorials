@@ -31,10 +31,6 @@ title: HTML लोडिंग के लिए ResourceHandlingOptions इं�
 url: /hi/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML लोडिंग के लिए ResourceHandlingOptions इंस्टेंस बनाएं
 
 क्या आपने कभी सोचा है कि **ResourceHandlingOptions इंस्टेंस** कैसे बनाएं ताकि एक बड़ी HTML पेज आपके पार्सर को ओवरलोड न कर दे? आप अकेले नहीं हैं—नेस्टेड स्क्रिप्ट्स, फ्रेम्स, या इंक्लूड्स वाले बड़े दस्तावेज़ एक साधारण स्क्रैप को जल्दी ही दुःस्वप्न बना सकते हैं।  
@@ -171,8 +167,3 @@ if __name__ == "__main__":
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

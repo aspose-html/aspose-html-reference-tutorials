@@ -23,10 +23,6 @@ title: Vytvořte PNG z HTML – Kompletní průvodce C#
 url: /cs/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z HTML – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit PNG z HTML**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. V mnoha scénářích web‑na‑desktop — například náhledy e‑mailů, snímky zpráv nebo předběžné náhledy PDF — převod HTML stránky na PNG obrázek je běžný, ale překvapivě obtížný úkol.  
@@ -170,8 +166,6 @@ A: Vzdálená písma se stáhnou automaticky, pokud máte přístup k internetu.
 
 ---
 
-![Diagram znázorňující tok od HTML souboru → Aspose.HTML renderovací engine → PNG výstup](https://example.com/placeholder.png "Diagram pracovního postupu Vytvoření PNG z HTML")
-
 *Text alternativního obrázku:* **Diagram pracovního postupu Vytvoření PNG z HTML**
 
 ---
@@ -189,8 +183,3 @@ Vyzkoušejte to – změňte šířku, pohrávejte si s DPI nebo zkuste tmavé p
 * Použít přístup `ImageDevice` pro generování náhledů pro galerii.
 
 Pokud něco není jasné, zanechte komentář níže. Šťastné kódování a užívejte si převod HTML do krásných PNG!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

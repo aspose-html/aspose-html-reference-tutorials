@@ -25,10 +25,6 @@ title: Kör JavaScript i Java – Kör JS från HTML
 url: /sv/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör JavaScript i Java – Kör JS från HTML
 
 Har du någonsin undrat hur man **utför JavaScript i Java** utan att starta en webbläsare? Du är inte ensam. Många utvecklare behöver köra ett litet skript som finns i en HTML‑fil—kanske för att beräkna ett värde, validera data, eller helt enkelt hämta en variabel till sin Java‑logik.  
@@ -254,8 +250,3 @@ Om du är nyfiken på nästa steg, prova:
 - Kombinera denna teknik med Selenium för huvudlös UI‑testning där du behöver inspektera beräknade värden.
 
 Ge det ett försök, justera kodsnuttarna, och låt JavaScript‑motorn göra det tunga lyftet medan din Java‑kod förblir ren och typ‑säker. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

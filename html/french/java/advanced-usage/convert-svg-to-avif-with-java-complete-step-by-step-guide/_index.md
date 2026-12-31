@@ -65,10 +65,6 @@ title: Convertir SVG en AVIF avec Java – Guide complet étape par étape
 url: /fr/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir SVG en AVIF avec Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **convertir SVG en AVIF** mais vous ne saviez pas quelle bibliothèque Java ferait le travail lourd ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils essaient de servir des images nettes et modernes sur le web. La bonne nouvelle ? Avec Aspose.HTML for Java, vous pouvez transformer un graphique vectoriel SVG en un petit fichier AVIF en quelques lignes de code.
@@ -233,8 +229,6 @@ public class SvgToAvif {
 
 > **Remarque :** La classe effectue les deux conversions séquentiellement, écrasant le même `logo.avif`. Dans un script réel, vous écririez probablement vers des noms de fichiers différents (par ex., `logo_lossy.avif` et `logo_lossless.avif`).
 
-![diagramme du flux de conversion svg en avif](https://example.com/convert-svg-to-avif.png "Diagramme montrant le processus de conversion svg en avif depuis la source SVG jusqu'à la sortie AVIF")
-
 *Texte alternatif : « diagramme du flux de conversion svg en avif illustrant le SVG source, les étapes de conversion Aspose.HTML, et la sortie AVIF. »*
 
 ## Questions fréquentes et cas particuliers
@@ -272,8 +266,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [svg to png java – Convertir SVG en image avec Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Comment convertir SVG en XPS avec Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Convertir html en webp – Guide complet Java avec Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

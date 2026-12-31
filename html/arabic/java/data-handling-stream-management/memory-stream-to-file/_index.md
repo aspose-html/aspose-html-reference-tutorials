@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -62,10 +62,6 @@ title: تحويل HTML إلى JPEG وحفظ Memory Stream إلى ملف باست
 url: /ar/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل HTML إلى JPEG وحفظ تدفق الذاكرة إلى ملف باستخدام Aspose.HTML للـ Java
 
@@ -143,8 +139,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### الخطوة 5: كتابة التدفق إلى ملف فعلي
 أخيرًا، استخدم `FileOutputStream` مع `Files.copy` لحفظ بايتات JPEG إلى القرص كـ `output.jpg`. هذه الخطوة هي الوحيدة التي يتم فيها التفاعل مع نظام الملفات.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## المشكلات الشائعة والحلول
 - أخطاء نفاد الذاكرة (Out‑Of‑Memory) عند HTML كبير — زد حجم كومة JVM (`-Xmx2g`) أو انتقل إلى إخراج مباشر إلى ملف باستخدام `FileStreamProvider`.  
 - خطوط أو CSS مفقودة — تأكد من أن ملفات الخطوط متاحة على مسار الفئة أو حدد `ResourceResolver` مخصص.  
@@ -172,22 +166,15 @@ CODE_BLOCK_PLACEHOLDER_6_END
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**آخر تحديث:** 2026-06-19  
+**تم الاختبار مع:** Aspose.HTML 23.12 for Java  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 
 - [إدارة البيانات وتدفقات الذاكرة في Aspose.HTML للـ Java](/html/java/data-handling-stream-management/)
 - [تحويل HTML إلى PNG باستخدام معالجات الرسائل Aspose.HTML في Java](/html/java/configuring-environment/use-message-handlers/)
 - [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

@@ -24,10 +24,6 @@ title: HTML konvertálása PNG-re Java‑ban – Teljes lépésről‑lépésre 
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PNG‑re – Teljes Java útmutató
 
 Volt már szükséged **HTML PNG‑re konvertálására**, de nem tudtad, melyik könyvtár adja a pixel‑pontos eredményt? Nem vagy egyedül. Sok fejlesztő küzd azzal, hogy egy weboldalt képpé rendereljen, amely pontosan úgy néz ki, mint a böngészőben – különösen, ha külső erőforrások, például betűtípusok vagy hirdetések befolyásolhatják a kimenetet.
@@ -211,10 +207,3 @@ Mindezt lefedtük, ami a **HTML PNG‑re konvertálásához** szükséges az Asp
 A következő lépésben felfedezheted a **weboldal képpé renderelését** más formátumokban (JPEG, BMP) a `ImageConversionOptions` `setFormat` tulajdonságának cseréjével, vagy PDF generálásba mélyedhetsz ugyanazzal a könyvtárral. Akárhogy is, most már szilárd alapokkal rendelkezel a programozott képrendereléshez Java‑ban.
 
 Boldog kódolást, és nyugodtan kísérletezz – néha a legjobb eredmény a sandbox méreteinek vagy a DPI beállításának finomhangolásából származik. Ha elakadsz, írj egy megjegyzést alább; szívesen segítek!
-
-![HTML konvertálása PNG példája](https://example.com/placeholder-image.png "HTML konvertálása PNG eredménye")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

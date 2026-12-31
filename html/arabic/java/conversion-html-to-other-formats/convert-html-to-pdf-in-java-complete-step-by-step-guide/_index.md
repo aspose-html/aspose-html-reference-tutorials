@@ -74,10 +74,6 @@ title: كيفية تحويل HTML إلى PDF بحجم صفحة PDF مخصص في
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PDF بحجم صفحة PDF مخصص في Java
 
 هل احتجت يومًا إلى **تحويل HTML إلى PDF بحجم صفحة PDF مخصص** لكن لم تكن متأكدًا أي مكتبة ستعطيك نتيجة نظيفة وجاهزة للطباعة؟ لست وحدك. العديد من مطوري Java يحدقون في صفحة مُعرضة في المتصفح ويتساءلون كيف يحولون تلك العلامات إلى مستند قابل للنقل دون فقدان تنسيق CSS.
@@ -290,11 +286,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - [تحويل HTML إلى PDF Java – إعداد البيئة في Aspose.HTML](/html/java/configuring-environment/)
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية تحويل HTML إلى PDF Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -69,10 +68,6 @@ title: كيفية ضبط ترخيص Aspose – دليل بايثون الكام�
 url: /ar/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط ترخيص Aspose – دليل Python كامل
 
 هل تساءلت يومًا **كيف تقوم بضبط ترخيص Aspose** لمشروع Python الخاص بك دون مواجهة حدود التقييم؟ لست وحدك. يواجه العديد من المطورين عائقًا عندما تظهر رسالة التقييم الأولى، والحل في الواقع بسيط جدًا بمجرد معرفة الخطوات الصحيحة.
@@ -83,7 +78,7 @@ url: /ar/python/general/how-to-set-aspose-license-complete-python-guide/
 
 قبل أن نبدأ، تأكد من وجود ما يلي:
 
-- **Aspose.HTML for Python via .NET** مثبت (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET** مثبت (`pip install aspose-html-net`).
 - ملف ترخيص **Aspose.HTML .NET** صالح (`Aspose.HTML.Python.via.NET.lic`).
 - بيئة تشغيل .NET متوافقة مع الحزمة (عادةً .NET 6+ على Windows أو macOS أو Linux).
 - معرفة أساسية بـ Python وبيئة تطوير أو محرر من اختيارك.
@@ -198,8 +193,3 @@ print("PDF generated without watermarks.")
 - [تطبيق ترخيص Metered في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [كيفية استخدام Aspose لتصوير HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية ضبط مهلة Timeout في Aspose.HTML لخدمة Java Runtime](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

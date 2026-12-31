@@ -18,10 +18,6 @@ title: 取得 HTML 標題 Java – 以螢幕寬度在沙盒中渲染頁面
 url: /zh-hant/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 HTML 標題 Java – 在 Sandbox 中以螢幕寬度渲染頁面
 
 是否曾需要 **取得 HTML 標題 Java**，卻不確定如何避免網路意外或渲染不一致的情況？你並不孤單。在許多自動化專案中，頁面標題往往是第一個要取得的資料，但要可靠地抓取它卻可能是個頭痛問題——尤其是當頁面依賴特定的視口大小時。  
@@ -165,10 +161,3 @@ Selenium 驅動真實瀏覽器，較為笨重且較難 sandbox。Aspose.HTML 離
 我們示範了如何透過建立 **設定螢幕寬度 Java** 的 sandbox，載入遠端頁面，然後以單一方法呼叫 **擷取頁面標題 Java**，可靠地 **取得 HTML 標題 Java**。此範例完整、即開即用，說明了控制視口對於確定性結果的重要性。  
 
 試著執行、調整螢幕尺寸，觀察不同斷點下標題的變化。熟悉後，你可以將此模式延伸至擷取 meta description、Open Graph 標籤，甚至整段 DOM。祝開發順利，願你的標題永遠正確！
-
-![取得 HTML 標題 Java 範例輸出](https://example.com/images/get-html-title-java.png "取得 HTML 標題 Java – 顯示擷取到的標題之主控台輸出")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

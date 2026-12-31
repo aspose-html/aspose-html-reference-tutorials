@@ -68,10 +68,6 @@ title: HTML-String in C# laden – vollständige Anleitung mit benutzerdefiniert
 url: /de/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-String in C# laden – vollständige Anleitung mit benutzerdefiniertem Handler
 
 Wenn Sie **HTML-String laden** in einer C#‑Anwendung müssen, zeigt Ihnen dieses Tutorial genau, wie Sie das tun und wie Sie einen **benutzerdefinierten Handler** für die Ressourcenverwaltung **erstellen**. Sie lernen außerdem **wie man htmldocument speichert** mit **benutzerdefinierter Ressourcenverwaltung**, sodass jedes Bild, jede CSS‑Datei oder jedes Skript genau dort geschrieben wird, wo Sie es wünschen.
@@ -327,8 +323,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML in C# speichert – Vollständige Anleitung mit benutzerdefiniertem Ressourcen‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML aus String in C# erstellen – Leitfaden für benutzerdefinierten Ressourcen‑Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Wie man HTML in C# zippt – HTML in Zip speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

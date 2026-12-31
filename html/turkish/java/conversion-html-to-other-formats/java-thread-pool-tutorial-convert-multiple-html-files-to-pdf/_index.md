@@ -25,10 +25,6 @@ title: java iş parçacığı havuzu öğreticisi – Birden Çok HTML Dosyasın
 url: /tr/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java thread pool tutorial – Paralel HTML‑to‑PDF Dönüşümü
 
 Bir düzine HTML raporunun PDF'ye dönüşmesini beklediği bir durumda **java thread pool tutorial** tarzı dönüşümleri nasıl hızlandırabileceğinizi hiç merak ettiniz mi? Yalnız değilsiniz. Birçok back‑office hattında, HTML'yi PDF'ye tek tek dönüştürmek yeterli olmuyor—özellikle bir fatura veya gösterge tablosu topluluğu için *convert html to pdf* yapmanız gerektiğinde.
@@ -54,8 +50,6 @@ Bir düzine HTML raporunun PDF'ye dönüşmesini beklediği bir durumda **java t
 - İyi bir IDE (IntelliJ IDEA, Eclipse, VS Code…) – `main` metodunu çalıştırmanıza olanak tanıyan herhangi bir şey.
 
 Hepsi bu. Ek sunucular, Docker hileleri yok. Sadece saf Java ve sağlam bir **java thread pool tutorial** temeli.
-
-![java thread pool tutorial diyagramı](https://example.com/thread-pool-diagram.png "java thread pool tutorial – paralel dönüşüm akışının görsel özeti")
 
 *Alt metin: birden çok HTML dosyasını eşzamanlı işleyen bir java thread pool tutorial'ı gösteren diyagram.*
 
@@ -182,8 +176,3 @@ Bu, *multiple html to pdf* dosyalarını paralel olarak dönüştürmek için sa
 Bu fikirlerle denemeler yapmaktan çekinmeyin ve **java thread pool tutorial**'ı kendi belge‑işleme hizmetlerinizde yeniden kullanılabilir bir yapı taşı haline getirin.
 
 Kodlamanın tadını çıkarın! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

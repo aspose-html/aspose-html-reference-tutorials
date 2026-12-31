@@ -25,10 +25,6 @@ title: Modifier le texte h1 dans un MHTML avec Java – Guide complet étape par
 url: /fr/java/editing-html-documents/change-h1-text-in-mhtml-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le texte h1 dans un MHTML avec Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **modifier le texte h1** à l'intérieur d'un fichier MHTML mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils essaient d'ajuster des pages web archivées. Dans ce tutoriel, vous verrez exactement comment charger un document MHTML, modifier l'élément `<h1>`, et enregistrer le résultat, le tout en quelques lignes de Java avec Aspose.HTML. Nous profiterons également pour jeter un œil à la façon de **convertir MHTML en HTML** et **modifier le DOM HTML** pour d'autres cas d'utilisation.
@@ -204,15 +200,8 @@ Aspose.HTML vous fournit un DOM complet similaire à celui des navigateurs, plus
 
 ## Vue d'ensemble visuelle
 
-![exemple de modification du texte h1](https://example.com/images/change-h1-text.png "Diagramme montrant avant/après du texte h1 dans un MHTML")
-
 *Texte alternatif de l'image : exemple de modification du texte h1* – cette image illustre le titre avant et après l'exécution du code Java.
 
 ## Conclusion
 
 Vous savez maintenant comment **modifier le texte h1** à l'intérieur d'une archive MHTML, comment **convertir le MHTML en
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

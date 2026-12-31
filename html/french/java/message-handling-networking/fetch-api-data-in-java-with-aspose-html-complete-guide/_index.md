@@ -47,10 +47,6 @@ title: Récupérer les données d'API en Java avec Aspose.HTML - Guide complet
 url: /fr/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # récupérer des données d'API en Java avec Aspose.HTML – Guide complet
 
 Vous êtes‑vous déjà demandé comment **fetch api data** en Java sans quitter le confort de votre IDE ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent appeler un service distant depuis une page HTML rendue par Aspose.HTML puis récupérer le résultat dans Java.  
@@ -106,8 +102,6 @@ Tout d'abord, créez un fichier HTML minimal qui hébergera la fonction async. V
 ```
 
 Enregistrez ce fichier à un endroit accessible, par ex., `C:/temp/async-page.html`. Le chemin sera utilisé dans le code Java.
-
-![exemple de récupération de données d'API](https://example.com/fetch-api-data.png "exemple de récupération de données d'API")
 
 *Texte alternatif de l'image : exemple de récupération de données d'API affichant une sortie console des étoiles GitHub.*
 
@@ -275,8 +269,3 @@ Chacune de ces étapes repose sur les mêmes idées de base : **execute async 
 - [Comment exécuter JavaScript en Java – Guide complet](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Ajouter un élément au corps avec Aspose.HTML pour Java en utilisant un observateur de mutation DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Comment définir un délai d'attente – Gérer le délai d'attente réseau dans Aspose.HTML pour Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

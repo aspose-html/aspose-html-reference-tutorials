@@ -20,10 +20,6 @@ title: HTMLからPNGを作成 – スレッドプールを使用した高速バ�
 url: /ja/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から PNG を作成 – スレッドプールを使用した高速バッチ変換
 
 **HTML から PNG を作成**したいが、処理が非常に遅いと感じたことはありませんか？ あなただけではありません—開発者は多数のページをラスタライズする際に壁にぶつかりがちです。 良いニュースは、数行の Java と強力な Aspose.HTML ライブラリを使えば、**HTML を PNG に変換**を並列で実行でき、**変換速度を大幅に向上**させ、**HTML ファイルをバッチ変換**できることです。 カスタムの画像処理エンジンを書く必要はありません。
@@ -225,8 +221,3 @@ Aspose.HTML はベースフォルダがアクセス可能であれば相対 URL 
 Happy coding, and may your conversions always finish before your coffee gets cold! 
 
 ![HTML から PNG を作成するイラスト](image.png "HTML から PNG を作成するための並列変換パイプラインを示す図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PNG dari HTML dengan Aspose.Html – Panduan Langkah demi Langkah
 url: /id/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari HTML dengan Aspose.Html – Panduan Lengkap
 
 Pernah perlu **membuat PNG dari HTML** tetapi tidak yakin pustaka mana yang dapat menangani grafis vektor, antialiasing, dan ukuran khusus? Anda tidak sendirian. Banyak pengembang menemui kendala saat mencoba mengubah halaman web menjadi bitmap untuk thumbnail email, laporan, atau pratinjau media sosial.  
@@ -202,8 +198,3 @@ Silakan bereksperimen—mungkin tambahkan watermark, atau gabungkan beberapa hal
 Selamat coding, dan nikmati mengubah halaman web Anda menjadi PNG yang tajam!  
 
 ![Contoh Membuat PNG dari HTML](/images/create-png-from-html.png "contoh png dari html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML�
 url: /sv/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konfigurerar HTML‑resurshantering i Python och laddar ett HTML‑dokument
 
 Om du behöver **configure HTML resource handling** medan du arbetar med HTML‑filer i Python, visar den här guiden exakt hur. Du får också lära dig det bästa sättet att **load HTML document python** med Aspose.HTML för Python‑biblioteket, så att du kan bearbeta nästlade resurser säkert och effektivt.
@@ -48,7 +44,7 @@ Att bearbeta HTML innebär ofta externa resurser såsom bilder, CSS‑ eller Jav
 Innan du börjar, se till att du har:
 
 - Python 3.8 eller nyare installerat.
-- `aspose.html`‑paketet (installera med `pip install aspose-html`).
+- `aspose.html`‑paketet (installera med `pip install aspose-html-net`).
 - En inmatnings‑HTML‑fil placerad i en känd katalog (t.ex. `YOUR_DIRECTORY/input.html`).
 
 Dessa förutsättningar säkerställer att koden körs utan ytterligare konfiguration.
@@ -171,7 +167,7 @@ Dessa variationer låter dig finjustera **configure html resource handling** fö
 
 ## Felsökningschecklista
 
-- **ImportError** – Verifiera att `aspose-html` är installerat (`pip install aspose-html`).
+- **ImportError** – Verifiera att `aspose-html` är installerat (`pip install aspose-html-net`).
 - **FileNotFoundError** – Dubbelkolla att `input_path` pekar på en befintlig fil.
 - **Unexpected resource loss** – Om resurser försvinner, öka `max_handling_depth` eller aktivera specifika `handle_*`‑flaggor.
 - **Performance concerns** – Sänk djupet eller inaktivera onödiga hanterare (t.ex. JavaScript) för att snabba upp bearbetningen.
@@ -191,8 +187,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Hur man renderar HTML – Komplett guide med anpassad resurshanterare](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Skapa HTML‑dokument med Aspose.HTML – Steg‑för‑steg‑guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Skapa HTML från sträng i C# – Guide för anpassad resurshanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

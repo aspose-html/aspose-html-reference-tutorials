@@ -34,10 +34,6 @@ title: Πώς να αποθηκεύσετε HTML ως ZIP με το Aspose.HTML 
 url: /el/net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε HTML ως ZIP με Aspose.HTML σε C#
 
 Αν χρειάζεστε να **αποθηκεύσετε HTML ως ZIP** σε μια εφαρμογή .NET, αυτός ο οδηγός σας καθοδηγεί μέσα από μια πλήρη, εν‑μνήμη λύση χρησιμοποιώντας το Aspose.HTML. Είτε δημιουργείτε μια υπηρεσία web‑to‑PDF, αρχειοθετείτε πρότυπα email, είτε προετοιμάζετε στατικά αρχεία για λήψη, θα δείτε ακριβώς πώς να **μετατρέψετε HTML σε ZIP** χωρίς να γράψετε προσωρινά αρχεία στο δίσκο.
@@ -224,8 +220,3 @@ class Program
 - [Πώς να Αποθηκεύσετε HTML σε C# – Προσαρμοσμένοι Διαχειριστές Πόρων & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [Αποθήκευση HTML σε ZIP σε C# – Πλήρες Παράδειγμα Εν‑Μνήμης](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Πώς να Συμπιέσετε HTML σε C# – Πλήρης Οδηγός Βήμα‑Βήμα](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

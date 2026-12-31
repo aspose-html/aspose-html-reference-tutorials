@@ -24,10 +24,6 @@ title: Aspose.Html के साथ HTML को स्टाइल कैसे 
 url: /hi/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Html के साथ HTML को स्टाइल करना – C# में फ़ॉन्ट स्टाइल सेट करना
 
 क्या आप कभी सोचते रहे हैं **HTML को प्रोग्रामेटिकली कैसे स्टाइल करें** बिना किसी CSS फ़ाइल को छुए? शायद आप एक रिपोर्टिंग इंजन बना रहे हैं जो तुरंत HTML उत्पन्न करता है, या आपको दर्जनों जेनरेटेड पेजों में कॉरपोरेट लुक‑एंड‑फ़ील लागू करनी है। किसी भी स्थिति में, आप **HTML दस्तावेज़ लोड करने**, उसकी उपस्थिति को बदलने, और परिणाम को सहेजने का भरोसेमंद तरीका चाहते हैं—सभी C# से।
@@ -142,8 +138,6 @@ htmlDoc.Save(outputPath);
 
 किसी भी ब्राउज़र में `styled.html` खोलें। आपको सभी टेक्स्ट **बोल्ड और इटैलिक** दिखना चाहिए (जब तक अधिक विशिष्ट CSS द्वारा ओवरराइड न किया गया हो)। यदि आपने `h1` के लिए नियम जोड़ा है, तो केवल वही हेडिंग्स संयुक्त स्टाइल दिखाएंगे।
 
-![HTML को स्टाइल करने का उदाहरण](https://example.com/placeholder.png "HTML को स्टाइल करने का उदाहरण")
-
 *इमेज़ का alt टेक्स्ट मुख्य कीवर्ड को SEO के लिए शामिल करता है।*
 
 ## पूर्ण कार्यशील उदाहरण
@@ -230,8 +224,3 @@ defaultStyleSheet.FontFamily = "MyFont";
 बिल्कुल प्रयोग करें—शायद आप एक कॉरपोरेट लोगो जोड़ें, वॉटरमार्क इन्जेक्ट करें, या फ़ॉन्ट बदलें। संभावनाएँ अनंत हैं, और API इसे सभी को आसान बनाता है।
 
 कोई सवाल या कूल यूज़‑केस है? नीचे कमेंट करें, और बातचीत जारी रखें। स्टाइलिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

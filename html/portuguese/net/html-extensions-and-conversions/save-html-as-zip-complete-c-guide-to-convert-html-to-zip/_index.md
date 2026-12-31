@@ -24,10 +24,6 @@ title: Salvar HTML como ZIP – Guia Completo em C# para Converter HTML em ZIP
 url: /pt/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar HTML como ZIP – Guia Completo em C# para Converter HTML em ZIP
 
 Já precisou **salvar HTML como ZIP** mas não sabia quais chamadas de API encadear? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando querem agrupar uma página HTML com seu CSS, imagens e fontes em um único arquivo—especialmente quando desejam que tudo permaneça na memória até decidirem o que fazer com ele.
@@ -234,10 +230,3 @@ Acabamos de mostrar como **salvar HTML como ZIP** usando Aspose.HTML, um **manip
 Sinta‑se à vontade para experimentar: troque `MemoryStream` por um stream de armazenamento em nuvem, adicione proteção por senha ou processe em lote dezenas de páginas em paralelo. O padrão central—carregar, manipular, configurar, salvar—permanece o mesmo, tornando este bloco de construção reutilizável para qualquer solução .NET que precise **renderizar HTML em ZIP** ou **criar ZIP a partir de HTML**.
 
 Tem mais perguntas sobre manipulação de recursos personalizada ou outros recursos do Aspose.HTML? Deixe um comentário abaixo e boa codificação!  
-
-![Diagrama mostrando o fluxo da fonte HTML para o arquivo ZIP em memória](placeholder.png "exemplo de salvar html como zip")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

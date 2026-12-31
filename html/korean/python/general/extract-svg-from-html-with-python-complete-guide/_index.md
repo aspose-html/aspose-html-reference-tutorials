@@ -29,10 +29,6 @@ title: Python으로 HTML에서 SVG 추출하기 – 완전 가이드
 url: /ko/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 HTML에서 SVG 추출 – 완전 가이드
 
 HTML에서 **SVG를 추출**하려고 직접 마크업을 복사해 본 적 있나요? 혼자가 아닙니다—개발자들은 재사용, 보고서 작성, 디자인 수정 등을 위해 웹 페이지에서 벡터 그래픽을 꺼내야 할 때가 많습니다. 좋은 소식은 몇 줄의 Python 코드와 Aspose.HTML 라이브러리만 있으면 전체 과정을 자동화하고, **SVG를 파일로 저장**하며, 각 그래픽을 독립적인 문서로 취급할 수 있다는 것입니다.
@@ -44,7 +40,7 @@ HTML에서 **SVG를 추출**하려고 직접 마크업을 복사해 본 적 있�
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8+ 설치 (최근 버전이면 모두 OK).
-- `aspose.html` 패키지. `pip install aspose-html` 로 설치합니다.
+- `aspose.html` 패키지. `pip install aspose-html-net` 로 설치합니다.
 - 추출하려는 SVG 그래픽이 포함된 HTML 파일의 로컬 복사본.
 - Python에 대한 기본적인 이해—특별한 지식은 필요 없으며, 스크립트를 실행할 수 있으면 됩니다.
 
@@ -204,8 +200,6 @@ All SVG files have been extracted successfully.
 
 아래는 데이터 흐름을 보여주는 간단한 다이어그램입니다—소스 HTML 파일에서 개별 SVG 파일이 디스크에 저장되는 과정입니다.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "HTML에서 SVG 추출 워크플로우")
-
 *Alt text: Python과 Aspose.HTML을 사용해 HTML에서 SVG를 추출하는 과정을 보여주는 다이어그램.*
 
 ## 솔루션 확장하기
@@ -231,8 +225,3 @@ All SVG files have been extracted successfully.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

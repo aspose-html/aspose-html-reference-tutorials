@@ -34,10 +34,6 @@ title: Python을 사용한 HTML을 PDF로 변환하는 튜토리얼 수행 방�
 url: /ko/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용한 html to pdf 튜토리얼 수행 방법
 
 If you need an **html to pdf tutorial**, this guide shows you exactly how to generate a PDF from HTML with just a few lines of Python code. Whether you are automating report creation or exporting web content for offline reading, the Aspose.HTML library makes the conversion painless.
@@ -65,7 +61,7 @@ Before you start, make sure you have:
 Open a terminal and run the following command:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The `aspose-html` wheel bundles the native libraries needed for high‑quality rendering, so no additional system dependencies are required.
@@ -129,8 +125,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 Open `output.pdf` with any PDF viewer. The document should look identical to the original HTML page, including fonts, images, and basic CSS styling.
 
 `output.pdf`를 PDF 뷰어로 열어보세요. 문서는 글꼴, 이미지 및 기본 CSS 스타일을 포함해 원본 HTML 페이지와 동일하게 보여야 합니다.
-
-![Generated PDF preview](https://example.com/images/pdf-preview.png "Screenshot of generated PDF from HTML using Python"){: .center-image alt="Python을 사용해 HTML에서 생성된 PDF 스크린샷"}
 
 ## 단계 4: 변환 맞춤 설정 (선택 사항)
 
@@ -285,8 +279,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.HTML를 사용한 HTML to PDF 변환 – 전체 단계별 가이드](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Aspose.HTML를 사용한 HTML to PDF 변환 – 전체 조작 가이드](/html/english/)
 - [HTML to PDF Java 변환 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

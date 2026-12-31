@@ -24,10 +24,6 @@ title: HTML'den PDF Oluşturma – Geliştiriciler İçin Adım Adım Kılavuz
 url: /tr/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF Oluştur – Tam C# Öğreticisi
 
 HTML'den PDF oluşturmanız gerektiğinde ama hangi API çağrılarını kullanacağınızdan emin olmadığınız oldu mu? Yalnız değilsiniz. Raporlama panosu, fatura oluşturucu ya da statik site dışa aktarımı gibi şeyler inşa ediyor olun, HTML'yi PDF'ye dönüştürmek modern web‑odaklı uygulamalar için sık bir gereksinimdir.
@@ -199,8 +195,3 @@ Farklı seçeneklerle denemeler yapmaktan çekinmeyin – belki arşivleme amaç
 ---
 
 *İyi kodlamalar! Herhangi bir tuhaflıkla karşılaşırsanız, aşağıya yorum bırakın ya da kütüphanenin GitHub sorun sayfasına göz atın. Topluluk, **html to pdf conversion** sürecini daha da sorunsuz hâle getiren ipuçlarını paylaşmakta çok yardımcıdır.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

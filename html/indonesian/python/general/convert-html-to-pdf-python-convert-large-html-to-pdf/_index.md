@@ -47,10 +47,6 @@ title: Konversi HTML ke PDF Python – Konversi HTML Besar ke PDF
 url: /id/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to pdf python – panduan lengkap
 
 Jika Anda perlu **convert html to pdf python** untuk laporan web atau faktur, panduan ini menunjukkan cara melakukannya dengan Aspose.HTML. Ketika dokumen sumber berisi banyak sumber daya bersarang, Anda juga akan belajar cara **convert large html to pdf** tanpa menghabiskan memori atau mencapai batas rekursi.
@@ -61,7 +57,7 @@ Di bagian berikut Anda akan melihat skrip lengkap yang dapat dijalankan, memaham
 
 - Python 3.8 atau yang lebih baru terpasang  
 - Lisensi Aspose.HTML for Python yang aktif (atau percobaan gratis)  
-- Paket `aspose-html` terpasang (`pip install aspose-html`)  
+- Paket `aspose-html` terpasang (`pip install aspose-html-net`)  
 - Folder yang berisi file HTML yang ingin Anda konversi (misalnya, `big.html`)  
 
 Persyaratan ini memastikan kode berjalan di Windows, macOS, atau Linux tanpa konfigurasi tambahan.
@@ -72,7 +68,7 @@ Pertama, instal pustaka dan impor kelas yang melakukan konversi serta penanganan
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -265,8 +261,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Convert HTML to PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

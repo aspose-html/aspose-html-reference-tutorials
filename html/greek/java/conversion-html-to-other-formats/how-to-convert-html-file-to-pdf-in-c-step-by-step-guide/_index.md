@@ -57,10 +57,6 @@ title: Πώς να μετατρέψετε αρχείο HTML σε PDF με C# –
 url: /el/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε Αρχείο HTML σε PDF με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε αρχείο HTML σε PDF** χρησιμοποιώντας C# χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν γεννήτρια αναφορών, μια μηχανή τιμολογίων, ή έναν εξαγωγέα στατικού ιστότοπου, η μετατροπή HTML σε ένα επαγγελματικό PDF είναι συχνή απαίτηση.
@@ -299,7 +295,7 @@ class Program
                 PreserveHyperlinks = true,
                 RenderPrintMedia = true,
                 BaseUri = new Uri(sourceFolder + Path.DirectorySeparatorChar),
-
+```
 
 ## Τι Θα Πρέπει Να Μάθετε Στη Σύντομη Επόμενη;
 
@@ -308,8 +304,3 @@ class Program
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Μετατροπή EPUB σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

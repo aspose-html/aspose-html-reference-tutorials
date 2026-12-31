@@ -40,10 +40,6 @@ title: PythonでHTML見出しにプレフィックスを追加する方法 – �
 url: /ja/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTML見出しにプレフィックスを追加する方法 – 完全チュートリアル
 
 PythonでHTML見出しにプレフィックスを追加する必要性は、頻繁に更新されるサイトを運営しているときに一般的です。このガイドでは、複数の見出しを選択し、HTMLタイトルを変更し、変更後のHTMLを保存する手順をエディタから離れずに実行する方法を解説します。
@@ -264,8 +260,3 @@ for html_path in source_dir.glob("*.html"):
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

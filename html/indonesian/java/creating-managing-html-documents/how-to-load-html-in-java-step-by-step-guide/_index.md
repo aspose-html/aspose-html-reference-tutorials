@@ -22,10 +22,6 @@ title: Cara Memuat HTML di Java – Panduan Langkah demi Langkah
 url: /id/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat HTML di Java – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **cara memuat HTML** dalam aplikasi Java tanpa membuat rambut rontok? Anda bukan satu-satunya. Kebanyakan pengembang menemui kebuntuan saat harus membaca halaman statis, mengambil beberapa tautan, atau menghitung berapa banyak gambar yang ada. Kabar baik? Dengan Aspose.HTML Anda dapat melakukan semua itu—dan lebih—hanya dengan beberapa baris kode.
@@ -39,8 +35,6 @@ Dalam tutorial ini kita akan melangkah melalui proses memuat file HTML, memilih 
 - File HTML contoh (`sample.html`) yang ditempatkan di folder yang dapat Anda referensikan, misalnya `C:/myproject/resources/`.
 
 Jika Anda nyaman menggunakan IDE dasar seperti IntelliJ IDEA atau Eclipse, Anda siap. Jika tidak, perintah baris sederhana `javac`/`java` sudah cukup.
-
-![contoh cara memuat html](placeholder.png){alt="cara memuat html"}
 
 ## Cara Memuat HTML dan Mengakses Kontennya
 
@@ -198,8 +192,3 @@ Kami telah membahas **cara memuat HTML** dengan Aspose.HTML, mendemonstrasikan *
 Siap untuk langkah berikutnya? Cobalah menambahkan rutinitas yang menulis ulang setiap atribut `src` agar mengarah ke CDN, atau bangun generator peta situs kecil yang menelusuri DOM secara depth‑first. Langit adalah batasnya setelah Anda menguasai dasar-dasarnya.
 
 Jika Anda merasa panduan ini membantu, bagikan, tinggalkan komentar dengan kasus penggunaan Anda, atau jelajahi fitur manipulasi HTML lain dari Aspose seperti konversi ke PDF atau pembuatan screenshot. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

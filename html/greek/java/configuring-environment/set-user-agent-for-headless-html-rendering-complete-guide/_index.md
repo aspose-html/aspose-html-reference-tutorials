@@ -23,10 +23,6 @@ title: Ορισμός User Agent για headless rendering HTML – Πλήρης
 url: /el/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός User Agent για Rendering HTML χωρίς Κεφαλή – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **ορίσετε user agent** ενώ κάνετε scraping σε έναν ιστότοπο αλλά δεν ήσασταν σίγουροι πώς επηρεάζει τη σελίδα που αποδίδεται; Δεν είστε μόνοι. Σε πολλές περιπτώσεις χωρίς κεφαλή, ο διακομιστής αποφασίζει ποιο HTML να στείλει βάσει της συμβολοσειράς UA, οπότε η σωστή ρύθμιση μπορεί να είναι η διαφορά μεταξύ μιας κενής σελίδας και του περιεχομένου που πραγματικά χρειάζεστε.  
@@ -189,8 +185,3 @@ Title: Example Domain
 Στη συνέχεια, δοκιμάστε να αλλάξετε το URL με έναν ιστότοπο που σερβίρει διαφορετικό περιεχόμενο βάσει του UA, ή πειραματιστείτε με υψηλότερες τιμές DPI για να δείτε πώς μεταβάλλονται οι διατάξεις CSS. Μπορείτε επίσης να εξερευνήσετε τις υπερφορτώσεις του `HTMLDocument.save` της βιβλιοθήκης για δημιουργία PDF—ένας ακόμη χρήσιμος τρόπος αρχειοθέτησης αποδομένων σελίδων.
 
 Καλή προγραμματιστική, και να παραμείνουν οι scrapers σας αθέατοι!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: เรนเดอร์ HTML เป็น PDF ใน C# – คู่ม
 url: /th/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-guide-with-page-size-anti-alias/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF – คำแนะนำเต็มสำหรับ C#
 
 เคยต้องการ **render HTML to PDF** แต่ไม่แน่ใจว่าการตั้งค่าใดจะให้ผลลัพธ์ที่คมชัดและพิมพ์ได้? คุณไม่ได้เป็นคนเดียว ในหลายโครงการแปลงเว็บเป็นเอกสารผลลัพธ์มักดูเบลอ หน้าไม่ตรงขนาด หรือข้อความไม่เรียงกัน ข่าวดีคือ? ด้วย Aspose.Html คุณสามารถควบคุมรายละเอียดทุกอย่าง—ตั้งแต่ขนาดหน้าไปจนถึงการทำ anti‑aliasing—เพื่อให้ PDF สุดท้ายดูเหมือนมุมมองในเบราว์เซอร์อย่างแม่นยำ.
@@ -231,8 +227,3 @@ class Program
 ต่อไปคุณอาจสำรวจ **export html as pdf** ด้วยฟีเจอร์เพิ่มเติมเช่นลายน้ำ, การเข้ารหัส, หรือลายเซ็นดิจิทัล—แต่ละอย่างสร้างบน pipeline การเรนเดอร์เดียวกันที่เราเพิ่งเรียนรู้ ลองทดลองเปลี่ยนขนาดหน้า, การตั้งค่า DPI, หรือ hint การเรนเดอร์ข้อความเพื่อดูผลต่อเอกสารสุดท้าย.
 
 มีไอเดียหรือวิธีพิเศษที่อยากแบ่งปัน? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

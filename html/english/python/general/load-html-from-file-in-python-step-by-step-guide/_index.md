@@ -36,10 +36,6 @@ title: Load html from file in Python – step‑by‑step guide
 url: /python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load html from file in Python – step‑by‑step guide
 
 If you need to **load html from file in Python**, this guide shows you exactly how. You’ll also learn how to **read html file using python**, load html from url, and **create htmldocument from string** so you can handle any source of HTML content.
@@ -197,17 +193,10 @@ print("String heading:", string_doc.find("h2").text)
 
 You now know how to **load html from file in Python** using the `HTMLDocument` class, how to **read html file using
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

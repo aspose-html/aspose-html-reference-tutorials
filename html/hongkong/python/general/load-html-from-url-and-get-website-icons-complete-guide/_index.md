@@ -28,10 +28,6 @@ title: 從 URL 載入 HTML 並取得網站圖示 – 完整指南
 url: /zh-hant/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 URL 載入 HTML 並取得網站圖示 – 完整指南
 
 有沒有曾經只為了抓取網站的小圖示而 **從 URL 載入 HTML**？你並不孤單。無論你是在打造書籤管理器、SEO 儀表板，或只是個人興趣專案，取得網站圖示都是一個小卻關鍵的環節。
@@ -201,8 +197,3 @@ for site in domains:
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

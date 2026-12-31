@@ -21,10 +21,6 @@ title: HTMLドキュメントの作成 C# – HTMLをPNGにレンダリング
 url: /ja/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document C# – Render HTML to PNG
 
 HTML ドキュメントを **C# で作成**し、すぐに PNG 画像に変換したことはありますか？レポートツールでサムネイルプレビューが必要だったり、マークアップから手軽にグラフィックを生成したい場合に便利です。このチュートリアルでは、**HTML ドキュメント C# を作成**し、段落にスタイルを付け、Aspose.HTML を使って **HTML を PNG にレンダリング**する、実行可能な完全サンプルを順を追って解説します。
@@ -42,8 +38,6 @@ HTML ドキュメントを **C# で作成**し、すぐに PNG 画像に変換�
 - PNG を保存するフォルダーへの書き込み権限
 
 以上だけです。余計なサービスやクラウド API は不要で、ライブラリ一つと数行の C# だけで完結します。
-
-![Create HTML document C# example](https://example.com/placeholder.png "create html document c# example")
 
 *(画像代替テキスト: create html document c# example – シンプルな段落が PNG としてレンダリングされた様子)*
 
@@ -209,8 +203,3 @@ class FontStyleDemo
 **create HTML document C#** の作成方法、要素へのスタイリング、そして Aspose.HTML を使った **render HTML to PNG** の手順が分かりました。上記のコードは **convert HTML to image** ワークフロー全体を網羅しており、HTML の作成から PNG の保存までを一貫して行えます。フォントや色、レイアウトを自由に試してみてください—想像力だけが限界です。
 
 Happy coding, and may your screenshots always be pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

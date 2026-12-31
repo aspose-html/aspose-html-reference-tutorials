@@ -75,10 +75,6 @@ title: Recupera il valore della proprietà CSS in Java – Guida completa con As
 url: /it/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni il valore della proprietà CSS in Java – Guida completa con Aspose.HTML
 
 Ti è mai capitato di dover **ottenere il valore di una proprietà CSS** in Java senza sapere quale API utilizzare? Non sei il solo. Che tu stia costruendo uno scraper web, un renderizzatore PDF o un harness di test UI, estrarre uno stile calcolato come la larghezza di un elemento può farti risparmiare molto tempo. In questo tutorial percorreremo un esempio pratico che mostra esattamente come **ottenere la larghezza di un elemento java**, leggere le proprietà CSS e lavorare con l'oggetto di stile calcolato usando Aspose.HTML.
@@ -119,7 +115,7 @@ implementation 'com.aspose:aspose-html:23.10'
 
 ## Implementazione passo‑paso
 
-Di seguito suddividiamo il processo in cinque passaggi chiari. Ogni passaggio ha un H2 dedicato che contiene la parola chiave principale, garantendo il rispetto dei requisiti SEO.
+Di seguito suddividiamo il processo in cinque passaggi chiari.
 
 ### Passo 1: Creare un documento HTML per **Get CSS Property Value**
 
@@ -290,8 +286,3 @@ Provalo, modifica il CSS e osserva come cambiano i numeri. Se incontri difficolt
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

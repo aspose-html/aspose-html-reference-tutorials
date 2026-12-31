@@ -62,10 +62,6 @@ title: 如何在 Python 中使用 Aspose.HTML 限制嵌套资源深度
 url: /zh/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 限制嵌套资源深度
 
 如果您在使用 Aspose.HTML 转换 HTML 时需要 **限制嵌套资源深度**，本指南将向您展示在 Python 中的具体实现方法。通过控制 `max_handling_depth` 属性，可防止页面包含深度嵌套的资源（如 frames 或链接的样式表）时出现无限递归。
@@ -77,7 +73,7 @@ url: /zh/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-p
 在开始之前，请确保您已具备：
 
 - 已安装 Python 3.8 或更高版本  
-- `aspose.html` 包（`pip install aspose-html`）  
+- `aspose.html` 包（`pip install aspose-html-net`）  
 - 对 Aspose.HTML 转换工作流有基本了解  
 
 这些即是下面示例唯一的依赖项。
@@ -198,7 +194,6 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 --- 
 
 *展示深度限制设置的示意图（可选）：*  
-![显示在 Python 中限制嵌套资源深度设置的截图](placeholder.png "限制嵌套资源深度")
 
 ## 接下来您可以学习什么？
 
@@ -207,8 +202,3 @@ resource_options.max_resource_size = 5 * 1024 * 1024  # 5 MiB per resource
 - [Aspose HTML 中的自定义资源处理程序 – 保存到流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [如何在 C# 中保存 HTML – 使用自定义资源处理程序的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose.HTML for Java 中的消息处理与网络通信](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

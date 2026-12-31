@@ -54,10 +54,6 @@ title: Jak przekonwertować HTML na markdown w wersji GitLab
 url: /pl/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować HTML na markdown w stylu GitLab
 
 Jeśli potrzebujesz **konwertować HTML na markdown**, ten przewodnik przeprowadzi Cię przez kompletną rozwiązanie w Pythonie z użyciem biblioteki Aspose.HTML. Pokażemy także **jak wyodrębnić linki z HTML** i wygenerować plik **markdown w stylu GitLab** w jednym przebiegu.
@@ -75,7 +71,7 @@ Po zakończeniu tego samouczka będziesz mógł uruchomić jednowierszowy skrypt
 | Wymaganie | Powód |
 |-------------|--------|
 | Python ≥ 3.8 | Wymagany dla pakietu Aspose.HTML Python. |
-| `aspose.html` package | Udostępnia `HTMLDocument`, `MarkdownSaveOptions` i `Converter`. Zainstaluj przy pomocy `pip install aspose-html`. |
+| `aspose.html` package | Udostępnia `HTMLDocument`, `MarkdownSaveOptions` i `Converter`. Zainstaluj przy pomocy `pip install aspose-html-net`. |
 | An HTML source file (e.g., `article.html`) | Plik źródłowy HTML (np. `article.html`) |
 | Write permission to the output directory | Uprawnienia zapisu do katalogu wyjściowego. Skrypt utworzy `article.md`. |
 
@@ -84,7 +80,7 @@ Po zakończeniu tego samouczka będziesz mógł uruchomić jednowierszowy skrypt
 ## Zainstaluj pakiet Aspose.HTML dla Pythona
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pakiet zawiera natywne binaria dla Windows, macOS i Linux, więc nie są potrzebne dodatkowe biblioteki systemowe.
@@ -244,8 +240,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML na Markdown w Aspose.HTML dla Javy](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konwertuj HTML na Markdown w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Konwertuj markdown na html – przewodnik Java z wyjściem PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

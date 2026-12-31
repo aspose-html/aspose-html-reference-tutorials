@@ -36,10 +36,6 @@ title: Wie man HTML als ZIP‑Bündel mit Aspose.HTML in C# speichert
 url: /de/net/html-extensions-and-conversions/how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML als ZIP‑Bündel mit Aspose.HTML in C# speichert
 
 Wenn Sie **how to save html** zusammen mit seinen Bildern, CSS und JavaScript für die Offline‑Nutzung benötigen, bietet Ihnen dieser Leitfaden eine vollständige, sofort einsatzbereite Lösung. Am Ende des Artikels können Sie **convert html to zip**, **save html as zip** und **export html** aus dem Speicher, ohne das Dateisystem zu berühren.
@@ -225,17 +221,10 @@ Sie wissen jetzt **how to save html** mit Aspose.HTML, wie man **convert html to
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man HTML in C# zippt – HTML zu Zip speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML als ZIP speichern – Vollständiges C#‑Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [HTML zu ZIP in C# speichern – Vollständiges In‑Memory‑Beispiel](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

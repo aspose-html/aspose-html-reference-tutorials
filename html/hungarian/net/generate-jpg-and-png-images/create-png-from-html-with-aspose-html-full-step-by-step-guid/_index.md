@@ -48,10 +48,6 @@ title: PNG készítése HTML‑ből az Aspose.HTML segítségével – Teljes l�
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML-ből az Aspose.HTML segítségével – Teljes lépésről‑lépésre útmutató
 
 Gyorsan szeretne **PNG-t létrehozni HTML-ből**? Az Aspose.HTML segítségével **HTML-t PNG-re renderelhet** néhány C# sorral. Akár miniatűr szolgáltatást épít, e‑mail előnézeteket generál, vagy weboldalakat archivál, a jelölőnyelv éles PNG képpé alakítása egy hasznos trükk, amelyet minden .NET fejlesztőnek a szerszámtárában kellene lennie.
@@ -284,8 +280,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használja az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML PNG-re renderelése Aspose-szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [PNG létrehozása HTML-ből – Teljes C# renderelési útmutató](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

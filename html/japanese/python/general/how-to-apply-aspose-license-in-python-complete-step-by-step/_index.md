@@ -48,10 +48,6 @@ title: PythonでAsposeライセンスを適用する方法 – 完全ステッ�
 url: /ja/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で Aspose ライセンスを適用する方法 – 完全ステップバイステップガイド
 
 Aspose のライセンスを **Python プロジェクトに適用する方法** で悩んだことはありませんか？ あなた一人だけではありません。最初の Aspose API 呼び出しでライセンス例外が発生し、壁にぶつかる開発者は多いです。正しい手順さえ分かれば、解決は意外にシンプルです。
@@ -75,7 +71,7 @@ Aspose のライセンスを **Python プロジェクトに適用する方法** 
 **Aspose ライセンスを適用** する前に、基盤となるライブラリが存在している必要があります。最も簡単なのは、.NET アセンブリをラップした Aspose‑HTML の wheel を `pip` でインストールすることです。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境内で作業している場合（強く推奨）、まず仮想環境を有効化してください。これにより依存関係が分離され、他プロジェクトとのバージョン衝突を防げます。
@@ -271,8 +267,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

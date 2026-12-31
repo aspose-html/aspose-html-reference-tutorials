@@ -24,10 +24,6 @@ title: Wie man PDF mit Aspose HTML zu PDF komprimiert – Java‑Leitfaden
 url: /de/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF mit Aspose HTML zu PDF komprimiert – Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man pdf**‑Dateien unterwegs komprimiert, wenn man HTML‑Seiten in PDFs umwandelt? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn ihre PDFs nach der Konvertierung in die Größe schießen, besonders auf Mobile‑First‑Seiten, bei denen die Bandbreite wichtig ist. Die gute Nachricht? Mit Aspose.HTML für Java können Sie diese PDFs verkleinern — und Sie können dem Konverter außerdem mitteilen, die Seite so zu rendern, als würde sie auf einem Gerät mit benutzerdefinierter Größe angezeigt werden.
@@ -195,8 +191,6 @@ A: Verwenden Sie `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)
 
 ## Visueller Überblick
 
-![Beispiel-Diagramm zum Komprimieren von PDF](https://example.com/images/compress-pdf-diagram.png "Diagramm, das die Konvertierungspipeline von HTML → Sandbox (benutzerdefinierter Bildschirm) → PDF‑Optionen (Komprimierung) → Ausgabepdf zeigt")
-
 *Der Alt‑Text enthält das Hauptkeyword, um SEO‑Anforderungen zu erfüllen.*
 
 ## Fazit
@@ -206,8 +200,3 @@ Wir haben **wie man pdf**‑Dateien beim Konvertieren von HTML zu PDF in Java ko
 Nächste Schritte? Experimentieren Sie mit verschiedenen Bildschirmgrößen, passen Sie `setImageQuality` für stärkere Kompression an oder verketten Sie die Konvertierung mit einem PDF‑Signierschritt. Sie können auch Asposes andere Ausgabeformate (z. B. DOCX oder PNG) mit derselben Sandbox‑Technik erkunden.
 
 Viel Spaß beim Coden und genießen Sie die schlankeren PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Konversi html ke png – Panduan konversi batch
 url: /id/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi html ke png – Panduan konversi batch
 
 Pernah membutuhkan untuk **convert html to png** tetapi hanya memiliki beberapa file saja? Anda bukan satu-satunya—para pengembang sering menghadapi dilema yang sama saat membuat thumbnail, pratinjau email, atau laporan otomatis. Kabar baiknya, dengan beberapa baris Java dan pustaka Aspose.HTML Anda dapat **save html as png** secara massal, tanpa perlu mengklik secara manual.
@@ -76,8 +72,6 @@ Pernah membutuhkan untuk **convert html to png** tetapi hanya memiliki beberapa 
 Dalam tutorial ini kami akan membahas solusi lengkap yang siap dijalankan yang **how to batch convert** puluhan halaman dalam hitungan detik. Pada akhir tutorial, Anda akan mengetahui cara **convert multiple html files**, ke mana PNG disimpan, dan apa yang perlu disesuaikan jika halaman Anda berisi aset eksternal. Tanpa basa-basi, hanya langkah praktis yang dapat Anda salin‑tempel ke dalam proyek Anda.
 
 ---
-
-![Diagram yang menunjukkan alur dari folder HTML → konverter batch Java → folder output PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "alur convert html to png")
 
 *Teks alt gambar: diagram yang menggambarkan cara mengonversi html ke png menggunakan proses batch Java.*
 
@@ -289,19 +283,12 @@ Jika Anda mengalami kendala atau memiliki ide untuk peningkatan lebih lanjut—m
 
 ---
 
-**Last updated:** 2026-09-19  
-**Tested with:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-19  
+**Diuji Dengan:** Aspose.HTML 23.9 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Panduan Konversi Batch Convert Html ke Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Panduan Lengkap Convert Html ke Webp dengan Java dan Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Panduan Convert Html ke Pdf di Java dengan Thread Pool Tetap Paralel](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

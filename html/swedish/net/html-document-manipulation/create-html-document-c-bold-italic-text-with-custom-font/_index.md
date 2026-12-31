@@ -24,10 +24,6 @@ title: Skapa HTML-dokument C# – Fet kursiv text med anpassat teckensnitt
 url: /sv/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-dokument C# – Fet kursiv text med anpassat teckensnitt
 
 Har du någonsin behövt **create html document c#** och funderat på hur du gör texten både fet *och* kursiv utan att kämpa med röriga strängkonkateneringar? Du är inte ensam—de flesta utvecklare stöter på detta problem när de första gången försöker styla HTML från kod. Den goda nyheten är att du med Aspose.Html kan skapa en full‑funktionell HTML‑fil på några få rader och sedan **make text bold italic** genom att applicera en anpassad teckensnittsstil.
@@ -164,8 +160,3 @@ Att använda en klass håller din HTML renare, särskilt när du har dussintals 
 | Antar att `FirstChild` alltid är ett `<p>` | Validera med `if (htmlDoc.Body.FirstChild is HTMLParagraphElement paragraph) { … }` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

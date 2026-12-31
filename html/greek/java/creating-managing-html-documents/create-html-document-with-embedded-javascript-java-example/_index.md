@@ -49,10 +49,6 @@ title: Δημιουργία εγγράφου HTML με ενσωματωμένο 
 url: /el/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML με Ενσωματωμένο JavaScript – Παράδειγμα Java
 
 Έχετε ποτέ χρειαστεί να **create HTML document** από κώδικα Java και να αναρωτηθείτε πώς να ενσωματώσετε JavaScript μέσα σε αυτό; Σε αυτόν τον οδηγό θα σας δείξουμε ακριβώς αυτό, βήμα προς βήμα, και θα καταλήξετε με ένα λειτουργικό παράδειγμα script engine που εκτυπώνει την τελική τιμή του μετρητή.  
@@ -290,7 +286,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
-
+```
 
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη
 
@@ -299,8 +295,3 @@ public class HtmlJsDemo {
 - [Δημιουργία Κενών Εγγράφων HTML στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Δημιουργία Εγγράφων HTML από String στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Αποθήκευση Εγγράφου HTML στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

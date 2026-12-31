@@ -47,10 +47,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: Python에서 SVG를 래스터화하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 SVG를 래스터화하는 방법 – 완전 가이드
 
@@ -76,12 +70,10 @@ url: /ko/python/general/how-to-rasterize-svg-in-python-complete-guide/
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
 - Python 3.8 이상 (라이브러리는 3.6+을 지원합니다)
-- **Aspose.HTML for Python via .NET** 패키지 (`pip install aspose-html`) – 이것이 유일한 외부 종속성입니다.
+- **Aspose.HTML for Python via .NET** 패키지 (`pip install aspose-html-net`) – 이것이 유일한 외부 종속성입니다.
 - 래스터화하려는 SVG 파일 (어떤 벡터 그래픽이든 상관없습니다).
 
 그게 전부입니다. 무거운 이미지 처리 스위트도, 외부 CLI 도구도 필요 없습니다. Python과 하나의 패키지만 있으면 됩니다.
-
-![Python에서 SVG를 래스터화하는 방법 – 변환 과정 다이어그램](https://example.com/placeholder-image.png "Python에서 SVG를 래스터화하는 방법 – 변환 과정 다이어그램")
 
 ## Step 1: Install and Import Aspose.HTML
 
@@ -89,7 +81,7 @@ url: /ko/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -270,8 +262,3 @@ A: Aspose provides a 30‑day trial with full functionality. For long‑term pro
 - [How to Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

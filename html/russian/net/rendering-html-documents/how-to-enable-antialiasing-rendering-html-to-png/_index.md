@@ -63,10 +63,6 @@ title: Как включить сглаживание при рендеринг�
 url: /ru/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить сглаживание при рендеринге HTML в PNG
 
 Когда‑нибудь задумывались **как включить сглаживание** при преобразовании веб‑страницы в чёткое PNG‑изображение? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда результат выглядит зубчатым или размытым. Хорошая новость в том, что с Aspose.HTML вы можете сгладить эти края всего за несколько строк кода. В этом руководстве мы пройдём по точным шагам, как рендерить HTML в PNG, конвертировать HTML в изображение и, наконец, **сохранить HTML как PNG** с включённым сглаживанием.
@@ -198,8 +194,6 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 
 Ниже представлено автономное консольное приложение, которое объединяет всё вместе. Скопируйте‑вставьте, замените плейсхолдер `YOUR_DIRECTORY` и запустите с .NET 6 или новее.
 
-
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -207,8 +201,3 @@ public static void SaveHtmlAsPng(string html, string outputPath, bool antialias 
 - [Как использовать Aspose для рендеринга HTML в PNG – пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Как рендерить HTML в PNG с Aspose – полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Рендеринг HTML в PNG в .NET с Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

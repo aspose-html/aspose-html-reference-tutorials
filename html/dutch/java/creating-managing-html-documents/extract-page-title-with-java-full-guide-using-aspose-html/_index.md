@@ -55,10 +55,6 @@ title: Pagina‑titel extraheren met Java – Volledige gids met Aspose.HTML
 url: /nl/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginatitel extraheren met Java – Volledige gids met Aspose.HTML
 
 Heb je ooit **paginatitel extraheren** moeten doen van een externe site, maar wilde je niet dat je app elke losse CSS‑bestand, script of afbeelding downloadt? Je bent niet de enige. In veel automatiseringsscenario’s—denk aan SEO‑audits of contentmonitoring—hebben we alleen belang bij de metadata van een pagina, niet bij de volledige visuele weergave.  
@@ -219,7 +215,6 @@ Klaar om dit in een grotere crawler te gebruiken? Voeg een thread‑pool toe, vo
 
 ![Schermafbeelding die console‑output toont van het extraheren van de paginatitel met Aspose.HTML sandbox](extract-page-title.png "paginatitel extraheren met Aspose.HTML sandbox")
 
-
 ## Wat je hierna moet leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -227,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML‑documenten laden vanaf URL in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Document‑laad‑gebeurtenissen afhandelen in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Sandbox voor HTML in Java maken – Stapsgewijze gids](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

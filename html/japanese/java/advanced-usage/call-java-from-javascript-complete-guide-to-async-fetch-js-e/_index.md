@@ -57,11 +57,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "JavaScript から Java を呼び出す方法（非同期 fetch と JS エンジン）"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java から JavaScript の非同期 fetch と JS エンジンを呼び出す方法
 
@@ -305,9 +302,3 @@ A: `JavaScriptEngine.setDebugMode(true)` メソッドを使用して、コンソ
 - [Java から JavaScript を呼び出す：ホストオブジェクトを追加して JavaScript を実行](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Java で JavaScript を実行する完全ガイド](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Java でスクリプト実行を有効にする完全 Aspose HTML ガイド](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

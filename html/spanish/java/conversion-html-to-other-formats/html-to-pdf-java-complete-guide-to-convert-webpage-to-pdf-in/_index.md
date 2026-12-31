@@ -47,10 +47,6 @@ title: 'html a pdf java: Guía completa para convertir una página web a PDF en 
 url: /es/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – Convertir una página web a PDF en una línea
 
 ¿Alguna vez te has preguntado cómo hacer **html to pdf java** sin escribir docenas de líneas de código repetitivo? No eres el único. Ya sea que necesites archivar una página de marketing, automatizar la generación de facturas, o simplemente ofrecer a los usuarios una versión descargable de un informe, convertir un archivo HTML en un PDF es un requisito común.
@@ -67,8 +63,6 @@ En esta guía repasaremos una solución **convert webpage to pdf** que es a la v
 No se requiere experiencia previa con Aspose, solo un IDE básico de Java y un poco de curiosidad.
 
 ---
-
-![Diagram of html to pdf java conversion flow](image-placeholder.png "flujo de conversión html to pdf java")
 
 *Alt text: diagrama que ilustra el proceso de conversión html to pdf java desde el archivo HTML fuente hasta el documento PDF generado.*
 
@@ -266,14 +260,8 @@ Después, podrías explorar:
 
 Inténtalo, ajusta el estilo, y deja que la biblioteca maneje lo pesado
 
-
 ## Tutoriales relacionados
 
 - [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/english/java/configuring-environment/)
 - [Cómo convertir HTML a PDF Java - Establecer márgenes de página con Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convertir HTML a PDF en Java – Guía paso a paso con configuración de tamaño de página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Comment charger du HTML en Java – Guide étape par étape
 url: /fr/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger du HTML en Java – Guide de programmation complet
 
 Vous vous êtes déjà demandé **comment charger du HTML** dans une application Java sans perdre patience ? Vous n'êtes pas le seul. La plupart des développeurs se heurtent à un mur lorsqu'ils doivent lire une page statique, extraire quelques liens ou compter le nombre d'images présentes. La bonne nouvelle ? Avec Aspose.HTML, vous pouvez faire tout cela—et plus—en quelques lignes seulement.
@@ -40,8 +36,6 @@ Dans ce tutoriel, nous allons parcourir le chargement d’un fichier HTML, la s�
 - Un fichier HTML d’exemple (`sample.html`) placé dans un dossier que vous pouvez référencer, par ex. `C:/myproject/resources/`.
 
 Si vous êtes à l’aise avec un IDE basique comme IntelliJ IDEA ou Eclipse, vous êtes prêt. Sinon, une simple ligne de commande `javac`/`java` fera l’affaire.
-
-![exemple de chargement html](placeholder.png){alt="comment charger html"}
 
 ## Comment charger du HTML et accéder à son contenu
 
@@ -199,8 +193,3 @@ Nous avons couvert **comment charger du HTML** avec Aspose.HTML, démontré **la
 Prêt pour l’étape suivante ? Essayez d’ajouter une routine qui réécrit chaque attribut `src` pour pointer vers un CDN, ou créez un petit générateur de plan du site qui parcourt le DOM en profondeur. Le ciel est la limite une fois que vous maîtrisez les bases.
 
 Si ce guide vous a été utile, partagez‑le, laissez un commentaire avec votre propre cas d’usage, ou explorez les autres fonctionnalités de manipulation HTML d’Aspose comme la conversion PDF ou la génération de captures d’écran. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

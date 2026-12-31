@@ -16,10 +16,6 @@ url: /ru/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать HTML‑файл Java и настроить сетевой сервис (Aspose.HTML)
 
 ## Введение
@@ -158,10 +154,3 @@ if (configuration != null) {
 **Последнее обновление:** 2026-04-23  
 **Тестировано с:** Aspose.HTML for Java 24.12 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

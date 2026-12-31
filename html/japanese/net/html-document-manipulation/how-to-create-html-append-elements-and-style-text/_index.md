@@ -20,10 +20,6 @@ title: HTMLの作成方法 – 要素の追加とテキストのスタイル設�
 url: /ja/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLの作成方法 – 要素の追加とテキストのスタイル設定
 
 C# で **HTML を作成** する際に、文字列ビルダーに頼らずに済む方法を知りたくありませんか？ Web 自動化やメール生成のシナリオでは、要素を body に追加し、スタイルを適用し、すべて型安全に保てるクリーンな DOM ベースのアプローチが必要です。  
@@ -216,8 +212,3 @@ Aspose.HTML を使って **HTML を作成** する方法、**要素を Body に�
 - **エクスポートオプション:** `HTMLDocument` を直接 Aspose.PDF や Aspose.Words に渡し、文字列を介さずに PDF や DOCX を生成する。
 
 ぜひ実験し、失敗してから修正してみてください。これが C# で DOM プログラミングを習得する最速の方法です。質問や別のユースケースがあれば、下のコメント欄にどうぞ。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

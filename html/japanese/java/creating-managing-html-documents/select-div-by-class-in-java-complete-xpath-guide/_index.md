@@ -20,10 +20,6 @@ title: Javaでクラス指定でdivを選択 – 完全XPathガイド
 url: /ja/java/creating-managing-html-documents/select-div-by-class-in-java-complete-xpath-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでクラスで<div>を選択 – 完全XPathガイド
 
 HTMLファイルを解析し、ロードが完了したことを待ってから `NodeSet` を返すXPath式を実行したいとき、どのAPIを使えば確実に結果が得られるか迷ったことはありませんか？同じ壁にぶつかる開発者は多いです。HTMLをパースし、ロードが完了するのを待ち、そして `NodeSet` を返すXPath式を実行する…このチュートリアルでは、**JavaでHTMLをロード**し、ドキュメントが完全に準備できていることを確認（はい、*HTMLロードを待つ*）し、最終的に **XPath Java を評価** して `class` 属性が `"test"` のすべての `<div>` を取得する手順を詳しく解説します。最後まで読むと、すぐに実行できるコードサンプル、各行の意味の明確な説明、そして一般的な落とし穴を回避するためのヒントが手に入ります。
@@ -219,8 +215,3 @@ filter(//div, function($n){lower-case($n/@class) = 'test'})
 次のステップは？ 他の属性で述語を置き換えてみる、`map` や `for-each` XPath 関数を試す、あるいはこのスニペットを大規模なウェブスクレイピングパイプラインに組み込むことです。これで **HTML を Java でロード**、**HTML ロードを待つ**、**XPath Java を評価** するための基礎が整いました。
 
 Happy coding！質問があればコメントで遠慮なくどうぞ—XPath を Java でマスターする上で小さな問題も見逃さないでください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何提取 SVG – 完整指南：从 HTML 保存 SVG 文件
 url: /zh/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提取 SVG – 完整指南：从 HTML 保存 SVG 文件
 
 是否曾想过 **如何提取 SVG** 而无需手动复制标记？你并不是唯一有此需求的人。开发者经常需要从 HTML 页面中提取矢量图形——无论是为了创建设计资产库，还是批量处理图标。在本教程中，你将看到一种快速、可靠的 **从 HTML 提取 SVG** 方法，将每个图形保存为独立文件，甚至将 HTML 中的 SVG 代码片段转换为独立资产。
@@ -271,8 +267,3 @@ Saved YOUR_DIRECTORY/svg_output/svg_1.svg
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

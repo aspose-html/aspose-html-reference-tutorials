@@ -34,10 +34,6 @@ title: Python में HTML संसाधन प्रबंधन को क
 url: /hi/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में HTML संसाधन हैंडलिंग को कॉन्फ़िगर करने और HTML दस्तावेज़ लोड करने का तरीका
 
 यदि आपको Python में HTML फ़ाइलों के साथ काम करते समय **HTML संसाधन हैंडलिंग को कॉन्फ़िगर** करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल सही तरीका दिखाता है। आप Aspose.HTML for Python लाइब्रेरी का उपयोग करके **load HTML document python** का सबसे अच्छा तरीका भी सीखेंगे, ताकि आप नेस्टेड संसाधनों को सुरक्षित और प्रभावी ढंग से प्रोसेस कर सकें।
@@ -49,7 +45,7 @@ HTML को प्रोसेस करते समय अक्सर बा�
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 - Python 3.8 या उससे नया स्थापित हो।
-- `aspose.html` पैकेज (इंस्टॉल करने के लिए `pip install aspose-html` चलाएँ)।
+- `aspose.html` पैकेज (इंस्टॉल करने के लिए `pip install aspose-html-net` चलाएँ)।
 - एक इनपुट HTML फ़ाइल जो ज्ञात डायरेक्टरी में स्थित हो (उदाहरण के लिए, `YOUR_DIRECTORY/input.html`)।
 
 ये पूर्वापेक्षाएँ सुनिश्चित करती हैं कि कोड अतिरिक्त सेटअप के बिना चल सके।
@@ -170,7 +166,7 @@ python configure_html_resource_handling_example.py
 
 ## समस्या निवारण चेकलिस्ट
 
-- **ImportError** – यह सुनिश्चित करें कि `aspose-html` इंस्टॉल है (`pip install aspose-html`)।
+- **ImportError** – यह सुनिश्चित करें कि `aspose-html` इंस्टॉल है (`pip install aspose-html-net`)।
 - **FileNotFoundError** – दोबारा जांचें कि `input_path` मौजूदा फ़ाइल की ओर इशारा कर रहा है।
 - **Unexpected resource loss** – यदि संसाधन गायब हो रहे हैं, तो `max_handling_depth` बढ़ाएँ या विशिष्ट `handle_*` फ़्लैग्स सक्षम करें।
 - **Performance concerns** – डिप्थ कम करें या अनावश्यक हैंडलर्स (जैसे, JavaScript) को डिसेबल करें ताकि प्रोसेसिंग तेज़ हो सके।
@@ -190,8 +186,3 @@ python configure_html_resource_handling_example.py
 - [HTML को रेंडर करने का तरीका – कस्टम रिसोर्स हैंडलर के साथ पूर्ण गाइड](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Aspose.HTML के साथ HTML दस्तावेज़ बनाएं – चरण‑दर‑चरण गाइड](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

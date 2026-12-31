@@ -24,10 +24,6 @@ title: Cách sử dụng ZipArchive – Lưu HTML và tài nguyên vào tệp ZI
 url: /vi/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng ZipArchive – Lưu HTML và Tài Nguyên vào Tệp ZIP
 
 Bạn đã bao giờ tự hỏi **cách sử dụng ZipArchive** để gói một trang HTML cùng với các hình ảnh, CSS và các tài nguyên khác chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần triển khai một gói HTML tự chứa, đặc biệt khi trang tham chiếu đến các tài nguyên bên ngoài. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.HTML, bạn có thể **chuyển đổi HTML sang ZIP**, **lưu HTML vào ZIP**, và thậm chí **nén hình ảnh HTML** mà không rời khỏi IDE.
@@ -271,8 +267,3 @@ Bước tiếp theo bạn có thể khám phá:
 - **Tích hợp với ASP.NET Core** để truyền zip trực tiếp tới trình duyệt client (`FileStreamResult`).
 
 Có thêm câu hỏi về việc nén HTML, xử lý phông chữ, hoặc tối ưu kích thước hình ảnh? Để lại bình luận hoặc nhắn tin cho tôi trên Stack Overflow. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: जावा में HTML को PNG में रेंडर कर�
 url: /hi/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML को PNG में रेंडर करें – पूर्ण गाइड
 
 क्या आपको कभी Java में **HTML को PNG में रेंडर** करने की ज़रूरत पड़ी है जबकि आप एक सुरक्षित एंडपॉइंट से निपट रहे हों? Aspose.HTML के साथ आप एक संरक्षित पेज लोड कर सकते हैं, **Bearer टोकन जोड़ सकते हैं**, और **HTML को PNG के रूप में सहेज सकते हैं**—सिर्फ कुछ ही लाइनों में।  
@@ -164,8 +160,3 @@ Converter.convertHtmlToPng(document, outputImagePath);
 हेडर मैप को बदलने, टोकन प्रोवाइडर को बदलने, या कोड को बड़े माइक्रोसर्विस में इंटीग्रेट करने में संकोच न करें। संभावनाएँ लगभग असीमित हैं, और मूल पैटर्न—**कस्टम हेडर्स उपयोग करें, डॉक्यूमेंट लोड करें, PNG में कनवर्ट करें**—वैसे ही रहता है।
 
 कोडिंग का आनंद लें, और आपके स्क्रीनशॉट हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

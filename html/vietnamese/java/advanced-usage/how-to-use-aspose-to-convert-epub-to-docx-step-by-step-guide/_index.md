@@ -49,10 +49,6 @@ title: Cách sử dụng Aspose – chuyển EPUB sang DOCX nhanh chóng
 url: /vi/java/advanced-usage/how-to-use-aspose-to-convert-epub-to-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose – chuyển EPUB sang DOCX nhanh chóng
 
 Bạn có bao giờ tự hỏi **cách sử dụng Aspose** để chuyển một tệp EPUB thành tài liệu Word không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tự động chuyển đổi ebook cho mục đích báo cáo, chỉnh sửa hoặc lưu trữ, và API Java của Aspose giúp việc này trở nên dễ dàng. Trong hướng dẫn này, chúng tôi sẽ trình bày một ví dụ hoàn chỉnh, có thể chạy được mà **chuyển EPUB sang DOCX** chỉ trong ba dòng mã.
@@ -280,10 +276,3 @@ Có thêm câu hỏi về các kịch bản **chuyển đổi tài liệu epub**
 - [Cách chuyển EPUB sang PDF với Java – Sử dụng Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML chuyển EPUB sang PNG trong Java – Hướng dẫn từng bước](/html/java/converting-between-epub-and-image-formats/convert-epub-to-png/)
 - [Aspose HTML Java – Hướng dẫn chuyển EPUB sang XPS](/html/java/conversion-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

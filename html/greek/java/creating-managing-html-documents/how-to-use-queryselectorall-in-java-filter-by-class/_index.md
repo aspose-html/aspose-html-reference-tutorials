@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε το querySelectorAll στη J
 url: /el/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το querySelectorAll στη Java – Φίλτρο με Κλάση
 
 Το πώς να χρησιμοποιήσετε το querySelectorAll στη Java είναι το κλειδί όταν χρειάζεται να εξάγετε συγκεκριμένα στοιχεία από ένα έγγραφο HTML. Σε αυτό το tutorial θα φιλτράρουμε στοιχεία κατά κλάση, θα διαβάσουμε τιμές χαρακτηριστικών και θα επαναλάβουμε ένα NodeList για να εξάγουμε τις τιμές προϊόντων από μια σελίδα καταλόγου.  
@@ -43,8 +39,6 @@ url: /el/java/creating-managing-html-documents/how-to-use-queryselectorall-in-ja
 * **Επαναλαμβάνει το προκύπτον NodeList** (`iterate nodelist java`).
 
 Δεν απαιτείται προηγούμενη εμπειρία με το Aspose.HTML—απλώς μια βασική εγκατάσταση Java και ένα αρχείο HTML για δοκιμή.
-
-![πώς να χρησιμοποιήσετε το querySelectorAll στη Java παράδειγμα](https://example.com/images/queryselectorall-java.png "πώς να χρησιμοποιήσετε το querySelectorAll στη Java")
 
 ---
 
@@ -214,8 +208,3 @@ public class CssSelectorDemo {
 | *Είναι το `querySelectorAll` case‑sensitive;* | Ναι—οι CSS selectors αντιμετωπίζουν τα ονόματα κλάσεων και χαρακτηριστικών ως case‑sensitive στο HTML5. |
 | *Πώς διαχειρίζομαι ένα τεράστιο αρχείο HTML;* | Το Aspose.HTML κάνει streaming του εγγράφου, αλλά μπορείτε επίσης να περιορίσετε το selector σε ένα υποδέντρο (`someElement.querySelectorAll(...)`). |
 | * What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

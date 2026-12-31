@@ -23,10 +23,6 @@ title: วิธีบีบอัด HTML ด้วย C# – คู่มื�
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP ใน C# – คู่มือขั้นตอน
 
 เคยสงสัย **วิธีบีบอัด HTML** ไฟล์โดยไม่ต้องใช้เครื่องมือของบุคคลที่สามที่มีขนาดใหญ่หรือไม่? บางทีคุณอาจสร้างเว็บ‑สคราเปอร์เล็ก ๆ หรือจำเป็นต้องส่งมอบเว็บไซต์แบบสแตติกเป็นแพ็คเกจเดียวสำหรับการใช้งานแบบออฟไลน์ ไม่ว่ากรณีใดก็ตาม วิธีแก้ก็ง่ายกว่าที่คิดเมื่อคุณผสาน Aspose.HTML กับการสนับสนุน ZIP ใน .NET  
@@ -275,8 +271,3 @@ class Program
 ต่อไปคุณอาจลองบรรจุเว็บไซต์สแตติกทั้งหมด, ทดลองระดับการบีบอัดต่าง ๆ, หรือผสานขั้นตอนนี้เข้ากับ pipeline CI ที่บันเดิลเอกสารอัตโนมัติสำหรับการแจกจ่ายแบบออฟไลน์ ความเป็นไปได้ไม่มีขีดจำกัด และโค้ดที่คุณมีตอนนี้เป็นพื้นฐานที่แข็งแรง
 
 ขอให้สนุกกับการเขียนโค้ด และอย่าลังเลที่จะคอมเมนต์หากเจออุปสรรคใด ๆ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

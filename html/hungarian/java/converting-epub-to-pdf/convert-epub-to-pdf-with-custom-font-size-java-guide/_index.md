@@ -25,10 +25,6 @@ title: EPUB átalakítása PDF-re egyedi betűmérettel – Java útmutató
 url: /hu/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB konvertálása PDF-be egyedi betűmérettel – Java útmutató
 
 Valaha is szükséged volt **convert epub to pdf**-ra, de az eredményül kapott PDF kicsinek tűnik a képernyőn? Ez gyakori panasz—az EPUB-ok gyakran apró alapértelmezett betűkkel érkeznek, és a konvertáló könyvtárak ezt egyszerűen megtartják. A jó hír, hogy beavatkozhatsz a konverzió előtt, beilleszthetsz egy CSS szabályt, és kikényszerítheted a nagyobb alap betűméretet. Ebben az útmutatóban lépésről lépésre bemutatjuk a pontos lépéseket, megmutatjuk a teljes Java kódot, és elmagyarázzuk, *miért* fontos minden részlet, hogy végül egy valóban olvasható PDF-et kapj.
@@ -172,8 +168,6 @@ A: Tedd a kódot egy ciklusba, minden iterációban módosítsd a bemeneti/kimen
 
 ## 🎨 Vizuális áttekintés
 
-![EPUB konvertálása PDF-be nagyobb alap betűmérettel – Java illusztráció](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *A diagram a folyamatot mutatja: EPUB betöltése → CSS beillesztése → konvertálás → PDF megnövelt betűmérettel.*
 
 ## Következő lépések és kapcsolódó témák
@@ -190,8 +184,3 @@ Kísérletezz különböző `font-size` értékekkel, kombináld a `line-height`
 Most bemutattuk, hogyan lehet egy tiszta, vég‑től‑végig megoldást alkalmazni a **convert epub to pdf** folyamatra, miközben a megjelenést CSS-szel szabályozzuk. Az EPUB betöltésével `HTMLDocument`‑ként, egy `<style>` elem beillesztésével a **set base font size** beállításhoz, majd a `Converter.convertEpubToPdf` meghívásával egy olyan PDF-et kapsz, amely tiszteletben tartja a tipográfiai preferenciáidat. A minta újrahasználható, bármely Aspose.HTML‑t támogató verzióval működik, és kiterjeszthető margók, színek vagy akár vízjelek kezelésére is.
 
 Próbáld ki a saját EPUB gyűjteményeddel, állítsd be a `font-size`-t, amíg megfelelőnek érzed, majd lépj tovább a fejlettebb stílusokra. Boldog kódolást, és legyenek a PDF-jeid mindig olvashatóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

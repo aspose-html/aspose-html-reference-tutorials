@@ -53,10 +53,6 @@ title: HTML in Markdown konvertieren mit Aspose.HTML – Vollständige Python-An
 url: /de/python/general/convert-html-to-markdown-with-aspose-html-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Markdown konvertieren mit Aspose.HTML – Vollständiger Python‑Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **HTML in Markdown** konvertiert, ohne einen eigenen Parser zu schreiben? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie reichhaltige Webinhalte in leichtgewichtiges Markdown umwandeln müssen – besonders wenn die Zielplattform GitLab‑flavored Syntax erwartet. Die gute Nachricht? Mit Aspose.HTML für Python können Sie das in drei einfachen Schritten erledigen, und Sie lernen sogar **wie man Markdown**‑Optionen aktiviert, die zu den Eigenheiten von GitLab passen.
@@ -65,7 +61,7 @@ In diesem Tutorial gehen wir den gesamten Prozess durch: Laden einer HTML‑Date
 
 > **Voraussetzungen**  
 > • Python 3.8+ installiert  
-> • `aspose.html`‑Paket (`pip install aspose-html`)  
+> • `aspose.html`‑Paket (`pip install aspose-html-net`)  
 > • Eine einfache HTML‑Datei, die Sie konvertieren möchten (wir nennen sie `input.html`)  
 
 Wenn Sie diese Grundlagen abgedeckt haben, lassen Sie uns loslegen.
@@ -233,6 +229,7 @@ print("Hello, world!")
 Beachten Sie den Fence‑Code‑Block und die fette Syntax – genau das, was GitLab erwartet.
 
 ---
+```
 
 ## Häufige Fallstricke und wie man sie vermeidet
 
@@ -273,8 +270,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML in Markdown konvertieren in Aspose.HTML für Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML in Markdown konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown zu HTML Java – Konvertieren mit Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

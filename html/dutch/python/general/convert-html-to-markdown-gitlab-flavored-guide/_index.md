@@ -33,10 +33,6 @@ title: HTML converteren naar Markdown – GitLab‑gevormde gids
 url: /nl/python/general/convert-html-to-markdown-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar Markdown converteren – GitLab Flavored Guide
 
 Heb je je ooit afgevraagd hoe je **HTML naar Markdown kunt converteren** zonder je haar uit te trekken? Je bent niet de enige. Of je nu een documentatiesite naar GitLab migreert of gewoon een nette platte‑tekst versie van een webpagina nodig hebt, het omzetten van HTML naar Markdown kan aanvoelen als een puzzel met ontbrekende stukjes.
@@ -188,17 +184,10 @@ Voel je vrij om te experimenteren, dingen kapot te maken en ze vervolgens te rep
 
 Happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

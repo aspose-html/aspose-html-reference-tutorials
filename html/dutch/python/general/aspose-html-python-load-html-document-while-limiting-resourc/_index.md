@@ -36,10 +36,6 @@ title: 'Aspose HTML Python: HTML-document laden met beperkte bronnen'
 url: /nl/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: HTML-document laden met beperking van resources
 
 Als je een **HTML-document wilt laden met Aspose HTML Python**, toont deze gids een complete, kant‑klaar oplossing. Je ziet hoe je de bibliotheek configureert zodat geneste resources stoppen na een gedefinieerde diepte, wat **oneindige recursie voorkomt** wanneer een pagina zichzelf herhaaldelijk verwijst.
@@ -61,7 +57,7 @@ By the end of the article you will:
 
 | Vereiste | Hoe te voldoen |
 |----------|----------------|
-| Aspose.HTML voor Python pakket | `pip install aspose-html` |
+| Aspose.HTML voor Python pakket | `pip install aspose-html-net` |
 | Geldig licentiebestand (optioneel voor evaluatie) | Plaats `Aspose.Total.lic` in de hoofdmap van je project of stel de licentie programmatisch in. |
 | Een HTML-bestand om te testen | Sla een eenvoudig `input.html` op in een map die je kunt refereren, bijv. `./samples/input.html`. |
 | Basiskennis van Python | Deze tutorial gaat ervan uit dat je een script vanuit de opdrachtregel kunt uitvoeren. |
@@ -191,8 +187,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML-documenten laden vanuit bestand in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML-documenten laden vanuit URL in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [HTML-documenten laden vanuit stream met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

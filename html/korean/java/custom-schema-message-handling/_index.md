@@ -38,10 +38,6 @@ url: /ko/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java를 사용하여 메시지 필터링하는 방법
 
 ## 소개
@@ -125,15 +121,8 @@ A: 평가판을 넘어선 배포에는 상업용 Aspose.HTML for Java 라이선�
 **테스트 환경:** Aspose.HTML for Java 23.12 (latest)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java에서 custom schema handler 만들기](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java의 데이터 처리 및 스트림 관리](/html/java/data-handling-stream-management/)
 - [Aspose.HTML for Java의 메시지 처리 및 네트워킹](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

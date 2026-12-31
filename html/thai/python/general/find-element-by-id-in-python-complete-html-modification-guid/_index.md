@@ -46,10 +46,6 @@ title: ค้นหาองค์ประกอบโดย id ใน Python �
 url: /th/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # find element by id in Python – คู่มือการแก้ไข HTML อย่างครบถ้วน
 
 เคยต้องการ **find element by id** ในไฟล์ HTML และอัปเดตชื่อหน้าโดยทันทีหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำการย้ายเว็บไซต์แบบสเตติกโดยอัตโนมัติหรือปรับแต่งเทมเพลตก่อนการปรับใช้ การสามารถ **change html title** ด้วยโปรแกรมช่วยประหยัดเวลาหลายชั่วโมงจากการคัดลอก‑วางด้วยตนเอง
@@ -256,19 +252,10 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 มีไอเดียหรือวิธีที่คุณอยากแบ่งปัน? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!  
 
-![สคริปต์ Python ที่ค้นหา element โดย id และเปลี่ยนชื่อ HTML](https://example.com/images/find-element-by-id.png "สคริปต์ Python ที่ค้นหา element โดย id และเปลี่ยนชื่อ HTML")
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [การโหลดไฟล์ขั้นสูงสำหรับเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

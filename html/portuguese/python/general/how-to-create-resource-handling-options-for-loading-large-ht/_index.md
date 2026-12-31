@@ -67,10 +67,6 @@ title: Como criar opções de gerenciamento de recursos para carregar documentos
 url: /pt/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar opções de manipulação de recursos para carregar documentos HTML grandes em Python
 
 Se você precisar **criar opções de manipulação de recursos** para um arquivo HTML massivo, este tutorial mostra exatamente como fazer isso. Carregar documentos HTML grandes pode consumir rapidamente memória ou atingir limites de recursão, mas ao configurar as opções corretas você mantém o processo estável e com bom desempenho.
@@ -82,7 +78,7 @@ Neste guia você também aprenderá como **carregar documentos HTML grandes** co
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou superior instalado.
-* A biblioteca Aspose.HTML para Python (`aspose-html`) instalada via `pip install aspose-html`.
+* A biblioteca Aspose.HTML para Python (`aspose-html`) instalada via `pip install aspose-html-net`.
 * Um arquivo HTML de tamanho considerável (por exemplo, `bigpage.html`) que contém recursos aninhados como imagens, CSS ou iframes.
 
 Se algum desses itens estiver faltando, instale‑o primeiro; os passos abaixo assumem que o ambiente está pronto.
@@ -263,8 +259,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

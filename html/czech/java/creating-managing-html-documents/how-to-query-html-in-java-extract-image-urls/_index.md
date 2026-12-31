@@ -25,17 +25,11 @@ title: Jak dotazovat HTML v Javě – extrahovat URL obrázků
 url: /cs/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dotazovat HTML v Javě – Extrahovat URL obrázků
 
 Už jste se někdy zamýšleli **jak dotazovat HTML** v Javě, abyste získali každý obrázek na stránce? Nejste jediní – vývojáři často potřebují číst HTML soubory, stahovat obrázky a pak s URL něco užitečného udělat. V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje **jak dotazovat HTML**, číst HTML soubor v Javě a získat URL obrázků v Javě.
 
 Použijeme Aspose.HTML pro Javu, ale koncepty – XPath, CSS selektory a iterace přes `NodeList` – platí pro jakoukoli DOM knihovnu. Na konci tohoto průvodce budete pohodlně ovládat **jak extrahovat obrázky**, budete vědět, jak **iterovat přes NodeList v Javě**, a budete mít připravený kód, který můžete vložit do svého projektu.
-
-![Jak dotazovat HTML v Javě – příklad](https://example.com/placeholder.png "Jak dotazovat HTML v Javě")
 
 ---
 
@@ -186,8 +180,3 @@ V tomto průvodci jsme pokryli **jak dotazovat HTML** v Javě od začátku do ko
 Neváhejte upravit kód podle svých potřeb scrapování – ať už jde o získání dalších atributů, zpracování značek `<a>` nebo předání URL do stahovače. Vzor zůstává stejný: načíst, dotazovat, iterovat a jednat.
 
 Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

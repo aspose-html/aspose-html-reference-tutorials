@@ -21,10 +21,6 @@ title: สร้าง PNG จาก HTML ด้วย Java – คู่มื�
 url: /th/java/conversion-html-to-various-image-formats/create-png-from-html-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PNG จาก HTML ใน Java – คู่มือเต็มขั้นตอน
 
 เคยต้อง **สร้าง PNG จาก HTML** ใน Java แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องแปลงส่วนของเว็บแบบไดนามิกให้เป็นภาพคงที่  
@@ -159,8 +155,3 @@ for (int i = 0; i < pages.length; i++) {
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองแปลงโฟลเดอร์เว็บไซต์ทั้งหมด, หรือทดลองเอาต์พุตเป็น PDF โดยเปลี่ยน `ImageRenderDevice` เป็น `PdfRenderDevice` หลักการเดียวกันและ API ของ Aspose.HTML ทำให้ทำได้ง่ายดาย  
 
 หากเจอปัญหาใด ๆ คอมเมนต์ด้านล่างได้เลย — ขอให้เรนเดอร์สนุก!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

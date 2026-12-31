@@ -43,10 +43,6 @@ title: Python ile HTML Başlıklarına Önek Ekleme – Adım Adım Rehber
 url: /tr/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile HTML Başlıklarına Önek Ekleme – Tam Kılavuz
 
 Python kullanarak HTML başlıklarına önek eklemek, sık sık güncellenen bir siteyi yönetirken yaygın bir ihtiyaçtır. Bu rehberde birden fazla başlığı seçmeyi, HTML başlıklarını değiştirmeyi ve değiştirilmiş HTML'i kaydetmeyi—editörünüzden çıkmadan—adım adım göstereceğiz.  
@@ -264,14 +260,8 @@ Sonraki adımlar? Statik bir etiket yerine zaman damgası ekleyin, dokunduğunuz
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

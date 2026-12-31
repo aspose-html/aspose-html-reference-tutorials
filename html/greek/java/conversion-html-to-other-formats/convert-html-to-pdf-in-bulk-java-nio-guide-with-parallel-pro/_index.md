@@ -48,10 +48,6 @@ title: Μετατροπή HTML σε PDF σε Java χρησιμοποιώντας
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-bulk-java-nio-guide-with-parallel-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF σε Java χρησιμοποιώντας επεξεργασία μαζικής κλίμακας με Java NIO
 
 Αν χρειάζεστε **μετατροπή HTML σε PDF σε Java** για δεκάδες ή ακόμη και εκατοντάδες αρχεία, η εκτέλεση τους ένα‑ένα θα γίνει γρήγορα ένα σημείο συμφόρησης στην απόδοση. Τα περισσότερα πραγματικά έργα αποθηκεύουν τις σελίδες HTML σε έναν φάκελο και απαιτούν μια έκδοση PDF για κάθε σελίδα για αρχειοθέτηση, αναφορές ή διανομή εκτός σύνδεσης. Συνδυάζοντας το **Java NIO** για γρήγορη απαρίθμηση αρχείων με τη δυνατότητα **παραλληλικής επεξεργασίας** του Aspose.HTML, μπορείτε να μετατρέψετε μια αργή εργασία δέσμης σε μια υψηλής απόδοσης γραμμή εργασίας που ολοκληρώνεται σε κλάσμα του χρόνου.
@@ -311,10 +307,3 @@ String destinationPath = outputDir.resolve(sourcePath.getFileName().toString().r
 - [Μετατροπή HTML σε PDF Java – Ρύθμιση Περιβάλλοντος στο Aspose.HTML](/html/java/configuring-environment/)
 - [Οδηγός Μετατροπής Html Σε Pdf Σε Java Παράλληλο Σταθερό Πισίνα Νημάτων](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Δημιουργία Σταθερής Πισίνας Νημάτων Για Παραλληλική Μετατροπή Html Σε Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

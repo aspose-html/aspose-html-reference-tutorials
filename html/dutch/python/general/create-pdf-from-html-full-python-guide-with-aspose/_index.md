@@ -30,10 +30,6 @@ title: PDF maken van HTML – Volledige Python‑gids met Aspose
 url: /nl/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van HTML – Volledige Python-gids met Aspose
 
 PDF maken van HTML is een veelvoorkomende behoefte wanneer je web‑gestylede inhoud hebt die een afdrukbaar document moet worden. Of je nu werkt met een lokaal HTML‑bestand, een ruwe HTML‑string, of zelfs een externe pagina, **Aspose.HTML for Python** biedt je een betrouwbare manier om **HTML op te slaan als PDF** zonder te worstelen met headless browsers.
@@ -44,7 +40,7 @@ In deze tutorial zie je hoe je een HTML‑bestand omzet naar een PDF, hoe je een
 
 - Python 3.8+ (de code werkt ook op 3.10 en nieuwer)  
 - Een actieve Aspose.HTML for Python‑licentie of een gratis evaluatiesleutel  
-- `pip install aspose-html` om de bibliotheek van PyPI te halen  
+- `pip install aspose-html-net` om de bibliotheek van PyPI te halen  
 - Ofwel een lokaal HTML‑bestand, een HTML‑string, of een URL die je wilt converteren  
 
 Dat is alles—geen zware browsers, geen Selenium, alleen pure Python.
@@ -54,7 +50,7 @@ Dat is alles—geen zware browsers, geen Selenium, alleen pure Python.
 Voordat we **create pdf from html** kunnen uitvoeren, moet de bibliotheek geïnstalleerd en geïmporteerd worden. Open een terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Als je een licentiebestand hebt, plaats het ergens bereikbaar (bijvoorbeeld in de project‑root) en laad het vroegtijdig:
@@ -228,8 +224,3 @@ Heb je een specifiek scenario dat niet wordt behandeld? Laat een reactie achter,
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

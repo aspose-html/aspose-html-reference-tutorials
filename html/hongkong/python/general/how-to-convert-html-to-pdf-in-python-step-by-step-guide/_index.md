@@ -55,10 +55,6 @@ title: 如何在 Python 中將 HTML 轉換為 PDF – 步驟教學
 url: /zh-hant/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中將 HTML 轉換為 PDF – 完整教學
 
 曾經想過 **how to convert html to pdf** 而不必與數十個命令列工具搏鬥嗎？你並不孤單。無論你是在構建報表引擎、自動化發票，或只是需要一個整潔的網頁 PDF 快照，使用 Python 將 HTML 轉成 PDF 都可能感覺像在大海撈針。
@@ -78,14 +74,12 @@ url: /zh-hant/python/general/how-to-convert-html-to-pdf-in-python-step-by-step-g
 
 ---
 
-![如何在 Python 中將 HTML 轉換為 PDF 範例](https://example.com/convert-html-pdf.png "如何在 Python 中將 HTML 轉換為 PDF")
-
 ## 步驟 1：安裝 Aspose.HTML for Python
 
 首先，你需要安裝此函式庫。套件名稱為 `aspose-html`。打開終端機並執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv .venv`）以確保相依性與全域 site‑packages 隔離。
@@ -271,8 +265,3 @@ asyncio.run(async_convert())
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
 - [使用 Aspose.HTML 在 .NET 中轉換 HTML 為 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [從 HTML 建立 PDF – C# 步驟教學指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

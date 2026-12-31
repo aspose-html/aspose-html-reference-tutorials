@@ -55,10 +55,6 @@ title: How to Render HTML as PNG with Aspose.HTML
 url: /net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render HTML as PNG with Aspose.HTML
 
 Ever wondered **how to render HTML** directly into an image file without juggling a browser screenshot? You're not alone. Whether you're building a thumbnail generator for newsletters or need a quick preview of user‑generated markup, converting HTML to image is a handy trick. In this tutorial we'll walk through the whole process—**convert HTML to image**, **configure image size**, and **set text options**—so you can **save HTML as PNG** in just a few lines of C#.
@@ -254,17 +250,10 @@ Next, try experimenting with different dimensions, DPI settings, or even renderi
 
 Got more questions about rendering, licensing, or performance tweaks? Drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

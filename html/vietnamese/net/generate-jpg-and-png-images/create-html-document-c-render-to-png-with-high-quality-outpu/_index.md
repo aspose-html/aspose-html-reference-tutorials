@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML C# – Render sang PNG với đầu ra chất lư�
 url: /vi/net/generate-jpg-and-png-images/create-html-document-c-render-to-png-with-high-quality-outpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML C# – Render thành PNG với Đầu ra Chất lượng Cao
 
 Bạn đã bao giờ cần **create HTML document C#** và ngay lập tức có được một PNG pixel‑perfect? Bạn không phải là người duy nhất—các nhà phát triển xây dựng bản xem trước email, hình thu nhỏ báo cáo, hoặc các pipeline PDF‑first luôn gặp phải rào cản này. Tin tốt là với Aspose.HTML bạn có thể **convert HTML to image** trong vài dòng, và bạn sẽ luôn có được một **high quality PNG** mỗi lần.
@@ -221,8 +217,3 @@ Bạn có thể thoải mái thử nghiệm với các kiểu CSS khác nhau, ca
 ---
 
 *Chúc lập trình vui vẻ! Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng bạn khắc phục.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

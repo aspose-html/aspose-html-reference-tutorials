@@ -53,10 +53,6 @@ title: ZipHandler 사용 방법 – C#에서 웹페이지를 ZIP으로 아카이
 url: /ko/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZipHandler 사용 방법 – C#에서 웹페이지를 ZIP으로 아카이브하기
 
 전체 웹페이지를 깔끔한 ZIP 파일에 저장하는 **ZipHandler 사용 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 백업 도구, 콘텐츠‑캐싱 서비스 구축, 혹은 오프라인 독서를 위해 페이지를 빠르게 다운로드해야 할 때, 이 패턴을 마스터하면 수작업 시간을 크게 절감할 수 있습니다.
@@ -73,8 +69,6 @@ url: /ko/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 - 원하는 IDE 또는 편집기 (Visual Studio, VS Code, Rider 등 편한 것을 선택하세요).
 
 그게 전부입니다. 준비되셨나요? 시작해봅시다.
-
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
 
 ## ZipHandler 사용 방법: ZIP 아카이브 설정하기
 
@@ -243,8 +237,3 @@ using Stream entryStream = zip.CreateEntry(entryName, password: "Secret123");
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

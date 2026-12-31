@@ -44,10 +44,6 @@ title: Cách trích xuất SVG từ HTML bằng Python – Hướng dẫn toàn 
 url: /vi/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất SVG từ HTML bằng Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách trích xuất SVG** từ một trang HTML lộn xộn mà không làm rối tóc chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một web‑scraper, một pipeline thiết kế, hay chỉ cần xuất hàng loạt các biểu tượng, việc biết **cách trích xuất SVG** là một mẹo hữu ích giúp tiết kiệm thời gian và giảm căng thẳng.
@@ -61,7 +57,7 @@ Trong tutorial này, chúng tôi sẽ chỉ cho bạn **cách trích xuất SVG*
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8+ (code sử dụng f‑strings, vì vậy 3.6+ là mức tối thiểu tuyệt đối)
-* `pip install aspose-html` – thư viện thương mại hỗ trợ việc phân tích HTML của chúng ta
+* `pip install aspose-html-net` – thư viện thương mại hỗ trợ việc phân tích HTML của chúng ta
 * Một thư mục chứa tệp `input.html` có các SVG bạn muốn lấy ra
 * Quyền ghi vào thư mục đầu ra (chúng tôi sẽ gọi nó là `YOUR_DIRECTORY`)
 
@@ -262,14 +258,8 @@ Mỗi chủ đề trên đều liên quan tới các từ khóa phụ của chú
 
 *Chúc bạn hacking vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub. Thế giới SVG rộng lớn, nhưng với công cụ phù hợp, việc trích xuất chúng trở nên dễ dàng như ăn bánh.*
 
-
 ## Bạn nên học gì tiếp theo?
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

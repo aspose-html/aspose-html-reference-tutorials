@@ -56,10 +56,6 @@ title: How to Set max_handling_depth in Aspose.HTML Python – Complete Guide
 url: /python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set max_handling_depth in Aspose.HTML Python – Complete Guide
 
 Ever wondered **how to set max_handling_depth** when loading a massive HTML file with Aspose.HTML in Python? You’re not the only one. Large pages can contain deeply nested resources—think endless iframes, style imports, or script‑generated fragments—that may cause your parser to spin forever or consume too much memory.
@@ -78,7 +74,7 @@ No prior experience with Aspose.HTML is required—just a basic Python setup and
 ## Prerequisites
 
 1. Python 3.8 or newer installed on your machine.  
-2. The Aspose.HTML for Python via .NET package (`aspose-html`) installed (`pip install aspose-html`).  
+2. The Aspose.HTML for Python via .NET package (`aspose-html`) installed (`pip install aspose-html-net`).  
 3. A sample HTML file (e.g., `big_page.html`) that contains nested resources you want to control.  
 
 If you already have these, great—let’s dive in.
@@ -259,17 +255,10 @@ Ready for the next step? Try combining this technique with **Aspose.HTML resourc
 
 Happy coding, and may your HTML processing stay fast and safe!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

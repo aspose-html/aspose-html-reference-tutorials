@@ -49,10 +49,6 @@ title: Wie man eine HTML-Datei mit Python in ein Word-Dokument und PNG-Bilder ko
 url: /de/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML-Datei in Word-Dokument und PNG-Bilder mit Python konvertiert
 
 Wenn Sie **HTML-Datei in Word-Dokument** schnell konvertieren müssen, zeigt Ihnen dieser Leitfaden genau, wie es geht. Sie lernen außerdem, PNG‑Schnappschüsse aus derselben HTML‑Quelle zu erstellen, alles mit nur wenigen Zeilen Python‑Code.
@@ -68,7 +64,7 @@ Das Tutorial deckt den kompletten Workflow ab: Installation von Aspose.HTML, Vor
 Sie können die Bibliothek installieren mit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Profi‑Tipp:** Installieren Sie das Paket in einer virtuellen Umgebung, um Abhängigkeiten isoliert zu halten.
@@ -269,8 +265,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML in PNG in .NET mit Aspose.HTML konvertieren](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Wie man HTML in PDF mit Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Wie man HTML in JPEG mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

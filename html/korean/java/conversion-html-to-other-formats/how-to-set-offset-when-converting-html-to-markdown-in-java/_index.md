@@ -22,10 +22,6 @@ title: Java에서 HTML을 Markdown으로 변환할 때 오프셋을 설정하는
 url: /ko/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환할 때 오프셋 설정 방법 (Java)
 
 HTML을 *markdown*으로 변환한 뒤에 제목이 정확히 맞춰지도록 **오프셋을 설정하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 소스 HTML이 이미 최상위 제목을 사용하고 있을 때, 생성된 Markdown이 `#` 대신 `##` 로 시작하면서 막히는 개발자가 많습니다. 이 튜토리얼에서는 HTML 파일을 로드하고, 제목 레벨 오프셋을 조정하고, 변환한 뒤 **markdown 파일을 저장**하는 전체 과정을 단계별로 살펴보겠습니다.
@@ -49,8 +45,6 @@ HTML을 *markdown*으로 변환한 뒤에 제목이 정확히 맞춰지도록 **
 ```
 
 > **Pro tip:** Aspose는 무료 체험 라이선스를 제공합니다; 코드를 변경하지 않고도 나중에 상용 키로 교체할 수 있습니다.
-
-![HTML에서 Markdown 변환 시 오프셋 설정 방법](https://example.com/placeholder-image.png "오프셋 설정 방법")
 
 ## How to Set Offset in the Conversion Process
 
@@ -178,8 +172,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 `MarkdownSaveOptions`를 이용해 **오프셋을 설정**하는 방법을 다루고, 전체 *convert html to markdown* 예제를 보여주었으며, **markdown 파일을 안전하게 저장**하는 방법을 설명했습니다. 이 단계들을 따르면 Java에서 HTML 콘텐츠를 깔끔하고 계층 구조를 유지하는 Markdown으로 신뢰성 있게 변환할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

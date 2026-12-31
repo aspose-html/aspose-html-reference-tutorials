@@ -23,10 +23,6 @@ title: EPUB を PDF に変換する際のフォント埋め込み方法 – Java
 url: /ja/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB を PDF に変換する際のフォント埋め込み方法 – Java ガイド
 
 EPUB ファイルを洗練された PDF に変換する際に **フォントを埋め込む方法** を疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が、結果の PDF が元の電子書籍の美しいタイポグラフィではなく、デフォルトのシステムフォントの乱れのようになるという問題に直面しています。  
@@ -183,8 +179,6 @@ public class ConvertEpubToPdf {
 
 ## ビジュアルサマリー
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *上の画像はフローを示しています：EPUB → HTMLDocument → PdfSaveOptions（フォント埋め込み＋余白） → Converter → PDF。*
 
 ---
@@ -200,8 +194,3 @@ public class ConvertEpubToPdf {
 - 特定の用紙サイズに合わせて異なる余白値を試す（ターゲットプリンタごとの `set pdf margins`）。
 
 コードを自由に調整したり、異なるフォントを試したり、PDF 暗号化などの他の Aspose 機能と組み合わせても構いません。コーディングを楽しんで、あなたの PDF が常に完璧なタイポグラフィを保てますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

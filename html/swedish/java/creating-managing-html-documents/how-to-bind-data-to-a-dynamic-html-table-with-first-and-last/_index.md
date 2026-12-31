@@ -36,10 +36,6 @@ title: Hur man binder data till en dynamisk HTML‑tabell med kolumner för för
 url: /sv/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så binder du data till en dynamisk HTML‑tabell med kolumner för för- och efternamn
 
 Om du behöver **binda data** till en tabell som växer med varje post, visar den här guiden en komplett lösning. Du får se hur du genererar en dynamisk HTML‑tabell, fyller på tabellrader och visar varje persons för‑ och efternamn utan att skriva repetitiv markup.
@@ -318,8 +314,3 @@ De följande tutorialerna behandlar närliggande ämnen som bygger vidare på te
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

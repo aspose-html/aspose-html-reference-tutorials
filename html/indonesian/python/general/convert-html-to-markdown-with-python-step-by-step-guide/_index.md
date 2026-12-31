@@ -56,10 +56,6 @@ title: Mengonversi HTML ke markdown dengan Python – panduan langkah demi langk
 url: /id/python/general/convert-html-to-markdown-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke markdown dengan Python – panduan langkah demi langkah
 
 Jika Anda perlu **mengonversi HTML ke markdown**, tutorial ini menunjukkan secara tepat cara melakukannya di Python. Anda akan melihat contoh singkat yang siap produksi yang menjawab **bagaimana cara mengonversi file html ke markdown** tanpa meninggalkan IDE Anda.
@@ -79,7 +75,7 @@ Kami akan melangkah melalui pemasangan pustaka, mengonfigurasi markdown ala Git,
 Aspose.HTML menyediakan kelas `Converter` dan `MarkdownSaveOptions` yang digunakan dalam contoh.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini menyertakan semua binary native, sehingga tidak diperlukan pustaka sistem tambahan.
@@ -246,8 +242,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Konversi HTML ke Markdown dalam Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

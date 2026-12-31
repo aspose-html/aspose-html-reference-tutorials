@@ -53,10 +53,6 @@ title: Python'da ID ile öğeyi al – Tam HTML Manipülasyon Rehberi
 url: /tr/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da ID ile öğe al – Tam HTML Manipülasyon Rehberi
 
 Hiç hızlı bir Python betiği yazarken bir HTML sayfasından **get element by id** almanız gerekti mi? Yalnız değilsiniz—çoğu geliştirici, site taramaya ya da yerel raporları düzenlemeye başladığında aynı engelle karşılaşır. İyi haber? Birkaç satır kodla öğenin metnini okuyabilir, arka plan rengini değiştirebilir ve hatta yeni nitelikler (attributes) ayarlayabilirsiniz, tüm bunları editörünüzden çıkmadan.
@@ -278,8 +274,3 @@ Temel konuları öğrendiğinize göre, aşağıdaki adımları düşünün:
 - [Aspose.HTML for Java Kullanarak HTML Nasıl Düzenlenir](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Java’da HTML Sorgulama – Tam Öğretici](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Java’da HTML’yi PDF’ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

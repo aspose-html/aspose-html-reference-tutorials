@@ -49,10 +49,6 @@ title: 如何在 Python 中将 HTML 转换为 Markdown 并提取链接
 url: /zh/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中将 HTML 转换为 Markdown 并提取链接
 
 如果你需要 **将 HTML 转换为 Markdown**，本教程提供了一个完整、可直接运行的解决方案。你将看到如何从 HTML 中提取链接、选择 GitLab 风格的 Markdown 格式化器，以及仅用几行代码保存结果。
@@ -68,7 +64,7 @@ url: /zh/python/general/how-to-convert-html-to-markdown-and-extract-links-in-pyt
 你可以使用以下命令安装该库：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小贴士：** 使用虚拟环境来保持依赖的隔离。
@@ -230,7 +226,6 @@ python convert_html_to_markdown.py
 
 祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每个资源都提供了完整的可运行代码示例和逐步解释。
@@ -238,8 +233,3 @@ python convert_html_to_markdown.py
 - [将 HTML 转换为 Markdown（Python） – 提取链接和段落](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [将 HTML 转换为 Markdown（Python） – GitLab 风格指南](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [使用 Python 将 HTML 转换为 Markdown – 完整指南](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

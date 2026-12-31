@@ -38,10 +38,6 @@ title: Cara mengubah warna latar belakang javascript menggunakan Java
 url: /id/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah warna latar belakang javascript menggunakan Java
 
 Jika Anda perlu **change background color javascript** dalam file HTML yang ada, Anda dapat melakukannya sepenuhnya dari Java tanpa membuka peramban. Tutorial ini menunjukkan cara **load html in java**, mengeksekusi potongan JavaScript kecil, dan kemudian **modify html with java** sehingga latar belakang halaman diperbarui.  
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Get Computed Style Java – Extract Background Color from HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [How to Load HTML, Set Device DPI & Read Background Color](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Generate HTML from JavaScript in Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

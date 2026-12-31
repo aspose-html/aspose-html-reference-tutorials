@@ -21,10 +21,6 @@ title: Vyhodnocení JavaScriptu v Javě – kompletní průvodce s Aspose.HTML
 url: /cs/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhodnocení JavaScriptu v Javě – Kompletní průvodce s Aspose.HTML
 
 Už jste někdy potřebovali **vyhodnotit JavaScript v Javě**, ale nebyli jste si jisti, které API může překlenout tuto mezeru? Nejste sami; mnoho vývojářů Java narazilo na tento problém při pokusu manipulovat s HTML nebo spouštět klientskou logiku na serveru. Dobrá zpráva? Aspose.HTML vám poskytuje skriptový engine, který vám umožní **spouštět JavaScript z Javy**, měnit DOM a volat funkce — vše bez prohlížeče.
@@ -118,8 +114,6 @@ Nakonec demonstrujeme **nastavení innerHTML pomocí JavaScriptu** spuštěním 
 
 ---
 
-![příklad vyhodnocení javascriptu v jave – ukazuje výstup v konzoli Java](https://example.com/images/eval-js-in-java.png)
-
 *Image alt text: příklad vyhodnocení javascriptu v jave – ukazuje výstup v konzoli Java*
 
 ## Běžné varianty a okrajové případy
@@ -208,8 +202,3 @@ Odtud můžete zkoumat:
 Neváhejte experimentovat — vyměňte funkci `add` za něco složitějšího, nebo pošlete JSON řetězce do skriptu a znovu je v Javě parsujte. Možnosti jsou tak otevřené jako konzole prohlížeče, ale s bezpečností a výkonem server‑side Java procesu.
 
 Máte otázky nebo jste narazili na problém? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

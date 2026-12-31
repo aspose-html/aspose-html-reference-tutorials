@@ -30,10 +30,6 @@ title: Tạo tài liệu HTML trong C# – Hướng dẫn lập trình toàn di�
 url: /vi/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu HTML trong C# – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ cần **create html document** trong C# nhưng không biết bắt đầu từ đâu? Bạn không cô đơn; nhiều nhà phát triển gặp phải rào cản này khi lần đầu tiên cố gắng thao tác HTML ở phía máy chủ. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách **load html string**, tìm một nút bằng **get element by id**, và sau đó **set font style** hoặc **modify paragraph style** mà không cần sử dụng một engine trình duyệt nặng.
@@ -264,8 +260,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Tạo HTML từ Chuỗi trong C# – Hướng dẫn Trình xử lý Tài nguyên Tùy chỉnh](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Tạo Tài liệu HTML với Văn bản Định dạng và Xuất ra PDF – Hướng dẫn Toàn diện](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Tạo PDF từ HTML – Hướng dẫn C# Từng Bước](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

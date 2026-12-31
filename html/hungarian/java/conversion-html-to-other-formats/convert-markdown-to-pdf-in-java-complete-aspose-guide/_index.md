@@ -50,10 +50,6 @@ title: Markdown átalakítása PDF-re Java-ban – Teljes Aspose útmutató
 url: /hu/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown konvertálása PDF‑re Java‑ban – Teljes Aspose útmutató
 
 Gondolkodtál már azon, hogyan **konvertálj markdown‑t pdf‑re** anélkül, hogy harmadik féltől származó CLI‑eszközt kellene használnod? Nem vagy egyedül. Sok fejlesztőnek kell egy README.md‑t vagy bármilyen más markdown fájlt egy kifinomult PDF‑vé alakítania, és emellett egy teljes weboldalt egyetlen MHTML fájlba archiválni. A jó hír? Az Aspose.HTML for Java mindkét feladatot néhány kódsorral megoldja.
@@ -216,8 +212,6 @@ Ha minden rendben van, a konzolon két sikerüzenetet látsz. Ellenőrizd a kime
 
 Below is the complete, self‑contained Java program you can copy‑paste into a fresh Maven project. It includes imports, error handling, and comments that explain every non‑obvious line.
 
- 
-
 ## What Should You Learn Next?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
@@ -225,8 +219,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

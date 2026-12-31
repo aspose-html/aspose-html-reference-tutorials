@@ -22,10 +22,6 @@ title: epub 轉 pdf 教學：使用 Java 與 Aspose 轉換電子書
 url: /zh-hant/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-ebooks-with-java-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub to pdf 教學 – 將 EPUB 轉換為內嵌字型的 PDF
 
 在尋找真正可行的 **epub to pdf 教學** 嗎？本指南將一步步說明如何使用 Aspose HTML for Java 將 **epub** 檔案轉換為內嵌所有字型的 PDF。
@@ -185,8 +181,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - 深入其他 Aspose 格式，例如將 HTML 或 SVG 轉為 PDF，擴充文件自動化工具箱。
 
 祝開發順利，盡情享受將任何電子書轉換為完美 PDF 的自由！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

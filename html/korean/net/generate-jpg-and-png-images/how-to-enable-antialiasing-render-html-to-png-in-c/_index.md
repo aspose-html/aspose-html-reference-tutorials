@@ -22,10 +22,6 @@ title: 안티앨리어싱 활성화 방법 – C#에서 HTML을 PNG로 렌더링
 url: /ko/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable Antialiasing – Render HTML to PNG in C#
 
 웹 페이지를 이미지로 변환할 때 **안티앨리어싱을 어떻게 활성화하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 특히 고해상도 화면에 표시될 PNG 출력물에서 더 선명한 스크린샷을 원합니다. 좋은 소식은 Aspose.Html을 사용하면 단 하나의 플래그만 켜면 별도의 이미지 처리 없이 부드러운 가장자리를 얻을 수 있다는 것입니다.
@@ -189,8 +185,3 @@ C#에서 HTML‑to‑PNG 변환 시 **안티앨리어싱을 활성화**하는 �
 다음 과제로 **대량으로 html을 이미지로 변환**하거나 다양한 출력 포맷을 실험해 보세요. 혹은 이 코드를 웹 API에 통합해 요청 시 스크린샷을 제공하도록 할 수도 있습니다. 동일한 원칙을 적용하면 언제든지 전문적인 시각 결과물을 얻을 수 있습니다.
 
 Happy coding, and may your pixels always be smooth!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

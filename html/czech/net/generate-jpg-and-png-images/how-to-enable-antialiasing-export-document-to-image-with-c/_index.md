@@ -22,10 +22,6 @@ title: Jak povolit antialiasing – export dokumentu do obrázku pomocí C#
 url: /cs/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing – Export dokumentu do obrázku v C#
 
 Už jste se někdy zamýšleli **jak povolit antialiasing** při převodu dokumentu na obrázek? Možná jste zkusili rychlé volání `Save` a výsledek vypadal zubatě, zejména u úhlopříčných čar. Dobrá zpráva je, že nepotřebujete grafického kouzelníka – stačí jen pár řádků C# a správné možnosti.
@@ -215,8 +211,3 @@ Dále můžete zkusit přidat vodoznaky, upravit DPI pro výstup v tiskové kval
 Šťastné programování a užívejte si ty ostré, antialiasované obrázky! 
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

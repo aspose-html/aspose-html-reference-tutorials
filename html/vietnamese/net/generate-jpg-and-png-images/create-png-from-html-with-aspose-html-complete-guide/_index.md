@@ -21,10 +21,6 @@ title: Tạo PNG từ HTML với Aspose.HTML – Hướng dẫn toàn diện
 url: /vi/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML với Aspose.HTML – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo PNG từ HTML** nhưng không chắc thư viện nào có thể thực hiện mà không gặp rắc rối chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một khó khăn khi họ muốn chuyển một đoạn mã nhỏ thành một hình ảnh sắc nét cho email, báo cáo hoặc chia sẻ trên mạng xã hội.  
@@ -195,8 +191,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑tới‑cu�
 Bước tiếp theo? Hãy thử thay chuỗi HTML bằng một Razor view, thử nghiệm với các `ImageFormat` khác nhau, hoặc tăng DPI để có đồ họa chất lượng in. Mẫu tương tự cũng hoạt động cho PDF, SVG, và thậm chí GIF động—chỉ cần thay đổi lớp renderer.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu có gì chưa rõ. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

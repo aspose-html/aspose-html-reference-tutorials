@@ -53,10 +53,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -66,10 +64,6 @@ tags:
 title: Aspose HTML-licenstutorial – Aktivera Aspose.HTML i Python
 url: /sv/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose HTML Licenstutorial – Aktivera Aspose.HTML i Python
 
@@ -95,7 +89,7 @@ Innan vi dyker ner, se till att du har:
 2. Paketet **Aspose.HTML for Python via .NET** installerat. Du kan hämta det med:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. En giltig **Aspose.HTML-licensfil** (`license.lic`). Om du ännu inte har en, begär den från Aspose‑portalen.
@@ -259,8 +253,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Applicera mätlicens i .NET med Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Hur man ställer in timeout i Aspose.HTML för Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Skapa HTML‑fil i Java & konfigurera nätverkstjänst (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

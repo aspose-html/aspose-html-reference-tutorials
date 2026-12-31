@@ -23,10 +23,6 @@ title: Uložení HTML stránky jako PNG v Javě – kompletní tutoriál
 url: /cs/java/conversion-html-to-various-image-formats/save-html-page-as-png-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML stránky jako PNG v Javě – Kompletní tutoriál
 
 Už jste někdy potřebovali **uložit HTML stránku jako PNG**, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když potřebují rychlý snímek webové stránky pro zprávy, náhledy nebo testování. V tomto průvodci vás provedeme **jak renderovat HTML do PNG** pomocí Aspose.HTML pro Java a také vám ukážeme, jak **nastavit velikost viewportu v Javě**, aby výstup vypadal přesně tak, jak očekáváte.
@@ -222,10 +218,3 @@ V tomto tutoriálu jsme vám ukázali **jak uložit HTML stránku jako PNG** pom
 - Prozkoumejte další exportní formáty jako JPEG nebo PDF výměnou `SaveFormat.PNG` za `SaveFormat.JPEG` nebo `SaveFormat.PDF`.
 
 Neváhejte kód upravit, sdílet své výsledky nebo klást otázky v komentářích. Šťastné renderování!  
-
-![Snímek renderovaného HTML uloženého jako PNG](https://example.com/placeholder.png "ukázka uložení html stránky jako png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

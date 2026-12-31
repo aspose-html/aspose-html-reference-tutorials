@@ -9,10 +9,6 @@ url: /sv/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man redigerar HTML-dokumentträd i Aspose.HTML för Java
 
 ## Introduction
@@ -152,31 +148,23 @@ Ja, en giltig licens krävs för utökad användning, men du kan börja med en t
 ### Where can I find support for Aspose.HTML?
 Du kan få support från Aspose forum [here](https://forum.aspose.com/c/html/29).
 
-## Frequently Asked Questions
-**Q: Can I edit an existing HTML file instead of creating a new one?**  
-A: Absolut. Ladda filen med `new HTMLDocument("input.html")` och manipulera sedan DOM på samma sätt som i exemplet ovan.
+### Can I edit an existing HTML file instead of creating a new one?
+Absolut. Ladda filen med `new HTMLDocument("input.html")` och manipulera sedan DOM på samma sätt som i exemplet ovan.
 
-**Q: How do I add multiple custom attributes to an element?**  
-A: Anropa `setAttribute` upprepade gånger med olika attributnamn, t.ex. `p.setAttribute("class", "myClass");`.
+### How do I add multiple custom attributes to an element?
+Anropa `setAttribute` upprepade gånger med olika attributnamn, t.ex. `p.setAttribute("class", "myClass");`.
 
-**Q: Is it possible to insert CSS styles programmatically?**  
-A: Ja. Skapa ett `<style>`-element via `document.createElement("style")`, sätt dess textinnehåll och lägg till det i `<head>`.
+### Is it possible to insert CSS styles programmatically?
+Ja. Skapa ett `<style>`-element via `document.createElement("style")`, sätt dess textinnehåll och lägg till det i `<head>`.
 
-**Q: Does Aspose.HTML support HTML5 elements?**  
-A: Biblioteket stödjer fullt ut moderna HTML5-taggar som `<section>`, `<article>`, `<canvas>` osv.
+### Does Aspose.HTML support HTML5 elements?
+Biblioteket stödjer fullt ut moderna HTML5-taggar som `<section>`, `<article>`, `<canvas>` osv.
 
-**Q: What Java version is recommended for best compatibility?**  
-A: Java 11 eller nyare ger den mest stabila körmiljön för Aspose.HTML för Java.
+### What Java version is recommended for best compatibility?
+Java 11 eller nyare ger den mest stabila körmiljön för Aspose.HTML för Java.
 
 ---
 
-**Last Updated:** 2026-02-12  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-02-12  
+**Testat med:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Författare:** Aspose  

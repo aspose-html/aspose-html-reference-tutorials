@@ -22,10 +22,6 @@ title: HTMLのハイライト方法 – テキスト検索と<mark>で置換
 url: /ja/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML をハイライトする方法 – テキスト検索と `<mark>` で置換
 
 特定の単語が複数回出現する場合、**HTML をハイライトする方法**を知りたくありませんか？ドキュメントサイトやブログエンジンを構築しているとき、あるいは静的ページでブランド名を強調したいときに役立ちます。実は、HTML 内のテキストを検索し、結果を `<mark>` 要素でラップすれば、かなりシンプルに実現できます。
@@ -193,8 +189,3 @@ public class HighlightAspose {
 これらのバリエーションに挑戦すれば、Aspose.HTML API と一般的なテキスト処理パターンの両方に対する理解が深まります。  
 
 何か問題が発生したり、さらなる改善アイデアがあればコメントで教えてください。ハッピー・ハイライト！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

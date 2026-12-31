@@ -44,10 +44,6 @@ title: Převod HTML na EPUB – Kompletní průvodce s obrázkem obálky
 url: /cs/python/general/convert-html-to-epub-complete-guide-with-cover-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na EPUB – Kompletní průvodce s úvodním obrázkem
 
 Už jste se někdy zamýšleli, jak **převést HTML na EPUB** bez honení se po desítkách nástrojů? Nejste sami. Mnoho vývojářů potřebuje spolehlivý způsob, jak převést webové stránky nebo statické HTML soubory na úhledné e‑knihy, a také chtějí pěkný úvodní obrázek, aby soubor vypadal profesionálně.  
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést EPUB na PDF pomocí Javy – Použití Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Převod EPUB na PDF a obrázky s Aspose.HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Aspose HTML Java – Tutoriál převodu EPUB na XPS](/html/english/java/conversion-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

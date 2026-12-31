@@ -29,10 +29,6 @@ title: แปลง HTML เป็น PNG ด้วย Python – คู่ม�
 url: /th/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PNG ใน Python – คู่มือการบันทึกแบบสตรีมมิ่งแบบครบถ้วน
 
 เคยสงสัย **วิธีแปลง HTML เป็น PNG ใน Python** โดยไม่ต้องสร้างไฟล์ชั่วคราวบนดิสก์หรือไม่? ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อ **แปลง HTML เป็น PNG** ด้วยฟีเจอร์การบันทึกแบบสตรีมมิ่ง, เพื่อให้คุณสามารถ **เขียน PNG ไปยังไฟล์** อย่างรวดเร็วและสะอาด แม้ว่าคุณจะต้องแปลงหน้ารายงานขนาดใหญ่เป็นภาพหรือจำเป็นต้องทำรูปย่อสำหรับการแสดงตัวอย่างบนเว็บ เทคนิคนี้ทำงานได้กับเอกสาร HTML ขนาดใดก็ได้
@@ -56,7 +52,7 @@ url: /th/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 ก่อนที่เราจะ **แปลง HTML เป็น PNG** เราต้องการไลบรารีที่เข้าใจการเรนเดอร์ HTML และสามารถสร้างภาพราสเตอร์ได้ ในตัวอย่างนี้เราจะใช้ **Aspose.HTML for Python via .NET** ซึ่งมีคลาส `Converter` พร้อมการสนับสนุนการสตรีมมิ่งในตัว
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับมืออาชีพ:** หากคุณอยู่ในสภาพแวดล้อมที่จำกัด (เช่น AWS Lambda) ให้พิจารณาใช้ Docker image แบบบางที่มี dependencies เนทีฟอยู่แล้ว จะช่วยคุณหลีกเลี่ยงการต่อสู้กับข้อผิดพลาดระหว่างรันในภายหลัง
@@ -220,8 +216,3 @@ file YOUR_DIRECTORY/huge-page.png
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

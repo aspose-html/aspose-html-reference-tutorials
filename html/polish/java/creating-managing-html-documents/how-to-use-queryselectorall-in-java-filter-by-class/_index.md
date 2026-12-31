@@ -24,10 +24,6 @@ title: Jak używać querySelectorAll w Javie – filtrowanie według klasy
 url: /pl/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać querySelectorAll w Javie – filtrowanie po klasie
 
 Użycie querySelectorAll w Javie jest kluczowe, gdy potrzebujesz pobrać konkretne elementy z dokumentu HTML. W tym samouczku będziemy filtrować elementy po klasie, odczytywać wartości atrybutów i iterować po NodeList, aby wyciągnąć ceny produktów ze strony katalogu.  
@@ -42,8 +38,6 @@ Wyjdziesz z kompletnym, uruchamialnym programem, który:
 * **Iterates the resulting NodeList** (`iterate nodelist java`).
 
 Wcześniejsze doświadczenie z Aspose.HTML nie jest wymagane — wystarczy podstawowa konfiguracja Javy i plik HTML do testowania.
-
-![przykład użycia querySelectorAll w Javie](https://example.com/images/queryselectorall-java.png "przykład użycia querySelectorAll w Javie")
 
 ---
 
@@ -213,8 +207,3 @@ Zapisz plik, skompiluj i uruchom — obserwuj wypływające ceny. 🎉
 | *Czy `querySelectorAll` jest rozróżniający wielkość liter?* | Yes—CSS selectors treat class and attribute names as case‑sensitive in HTML5. |
 | *Jak radzić sobie z ogromnym plikiem HTML?* | Aspose.HTML streams the document, but you can also limit the selector to a subtree (`someElement.querySelectorAll(...)`). |
 | *Co |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

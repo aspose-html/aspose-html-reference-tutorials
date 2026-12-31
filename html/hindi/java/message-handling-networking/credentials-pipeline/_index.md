@@ -76,10 +76,6 @@ url: /hi/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java में प्रमाणपत्रों को कैसे संभालें
 
 ## परिचय
@@ -197,11 +193,3 @@ document.dispose();
 - [Load HTML Documents with Credentials in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

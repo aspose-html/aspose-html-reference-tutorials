@@ -50,10 +50,6 @@ title: HTML'yi Markdown'a dönüştürmek ve Python'da bağlantıları çıkarma
 url: /tr/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'i Markdown'e Dönüştürme ve Python'da Bağlantıları Çıkarma
 
 HTML'i **Markdown'e dönüştürmeniz** gerektiğinde, bu eğitim tam, çalıştırmaya hazır bir çözüm sunar. HTML'den bağlantıları nasıl çıkaracağınızı, GitLab‑tarzı Markdown biçimlendiricisini nasıl seçeceğinizi ve sonucu sadece birkaç satır kodla nasıl kaydedeceğinizi göreceksiniz.
@@ -69,7 +65,7 @@ Kılavuz, ihtiyacınız olan her şeyi kapsar: gerekli paketler, HTML'nin farkl�
 Kütüphaneyi şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam kullanın.
@@ -231,17 +227,10 @@ Artık Python'da **HTML'i Markdown'e dönüştürme**, HTML'den bağlantı çık
 
 Kodlamanın tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [HTML'i Markdown'e Dönüştürme Python – Bağlantıları ve Paragrafları Çıkarma](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Python'da HTML'i Markdown'e Dönüştürme – GitLab Tarzı Kılavuz](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Python ile HTML'i Markdown'e Dönüştürme – Tam Kılavuz](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Hur du kör skript – kör JavaScript & extrahera data
 url: /sv/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör skript – kör JavaScript & extrahera data
 
 Om du behöver **how to run scripts** som är inbäddade i en HTML‑sida från en vanlig Java‑applikation, har du kommit till rätt ställe. Många webb‑skrapnings‑ eller automationsscenario misslyckas eftersom data bara visas efter att sidans JavaScript har körts. I den här handledningen kommer du att lära dig ett komplett, produktionsklart sätt att **run scripts**, sedan **get element by id**, och slutligen **extract inner text** med Aspose.HTML för Java. Vi kommer också att beröra **how to execute javascript** i andra miljöer och varför **run javascript in java** kan vara en spelväxlare för huvudlös automation.
@@ -346,10 +342,3 @@ Du har nu ett robust, end‑to‑end‑recept för **how to run scripts**, hämt
 - [Aktivera skriptkörning i Java komplett Aspose HTML‑guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Kör Javascript i Java komplett Aspose HTML‑guide](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Kör Javascript i HTML med Aspose HTML för Java fullständig guide](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

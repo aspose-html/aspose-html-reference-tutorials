@@ -57,17 +57,11 @@ title: Aspose を使用した HTML から PDF への変換方法 – 完全ガ�
 url: /ja/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用した HTML から PDF への変換ガイド – 完全版
 
 大きな HTML レポートをすっきりした PDF に変換する必要があるとき、**Aspose の使い方**を疑問に思ったことはありませんか？ あなたは一人ではありません。多くの開発者が、特にソースファイルが数メガバイトになると、メモリを大量に消費せずに **HTML を PDF に変換**しようとして壁にぶつかります。
 
 このチュートリアルでは、**Aspose の使い方**を実際に手を動かしながら **HTML を PDF として保存**し、ストリーミングを有効にし、出力が正しく表示されることを確認する方法を詳しく解説します。最後まで読めば、任意の Python プロジェクトに組み込める再利用可能なスニペットが手に入ります。
-
-![Aspose 変換フローの使用方法](placeholder-image.png)
 
 ## 本ガイドでカバーする内容
 
@@ -84,7 +78,7 @@ url: /ja/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML のホイールは 3.8 以降を対象としています。 |
-| `aspose.html` パッケージ (`pip install aspose-html`) | 重い処理を担うコアライブラリです。 |
+| `aspose.html` パッケージ (`pip install aspose-html-net`) | 重い処理を担うコアライブラリです。 |
 | 有効な HTML ファイル (`huge_report.html`) | 変換対象のソースです。 |
 | 出力フォルダーへの書き込み権限 | **HTML を PDF として保存**するために必要です。 |
 
@@ -95,7 +89,7 @@ url: /ja/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 まずはライブラリを仮想環境にインストールします。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストールが完了したら、使用するクラスをインポートします。
@@ -278,8 +272,3 @@ options.pdf_security.user_password = "user456"
 - [HTML を PDF に変換する Java – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML を使用して HTML‑to‑PDF Java のフォントを設定する方法](/html/english/java/configuring-environment/configure-fonts/)
 - [HTML を PDF に変換 – Aspose.HTML for Java の Web リクエスト実行](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

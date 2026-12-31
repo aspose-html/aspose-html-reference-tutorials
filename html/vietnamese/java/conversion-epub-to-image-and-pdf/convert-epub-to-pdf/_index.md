@@ -60,10 +60,6 @@ url: /vi/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách chuyển đổi epub sang pdf – Chuyển EPUB sang PDF với Aspose.HTML
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách chuyển đổi epub sang pdf** bằng Java và Aspose.HTML. Cho dù bạn đang xây dựng một bộ xử lý hàng loạt, một quy trình xuất bản e‑book, hoặc chỉ cần một cách đáng tin cậy để chuyển các tệp EPUB thành PDF có thể in được, chúng tôi sẽ hướng dẫn toàn bộ — từ cài đặt môi trường đến tinh chỉnh đầu ra và thêm watermark tùy chọn.
@@ -196,19 +192,12 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có câu hỏi, đừng ng�
 **Q: Có thể thêm watermark trong quá trình chuyển đổi không?**  
 **A:** Mặc dù phương thức `convertEPUB` cơ bản không hỗ trợ watermark trực tiếp, bạn có thể xử lý hậu kỳ PDF đã tạo bằng Aspose.PDF để thêm watermark.
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-07-23  
+**Kiểm tra với:** Aspose.HTML for Java (latest version)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Cách chuyển đổi các trang EPUB thành hình ảnh với Aspose.HTML cho Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Cách chuyển đổi hàng loạt EPUB sang XPS với Aspose.HTML cho Java](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

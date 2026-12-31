@@ -49,10 +49,6 @@ title: Ouvrir les liens dans un nouvel onglet – Guide complet pour mettre à j
 url: /fr/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ouvrir les liens dans un nouvel onglet – Guide complet pour mettre à jour les ancres HTML
 
 Vous avez déjà eu besoin d'**ouvrir les liens dans un nouvel onglet** sur une page HTML statique mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. De nombreux développeurs rencontrent ce problème lorsqu'ils nettoient des sites hérités ou ajoutent des améliorations d'accessibilité. Dans ce tutoriel, nous allons parcourir une solution pratique qui **adds target blank**, **changes link target**, et **saves modified html** en toute sécurité — le tout avec quelques lignes de Python.
@@ -268,8 +264,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment modifier le HTML avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

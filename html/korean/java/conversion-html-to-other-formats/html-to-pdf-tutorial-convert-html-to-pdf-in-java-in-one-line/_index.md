@@ -51,10 +51,6 @@ title: Java에서 HTML을 PDF로 만들기 – 한 줄로 HTML을 PDF 변환
 url: /ko/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 만들기 – 한 줄로 HTML을 PDF로 변환
 
 즉시 **HTML에서 PDF 만들기**가 필요하다면, 이 튜토리얼은 Aspose.HTML for Java를 사용하여 정확히 어떻게 하는지 보여줍니다. 몇 초만에 로컬 또는 원격 `.html` 파일을 단일 API 호출로 고품질 PDF로 변환하는 방법을 배울 수 있습니다. 이 접근 방식은 헤드리스 브라우저, 외부 명령줄 도구 또는 수동 후처리의 필요성을 없애줍니다.
@@ -190,11 +186,6 @@ A: 물론입니다 – HTML 콘텐츠를 받아 `Converter.convert`를 실행하
 **테스트 환경:** Aspose.HTML for Java 24.9  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -256,11 +247,3 @@ Converter.convert(inputHtmlPath, outputPdfPath, options);
 - [HTML을 PDF로 변환 Java – Aspose.HTML 환경 설정](/html/java/configuring-environment/)
 - [HTML을 PDF로 변환 Java - Aspose.HTML으로 페이지 여백 설정](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Aspose.HTML for Java를 사용하여 HTML에서 PDF 만들기 – 샌드박스](/html/java/configuring-environment/implement-sandboxing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Jak načíst HTML dokument ze souboru pomocí Aspose.HTML v C#
 url: /cs/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML dokument ze souboru pomocí Aspose.HTML v C#
 
 Pokud potřebujete **načíst HTML dokument ze souboru** a řídit jeho vykreslování, tento tutoriál vám ukáže kompletní, připravené řešení. Uvidíte, jak nastavit vykreslování obrázků, povolit textové hintování a poskytnout vlastní handler zdrojů, který vrací prázdné streamy pro externí assety. Na konci průvodce můžete uložit zpracované HTML do paměťového streamu nebo jakéhokoli jiného cíle, který preferujete.
@@ -230,8 +226,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

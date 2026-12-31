@@ -25,10 +25,6 @@ title: Conversione da HTML a PDF – Guida completa per la conversione batch di 
 url: /it/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione da html to pdf – Tutorial completo di conversione batch
 
 Ti è mai capitato di aver bisogno di **html to pdf conversion** per decine di file e di chiederti se sia necessario avviare un processo separato per ciascuno? È un problema comune, soprattutto quando lo stesso progetto richiede anche la trasformazione di grafiche SVG in immagini PNG o la conversione di e‑book in documenti Word. In questa guida ti mostreremo **how to batch convert** un insieme misto di documenti con un unico programma Java pulito.  
@@ -239,8 +235,6 @@ Aspose.HTML scrive messaggi diagnostici sulla console per impostazione predefini
 
 ## Panoramica visiva
 
-![html to pdf conversion batch diagram](https://example.com/batch-diagram.png "Diagram showing how html to pdf conversion, svg to png conversion, and epub to docx conversion are queued and processed together")
-
 *Testo alternativo immagine:* **html to pdf conversion** batch diagram illustrating multiple file types processed in one run.
 
 ---
@@ -252,8 +246,3 @@ Ora disponi di un esempio completo e pronto per la produzione che dimostra **htm
 Pronto per il passo successivo? Prova ad aggiungere filigrane PDF, comprimere l'output PNG o integrare questo batch in un microservizio Spring Boot. Lo stesso modello scala—basta continuare ad accodare lavori e lasciare che il motore batch faccia il lavoro pesante.
 
 Se incontri difficoltà o hai idee per ulteriori miglioramenti, lascia un commento qui sotto. Buona programmazione e goditi la semplicità della conversione batch!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

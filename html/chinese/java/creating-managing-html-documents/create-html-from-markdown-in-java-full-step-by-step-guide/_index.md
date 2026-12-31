@@ -22,10 +22,6 @@ title: 在 Java 中将 Markdown 转换为 HTML – 完整的逐步指南
 url: /zh/java/creating-managing-html-documents/create-html-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 Markdown 创建 HTML – 完整分步指南
 
 是否曾经需要**从 markdown 创建 HTML**，但不确定哪个库可以在纯 Java 中实现？你并不孤单——许多开发者在尝试将轻量级标记转换为网页就绪格式时都会遇到这个难题。好消息是 Aspose.HTML 让这项工作轻而易举，而且你甚至可以在此过程中注入自己的 CSS。
@@ -230,8 +226,3 @@ public class MarkdownToHtml {
 准备好接受下一个挑战了吗？尝试转换整套文档文件夹，或实验不同的 CSS 主题以匹配你的品牌。如果需要在其他语言中转换 markdown，思路保持不变——只需将 Java 特有的 API 替换为对应的 .NET 或 Python 实现即可。
 
 祝编码愉快，愿你的 markdown 总是轻松转换为美观的 HTML！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak podświetlić HTML – wyszukiwanie tekstu i zamiana na <mark>
 url: /pl/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podświetlić HTML – wyszukiwanie tekstu i zamiana na `<mark>`
 
 Zastanawiałeś się kiedyś, **jak podświetlić HTML**, gdy określone słowo pojawia się wielokrotnie? Być może tworzysz stronę dokumentacji, silnik bloga lub po prostu potrzebujesz wyróżnić nazwę marki na statycznej stronie. Dobra wiadomość? To całkiem proste, gdy już wiesz, jak wyszukać tekst w HTML i otoczyć wyniki elementem `<mark>`.
@@ -194,8 +190,3 @@ Co dalej? Spróbuj rozbudować skrypt, aby:
 Te warianty pogłębią Twoją znajomość zarówno API Aspose.HTML, jak i ogólnych wzorców przetwarzania tekstu.  
 
 Jeśli napotkasz problemy lub masz pomysły na dalsze usprawnienia, zostaw komentarz poniżej. Szczęśliwego podświetlania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Créer du texte sur canvas – Guide complet pour rendre du texte sur des
 url: /fr/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer du texte sur canvas – Guide complet de rendu
 
 Vous avez déjà eu besoin de **créer du texte sur canvas** sans savoir comment obtenir des glyphes nets sur chaque plateforme ? Vous n'êtes pas seul. De nombreux développeurs rencontrent un problème lorsque leur texte apparaît flou sous Linux, surtout lors de la conversion de HTML en image.  
@@ -229,8 +225,3 @@ Si vous avez rencontré des particularités ou avez des idées d’extensions, l
 ---  
 
 *Image illustrant un canvas avec du texte net (alt text : “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

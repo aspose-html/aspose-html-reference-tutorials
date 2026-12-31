@@ -23,10 +23,6 @@ title: Jak zapisać HTML w C# – niestandardowe obsługi zasobów i ZIP
 url: /pl/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML w C# – Niestandardowe obsługi zasobów i ZIP
 
 Zastanawiałeś się kiedyś **jak zapisać HTML** w C# bez dotykania systemu plików? Może potrzebujesz znaczników do szablonu e‑mail, albo chcesz je przesłać bezpośrednio do przeglądarki. Tak czy inaczej, problem jest ten sam: masz obiekt `HTMLDocument`, ale nie wiesz, gdzie powinien trafić wynik.
@@ -285,8 +281,3 @@ Przy użyciu `MemoryResourceHandler` wszystko znajduje się w RAM, co jest w por
 ## Conclusion
 
 Teraz wiesz **jak zapisać HTML** w C# przy użyciu własnego `MemoryResourceHandler` i zobaczyłeś konkretną implementację **jak utworzyć ZIP** przy pomocy `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

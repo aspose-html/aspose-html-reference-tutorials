@@ -24,10 +24,6 @@ title: Skapa HTML-dokument C# – Rendera till PNG med fet kursiv teckensnitt
 url: /sv/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-dokument C# – Rendera till PNG med fet kursiv stil
 
 Har du någonsin undrat hur man **create HTML document C#** och omedelbart får en PNG av den? Du är inte ensam. Många utvecklare stöter på problem när de behöver **render HTML to PNG** för e‑post‑miniatyrer, rapportdashboards eller bara snabba förhandsvisningar.  
@@ -161,8 +157,3 @@ Vi har just demonstrerat hur man **create HTML document C#**, konfigurerar rende
 Vad blir nästa steg? Prova att byta ut `<div>` mot en fullständig HTML‑sida, experimentera med olika `DpiX/DpiY`‑värden för högupplöst utdata, eller koppla koden till en ASP.NET‑endpoint som returnerar PNG i realtid. Möjligheterna är praktiskt taget oändliga.
 
 Om du stöter på problem eller har idéer för utökningar, lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 27
 url: /el/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και διαχείριση εγγράφων HTML στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -147,10 +141,6 @@ url: /el/java/creating-managing-html-documents/
 ### [Δημιουργία HTML από πρότυπο με Aspose.HTML για Java](./generate-html-from-a-template-with-aspose-html-for-java/)
 Μάθετε πώς να δημιουργείτε HTML χρησιμοποιώντας πρότυπο με Aspose.HTML για Java σε βήμα‑βήμα οδηγό.
 
-
-
-
-
 ### [Επανάληψη NodeList σε Java – Πλήρης Οδηγός](./iterate-over-nodelist-java-complete-guide/)
 Μάθετε πώς να επαναλαμβάνετε NodeList σε Java χρησιμοποιώντας το Aspose.HTML με αυτόν τον πλήρη οδηγό βήμα‑βήμα.
 
@@ -208,7 +198,6 @@ url: /el/java/creating-managing-html-documents/
 ### [Σεμινάριο σύνδεσης δεδομένων πίνακα HTML – δημιουργία δυναμικού πίνακα HTML](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 Μάθετε πώς να συνδέσετε δεδομένα με πίνακες HTML και να δημιουργήσετε δυναμικούς πίνακες σε Java χρησιμοποιώντας Aspose.HTML.
 
-
 ### [Πώς να μετατρέψετε πρότυπο HTML σε τελική σελίδα χρησιμοποιώντας Java και Aspose.HTML](./how-to-convert-html-template-to-a-final-page-using-java-and/)
 Μάθετε πώς να μετατρέψετε ένα HTML πρότυπο σε πλήρη τελική σελίδα με Java και Aspose.HTML, βήμα‑βήμα οδηγός.
 
@@ -220,9 +209,3 @@ url: /el/java/creating-managing-html-documents/
 
 ### [Java XPath tutorial: εξαγωγή του src της εικόνας από αρχείο HTML](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Το σεμινάριο Java XPath δείχνει πώς να διαβάσετε αρχείο HTML με Java, να φορτώσετε έγγραφο HTML με Java και να εξάγετε το src της εικόνας με Java χρησιμοποιώντας XPath. Περιλαμβάνεται πλήρες, εκτελέσιμο παράδειγμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

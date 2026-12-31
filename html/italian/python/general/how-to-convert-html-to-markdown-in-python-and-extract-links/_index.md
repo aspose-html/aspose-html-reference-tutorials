@@ -35,10 +35,6 @@ title: Come convertire HTML in Markdown con Python ed estrarre link e paragrafi
 url: /it/python/general/how-to-convert-html-to-markdown-in-python-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire HTML in Markdown in Python ed estrarre link e paragrafi
 
 Se hai bisogno di **convertire HTML in markdown** in Python, questo tutorial ti mostra una soluzione pronta all'uso. Che tu stia costruendo un generatore di siti statici o raccogliendo documentazione, imparerai come estrarre link da HTML, estrarre paragrafi da HTML e salvare HTML come markdown con un controllo preciso sull'output.
@@ -51,13 +47,13 @@ Prima di iniziare, assicurati di avere:
 
 * Python 3.8 o versioni successive installato.
 * Una licenza attiva di Aspose.HTML per Python (la versione di prova gratuita è valida per la valutazione).
-* `pip install aspose-html` per installare l'SDK.
+* `pip install aspose-html-net` per installare l'SDK.
 * Un file HTML di esempio (`sample.html`) che si trova in una cartella a cui puoi fare riferimento.
 
 Se non hai ancora installato l'SDK, esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Passo 1: Carica il documento HTML che desideri convertire
@@ -206,8 +202,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Converti HTML in Markdown in Aspose.HTML per Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converti HTML in Markdown in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Converti markdown in html – Guida Java con output PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

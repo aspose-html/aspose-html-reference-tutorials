@@ -50,10 +50,6 @@ title: Cómo usar Aspose HTML Maven para convertir HTML a WebP – guía complet
 url: /es/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Aspose HTML Maven para convertir HTML a WebP – guía completa de Java
 
 Si necesita **convertir HTML a WebP** en una aplicación Java, la forma más fiable es usar **Aspose HTML Maven**. Esta biblioteca maneja la renderización de HTML sin cabeza, la incrustación de fuentes y la codificación WebP con solo unas pocas líneas de código. En las siguientes secciones verá cómo agregar el artefacto Maven, configurar la calidad de la imagen e incluso generar AVIF como una alternativa moderna, todo sin herramientas externas.
@@ -137,8 +133,6 @@ public class ImageConvertDemo {
 Ejecutar el programa crea `output.webp` junto a su archivo fuente. Ábralo en cualquier navegador moderno y verá una captura de pantalla pixel‑perfecta del HTML renderizado. Debido a que WebP comprime de manera más eficiente que PNG, el tamaño del archivo suele ser un 30‑50 % menor.
 
 ![Captura de pantalla de una imagen WebP generada a partir de HTML – convertir html a webp](/images/webp-sample.png "convertir html a webp")
-
-*(El texto alternativo de la imagen incluye la palabra clave principal para SEO.)*
 
 ## ¿Cómo puede controlar la calidad de la imagen al guardar HTML como WebP?
 Diferentes proyectos tienen distintas limitaciones de ancho de banda, por lo que puede necesitar experimentar con valores de calidad entre 60 y 95. Los valores más bajos reducen drásticamente el tamaño del archivo a costa de artefactos visuales; los valores más altos preservan el detalle pero aumentan los bytes. Experimente con valores en el rango 60‑95 para encontrar el mejor compromiso para su caso de uso específico, probando tanto la calidad visual como el tamaño del archivo.
@@ -311,11 +305,3 @@ R: Todos los navegadores modernos (Chrome, Edge, Firefox, Safari 14+) soportan
 - [HTML a Imagen Java – Convertir HTML a TIFF con Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convertir HTML a PNG con Aspose.HTML Message Handlers en Java](/html/java/configuring-environment/use-message-handlers/)
 - [svg a png java – Convertir SVG a Imagen con Aspose.HTML para Java](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

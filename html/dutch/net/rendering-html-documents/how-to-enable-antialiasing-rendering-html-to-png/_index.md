@@ -63,10 +63,6 @@ title: Hoe antialiasing in te schakelen bij het renderen van HTML naar PNG
 url: /nl/net/rendering-html-documents/how-to-enable-antialiasing-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe antialiasing in te schakelen bij het renderen van HTML naar PNG
 
 Ever wondered **hoe antialiasing in te schakelen** while turning a web page into a crisp PNG image? You’re not alone—many developers hit a snag when the output looks jagged or blurry. The good news is that with Aspose.HTML you can smooth those edges in just a few lines of code. In this tutorial we’ll walk through the exact steps to render HTML to PNG, convert HTML to image, and finally **HTML opslaan als PNG** with antialiasing turned on.
@@ -202,8 +198,6 @@ You can now call `SaveHtmlAsPng("<html>…</html>", @"C:\temp\output.png")` from
 
 Below is a self‑contained console application that puts everything together. Copy‑paste, adjust the `YOUR_DIRECTORY` placeholder, and run it with .NET 6 or later.
 
-
-
 ## Wat je hierna zou moeten leren
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -211,8 +205,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML naar PNG renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML renderen als PNG in .NET met Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

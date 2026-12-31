@@ -23,10 +23,6 @@ title: HTML을 ZIP으로 저장하고 HTML을 PNG로 렌더링 – 완전한 C# 
 url: /ko/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 ZIP으로 저장하고 HTML을 PNG로 렌더링 – 완전 C# 가이드
 
 HTML을 **ZIP으로 저장**하고 싶었지만, 전체 과정을 메모리 내에서 처리하면서 깔끔한 아카이브를 만들 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 디스크에 두 번 접근하지 않고 웹 자산을 패키징하려 할 때 이 문제에 부딪히곤 합니다.  
@@ -262,8 +258,3 @@ All operations completed. Verify the ZIP and PNG files.
 | **Can I add multiple HTML files to the same ZIP?** | 물론 가능합니다. 추가 `HTMLDocument` 인스턴스를 만들고 각각 `Save(zipHandler)`를 호출하면 됩니다. 각 호출은 문서의 원본 파일명으로 새로운 엔트리를 생성합니다. |
 | **What if my HTML references external images?** | 외부 이미지가 상대 경로로 접근 가능하도록 하고, 렌더링 전에 해당 이미지를 ZIP에 복사하거나 base‑64 데이터 URI로 임베드하세요. |
 | **Is the `Font` class cross‑platform?** | 예, `Font` 클래스는 플랫폼에 독립적이며 Windows, Linux, macOS 모두에서 동일하게 동작합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

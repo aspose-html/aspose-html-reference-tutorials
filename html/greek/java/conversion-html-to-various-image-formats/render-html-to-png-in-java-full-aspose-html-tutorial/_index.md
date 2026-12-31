@@ -54,10 +54,6 @@ title: Απόδοση HTML σε PNG με Java – Πλήρες Μάθημα Aspo
 url: /el/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε PNG σε Java – Πλήρη Εκμάθηση Aspose HTML
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποδώσετε HTML σε PNG** απευθείας από τη Java; Δεν είστε μόνοι—οι προγραμματιστές χρειάζονται συνεχώς να μετατρέπουν ζωντανές ιστοσελίδες σε εικόνες για αναφορές, μικρογραφίες ή προεπισκοπήσεις email. Σε αυτόν τον οδηγό θα περάσουμε από τη μετατροπή μιας απομακρυσμένης ιστοσελίδας σε αρχείο PNG χρησιμοποιώντας το Aspose.HTML for Java, καλύπτοντας όλα, από τον καθορισμό του μεγέθους του viewport μέχρι τη ρύθμιση του DPI για κρυστάλλινα αποτελέσματα.
@@ -270,8 +266,3 @@ public class HtmlToPngDemo {
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

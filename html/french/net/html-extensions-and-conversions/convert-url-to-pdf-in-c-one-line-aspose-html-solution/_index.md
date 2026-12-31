@@ -23,10 +23,6 @@ title: Convertir une URL en PDF en C# – Solution Aspose HTML en une ligne
 url: /fr/net/html-extensions-and-conversions/convert-url-to-pdf-in-c-one-line-aspose-html-solution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une URL en PDF en C# – Solution Aspose HTML en une ligne
 
 Vous avez déjà eu besoin de **convertir une URL en PDF** à la volée, mais vous n'étiez pas sûr de la bibliothèque qui vous offrirait des résultats pixel‑parfait ? Vous n'êtes pas seul. Que vous construisiez un service de reporting, un outil d'archivage, ou simplement un bouton « enregistrer‑en‑PDF » rapide pour votre intranet, transformer une page web en direct en fichier PDF est un problème fréquent.
@@ -198,8 +194,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **convertir une URL en PDF
 Prêt pour l'étape suivante ? Essayez d'ajouter des en‑têtes/pieds de page personnalisés, d'assembler plusieurs pages, ou d'intégrer cette logique dans une API ASP.NET Core afin que les utilisateurs puissent demander des PDFs à la demande. Les possibilités sont infinies, et Aspose.HTML vous offre la flexibilité nécessaire pour évoluer.
 
 Bon codage, et que vos PDFs ressemblent toujours exactement aux pages sources !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

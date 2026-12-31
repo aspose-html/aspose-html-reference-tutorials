@@ -15,10 +15,6 @@ url: /el/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση εξωτερικού HTML & Διαχείριση συμβάντων φόρτωσης στο Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -126,10 +122,3 @@ System.out.println("outerHTML = " + document.getDocumentElement().getOuterHTML()
 **Τελευταία ενημέρωση:** 2026-04-23  
 **Δοκιμή με:** Aspose.HTML for Java 24.11  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

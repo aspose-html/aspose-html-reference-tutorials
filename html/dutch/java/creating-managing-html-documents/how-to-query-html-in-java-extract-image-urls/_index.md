@@ -26,17 +26,11 @@ title: Hoe HTML te bevragen in Java – Afbeeldings‑URL’s extraheren
 url: /nl/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Java opvragen – Afbeeldings‑URL's extraheren
 
 Heb je je ooit afgevraagd **hoe je HTML kunt opvragen** in Java om elke afbeelding op een pagina te halen? Je bent niet de enige—ontwikkelaars moeten voortdurend HTML‑bestanden lezen, afbeeldingen scrapen en vervolgens iets nuttigs met de URL's doen. In deze tutorial lopen we een praktisch voorbeeld door dat precies laat zien **hoe je HTML kunt opvragen**, een HTML‑bestand leest in Java‑stijl, en afbeeldings‑URL's op Java‑manier verkrijgt.
 
 We gebruiken Aspose.HTML voor Java, maar de concepten—XPath, CSS‑selectoren en itereren over een `NodeList`—zijn toepasbaar op elke DOM‑bibliotheek. Aan het einde van deze gids ben je vertrouwd met **hoe je afbeeldingen kunt extraheren**, weet je **hoe je over NodeList in Java kunt itereren**, en heb je een kant‑klaar code‑fragment dat je in je project kunt gebruiken.
-
-![Voorbeeld van HTML opvragen in Java](https://example.com/placeholder.png "Voorbeeld van HTML opvragen in Java")
 
 ---
 
@@ -187,8 +181,3 @@ In deze gids hebben we **hoe je HTML kunt opvragen** in Java van begin tot eind 
 Voel je vrij de code aan te passen aan je eigen scraping‑behoeften—of je nu andere attributen wilt ophalen, `<a>`‑tags wilt verwerken, of de URL's aan een downloader wilt doorgeven. Het patroon blijft hetzelfde: laden, queryen, itereren en handelen.
 
 Heb je vragen of wil je een cool use‑case delen? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

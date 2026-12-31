@@ -73,10 +73,6 @@ url: /zh-hant/java/advanced-usage/adjust-xps-page-size/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 HTML 轉換為 XPS 時調整 XPS 頁面大小
 
 在本教學中，您將學習 **如何調整 XPS 頁面大小**，在使用 Aspose.HTML for Java 將 HTML 轉換為 XPS 時。無論您需要可列印的發票、存檔報告，或是自訂尺寸的標籤，控制頁面尺寸都能確保最終的 XPS 完全符合預期。我們將逐步說明環境設定、渲染選項以及最終的 XPS 產生，讓您能直接在 Java 應用程式中嵌入此功能。
@@ -235,11 +231,3 @@ A: 支援。請在將 `PageSetup` 指派給渲染選項前，使用 `PageSetup.s
 - [將 HTML 轉換為 XPS（使用 Aspose.HTML for Java）](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
 - [使用 Aspose.HTML for Java 調整 PDF 頁面大小](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [使用 Aspose.HTML for Java 將 EPUB 轉換為 XPS](/html/java/converting-epub-to-xps/convert-epub-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

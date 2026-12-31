@@ -34,10 +34,6 @@ title: Configureer resourceafhandeling tijdens het laden van HTML in Python
 url: /nl/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resource handling configureren tijdens het laden van HTML in Python
 
 Als je **resource handling** moet **configureren** voor een HTML‑conversiepijplijn, laat deze gids je precies zien hoe je dat doet in Python met Aspose.HTML. Je leert ook de meest betrouwbare manier om een **HTML‑document te laden in Python**, zodat je code veilig draait, zelfs wanneer de bron veel externe resources bevat.
@@ -50,7 +46,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
 * Een actieve Aspose.HTML for Python‑licentie (of een gratis proefversie) – je kunt deze verkrijgen via de Aspose‑website.
-* Het `aspose-html`‑pakket geïnstalleerd via `pip install aspose-html`.
+* Het `aspose-html`‑pakket geïnstalleerd via `pip install aspose-html-net`.
 * Een map met een `input.html`‑bestand dat je wilt verwerken.
 
 Deze vereisten zijn minimaal; de tutorial werkt in elke IDE of editor die je verkiest.
@@ -182,8 +178,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to use resource options with Aspose.HTML for Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [How to Save HTML Document with Resource Limits – Complete Python Guide](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [How to Set max_handling_depth in Aspose.HTML Python – Complete Guide](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

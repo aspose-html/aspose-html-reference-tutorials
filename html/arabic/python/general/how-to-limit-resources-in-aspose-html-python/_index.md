@@ -55,10 +55,6 @@ title: كيفية تقييد الموارد في Aspose.HTML Python
 url: /ar/python/general/how-to-limit-resources-in-aspose-html-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقييد الموارد في Aspose.HTML Python
 
 هل تساءلت يومًا **عن كيفية تقييد الموارد** أثناء تحميل ملف HTML ضخم؟ لست وحدك. عندما تحتوي الصفحة على عشرات الصور والسكريبتات وأوراق الأنماط، يمكن للتحميل الافتراضي أن يستهلك الذاكرة بسرعة أكبر من طفل يتناول الحلوى. الخبر السار؟ Aspose.HTML يمنحك تحكمًا دقيقًا، وهذا الدليل يوضح **كيفية تقييد الموارد** خطوة بخطوة.
@@ -74,7 +70,7 @@ url: /ar/python/general/how-to-limit-resources-in-aspose-html-python/
 - حزمة `aspose-html` مثبتة:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 إذا كنت تستخدم بيئة افتراضية (مستحسن جدًا)، فعّلها أولاً—بدون عناء.
@@ -209,8 +205,3 @@ print(f"Loaded pages: {len(doc.pages)}")
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [How to Set Charset in Aspose.HTML for Java](/html/english/java/configuring-environment/set-character-set/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

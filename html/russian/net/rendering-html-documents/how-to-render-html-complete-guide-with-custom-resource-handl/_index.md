@@ -25,10 +25,6 @@ title: Как рендерить HTML – Полное руководство с
 url: /ru/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отрисовать HTML – Полное руководство с пользовательским обработчиком ресурсов
 
 Когда‑то задавались вопросом **как отрисовать HTML** в битмап без необходимости управлять браузерным движком? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужен быстрый скриншот динамической страницы для писем, отчётов или миниатюр. Хорошая новость: с Aspose.HTML вы можете превратить любую строку HTML в изображение — без UI, без headless Chrome, только чистый C# код.
@@ -147,8 +143,6 @@ File.WriteAllBytes("demo.png", pngStream.ToArray());
 
 Вы получите `demo.png`, который выглядит примерно так:
 
-![how to render html output example](https://example.com/assets/render-html-output.png "how to render html output example")
-
 *Alt text:* **how to render html output example** — небольшой битмап, показывающий отрисованный фрагмент HTML.
 
 ---
@@ -224,8 +218,3 @@ pdf.Save("output.pdf");
 Готовы к следующему шагу? Попробуйте заменить PNG‑вывод на JPEG, поэкспериментируйте с различными размерами страниц или подключите обработчик к слою кэширования, чтобы повторные отрисовки были мгновенными. Возможности безграничны, когда вы контролируете каждый ресурс самостоятельно.
 
 Есть вопросы или интересный кейс, которым хотите поделиться? Оставляйте комментарий ниже, и приятной отрисовки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Nastavení poměru pixelů zařízení v Javě – Průvodce mobilní sim
 url: /cs/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nastavení poměru pixelů zařízení v Javě – Průvodce simulací mobilu
 
 Už jste někdy potřebovali **nastavit poměr pixelů zařízení** v Javě, abyste viděli, jak stránka vypadá na telefonu s retina displejem? Nejste v tom sami. S Aspose.HTML můžete spustit sandbox, **nastavit vlastní user agent**, a dokonce **získat barvu pozadí elementu** – vše bez opuštění vašeho IDE.
@@ -134,8 +130,6 @@ Pokud stránka používá pro mobilní verzi tmavý header, výstup to odrazí �
 
 ## Vizualizace
 
-![Diagram ukazující, jak nastavení poměru pixelů zařízení, vlastní user agent a viewport spolupracují v sandboxu Aspose.HTML k simulaci mobilního zařízení](https://example.com/images/sandbox-diagram.png)
-
 *Alt text obrázku obsahuje hlavní klíčové slovo, což pomáhá jak vyhledávačům, tak čtečkám obrazovky.*
 
 ## Časté úskalí a jak se jim vyhnout
@@ -160,8 +154,3 @@ Právě jste se naučili, jak **nastavit poměr pixelů zařízení** v Javě, n
 Neváhejte upravit rozměry viewportu, vyzkoušet jinou URL nebo experimentovat s jinými CSS vlastnostmi jako `font-size` nebo `margin`. Stejný vzor funguje pro jakýkoli element, který potřebujete zkontrolovat, což z tohoto přístupu činí univerzální nástroj ve vaší sadě pro webové testování.
 
 Pokud vám tento průvodce přišel užitečný, zvažte jeho sdílení s kolegy nebo přidání hvězdičky do repozitáře Aspose.HTML na GitHubu. Šťastné programování a ať vaše pixel‑perfektní testy vždy uspějí!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

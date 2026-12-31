@@ -7,10 +7,6 @@ weight: 25
 url: /nl/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berichtverwerking en netwerken in Aspose.HTML voor Java
 
 ## Invoering
@@ -62,9 +58,3 @@ Leer hoe u een aangepaste user-agent instelt en een webpagina laadt in een sandb
 
 ### [API-gegevens ophalen in Java met Aspose.HTML - Complete gids](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Leer hoe u API-gegevens kunt ophalen en verwerken in Java met Aspose.HTML in deze volledige gids.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

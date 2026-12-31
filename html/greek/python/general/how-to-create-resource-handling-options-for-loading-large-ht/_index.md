@@ -67,10 +67,6 @@ title: Πώς να δημιουργήσετε επιλογές διαχείρι�
 url: /el/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε επιλογές διαχείρισης πόρων για τη φόρτωση μεγάλων εγγράφων HTML σε Python
 
 Εάν χρειάζεται να **δημιουργήσετε επιλογές διαχείρισης πόρων** για ένα τεράστιο αρχείο HTML, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Η φόρτωση μεγάλων εγγράφων HTML μπορεί γρήγορα να καταναλώσει μνήμη ή να φτάσει τα όρια ανάκλησης, αλλά με τη σωστή διαμόρφωση των επιλογών διατηρείτε τη διαδικασία σταθερή και αποδοτική.
@@ -82,7 +78,7 @@ url: /el/python/general/how-to-create-resource-handling-options-for-loading-larg
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Python 3.8 ή νεότερη έκδοση εγκατεστημένη.
-* Τη βιβλιοθήκη Aspose.HTML for Python (`aspose-html`) εγκατεστημένη μέσω `pip install aspose-html`.
+* Τη βιβλιοθήκη Aspose.HTML for Python (`aspose-html`) εγκατεστημένη μέσω `pip install aspose-html-net`.
 * Ένα μεγάλο αρχείο HTML (π.χ., `bigpage.html`) που περιέχει εμφωλευμένους πόρους όπως εικόνες, CSS ή iframes.
 
 Εάν λείπει κάποιο από αυτά, εγκαταστήστε το πρώτα· τα παρακάτω βήματα υποθέτουν ότι το περιβάλλον είναι έτοιμο.
@@ -263,8 +259,3 @@ with FileStream(document_path, FileStream.READ) as stream:
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

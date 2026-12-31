@@ -46,10 +46,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose – Μετατρο
 url: /el/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose – Μετατροπή HTML σε Markdown και Εξαγωγή Συνδέσμων
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** για να μετατρέψετε μια ακατάστατη σελίδα HTML σε ένα τακτοποιημένο αρχείο Markdown; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται να εξάγουν μόνο τους συνδέσμους και τις παραγράφους από ένα έγγραφο HTML—σκεφτείτε το σκάψιμο ενός blog για ένα newsletter ή τη δημιουργία ενός static site generator. Τα καλά νέα; Το Aspose.HTML για Python το κάνει παιχνιδάκι.
@@ -61,7 +57,7 @@ url: /el/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 ## Προαπαιτούμενα
 
 - Python 3.8 ή νεότερο  
-- Πακέτο `aspose.html` (εγκατάσταση μέσω `pip install aspose-html`)  
+- Πακέτο `aspose.html` (εγκατάσταση μέσω `pip install aspose-html-net`)  
 - Ένα αρχείο εισόδου HTML (`input.html`) που θέλετε να επεξεργαστείτε  
 - Δικαιώματα εγγραφής στον φάκελο εξόδου  
 
@@ -72,7 +68,7 @@ url: /el/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 Πρώτα απ' όλα, χρειάζεστε τη βιβλιοθήκη Aspose.HTML. Είναι εμπορικό προϊόν, αλλά μια δωρεάν δοκιμή λειτουργεί καλά για εκμάθηση.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Μόλις εγκατασταθεί, εισάγετε τις κλάσεις που θα χρησιμοποιήσουμε:
@@ -270,8 +266,3 @@ Contact us at support@example.com.
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να Αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

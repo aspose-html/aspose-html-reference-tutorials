@@ -62,10 +62,6 @@ title: Fixed thread pool java – Párhuzamos HTML tisztítás ExecutorService s
 url: /hu/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixált szálkészlet Java – Párhuzamos HTML tisztítás ExecutorService segítségével
 
 Valaha szükséged volt **fixed thread pool java**-ra a tömeges HTML feldolgozás felgyorsításához? Nem vagy egyedül. Amikor tucatnyi—vagy akár száz—HTML fájl van tele `<script>` elemekkel, a soros feldolgozás olyan, mintha a festék száradását néznéd.
@@ -311,23 +307,14 @@ Próbáld ki, állítsd be a medence méretét, vagy adj hozzá további tisztí
 
 ---
 
-![Fixált szálkészlet Java illusztráció](https://example.com/fixed-thread-pool-java.png "Fixált szálkészlet Java")
-
 [Fixált szálkészlet Java illusztráció](https://example.com/fixed-thread-pool-java.png "Fixált szálkészlet Java")
 
 **Utoljára frissítve:** 2026-06-24  
 **Tesztelve:** Aspose.HTML 24.12 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [HTML dokumentumok létrehozása aszinkron módon az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [HTML lekérdezése Java-ban – teljes útmutató](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

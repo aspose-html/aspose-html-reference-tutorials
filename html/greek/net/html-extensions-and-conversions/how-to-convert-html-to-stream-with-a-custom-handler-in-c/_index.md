@@ -58,10 +58,6 @@ title: Πώς να μετατρέψετε το HTML σε ροή με προσα�
 url: /el/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε HTML σε ροή με προσαρμοσμένο χειριστή σε C#
 
 Αν χρειάζεστε **μετατροπή HTML σε ροή** σε μια εφαρμογή .NET, αυτός ο οδηγός παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε γιατί ένας *προσαρμοσμένος χειριστής πόρων* είναι η προτεινόμενη μέθοδος για τη σύλληψη του παραγόμενου HTML απευθείας σε ένα `MemoryStream`, και θα λάβετε τον ακριβή κώδικα που μπορείτε να επικολλήσετε στο πρότζεκτ σας σήμερα.
@@ -291,8 +287,3 @@ Response.ContentType = "text/html";
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

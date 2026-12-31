@@ -22,10 +22,6 @@ title: Jak renderovat HTML do PNG – kompletní průvodce C#
 url: /cs/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak renderovat html do png – Kompletní průvodce C#
 
 Už jste se někdy zamýšleli **jak renderovat html** do ostrého PNG obrázku, aniž byste se museli potýkat s nízkoúrovňovými grafickými API? Nejste v tom sami. Ať už potřebujete miniaturu pro náhled e‑mailu, snímek pro testovací sadu, nebo statický asset pro UI mock‑up, převod HTML na bitmapu je užitečný trik, který by měl být ve vašem nářadí.  
@@ -212,8 +208,3 @@ V tomto průvodci jsme zodpověděli klíčovou otázku **jak renderovat html** 
 Připraven na další výzvu? Zkuste renderovat vícestránkové reporty, poexperimentujte s různými fonty nebo změňte výstupní formát na JPEG či BMP. Stejný vzor platí, takže rozšíření tohoto řešení bude hračkou.
 
 Šťastné kódování a ať jsou vaše screenshoty vždy pixel‑perfektní!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cách tạo markdown từ HTML bằng một script đơn giản
 url: /vi/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo markdown từ html bằng một script đơn giản
 
 Nếu bạn cần **tạo markdown từ html**, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang tài liệu hoá một trang tĩnh, di chuyển các bài blog, hay tự động hoá quy trình nội dung, bạn sẽ thấy cách chuyển html sang markdown chỉ trong ba dòng code.
@@ -49,7 +45,7 @@ Quy trình hoạt động với bất kỳ tệp HTML chuẩn nào và tạo ra 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8+ đã được cài đặt (script sử dụng gói `aspose.html`, nhưng bất kỳ thư viện nào có API tương tự cũng được).
-* Gói `aspose.html` đã được cài đặt: `pip install aspose-html`.
+* Gói `aspose.html` đã được cài đặt: `pip install aspose-html-net`.
 * Một tệp HTML bạn muốn chuyển đổi, ví dụ `article.html` trong một thư mục bạn có thể tham chiếu.
 
 > **Pro tip:** Nếu bạn muốn dùng môi trường ảo, tạo một môi trường bằng `python -m venv venv` và kích hoạt nó trước khi cài đặt gói.
@@ -63,7 +59,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Điều này tạo ra một môi trường cô lập để **script html to markdown** không gây xung đột với các dự án khác. Sau khi cài đặt, bạn đã sẵn sàng viết code chuyển đổi.
@@ -193,8 +189,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

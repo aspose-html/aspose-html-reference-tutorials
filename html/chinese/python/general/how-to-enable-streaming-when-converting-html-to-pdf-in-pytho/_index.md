@@ -48,10 +48,6 @@ title: 如何在 Python 中将 HTML 转换为 PDF 时启用流式传输
 url: /zh/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中将 HTML 转换为 PDF 时如何启用流式处理
 
 如果您需要在大型 HTML‑to‑PDF 转换过程中 **如何启用流式处理**，本指南将向您展示具体步骤。通过启用流式处理，您可以避免将整个文档加载到内存中，这在将 HTML 转 PDF 处理大文件时至关重要。
@@ -215,8 +211,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [为并行 HTML 转 PDF 转换创建固定线程池](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [如何在 Aspose HTML 中启用 JavaScript – 加载 HTML 并获取文本](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

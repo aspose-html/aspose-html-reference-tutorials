@@ -54,10 +54,6 @@ title: Cómo usar ZipHandler – Archivar página web como ZIP en C#
 url: /es/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar ZipHandler – Archivar página web como ZIP en C#
 
 ¿Alguna vez te has preguntado **cómo usar ZipHandler** para guardar una página web completa en un práctico archivo ZIP? No eres el único. Ya sea que estés construyendo una herramienta de respaldo, un servicio de caché de contenido, o simplemente necesites una forma rápida de descargar una página para leerla sin conexión, dominar este patrón puede ahorrarte horas de trabajo manual.
@@ -72,8 +68,6 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra exact
 - Un IDE o editor de tu elección (Visual Studio, VS Code, Rider—elige el que te resulte más cómodo).
 
 Eso es todo. ¿Listo? Vamos a comenzar.
-
-![Diagrama que ilustra cómo usar ZipHandler para archivar una página web como zip](https://example.com/ziphandler-diagram.png "Diagrama que muestra cómo usar ZipHandler para archivar una página web como zip")
 
 ## Cómo usar ZipHandler: Configurando el archivo ZIP
 
@@ -242,8 +236,3 @@ Ahora tienes una respuesta clara y lista para producción sobre **cómo usar Zip
 - [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

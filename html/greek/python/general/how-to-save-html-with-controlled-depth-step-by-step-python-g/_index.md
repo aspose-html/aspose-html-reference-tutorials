@@ -29,10 +29,6 @@ title: Πώς να αποθηκεύσετε HTML με ελεγχόμενο βά�
 url: /el/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε HTML με Ελεγχόμενο Βάθος – Οδηγός Python Βήμα‑Βήμα
 
 Το πώς να αποθηκεύσετε html μπορεί να φαίνεται δύσκολο όταν αντιμετωπίζετε τεράστιες σελίδες που φορτώνουν δεκάδες εικόνες, σενάρια και φύλλα στυλ. Σε αυτό το tutorial θα σας καθοδηγήσουμε στη φόρτωση ενός εγγράφου HTML, στη διαμόρφωση του χειρισμού πόρων και **πώς να περιορίσετε το βάθος** ώστε η διαδικασία να μην καταλήξει σε ατέρμονη αναδρομή.
@@ -51,7 +47,7 @@ url: /el/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 ### Προαπαιτούμενα
 
 * Python 3.8 ή νεότερη.  
-* Το πακέτο `aspose.html` (εγκαταστήστε το με `pip install aspose-html`).  
+* Το πακέτο `aspose.html` (εγκαταστήστε το με `pip install aspose-html-net`).  
 * Ένα δείγμα αρχείου HTML (`bigpage.html`) τοποθετημένο σε φάκελο στον οποίο μπορείτε να γράψετε.  
 
 Αν λείπει κάτι από τα παραπάνω, εγκαταστήστε το τώρα—διαφορετικά τα αποσπάσματα κώδικα δεν θα εκτελεστούν.
@@ -63,7 +59,7 @@ url: /el/python/general/how-to-save-html-with-controlled-depth-step-by-step-pyth
 Πριν μπορέσουμε να **φορτώσουμε html έγγραφο**, χρειαζόμαστε τα σωστά εργαλεία. Η βιβλιοθήκη Aspose.HTML for Python μας παρέχει ένα καθαρό API τόσο για τη φόρτωση όσο και για την αποθήκευση.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -242,8 +238,3 @@ else:
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

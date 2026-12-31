@@ -53,10 +53,6 @@ title: Wyodrębnij HTML z MHTML – Kompletny przewodnik Java
 url: /pl/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij HTML z MHTML – Kompletny przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić HTML z MHTML**, ale nie wiedziałeś, od czego zacząć? Nie jesteś jedyny. Archiwa MHTML łączą stronę internetową, jej CSS, skrypty i obrazy w jednym pliku — wygodne do zapisywania, ale uciążliwe, gdy chcesz odzyskać poszczególne elementy. W tym samouczku pokażemy, jak wyodrębnić MHTML, przekonwertować MHTML na pliki oraz wyciągnąć obrazy z MHTML przy użyciu Aspose.HTML dla Javy.
@@ -177,8 +173,6 @@ Masz trudny scenariusz lub ciekawy przypadek użycia? Podziel się swoimi przemy
 **Testowano z:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose  
 
-
-
 ```java
 import com.aspose.html.converters.Converter;
 
@@ -228,11 +222,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [Jak konwertować HTML do MHTML przy użyciu Aspose.HTML dla Javy](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Jak konwertować HTML do PDF w Javie – przy użyciu Aspose.HTML dla Javy](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konwertuj HTML do XPS przy użyciu Aspose.HTML dla Javy](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

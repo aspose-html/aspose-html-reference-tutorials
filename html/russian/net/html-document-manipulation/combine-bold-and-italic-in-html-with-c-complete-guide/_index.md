@@ -23,10 +23,6 @@ title: Объединяем жирный и курсив в HTML с помощь
 url: /ru/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combine Bold and Italic in HTML with C# – Complete Guide
 
 Когда‑то вам нужно было **объединить полужирный и курсивный** шрифт в HTML‑фрагменте, но вы не знали, как сделать это программно? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при генерации динамических писем или отчётов. Хорошая новость: с несколькими строками C# и библиотекой Aspose.HTML вы можете применить комбинированный полужирный‑и‑курсивный стиль к любому документу, а затем **сохранить изменённый HTML** для дальнейшего использования.
@@ -40,8 +36,6 @@ url: /ru/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-c
 - Текстовый редактор или IDE (Visual Studio, VS Code, Rider — что вам удобно)  
 
 Больше никаких зависимостей. Если у вас уже есть проект, просто добавьте пакет NuGet — и всё готово.
-
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
 
 *Текст alt‑изображения: combine bold and italic*
 
@@ -192,8 +186,3 @@ You now know how to **combine bold and italic** in an HTML document using C#. By
 What’s next? Try experimenting with other `WebFontStyle` values—`Underline`, `StrikeThrough`, or even custom CSS classes—to expand your styling toolkit. You might also explore Aspose.HTML’s image handling or PDF conversion features to turn the same styled document into a PDF on the fly.
 
 Got questions or a tricky edge case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

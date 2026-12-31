@@ -28,7 +28,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -50,10 +50,6 @@ title: كيفية تقييد الموارد المتداخلة في Aspose.HTML 
 url: /ar/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديد حد للموارد المتداخلة في Aspose.HTML للبايثون
 
 إذا كنت بحاجة إلى **تحديد حد للموارد المتداخلة** أثناء تحميل مستند HTML باستخدام Aspose.HTML، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. التحكم في عمق معالجة الموارد يساعد أيضًا على **منع التكرار اللانهائي** عندما تشير الصفحة إلى نفسها عبر CSS أو السكريبتات أو الصور.
@@ -70,7 +66,7 @@ url: /ar/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ### المتطلبات المسبقة
 
 * Python 3.8 أو أحدث.
-* Aspose.HTML للبايثون مثبت (`pip install aspose-html`).
+* Aspose.HTML للبايثون مثبت (`pip install aspose-html-net`).
 * ملف HTML محلي يحتوي على مستويات متعددة من الموارد المرتبطة (مثل CSS → @import → مزيد من CSS).
 
 ---
@@ -226,7 +222,6 @@ options.resource_handling_event_handler = lambda sender, args: \
 
 ![Diagram illustrating limit nested resources setting in Aspose.HTML](limit_nested_resources.png "limit nested resources diagram")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -234,8 +229,3 @@ options.resource_handling_event_handler = lambda sender, args: \
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

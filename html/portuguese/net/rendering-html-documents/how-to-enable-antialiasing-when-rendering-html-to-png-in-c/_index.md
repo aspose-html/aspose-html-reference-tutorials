@@ -24,10 +24,6 @@ title: Como habilitar o antialiasing ao renderizar HTML para PNG em C#
 url: /pt/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar antialiasing ao renderizar HTML para PNG em C#
 
 Já se perguntou **como habilitar antialiasing** ao transformar uma página web em um bitmap? É um obstáculo comum para quem já tentou gerar capturas de tela nítidas a partir de HTML no Linux ou Windows. Neste guia vamos percorrer um exemplo completo, pronto‑para‑executar, que renderiza HTML para PNG com bordas suaves e hinting de texto usando a biblioteca Aspose.HTML.
@@ -159,8 +155,6 @@ O bloco de código no início já segue esses cinco passos, então você pode co
 
 Após executar o programa, você deverá ver um arquivo chamado `hinted.png` na pasta do seu projeto. A imagem terá 800 × 200 px, com a frase *“Hinted text looks sharper on Linux.”* renderizada em um estilo limpo e antialiasado. Compare com uma versão renderizada com `UseAntialiasing = false`; a diferença é visível especialmente em traços diagonais e fontes pequenas.
 
-![How to enable antialiasing example](placeholder.png)
-
 *A captura de tela acima (placeholder) ilustra as bordas suaves que você obtém quando antialiasing e hinting estão ativados.*
 
 ## Conclusão
@@ -168,8 +162,3 @@ Após executar o programa, você deverá ver um arquivo chamado `hinted.png` na 
 Cobrimos **como habilitar antialiasing** ao renderizar HTML para PNG em C#, demonstramos **render html to png**, mostramos como **add paragraph to html**, e percorrimos **create html document c#** usando Aspose.HTML. O exemplo completo e executável prova que você pode gerar imagens de alta qualidade com apenas algumas linhas de código, e as dicas extras abordam as armadilhas típicas que você pode encontrar em diferentes plataformas.
 
 Pronto para o próximo passo? Experimente substituir o parágrafo por uma tabela complexa, brincar com gráficos SVG ou aumentar o DPI para saída pronta para impressão. O mesmo padrão se aplica—crie o documento, configure a renderização
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

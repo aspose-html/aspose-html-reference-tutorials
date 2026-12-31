@@ -35,10 +35,6 @@ title: Python'da aspose.html lisans yolunu ayarlama – tam rehber
 url: /tr/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da license path aspose.html ayarlama – tam rehber
 
 Eğer Python projeniz için **set license path aspose.html** ayarlamanız gerekiyorsa, bu rehber Aspose.HTML lisans dosyasını nasıl yükleyeceğinizi tam olarak gösterir. Değerlendirme‑modu kısıtlamalarından kaçınacak ve **Aspose.HTML Python** SDK'sının tam özellik setinin kilidini açacaksınız.
@@ -63,7 +59,7 @@ Deneme veya tam lisansı, [Aspose HTML for Python product page](https://purchase
 SDK, PyPI üzerinden dağıtılır. Terminalinizde veya komut istemcinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bu komut, öğreticide daha sonra kullanılacak `License` sınıfını içeren en yeni **Aspose HTML SDK** sürümünü indirir.
@@ -185,17 +181,10 @@ Farklı lisans konumlarıyla denemeler yapmaktan ve snippet’i daha büyük pro
 
 ![set license path aspose.html example diagram](license_path_diagram.png)
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

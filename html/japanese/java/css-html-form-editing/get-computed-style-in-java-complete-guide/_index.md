@@ -21,10 +21,6 @@ title: Javaで計算されたスタイルを取得する – 完全ガイド
 url: /ja/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で Computed Style を取得する完全ガイド
 
 要素の **computed style** を取得したいけど、どの API を呼び出せばいいか分からないことはありませんか？ あなただけではありません—多くの Java 開発者が動的 HTML を扱う際に同じ壁にぶつかります。
@@ -205,8 +201,3 @@ Computed background-color: rgb(255, 102, 0)
 セレクタを変えたり、CSS を変更したり、結果を大規模な処理パイプラインに組み込んだりして、自由に実験してみてください。API はスクリプトから本格的なアプリケーションまで柔軟に対応します。
 
 Happy coding, and may your styles always compute correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

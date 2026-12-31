@@ -44,10 +44,8 @@ schemas:
   - answer: Markdown has limited styling, but you can map Word styles to Markdown
       headings by adjusting `markdown_options.heading_styles`.
     question: Can I preserve custom styles?
-  - answer: 'They are rendered as inline references (`[^1]`) followed by a footnote
-      section at the end of the file. ## Conclusion We’ve covered everything you need
-      to **create markdown save options**, configure them for Git‑friendly line breaks,
-      and finally **save document as markdown**. The full script demonstr'
+  - answer: They are rendered as inline references (`[^1]`) followed by a footnote
+      section at the end of the file.
     question: What about footnotes?
   type: FAQPage
 tags:
@@ -57,10 +55,6 @@ tags:
 title: Create markdown save options – Full Guide to Export DOCX to Markdown
 url: /python/general/create-markdown-save-options-full-guide-to-export-docx-to-ma/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Create markdown save options – Export DOCX to Markdown
 
@@ -223,17 +217,10 @@ Now that you have a reliable conversion pipeline, feel free to experiment: tweak
 
 Got more questions or a tricky DOCX you can’t convert? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Specifying Aspose HTML Save Options for EPUB to XPS Conversion](/html/english/java/converting-epub-to-xps/convert-epub-to-xps-specify-xps-save-options/)
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/hindi/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/hindi/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

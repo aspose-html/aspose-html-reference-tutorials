@@ -60,10 +60,6 @@ title: Hur man använder HtmlSaveOptions i C# med Aspose.HTML
 url: /sv/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du HtmlSaveOptions i C# med Aspose.HTML
 
 Om du behöver kontrollera hur Aspose.HTML sparar ett HTML‑dokument, **är det viktigt att lära sig hur man använder HtmlSaveOptions**. Denna handledning visar dig steg‑för‑steg hur du använder HtmlSaveOptions för att aktivera fetstil och kursiv web‑font‑stil när du sparar ett dokument.
@@ -305,8 +301,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar HTML med Aspose.Html – Komplett C#‑guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Hur man använder Aspose för att rendera HTML till PNG i C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

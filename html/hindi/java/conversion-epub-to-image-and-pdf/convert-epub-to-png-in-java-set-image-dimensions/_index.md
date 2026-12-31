@@ -23,10 +23,6 @@ title: जावा में EPUB को PNG में बदलें – छ�
 url: /hi/java/conversion-epub-to-image-and-pdf/convert-epub-to-png-in-java-set-image-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में EPUB को PNG में बदलें – इमेज डाइमेंशन सेट करें
 
 क्या आप कभी सोचते थे कि **convert EPUB to PNG** को बिना भारी ग्राफ़िक्स लाइब्रेरी को शामिल किए कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को ई‑बुक से कवर इमेज या थंबनेल जल्दी से जनरेट करने का तरीका चाहिए, लेकिन जब API पेज चयन और साइजिंग के लिए अतिरिक्त कदम मांगती है तो वे अटक जाते हैं।  
@@ -177,8 +173,3 @@ public class EpubToPng {
 बिना झिझक प्रयोग करें—डाइमेंशन बदलें, अलग पेज नंबर आज़माएँ, या इस स्निपेट को बड़े ई‑बुक मैनेजमेंट टूल में इंटीग्रेट करें। यदि आपको समस्याएँ आती हैं, तो Aspose.HTML for Java डॉक्यूमेंटेशन एक अच्छा साथी है, लेकिन ऊपर दिया गया कोड अधिकांश परिदृश्यों में तुरंत काम करना चाहिए।
 
 कोडिंग का आनंद लें, और उन साफ़ PNG कवरों का मज़ा उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

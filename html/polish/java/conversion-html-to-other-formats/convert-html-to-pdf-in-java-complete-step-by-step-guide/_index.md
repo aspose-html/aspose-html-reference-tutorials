@@ -75,10 +75,6 @@ title: Jak konwertować HTML do PDF z niestandardowym rozmiarem strony PDF w Jav
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować HTML na PDF z niestandardowym rozmiarem strony PDF w Javie
 
 Czy kiedykolwiek potrzebowałeś **przekonwertować HTML na PDF z niestandardowym rozmiarem strony PDF**, ale nie byłeś pewien, która biblioteka zapewni czysty, gotowy do druku wynik? Nie jesteś sam. Wielu programistów Java patrzy na stronę renderowaną w przeglądarce i zastanawia się, jak przekształcić ten znacznik w przenośny dokument bez utraty stylów CSS.  
@@ -293,11 +289,3 @@ A: Tak, przekaż zdalny URL jako źródłowy `URI` do `Converter.convert`; bibli
 - [Konwertowanie HTML na PDF w Javie – Konfigurowanie środowiska w Aspose.HTML](/html/java/configuring-environment/)
 - [Jak konwertować HTML na PDF w Javie – używając Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak konwertować HTML na PDF w Javie – Ustaw marginesy strony przy użyciu Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

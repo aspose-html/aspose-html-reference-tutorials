@@ -29,10 +29,6 @@ title: Custom Resource Handler in C# – Convert HTML to Stream
 url: /net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler in C# – Convert HTML to Stream
 
 Ever wondered how to **custom resource handler** your way through HTML conversion while keeping everything in memory? You're not alone. Many developers hit a wall when they need to *convert HTML to stream* without touching the file system, especially in cloud‑native or sandboxed environments.
@@ -246,17 +242,10 @@ The `output.html` file will contain the original markup; the external CSS and im
 | **Handler not invoked** | Using `HTMLDocument.Save(string path, ...)` bypasses the custom handler. | Always use the overload that accepts a `Stream`. |
 | **Thread‑safety concerns** | The same handler instance might be reused across parallel saves. | Either create a fresh handler per save or make
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

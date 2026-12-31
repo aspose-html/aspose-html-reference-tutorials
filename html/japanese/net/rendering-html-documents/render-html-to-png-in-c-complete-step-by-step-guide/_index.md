@@ -21,10 +21,6 @@ title: C#でHTMLをPNGにレンダリングする – 完全ステップバイ�
 url: /ja/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PNG にレンダリング – 完全ステップバイステップガイド
 
 HTML を PNG に **render HTML to PNG** したいと思ったことはありますか、でも .NET プロジェクトでどこから始めればいいか分からなかったことはありませんか？ あなただけではありません。フルブラウザを起動せずにウェブページのピクセルパーフェクトなスナップショットを取得したいとき、多くの開発者が壁にぶつかります。  
@@ -265,8 +261,3 @@ class ZipPacker : ResourceHandler
 コーディングを楽しんで、スクリーンショットが常にクリスタルクリアでありますように！
 
 ![太字斜体の見出しを示すレンダリングされた PNG プレビュー](/images/rendered-preview.png "render html to png の例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

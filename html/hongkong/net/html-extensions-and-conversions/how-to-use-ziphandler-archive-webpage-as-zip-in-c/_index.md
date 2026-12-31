@@ -51,10 +51,6 @@ title: 如何使用 ZipHandler – 在 C# 中將網頁封存為 ZIP
 url: /zh-hant/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 ZipHandler – 將網頁封存為 ZIP
 
 有沒有想過 **如何使用 ZipHandler** 把整個網頁打包成整齊的 ZIP 檔案？你並不是唯一有此疑問的人。無論你是在開發備份工具、內容快取服務，或只是想快速下載網頁以供離線閱讀，掌握這個模式都能為你省下大量手動操作的時間。
@@ -71,8 +67,6 @@ url: /zh-hant/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-
 - 任一你慣用的 IDE 或編輯器（Visual Studio、VS Code、Rider…隨你喜好）
 
 就這樣。準備好了嗎？讓我們開始吧。
-
-![說明如何使用 ZipHandler 將網頁封存為 zip 的圖示](https://example.com/ziphandler-diagram.png "說明如何使用 ZipHandler 將網頁封存為 zip 的圖示")
 
 ## 如何使用 ZipHandler：設定 ZIP 檔案
 
@@ -241,8 +235,3 @@ using Stream entryStream = zip.CreateEntry(entryName, password: "Secret123");
 - [如何在 C# 中將 HTML 壓縮成 ZIP – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [如何在 C# 中保存 HTML – 使用自訂資源處理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [如何將 HTML 渲染成 PNG – 完整 C# 教學](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

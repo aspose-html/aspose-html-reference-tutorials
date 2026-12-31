@@ -34,10 +34,6 @@ title: PythonでAspose.HTMLを使用してHTMLをMarkdownに変換する完全�
 url: /ja/python/general/convert-html-to-markdown-in-python-with-aspose-html-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLを使用してHTMLをMarkdownに変換する – 完全ガイド
 
 Pythonで**HTMLをMarkdownに変換**する必要がある場合、このチュートリアルはすぐに実行できるソリューションを提供します。**HTMLをMarkdownとしてエクスポート**する方法、リソース処理のための**max depth**の設定方法、そして追加のツールなしで**markdownファイルを保存**する方法が分かります。
@@ -66,7 +62,7 @@ Aspose.HTMLパッケージが利用可能であれば、コードはWindows、ma
 Aspose.HTMLは、変換ロジックを抽象化した純粋なPython APIを提供します。pipでインストールします:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このコマンドを実行すると、環境に `aspose.html` パッケージが追加され、`HTMLDocument`、`MarkdownSaveOptions`、`ResourceHandlingOptions`、`Converter` クラスが利用可能になります。
@@ -175,8 +171,3 @@ Conversion complete: output.md created.
 - [Java 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換する](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java 用 Markdown を HTML に変換 - Aspose.HTML で変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

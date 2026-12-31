@@ -24,10 +24,6 @@ title: تنفيذ جافاسكريبت في جافا – دليل شامل لإ�
 url: /ar/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ JavaScript في Java – دليل كامل لإضافة عناصر إلى الـ Body
 
 هل احتجت يوماً إلى **تنفيذ JavaScript في Java** لكن لم تكن متأكدًا من كيفية ربط العالمين؟ لست وحدك. يواجه العديد من مطوري Java صعوبة عندما يرغبون في إجراء **JavaScript DOM manipulation** دون تشغيل متصفح كامل. الخبر السار؟ مع Aspose.HTML يمكنك تشغيل سكريبت، **append element to body**، وحفظ العلامات المعدلة—كل ذلك من خلال كود Java نقي.
@@ -198,8 +194,3 @@ Document saved.
 إذا كنت مهتمًا بـ **run JavaScript from Java** للاختبار أو العرض من جانب الخادم، فكر في تغليف المنطق داخل فئة مساعدة وإعادة استخدامها عبر الخدمات المصغرة.
 
 *برمجة سعيدة! لا تتردد في ترك تعليق إذا واجهت أي صعوبات أو ترغب في مشاركة كيفية توسيع هذا المثال.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

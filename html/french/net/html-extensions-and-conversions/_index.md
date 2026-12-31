@@ -7,12 +7,7 @@ weight: 20
 url: /fr/net/html-extensions-and-conversions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extensions et extensions HTML
-
 
 Vous souhaitez améliorer vos compétences en développement Web et exploiter la puissance des extensions et des conversions HTML ? Ne cherchez plus ! Dans ce guide complet, nous allons nous plonger dans le monde des didacticiels sur les extensions et les conversions HTML à l'aide d'Aspose.HTML pour .NET.
 
@@ -296,9 +291,3 @@ Enregistrez le HTML au format zip avec Aspose.HTML en C#. Apprenez à générer 
 En conclusion, les extensions et conversions HTML sont des éléments essentiels du développement Web moderne. Aspose.HTML pour .NET simplifie le processus et le rend accessible aux développeurs de tous niveaux. En suivant nos tutoriels, vous serez sur la bonne voie pour devenir un développeur Web compétent doté d'un large éventail de compétences.
 
 Alors, qu'attendez-vous ? Embarquons pour ce voyage passionnant pour explorer les extensions et conversions HTML à l'aide d'Aspose.HTML pour .NET. Vos projets de développement Web ne seront plus jamais les mêmes !
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

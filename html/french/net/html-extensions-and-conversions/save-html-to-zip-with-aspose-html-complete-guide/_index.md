@@ -38,10 +38,6 @@ title: Enregistrer HTML en ZIP avec Aspose.HTML – guide complet
 url: /fr/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le HTML en ZIP avec Aspose.HTML – guide complet
 
 Si vous devez **enregistrer du HTML en ZIP** rapidement, ce tutoriel vous montre exactement comment le faire avec Aspose.HTML pour .NET. À la fin des deux premières phrases, vous comprendrez comment un **gestionnaire de ressources personnalisé** vous permet de contrôler où chaque ressource se retrouve, vous permettant de **convertir du HTML en ZIP**, **enregistrer du HTML en ZIP**, ou **créer un ZIP à partir du HTML** avec seulement quelques lignes de code.
@@ -252,8 +248,6 @@ L’archive contient désormais également `README.txt`, démontrant comment **c
 
 Voici un programme console monofichier que vous pouvez copier, coller et exécuter. Il inclut toutes les pièces abordées ci‑dessus.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -261,8 +255,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer du HTML en C# – Guide complet utilisant un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Comment zipper du HTML en C# – Enregistrer du HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Enregistrer du HTML en ZIP – Tutoriel complet C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

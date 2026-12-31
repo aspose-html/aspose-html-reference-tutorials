@@ -1,4 +1,4 @@
- ---
+---
 date: 2026-03-07
 description: Aprenda como converter HTML em JPEG e gerar JPEG a partir de HTML usando
   Aspose.HTML para Java. Este tutorial de HTML para imagem em Java mostra a conversão
@@ -9,10 +9,6 @@ title: Como Converter HTML em JPEG Usando Aspose.HTML para Java
 url: /pt/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como Converter HTML para JPEG Usando Aspose.HTML para Java
 
@@ -155,10 +151,3 @@ Neste guia, cobrimos **como converter html para jpeg** usando Aspose.HTML para J
 **Última Atualização:** 2026-03-07  
 **Testado com:** Aspose.HTML for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

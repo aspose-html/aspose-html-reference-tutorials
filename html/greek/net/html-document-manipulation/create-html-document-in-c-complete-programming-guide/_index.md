@@ -32,10 +32,6 @@ title: Δημιουργία εγγράφου HTML σε C# – Πλήρης οδ�
 url: /el/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **create html document** σε C# αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να χειριστούν HTML στην πλευρά του διακομιστή. Σε αυτόν τον οδηγό θα δούμε πώς να **load html string**, να εντοπίσουμε έναν κόμβο με **get element by id**, και στη συνέχεια να **set font style** ή να **modify paragraph style** χωρίς να ενσωματώσουμε μια βαριά μηχανή προγράμματος περιήγησης.
@@ -270,8 +266,3 @@ class Program
 - [Δημιουργία HTML από Σειρά σε C# – Οδηγός Προσαρμοσμένου Διαχειριστή Πόρων](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Δημιουργία Εγγράφου HTML με Στυλιζαμένο Κείμενο και Εξαγωγή σε PDF – Πλήρης Οδηγός](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Δημιουργία PDF από HTML – Οδηγός C# Βήμα‑Βήμα](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

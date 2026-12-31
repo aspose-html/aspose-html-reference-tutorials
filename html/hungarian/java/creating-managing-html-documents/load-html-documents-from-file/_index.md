@@ -16,10 +16,6 @@ url: /hu/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML fájlok betöltése Java-ban az Aspose.HTML segítségével
 
 ## Bevezetés
@@ -104,29 +100,21 @@ Támogatást talál az [Aspose fórumon](https://forum.aspose.com/c/html/29).
 ### Hogyan vásárolhatok licencet az Aspose.HTML-hez?  
 Licencet vásárolhat a [Aspose vásárlási oldalon](https://purchase.aspose.com/buy).
 
-## Gyakran Ismételt Kérdések
-**Q: Betölthetek HTML karakterláncot a fájl helyett?**  
-A: Igen, példányosíthatja az `HTMLDocument`-et egy `String` vagy egy `InputStream` segítségével, amely a HTML jelölést tartalmazza.
+### Betölthetek HTML karakterláncot a fájl helyett?
+Igen, példányosíthatja az `HTMLDocument`-et egy `String` vagy egy `InputStream` segítségével, amely a HTML jelölést tartalmazza.
 
-**Q: Támogatja az Aspose.HTML a CSS és a JavaScript végrehajtását?**  
-A: Teljesen elemzi a CSS-t a layout számításokhoz, de nem hajtja végre a JavaScriptet. Ha szkript végrehajtásra van szükség, használjon headless böngészőt.
+### Támogatja az Aspose.HTML a CSS és a JavaScript végrehajtását?
+Teljesen elemzi a CSS-t a layout számításokhoz, de nem hajtja végre a JavaScriptet. Ha szkript végrehajtásra van szükség, használjon headless böngészőt.
 
-**Q: Hogyan konvertálhatom a betöltött HTML-t PDF-re?**  
-A: Betöltés után használja a `com.aspose.html.rendering.pdf.PdfSaveOptions`-t a `document.save()` metódussal egy PDF fájl generálásához.
+### Hogyan konvertálhatom a betöltött HTML-t PDF-re?
+Betöltés után használja a `com.aspose.html.rendering.pdf.PdfSaveOptions`-t a `document.save()` metódussal egy PDF fájl generálásához.
 
-**Q: Lehetőség van a DOM módosítására a betöltés után?**  
-A: Természetesen. Használhatja a szabványos DOM metódusokat, mint a `getElementById`, `createElement` és `appendChild` az `HTMLDocument` objektumon.
+### Lehetőség van a DOM módosítására a betöltés után?
+Természetesen. Használhatja a szabványos DOM metódusokat, mint a `getElementById`, `createElement` és `appendChild` az `HTMLDocument` objektumon.
 
-**Q: Milyen memóriaigények merülnek fel nagy HTML fájlok esetén?**  
-A: Nagyon nagy fájloknál fontolja meg a dokumentum streaming módban történő betöltését, vagy növelje a JVM heap méretét.
+### Milyen memóriaigények merülnek fel nagy HTML fájlok esetén?
+Nagyon nagy fájloknál fontolja meg a dokumentum streaming módban történő betöltését, vagy növelje a JVM heap méretét.
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose  

@@ -61,10 +61,6 @@ url: /pt/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como usar aspose: Técnicas avançadas de extensão CSS com Aspose.HTML para Java
 
 ## Introdução
@@ -95,10 +91,8 @@ As classes `Configuration`, `UserAgent`, `HTMLDocument` e `XpsDevice` são neces
 
 A classe `Configuration` é o objeto central do Aspose.HTML que armazena configurações de renderização, como carregamento de recursos e injeção de CSS.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Etapa 1: Configurando a Configuração
@@ -108,11 +102,9 @@ O objeto `Configuration` permite alternar recursos como `setEnableJavaScript` e 
 
 `Configuration` é o objeto central que contém opções de renderização, como habilitação de JavaScript e CSS.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Etapa 2: Acessando o Serviço User Agent
@@ -122,11 +114,9 @@ O serviço `UserAgent` é a ponte do Aspose.HTML para o processamento de CSS, pe
 
 `UserAgent` é o serviço que controla o carregamento de recursos e habilita a injeção de folhas de estilo personalizadas.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Etapa 3: Definindo CSS Personalizado para Margens de Página
@@ -134,7 +124,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 A string CSS é passada para `setUserStyleSheet`, garantindo que as regras sejam aplicadas antes da renderização do documento.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +144,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Etapa 4: Inicializando o Documento HTML
 **Resposta direta:** Instancie `HTMLDocument` com um trecho HTML simples e a `Configuration` preparada; isso vincula seu CSS personalizado ao conteúdo do documento.  
 
 `HTMLDocument` representa um único arquivo HTML na memória; ele analisa a marcação, aplica a folha de estilo injetada e prepara o DOM para renderização.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Etapa 5: Configurando o Dispositivo de Saída
@@ -174,11 +160,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 O dispositivo abstrai o formato de saída, lidando automaticamente com paginação, incorporação de fontes e rasterização de imagens.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Etapa 6: Renderizando o Documento
@@ -186,11 +170,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` transmite as páginas renderizadas diretamente para o dispositivo, minimizando o uso de memória e garantindo geração rápida mesmo para documentos grandes.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Problemas Comuns e Soluções
@@ -232,11 +214,3 @@ Agora você sabe **como usar Aspose.HTML para Java** para aplicar extensões ava
 - [Como editar CSS - Edição avançada de CSS externo com Aspose.HTML para Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Criar documento html java com CSS interno usando Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Criar PDF a partir de HTML – Definir folha de estilo do usuário em Aspose.HTML para Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

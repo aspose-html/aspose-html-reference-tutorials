@@ -22,10 +22,6 @@ title: วิธีแปลง HTML เป็นภาพด้วย C# – �
 url: /th/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแปลง html เป็นภาพด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีการแปลง html** เป็นบิตแมพโดยไม่ต้องดึงเอาเอนจินเบราว์เซอร์ขนาดใหญ่เข้ามา? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพวกเขาต้องการ PNG อย่างรวดเร็วของส่วนย่อย หน้าทั้งหน้า หรือแม้กระทั่งเอกสาร HTML ที่บีบอัดเป็น ZIP ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันเชิงปฏิบัติที่ **เปิดใช้งาน antialiasing**, ให้คุณ **โหลดไฟล์ HTML**, รองรับ **HTML จากสตริง**, และแสดงวิธีการใช้ **สไตล์ฟอนต์หนา**—ทั้งหมดใน C# ธรรมดา
@@ -230,10 +226,3 @@ class Program
 ขั้นตอนต่อไป? ลองเปลี่ยน `WebFontStyle.Bold` เป็น `Italic` หรือฟอนต์ครอบครัวที่กำหนดเอง, ทดลองกับการผสม `Width`/`Height` ต่าง ๆ, หรือรวม pipeline นี้เข้าใน endpoint ของ ASP.NET Core ที่ส่งคืน PNG ตามความต้องการ ท้องฟ้าเป็นขอบเขตเดียว
 
 มีคำถามเพิ่มเติมเกี่ยวกับการเรนเดอร์ HTML, เทคนิค antialiasing, หรือการบรรจุ ZIP? แสดงความคิดเห็นได้เลย, ขอให้สนุกกับการเขียนโค้ด!
-
-![ตัวอย่างการแปลง html](image-placeholder.png "ตัวอย่างการแปลง html – PNG ที่เรนเดอร์ด้วย antialiasing และข้อความหนา")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

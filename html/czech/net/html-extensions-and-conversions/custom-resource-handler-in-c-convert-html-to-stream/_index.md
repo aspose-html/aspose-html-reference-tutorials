@@ -29,10 +29,6 @@ title: Vlastní obsluha zdrojů v C# – převod HTML na stream
 url: /cs/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní obslužná rutina zdrojů v C# – Převod HTML na Stream
 
 Už jste se někdy zamýšleli, jak **custom resource handler** použít při konverzi HTML a přitom vše držet v paměti? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují *convert HTML to stream* bez zásahu do souborového systému, zejména v cloud‑native nebo sandboxovaných prostředích.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního Resource Handleru](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvořit HTML ze stringu v C# – Průvodce vlastním Resource Handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

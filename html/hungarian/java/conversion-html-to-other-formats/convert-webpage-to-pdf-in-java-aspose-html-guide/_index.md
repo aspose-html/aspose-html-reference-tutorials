@@ -73,10 +73,6 @@ title: Weboldal konvertálása PDF-be Java-ban – Aspose HTML útmutató
 url: /hu/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weboldal PDF‑vé konvertálása Java‑ban – Aspose HTML útmutató
 
 Valaha szükséged volt **weboldal PDF‑vé konvertálásra**, de nem tudtad, melyik könyvtár adja a finomhangolt vezérlést? Nem vagy egyedül. A Java ökoszisztémában az Aspose.HTML könnyedén megoldja a feladatot, lehetővé téve, hogy meghatározd az oldalméretet, tájolást, margókat, sőt a raszter felbontást – mindezt néhány kódsorral.
@@ -98,7 +94,7 @@ Létrehozunk egy kis Java osztályt, amely lekéri a `https://example.com` oldal
 
 ## Lépésről‑lépésre megvalósítás
 
-Az alábbiakban a megoldást logikai lépésekre bontjuk. Minden lépés egy H2 címmel van körülvéve, és legalább egy H2 tartalmazza az **elsődleges kulcsszót** a SEO érdekében.
+Az alábbiakban a megoldást logikai lépésekre bontjuk.
 
 ### 1. A projekt beállítása és az Aspose.HTML függőség hozzáadása
 
@@ -262,8 +258,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása Aspose.HTML‑lel](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [HTML konvertálása PDF‑re Java‑ban – Lépésről‑lépésre útmutató oldalméret beállításokkal](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [HTML konvertálása PDF‑re Java – Környezet beállítása Aspose.HTML‑ben](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

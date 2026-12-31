@@ -35,10 +35,6 @@ title: Hur man aktiverar kantutjämning för HTML‑bildrendering i C#
 url: /sv/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning för HTML‑bildrendering i C#
 
 Om du behöver **how to enable antialiasing** när du konverterar webbinnehåll till en bitmap, ger den här handledningen dig en komplett, färdig‑att‑köra lösning. Högkvalitativ bildrendering är viktigt när du genererar miniatyrbilder, PDF‑filer eller skärmdumpar som måste se skarpa ut på alla skärmar. I slutet av den här guiden kommer du att kunna rendera HTML till en bild med mjuka kanter och utan hackiga artefakter.
@@ -170,8 +166,6 @@ När du genererar en batch av bilder, återanvänd en enda `HTMLDocument`‑inst
 
 Nedan är det kompletta programmet som du kan kopiera in i ett nytt konsol‑app‑projekt och köra direkt.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -179,8 +173,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man renderar html till en bild med C# – Komplett guide](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [HTML till Bild‑handledning – Rendera HTML till PNG i C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

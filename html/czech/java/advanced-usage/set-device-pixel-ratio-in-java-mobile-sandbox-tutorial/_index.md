@@ -52,10 +52,6 @@ title: Získat název stránky java – nastavení device pixel ratio v Java san
 url: /cs/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání názvu stránky v Java – nastavení poměru pixelů zařízení v sandboxu Java
 
 Už jste někdy potřebovali **nastavit poměr pixelů zařízení** při testování responzivního webu v Javě? Nejste v tom sami. Mnoho vývojářů narazí na problém, když stránka vypadá perfektně na desktopu, ale rozbije se na telefonech s vysokým DPI. Dobrá zpráva? S sandboxem Aspose.HTML můžete emulovat iPhone X (nebo jakékoli zařízení) přímo z vašeho Java kódu – není potřeba prohlížeč.
@@ -221,8 +217,6 @@ A: Každá instance `Sandbox` je izolovaná, ale měli byste se vyhnout sdílen�
 
 ## Vizualizace
 
-![Diagram ukazující nastavení poměru pixelů zařízení v mobilním sandboxu](https://example.com/images/sandbox-diagram.png "diagram nastavení poměru pixelů zařízení")
-
 [Diagram ukazující nastavení poměru pixelů zařízení v mobilním sandboxu](https://example.com/images/sandbox-diagram.png "diagram nastavení poměru pixelů zařízení")
 
 *Ilustrace výše mapuje tok od konfigurace `SandboxOptions` (včetně **nastavení šířky a výšky obrazovky** a **nastavení poměru pixelů zařízení**) po načtení URL a extrakci názvu.*
@@ -246,10 +240,3 @@ Připraven na další krok? Zkuste exportovat vykreslenou stránku jako obrázek
 - [Získat HTML název Java vykreslit stránku v sandboxu s šířkou obrazovky](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Vytvořit kompletní průvodce Aspose HTML sandbox v Javě](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Nastavení poměru pixelů zařízení v Javě – kompletní průvodce](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

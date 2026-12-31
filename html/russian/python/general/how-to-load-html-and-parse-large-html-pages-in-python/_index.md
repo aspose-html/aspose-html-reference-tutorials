@@ -51,10 +51,6 @@ title: Как загрузить HTML и разобрать большие HTML�
 url: /ru/python/general/how-to-load-html-and-parse-large-html-pages-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загружать HTML и разбирать большие HTML‑страницы в Python
 
 Если вам нужно **how to load HTML** в скрипте Python, который обрабатывает массивные документы, это руководство покажет полное решение. Вы узнаете, как ограничивать ресурсы во время загрузки, избегать глубокой рекурсии и надёжно **parse large HTML pages** без исчерпания памяти.
@@ -245,8 +241,3 @@ H2: Installation
 - [How to configure HTML resource handling in Python and load an HTML document](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Load HTML File Python – Set Max Depth & Parse Large Files](/html/english/python/general/load-html-file-python-set-max-depth-parse-large-files/)
 - [How to Limit Resources in Aspose.HTML Python](/html/english/python/general/how-to-limit-resources-in-aspose-html-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

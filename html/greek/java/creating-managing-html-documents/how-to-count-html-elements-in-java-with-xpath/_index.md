@@ -55,10 +55,6 @@ title: Πώς να μετρήσετε στοιχεία HTML σε Java με XPath
 url: /el/java/creating-managing-html-documents/how-to-count-html-elements-in-java-with-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετρήσετε στοιχεία HTML σε Java με XPath
 
 Αν χρειάζεστε **πώς να μετρήσετε στοιχεία HTML** σε μια ιστοσελίδα από μια εφαρμογή Java, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε ακριβώς πώς να φορτώσετε ένα έγγραφο HTML, να επιλέξετε κόμβους με XPath και να ανακτήσετε μια λίστα κόμβων που μπορείτε να μετρήσετε.
@@ -203,8 +199,3 @@ Found 0 logo images.
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to query HTML in Java – Select elements, filter by attribute, and get text](/html/english/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/)
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

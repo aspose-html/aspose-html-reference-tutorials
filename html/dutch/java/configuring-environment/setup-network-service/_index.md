@@ -15,10 +15,6 @@ url: /nl/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-bestand maken met Java & Netwerkservice configureren (Aspose.HTML)
 
 ## Introductie
@@ -154,13 +150,6 @@ A: Bekijk de Aspose.HTML voor Java documentatie en de officiële GitHub‑sample
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-04-23  
+**Getest met:** Aspose.HTML for Java 24.12 (latest)  
+**Auteur:** Aspose  

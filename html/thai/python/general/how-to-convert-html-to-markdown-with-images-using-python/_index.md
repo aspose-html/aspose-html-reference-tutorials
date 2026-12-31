@@ -59,10 +59,6 @@ title: วิธีแปลง HTML เป็น markdown พร้อมรู
 url: /th/python/general/how-to-convert-html-to-markdown-with-images-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น markdown พร้อมรูปภาพโดยใช้ Python
 
 หากคุณต้องการ **convert HTML to markdown** และเก็บรูปภาพที่เชื่อมโยงทั้งหมด คู่มือฉบับนี้จะให้วิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน ไม่ว่าคุณจะกำลังย้ายบล็อก, ดึงเอกสาร, หรือสร้าง static‑site generator ขั้นตอนต่อไปนี้จะทำให้คุณ **export HTML as markdown** ได้ในเวลาเพียงไม่กี่วินาที.
@@ -222,8 +218,3 @@ Conversion complete! Markdown saved to: YOUR_DIRECTORY/page.md
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

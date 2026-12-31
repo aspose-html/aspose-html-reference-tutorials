@@ -36,10 +36,6 @@ title: Πώς να ανοίξετε συνδέσμους σε νέα καρτέ�
 url: /el/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανοίξετε συνδέσμους σε νέα καρτέλα με Java
 
 Αν χρειάζεστε να **open links in a new tab** από ένα στατικό αρχείο HTML, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να **parse HTML in Java**, **find external links**, **add target blank**, και **save modified HTML** χωρίς να αφήσετε το IDE σας.
@@ -225,8 +221,3 @@ public class LinkUpdater {
 - [Πώς να χρησιμοποιήσετε CSS σε Java – Φόρτωση HTML, Καταμέτρηση Συνδέσμων & Αξιολόγηση XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Πώς να Αναλύσετε HTML σε Java – Εξαγωγή Κειμένου από Άρθρα HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Δημιουργία νέου στοιχείου html με Java – Πλήρης Οδηγός Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

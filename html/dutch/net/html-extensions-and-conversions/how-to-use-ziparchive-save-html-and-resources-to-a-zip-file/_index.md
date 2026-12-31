@@ -25,10 +25,6 @@ title: Hoe ZipArchive te gebruiken – HTML en bronnen opslaan in een ZIP‑best
 url: /nl/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ZipArchive te gebruiken – HTML en bronnen opslaan in een ZIP‑bestand
 
 Heb je je ooit afgevraagd **hoe je ZipArchive** kunt gebruiken om een HTML‑pagina samen te bundelen met zijn afbeeldingen, CSS en andere assets? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een zelf‑containende HTML‑package moeten leveren, vooral wanneer de pagina externe bronnen verwijst. Het goede nieuws? Met een paar regels C# en Aspose.HTML kun je **HTML naar ZIP converteren**, **HTML naar ZIP opslaan**, en zelfs **HTML‑afbeeldingen comprimeren** zonder je IDE te verlaten.
@@ -272,8 +268,3 @@ Volgende stappen die je kunt verkennen:
 - **Integreer met ASP.NET Core** om de zip direct naar een client‑browser te streamen (`FileStreamResult`).
 
 Heb je meer vragen over het zippen van HTML, het verwerken van lettertypen, of het optimaliseren van afbeeldingsgrootte? Laat een reactie achter of ping me op Stack Overflow. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

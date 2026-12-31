@@ -60,10 +60,6 @@ title: Skapa JPEG från Word – komplett C#‑guide
 url: /sv/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa JPEG från Word – Komplett C#‑guide
 
 Har du någonsin behövt **skapa JPEG från Word** men varit osäker på vilket API du ska välja? Du är inte ensam—många utvecklare stöter på detta problem när de vill bädda in en dokumentförhandsgranskning på en webbplats eller generera miniatyrbilder för en e‑postkampanj.  
@@ -282,8 +278,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [konvertera docx till png – skapa zip‑arkiv c#‑handledning](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Hur man aktiverar kantutjämning vid konvertering av DOCX till PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Konvertera HTML till JPEG i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

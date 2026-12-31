@@ -23,10 +23,6 @@ title: Stel de user agent in voor headless HTML-rendering – Complete gids
 url: /nl/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel User Agent in voor Headless HTML Rendering – Complete Gids
 
 Heb je ooit **user agent moeten instellen** tijdens het scrapen van een site, maar wist je niet hoe dit de gerenderde pagina beïnvloedt? Je bent niet de enige. In veel headless‑scenario's bepaalt de server welke HTML te sturen op basis van de UA‑string, dus het correct instellen kan het verschil betekenen tussen een lege pagina en de inhoud die je echt nodig hebt.  
@@ -189,8 +185,3 @@ Je weet nu hoe je **user agent moet instellen** voor betrouwbare **headless HTML
 Probeer nu de URL te vervangen door een site die verschillende content serveert op basis van de UA‑string, of experimenteer met hogere DPI‑waarden om te zien hoe CSS‑lay-outs verschuiven. Je kunt ook de `HTMLDocument.save`‑overloads van de bibliotheek verkennen om PDF’s te genereren—een handige manier om gerenderde pagina’s te archiveren.
 
 Veel plezier met coderen, en moge je scrapers onopgemerkt blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

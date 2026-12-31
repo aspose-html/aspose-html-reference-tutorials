@@ -59,11 +59,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Как вызвать Java из JavaScript, async fetch и движок JS"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как вызвать Java из JavaScript async fetch и JS‑движка
 
@@ -311,8 +308,3 @@ Happy coding!
 - [Вызов Java из Javascript, добавление объекта‑хоста и запуск Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Как запустить Javascript в Java: полное руководство](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Включение выполнения скриптов в Java: полное руководство Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

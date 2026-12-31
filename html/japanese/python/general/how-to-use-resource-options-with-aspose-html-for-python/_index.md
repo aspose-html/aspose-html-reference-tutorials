@@ -63,10 +63,6 @@ title: Aspose.HTML for Pythonでリソースオプションを使用する方法
 url: /ja/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Pythonでリソースオプションを使用する方法
 
 もし **リソースの使用方法** を知りたい場合、このチュートリアルは完全な実行可能なソリューションを提供します。`ResourceHandlingOptions` の設定方法、最大ハンドリング深度の制限方法、メモリを使い果たすことなく大きなHTMLページをロードする方法を学びます。
@@ -83,7 +79,7 @@ url: /ja/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## 前提条件
 
 * Python 3.8 以降がインストールされていること。
-* Aspose.HTML for Python パッケージ（`aspose-html`）がインストールされていること（`pip install aspose-html`）。
+* Aspose.HTML for Python パッケージ（`aspose-html`）がインストールされていること（`pip install aspose-html-net`）。
 * 入れ子リソースを含むサンプル HTML ファイル（例：`bigpage.html`）。
 * Python の構文とオブジェクト指向プログラミングの基本的な知識。
 
@@ -239,8 +235,3 @@ A: いいえ。インラインリソースは元の HTML の一部であり、�
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aspose.HTML for Java でハンドラを追加する方法](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Aspose.HTML for Java におけるデータハンドリングとストリーム管理](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

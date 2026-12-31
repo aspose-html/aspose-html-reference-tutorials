@@ -24,10 +24,6 @@ title: كيفية استخدام getcomputedstyle في Java – استخراج �
 url: /ar/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام getcomputedstyle في Java – استخراج لون الخلفية وخصائص CSS الأخرى
 
 هل تساءلت يومًا **how to use getcomputedstyle** لقراءة الألوان الدقيقة التي يطبقها المتصفح على عنصر ما؟ ربما تكون تبني مجموعة اختبارات الانحدار البصري، أو تحتاج فقط إلى استخراج حجم الخط النهائي لتصدير PDF. مهما كان الحال، التحدي هو نفسه: لديك ملف HTML، وتحتاج إلى CSS *المُحسب*، وليس مجرد قواعد ورقة الأنماط الخام.
@@ -278,8 +274,3 @@ Text color: #333
 - دمج مع متصفح بدون رأس (headless) لمعالجة استعلامات الوسائط بالكامل.
 
 لا تتردد في التجربة، وأخبرنا
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

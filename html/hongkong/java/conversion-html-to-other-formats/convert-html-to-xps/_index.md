@@ -73,10 +73,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-xps/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 將 HTML 轉換為 XPS
 
 如果您需要快速且可靠地 **將 HTML 轉換為 XPS**，您來對地方了。在本教學中，我們將逐步說明整個流程——從在 Java 中載入 HTML 檔案、設定 Aspose.HTML 儲存選項，到最終產生在每台裝置上列印結果完全相同的像素完美 XPS 文件。完成後，您將擁有一段可在無頭伺服器環境中使用，且可擴充以批次處理上千頁的可重用程式碼片段。
@@ -201,15 +197,8 @@ A: 支援，內建完整的 Unicode 支援，能保留任何語言的字元。
 **測試環境：** Aspose.HTML for Java 24.12（最新版本）  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML for Java 轉換 HTML 為 XPS 並調整 XPS 頁面大小](/html/java/advanced-usage/adjust-xps-page-size/)
 - [在 Aspose.HTML for Java 中從 URL 載入 HTML 文件](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

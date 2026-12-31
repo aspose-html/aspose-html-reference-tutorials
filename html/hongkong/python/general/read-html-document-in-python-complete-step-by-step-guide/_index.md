@@ -35,10 +35,6 @@ title: 使用 Python 讀取 HTML 文件 – 完整逐步指南
 url: /zh-hant/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中讀取 HTML 文件 – 完整逐步指南
 
 如果你需要 **在 Python 中讀取 HTML 文件**，本教學會精確示範如何操作。無論你想在 Python 中解析 HTML 檔案、從網站取得 HTML、或僅僅在 Python 中載入 HTML 以進行資料擷取，以下解決方案涵蓋所有常見情境。
@@ -265,8 +261,3 @@ python example.py
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [在 Aspose.HTML for Java 中將 HTML 文件儲存至檔案](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

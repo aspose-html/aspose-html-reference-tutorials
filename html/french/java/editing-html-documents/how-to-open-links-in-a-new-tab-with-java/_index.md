@@ -35,10 +35,6 @@ title: Comment ouvrir des liens dans un nouvel onglet avec Java
 url: /fr/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ouvrir des liens dans un nouvel onglet avec Java
 
 Si vous devez **ouvrir des liens dans un nouvel onglet** à partir d'un fichier HTML statique, ce guide vous montre exactement comment le faire. Vous apprendrez à **analyser le HTML en Java**, **trouver les liens externes**, **ajouter target blank**, et **enregistrer le HTML modifié** sans quitter votre IDE.
@@ -224,8 +220,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment utiliser CSS en Java – Charger HTML, compter les liens & évaluer XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Comment analyser le HTML en Java – Extraire le texte des articles HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Créer un nouvel élément HTML avec Java – Guide complet Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

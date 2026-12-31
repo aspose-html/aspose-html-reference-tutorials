@@ -22,10 +22,6 @@ title: Aspose를 사용하여 HTML에서 PDF 만들기 – 단계별 C# 가이�
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 HTML에서 PDF 만들기 – 단계별 C# 가이드
 
 **HTML에서 PDF 만들기**가 필요했지만, 어떤 라이브러리가 픽셀 단위로 완벽한 결과를 제공할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 웹 스니펫을 인쇄 가능한 문서로 변환하려다 텍스트가 흐리게 보이거나 레이아웃이 깨지는 문제를 겪습니다.  
@@ -146,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### 예상 출력
 
-![HTML에서 PDF 생성 예시 출력](https://example.com/images/pdf-output.png "HTML에서 PDF 생성 예시 출력")
-
 *스크린샷은 텍스트 힌팅 덕분에 “Hello, Aspose!”라는 제목이 선명하게 렌더링된 생성된 PDF를 보여줍니다.*
 
 ---
@@ -213,8 +207,3 @@ pdfRenderOptions.SecurityOptions = new PdfSecurityOptions
 다음으로, 간단한 마크업을 전체 기능을 갖춘 웹페이지로 교체해 보고, CSS 페이지 나눔을 실험하거나 보안 옵션을 탐색해 PDF를 잠그세요. 이러한 모든 단계는 **HTML을 PDF로 변환**하고 **Aspose를 효과적으로 사용하는 방법**이라는 큰 틀에 포함됩니다.  
 
 문제가 발생하면 언제든 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

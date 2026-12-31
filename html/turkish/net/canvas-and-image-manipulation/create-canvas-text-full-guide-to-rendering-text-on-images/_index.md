@@ -25,10 +25,6 @@ title: Canvas Metni Oluşturma – Görsellerde Metin Renderleme İçin Tam Kıl
 url: /tr/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Canvas metni oluşturma – Tam Render Rehberi
 
 Her platformda net glifler elde edebileceğiniz **canvas metni oluşturma** ihtiyacınız oldu mu? Yalnız değilsiniz. Birçok geliştirici, metinlerinin Linux'ta bulanık çıkması sorunuyla karşılaşıyor, özellikle HTML'yi bir görüntüye dönüştürürken.  
@@ -229,8 +225,3 @@ Herhangi bir tuhaflıkla karşılaştıysanız ya da genişletme fikirleriniz va
 ---  
 
 *Linux'ta ipucu (hinting) ile render edilen net metin örneğini gösteren bir canvas görüntüsü (alt metin: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

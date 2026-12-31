@@ -24,10 +24,6 @@ title: Convertir le HTML en PNG en C# – Guide étape par étape
 url: /fr/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG in C# – Guide complet de programmation
 
 Vous avez déjà eu besoin de **render HTML to PNG** mais vous n'étiez pas sûr de la bibliothèque qui vous offrirait des résultats pixel‑parfait ? Vous n'êtes pas seul. Dans de nombreux pipelines web‑to‑image, les développeurs sont confrontés à des polices manquantes, du texte flou, ou la redoutable question « comment capturer le HTML sans l'écrire d'abord sur le disque ? »
@@ -139,14 +135,6 @@ Console.WriteLine("Rendered image saved.");
 ```
 
 Si vous exécutez le programme, vous verrez un fichier nommé `output.png` dans le répertoire de travail. Il contient le titre `<h1>` rendu avec le style gras‑italique.
-
-### Résultat attendu
-
-| Description | Screenshot |
-|-------------|------------|
-| PNG rendu affichant « Aspose.HTML demo – render html to png » en gras italique | ![exemple de sortie render html to png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Texte alternatif de l’image :** *exemple de sortie render html to png* – cela satisfait l’exigence SEO pour les attributs alt.
 
 ---
 
@@ -263,8 +251,3 @@ Dans ce guide, nous avons **rendered HTML to PNG** avec Aspose.HTML, démontré 
 - **PDF conversion :** Remplacer `ImageRenderer` par `PdfRenderer` si vous avez besoin de **convert html to pdf** au lieu de PNG.  
 
 N’hésitez pas à expérimenter avec différentes options de rendu, à changer le format de sortie, ou à intégrer le code dans une API web qui renvoie des images à la volée. Si vous rencontrez un problème, laissez un commentaire ci‑dessous – bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

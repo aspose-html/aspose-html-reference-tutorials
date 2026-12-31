@@ -60,10 +60,6 @@ title: 从 Word 生成 JPEG – 完整 C# 指南
 url: /zh/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Word 创建 JPEG – 完整 C# 指南
 
 是否曾经需要 **从 Word 创建 JPEG**，但不确定该选哪个 API？你并不孤单——许多开发者在想要在网站上嵌入文档预览或为电子邮件活动生成缩略图时都会遇到这个难题。  
@@ -279,7 +275,6 @@ var document = new Document("protected.docx", loadOptions);
 
 有更多问题或酷炫用例？在下方留言吧，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关 API 功能并探索替代实现方式：
@@ -287,8 +282,3 @@ var document = new Document("protected.docx", loadOptions);
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Convert HTML to JPEG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

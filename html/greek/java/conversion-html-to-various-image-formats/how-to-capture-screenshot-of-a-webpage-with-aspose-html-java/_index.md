@@ -25,10 +25,6 @@ title: πώς να καταγράψετε στιγμιότυπο οθόνης μ
 url: /el/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να καταγράψετε στιγμιότυπο οθόνης μιας ιστοσελίδας με Aspose HTML – Java guide
 
 Έχετε αναρωτηθεί ποτέ **πώς να καταγράψετε στιγμιότυπο οθνης** μιας δυναμικής ιστοσελίδας χωρίς να ανοίξετε πρόγραμμα περιήγησης; Δεν είστε ο μόνος. Σε πολλά έργα—δοκιμές, παρακολούθηση ή αρχειοθέτηση περιεχομένου—χρειάζεστε έναν αξιόπιστο τρόπο να μετατρέψετε HTML σε αρχείο bitmap. Τα καλά νέα; Το Aspose.HTML for Java το κάνει παιχνιδάκι.
@@ -161,10 +157,3 @@ for (String url : urls) {
 Νιώστε ελεύθεροι να πειραματιστείτε: αλλάξτε το DPI για περιουσιακά στοιχεία εκτύπωσης, αντικαταστήστε PNG με JPEG αν σας ενδιαφέρει το μέγεθος αρχείου, ή ενσωματώστε αυτόν τον κώδικα σε CI pipeline για αυτοματοποιημένες δοκιμές UI regression.  
 
 Έχετε ερωτήσεις για **how to convert html** σε άλλα περιβάλλοντα, ή χρειάζεστε βοήθεια με τεχνάσματα αυθεντικοποίησης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!  
-
-![how to capture screenshot of a webpage using Aspose HTML Java](https://example.com/assets/screenshot-demo.png "how to capture screenshot of a webpage using Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

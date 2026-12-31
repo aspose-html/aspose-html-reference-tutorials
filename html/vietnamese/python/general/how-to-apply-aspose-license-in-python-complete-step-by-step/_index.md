@@ -51,10 +51,6 @@ title: Cách áp dụng giấy phép Aspose trong Python – Hướng dẫn chi 
 url: /vi/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Áp Dụng Giấy Phép Aspose trong Python – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách áp dụng giấy phép Aspose** trong một dự án Python mà không phải rối rắm không? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi lần gọi đầu tiên tới một API của Aspose ném ra ngoại lệ giấy phép, và giải pháp thực sự đơn giản một khi bạn biết các bước đúng.
@@ -78,7 +74,7 @@ Tất cả những điều này giả định bạn đã có một file giấy p
 Trước khi bạn có thể **áp dụng giấy phép Aspose**, thư viện nền tảng phải có sẵn. Cách dễ nhất là dùng `pip` với gói Aspose‑HTML dạng wheel bao bọc các assembly .NET.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo hữu ích:** Nếu bạn đang làm việc trong một môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước. Điều này giúp các phụ thuộc của bạn được cô lập và tránh xung đột phiên bản với các dự án khác.
@@ -274,8 +270,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

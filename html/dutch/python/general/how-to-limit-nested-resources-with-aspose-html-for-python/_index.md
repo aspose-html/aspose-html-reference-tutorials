@@ -36,10 +36,6 @@ title: Hoe geneste bronnen te beperken met Aspose.HTML voor Python
 url: /nl/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe geneste resources beperken met Aspose.HTML voor Python
 
 Als je **geneste resources wilt beperken** tijdens het laden van een grote HTML‑pagina, laat deze gids je een betrouwbare manier zien om diepe recursie te stoppen met Aspose.HTML voor Python. Door `ResourceHandlingOptions` te configureren kun je voorkomen dat de parser eindeloze frames, iframes of CSS‑imports volgt die anders het geheugenverbruik zouden opschroeven.
@@ -51,7 +47,7 @@ Deze tutorial behandelt alles wat je moet weten: de benodigde imports, het aanma
 Voordat je begint, zorg ervoor dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het **Aspose.HTML for Python via .NET**‑pakket (`aspose.html`) geïnstalleerd (`pip install aspose-html`).
+* Het **Aspose.HTML for Python via .NET**‑pakket (`aspose.html`) geïnstalleerd (`pip install aspose-html-net`).
 * Een lokale kopie van het HTML‑bestand dat je wilt laden (bijv. `large_page.html`).
 * Basiskennis van Python‑exception handling.
 
@@ -60,7 +56,7 @@ Voordat je begint, zorg ervoor dat je het volgende hebt:
 Installeer eerst de bibliotheek als je dat nog niet gedaan hebt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importeer vervolgens de klassen die je gaat gebruiken. De `ResourceHandlingOptions`‑klasse is de sleutel om **geneste resources te beperken**, terwijl `HTMLDocument` het daadwerkelijke laden uitvoert.
@@ -199,8 +195,3 @@ Als het bestand niet gevonden kan worden of er een andere fout optreedt, drukt h
 Je weet nu hoe je **geneste resources kunt beperken** bij het laden van HTML met Aspose.HTML voor Python. Door een `ResourceHandlingOptions`‑object te maken, `max_handling_depth` in te stellen en het door te geven aan `HTMLDocument`, bescherm je je applicatie tegen uit de hand lopende recursie terwijl je toch de benodigde resources verwerkt. Pas de diepte aan op basis van je prestatie‑ en volledigheidsvereisten, en combineer deze techniek met andere Aspose.HTML‑features voor volledige HTML‑verwerkings‑pipelines.
 
 Klaar om meer HTML te verwerken? Experimenteer met `ResourceLoadingMode` om te bepalen hoe afbeeldingen en scripts worden opgehaald, of koppel het geladen document aan de PDF‑conversie‑API voor geautomatiseerde rapportgeneratie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

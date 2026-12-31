@@ -32,10 +32,6 @@ title: PDF létrehozása HTML‑ből Pythonban – Teljes lépésről‑lépésr
 url: /hu/python/general/create-pdf-from-html-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből Pythonban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **create PDF from HTML** anélkül, hogy a fájlrendszert érintenéd? Nem vagy egyedül. Akár egy nyugtát kell e‑mailben elküldened, akár egy jelentést szeretnél beágyazni egy webalkalmazásba, a HTML PDF‑vé alakítása „on the fly” egy praktikus trükk.
@@ -228,8 +224,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

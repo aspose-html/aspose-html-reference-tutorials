@@ -30,10 +30,6 @@ title: Vytvoření HTML dokumentu v C# – Kompletní programovací průvodce
 url: /cs/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **create html document** v C#, ale nebyli jste si jisti, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku, když poprvé zkusí manipulovat s HTML na straně serveru. V tomto průvodci vás provedeme tím, jak **load html string**, najít uzel pomocí **get element by id** a následně **set font style** nebo **modify paragraph style** bez nasazení těžkopádného prohlížečového enginu.
@@ -256,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření HTML ze řetězce v C# – Průvodce vlastním resource handlerem](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

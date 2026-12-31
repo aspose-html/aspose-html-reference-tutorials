@@ -52,10 +52,6 @@ title: สร้างเอกสาร SVG – คู่มือขั้น�
 url: /th/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร SVG – คู่มือขั้นตอนสำหรับผู้เริ่มต้น
 
 เคยสงสัยไหมว่าจะ **create SVG document** อย่างไรโดยไม่ต้องเปิดโปรแกรมแก้ไขกราฟิก? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการไอคอนขนาดเล็กสำหรับหน้าเว็บหรือแผนภูมิกระ dynamical ที่สร้างขึ้นแบบอัตโนมัติ การที่สามารถ **create SVG document** ด้วยโปรแกรมได้จะช่วยประหยัดเวลาและทำให้ทุกอย่างอยู่ภายใต้การควบคุมเวอร์ชัน
@@ -280,8 +276,3 @@ def pretty_save(svg_doc, path):
 - [บันทึกเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [สร้างและจัดการเอกสาร SVG ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – แปลง SVG เป็นภาพด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

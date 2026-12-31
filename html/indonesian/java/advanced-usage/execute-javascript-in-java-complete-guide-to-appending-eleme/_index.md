@@ -25,10 +25,6 @@ title: Eksekusi JavaScript dalam Java – Panduan Lengkap Menambahkan Elemen ke 
 url: /id/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan JavaScript di Java – Panduan Lengkap Menambahkan Elemen ke Body
 
 Pernahkah Anda perlu **execute JavaScript in Java** tetapi tidak yakin cara menjembatani kedua dunia? Anda bukan satu-satunya. Banyak pengembang Java mengalami kebuntuan ketika ingin melakukan **JavaScript DOM manipulation** tanpa membuka browser penuh. Kabar baik? Dengan Aspose.HTML Anda dapat menjalankan skrip, **append element to body**, dan menyimpan markup yang diubah—semua dari kode Java murni.
@@ -199,8 +195,3 @@ Sekarang Anda tahu cara **execute JavaScript in Java**, Anda dapat menjelajahi *
 Jika Anda tertarik pada **run JavaScript from Java** untuk pengujian atau rendering sisi server, pertimbangkan membungkus logika dalam kelas utilitas dan menggunakannya kembali di seluruh micro‑service.
 
 *Selamat coding! Jangan ragu meninggalkan komentar jika Anda mengalami kendala atau ingin berbagi bagaimana Anda memperluas contoh ini.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Python에서 Aspose를 사용하여 HTML을 파일로 스트리밍하는 
 url: /ko/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용하여 Python에서 HTML을 파일로 스트리밍하는 방법
 
 대용량 HTML 파일을 처리하기 위해 **how to use aspose**가 필요하다면, 스트리밍 출력이 가장 메모리 효율적인 접근 방식입니다. 이 튜토리얼에서는 HTML을 파일로 스트리밍하는 방법, HTML 스트리밍을 저장된 문서로 변환하는 방법, 그리고 전체 마크업을 RAM에 로드하지 않는 방법을 보여줍니다.
@@ -87,7 +83,7 @@ Aspose.HTML for Python을 사용한 완전하고 실행 가능한 예제를 단�
 터미널에서 다음 명령을 실행합니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 패키지에는 필요한 `HTMLDocument`와 `SaveOptions` 클래스가 포함되어 있습니다. 설치 후 다음 명령으로 버전을 확인할 수 있습니다:
@@ -194,8 +190,3 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 - [Aspose HTML for Python에서 스트리밍 활성화 방법 – 완전 가이드](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [Aspose.HTML (Python)에서 SaveOptions 사용 방법](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [Aspose.HTML Python에서 라이선스 로드 방법 – 단계별 완전 가이드](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

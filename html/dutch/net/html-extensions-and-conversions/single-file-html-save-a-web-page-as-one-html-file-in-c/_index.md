@@ -22,10 +22,6 @@ title: enkel bestand html – Sla een webpagina op als één HTML‑bestand in C
 url: /nl/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Opslaan van een webpagina als één HTML‑bestand in C#
 
 Heb je ooit een **single file html** nodig gehad die je in een e‑mail kunt plakken of in een rapport kunt insluiten zonder externe assets op te zoeken? Je bent niet de enige. De meeste browsers splitsen een pagina op in HTML, CSS, afbeeldingen en lettertypen, waardoor delen een gedoe is. Gelukkig kun je met Aspose.Html een pagina van een URL laden, alle CSS en afbeeldingen inline maken, en het resultaat naar één bestand schrijven – allemaal in een paar regels C#.
@@ -220,8 +216,3 @@ Dat dekt de kernworkflow voor het converteren van elke bereikbare pagina naar ee
 - Verken de PDF‑ of afbeeldingsrenderopties van Aspose.Html als je een niet‑HTML archiefformaat nodig hebt.
 
 Happy coding, en geniet van de eenvoud van een echte **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

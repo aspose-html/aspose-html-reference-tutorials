@@ -47,10 +47,6 @@ title: Hur man läser CSS och extraherar bakgrundsfärg från en HTML-fil i Java
 url: /sv/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser CSS och extraherar bakgrundsfärg från en HTML‑fil i Java
 
 Om du behöver **how to read css** från ett statiskt HTML‑dokument, ger den här guiden dig en komplett, körbar lösning. Du kommer att lära dig hur du **parse html file**, hittar ett element med dess ID, hämtar den beräknade stilen och **extract background color** utan att lämna din Java‑kod.
@@ -256,8 +252,6 @@ private static String extractBackgroundColor(Document doc, String css) throws IO
 
 ## Steg 4: Sätt ihop allt – komplett körbart exempel
 
-
-
 ## Vad du bör lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -265,8 +259,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man får CSS‑egenskap i Java – Läs elementets bakgrundsfärg](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [Hur man använder getcomputedstyle i Java – Extrahera bakgrundsfärg och annan CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [Hur man läser CSS i Java – Extrahera beräknade stilar steg för steg](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

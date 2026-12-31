@@ -29,7 +29,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -49,10 +49,9 @@ schemas:
   - answer: 'Add `MarkdownFeatures.HEADING` to the feature list. Example: `include_features=[MarkdownFeatures.LINK,
       MarkdownFeatures.PARAGRAPH, MarkdownFeatures.HEADING]`.'
     question: What if I need to keep headings (`<h1>`, `<h2>`) as well?
-  - answer: 'No. Inline styles are stripped because Markdown has no native styling.
+  - answer: No. Inline styles are stripped because Markdown has no native styling.
       If you need to preserve styling, consider converting to HTML first, then using
       a CSS‑in‑Markdown approach, but that goes beyond simple **html to markdown conversion**.
-      --- ## Conclusion We’ve just walked through **how to export h'
     question: Does the converter handle inline CSS?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: วิธีแปลง HTML เป็น Markdown – คู่มือขั้นตอนโดยละเอียด
 url: /th/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการส่งออก HTML เป็น Markdown – คำแนะนำ Python ฉบับเต็ม
 
@@ -85,7 +80,7 @@ url: /th/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 - Python 3.8 หรือใหม่กว่า ติดตั้งบนเครื่องของคุณ.
 - ความคุ้นเคยพื้นฐานกับ command line.
-- แพคเกจ `aspose.html` (หรือที่คล้ายกัน) ที่ให้ `HTMLDocument`, `MarkdownSaveOptions`, และ `MarkdownFeatures`. หากคุณยังไม่มี, สามารถติดตั้งด้วย `pip install aspose-html`.
+- แพคเกจ `aspose.html` (หรือที่คล้ายกัน) ที่ให้ `HTMLDocument`, `MarkdownSaveOptions`, และ `MarkdownFeatures`. หากคุณยังไม่มี, สามารถติดตั้งด้วย `pip install aspose-html-net`.
 
 > **Pro tip:** หากคุณใช้ virtual environment (แนะนำอย่างยิ่ง), ให้เปิดใช้งานก่อนติดตั้งแพคเกจเพื่อให้การจัดการ dependencies ของคุณเป็นระเบียบ.
 
@@ -97,7 +92,7 @@ url: /th/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -185,7 +180,7 @@ html_doc = HTMLDocument("YOUR_DIRECTORY/sample.html", encoding="utf-8")
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys
@@ -261,8 +256,3 @@ A: ไม่. สไตล์อินไลน์จะถูกลบเนื
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

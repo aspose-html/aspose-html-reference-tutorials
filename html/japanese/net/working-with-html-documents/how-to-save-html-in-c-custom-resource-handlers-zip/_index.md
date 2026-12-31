@@ -21,10 +21,6 @@ title: C#でHTMLを保存する方法 – カスタムリソースハンドラ�
 url: /ja/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLを保存する方法 – カスタムリソースハンドラとZIP
 
 ファイルシステムに触れずに C#で **HTMLを保存する方法** を考えたことはありますか？メールテンプレート用のマークアップが必要だったり、ブラウザへ直接ストリームしたい場合もあるでしょう。どちらにせよ問題は同じです：`HTMLDocument` オブジェクトはあるが、出力先が分からない。
@@ -283,8 +279,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## 結論
 
 カスタム `MemoryResourceHandler` を使って C# で **HTMLを保存する方法** を習得し、`ZipResourceHandler` による **ZIP を作成する方法** の具体的実装も確認できました。  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

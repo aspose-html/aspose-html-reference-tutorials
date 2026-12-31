@@ -33,10 +33,6 @@ title: HTML elem létrehozása Java-ban az Aspose.HTML használatával
 url: /hu/java/creating-managing-html-documents/how-to-create-html-element-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre HTML elemet Java-ban az Aspose.HTML segítségével
 
 Ha **HTML elemet** kell **létrehoznod** egy Java alkalmazásban, ez az útmutató egy teljes, futtatható megoldást mutat be. Megtanulod, hogyan **adjunk hozzá egy bekezdést**, állítsuk be a szövegét, és **fűzzük hozzá az elemet a body-hoz** egy meglévő HTML fájlban az Aspose.HTML használatával.  
@@ -178,8 +174,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
 - [append child to body in Java – Full Aspose.HTML Tutorial](/html/english/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

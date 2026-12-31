@@ -46,10 +46,6 @@ title: كيفية تحويل القالب إلى HTML باستخدام محرك 
 url: /ar/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل القالب إلى HTML باستخدام محرك قوالب جافا
 
 إذا كنت بحاجة إلى **how to convert template** إلى صفحة HTML جاهزة للتقديم، فإن هذا الدليل يقدم حلاً كاملاً. ستتعرف على كيفية **generate HTML from template** للملفات، وتمكين التكرار باستخدام **how to use foreach**، وستستعرض مثالاً على **java template engine example** يعمل مع مصادر بيانات XML أو JSON.
@@ -215,8 +211,6 @@ Template conversion completed: src/main/resources/result.html
 
 فيما يلي فئة جافا مستقلة تجمع جميع الخطوات معًا. احفظها باسم `TemplateConverter.java` وشغّلها من بيئة التطوير المتكاملة أو سطر الأوامر.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -224,8 +218,3 @@ Template conversion completed: src/main/resources/result.html
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

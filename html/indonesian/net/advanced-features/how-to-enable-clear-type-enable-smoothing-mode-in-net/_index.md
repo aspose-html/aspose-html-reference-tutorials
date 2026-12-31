@@ -48,10 +48,6 @@ title: Cara Mengaktifkan Clear Type – Mengaktifkan Mode Penghalusan di .NET
 url: /id/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan Clear Type – Mengaktifkan Smoothing Mode di .NET
 
 Pernah bertanya‑tanya **bagaimana cara mengaktifkan clear type** untuk UI .NET Anda dan membuat teks terlihat sangat tajam? Anda tidak sendirian. Banyak pengembang mengalami masalah ketika label aplikasi mereka tampak buram pada layar high‑DPI, dan solusinya ternyata sangat sederhana. Dalam tutorial ini kami akan membimbing Anda langkah demi langkah untuk mengaktifkan clear type **dan** mengaktifkan smoothing mode sehingga grafik Anda mendapatkan tampilan yang halus.
@@ -207,8 +203,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Berikut adalah potongan proyek WinForms yang dapat Anda tempel ke kelas form baru. Ia mencakup semua bagian yang telah dibahas, mulai dari directive `using` hingga metode `OnPaint`.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -216,8 +210,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Enable Antialiasing in C# – Smooth Edges](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

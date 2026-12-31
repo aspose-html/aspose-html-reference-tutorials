@@ -63,10 +63,6 @@ title: Aspose.HTML for Python के साथ HTML प्रोसेस कर
 url: /hi/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python के साथ HTML प्रोसेसिंग में नेस्टेड रिसोर्सेज को कैसे लिमिट करें
 
 यदि आपको **नेस्टेड रिसोर्सेज को लिमिट** करना है जबकि HTML को रेंडर या कनवर्ट किया जा रहा हो, तो यह गाइड Aspose.HTML for Python को कॉन्फ़िगर करने के सटीक चरण दिखाता है। रिसोर्स हैंडलिंग की गहराई को नियंत्रित करने से वह पेज जिसमें कई लेयर CSS, JavaScript, या इमेज रेफ़रेंसेज़ होते हैं, अनियंत्रित रिकर्शन से बचता है।
@@ -99,7 +95,7 @@ Aspose.HTML `ResourceHandlingOptions` क्लास प्रदान कर�
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -239,8 +235,3 @@ load_options.network_options = network_opts
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

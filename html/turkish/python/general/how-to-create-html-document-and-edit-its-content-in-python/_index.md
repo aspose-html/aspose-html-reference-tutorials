@@ -57,10 +57,6 @@ title: Python'da HTML belgesi nasıl oluşturulur ve içeriği nasıl düzenleni
 url: /tr/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da HTML belgesi oluşturma ve içeriğini düzenleme
 
 Eğer sıfırdan **create html document** oluşturmanız ve öğelerini programlı olarak değiştirmeniz gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Kısa, çalıştırılabilir bir betik göreceksiniz; bu betik bir dosya oluşturur, bir CSS seçiciyle bir paragrafı seçer, metni günceller ve sonucu diske yazar.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.HTML ile HTML Belgesi Oluşturma – Adım Adım Kılavuz](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Aspose.HTML for Java'da HTML Belge Ağacını Düzenleme](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java'da HTML Belgesini Kaydet](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

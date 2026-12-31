@@ -35,10 +35,6 @@ url: /ko/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java에서 Mutation Observers와 Handlers를 사용한 DOM 모니터링 방법
 
 ## 소개
@@ -108,14 +104,8 @@ Aspose.HTML for Java를 사용해 보안 Credential Handler를 구현하고 사�
 **테스트 환경:** Aspose.HTML for Java 24.10  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [DOM Mutation Observer를 사용하여 Aspose.HTML for Java로 요소를 Body에 추가](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Aspose.HTML for Java 고급 Mutation Observer](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Aspose.HTML for Java에서 Credential Handler 사용](/html/java/mutation-observers-handlers/credential-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

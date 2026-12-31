@@ -22,10 +22,6 @@ title: Aspose HTML のカスタムリソースハンドラ – ストリーム
 url: /ja/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムリソースハンドラ – Aspose HTMLでHTML出力をキャプチャ
 
 変換中に Aspose HTML が書き出すすべてのファイルをインターセプトする **カスタムリソースハンドラ** が必要だったことはありませんか？HTML、画像、CSS をディスクではなくメモリに直接流し込みたい場合などです。ステートレスな Web サービスを構築する際や、単に **HTML をストリームに保存** して後で処理したいときに非常に一般的なシナリオです。
@@ -278,8 +274,3 @@ class SaveToStreamTutorial
 - **ASP.NET Core で HTTP 応答に直接ストリーミング**し、即時ダウンロードを実現。
 
 ぜひこれらに挑戦し、実際のプロジェクトで **カスタムリソースハンドラ** がどれほど強力か体感してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

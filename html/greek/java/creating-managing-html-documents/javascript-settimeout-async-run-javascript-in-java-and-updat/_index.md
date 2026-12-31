@@ -25,10 +25,6 @@ title: 'javascript settimeout async: Εκτέλεση JavaScript σε Java κα�
 url: /el/java/creating-managing-html-documents/javascript-settimeout-async-run-javascript-in-java-and-updat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript settimeout async – Εκτέλεση JavaScript σε Java & Ενημέρωση HTML
 
 Έχετε αναρωτηθεί ποτέ πώς λειτουργεί το **javascript settimeout async** όταν χρειάζεται να διακόψετε ένα script μέσα σε μια σελίδα που φιλοξενείται από Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες προσπαθώντας να *run javascript in java* ενώ ταυτόχρονα θέλουν να **load html document java** και μετά να **update page content javascript** μετά από μια προσομοιωμένη καθυστέρηση.  
@@ -213,8 +209,3 @@ try (ScriptEngine scriptEngine = new ScriptEngine()) {
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, αφήστε ένα σχόλιο ή εμβαθύνετε στην τεκμηρίωση Aspose.HTML για πιο προχωρημένες προσαρμογές. Καλή προγραμματιστική δουλειά, και οι async script σας να λύνουν πάντα εγκαίρως!  
 
 ![Εικόνα της ροής javascript settimeout async σε Java](/images/js-settimeout-async-java.png "Διάγραμμα javascript settimeout async")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

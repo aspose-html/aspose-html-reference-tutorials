@@ -53,10 +53,6 @@ title: Cách tạo PNG từ SVG trong Python – hướng dẫn chi tiết từn
 url: /vi/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PNG từ SVG trong Python – hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **tạo PNG từ SVG** nhanh chóng, hướng dẫn này sẽ cho bạn thấy cách thực hiện bằng Python. Dù bạn đang xây dựng một dịch vụ web cung cấp ảnh thu nhỏ hay chuẩn bị tài nguyên cho ứng dụng di động, bạn sẽ học cách **chuyển đổi SVG sang PNG** chỉ trong vài dòng mã.
@@ -77,7 +73,7 @@ Bạn cũng sẽ thấy các lỗi thường gặp khi **chuyển đổi SVG san
 - Gói `aspose.svg` (miễn phí cho phát triển). Cài đặt bằng:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Một tệp SVG mẫu (ví dụ, `vector.svg`) được đặt trong một thư mục đã biết.  
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [svg to png java – Chuyển đổi SVG sang Image với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Tạo PNG từ SVG trong Java – Hướng dẫn chi tiết từng bước](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [Render SVG Doc dưới dạng PNG trong .NET với Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

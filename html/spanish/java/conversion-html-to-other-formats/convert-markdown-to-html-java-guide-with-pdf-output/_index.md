@@ -51,10 +51,6 @@ title: Generar html a partir de markdown – Guía de Java con salida PDF
 url: /es/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar html a partir de markdown – Guía Java con salida PDF
 
 Si necesitas **generar html a partir de markdown** dentro de una aplicación Java y también producir un PDF imprimible, has llegado al lugar correcto. Convertir archivos README, especificaciones técnicas o borradores de blogs en páginas listas para la web y documentos PDF es un requisito común para pipelines de documentación, informes CI/CD y publicación automatizada. Este tutorial te guía paso a paso con una solución completa y lista para ejecutar que usa Aspose.HTML for Java para leer un archivo `.md`, generar un archivo `.html` y luego crear un `.pdf` correspondiente. Sin scripts externos, sin trucos de línea de comandos, solo código Java puro que puedes incorporar en cualquier proyecto Maven o Gradle.
@@ -279,10 +275,3 @@ Hemos cubierto todo lo que necesitas para **generar html a partir de markdown** 
 - [Cómo generar PDF a partir de Markdown en Java Guía paso a paso](/html/java/conversion-html-to-other-formats/how-to-generate-pdf-from-markdown-in-java-step-by-step-guide/)
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Crear PDF a partir de HTML en Java Guía completa paso a paso](/html/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Tải HTML trong Python – Hướng dẫn toàn diện để trích xu�
 url: /vi/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải HTML trong Python – Hướng Dẫn Toàn Diện để Trích Xuất Hình Ảnh SVG
 
 Bạn đã bao giờ cần **load HTML in Python** chỉ để lấy mọi đồ họa SVG từ một trang chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một web‑scraper, tạo báo cáo tài sản, hoặc chỉ tò mò về các biểu tượng mà một trang web sử dụng, việc biết cách **extract SVG images** sẽ giúp bạn tiết kiệm rất nhiều công việc tìm kiếm thủ công.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [svg to png java – Chuyển Đổi SVG sang Hình Ảnh với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Chuyển Đổi SVG sang Hình Ảnh trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Cách Chuyển Đổi SVG sang XPS với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

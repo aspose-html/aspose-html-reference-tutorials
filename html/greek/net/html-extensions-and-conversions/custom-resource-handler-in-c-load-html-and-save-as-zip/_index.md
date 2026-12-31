@@ -25,10 +25,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων σε C# 
 url: /el/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Load HTML from URL and Save HTML as ZIP
 
 Έχετε ποτέ χρειαστεί έναν **custom resource handler** για να τραβήξετε μια ζωντανή σελίδα, να αποθηκεύσετε κάθε εικόνα, script και stylesheet, και στη συνέχεια να στείλετε όλο αυτό ως ένα κομψό αρχείο ZIP; Δεν είστε ο μόνος. Σε πολλά έργα αυτοματοποίησης—σκεφτείτε offline readers, εργαλεία αρχειοθέτησης ή σύνολα δοκιμών—θέλετε να **load HTML from URL**, να καταγράψετε κάθε εξωτερικό πόρο, και μετά να **save HTML as ZIP** χωρίς να αγγίξετε το δίσκο.  
@@ -213,8 +209,3 @@ class Program
 Επόμενα βήματα; Δοκιμάστε να αντικαταστήσετε το `MemoryStream` με ένα stream που αποθηκεύεται σε αρχείο για να διαχειριστείτε τεράστιες ιστοσελίδες, ή πειραματιστείτε με `HtmlSaveOptions` για να προσαρμόσετε τη διάταξη εξόδου. Μπορείτε επίσης να εξερευνήσετε τις δυνατότητες μετατροπής PDF του Aspose.HTML αν χρειαστεί ποτέ να **download HTML with resources** ως PDF αντί για ZIP.
 
 Καλό κώδικα, και οι αρχειοθετήσεις σας να είναι πάντα τακτικές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 만들기 – 전체 Aspose.HTML 가이드
 url: /ko/net/generate-jpg-and-png-images/create-png-from-html-in-c-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 만들기 – 전체 Aspose.HTML 가이드
 
 동적인 웹 페이지를 정적 이미지로 변환하려고 할 때, 어떤 라이브러리가 픽셀 단위까지 완벽한 결과를 제공할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 특히 Linux에서 헤드리스 브라우저가 까다로울 수 있기 때문에 많은 개발자들이 벽에 부딪칩니다.  
@@ -215,8 +211,3 @@ RUN apt-get update && apt-get install -y \
 다음 단계는? 이 렌더러를 웹 API에 통합해 사용자가 HTML을 업로드하면 즉시 PNG를 반환하도록 하거나, PDF 라이브러리와 결합해 렌더링된 HTML 섹션을 포함한 다중 페이지 보고서를 생성해 보세요. 가능성은 사실상 무한합니다.
 
 행복한 코딩 되시고, 스크린샷이 언제나 선명하게 유지되길 바랍니다! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

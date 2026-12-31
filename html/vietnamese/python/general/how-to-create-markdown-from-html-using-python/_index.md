@@ -36,10 +36,6 @@ title: Cách tạo markdown từ HTML bằng Python
 url: /vi/python/general/how-to-create-markdown-from-html-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo markdown từ HTML bằng Python
 
 Nếu bạn cần **create markdown from HTML**, hướng dẫn ngắn này sẽ cho bạn thấy cách thực hiện bằng Python. Bạn sẽ thấy một script ba bước rõ ràng, tải một tệp HTML, cấu hình đầu ra Git‑flavored Markdown, và ghi kết quả ra đĩa.  
@@ -178,8 +174,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Chuyển đổi markdown sang html – Hướng dẫn Java với đầu ra PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

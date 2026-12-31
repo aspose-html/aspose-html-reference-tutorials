@@ -26,10 +26,6 @@ title: Hogyan engedélyezzük a JavaScript-et a Java HTMLDocumentben – Lépés
 url: /hu/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a JavaScriptet a Java HTMLDocument-ben – Teljes útmutató
 
 Gondoltad már **hogyan engedélyezzük a JavaScriptet**, amikor egy HTML fájlt töltünk be Java-ból? Lehet, hogy jelentésgenerátort, web‑scrapert vagy egy fej nélküli előnézeti motorot építesz, és szükséged van arra, hogy az oldal kliens‑oldali logikája fusson. A jó hír? Az Aspose.HTML segítségével a „talán” helyett egy határozott „igen, működik” válaszra tehetsz szert.
@@ -46,8 +42,6 @@ Ebben az útmutatóban végigvezetünk a JavaScript támogatással történő HT
 - Kedvenc IDE (IntelliJ, Eclipse, VS Code…) – bármi, ami képes Java-t fordítani
 
 Nincs szükség külső böngészőkre, Seleniumra, csak tiszta Java és Aspose.HTML.
-
-![hogyan engedélyezzük a JavaScriptet a Java HTMLDocument-ben](placeholder.png)
 
 *Alt text: hogyan engedélyezzük a JavaScriptet a Java HTMLDocument-ben*
 
@@ -225,8 +219,3 @@ Ezek a témák közvetlenül a **load html with javascript** alapra épülnek, a
 ### Záró gondolatok
 
 Most megtanultad, **hogyan engedélyezzük a JavaScriptet** egy Java HTMLDocument-ben, végrehajtottad az oldal scriptjét, és visszahoztad az eredményt az alkalmazásodba. Ez egy egyszerű minta, amely számos rejtett funkciót nyit meg a egyébként statikus HTML fájlokban. Nyugodtan módosítsd a példát, kísérletezz különböző script-ekkel, és integráld a megközelítést nagyobb projektekbe. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

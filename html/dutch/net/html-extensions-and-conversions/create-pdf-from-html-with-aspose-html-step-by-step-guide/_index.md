@@ -22,10 +22,6 @@ title: PDF maken van HTML met Aspose.HTML – Stapsgewijze handleiding
 url: /nl/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken vanuit HTML – Complete Aspose.HTML Tutorial
 
 Heb je ooit **pdf maken vanuit html** nodig gehad, maar wist je niet welke bibliotheek je fijne controle over lettertypen, paginagrootte en styling geeft? Je bent niet de enige. In deze gids lopen we een praktijkvoorbeeld door dat **html naar pdf converteren** gebruikt met de Aspose.HTML for .NET bibliotheek, en laten we ook zien hoe je **pdf paginagrootte instelt** en **stijl aan head toevoegt** voor aangepaste lettertypen.
@@ -211,8 +207,3 @@ Klaar voor de volgende uitdaging? Probeer **html naar pdf converteren** met comp
 Veel plezier met coderen, en moge je PDF’s er altijd precies uitzien zoals jij wilt! 
 
 ![Voorbeeld van PDF maken vanuit HTML](/images/create-pdf-from-html.png "Schermafbeelding die de gegenereerde PDF toont – pdf maken vanuit html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

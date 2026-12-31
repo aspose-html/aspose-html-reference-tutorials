@@ -9,10 +9,6 @@ url: /ar/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أرقام الصفحات باستخدام Aspose.HTML Java – الاستخدام المتقدم
 
 في تطوير الويب الحديث، يمكن لضبط مظهر مخرجات HTML بدقة أن يحدث فرقًا كبيرًا في قابلية القراءة والاحترافية. **مع Aspose.HTML for Java يمكنك بسهولة إضافة أرقام الصفحات، ضبط الهوامش، والتحكم في تخطيط المستند**—كل ذلك دون مغادرة بيئة Java. في هذا الدليل سنستعرض عدة سيناريوهات متقدمة، من تخصيص هوامش الصفحة إلى مراقبة تغييرات DOM، معالجة HTML5 Canvas، أتمتة تعبئة النماذج، وضبط أحجام صفحات PDF/XPS.
@@ -223,12 +219,6 @@ weight: 20
 **تم الاختبار مع:** Aspose.HTML for Java 24.11  
 **المؤلف:** Aspose  
 
-
-
-
-
-
-
 ### [استخراج HTML من MHTML – دليل Java الكامل](./extract-html-from-mhtml-complete-java-guide/)
 تعلم كيفية استخراج محتوى HTML من ملفات MHTML باستخدام Aspose.HTML for Java خطوة بخطوة.
 
@@ -240,10 +230,3 @@ weight: 20
 **آخر تحديث:** 2025-11-29  
 **تم الاختبار مع:** Aspose.HTML for Java 24.11  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

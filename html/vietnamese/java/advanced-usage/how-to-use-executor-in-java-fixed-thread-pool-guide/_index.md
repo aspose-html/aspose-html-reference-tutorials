@@ -30,10 +30,6 @@ title: Cách sử dụng Executor trong Java – Hướng dẫn Fixed Thread Poo
 url: /vi/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Executor trong Java – Hướng Dẫn Fixed Thread Pool
 
 Bạn đã bao giờ tự hỏi **cách sử dụng executor** để chạy nhiều tác vụ cùng lúc mà không làm tràn bộ nhớ chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế, bạn sẽ cần duyệt một thư mục chứa các tệp HTML, trích xuất nội dung body, và thực hiện nhanh chóng — chính là kịch bản mà hướng dẫn này giải quyết.
@@ -262,8 +258,3 @@ Chúc lập trình vui vẻ, và mong các luồng của bạn luôn hoạt đ�
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

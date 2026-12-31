@@ -36,10 +36,6 @@ title: ตั้งค่า user agent ที่กำหนดเองแล�
 url: /th/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า user agent แบบกำหนดเองและขนาดหน้าจอใน Aspose.HTML สำหรับ Java
 
 หากคุณต้องการ **ตั้งค่า user agent แบบกำหนดเอง** ขณะเรนเดอร์ HTML ด้วย Aspose.HTML สำหรับ Java คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียด โดยการกำหนดค่า sandbox คุณยังสามารถ **ตั้งค่าขนาดหน้าจอเสมือน** เพื่อให้การจัดวางตรงกับ viewport ของเบราว์เซอร์จริงได้อีกด้วย
@@ -184,8 +180,3 @@ Happy coding!
 - [การเรนเดอร์ DPI สูงใน Java – ถ่ายภาพหน้าเว็บด้วย User Agent แบบกำหนดเอง](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [วิธีโหลด HTML, ตั้งค่า DPI ของอุปกรณ์ & อ่านสีพื้นหลัง](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [สร้างไฟล์ HTML ด้วย Java & ตั้งค่า Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

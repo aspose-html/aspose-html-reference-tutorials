@@ -22,10 +22,6 @@ title: إنشاء PDF من HTML في جافا – دليل أسبوز في سط�
 url: /ar/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-one-line-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من HTML في Java – دليل Aspose سطر واحد
 
 هل تحتاج إلى **إنشاء PDF من HTML** في تطبيق Java؟ أنت في المكان الصحيح. سواءً كنت تبني محرك تقارير، أو مولد فواتير، أو مجرد بحاجة إلى طريقة سريعة لتحويل صفحة ويب إلى مستند محمول، فإن هذا الدرس يوضح لك كيفية **تحويل HTML إلى PDF** باستخدام Aspose.HTML for Java في سطر واحد من الشيفرة.
@@ -170,8 +166,3 @@ try (HTMLDocument doc = new HTMLDocument(htmlFilePath, loadOptions)) {
 ---
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، أو مشاركة كيفية استخدامك للمحول سطر‑واحد في مشاريعك الخاصة. ترميز سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

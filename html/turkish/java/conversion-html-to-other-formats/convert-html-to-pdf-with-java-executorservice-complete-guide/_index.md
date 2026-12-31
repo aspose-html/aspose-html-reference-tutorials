@@ -24,10 +24,6 @@ title: Java ExecutorService ile HTML'yi PDF'ye Dönüştürme – Tam Kılavuz
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-executorservice-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ExecutorService ile HTML'yi PDF'ye Dönüştürme – Tam Kılavuz
 
 HTML'yi **PDF'ye dönüştürmeniz** gerektiğinde, ancak onlarca dosya olduğunda hız konusunda endişe duyduğunuz oldu mu? Yalnız değilsiniz. Birçok toplu‑işlem hattında tek‑iş parçacıklı yaklaşım bir darboğaz haline gelir, özellikle dönüşüm kütüphanesi kendisi I/O‑ağırlıklıysa.
@@ -316,8 +312,3 @@ Bir **java executorservice örneği** kullanarak **HTML'den PDF oluşturduk**, *
 - Dönüştürücüyü bir **REST API** içine entegre edip diğer servislerin talep üzerine PDF üretmesini sağlamak.
 
 Deneyin, havuz boyutunu ayarlayın ve toplu dönüşümlerinizin ne kadar hızlı olduğunu görün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

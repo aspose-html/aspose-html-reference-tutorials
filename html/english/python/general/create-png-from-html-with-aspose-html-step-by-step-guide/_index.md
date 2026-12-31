@@ -58,10 +58,6 @@ title: Create PNG from HTML with Aspose.HTML – Step‑by‑Step Guide
 url: /python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PNG from HTML with Aspose.HTML – Step‑by‑Step Guide
 
 Ever needed to **create PNG from HTML** but weren’t sure which library would give you pixel‑perfect results? You’re not alone. In many web‑automation projects, turning a styled page into a high‑resolution image is a daily grind, and doing it right the first time saves hours of debugging.
@@ -95,7 +91,7 @@ Before we dive into the conversion code, make sure you have the following:
 Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** If you’re behind a corporate proxy, add `--proxy http://your-proxy:port` to the command.
@@ -289,14 +285,8 @@ If you hit any snags or have ideas for extensions, drop a comment below. Happy c
 
 ![create png from html example](/images/create-png-from-html.png "Illustration of a PNG generated from HTML using Aspose.HTML")
 
-
 ## Related Tutorials
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

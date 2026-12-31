@@ -56,10 +56,6 @@ title: Cara Mengompres HTML – Panduan Lengkap Mengekspor Halaman Web sebagai Z
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Zip HTML – Panduan Lengkap Mengekspor Halaman Web sebagai ZIP
 
 Pernah bertanya-tanya **bagaimana cara zip HTML** tanpa harus mengunduh setiap aset secara manual? Anda tidak sendirian. Baik Anda perlu mengarsipkan halaman web untuk kepatuhan, membuat cadangan offline, atau mengirim situs statis sebagai satu paket, menguasai alur kerja “bagaimana cara zip html” menghemat waktu dan mengurangi sakit kepala.
@@ -276,8 +272,3 @@ Silakan bereksperimen, sesuaikan `ZipResourceHandler` dengan konvensi penamaan A
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -67,10 +66,6 @@ title: 如何設定 Aspose 授權 – 完整 Python 指南
 url: /zh-hant/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定 Aspose 授權 – 完整 Python 指南
 
 有沒有想過 **如何為你的 Python 專案設定 Aspose 授權**，而不會受到評估限制？你並不是唯一遇到這個問題的人。許多開發者在看到第一條評估訊息時卡住，而解決方法其實相當簡單，只要掌握正確步驟即可。
@@ -79,7 +74,7 @@ url: /zh-hant/python/general/how-to-set-aspose-license-complete-python-guide/
 
 ## 前置條件
 
-- 已安裝 **Aspose.HTML for Python via .NET**（`pip install aspose-html`）。
+- 已安裝 **Aspose.HTML for Python via .NET**（`pip install aspose-html-net`）。
 - 有效的 **Aspose.HTML .NET 授權檔**（`Aspose.HTML.Python.via.NET.lic`）。
 - 與套件相容的 .NET 執行環境（通常在 Windows、macOS 或 Linux 上為 .NET 6 以上）。
 - 基本的 Python 知識以及你慣用的 IDE 或編輯器。
@@ -194,8 +189,3 @@ A: 每個產品都有各自的環境變數（`ASPOSE_PDF_LICENSE_PATH`、`ASPOSE
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

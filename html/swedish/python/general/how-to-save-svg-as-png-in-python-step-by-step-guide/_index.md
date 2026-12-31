@@ -52,10 +52,6 @@ title: Hur man sparar SVG som PNG i Python – steg‑för‑steg‑guide
 url: /sv/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du SVG som PNG i Python – steg‑för‑steg guide
 
 Om du snabbt behöver **spara SVG som PNG**, ger den här guiden en komplett, körbar lösning. Du får se hur du **konverterar SVG till PNG**, anger valfria exportparametrar och kör skriptet på vilken plattform som helst som stödjer Python.  
@@ -80,7 +76,7 @@ Tutorialen täcker allt från att installera det nödvändiga biblioteket till a
 Installera biblioteket med pip innan du börjar:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Proffstips:** Om du föredrar ett lättare beroende, erbjuder `cairosvg` också `svg2png`, men API‑et som visas här matchar originalsnutten och fungerar för både enkla och komplexa SVG‑filer.
@@ -238,17 +234,10 @@ Genom att behärska **save svg as png**‑arbetsflödet kan du automatisera asse
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Convert SVG to PNG in Python – High‑Resolution Export Guide](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Convert SVG to PNG in Python – Complete Step‑by‑Step Guide](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

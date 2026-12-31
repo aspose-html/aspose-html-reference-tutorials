@@ -49,10 +49,6 @@ title: 如何使用 Python 將 docx 轉換為 markdown – 完整指南
 url: /zh-hant/python/general/how-to-convert-docx-to-markdown-with-python-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 將 docx 轉換為 markdown – 完整指南
 
 如果您需要 **convert docx to markdown**，本指南將示範使用 Aspose.Words for Python 的簡單方法。您還將學習如何 **export docx to md**、自訂格式化程式，並在單一可重用腳本中 **save Word as markdown**。
@@ -235,8 +231,3 @@ md_opts.export_notes = True
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Convert Markdown to PDF in Java – Complete Guide](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

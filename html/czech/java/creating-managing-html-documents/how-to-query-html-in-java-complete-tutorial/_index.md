@@ -21,10 +21,6 @@ title: Extrahování HTML elementů v Javě – kompletní tutoriál
 url: /cs/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování HTML prvků v Javě – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak extrahovat html prvky** z Java programu, aniž byste si trhali vlasy? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když potřebují získat data ze statického katalogu nebo stáhnout jednoduchou stránku, a běžné DOM triky působí nešikovně.
@@ -56,8 +52,6 @@ Aspose.HTML nabízí **jediné, dobře zdokumentované API**, které podporuje j
 - Použít CSS selektory, včetně **výběru více css tříd**.  
 - **Počítat prvky v Javě** programově.  
 - Tipy, úskalí a varianty pro reálné scénáře.
-
-![jak dotazovat html příklad](https://example.com/images/query-html.png "Snímek obrazovky ukazující, jak dotazovat html pomocí Javy")
 
 ## Jak dotazovat HTML – Načtení dokumentu
 
@@ -248,11 +242,6 @@ Máte obtížný selektor nebo hraniční případ, který nevyřešíte? Zanech
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-04-23  
+**Testováno s:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose  

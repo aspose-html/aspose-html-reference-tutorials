@@ -24,10 +24,6 @@ title: Java’da HTML’den Script’leri Nasıl Kaldırılır – Tam Kılavuz
 url: /tr/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Script'leri Java ile Nasıl Kaldırılır – Tam Kılavuz
 
 Hiç **script'leri nasıl kaldırılır** diye merak ettiniz mi? Belki bir haber toplayıcı için veri çekiyorsunuzdur ya da çevrim dışı analiz için bir sitenin temiz bir kopyasına ihtiyacınız vardır. İyi haber şu ki, birkaç satır Java ve Aspose.HTML kütüphanesiyle HTML'den JavaScript'i ayıklayabilir, bir URL'den HTML yükleyebilir ve belge yapısını bozmadan bir NodeList içindeki her düğümü dolaşabilirsiniz.
@@ -178,8 +174,3 @@ Java kullanarak bir HTML belgesinden **script'leri nasıl kaldırılır** konusu
 Bir sonraki meydan okumaya hazır mısınız? Örneği satır içi olay işleyicilerini kaldıracak şekilde genişletin ya da tam bir HTML temizleme için izin verilen etiketlerin beyaz listesini ekleyin. Ufkunuz geniş, ve artık üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 İyi kodlamalar, ve HTML'niz her zaman script‑siz kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

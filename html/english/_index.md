@@ -54,10 +54,6 @@ url: /
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF with Aspose.HTML
 
 If you need to **convert HTML to PDF with Aspose.HTML** quickly and reliably, you’ve come to the right place. Aspose.HTML gives you a powerful, cross‑platform API that not only turns HTML pages into perfect PDFs but also lets you **render HTML as image**, **generate JPG from HTML**, and even work with EPUB files. In this guide we’ll walk through the most useful tutorials for both .NET and Java, explain why these capabilities matter, and show you where to find the exact code you need.
@@ -94,9 +90,8 @@ Converting HTML to PDF means taking a web page—or any HTML markup—and produc
 - Basic knowledge of HTML/CSS and your chosen development language.
 
 ## Aspose.HTML for .NET tutorials
-{{% alert color="primary" %}}
-Discover comprehensive tutorials and examples for harnessing the capabilities of Aspose.HTML for .NET. Dive into a wealth of resources to unleash the full potential of Aspose.HTML, and elevate your .NET development skills to new heights. Whether you're looking to parse, manipulate, or **convert HTML to PDF**, our tutorials provide the knowledge and guidance you need to excel in your development projects.  
-{{% /alert %}}
+> [!NOTE]
+> Discover comprehensive tutorials and examples for harnessing the capabilities of Aspose.HTML for .NET. Dive into a wealth of resources to unleash the full potential of Aspose.HTML, and elevate your .NET development skills to new heights. Whether you're looking to parse, manipulate, or **convert HTML to PDF**, our tutorials provide the knowledge and guidance you need to excel in your development projects.  
 
 These are links to some useful resources:
 
@@ -116,9 +111,8 @@ The “Rendering HTML Documents” tutorial shows you how to call `HtmlRenderer`
 Check the “HTML Extensions and Conversions” section – it includes step‑by‑step code for turning EPUB packages into PDF reports or a series of PNG/JPG pages, covering the **convert epub to pdf** and **convert epub to image** scenarios.
 
 ## Aspose.HTML for Java tutorials
-{{% alert color="primary" %}}
-Explore a comprehensive collection of tutorials on Aspose.HTML for Java, offering in‑depth guidance and insights into the versatile features of this powerful library. Whether you're a developer looking to customize HTML page margins, implement a DOM Mutation Observer, manipulate HTML5 Canvas, automate HTML form filling, or master the art of converting various formats like EPUB to images and PDF, these tutorials provide step‑by‑step instructions and code examples to enhance your HTML processing skills. Unleash the full potential of Aspose.HTML for Java and streamline your web development and document conversion tasks with ease.  
-{{% /alert %}}
+> [!NOTE]
+> Explore a comprehensive collection of tutorials on Aspose.HTML for Java, offering in‑depth guidance and insights into the versatile features of this powerful library. Whether you're a developer looking to customize HTML page margins, implement a DOM Mutation Observer, manipulate HTML5 Canvas, automate HTML form filling, or master the art of converting various formats like EPUB to images and PDF, these tutorials provide step‑by‑step instructions and code examples to enhance your HTML processing skills. Unleash the full potential of Aspose.HTML for Java and streamline your web development and document conversion tasks with ease.  
 
 These are links to some useful resources:
 
@@ -189,10 +183,3 @@ A: A commercial license removes all evaluation limits and grants you full rights
 **Last updated:** 2026-08-28  
 **Tested with:** Aspose.HTML 24.11 for .NET & Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

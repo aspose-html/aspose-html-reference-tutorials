@@ -25,10 +25,6 @@ title: Πώς να διαβάσετε CSS σε Java – Προσομοίωση �
 url: /el/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε CSS σε Java – Προσομοίωση κινητής οθόνης & Δοκιμή Media Queries
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαβάσετε CSS** από ένα ζωντανό έγγραφο HTML ενώ προσποιείστε ότι βρίσκεστε σε ένα τηλέφωνο; Ίσως τροποποιείτε ένα ανταποκρινόμενο hero banner και χρειάζεται να επαληθεύσετε το χρώμα φόντου που παράγει ένα media query. Σε αυτό το tutorial θα σας δείξουμε μια πλήρη, εκτελέσιμη λύση που σας επιτρέπει να **προσομοιώσετε μια κινητή οθόνη**, **ορίσετε το device pixel ratio**, **λάβετε το στυλ του στοιχείου**, και **δοκιμάσετε media queries**—όλα με το Aspose HTML for Java.
@@ -180,8 +176,6 @@ public class SandboxTutorial {
 
 ## Οπτική Αναφορά
 
-![πώς να διαβάσετε css σε προσομοίωση sandbox](https://example.com/images/css-read-sandbox.png "πώς να διαβάσετε css σε προσομοίωση sandbox")
-
 *Το στιγμιότυπο οθόνης δείχνει την έξοδο της κονσόλας μετά την εκτέλεση του κώδικα του tutorial.*
 
 ## Συμπέρασμα
@@ -191,8 +185,3 @@ public class SandboxTutorial {
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να εξάγετε άλλες υπολογισμένες ιδιότητες (μέγεθος γραμματοσειράς, περιθώριο κ.λπ.), να επαναλάβετε πάνω σε μια λίστα selectors, ή να ενσωματώσετε αυτή τη λογική σε μια σειρά δοκιμών JUnit. Το ίδιο μοτίβο λειτουργεί για οποιοδήποτε responsive component που χρειάζεται να επικυρώσετε.
 
 Καλό κώδικα, και εύχομαι τα media queries σας να λειτουργούν πάντα όπως προορίζεται!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

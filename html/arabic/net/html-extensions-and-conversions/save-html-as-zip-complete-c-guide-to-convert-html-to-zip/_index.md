@@ -22,10 +22,6 @@ title: حفظ HTML كملف ZIP – دليل C# الكامل لتحويل HTML �
 url: /ar/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ HTML كملف ZIP – دليل C# الكامل لتحويل HTML إلى ZIP
 
 هل احتجت يوماً إلى **حفظ HTML كملف ZIP** لكن لم تكن متأكدًا من أي استدعاءات API يجب ربطها معًا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يرغبون في تجميع صفحة HTML مع ملفات CSS والصور والخطوط الخاصة بها في أرشيف واحد—خاصةً عندما يرغبون في إبقاء كل شيء في الذاكرة حتى يقرروا ما سيفعلونه به.  
@@ -232,10 +228,3 @@ public class MyResourceHandler : ResourceHandler
 لا تتردد في التجربة: استبدل `MemoryStream` بتيار تخزين سحابي، أضف حماية بكلمة مرور، أو عالج عشرات الصفحات بالتوازي. النمط الأساسي—التحميل، المعالجة، التكوين، الحفظ—يبقى هو نفسه، مما يجعلها وحدة بناء قابلة لإعادة الاستخدام لأي حل .NET يحتاج إلى **تحويل HTML إلى ZIP** أو **إنشاء ZIP من HTML**.
 
 هل لديك المزيد من الأسئلة حول معالجة الموارد المخصصة أو ميزات Aspose.HTML الأخرى؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!  
-
-![مخطط يوضح التدفق من مصدر HTML إلى أرشيف ZIP في الذاكرة](placeholder.png "save html as zip example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

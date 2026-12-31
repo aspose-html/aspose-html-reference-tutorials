@@ -37,10 +37,6 @@ title: Python में कस्टम फ़ॉर्मेटर के स�
 url: /hi/python/general/how-to-convert-html-to-markdown-with-a-custom-formatter-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में कस्टम फ़ॉर्मेटर के साथ HTML को Markdown में कैसे बदलें
 
 यदि आपको **HTML को Markdown में बदलने** की आवश्यकता है, तो यह ट्यूटोरियल आपको प्रोग्रामेटिक रूप से यह करने के सटीक चरण दिखाता है। आप देखेंगे कि **HTML को Markdown के रूप में एक्सपोर्ट** कैसे करें, इच्छित फ़ॉर्मेटर कैसे कॉन्फ़िगर करें, और एक ही Python कॉल से परिवर्तन कैसे चलाएँ।
@@ -162,8 +158,3 @@ for filename in os.listdir(source_dir):
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML के साथ .NET में HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

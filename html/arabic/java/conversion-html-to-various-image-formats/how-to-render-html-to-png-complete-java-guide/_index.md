@@ -23,10 +23,6 @@ title: كيفية تحويل HTML إلى PNG – دليل جافا الكامل
 url: /ar/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PNG – دليل Java الكامل
 
 هل تساءلت يومًا **كيف يتم تحويل HTML** إلى ملف صورة دون تشغيل المتصفح؟ لست وحدك—العديد من المطورين يحتاجون إلى طريقة موثوقة لتحويل صفحة ويب إلى PNG للتقارير، أو المصغرات، أو ملفات PDF. الخبر السار هو أن Aspose.HTML يجعل ذلك سهلًا للغاية. في هذا الدليل سنستعرض العملية بالكامل، من تحميل مستند HTML إلى ضبط حجم نافذة العرض (viewport) وDPI، وأخيرًا تحويل الصفحة إلى صورة PNG.
@@ -201,8 +197,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## لقطة شاشة للنتيجة المتوقعة
 
-![نتيجة كيفية تحويل HTML](https://example.com/output-screenshot.png "لقطة شاشة لملف PNG المُحوَّل – كيفية تحويل HTML")
-
 *الصورة أعلاه تُظهر نتيجة نموذجية عند عرض صفحة HTML بسيطة.*
 
 ---
@@ -227,8 +221,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 - **Performance Tuning:** جرّب قيم DPI مختلفة وأعد استخدام sandbox لتسريع الوظائف على نطاق واسع.
 
 إذا كان لديك أي أسئلة—مثل “ماذا لو كان الـ HTML يحتوي على JavaScript?”—اترك تعليقًا أدناه. رندرة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

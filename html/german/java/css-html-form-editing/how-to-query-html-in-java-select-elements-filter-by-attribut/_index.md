@@ -25,10 +25,6 @@ title: HTML in Java abfragen – Elemente auswählen, nach Attribut filtern und 
 url: /de/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in Java abfragt – Komplettanleitung
 
 Haben Sie sich jemals gefragt **wie man HTML abfragt**, wenn Sie Daten von einer statischen Seite extrahieren müssen? Vielleicht bauen Sie ein Preis‑Überwachungstool oder scrapen Produktlisten für einen Katalog. In jedem Fall werden Sie schnell feststellen, dass das Auswählen der richtigen Knoten und das Extrahieren ihres Textes der Kern der Aufgabe ist.  
@@ -199,8 +195,3 @@ Probieren Sie den Code aus, passen Sie den Selektor an Ihr eigenes Markup an und
 ![Beispiel für HTML‑Abfrage](/images/query-html-example.png "Beispiel für HTML‑Abfrage")
 
 *Das Bild zeigt die Konsolenausgabe des Programms und illustriert die extrahierten Produktnamen und Preise.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

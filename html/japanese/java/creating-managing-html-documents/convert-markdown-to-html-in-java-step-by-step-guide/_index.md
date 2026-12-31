@@ -23,10 +23,6 @@ title: JavaでMarkdownをHTMLに変換する – ステップバイステップ�
 url: /ja/java/creating-managing-html-documents/convert-markdown-to-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでMarkdownをHTMLに変換する – ステップバイステップガイド
 
 サードパーティのコマンドラインツールと格闘せずに **convert markdown to html** する方法を考えたことはありませんか？ 静的サイトジェネレータがMarkdownファイルを出力するが、下流のシステムはHTMLしか受け取れない、というケースもあるでしょう。 私の経験では、変換を直接Javaで行うことでコンテキストの切り替えが大幅に減り、パイプラインがすっきりします。  
@@ -222,10 +218,3 @@ Java で **convert markdown to html** を実現するために必要なすべて
 次のチャレンジに備えましたか？ この変換を PDF エクスポーターと組み合わせたり、フォルダ内の Markdown ファイルを読み込んで公開可能な HTML サイトを生成する小さな静的サイトジェネレータを作ってみたりしてください。可能性は無限大です—ハッピーコーディング！
 
 --- 
-
-![MarkdownファイルからAspose.HTMLを経由してHTMLファイルへ変換するフローを示す図 – convert markdown to html process](https://example.com/convert-markdown-to-html-diagram.png "convert markdown to html diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

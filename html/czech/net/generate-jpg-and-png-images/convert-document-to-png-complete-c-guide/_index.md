@@ -22,10 +22,6 @@ title: Převod dokumentu na PNG – Kompletní průvodce C#
 url: /cs/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod dokumentu do PNG – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **převést dokument do PNG**, ale nebyli jste si jisti, jaké nastavení vám poskytne ostrý a správně velikostní výstup? Nejste v tom sami. V mnoha projektech – zprávy, miniatury nebo webové náhledy – je klíčové získat správné rozměry a kvalitu obrázku a níže uvedený kód ukazuje přesně, jak na to.
@@ -241,8 +237,3 @@ Série PNG souborů pojmenovaných `output_page_1.png`, `output_page_2.png`, …
 Nyní víte, jak **convert document to PNG** v C# a zároveň přesně **set image dimensions**, **adjust image quality** a **save rendered image** efektivně. Ať už generujete jedinou miniaturu nebo celou galerii stránek, ukázaný vzor vám dává plnou kontrolu nad výstupem.
 
 Další kroky? Zkuste vyměnit `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

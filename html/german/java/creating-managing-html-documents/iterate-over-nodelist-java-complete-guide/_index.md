@@ -25,12 +25,6 @@ title: NodeList in Java durchlaufen – Vollständiger Leitfaden
 url: /de/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate over NodeList Java – Complete Guide
 
 Need to **iterate over NodeList Java** to pull out link URLs? In this tutorial we’ll walk you through a real‑world example that does exactly that. Whether you’re building a crawler, a data‑migration script, or just need to scrape a few anchor tags, the steps below will get you from a raw HTML file to a list of `href` values in seconds.
@@ -132,8 +126,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![Iteriere über NodeList Java Diagramm, das Laden, Namespace-Registrierung, querySelectorAll und Iterationsschritte zeigt](https://example.com/iterate-nodelist-java.png "Iteriere über NodeList Java")
-
 *Alt‑Text enthält das primäre Schlüsselwort, um SEO‑Anforderungen zu erfüllen.*
 
 ---
@@ -145,8 +137,3 @@ You now know how to **iterate over NodeList Java**, use **how to queryselectoral
 What’s next? Try swapping the selector for other elements (`x|div`, `x|span[data-id]`) or export the collected URLs to a CSV file. You could also experiment with asynchronous loading if you’re processing dozens of files in parallel.
 
 Feel free to drop a comment if you hit a snag, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

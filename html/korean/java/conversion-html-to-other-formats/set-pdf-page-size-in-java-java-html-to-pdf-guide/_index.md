@@ -23,10 +23,6 @@ title: Java에서 PDF 페이지 크기 설정 – Java HTML to PDF 가이드
 url: /ko/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 PDF 페이지 크기 설정 – Java HTML to PDF 가이드
 
 Java에서 **PDF 페이지 크기 설정**이 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 기본 페이지 크기가 원본 HTML 레이아웃과 일치하지 않아 최종 PDF가 눌리거나 늘어나 보이곤 합니다.
@@ -209,10 +205,3 @@ A4 용지 크기에 맞는 `output.pdf`가 생성되고, JavaScript 기반 차�
 - **Set A4 Page Size** – 청구서나 영수증용 맞춤 페이지 크기에 대해 더 깊이 알아보세요.  
 
 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 완벽한 크기의 PDF를 즐기세요! 
-
-![Set PDF page size example](https://example.com/images/set-pdf-page-size.png "set pdf page size")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

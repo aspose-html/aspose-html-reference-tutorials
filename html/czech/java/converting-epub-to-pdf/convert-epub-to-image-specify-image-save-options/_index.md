@@ -10,10 +10,6 @@ url: /cs/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barvy pozadí obrázku pro převod EPUB na obrázek
 
 V moderních webových a dokumentových pracovních postupech vám **Aspose.HTML for Java** poskytuje možnost převádět e‑knihy jako EPUB na rastrové obrázky a zároveň mít plnou kontrolu nad vizuálním výstupem. Použitím možnosti **set image background color** spolu s **custom page size** můžete vytvářet obrázky, které dokonale odpovídají UI komponentám, tiskovým rozvržením nebo jakémukoli požadavku na následné zpracování. V tomto průvodci vás provedeme celým procesem – od předpokladů až po finální konverzi – abyste mohli **convert EPUB to image** s jistotou.
@@ -128,16 +124,14 @@ Ano, Aspose.HTML for Java podporuje různé konverze, včetně HTML → PDF,
 ### 5. Je Aspose.HTML for Java vhodný jak pro začátečníky, tak pro zkušené vývojáře?
 Rozhodně! Začátečníci mohou začít s jednoduchými příklady, zatímco pokročilí uživatelé mohou využít plné API pro složité workflow.
 
-**Další otázky a odpovědi**
+### 6. Mohu převést více stránek EPUB do samostatných obrázků?
+Ano. Použijte smyčku přes indexy stránek, upravte `options.setPageSetup(pageSetup)` pro každou stránku a opakovaně volejte `Converter.convertEPUB`.
 
-**Q: Mohu převést více stránek EPUB do samostatných obrázků?**  
-A: Ano. Použijte smyčku přes indexy stránek, upravte `options.setPageSetup(pageSetup)` pro každou stránku a opakovaně volejte `Converter.convertEPUB`.
+### 7. Jak změnit kvalitu obrázku pro výstup JPEG?
+Nastavte `options.setQuality(90)` (hodnota 0‑100) před spuštěním konverze.
 
-**Q: Jak změnit kvalitu obrázku pro výstup JPEG?**  
-A: Nastavte `options.setQuality(90)` (hodnota 0‑100) před spuštěním konverze.
-
-**Q: Podporuje knihovna průhledná pozadí?**  
-A: Pro výstup PNG můžete použít `options.setBackgroundColor(Color.getTransparent())`.
+### 8. Podporuje knihovna průhledná pozadí?
+Pro výstup PNG můžete použít `options.setBackgroundColor(Color.getTransparent())`.
 
 ## Související témata, která můžete prozkoumat
 - **Jak převést EPUB na PNG** – změňte na `ImageFormat.Png` a případně nastavte průhledné pozadí.  
@@ -153,10 +147,3 @@ Máte otázky nebo potřebujete pomoc? Obratte se na [Aspose.HTML community](htt
 **Poslední aktualizace:** 2026-03-24  
 **Testováno s:** Aspose.HTML for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

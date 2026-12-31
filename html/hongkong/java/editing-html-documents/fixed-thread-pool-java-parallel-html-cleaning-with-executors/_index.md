@@ -60,10 +60,6 @@ title: Fixed thread pool java – 使用 ExecutorService 進行平行 HTML 清�
 url: /zh-hant/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 固定執行緒池 Java – 使用 ExecutorService 進行平行 HTML 清理
 
 是否曾需要一個 **fixed thread pool java** 來加速大量 HTML 處理？你並不孤單。當你手上有數十甚至數百個充斥 `<script>` 標籤的 HTML 檔案時，逐一處理就像在看油漆乾一樣乏味。
@@ -309,23 +305,14 @@ A: 它會使用你所設定的執行緒數量。常見做法是將池大小設�
 
 ---
 
-![固定執行緒池 Java 示意圖](https://example.com/fixed-thread-pool-java.png "固定執行緒池 Java")
-
 [固定執行緒池 Java 示意圖](https://example.com/fixed-thread-pool-java.png "固定執行緒池 Java")
 
 **最後更新：** 2026-06-24  
 **測試環境：** Aspose.HTML 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Aspose.HTML for Java 中非同步建立 HTML 文件](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [如何在 Java 中查詢 HTML 完整教學](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

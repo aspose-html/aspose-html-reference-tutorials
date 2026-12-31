@@ -25,10 +25,6 @@ title: Ví dụ về top-level await – Sử dụng await delay trong JavaScrip
 url: /vi/java/advanced-usage/top-level-await-example-using-await-delay-in-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ví dụ top level await – Sử dụng await delay trong JavaScript
 
 Bạn đã bao giờ tự hỏi làm sao tạm dừng việc thực thi module mà không cần bọc mọi thứ trong một async IIFE? Đó chính là những gì một **ví dụ top level await** cho phép bạn làm. Trong hướng dẫn này chúng ta sẽ đi qua một trang web nhỏ sử dụng `await delay javascript` để hoãn công việc, sau đó tạo một `increment counter class` tận dụng **public class fields javascript**. Khi kết thúc, bạn sẽ có một đoạn mã hoàn chỉnh, có thể sao chép‑dán và chạy trên bất kỳ trình duyệt hiện đại nào.
@@ -165,8 +161,3 @@ Bạn vừa xây dựng một **ví dụ top level await** thể hiện `await d
 Từ đây, bạn có thể thử nghiệm các luồng async phức tạp hơn, thay thế delay bằng một cuộc gọi API thực, hoặc mở rộng lớp với các phương thức bổ sung. Hãy nhớ, JavaScript hiện đại cho phép bạn xem các module như những thực thể async cấp cao—không cần wrapper thêm.
 
 Chúc bạn coding vui vẻ, và đừng ngại chia sẻ các biến thể của bạn trong phần bình luận. Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp đang vật lộn với các mẫu async!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

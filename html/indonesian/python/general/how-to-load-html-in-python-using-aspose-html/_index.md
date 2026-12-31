@@ -34,10 +34,6 @@ title: Cara memuat HTML di Python menggunakan Aspose.HTML
 url: /id/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat HTML di Python menggunakan Aspose.HTML
 
 Jika Anda perlu **how to load html** dalam aplikasi Python, panduan ini menunjukkan langkah‑langkah tepat dengan Aspose.HTML. Baik Anda sedang mem‑parsing halaman web, mengekstrak data, atau sekadar menampilkan konten, Anda akan melihat cara membaca file HTML yang dapat diproses oleh Python dan cara membuat objek `HTMLDocument` darinya.
@@ -57,7 +53,7 @@ Tidak ada pustaka tambahan yang diperlukan; Aspose.HTML menangani encoding, pars
 Sebelum Anda dapat **load html file python**, instal paket resmi dari PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv .venv`) untuk menjaga dependensi terisolasi.
@@ -216,8 +212,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [cara menggunakan handler di Aspose.HTML – Muat HTML, Simpan sebagai ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [Cara Mengaktifkan JavaScript di Aspose HTML – Muat HTML & Dapatkan Teks](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

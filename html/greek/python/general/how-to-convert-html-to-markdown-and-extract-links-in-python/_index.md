@@ -51,10 +51,6 @@ title: Πώς να μετατρέψετε HTML σε Markdown και να εξά�
 url: /el/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε HTML σε Markdown και να εξάγετε συνδέσμους σε Python
 
 Αν χρειάζεστε **μετατροπή HTML σε Markdown**, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να εξάγετε συνδέσμους από HTML, να επιλέξετε τον μορφοποιητή Markdown τύπου GitLab και να αποθηκεύσετε το αποτέλεσμα με λίγες μόνο γραμμές κώδικα.
@@ -70,7 +66,7 @@ url: /el/python/general/how-to-convert-html-to-markdown-and-extract-links-in-pyt
 Μπορείτε να εγκαταστήσετε τη βιβλιοθήκη με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον για να διατηρήσετε τις εξαρτήσεις απομονωμένες.
@@ -239,8 +235,3 @@ python convert_html_to_markdown.py
 - [Μετατροπή HTML σε Markdown Python – εξαγωγή συνδέσμων & παραγράφων](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Μετατροπή HTML σε Markdown σε Python – Οδηγός τύπου GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Μετατροπή HTML σε Markdown με Python – Πλήρης Οδηγός](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

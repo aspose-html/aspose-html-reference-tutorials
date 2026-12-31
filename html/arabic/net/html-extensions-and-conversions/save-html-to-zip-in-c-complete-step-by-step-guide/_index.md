@@ -23,10 +23,6 @@ title: حفظ HTML إلى ZIP في C# – دليل كامل خطوة بخطوة
 url: /ar/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ HTML إلى ZIP في C# – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **حفظ HTML إلى ZIP** لكن لم تكن متأكدًا من الفئات التي يجب التعامل معها؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يرغبون في الحصول على أرشيف واحد يحتوي على صفحة HTML مع كل صورة، CSS أو سكريبت يتم الإشارة إليه.  
@@ -268,8 +264,3 @@ foreach (var (html, name) in pages)
 ---
 
 ## الخلاصة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

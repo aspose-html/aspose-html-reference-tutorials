@@ -31,7 +31,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -53,10 +53,6 @@ title: Hogyan korlátozhatók a beágyazott erőforrások az Aspose.HTML Pythonb
 url: /hu/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk a beágyazott erőforrásokat az Aspose.HTML for Python-ban
 
 Ha **korlátozni szeretné a beágyazott erőforrásokat** egy HTML dokumentum betöltésekor az Aspose.HTML használatával, ez az útmutató pontosan megmutatja, hogyan teheti ezt. Az erőforrás‑kezelés mélységének szabályozása szintén **megelőzi a végtelen rekurziót**, amikor egy oldal önmagára hivatkozik CSS, szkriptek vagy képek révén.
@@ -73,7 +69,7 @@ A következő szakaszokban megtudja, miért fontos a beágyazott erőforrások k
 ### Előfeltételek
 
 * Python 3.8 vagy újabb.
-* Aspose.HTML for Python telepítve (`pip install aspose-html`).
+* Aspose.HTML for Python telepítve (`pip install aspose-html-net`).
 * Egy helyi HTML fájl, amely több szintű hivatkozott erőforrást tartalmaz (pl. CSS → @import → további CSS).
 
 ---
@@ -236,8 +232,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Egyéni erőforráskezelő az Aspose HTML‑ben – Mentés stream‑be útmutató](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Hogyan szandboxoljuk a JavaScript‑et – Teljes Aspose.HTML útmutató](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [HTML renderelése PDF‑be az Aspose.HTML‑el – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat gambar dari HTML dengan Aspose.HTML – Panduan Lengkap Langkah demi
 url: /id/net/generate-jpg-and-png-images/create-image-from-html-with-aspose-html-complete-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar dari HTML dengan Aspose.HTML – Panduan Langkah‑demi‑Langkah Lengkap
 
 Pernah membutuhkan untuk **create image from HTML** tetapi tidak yakin perpustakaan mana yang dapat melakukannya tanpa mesin peramban? Anda tidak sendirian. Banyak pengembang mengalami kendala ini ketika mereka ingin menyematkan cuplikan kecil dari sebuah halaman web ke dalam laporan PDF, email, atau widget desktop.  
@@ -268,8 +264,3 @@ Jika Anda menemukan panduan ini bermanfaat, beri bintang di GitHub, bagikan deng
 ---
 
 ![Tangkapan layar StyledSpan.png yang dihasilkan menampilkan teks bold‑italic](/images/styled-span.png "contoh create image from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

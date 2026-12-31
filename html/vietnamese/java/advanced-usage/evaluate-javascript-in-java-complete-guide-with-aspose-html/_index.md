@@ -21,10 +21,6 @@ title: Thực thi JavaScript trong Java – Hướng dẫn toàn diện với As
 url: /vi/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh giá JavaScript trong Java – Hướng dẫn toàn diện với Aspose.HTML
 
 Bạn đã bao giờ cần **đánh giá JavaScript trong Java** nhưng không chắc API nào có thể nối cầu? Bạn không đơn độc; nhiều nhà phát triển Java gặp khó khăn này khi cố gắng thao tác HTML hoặc chạy logic phía client trên server. Tin tốt? Aspose.HTML cung cấp cho bạn một engine script cho phép bạn **chạy JavaScript từ Java**, thay đổi DOM và gọi các hàm — tất cả mà không cần trình duyệt.
@@ -118,8 +114,6 @@ Cuối cùng chúng ta minh họa **đặt innerHTML bằng JavaScript** bằng 
 
 ---
 
-![ví dụ evaluate javascript trong java](https://example.com/images/eval-js-in-java.png)
-
 *Văn bản thay thế hình ảnh: ví dụ evaluate javascript trong java – hiển thị console Java in ra kết quả*
 
 ## Các biến thể phổ biến & trường hợp góc cạnh
@@ -208,8 +202,3 @@ Từ đây bạn có thể khám phá:
 Hãy thoải mái thử nghiệm — thay thế hàm `add` bằng một cái gì đó phức tạp hơn, hoặc truyền chuỗi JSON vào script và phân tích chúng lại trong Java. Các khả năng mở rộng như console của trình duyệt, nhưng với độ an toàn và hiệu năng của một tiến trình Java phía server.
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

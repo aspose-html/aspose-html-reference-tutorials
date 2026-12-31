@@ -49,10 +49,6 @@ title: 在 Java 中執行 javascript 的 Aspose.HTML 完整指南
 url: /zh-hant/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中執行 JavaScript 的 Aspose.HTML 完整指南
 
 如果您需要在伺服器上處理 HTML 時 **在 Java 中執行 JavaScript**，Aspose.HTML 為您提供一個輕量級引擎，可在不啟動完整瀏覽器的情況下執行腳本。在本教學中，您將學習如何載入 HTML 檔案、啟用腳本引擎，然後從具有特定 ID 的元素讀取計算後的值。完成後，您將能夠 **在 Java 中執行 JavaScript**、**透過 ID 讀取元素**，以及 **取得元素的內部文字**，僅需幾行程式碼。
@@ -232,11 +228,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [在 Java 中啟用腳本執行完整 Aspose Html 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [如何在 Aspose Html 載入 HTML 取得文字時啟用 Javascript](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [如何沙盒 Javascript 完整 Aspose Html 指南](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

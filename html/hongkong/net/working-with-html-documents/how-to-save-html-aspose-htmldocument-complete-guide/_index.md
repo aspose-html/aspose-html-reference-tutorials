@@ -20,10 +20,6 @@ title: 如何儲存 HTML – Aspose HTMLDocument 完整指南
 url: /zh-hant/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 HTML – Aspose HTMLDocument 完整指南
 
 有沒有想過 **如何儲存 html** 從即時網站而不需要手動抓取原始碼？你並不是唯一有此需求的人——開發者常常需要將頁面存檔、嵌入電郵，或傳送給其他服務。在本教學中，我們將一步步說明一個完整、端對端的解決方案，該方案 **從 url 載入 html**、使用 **自訂資源處理程式**，最後 **將網頁資產捕獲** 到記憶體串流。
@@ -284,8 +280,3 @@ class Program
 ## 結論
 
 你現在已掌握一套穩固、可投入生產環境的 **如何儲存** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

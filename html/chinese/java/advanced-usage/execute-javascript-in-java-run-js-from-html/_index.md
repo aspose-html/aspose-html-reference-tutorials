@@ -23,10 +23,6 @@ title: 在 Java 中执行 JavaScript – 从 HTML 运行 JS
 url: /zh/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中执行 JavaScript – 从 HTML 运行 JS
 
 是否曾想过 **在 Java 中执行 JavaScript** 而不启动浏览器？你并不孤单。许多开发者需要运行位于 HTML 文件中的小脚本——可能是计算一个值、验证数据，或仅仅把变量拉入 Java 逻辑中。
@@ -252,8 +248,3 @@ Expression result: 134.0
 - 将此技术与 Selenium 结合，用于需要检查计算值的无头 UI 测试。
 
 动手试一试，调整代码片段，让 JavaScript 引擎承担繁重计算，而你的 Java 代码保持简洁且类型安全。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

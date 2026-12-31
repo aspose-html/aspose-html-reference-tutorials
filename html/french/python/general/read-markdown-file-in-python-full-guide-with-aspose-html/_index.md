@@ -51,10 +51,6 @@ title: Lire un fichier markdown en Python – Guide complet avec Aspose.HTML
 url: /fr/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire un fichier markdown en Python – Guide complet avec Aspose.HTML
 
 Vous avez déjà eu besoin de **read markdown file** depuis un script et d'extraire automatiquement le titre ? Vous n'êtes pas le seul. Que vous construisiez un générateur de site statique, un linter de documentation, ou simplement un petit utilitaire, extraire le premier `<h1>` peut vous faire gagner beaucoup de travail manuel.
@@ -84,7 +80,7 @@ C’est tout—pas de frameworks lourds, pas d’API externes. Commençons.
 Première chose à faire : vous avez besoin du package Aspose.HTML. Il est distribué via PyPI, donc une simple commande `pip` suffit.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Conseil pro :** Si vous utilisez un environnement virtuel (fortement recommandé), activez-le avant d’exécuter la commande d’installation. Cela garde votre Python global propre.
@@ -264,8 +260,3 @@ C’est la réponse complète à « **how to get h1** et **print heading text*
 - [Markdown vers HTML Java - Convertir avec Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML en Markdown avec Aspose.HTML pour Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

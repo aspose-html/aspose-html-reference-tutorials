@@ -34,10 +34,9 @@ schemas:
   - answer: Absolutely. Aspose.HTML is a pure‑Java library; it does not require a
       display server or browser engine.
     question: Does this approach work on headless servers?
-  - answer: 'Selenium drives a real browser, which is heavyweight and harder to sandbox.
+  - answer: Selenium drives a real browser, which is heavyweight and harder to sandbox.
       Aspose.HTML renders HTML directly in memory, giving you deterministic performance
-      and easier security controls like **disable external images**. --- ## Conclusion
-      You now have a solid, end‑to‑end recipe for **disabling exter'
+      and easier security controls like **disable external images**.
     question: How does this differ from using Selenium or Puppeteer?
   type: FAQPage
 tags:
@@ -47,10 +46,6 @@ tags:
 title: Nonaktifkan Gambar Eksternal Saat Merender Halaman Web ke PNG di Java
 url: /id/java/conversion-html-to-various-image-formats/disable-external-images-while-rendering-webpage-to-png-in-ja/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Nonaktifkan Gambar Eksternal Saat Merender Halaman Web ke PNG dalam Java
 
@@ -262,8 +257,3 @@ Selamat coding, dan jangan lupa bagikan kisah sukses Anda di kolom komentar!
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Merender HTML ke PNG dengan Aspose – Panduan Lengkap](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Cara Mengedit CSS - Pengeditan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Converter HTML para PDF em Python – guia completo com exportação para
 url: /pt/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF em Python – guia completo com exportação para Markdown
 
 Se você precisa **converter HTML para PDF em Python**, este tutorial mostra uma solução pronta‑para‑executar. Você também descobrirá como **salvar HTML como PDF** e **exportar HTML para Markdown** usando a biblioteca Aspose.HTML, permitindo gerar relatórios em PDF e documentação versionada a partir de um único arquivo fonte.
@@ -50,7 +46,7 @@ Percorreremos cada passo necessário — desde licenciar a biblioteca até confi
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou superior instalado.  
-* O pacote `aspose.html` (`pip install aspose-html`) – este é o SDK oficial Aspose.HTML para Python via .NET.  
+* O pacote `aspose.html` (`pip install aspose-html-net`) – este é o SDK oficial Aspose.HTML para Python via .NET.  
 * Um arquivo de licença válido do Aspose.HTML (opcional para modo de avaliação).  
 * Um arquivo HTML (`large_page.html`) que você deseja converter.
 
@@ -62,7 +58,7 @@ Primeiro, instale o SDK e importe as classes necessárias. A instrução de impo
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -238,8 +234,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

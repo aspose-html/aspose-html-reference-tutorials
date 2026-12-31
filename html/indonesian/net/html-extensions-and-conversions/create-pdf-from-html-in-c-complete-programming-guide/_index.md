@@ -54,10 +54,6 @@ title: Buat PDF dari HTML di C# – Panduan Pemrograman Lengkap
 url: /id/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari HTML di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat PDF dari HTML** tanpa harus berurusan dengan belasan alat baris perintah? Anda tidak sendirian. Kebanyakan pengembang mengalami kesulitan ini ketika mereka perlu mengubah halaman web dinamis menjadi laporan yang dapat dicetak, faktur, atau brosur yang dapat diunduh.
@@ -232,8 +228,6 @@ Menangani hal ini sejak awal menghemat banyak sesi debugging di kemudian hari.
 
 Setelah menjalankan contoh, buka `output.pdf` dengan penampil PDF apa pun. Anda akan melihat rendering yang setia dari `input.html`—judul, paragraf, dan gambar (jika ada) semua ditata pada halaman A4. Ukuran file biasanya berkisar antara 50 KB untuk teks biasa hingga beberapa ratus kilobyte untuk halaman yang banyak gambar.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Tangkapan layar di atas menunjukkan halaman HTML sederhana yang diubah menjadi PDF yang bersih.*
 
 ## Ringkasan & Selanjutnya
@@ -245,8 +239,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Membuat PDF dari HTML – Panduan Langkah‑per‑Langkah C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Mengonversi HTML ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Membuat Dokumen HTML dengan Teks Bergaya dan Mengekspor ke PDF – Panduan Lengkap](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

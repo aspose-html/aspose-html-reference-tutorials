@@ -25,10 +25,6 @@ title: Como Compactar HTML em C# – Guia Completo Passo a Passo
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML em C# – Guia Completo Passo a Passo
 
 Já se perguntou **como compactar HTML** diretamente da sua aplicação C# sem usar ferramentas externas de compressão? Você não está sozinho. Muitos desenvolvedores se deparam com dificuldades quando precisam agrupar um arquivo HTML junto com seus recursos (CSS, imagens, scripts) em um único arquivo para facilitar o transporte.  
@@ -238,8 +234,3 @@ Cobremos **como compactar HTML** em C# do início ao fim, mostrando como **salva
 Agora você pode integrar esse padrão em APIs web, utilitários desktop ou pipelines de build que empacotam automaticamente documentação para uso offline. Quer ir além? Experimente adicionar criptografia ao ZIP ou combinar várias páginas HTML em um único arquivo para geração de e‑books.
 
 Tem mais perguntas sobre compactar HTML, lidar com casos de borda ou integrar com outras bibliotecas .NET? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

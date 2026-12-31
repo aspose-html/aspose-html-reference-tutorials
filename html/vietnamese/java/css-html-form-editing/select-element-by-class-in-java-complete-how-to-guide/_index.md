@@ -47,10 +47,6 @@ title: java load html file – select element by class – Hướng dẫn toàn 
 url: /vi/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java load html file – chọn phần tử theo lớp – Hướng dẫn đầy đủ
 
 Nếu bạn từng cần **java load html file** và sau đó chọn một phần tử cụ thể theo lớp CSS của nó, bạn đang ở đúng nơi. Dù bạn đang xây dựng một trình thu thập web, một bài kiểm tra UI tự động, hay một công cụ phân tích nội dung, Aspose.HTML cho phép bạn thực hiện các nhiệm vụ này chỉ với vài dòng Java. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải tài liệu HTML, truy vấn DOM, lấy style đã tính toán, và đọc bất kỳ thuộc tính CSS nào bạn quan tâm—như `font-size` hoặc `color`. Khi hoàn thành, bạn sẽ có một ví dụ tự chứa, sẵn sàng sao chép‑dán và chạy trên Java 17+.
@@ -291,10 +287,6 @@ Bạn vừa học cách **java load html file**, chọn một phần tử theo l
 
 ---
 
-![Diagram showing the flow: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "select element by class flow diagram")
-
-{{< blocks/products/products-backtop-button >}}
-
 **Cập nhật lần cuối:** 2026-06-09  
 **Được kiểm tra với:** Aspose.HTML 23.12 (mới nhất tính đến Tháng 1 2026)  
 **Tác giả:** Aspose
@@ -304,8 +296,3 @@ Bạn vừa học cách **java load html file**, chọn một phần tử theo l
 - [Select Element By Class In Java Complete How To Guide](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

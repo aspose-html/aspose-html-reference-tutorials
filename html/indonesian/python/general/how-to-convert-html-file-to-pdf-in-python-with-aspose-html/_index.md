@@ -37,10 +37,6 @@ title: Cara mengonversi file HTML ke PDF di Python dengan Aspose.HTML
 url: /id/python/general/how-to-convert-html-file-to-pdf-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi file HTML ke PDF di Python dengan Aspose.HTML
 
 Jika Anda perlu **how to convert html file to pdf** dengan cepat, tutorial ini menunjukkan langkah‑langkah tepat yang dapat Anda jalankan hari ini. Anda akan melihat skrip minimal yang membaca file HTML dan menghasilkan PDF, serta teknik opsional untuk mengonversi halaman web secara langsung.
@@ -58,7 +54,7 @@ Konversi ditangani oleh pustaka `Aspose.HTML`, yang mem-parsing HTML, menerapkan
 Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini berisi kelas `Converter` yang akan kita gunakan nanti. Instalasi hanya memakan beberapa detik dan tidak memerlukan runtime terpisah.
@@ -183,8 +179,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Convert HTML to PDF with Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

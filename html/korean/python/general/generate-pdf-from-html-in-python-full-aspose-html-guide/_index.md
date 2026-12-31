@@ -50,8 +50,7 @@ schemas:
     question: What if my HTML contains JavaScript?
   - answer: 'Absolutely. Replace the file path with the URL string: `Converter.convert_html_to_pdf("https://example.com/report.html",
       "report.pdf")`. Just be aware of network latency and possible authentication
-      requirements. ## Full Working Example Recap Below is the entire script—including
-      imports, conversion l'
+      requirements.'
     question: Can I convert a remote URL directly?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Python에서 HTML을 PDF로 생성하기 – 전체 Aspose.HTML 가이드
 url: /ko/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 HTML을 PDF로 생성하기 – 전체 Aspose.HTML 가이드
 
@@ -96,7 +91,7 @@ Python 프로젝트에서 **HTML에서 PDF 생성**이 필요했지만 어떤 �
 먼저, 라이브러리를 시스템에 설치합니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 단일 명령은 최신 Aspose.HTML 휠과 해당 네이티브 바이너리를 가져옵니다. 가상 환경을 사용 중이라면(강력히 권장) 설치하기 전에 활성화되어 있는지 확인하세요.
@@ -296,8 +291,3 @@ if __name__ == "__main__":
 - [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [Aspose.HTML for Java를 사용해 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET에서 Aspose.HTML으로 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

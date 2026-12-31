@@ -15,10 +15,6 @@ url: /cs/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML souboru Java a nastavení síťové služby (Aspose.HTML)
 
 ## Úvod
@@ -154,13 +150,6 @@ A: Podívejte se do dokumentace Aspose.HTML pro Java a na oficiální stránku s
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-04-23  
+**Testováno s:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose  

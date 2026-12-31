@@ -49,10 +49,6 @@ title: Ubah HTML ke Markdown – Simpan HTML sebagai Markdown dengan Penyaringan
 url: /id/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Markdown – Menyimpan HTML sebagai Markdown dengan Penyaringan Fitur
 
 Pernah bertanya-tanya bagaimana cara **mengonversi HTML ke Markdown** tanpa mengambil semua tag yang tidak diperlukan? Anda tidak sendirian. Banyak pengembang membutuhkan versi Markdown yang bersih dan ringan dari sebuah halaman web—mungkin untuk generator situs statis, pipeline dokumentasi, atau pencatatan cepat. Kabar baiknya? Dengan beberapa baris kode Anda dapat **menyimpan HTML sebagai markdown**, memilih tepat elemen yang Anda inginkan.
@@ -64,7 +60,7 @@ Dalam tutorial ini kita akan membahas seluruh proses: memuat file HTML, mengonfi
 Sebelum kita mulai, pastikan Anda memiliki:
 
 - Python 3.9+ (contoh ini menggunakan pustaka Aspose.HTML untuk Python, tetapi konsepnya berlaku untuk API serupa apa pun)
-- paket `aspose.html` terpasang (`pip install aspose-html`)
+- paket `aspose.html` terpasang (`pip install aspose-html-net`)
 - Sebuah file HTML contoh (kita akan menyebutnya `sample.html`) yang ditempatkan di folder yang dapat Anda referensikan
 - Editor teks atau IDE pilihan Anda
 
@@ -233,8 +229,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

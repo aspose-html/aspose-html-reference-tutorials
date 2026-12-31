@@ -36,10 +36,6 @@ title: Comment limiter les ressources imbriquées avec Aspose.HTML pour Python
 url: /fr/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources imbriquées avec Aspose.HTML pour Python
 
 Si vous devez **limiter les ressources imbriquées** lors du chargement d’une grande page HTML, ce guide vous montre une méthode fiable pour arrêter la récursion profonde en utilisant Aspose.HTML pour Python. En configurant `ResourceHandlingOptions`, vous pouvez empêcher le parseur de poursuivre indéfiniment les cadres, iframes ou importations CSS qui, autrement, exploseraient la consommation de mémoire.
@@ -51,7 +47,7 @@ Ce tutoriel couvre tout ce que vous devez savoir : les imports requis, la cré
 Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8 ou une version plus récente installé.
-* Le package **Aspose.HTML for Python via .NET** (`aspose.html`) installé (`pip install aspose-html`).
+* Le package **Aspose.HTML for Python via .NET** (`aspose.html`) installé (`pip install aspose-html-net`).
 * Une copie locale du fichier HTML que vous souhaitez charger (par ex., `large_page.html`).
 * Une connaissance de base de la gestion des exceptions en Python.
 
@@ -60,7 +56,7 @@ Avant de commencer, assurez‑vous d’avoir :
 Tout d’abord, installez la bibliothèque si ce n’est pas déjà fait :
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Puis importez les classes que vous utiliserez. La classe `ResourceHandlingOptions` est la clé pour **limiter les ressources imbriquées**, tandis que `HTMLDocument` effectue le chargement proprement dit.
@@ -199,8 +195,3 @@ Si le fichier est introuvable ou qu’une autre erreur survient, le script affic
 Vous savez maintenant comment **limiter les ressources imbriquées** lors du chargement d’un HTML avec Aspose.HTML pour Python. En créant un objet `ResourceHandlingOptions`, en définissant `max_handling_depth` et en le transmettant à `HTMLDocument`, vous protégez votre application contre les récursions incontrôlées tout en gérant les ressources nécessaires. Ajustez la profondeur selon vos exigences de performance et de complétude, et combinez cette technique avec d’autres fonctionnalités d’Aspose.HTML pour des pipelines de traitement HTML complets.
 
 Prêt à traiter davantage de HTML ? Essayez d’expérimenter avec `ResourceLoadingMode` pour contrôler la façon dont les images et les scripts sont récupérés, ou enchaînez le document chargé avec l’API de conversion PDF pour générer automatiquement des rapports.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

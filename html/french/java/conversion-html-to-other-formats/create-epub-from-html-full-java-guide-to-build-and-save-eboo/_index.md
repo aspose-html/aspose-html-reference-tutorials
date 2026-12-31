@@ -26,10 +26,6 @@ title: Créer un EPUB à partir de HTML – Guide complet Java pour créer et en
 url: /fr/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un EPUB à partir de HTML – Tutoriel Java complet
 
 Vous avez déjà eu besoin de **créer un EPUB à partir de HTML** mais vous ne saviez pas quelle bibliothèque choisir ? Vous n'êtes pas le seul—de nombreux développeurs rencontrent ce problème lorsqu'ils transforment du contenu web en livres numériques. La bonne nouvelle, c'est qu'avec Aspose.HTML for Java vous pouvez convertir du HTML en EPUB, ajouter une image de couverture à l'EPUB, et enfin **enregistrer le fichier EPUB** en quelques lignes de code.
@@ -86,8 +82,6 @@ Le style fait ou défait l’expérience de lecture. Vous pouvez **ajouter une i
 L’image de couverture sera utilisée par la plupart des liseuses comme vignette du livre. Assurez‑vous qu’elle fasse au moins 1400 × 2100 pixels pour un affichage optimal.
 
 ![Couverture de l'eBook d'exemple – créer un EPUB à partir de HTML](/images/epub-cover.png "Image de couverture pour le tutoriel créer un EPUB à partir de HTML")
-
-*Le texte alternatif de l’image inclut le mot‑clé principal pour aider le SEO.*
 
 ## Étape 4 – Définir les métadonnées (Titre, Auteur, Langue)
 
@@ -192,8 +186,3 @@ Vous pouvez maintenant automatiser la génération d’e‑books pour la documen
 - Combinez cette approche avec un pipeline CI/CD afin que chaque version publie automatiquement un EPUB mis à jour.  
 
 N’hésitez pas à ajuster le code, à remplacer les actifs par les vôtres, et à laisser libre cours à votre imagination. Bonne création d’e‑books !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

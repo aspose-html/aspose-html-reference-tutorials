@@ -7,10 +7,6 @@ weight: 13
 url: /zh/net/rendering-html-documents/render-mhtml-as-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 .NET 中将 MHTML 渲染为 XPS
 
 ## 介绍
@@ -106,9 +102,3 @@ Aspose.HTML for .NET 是一个为 .NET 开发人员提供 HTML 操作和渲染�
 
 ### 我可以购买 Aspose.HTML for .NET 的临时许可证吗？
 是的，您可以从购买页面获取临时许可证[这里](https://purchase.aspose.com/temporary-license/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

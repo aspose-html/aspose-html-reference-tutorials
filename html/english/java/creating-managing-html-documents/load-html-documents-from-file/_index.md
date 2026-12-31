@@ -14,10 +14,6 @@ keywords:
 - create html file java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Load HTML Files in Java with Aspose.HTML
 
 ## Introduction
@@ -89,40 +85,36 @@ Congratulations! You’ve just learned **how to load html** documents from files
 ## FAQ's
 ### What is Aspose.HTML for Java?  
 Aspose.HTML for Java is a powerful library designed for HTML document manipulation, allowing developers to create, modify, and convert HTML files programmatically.
+
 ### How do I download Aspose.HTML for Java?  
 You can download the library from the [Aspose website](https://releases.aspose.com/html/java/).
+
 ### Can I use Aspose.HTML for free?  
 Yes, Aspose offers a free trial which you can access [here](https://releases.aspose.com/).
+
 ### Where can I get support for Aspose.HTML?  
 You can find support on the [Aspose forum](https://forum.aspose.com/c/html/29).
+
 ### How can I purchase a license for Aspose.HTML?  
 You can buy a license from the [Aspose purchase page](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
-**Q: Can I load an HTML string instead of a file?**  
-A: Yes, you can instantiate `HTMLDocument` with a `String` or an `InputStream` containing the HTML markup.
+### Can I load an HTML string instead of a file?
+Yes, you can instantiate `HTMLDocument` with a `String` or an `InputStream` containing the HTML markup.
 
-**Q: Does Aspose.HTML support CSS and JavaScript execution?**  
-A: It fully parses CSS for layout calculations, but it does not execute JavaScript. Use a headless browser if script execution is required.
+### Does Aspose.HTML support CSS and JavaScript execution?
+It fully parses CSS for layout calculations, but it does not execute JavaScript. Use a headless browser if script execution is required.
 
-**Q: How can I convert the loaded HTML to PDF?**  
-A: After loading, use `com.aspose.html.rendering.pdf.PdfSaveOptions` with the `document.save()` method to generate a PDF file.
+### How can I convert the loaded HTML to PDF?
+After loading, use `com.aspose.html.rendering.pdf.PdfSaveOptions` with the `document.save()` method to generate a PDF file.
 
-**Q: Is it possible to modify the DOM after loading?**  
-A: Absolutely. You can use standard DOM methods like `getElementById`, `createElement`, and `appendChild` on the `HTMLDocument` object.
+### Is it possible to modify the DOM after loading?
+Absolutely. You can use standard DOM methods like `getElementById`, `createElement`, and `appendChild` on the `HTMLDocument` object.
 
-**Q: What memory considerations are there for large HTML files?**  
-A: For very large files, consider loading the document in a streaming mode or increasing the JVM heap size.
+### What memory considerations are there for large HTML files?
+For very large files, consider loading the document in a streaming mode or increasing the JVM heap size.
 
 ---
 
 **Last Updated:** 2026-05-04  
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

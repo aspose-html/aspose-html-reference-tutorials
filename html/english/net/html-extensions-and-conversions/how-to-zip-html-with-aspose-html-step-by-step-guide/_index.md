@@ -22,10 +22,6 @@ title: How to Zip HTML with Aspose.HTML – Step‑by‑Step Guide
 url: /net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML with Aspose.HTML – Step‑by‑Step Guide
 
 Ever wondered **how to zip HTML** files without pulling out a command‑line tool or writing a bunch of boiler‑plate code? You're not alone. Many developers need to bundle an HTML page together with its images, CSS, and scripts so they can ship it as a single archive—think of a portable web‑page package you can email or store in the cloud.
@@ -155,8 +151,6 @@ When this block finishes, `output.zip` will contain:
 - `sample.html` (the main document)
 - All referenced images, CSS files, JavaScript files, etc., preserving their folder hierarchy.
 
-![how to zip html example](https://example.com/placeholder.png "how to zip html example")
-
 *The image above illustrates the folder structure inside the generated ZIP.*
 
 ---
@@ -200,8 +194,3 @@ If any resource is missing, make sure the original HTML uses correct relative pa
 | **Unicode filenames break** | Non‑ASCII characters aren’t encoded correctly. | Ensure the project uses UTF‑8 and set `entry.NameEncoding = Encoding.UTF8`. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

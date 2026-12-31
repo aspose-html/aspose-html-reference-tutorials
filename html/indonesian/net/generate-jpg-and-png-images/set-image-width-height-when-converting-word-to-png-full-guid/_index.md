@@ -51,10 +51,6 @@ title: Atur Lebar dan Tinggi Gambar Saat Mengonversi Word ke PNG – Panduan Len
 url: /id/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Lebar Tinggi Gambar Saat Mengonversi Word ke PNG – Panduan Lengkap
 
 Pernah bertanya‑tanya bagaimana cara **set image width height** saat Anda **convert Word to PNG**? Anda bukan satu‑satunya. Banyak pengembang mengalami kebuntuan ketika ekspor default menghasilkan gambar yang buram atau dimensi yang salah, dan kemudian mereka menghabiskan berjam‑jam mencari solusi yang benar‑benar bekerja.
@@ -253,8 +249,3 @@ namespace WordToPngDemo
 - [Cara Mengaktifkan Antialiasing Saat Mengonversi DOCX ke PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – buat arsip zip tutorial c#](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

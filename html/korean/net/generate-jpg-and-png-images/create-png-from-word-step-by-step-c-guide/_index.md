@@ -22,10 +22,6 @@ title: Word에서 PNG 만들기 – 단계별 C# 가이드
 url: /ko/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 PNG 만들기 – 완전한 C# 튜토리얼
 
 Ever needed to **Word에서 PNG 만들기** but weren’t sure which API to pick? You’re not the only one—many developers hit this wall when they need a thumbnail for a document preview or a quick‑look image for an email.  
@@ -208,8 +204,3 @@ Ready for the next challenge? Try batch‑processing a folder of `.docx` files, 
 Happy coding, and may your PNGs always stay crisp! 
 
 ![Word에서 PNG 만들기 예시](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

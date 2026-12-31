@@ -24,10 +24,6 @@ title: Konwertuj EPUB na PDF z niestandardowym rozmiarem czcionki – przewodnik
 url: /pl/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj EPUB do PDF z niestandardowym rozmiarem czcionki – Przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **convert epub to pdf**, ale otrzymany PDF wygląda mało na ekranie? To częsta skarga — EPUB-y często mają domyślnie bardzo małe czcionki, a biblioteki konwertujące po prostu je zachowują. Dobrą wiadomością jest to, że możesz interweniować przed konwersją, wstrzyknąć regułę CSS i wymusić większy podstawowy rozmiar czcionki. W tym przewodniku przeprowadzimy Cię przez dokładne kroki, pokażemy kompletny kod Java i wyjaśnimy *dlaczego* każdy element ma znaczenie, abyś otrzymał PDF naprawdę czytelny.
@@ -177,8 +173,6 @@ A: Umieść kod w pętli, zmieniaj ścieżki wejścia/wyjścia w każdej iteracj
 
 ## 🎨 Przegląd wizualny
 
-![Konwersja EPUB do PDF z większym podstawowym rozmiarem czcionki – ilustracja Java](https://example.com/convert-epub-to-pdf-diagram.png "konwertuj epub do pdf")
-
 *Diagram przedstawia przepływ: załaduj EPUB → wstrzyknij CSS → konwertuj → PDF z zwiększoną czcionką.*
 
 ---
@@ -199,8 +193,3 @@ Eksperymentuj z różnymi wartościami `font-size`, łącz ustawienia `line-heig
 Właśnie pokazaliśmy czysty, kompleksowy sposób na **convert epub to pdf**, jednocześnie kontrolując wygląd wizualny za pomocą CSS. Ładując EPUB jako `HTMLDocument`, wstrzykując element `<style>` aby **set base font size**, a następnie wywołując `Converter.convertEpubToPdf`, otrzymujesz PDF, który respektuje Twoje preferencje typograficzne. Ten wzorzec jest wielokrotnego użytku, działa z każdą wersją obsługiwaną przez Aspose.HTML i może być rozszerzony o marginesy, kolory czy nawet znaki wodne.
 
 Wypróbuj to na własnej kolekcji EPUB, dopasuj `font-size`, aż będzie odpowiedni, a potem przejdź do bardziej zaawansowanego stylowania. Szczęśliwego kodowania i niech Twoje PDF-y zawsze będą czytelne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

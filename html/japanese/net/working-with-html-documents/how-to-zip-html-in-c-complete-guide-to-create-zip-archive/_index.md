@@ -21,10 +21,6 @@ title: C#でHTMLをZIPにする方法 – ZIPアーカイブ作成の完全ガ�
 url: /ja/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLをZIPにする方法 – ZIPアーカイブ作成完全ガイド
 
 Ever wondered **how to zip HTML** files directly from your C# application without pulling them out first? You're not the only one. Many developers hit a wall when they need to ship an HTML page together with its images, CSS, and scripts as a single portable package. The good news? With a few lines of code you can do exactly that—**how to zip HTML** becomes a piece of cake.
@@ -286,18 +282,7 @@ The code works unchanged on both runtimes because `System.IO.Compression` is par
 - 任意で **Set the ZIP comment** を設定し、生成タイムスタンプなどのメタデータを保存できます。  
 - 大規模サイトを Web サービスで処理する場合は **Use async I/O**（`FileStream` の `useAsync: true`）を利用し、スレッドプールの負荷を抑えます。  
 
-## Frequently Asked Questions
-
 ## よくある質問
-
-**Q: Does this approach work with remote resources (e.g., CDN images)?**  
-A: Yes, Aspose.HTML will download the remote file before calling `HandleResource`. The stream you receive already contains the downloaded bytes, which you can then zip.
-
-**Q: What if the HTML contains base64‑encoded images?**  
-A: Those are already embedded in the HTML markup, so they don’t trigger `HandleResource`. The final ZIP will just contain the HTML file, which is perfectly fine.
-
-**Q: Can I encrypt the ZIP?**  
-A: The built‑in `ZipArchive` doesn’t support encryption. For that you’d need a third‑party library (e.g., SharpZipLib) and a custom handler that writes encrypted streams.
 
 **Q: Does this approach work with remote resources (e.g., CDN images)?**  
 A: Yes, Aspose.HTML will download the remote file before calling `HandleResource`. The stream you receive already contains the downloaded bytes, which you can then zip.
@@ -319,8 +304,3 @@ Now you have a full, production‑ready solution for **how to zip HTML** in C#. 
 Ready for the next step
 
 次のステップへ進みましょう
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

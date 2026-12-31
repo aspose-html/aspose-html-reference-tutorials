@@ -25,12 +25,6 @@ title: Como compactar HTML em C# – Carregar HTML e usar manipulador personaliz
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML em C# – Guia Completo de Ponta a Ponta
 
 Já se perguntou **como compactar HTML** mantendo a possibilidade de editar o arquivo original e até mesmo renderizá‑lo como imagem? Talvez você esteja criando uma ferramenta de relatórios que precise agrupar uma página web com seus recursos, ou simplesmente queira distribuir um site estático como um único arquivo. Seja como for, você chegou ao lugar certo.
@@ -245,10 +239,3 @@ Cobremos **como compactar HTML** em C# do início ao fim: carregamento de um arq
 Próximos passos? Experimente compactar várias páginas em um único arquivo, ou gerar PDFs em vez de PNGs usando as opções de renderização PDF da biblioteca. Você também pode explorar a criptografia do ZIP ou a inclusão de um arquivo de manifesto para versionamento.
 
 Boa codificação e aproveite a simplicidade de agrupar conteúdo web com C#! 
-
-![Diagrama mostrando o fluxo desde o carregamento do HTML, aplicação de um manipulador personalizado, compactação e renderização para PNG](https://example.com/placeholder.png "diagrama de exemplo de como compactar html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

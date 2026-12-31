@@ -72,10 +72,6 @@ title: C#でHTMLをレンダリングする方法 – ステップバイステ�
 url: /ja/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML をレンダリングする方法 – ステップバイステップガイド
 
 フルブラウザエンジンを導入せずに .NET アプリケーションで **HTML をレンダリングする方法** を疑問に思ったことはありませんか？ あなただけではありません。サムネイルジェネレーターやメールプレビューの作成、あるいはウェブページの簡単なスクリーンショットが必要な場合など、このテクニックをマスターすれば何時間もの作業を節約できます。
@@ -277,8 +273,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

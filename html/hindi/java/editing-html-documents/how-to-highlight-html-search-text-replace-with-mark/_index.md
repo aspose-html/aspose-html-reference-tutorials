@@ -23,10 +23,6 @@ title: HTML को हाइलाइट कैसे करें – टेक
 url: /hi/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को हाइलाइट कैसे करें – टेक्स्ट सर्च और `<mark>` से बदलें
 
 क्या आप कभी सोचते थे **how to highlight HTML** जब कोई शब्द कई बार आता है? शायद आप एक डॉक्यूमेंटेशन साइट, एक ब्लॉग इंजन बना रहे हैं, या सिर्फ एक स्थैतिक पेज में ब्रांड नाम को ज़ोर देना चाहते हैं। अच्छी खबर? यह बहुत सरल है जब आप जानते हैं कि HTML में टेक्स्ट कैसे सर्च करें और परिणामों को `<mark>` एलिमेंट से रैप करें।
@@ -194,8 +190,3 @@ public class HighlightAspose {
 ये वैरिएशन Aspose.HTML API और सामान्य टेक्स्ट‑प्रोसेसिंग पैटर्न दोनों की आपकी समझ को गहरा करेंगे।  
 
 यदि आपको कोई समस्या आती है या आगे सुधारों के लिए आइडिया हैं, तो नीचे कमेंट करें। हैप्पी हाइलाइटिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

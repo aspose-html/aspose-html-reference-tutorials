@@ -49,10 +49,6 @@ title: Μετατροπή HTML σε Markdown – Πλήρης Οδηγός Βή�
 url: /el/python/general/convert-html-to-markdown-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Markdown – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert HTML to Markdown** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Είτε μεταφέρετε ένα blog, τεκμηριώνετε ένα API, είτε απλώς χρειάζεστε μια καθαρή κειμενική έκδοση μιας ιστοσελίδας, η μετατροπή HTML σε Markdown μπορεί να σας εξοικονομήσει ώρες χειροκίνητης επεξεργασίας.
@@ -65,7 +61,7 @@ url: /el/python/general/convert-html-to-markdown-complete-step-by-step-guide/
 - **Aspose.HTML for Python via .NET** (ή οποιαδήποτε βιβλιοθήκη που παρέχει `HTMLDocument`, `MarkdownSaveOptions` και `Converter`). Μπορείτε να το εγκαταστήσετε με:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Ένα **sample HTML file** (`input.html`) τοποθετημένο σε φάκελο που ελέγχετε. Το αρχείο μπορεί να είναι τόσο απλό όσο μια μόνο ετικέτα `<h1>` ή τόσο σύνθετο όσο μια πλήρης σελίδα με πίνακες και εικόνες.
@@ -248,15 +244,8 @@ This is **bold** text.
 
 Καλή μετατροπή, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε δυσκολίες!
 
-![convert html to markdown example output](https://example.com/images/convert-html-to-markdown.png "convert html to markdown example output")
-
 ## Σχετικά Μαθήματα
 
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Niestandardowy handler zasobów w C# – konwersja HTML do strumienia
 url: /pl/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy obsługiwacz zasobów w C# – Konwersja HTML do strumienia
 
 Zastanawiałeś się kiedyś, jak **niestandardowy obsługiwacz zasobów** może pomóc w konwersji HTML, zachowując wszystko w pamięci? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą *przekształcić HTML do strumienia* bez użycia systemu plików, szczególnie w środowiskach chmurowych lub sandboxowanych.
@@ -253,8 +249,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

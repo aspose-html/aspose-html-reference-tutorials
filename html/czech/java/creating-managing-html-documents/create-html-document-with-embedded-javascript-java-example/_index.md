@@ -47,10 +47,6 @@ title: Vytvořte HTML dokument s vloženým JavaScriptem – Java příklad
 url: /cs/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte HTML dokument s vloženým JavaScriptem – Java příklad
 
 Už jste někdy potřebovali **vytvořit HTML dokument** z Java kódu a přemýšleli, jak do něj vložit JavaScript? V tomto průvodci vám ukážeme přesně to, krok za krokem, a nakonec získáte funkční příklad skriptového enginu, který vypíše konečnou hodnotu čítače.  
@@ -231,8 +227,6 @@ To potvrzuje, že logika **increment counter javascript** fungovala a úspěšn�
 
 Spojením všech částí získáte kompletní, připravenou ke spuštění Java třídu:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
@@ -240,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit prázdné HTML dokumenty v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Vytvořit HTML dokumenty ze řetězce v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

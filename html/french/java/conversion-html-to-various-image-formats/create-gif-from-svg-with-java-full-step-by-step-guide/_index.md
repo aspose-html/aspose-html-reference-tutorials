@@ -23,10 +23,6 @@ title: Créer un GIF à partir de SVG avec Java – Guide complet étape par ét
 url: /fr/java/conversion-html-to-various-image-formats/create-gif-from-svg-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un GIF à partir d'un SVG avec Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **créer un gif à partir d'un svg** mais vous ne saviez pas quelle bibliothèque pouvait conserver l'animation intacte ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils transforment des actifs vectoriels en formats raster compatibles avec le web. La bonne nouvelle, c'est qu'Aspose.HTML rend tout le processus très simple, et vous pouvez le faire en quelques lignes de code Java. Dans ce tutoriel, nous allons parcourir la conversion d'un SVG animé en GIF, en couvrant tout, de la configuration du projet à la gestion des cas particuliers, afin que vous obteniez un fichier **svg vers gif animé** prêt à l'emploi.
@@ -198,10 +194,3 @@ Vous disposez maintenant d’une méthode fiable, de bout en bout, pour **create
 Et après ? Essayez de convertir un lot d’icônes SVG en miniatures GIF, expérimentez différents réglages `ConversionOptions`, ou explorez l’exportation vers d’autres formats raster comme PNG ou JPEG. Quelle que soit votre direction, vous avez une base solide pour gérer les transformations vecteur‑vers‑raster en Java.
 
 Si vous avez rencontré des difficultés ou avez des idées d’extensions, n’hésitez pas à laisser un commentaire ci‑dessous. Bon codage, et profitez de la transformation de vos SVG animés en GIF prêts à être partagés ! 
-
-![exemple de création de gif à partir de svg](https://example.com/images/create-gif-from-svg.png "Illustration d'une animation SVG convertie en GIF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

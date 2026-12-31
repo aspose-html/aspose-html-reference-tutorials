@@ -21,10 +21,6 @@ title: Java에서 HTML 요소 추출 – 완전 튜토리얼
 url: /ko/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML 요소 추출 – 완전 가이드
 
 Ever wondered **how to extract html elements** from a Java program without pulling your hair out? You're not the only one. Many developers hit a wall when they need to pull data from a static catalog or scrape a simple page, and the usual DOM tricks feel clunky.  
@@ -56,8 +52,6 @@ Aspose.HTML offers a **single, well‑documented API** that supports both CSS se
 - Apply CSS selectors, including **select multiple css classes**.  
 - **Count elements java** programmatically.  
 - Tips, pitfalls, and variations for real‑world scenarios.
-
-![HTML 쿼리 예시](https://example.com/images/query-html.png "Java로 HTML을 쿼리하는 방법을 보여주는 스크린샷")
 
 ## HTML 쿼리 방법 – 문서 로드
 
@@ -248,11 +242,6 @@ Got a tricky selector or an edge case you can’t crack? Drop a comment below, a
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2026-04-23  
+**테스트 환경:** Aspose.HTML for Java 24.11  
+**작성자:** Aspose  

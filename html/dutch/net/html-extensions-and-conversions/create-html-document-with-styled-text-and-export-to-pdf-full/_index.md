@@ -24,10 +24,6 @@ title: HTML-document maken met opgemaakte tekst en exporteren naar PDF – Volle
 url: /nl/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document maken met opgemaakte tekst en exporteren naar PDF
 
 Heb je ooit **een HTML-document** on-the-fly moeten maken en omzetten naar een PDF zonder je C#-code te verlaten? Misschien bouw je een rapportage‑engine, een factuurgenerator, of gewoon een snelle preview voor gebruikers. Het goede nieuws is dat je dit in een paar regels kunt doen met Aspose.HTML, en je krijgt volledige controle over lettertypefamilie, lettergrootte en zelfs vet‑cursieve opmaak.
@@ -188,8 +184,3 @@ We hebben behandeld hoe je **een HTML-document** in C# maakt, **lettertypefamili
 - Verken PDF/A‑conformiteit als je archief‑kwaliteit documenten nodig hebt.  
 
 Voel je vrij om het lettertype, de grootte of kleuren aan te passen — er is geen limiet aan wat je programmatisch kunt genereren. Veel plezier met coderen, en moge je PDF’s altijd precies renderen zoals je je voorstelt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: hur man använder sandbox för HTML‑till‑PDF‑konvertering – kompl
 url: /sv/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man använder sandbox för HTML‑till‑PDF-konvertering – Komplett Java‑guide
 
 Har du någonsin undrat **hur man använder sandbox** när du behöver omvandla en webbsida till en PDF utan att exponera ditt huvudprogram för riskfyllda skript? Du är inte ensam. Många utvecklare stöter på problem när de försöker **konvertera HTML till PDF** och oroar sig för skadlig JavaScript eller oväntade nätverksanrop.  
@@ -157,8 +153,6 @@ Byt ut `YOUR_DIRECTORY` mot den absoluta eller relativa sökvägen där din HTML
 
 När programmet är klart hittar du `responsive.pdf` i `output`‑mappen. Öppna den med någon PDF‑visare så bör du se exakt samma layout som `responsive.html` har när den renderas på en virtuell skärm på 1280 × 800 med en hög‑DPI‑faktor på 2,0. Alla bilder, typsnitt och CSS‑media‑queries bör följa den **satta viewport‑storleken** och den **anpassade user‑agent** som vi definierade tidigare.
 
-![hur man använder sandbox exempel diagram](https://example.com/images/sandbox-diagram.png "hur man använder sandbox")
-
 *Bildtext:* hur man använder sandbox – diagram över sandbox‑arbetsflöde
 
 ## Steg 5 – Fullt fungerande exempel
@@ -241,8 +235,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man använder Aspose.HTML för att konfigurera typsnitt för HTML‑till‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Skapa PDF från HTML – Ställ in användarstilmall i Aspose.HTML för Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Hur man konverterar HTML till PDF Java – Använda Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

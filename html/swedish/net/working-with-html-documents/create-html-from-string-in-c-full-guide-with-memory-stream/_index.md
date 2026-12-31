@@ -24,10 +24,6 @@ title: Skapa HTML från en sträng i C# – Fullständig guide med minnesström
 url: /sv/net/working-with-html-documents/create-html-from-string-in-c-full-guide-with-memory-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML från sträng i C# – Fullständig guide med minnesström
 
 Har du någonsin behövt **create HTML from string** och hålla allt i minnet utan att röra filsystemet? Du är inte ensam. Många utvecklare stöter på detta hinder när de vill generera dynamisk markup i farten—t.ex. för en e‑postmall eller en PDF‑konvertering—men de vill inte ha en tillfällig fil som skräpar ner disken.  
@@ -271,8 +267,3 @@ Vi har visat hur man **create HTML from string** i C#, fångar resultatet med en
 Detta mönster är tillräckligt flexibelt för e‑postmallning, PDF‑generering eller vilket scenario som helst där du behöver HTML‑markup i farten. Därefter kan du utforska att bädda in bilder som Base64, justera `HtmlSaveOptions` för minifiering, eller föra strängen till Aspose.PDF för PDF‑konvertering.
 
 Har du fler frågor om resurshantering, kodning eller prestanda? Lämna en kommentar nedan—lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

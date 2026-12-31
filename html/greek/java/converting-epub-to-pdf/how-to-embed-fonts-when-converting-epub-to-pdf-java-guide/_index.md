@@ -26,10 +26,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή EPUB σε PDF – Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** όταν χρειάζεται να μετατρέψετε ένα αρχείο EPUB σε ένα επαγγελματικό PDF; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο PDF φαίνεται σαν ένα σύνολο προεπιλεγμένων γραμματοσειρών του συστήματος αντί για την όμορφη τυπογραφία του αρχικού e‑book.  
@@ -186,8 +182,6 @@ public class ConvertEpubToPdf {
 
 ## Οπτική σύνοψη
 
-![Διάγραμμα που απεικονίζει την ενσωμάτωση γραμματοσειρών κατά τη μετατροπή EPUB σε PDF conversion](https://example.com/diagram-embed-fonts.png "Πώς να ενσωματώσετε γραμματοσειρές")
-
 *Η παραπάνω εικόνα δείχνει τη ροή: EPUB → HTMLDocument → PdfSaveOptions (ενσωμάτωση γραμματοσειρών + περιθώρια) → Converter → PDF.*
 
 ---
@@ -203,8 +197,3 @@ public class ConvertEpubToPdf {
 - Πειραματισμός με διαφορετικές τιμές περιθωρίων για να ταιριάζουν σε συγκεκριμένα μεγέθη σελίδας (`set pdf margins` ανά στόχο εκτυπωτή).
 
 Μη διστάσετε να τροποποιήσετε τον κώδικα, να δοκιμάσετε διαφορετικές γραμματοσειρές ή να συνδυάσετε αυτό με άλλες δυνατότητες του Aspose όπως η κρυπτογράφηση PDF. Καλή προγραμματιστική δουλειά, και εύχομαι τα PDF σας πάντα να διατηρούν την τέλεια τυπογραφία!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

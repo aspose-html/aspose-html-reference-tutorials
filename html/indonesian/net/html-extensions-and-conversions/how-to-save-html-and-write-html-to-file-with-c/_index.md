@@ -23,10 +23,6 @@ title: cara menyimpan html dan menulis html ke file dengan C#
 url: /id/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyimpan html dan menulis html ke file dengan C#
 
 Pernah bertanya-tanya **cara menyimpan html** dari sebuah string atau objek DOM tanpa membuat kepala Anda berhamburan? Anda bukan satu-satunya. Dalam banyak proyek desktop atau sisi‑server kami perlu menyimpan sebuah dokumen HTML, mungkin memodifikasinya, lalu menyerahkannya ke sistem lain. Kabar baik? Potongan kode di bawah ini menunjukkan cara yang bersih dan dapat digunakan kembali untuk **menulis html ke file**, dan bahkan memandu Anda mengubah markup yang sama menjadi PDF.
@@ -241,8 +237,3 @@ Selanjutnya, Anda mungkin ingin mengeksplor:
 Cobalah itu, dan Anda akan memiliki fondasi yang kuat untuk alur kerja otomatisasi dokumen apa pun. Ada pertanyaan atau kasus tepi yang rumit? Tinggalkan komentar—selamat coding!  
 
 ![ilustrasi cara menyimpan html](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

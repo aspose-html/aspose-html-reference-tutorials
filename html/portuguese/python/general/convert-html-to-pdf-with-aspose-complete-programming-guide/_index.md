@@ -53,10 +53,6 @@ title: Converter HTML em PDF com Aspose – Guia Completo de Programação
 url: /pt/python/general/convert-html-to-pdf-with-aspose-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF com Aspose – Guia Completo de Programação
 
 Já se perguntou como **converter HTML para PDF** sem perder as imagens incorporadas na página? Você não está sozinho. Seja construindo uma ferramenta de relatórios, um gerador de faturas ou apenas precisando de uma forma confiável de arquivar conteúdo web, a capacidade de transformar HTML em um PDF nítido enquanto extrai cada imagem é um problema real que muitos desenvolvedores enfrentam.
@@ -97,7 +93,7 @@ Abra um terminal (ou PowerShell) e execute:
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Mantenha o ambiente virtual isolado; isso evita conflitos de versão quando você adicionar outras bibliotecas de PDF mais tarde.
@@ -296,14 +292,8 @@ Bom código, e que seus PDFs sempre renderizem perfeitamente!
 
 ![Convert HTML to PDF example](/images/convert-html-to-pdf.png "Convert HTML to PDF using Aspose")
 
-
 ## Tutoriais Relacionados
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: HTML naar ZIP converteren in C# – Complete gids
 url: /nl/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar ZIP converteren in C# – Complete gids
 
 Heb je ooit **HTML naar ZIP** moeten **converteren** maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze een webpagina met zijn assets willen bundelen voor offline gebruik of voor eenvoudige distributie.  
@@ -47,8 +43,6 @@ Aan het einde van deze gids heb je een kleine console‑app die:
 Je ziet waarom een **aangepaste resourcehandler** vaak de meest flexibele keuze is, vooral wanneer je resources wilt manipuleren of filteren voordat ze in het archief terechtkomen.
 
 ---
-
-![Diagram dat het proces van HTML naar ZIP converteren toont](https://example.com/convert-html-to-zip-diagram.png "HTML naar ZIP converteren")
 
 *De bovenstaande illustratie visualiseert de stroom van een in‑memory HTML‑document naar een ZIP‑bestand op schijf.*
 
@@ -273,8 +267,3 @@ We hebben zojuist **HTML naar ZIP** geconverteerd met Aspose.HTML, een **aangepa
 Volgende stappen? Vervang de `MemoryStream` door een `FileStream` in `MyHandler` om afbeeldingen van gigabyte‑grootte te verwerken, of integreer deze logica in een ASP.NET Core‑endpoint die de ZIP on‑demand retourneert. Je kunt ook compressieniveaus, wachtwoordbeveiliging of post‑processing van de ZIP met `System.IO.Compression` verkennen.
 
 Voel je vrij om te experimenteren, en laat ons in de reacties weten welke variaties het beste werkten voor jouw project. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

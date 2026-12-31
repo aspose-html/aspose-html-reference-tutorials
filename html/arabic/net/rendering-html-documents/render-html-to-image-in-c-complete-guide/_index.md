@@ -62,10 +62,6 @@ title: تحويل HTML إلى صورة في C# – دليل كامل
 url: /ar/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى صورة في C# – دليل كامل
 
 هل احتجت يوماً إلى **تحويل HTML إلى صورة** في تطبيق .NET لكن لم تعرف من أين تبدأ؟ لست وحدك. سواء كنت تبني مولّدًا للصور المصغرة لمعاينات الويب أو تحول قوالب البريد الإلكتروني إلى PNG يمكن مشاركته، فإن الحصول على رسومات واضحة ونص مقروء أمر حاسم.
@@ -84,8 +80,6 @@ url: /ar/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - .NET 6+ (الكود يعمل أيضاً على .NET Framework 4.6+).  
 - إشارة إلى مكتبة عرض HTML التي تستخدمها (مثل **HtmlRenderer**، **HtmlAgilityPack**، أو أي مكتبة توفر `HtmlRenderer.Render`).  
 - وجود كائن `HtmlDocument` جاهز (سنفترض أنه تم تحميله مسبقًا من ملف أو سلسلة).
-
-![Render HTML to image example](https://example.com/render-html-to-image.png "Render HTML to image example – a clean PNG snapshot of a styled web page")
 
 ## الخطوة 1 – ضبط خيارات عرض الصورة (تنعيم الحواف)
 
@@ -220,8 +214,3 @@ class Program
 - [كيفية استخدام Aspose لتحويل HTML إلى PNG – دليل خطوة بخطوة](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [كيفية تحويل HTML إلى PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [تحويل HTML إلى PNG في .NET باستخدام Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

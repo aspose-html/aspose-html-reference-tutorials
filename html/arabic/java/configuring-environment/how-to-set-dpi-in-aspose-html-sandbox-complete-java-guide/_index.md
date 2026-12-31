@@ -23,10 +23,6 @@ title: كيفية ضبط DPI في Aspose.HTML Sandbox – دليل Java الكا
 url: /ar/java/configuring-environment/how-to-set-dpi-in-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط DPI في Aspose.HTML Sandbox – دليل Java الكامل
 
 هل تساءلت يومًا **كيفية ضبط DPI** عند عرض صفحة ويب باستخدام Aspose.HTML؟ لست وحدك. في العديد من سيناريوهات الاختبار تحتاج إلى أن يتطابق التخطيط مع كثافة شاشة محددة — فكر في ملفات PDF جاهزة للطباعة أو لقطات شاشة عالية الدقة. الخبر السار هو أن رملية Aspose.HTML تسمح لك بالتحكم في DPI، حجم نافذة العرض، وحتى سلسلة وكيل المستخدم (user‑agent) في حزمة واحدة منظمة.
@@ -235,8 +231,3 @@ webDoc.waitForLoad();
 - **تزييف وكيل المستخدم** – اكتشف كيف تُقدِّم بعض المواقع شيفرات بديلة بناءً على سلسلة الوكيل.
 
 هل لديك أسئلة أو حالة معقّدة؟ اترك تعليقًا، وسنحلّها معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

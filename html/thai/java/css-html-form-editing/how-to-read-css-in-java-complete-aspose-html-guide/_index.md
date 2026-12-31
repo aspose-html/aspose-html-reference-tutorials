@@ -66,10 +66,6 @@ title: วิธีอ่าน CSS ใน Java – คู่มือ Aspose.HT
 url: /th/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน CSS ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีอ่าน CSS** จากไฟล์ HTML ขณะเขียนโค้ด Java หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้องตรวจสอบสไตล์โดยโปรแกรม, โดยเฉพาะอย่างยิ่งหากทำงานกับหน้าเว็บเก่าหรือสร้าง PDF แบบไดนามิก  
@@ -83,8 +79,6 @@ url: /th/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html
 - ไฟล์ HTML ง่าย ๆ (เราจะเรียกว่า `sample.html`) ที่มีอย่างน้อยหนึ่ง element ที่มี class หรือ id ที่คุณต้องการตรวจสอบ  
 
 แค่นั้น—ไม่ต้องใช้เบราว์เซอร์หนัก ๆ ไม่ต้อง Selenium เพียงแค่ Java ธรรมดา
-
-![ภาพหน้าจอแสดง IDE ของ Java กำลังโหลดไฟล์ HTML – วิธีอ่าน CSS](https://example.com/images/java-read-css.png "ตัวอย่างการอ่าน CSS ใน Java")
 
 ## วิธีอ่าน CSS ใน Java – ขั้นตอนทีละขั้นตอน
 
@@ -231,8 +225,3 @@ public class ComputedStyleExample {
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

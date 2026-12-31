@@ -25,10 +25,6 @@ title: Cách chuyển đổi HTML sang PNG – Hướng dẫn C# đầy đủ
 url: /vi/net/generate-jpg-and-png-images/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render HTML thành PNG – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách render html** thành một file ảnh mà không cần mở trình duyệt chưa? Bạn không phải là người duy nhất—các nhà phát triển liên tục cần *convert html to png* cho ảnh thu nhỏ email, bản xem trước PDF, hoặc kiểm thử tự động. Tin tốt? Với Aspose.Html bạn có thể **render HTML to PNG** chỉ trong vài dòng code, và bạn cũng sẽ học cách *render html as image* cho các định dạng khác sau này.
@@ -208,8 +204,3 @@ Bạn giờ đã biết **cách render html** thành file PNG bằng C# và Aspo
 Sẵn sàng cho bước tiếp theo? Hãy thử nghiệm các kết hợp `Width`/`Height` khác nhau, thêm nền trong suốt, hoặc gói logic vào một Web API để các ứng dụng khác có thể yêu cầu screenshot theo yêu cầu. Bầu trời là giới hạn, và bạn đã có nền tảng vững chắc để xây dựng.
 
 Chúc lập trình vui vẻ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Skapa ResourceHandlingOptions‑instans för HTML‑inläsning
 url: /sv/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ResourceHandlingOptions-instans för HTML-inläsning
 
 Har du någonsin funderat på hur du **skapar en ResourceHandlingOptions-instans** så att du kan hindra en gigantisk HTML‑sida från att krascha din parser? Du är inte ensam—stora dokument med nästlade skript, ramar eller inkluderade filer kan snabbt förvandla ett enkelt skrapande till en mardröm.  
@@ -171,8 +167,3 @@ Om du fann den här guiden användbar, dela gärna den, ge stjärna till repot, 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

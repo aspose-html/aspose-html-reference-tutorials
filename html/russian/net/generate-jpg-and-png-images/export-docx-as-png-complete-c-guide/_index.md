@@ -24,10 +24,6 @@ title: Экспорт docx в png – Полное руководство по C
 url: /ru/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт docx в png – Полное руководство по C#
 
 Когда‑нибудь вам нужно было **export docx as png**, но вы не знали, какой вызов API использовать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда им нужен быстрый снимок Word‑файла для миниатюр, предварительного просмотра в письмах или архивирования.  
@@ -235,8 +231,3 @@ class ExportDocxAsPng
 
 *Пример изображения (только для иллюстрации):*  
 ![Export docx as png example](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

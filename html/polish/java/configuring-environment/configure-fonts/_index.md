@@ -14,10 +14,6 @@ url: /pl/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfiguracja czcionek dla HTML‑to‑PDF w Javie z Aspose.HTML
 
 ## Wprowadzenie
@@ -188,13 +184,6 @@ A: Tymczasowa licencja usuwa limit 10 stron oraz znak wodny pojawiający się w 
 
 ---
 
-**Last Updated:** 2026-04-05  
+**Ostatnia aktualizacja:** 2026-04-05  
 **Testowane z:** Aspose.HTML for Java 24.12 (najnowsza w momencie pisania)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Autor:** Aspose  

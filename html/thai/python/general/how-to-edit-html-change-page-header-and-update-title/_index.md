@@ -43,10 +43,6 @@ title: วิธีแก้ไข HTML – เปลี่ยนส่วนห
 url: /th/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไข HTML – เปลี่ยนส่วนหัวของหน้าและอัปเดตชื่อเรื่อง
 
 เคยสงสัย **how to edit HTML** โดยไม่ต้องเปิดโปรแกรมแก้ไขที่ใหญ่โตบ้างไหม? บางทีคุณอาจต้องการเปลี่ยนส่วนหัวของหน้าแบบโปรแกรม, อัปเดตชื่อเรื่อง HTML, หรือเพียงแทนที่ข้อความบางส่วนในหลายสิบไฟล์ ข่าวดีคือ? เพียงไม่กี่บรรทัดของ Python ก็ทำได้และคุณจะได้เห็น **how to edit HTML** อย่างที่เชื่อถือได้และง่ายต่อการดูแล
@@ -293,8 +289,3 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 - [วิธีแก้ไขโครงสร้างต้นไม้ HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [วิธีแก้ไข HTML ด้วย Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [วิธีเพิ่ม CSS – Inline CSS ไปยังเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

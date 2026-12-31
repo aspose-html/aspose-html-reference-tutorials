@@ -24,10 +24,6 @@ title: HTML को PDF में परिवर्तित करें – �
 url: /hi/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PDF – Custom Page Size & Margins in Java
 
 क्या आपको कभी **HTML को PDF में बदलने** की ज़रूरत पड़ी है और आप पेज के आयामों को नियंत्रित करना चाहते थे? इस ट्यूटोरियल में हम आपको एक पूरी, तैयार‑चलाने‑योग्य समाधान दिखाएंगे जो बताता है कि **HTML को PDF में कैसे बदलें** *कस्टम PDF पेज साइज* के साथ, **PDF मार्जिन कैसे सेट करें**, और यहाँ तक कि **PDF पेज की चौड़ाई कैसे सेट करें** Aspose.HTML for Java का उपयोग करके।
@@ -178,10 +174,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * कंटेंट के चारों ओर समान मार्जिन।
 * CSS वही लागू हुआ है जैसे पेज प्रिंट किया गया हो (`setMediaType("print")` की वजह से)।
 
-![Convert HTML to PDF example output](https://example.com/convert-html-to-pdf-output.png "convert html to pdf example output")
-
-*Image alt text includes the primary keyword for SEO.*
-
 ## Common Edge Cases & How to Handle Them
 
 | Issue | Symptom | Fix |
@@ -233,8 +225,3 @@ public class PdfConversionAdvanced {
 ```
 
 Running this program generates `output.pdf` with the exact dimensions and margins you specified, giving you a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

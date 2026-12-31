@@ -67,10 +67,6 @@ title: Πώς να αποθηκεύσετε ένα έγγραφο HTML με πε
 url: /el/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Έγγραφο HTML – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε ένα html έγγραφο** διατηρώντας τον έλεγχο στο μέγεθος των συνδεδεμένων πόρων του; Ίσως έχετε ανιχνεύσει έναν τεράστιο ιστότοπο, αλλά το εξαγόμενο HTML μεγαλώνει επειδή κάθε αρχείο CSS και JavaScript φέρνει περισσότερα αρχεία, και αυτά φέρνουν ακόμη περισσότερα. Συνοπτικά, χρειάζεστε έναν τρόπο να πείτε στον αποθηκευτή: «σταμάτα να σκάβεις μετά από μερικά επίπεδα».
@@ -88,7 +84,7 @@ url: /el/python/general/how-to-save-html-document-with-resource-limits-complete-
 ### Προαπαιτούμενα
 
 - Python 3.8 ή νεότερη έκδοση εγκατεστημένη.  
-- Πακέτο Aspose.HTML για Python (`pip install aspose-html`).  
+- Πακέτο Aspose.HTML για Python (`pip install aspose-html-net`).  
 - Τοπικό αντίγραφο του HTML αρχείου που θέλετε να επεξεργαστείτε (π.χ., `big_site.html`).  
 - Βασική εξοικείωση με scripting σε Python (δεν απαιτείται προχωρημένη γνώση).
 
@@ -231,7 +227,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Κυκλικές εισαγωγές** | Το CSS A εισάγει το B, το οποίο ξανά εισάγει το A, δημιουργώντας άπειρο βρόχο. | Το Aspose.HTML ανιχνεύει κύκλους, αλλά ο ορισμός χαμηλού `max_handling_depth` (π.χ., 2) αποτρέπει την ατέρμονη επεξεργασία. |
 | **Τεράστιες ενσωματωμένες εικόνες** | Αν ενεργοποιήσετε `opts.embed_images = True`, μεγάλες εικόνες αυξάνουν το μέγεθος του αρχείου. | Σμικρύνετε ή συμπιέστε τις εικόνες πριν τις ενσωματώσετε, ή κρατήστε τις εξωτερικές. |
 | **Λανθασμένοι διαχωριστές διαδρομής** | Χρήση των backslashes των Windows (`\`) χωρίς raw strings προκαλεί σφάλματα χαρακτήρων διαφυγής. | Χρησιμοποιήστε raw strings (`r"C:\path\file.html"`) ή μπροστινά slash (`/`). |
-| **Ασυμφωνία εκδόσεων** | Παλαιότερες εκδόσεις του Aspose.HTML δεν διαθέτουν το `max_handling_depth`. | Αναβαθμίστε με `pip install --upgrade aspose-html`. |
+| **Ασυμφωνία εκδόσεων** | Παλαιότερες εκδόσεις του Aspose.HTML δεν διαθέτουν το `max_handling_depth`. | Αναβαθμίστε με `pip install --upgrade aspose-html-net`. |
 
 ### Πότε να Αυξήσετε το `max_handling_depth`
 
@@ -268,8 +264,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

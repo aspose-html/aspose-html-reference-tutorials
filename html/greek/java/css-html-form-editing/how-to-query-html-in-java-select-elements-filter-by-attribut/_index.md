@@ -25,10 +25,6 @@ title: Πώς να κάνετε ερωτήματα σε HTML με Java – Επ�
 url: /el/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ερωτήσετε HTML σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ερωτήσετε HTML** όταν χρειάζεται να εξάγετε δεδομένα από μια στατική σελίδα; Ίσως να δημιουργείτε ένα εργαλείο παρακολούθησης τιμών ή να κάνετε scraping λιστών προϊόντων για έναν κατάλογο. Σε κάθε περίπτωση, σύντομα θα διαπιστώσετε ότι η επιλογή των σωστών κόμβων και η εξαγωγή του κειμένου τους είναι η καρδιά της εργασίας.  
@@ -203,8 +199,3 @@ public class CssSelectorDemo {
 ![πώς να ερωτήσετε html παράδειγμα](/images/query-html-example.png "πώς να ερωτήσετε html παράδειγμα")
 
 *Η εικόνα δείχνει την έξοδο της κονσόλας του προγράμματος, απεικονίζοντας τους εξαγόμενους τίτλους προϊόντων και τις τιμές.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Ładowanie HTML w Pythonie – Kompletny przewodnik po wyodrębnianiu obr
 url: /pl/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie HTML w Pythonie – Kompletny przewodnik po wyodrębnianiu obrazów SVG
 
 Kiedykolwiek potrzebowałeś **load HTML in Python**, aby wyciągnąć wszystkie grafiki SVG z strony? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz web‑scraper, generujesz raport zasobów, czy po prostu jesteś ciekawy ikon używanych przez witrynę, znajomość **extract SVG images** oszczędza wiele ręcznego poszukiwania.
@@ -242,8 +238,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

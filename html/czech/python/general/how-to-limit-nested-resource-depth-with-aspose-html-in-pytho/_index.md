@@ -62,10 +62,6 @@ title: Jak omezit hloubku vnořených zdrojů pomocí Aspose.HTML v Pythonu
 url: /cs/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit hloubku vnořených zdrojů pomocí Aspose.HTML v Pythonu
 
 Pokud potřebujete **omezit hloubku vnořených zdrojů** při konverzi HTML pomocí Aspose.HTML, tento průvodce vám přesně ukáže, jak to provést v Pythonu. Řízení vlastnosti `max_handling_depth` zabraňuje nekontrolované rekurzi, když stránka obsahuje hluboce vnořené zdroje, jako jsou rámy nebo propojené styly.
@@ -77,7 +73,7 @@ Také se dozvíte, proč nastavení limitu hloubky má význam, uvidíte komplet
 Než začnete, ujistěte se, že máte:
 
 - Python 3.8 nebo novější nainstalovaný  
-- Balíček `aspose.html` (`pip install aspose-html`)  
+- Balíček `aspose.html` (`pip install aspose-html-net`)  
 - Základní znalost pracovního postupu konverze v Aspose.HTML  
 
 Tyto položky jsou jedinými závislostmi pro níže uvedené příklady.
@@ -198,7 +194,6 @@ Jste připraveni prozkoumat více? Vyzkoušejte kombinaci limitu hloubky s `max_
 --- 
 
 *Image illustrating the depth‑limit setting (optional):*  
-![Snímek obrazovky zobrazující nastavení limitu hloubky vnořených zdrojů v Pythonu](placeholder.png "limit hloubky vnořených zdrojů")
 
 ## Co byste se měli naučit dál?
 
@@ -207,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vlastní manipulátor zdrojů v Aspose HTML – průvodce ukládáním do streamu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Jak uložit HTML v C# – kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

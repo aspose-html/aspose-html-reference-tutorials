@@ -7,12 +7,6 @@ weight: 27
 url: /ja/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java での HTML ドキュメントの作成と管理
 
 ##導入
@@ -113,11 +107,6 @@ Java を使用して HTML からテキストを抽出する方法をステップ
 ### [NodeList を反復処理 (Java) – HTML を読み取り画像 src を取得](./iterate-nodelist-java-read-html-get-image-src/)
 Java で NodeList を走査し、HTML から画像の src 属性を取得する方法を学びます。
 
-
-
-
-
-
 ### [Java テンプレートエンジンでテンプレートを HTML に変換する方法](./how-to-convert-template-to-html-with-a-java-template-engine/)
 Java のテンプレートエンジンを使用してテンプレートを HTML に変換する手順をステップバイステップで解説します。
 
@@ -180,7 +169,6 @@ CSS と XPath を活用して、Java で HTML ドキュメントを読み込み�
 ### [HTML テーブル データ バインディング チュートリアル – 動的 HTML テーブルの作成](./html-table-data-binding-tutorial-create-a-dynamic-html-table/)
 HTML テーブルにデータをバインドし、動的に生成・更新する方法をステップバイステップで解説します。
 
-
 ### [HTML と Handlebars を使用してデータからテーブルを生成する方法](./how-to-generate-table-from-data-with-html-and-handlebars/)
 
 ### [JavaでHTMLテンプレートを結果ファイルに変換する方法](./how-to-convert-html-template-to-a-result-file-in-java/)
@@ -191,9 +179,3 @@ Aspose.HTML を使用して Java で HTML を作成および保存する方法�
 
 ### [Java XPath チュートリアル：HTML ファイルから画像の src を抽出する](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath チュートリアルでは、JavaでHTMLファイルを読み込む方法、HTMLドキュメントをロードする方法、XPath を使用して画像の src を抽出する方法を示します。完全な実行可能サンプルが含まれています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

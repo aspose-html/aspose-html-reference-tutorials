@@ -59,17 +59,11 @@ title: Jak używać Aspose do konwersji HTML na PDF – kompletny przewodnik
 url: /pl/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose do konwersji HTML na PDF – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak używać Aspose**, gdy potrzebujesz przekształcić obszerny raport HTML w elegancki PDF? Nie jesteś sam. Wielu programistów napotyka problemy próbując **konwertować HTML na PDF** bez wyczerpania pamięci, szczególnie gdy plik źródłowy ma kilka megabajtów.  
 
 W tym samouczku przeprowadzimy Cię przez praktyczny przykład, który pokaże dokładnie **jak używać Aspose**, aby **zapisować HTML jako PDF**, włączyć streaming i zweryfikować, że wynik wygląda poprawnie. Po zakończeniu będziesz mieć wielokrotnego użytku fragment kodu, który możesz wstawić do dowolnego projektu w Pythonie.
-
-![przebieg konwersji przy użyciu aspose](placeholder-image.png)
 
 ## Co obejmuje ten przewodnik
 
@@ -86,7 +80,7 @@ Nie potrzebna jest zewnętrzna dokumentacja — wszystko, czego potrzebujesz, zn
 | Wymaganie | Dlaczego jest ważne |
 |-------------|----------------|
 | Python 3.8+ | Koła (wheels) Aspose.HTML są przeznaczone dla wersji 3.8 i nowszych. |
-| `aspose.html` package (`pip install aspose-html`) | Główna biblioteka, która wykonuje ciężką pracę. |
+| `aspose.html` package (`pip install aspose-html-net`) | Główna biblioteka, która wykonuje ciężką pracę. |
 | A valid HTML file (`huge_report.html`) | Źródło, które zostanie skonwertowane. |
 | Write permission to the output folder | Wymagane do **zapisz HTML jako PDF**. |
 
@@ -97,7 +91,7 @@ Jeśli już spełniasz te wymagania, świetnie — zanurzmy się.
 Na początek. Musisz mieć bibliotekę w swoim wirtualnym środowisku. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Po instalacji zaimportuj klasy, z którymi będziesz pracować:
@@ -280,8 +274,3 @@ W momencie pisania, **jak włączyć streaming** jest specyficzny dla wyjścia P
 - [Jak konwertować HTML na PDF w Javie – używając Aspose.HTML dla Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak używać Aspose.HTML do konfigurowania czcionek dla HTML‑to‑PDF w Javie](/html/english/java/configuring-environment/configure-fonts/)
 - [Konwertuj HTML na PDF – wykonanie żądania sieciowego w Aspose.HTML dla Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

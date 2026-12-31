@@ -25,10 +25,6 @@ title: C#'ta HTML'yi ZIP'e Dönüştürme – Tam Kılavuz
 url: /tr/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP'e Dönüştürme C# – Tam Kılavuz
 
 Hiç **convert HTML to ZIP** yapmak zorunda kaldınız ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici, bir web sayfasını varlıklarıyla birlikte çevrim dışı kullanım veya kolay dağıtım için paketlemek istediğinde bu engelle karşılaşıyor.  
@@ -43,8 +39,6 @@ Bu öğreticide, **exports HTML as ZIP** yapan pratik bir çözümü adım adım
 4. HTML'yi **ve** tüm bağlı kaynakları dosya sisteminizde bir **ZIP archive** içine paketler.  
 
 Bir **custom resource handler**'ın genellikle en esnek seçim olduğunu, özellikle kaynakları arşive eklenmeden önce işlemek veya filtrelemek istediğinizde göreceksiniz.
-
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "convert html to zip")
 
 *Yukarıdaki illüstrasyon, bellek içi bir HTML belgesinden diskteki bir ZIP dosyasına akışı görselleştirir.*
 
@@ -249,8 +243,3 @@ Az önce Aspose.HTML kullanarak **converted HTML to ZIP** yaptık, bir **custom 
 Sonraki adımlar? `MyHandler` içinde `MemoryStream` yerine `FileStream` kullanarak gigabayt boyutundaki görselleri işleyin, ya da bu mantığı isteğe bağlı ZIP döndüren bir ASP.NET Core uç noktasına entegre edin. Ayrıca sıkıştırma seviyelerini, şifre korumasını keşfedebilir veya ZIP'i `System.IO.Compression` ile son işlemden geçirebilirsiniz.
 
 Deneyimlemekten çekinmeyin ve yorumlarda projeniz için en iyi çalışan varyasyonları bize bildirin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

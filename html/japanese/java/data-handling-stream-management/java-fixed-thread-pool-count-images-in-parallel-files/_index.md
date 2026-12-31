@@ -20,10 +20,6 @@ title: Java 固定スレッドプール：並列ファイルで画像をカウ�
 url: /ja/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – 並列画像カウントチュートリアル
 
 何十ものHTMLファイルを **java fixed thread pool** で処理し、素早く画像数を取得したいと思ったことはありませんか？ページが入ったディレクトリを見て「各ファイルに `<img>` タグが何個あるか知りたい」と考え、シングルスレッドのループでは永遠にかかることに気付いたかもしれません。
@@ -245,8 +241,3 @@ ExecutorService executor = Executors.newFixedThreadPool(cores);
 実際に試してスレッド数を調整し、結果を CSV にエクスポートしてみても良いでしょう。堅実な並行性の基盤と Aspose.HTML のような便利なライブラリを組み合わせれば、可能性は無限です。ハッピーコーディング！
 
 ![java 固定スレッドプール図](image.png){alt="java 固定スレッドプール図"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

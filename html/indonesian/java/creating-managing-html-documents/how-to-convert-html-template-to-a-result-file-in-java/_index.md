@@ -46,10 +46,6 @@ title: Cara mengonversi templat HTML menjadi file hasil di Java
 url: /id/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi template HTML menjadi file hasil di Java
 
 Jika Anda perlu **mengonversi template HTML** menjadi file HTML akhir, panduan ini akan menunjukkan caranya. Kami akan melangkah melalui pemuatan sumber data JSON, melampirkannya ke template, dan **menghasilkan HTML dari template** dengan beberapa baris kode Java.
@@ -286,8 +282,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Buat Dokumen HTML dengan Java – Ambil JSON dan Hasilkan Konten](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Cara Mengonversi HTML ke PDF dengan Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konversi HTML ke String menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

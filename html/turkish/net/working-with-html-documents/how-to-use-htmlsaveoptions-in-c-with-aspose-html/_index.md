@@ -60,10 +60,6 @@ title: Aspose.HTML ile C#'da HtmlSaveOptions Nasıl Kullanılır
 url: /tr/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.HTML'de HtmlSaveOptions Nasıl Kullanılır
 
 Aspose.HTML'nin bir HTML belgesini nasıl kaydettiğini kontrol etmeniz gerekiyorsa, **HtmlSaveOptions'ı nasıl kullanacağınızı öğrenmek çok önemlidir**. Bu öğretici, bir belgeyi kaydederken kalın ve italik web‑font stillerini etkinleştirmek için HtmlSaveOptions'ı adım adım nasıl kullanacağınızı gösterir.
@@ -305,8 +301,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Html ile HTML Kaydetme – Tam C# Kılavuzu](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Aspose ile HTML'yi C#'ta PNG'ye Render Etme](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Aspose ile HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

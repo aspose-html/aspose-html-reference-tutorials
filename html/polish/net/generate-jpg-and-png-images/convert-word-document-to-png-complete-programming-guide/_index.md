@@ -37,10 +37,6 @@ title: Konwertuj dokument Word na PNG – Kompletny przewodnik programistyczny
 url: /pl/net/generate-jpg-and-png-images/convert-word-document-to-png-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie dokumentu Word do PNG – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **convert Word document to PNG**, ale nie wiedziałeś, której biblioteki lub ustawień użyć? Nie jesteś sam. W wielu projektach automatyzacji biura potrzebny jest rastrowy obraz pliku `.docx` — na przykład do miniatur podglądu, osadzania w e‑mailach lub szybkich wizualnych kontroli. Dobrą wiadomością jest to, że kilkoma liniami C# możesz również **save Word document as PNG** bez ręcznego majsterkowania.
@@ -225,8 +221,3 @@ Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz problemy!
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

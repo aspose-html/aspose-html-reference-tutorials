@@ -21,10 +21,6 @@ title: जावा में HTML तत्वों को निकाले�
 url: /hi/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML तत्व निकालें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है **how to extract html elements** को Java प्रोग्राम से बिना सिर खुजलाए निकालना? आप अकेले नहीं हैं। कई डेवलपर्स को एक स्थिर कैटलॉग से डेटा निकालना या साधा पेज स्क्रैप करना पड़ता है, और सामान्य DOM ट्रिक्स अजीब लगती हैं।  
@@ -55,8 +51,6 @@ Aspose.HTML एक **single, well‑documented API** प्रदान कर�
 - CSS सिलेक्टर्स लागू करें, जिसमें **select multiple css classes** शामिल है।  
 - **Count elements java** प्रोग्रामेटिकली।  
 - टिप्स, pitfalls, और variations वास्तविक‑दुनिया के परिदृश्यों के लिए।
-
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
 
 ## HTML क्वेरी कैसे करें – दस्तावेज़ लोड करना
 
@@ -249,8 +243,3 @@ A: यह लाइब्रेरी Java 8 और उसके बाद क
 **अंतिम अपडेट:** 2026-04-23  
 **परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

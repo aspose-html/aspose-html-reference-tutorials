@@ -35,10 +35,6 @@ title: 如何在 Python 中使用自訂格式化器將 HTML 轉換為 Markdown
 url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-a-custom-formatter-in-p/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用自訂格式化程式將 HTML 轉換為 Markdown
 
 如果您需要 **將 HTML 轉換為 Markdown**，本教學將示範完整的程式化步驟。您將學會 **將 HTML 匯出為 Markdown**、設定所需的格式化程式，並只用一次 Python 呼叫即可完成轉換。
@@ -160,8 +156,3 @@ for filename in os.listdir(source_dir):
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

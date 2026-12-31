@@ -22,10 +22,6 @@ title: HTML에서 PNG 만들기 – C# 개발자를 위한 단계별 가이드
 url: /ko/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PNG 만들기 – 완전한 C# 렌더링 튜토리얼
 
 **HTML에서 PNG 만들기**가 필요했지만 어느 라이브러리가 선명하고 안티앨리어싱된 결과를 제공할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑투‑이미지 파이프라인에서 가장 큰 고통은 텍스트와 그래픽이 브라우저에서 보이는 만큼 선명하게 보이도록 만드는 것입니다.  
@@ -231,8 +227,3 @@ A: 직접적으로는 불가능합니다—각 `ImageRenderer` 호출은 단일 
 앞으로 DPI를 높이거나 투명 배경을 사용하거나 수십 개의 HTML 스니펫을 배치 처리하는 등 다양한 실험을 해볼 수 있습니다. 썸네일 서비스, PDF 생성 파이프라인, 정적 사이트 미리보기 도구 등 어떤 시나리오에서도 동일한 패턴이 적용됩니다.
 
 즐거운 렌더링 되세요, 그리고 문제가 생기면 언제든지 댓글로 알려주세요! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

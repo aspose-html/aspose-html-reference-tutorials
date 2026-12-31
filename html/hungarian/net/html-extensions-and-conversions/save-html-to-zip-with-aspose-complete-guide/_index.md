@@ -57,10 +57,6 @@ title: HTML mentése ZIP-be az Aspose segítségével – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be Aspose – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **save HTML to ZIP** anélkül, hogy rengeteg sablonkódot kellene írni? Nem vagy egyedül. Sok fejlesztőnek szüksége van arra, hogy egy HTML oldalt összecsomagoljon az összes kapcsolódó erőforrásával – képek, PDF‑ek, CSS – hogy egyetlen archívumként szállíthassa vagy egy másik szolgáltatásnak továbbíthassa.
@@ -255,7 +251,7 @@ class Program
         {
             ImageFormat = ImageFormat.Png,
             Resolution =
-
+```
 
 ## Mit érdemes még megtanulni?
 
@@ -264,8 +260,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML mentése ZIP‑be – Teljes C# útmutató](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [HTML mentése ZIP‑be C#‑ban – Teljes memória‑beli példa](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Hogyan zipelj HTML‑t C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

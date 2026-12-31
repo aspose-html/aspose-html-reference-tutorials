@@ -15,10 +15,6 @@ url: /id/java/configuring-environment/use-message-handlers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi HTML ke PNG dengan Penangan Pesan Aspose.HTML di Java
 
 ## Pendahuluan tentang Konversi HTML ke PNG
@@ -156,10 +152,3 @@ A: The code works with Aspose.HTML for Java 22.10 and later.
 **Terakhir Diperbarui:** 2026-05-04  
 **Diuji Dengan:** Aspose.HTML for Java 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

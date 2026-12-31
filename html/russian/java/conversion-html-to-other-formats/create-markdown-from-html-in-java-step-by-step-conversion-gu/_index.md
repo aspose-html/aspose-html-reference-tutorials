@@ -24,10 +24,6 @@ title: Создание markdown из HTML в Java — пошаговое рук
 url: /ru/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание markdown из html в Java – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **создать markdown из html**, но вы не знали, с чего начать в Java? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда пытаются передать веб‑контент в генераторы статических сайтов или конвейеры документации. Хорошая новость? С несколькими строками кода и правильной библиотекой вы можете преобразовать html в markdown мгновенно.
@@ -48,8 +44,6 @@ url: /ru/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 ---
 
 ## Обзор: Создание markdown из html с помощью Aspose.HTML
-
-![Диаграмма создания markdown из html](https://example.com/create-markdown-from-html.png "Диаграмма, показывающая ввод HTML → конвертер Aspose.HTML → вывод Markdown")
 
 Картинка выше (alt text includes the primary keyword) иллюстрирует процесс:
 
@@ -207,8 +201,3 @@ markdownOptions.setImageUrlResolver(url -> url.replace("images/", "assets/"));
 - **Read more about Aspose.HTML** — официальная документация (https://docs.aspose.com/html/java/) содержит расширенные параметры, такие как пользовательские обработчики тегов и рендеринг с учётом CSS.
 
 Есть вопросы о **java html to markdown** или столкнулись с причудливым HTML‑фрагментом? Оставьте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

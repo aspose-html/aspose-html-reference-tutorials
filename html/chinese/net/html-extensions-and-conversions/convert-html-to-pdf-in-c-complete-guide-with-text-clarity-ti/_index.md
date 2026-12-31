@@ -54,10 +54,6 @@ title: 在 C# 中将 HTML 转换为 PDF – 完整指南及文本清晰度技巧
 url: /zh/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-guide-with-text-clarity-ti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 转换为 PDF – 完整指南及文本清晰度技巧
 
 是否曾经需要在 .NET 应用程序中 **convert HTML to PDF**，但不确定哪些设置能提供清晰、易读的结果？你并不孤单。许多开发者在生成的 PDF 在低分辨率屏幕上显得模糊时会卡住，尤其是源 HTML 包含大量小字体或复杂布局时。
@@ -265,8 +261,3 @@ Got questions about handling complex CSS, embedding fonts, or scaling this to a 
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [在 .NET 中使用 Aspose.HTML 将 EPUB 转换为 PDF](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [在 .NET 中使用 Aspose.HTML 将 SVG 转换为 PDF](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /tr/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java'da kimlik bilgilerini nasıl yönetilir
 
 ## Giriş
@@ -193,11 +189,3 @@ Artık Aspose.HTML for Java'da **kimlik bilgilerini nasıl yöneteceğinizi** te
 - [Aspose.HTML ile .NET'te Kimlik Bilgileriyle HTML Belgelerini Yükleme](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Aspose.HTML ile .NET'te URL Kullanarak HTML Yükleme](/html/net/html-document-manipulation/load-html-using-url/)
 - [Aspose.HTML ile .NET'te HTML Belgelerini Asenkron Olarak Yükleme](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

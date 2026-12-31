@@ -43,10 +43,6 @@ title: 'htmlsaveoptions ट्यूटोरियल: स्ट्रीम HT
 url: /hi/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # htmlsaveoptions tutorial – Stream HTML Save & Export
 
 क्या आपने कभी सोचा है कि **htmlsaveoptions tutorial** के साथ बड़े HTML फ़ाइलों को मेमोरी को ख़त्म किए बिना कैसे संभालें? आप अकेले नहीं हैं। जब आपको HTML को स्ट्रीम‑स्टाइल में एक्सपोर्ट करना हो, तो सामान्य `save()` कॉल गीगाबाइट‑साइज़ पेज़ पर फँस सकती है।  
@@ -61,7 +57,7 @@ url: /hi/python/general/htmlsaveoptions-tutorial-stream-html-save-export/
 - `aspose.html` पैकेज (या कोई भी लाइब्रेरी जो `HTMLSaveOptions`, `HTMLDocument`, और `ResourceHandlingOptions` प्रदान करती हो)। इसे इस तरह इंस्टॉल करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - एक बड़ी HTML फ़ाइल जिसे आप प्रोसेस करना चाहते हैं (उदाहरण में `input.html` फ़ाइल `YOUR_DIRECTORY` फ़ोल्डर में है)।  
@@ -207,8 +203,6 @@ python stream_save_example.py
 
 ## Visual overview
 
-![htmlsaveoptions tutorial diagram](https://example.com/diagram.png "htmlsaveoptions tutorial")
-
 *Alt text:* **htmlsaveoptions tutorial diagram** – बड़े HTML फ़ाइल को लोड करने, रिसोर्स हैंडलिंग लागू करने, और स्ट्रीमिंग सेव ऑपरेशन तक के फ्लो को दर्शाता है।
 
 ---
@@ -241,17 +235,10 @@ python stream_save_example.py
 
 Happy coding! 🚀
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

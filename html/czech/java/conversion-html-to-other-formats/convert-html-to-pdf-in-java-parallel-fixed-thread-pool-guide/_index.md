@@ -50,10 +50,6 @@ title: Převod html na pdf java s fixed thread pool
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod html na pdf java s pevnou vlákny
 
 Pokud potřebujete **convert html to pdf java** a váš současný jednovlákný skript se zasekne u desítek souborů, jste na správném místě. V mnoha webových aplikacích generujeme dávku HTML reportů, které je třeba archivovat, posílat e‑mailem nebo ukládat jako PDF pro soulad s předpisy. Využitím **fixed thread pool java** můžete **zpracovávat soubory paralelně**, čímž dramaticky zkrátíte dobu konverze a zároveň udržíte předvídatelnou spotřebu paměti.
@@ -88,6 +84,7 @@ V tomto tutoriálu projdeme kompletním, připraveným příkladem, který **gen
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Jak fixed thread pool zrychluje konverzi?
 Pevný thread pool omezuje počet aktivních vláken na známou hodnotu, což umožňuje operačnímu systému efektivně plánovat čas CPU. Každé vlákno zpracovává jednu konverzi, takže několik souborů běží současně, aniž by došlo k přetížení CPU. Na 8‑jádrovém serveru nastavení poolu na osm může zkrátit celkový čas zpracování až o 80 % ve srovnání s jednovláknovým cyklem.
@@ -164,7 +161,7 @@ if (!finished) {
 - **Dynamické vyhledávání:** Nahraďte statické pole voláním `Files.list(Paths.get("YOUR_DIRECTORY"))` a filtrujte `*.html`.
 
 ## Kompletní, spustitelný příklad
-Níže je kompletní program, který můžete vložit do IDE a spustit okamžitě. Všechny zástupné značky (`CODE_BLOCK_PLACEHOLDER_X_END`) odpovídají úryvkům uvedeným v předchozích krocích.
+Níže je kompletní program, který můžete vložit do IDE a spustit okamžitě.
 
 ```java
 import com.aspose.html.*;
@@ -244,8 +241,6 @@ Každé z těchto rozšíření staví na základních konceptech, které jste p
 
 ---
 
-![Diagram of a fixed thread pool handling multiple HTML-to-PDF tasks in parallel](image-placeholder.png "fixed thread pool java diagram")
-
 *Alternativní text obrázku:* “diagram pevného thread poolu zobrazující paralelní úlohy convert html to pdf”
 
 ## Často kladené otázky
@@ -276,11 +271,3 @@ A: Můžete v každé úloze inkrementovat `AtomicInteger` a po každé úspěš
 - [Vytvořit Fixed Thread Pool pro paralelní konverzi Html na Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java Thread Pool Tutoriál – Převod více Html souborů do Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf v Javě – Rychlý krok za krokem průvodce](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

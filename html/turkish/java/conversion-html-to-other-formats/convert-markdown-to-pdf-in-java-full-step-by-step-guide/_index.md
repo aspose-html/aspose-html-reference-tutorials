@@ -32,10 +32,6 @@ title: Java’da Markdown’ı PDF’e Dönüştür – Tam Adım Adım Rehber
 url: /tr/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Markdown’ı PDF’e Dönüştürme – Tam Adım‑Adım Kılavuz
 
 IDE’nizden çıkmadan **markdown’ı pdf’e nasıl dönüştüreceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, README dosyalarını, blog taslaklarını veya teknik belgeleri paylaşmak için güzel biçimlendirilmiş PDF’lere dönüştürmek zorunda ve bunu programlı olarak yapmak, manuel kopyala‑yapıştırma işini büyük ölçüde azaltıyor.
@@ -258,8 +254,6 @@ public class Main {
 
 Her sayfada sayfa numarası ya da bir başlık istiyorsanız, biraz CSS ve bir HTML `<header>`/`<footer>` bloğu ekleyin.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Bu öğreticide gösterilen tekniklere dayanan, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -267,8 +261,3 @@ Bu öğreticide gösterilen tekniklere dayanan, yakından ilgili konuları kapsa
 - [Markdown’tan HTML’e Java – Aspose.HTML ile Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML’i PDF’e Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML’i PDF’e Dönüştürme Java – Aspose.HTML’de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีสืบค้น HTML ด้วย Java – เลือก
 url: /th/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการ query HTML ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีการ query HTML** เมื่อคุณต้องดึงข้อมูลจากหน้าเว็บแบบสแตติกหรือไม่? บางทีคุณอาจกำลังสร้างเครื่องมือมอนิเตอร์ราคา หรือดึงรายการสินค้าเพื่อทำแคตาล็อก ไม่ว่ากรณีใด คุณจะพบว่า การเลือกโหนดที่ถูกต้องและดึงข้อความจากโหนดเหล่านั้นเป็นหัวใจของงาน  
@@ -200,8 +196,3 @@ public class CssSelectorDemo {
 ![how to query html example](/images/query-html-example.png "how to query html example")
 
 *ภาพแสดงผลลัพธ์ในคอนโซลของโปรแกรม แสดงชื่อสินค้าและราคาที่ดึงออกมา*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

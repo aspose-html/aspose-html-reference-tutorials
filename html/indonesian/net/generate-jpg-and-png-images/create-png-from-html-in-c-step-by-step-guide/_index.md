@@ -24,10 +24,6 @@ title: Buat PNG dari HTML di C# – Panduan Langkah demi Langkah
 url: /id/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari HTML di C# – Tutorial Pemrograman Lengkap
 
 Pernah membutuhkan untuk **create PNG from HTML** dalam aplikasi .NET tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mencoba mengubah halaman web menjadi bitmap untuk email, laporan, atau thumbnail. Kabar baiknya, dengan Aspose.HTML Anda dapat merender HTML ke PNG hanya dengan beberapa baris kode, dan Anda juga akan mendapatkan kemampuan untuk **convert HTML to image** dengan antialiasing berkualitas tinggi dan text hinting.
@@ -52,8 +48,6 @@ dotnet add package Aspose.HTML
 ```
 
 Itu saja—tidak diperlukan binari native tambahan atau instalasi sistem secara luas.
-
-![Resulting PNG image that was created from HTML – create png from html](placeholder.png "Resulting PNG image that was created from HTML – create png from html")
 
 *(alt text: “Gambar PNG hasil yang dibuat dari HTML – create png from html”)*
 
@@ -189,8 +183,3 @@ Selanjutnya? Cobalah bereksperimen dengan kata kunci sekunder yang kami perkenal
 - **Save HTML as PNG** sambil mempertahankan transparansi untuk grafik overlay.  
 
 Setiap variasi ini dibangun di atas kode inti yang sama, sehingga Anda dapat beradaptasi dengan cepat. Jika Anda menemui masalah—seperti sumber eksternal tidak dimuat atau lonjakan memori—kembali ke tabel kasus tepi di atas. Selamat merender, dan semoga PNG Anda selalu tampak pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

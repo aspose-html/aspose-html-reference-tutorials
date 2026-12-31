@@ -23,10 +23,6 @@ title: كيفية إضافة عنصر فرعي في DOM جافا – دليل As
 url: /ar/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إلحاق عنصر فرعي في DOM باستخدام Java – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا **كيفية إلحاق عنصر فرعي** إلى مستند HTML باستخدام Java؟ ربما نظرت إلى صفحة ثابتة وفكرت، “أحتاج إلى حقن `<div>` جديد دون إعادة كتابة الملف بالكامل.” حسنًا، لست وحدك. في هذا الدرس سنستعرض سيناريو واقعي حيث **نضيف عنصر div**، نعدّل محتواه باستخدام **set inner html**، نعيّن له **set element class**، وحتى **نزيل العنصر بواسطة المعرف** عندما لا يكون مطلوبًا بعد الآن.
@@ -166,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## نظرة بصرية عامة
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="مثال على كيفية إلحاق عنصر فرعي"}
-
 الرسم التوضيحي أعلاه يربط كل جزء من الشيفرة بشجرة DOM الناتجة، مما يسهل رؤية أين تُدرج العقد، أو تُستبدل، أو تُزال.
 
 ## أسئلة شائعة وحالات حافة
@@ -208,8 +202,3 @@ public class DomManipulationTutorial {
 ---
 
 برمجة سعيدة! لا تتردد في ترك تعليق إذا واجهت مشكلة، أو مشاركة كيف خصصت المثال لمشاريعك الخاصة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

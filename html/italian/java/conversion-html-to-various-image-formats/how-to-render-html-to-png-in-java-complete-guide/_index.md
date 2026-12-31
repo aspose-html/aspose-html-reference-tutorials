@@ -24,10 +24,6 @@ title: Come convertire HTML in PNG in Java – Guida completa
 url: /it/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rendere HTML in PNG in Java – Guida completa
 
 Ti sei mai chiesto **come rendere HTML** direttamente in un file immagine senza aprire un browser? Forse ti serve una miniatura per un'email, o uno snapshot veloce di un report dinamico. In ogni caso, il problema è lo stesso: hai del markup, possibilmente con CSS Grid, e vuoi un PNG che abbia esattamente l'aspetto di quello che il browser mostrerebbe.
@@ -145,8 +141,6 @@ Dietro le quinte Aspose.HTML analizza il markup, costruisce un DOM, applica il C
 ## Passo 5: Verificare il risultato (Cosa aspettarsi)
 
 Esegui il programma dal tuo IDE o via `java -cp ...` e apri `output/cssGrid.png`. Dovresti vedere un rettangolo di 400 × 200 px con due celle colorate etichettate “A” e “B”, separate da uno spazio di 10 pixel, tutte bordate da una linea scura.
-
-![come rendere html in PNG esempio](https://example.com/assets/cssGrid.png "Risultato del rendering di HTML in PNG usando Aspose.HTML")
 
 *Testo alternativo:* **come rendere html** esempio che mostra un CSS Grid renderizzato come PNG.
 
@@ -268,8 +262,3 @@ Abbiamo percorso insieme **come rendere HTML** in un'immagine PNG in Java usando
 Pronto per la prossima sfida? Prova a renderizzare un documento HTML multi‑pagina in una serie di PNG, o sperimenta l'output PDF sostituendo `SaveFormat.PNG` con `SaveFormat.PDF`. La stessa API rende tutto semplice.
 
 Se questa guida ti è stata utile, condividila, lascia un commento con il tuo caso d'uso, o esplora le altre funzionalità di Aspose per l'elaborazione HTML, come la conversione in PDF e la manipolazione del DOM. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

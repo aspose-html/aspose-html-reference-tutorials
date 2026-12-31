@@ -64,10 +64,6 @@ title: Aspose HTML Converter を使用して Python で HTML を PDF に変換�
 url: /ja/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で Aspose HTML Converter を使用して HTML を PDF に変換する
 
 HTML を **PDF に変換**したい場合、このガイドでは Aspose.HTML Python ライブラリを使った具体的な手順を示します。ユーザーが投稿したページを印刷可能な PDF に変換するウェブサービスを構築する場合や、レポート生成を自動化する場合でも、以下の手順で即座に実行可能なソリューションが得られます。
@@ -84,7 +80,7 @@ HTML に加えて、Aspose.HTML は電子書籍フォーマットも扱えるた
 * 変換したいサンプルの HTML または EPUB ファイル。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 依存関係を分離するために、仮想環境内でパッケージをインストールしてください。
@@ -150,8 +146,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 ### 期待される出力
 
 スクリプト実行後、`output.pdf` には `input.html` の忠実な再現が格納されます。任意の PDF ビューアで開き、フォント、画像、改ページが元のウェブページと一致していることを確認してください。
-
-![Conversion diagram](https://example.com/conversion-diagram.png "Diagram showing conversion of HTML and EPUB files to PDF using Aspose HTML Converter")
 
 *(画像の代替テキスト: Aspose HTML Converter を使用して HTML および EPUB ファイルを PDF に変換する図)*
 
@@ -336,8 +330,3 @@ python convert_demo.py
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

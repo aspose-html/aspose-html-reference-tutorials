@@ -25,10 +25,6 @@ title: Cara melakukan query HTML di Java – Pilih elemen, filter berdasarkan at
 url: /id/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan query HTML di Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara melakukan query HTML** ketika Anda perlu mengambil data dari halaman statis? Mungkin Anda sedang membangun alat pemantauan harga atau meng-scrape daftar produk untuk sebuah katalog. Dalam kedua kasus, Anda akan segera menyadari bahwa memilih node yang tepat dan mengekstrak teksnya adalah inti dari pekerjaan.  
@@ -201,8 +197,3 @@ Jalankan kode tersebut, sesuaikan selector agar cocok dengan markup Anda, dan sa
 ![contoh cara query html](/images/query-html-example.png "contoh cara query html")
 
 *Gambar menunjukkan output konsol dari program, menggambarkan judul produk dan harga yang diekstrak.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

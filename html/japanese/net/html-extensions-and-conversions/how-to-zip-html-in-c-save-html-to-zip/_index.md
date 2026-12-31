@@ -23,10 +23,6 @@ title: C#でHTMLをZIPに圧縮する方法 – HTMLをZIPに保存
 url: /ja/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を Zip に圧縮する方法 – HTML を Zip に保存
 
 C# で HTML を Zip に圧縮することは、オフラインで利用できるように Web ページをパッケージ化したいときに一般的に必要とされます。単一ページとその画像をまとめる場合でも、サイト全体をエクスポートする場合でも、**HTML を Zip に保存**することで、すべてが整頓され持ち運びやすくなります。このチュートリアルでは、HTML マークアップを Zip に圧縮するだけでなく、参照されているすべてのリソースを直接アーカイブにストリームする、完全に実行可能なソリューションを順を追って解説します。
@@ -221,8 +217,3 @@ image.png
 ファイルを解凍し、ブラウザーで `index.html` を開くと、相対パスが保持されているため画像が正しく表示されます。
 
 ## Frequently Asked
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML से PDF बनाएं – C# चरण-दर-चरण मा�
 url: /hi/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाएं – C# चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **HTML से PDF बनाना** पड़ा है लेकिन आप यह नहीं जानते थे कि कौन सी लाइब्रेरी आपको स्पष्ट टाइपोग्राफी और पृष्ठ आयामों पर पूर्ण नियंत्रण देगी? आप अकेले नहीं हैं। कई वेब‑से‑डॉक्यूमेंट पाइपलाइन में सबसे बड़ी समस्या यह है कि रेंडर किया गया PDF ब्राउज़र व्यू जैसा बिल्कुल दिखे—विशेषकर लिनक्स पर जहाँ हिन्टिंग टेक्स्ट की स्पष्टता को बना या बिगाड़ सकता है।
@@ -187,8 +183,3 @@ namespace HtmlToPdfDemo
 कोई नया ट्विस्ट आज़माना चाहते हैं? टिप्पणी में साझा करें, या नीचे दिए गए GitHub गिस्ट पर पुल‑रिक्वेस्ट खोलें। Happy coding, और उन स्पष्ट PDFs का आनंद लें!  
 
 ![HTML से PDF बनाने का उदाहरण](image.png "HTML से PDF – रेंडर किया गया आउटपुट")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

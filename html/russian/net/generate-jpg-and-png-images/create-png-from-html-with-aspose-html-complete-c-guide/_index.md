@@ -58,10 +58,6 @@ title: Создание PNG из HTML с помощью Aspose.Html – Пол�
 url: /ru/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из HTML с Aspose.Html – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом, как **создать PNG из HTML** без борьбы с десятками инструментов командной строки? Вы не одиноки. Многие разработчики нуждаются в преобразовании динамических веб‑фрагментов в чёткие PNG‑изображения для отчётов, электронных писем или миниатюр, и им нужен надёжный программный способ сделать это. В этом руководстве мы будем рендерить HTML в PNG, сохранять HTML как PNG и даже **объединять стили шрифтов** (курсив + жирный) в одном чистом решении на C#.
@@ -270,8 +266,3 @@ htmlDoc.Save(outputPath, new JpegSaveOptions(imageOptions) { Quality = 90 });
 - [Как отрендерить HTML в PNG с Aspose – Полное руководство](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Как отрендерить HTML как PNG – Полное руководство на C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Создание PNG из HTML – Полное руководство по рендерингу на C#](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

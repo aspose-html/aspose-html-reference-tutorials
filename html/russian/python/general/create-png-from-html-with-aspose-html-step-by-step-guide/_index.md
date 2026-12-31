@@ -59,10 +59,6 @@ title: Создание PNG из HTML с помощью Aspose.HTML – пош�
 url: /ru/python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из HTML с помощью Aspose.HTML – Пошаговое руководство
 
 Когда‑нибудь вам нужно было **создать PNG из HTML**, но вы не были уверены, какая библиотека даст вам пиксель‑совершенные результаты? Вы не одиноки. Во многих проектах веб‑автоматизации преобразование стилизованной страницы в изображение высокого разрешения — ежедневная задача, и правильное выполнение с первого раза экономит часы отладки.
@@ -96,7 +92,7 @@ url: /ru/python/general/create-png-from-html-with-aspose-html-step-by-step-guide
 Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Если вы находитесь за корпоративным прокси, добавьте `--proxy http://your-proxy:port` к команде.
@@ -290,14 +286,8 @@ if __name__ == "__main__":
 
 ![пример создания png из html](/images/create-png-from-html.png "Illustration of a PNG generated from HTML using Aspose.HTML")
 
-
 ## Похожие руководства
 
 - [Как использовать Aspose для рендеринга HTML в PNG – Пошаговое руководство](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Как конвертировать HTML в JPEG с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

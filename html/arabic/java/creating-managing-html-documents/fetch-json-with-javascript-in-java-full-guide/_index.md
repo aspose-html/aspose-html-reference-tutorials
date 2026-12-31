@@ -27,10 +27,6 @@ title: جلب JSON باستخدام JavaScript في Java – دليل كامل
 url: /ar/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جلب JSON باستخدام JavaScript في Java – دليل كامل
 
 هل احتجت يوماً إلى **fetch json with javascript** أثناء تشغيله داخل تطبيق Java؟ لست وحدك. في العديد من سيناريوهات التكامل تريد سحب البيانات عن بُعد، السماح لسكريبت بمعالجتها، ثم التقاط الـHTML المُعرض — كل ذلك دون تشغيل متصفح.  
@@ -218,8 +214,3 @@ public class JsAsyncExample {
 - [إنشاء مستندات HTML بشكل غير متزامن في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [معالجة أحداث تحميل المستند في Aspose.HTML لـ Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [إنشاء بيئة sandbox لـ HTML في Java – دليل خطوة بخطوة](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

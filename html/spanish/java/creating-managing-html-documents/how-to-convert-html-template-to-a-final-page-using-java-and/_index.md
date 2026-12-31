@@ -61,10 +61,6 @@ title: Cómo convertir una plantilla HTML en una página final usando Java y Asp
 url: /es/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir plantilla HTML con Java – guía completa de programación
 
 Si necesitas **convertir plantilla HTML** a una página lista para usar, esta guía te muestra exactamente cómo. Verás cómo cargar datos JSON en Java, combinarlos con un archivo HTML y, finalmente, **guardar el archivo HTML convertido** en disco. El enfoque funciona para cuerpos de correo electrónico, informes o cualquier contenido web dinámico que generes al vuelo.
@@ -277,8 +273,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cómo convertir HTML a MHTML con Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Cómo usar Aspose – Conversión por lotes de HTML a PDF en Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

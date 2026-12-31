@@ -24,10 +24,6 @@ title: Maak PNG van HTML – Stapsgewijze gids voor C#‑ontwikkelaars
 url: /nl/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PNG van HTML – Complete C# Rendering Tutorial
 
 Heb je ooit **PNG van HTML maken** moeten, maar wist je niet welke bibliotheek je scherpe, anti‑aliased resultaten geeft? Je bent niet de enige. In veel web‑naar‑afbeelding pipelines is het grootste pijnpunt het krijgen van tekst en grafische elementen die net zo scherp zijn als in de browser.  
@@ -233,8 +229,3 @@ Je hebt nu een solide, end‑to‑end oplossing om **PNG van HTML maken** te geb
 Vanaf hier kun je experimenteren met hogere DPI, transparante achtergronden, of batch‑verwerking van tientallen HTML‑fragmenten. Hetzelfde patroon geldt of je nu een thumbnail‑service, een PDF‑generatie‑pipeline, of een statische site‑preview‑tool bouwt.
 
 Veel renderplezier, en laat gerust een reactie achter als je ergens tegenaan loopt! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

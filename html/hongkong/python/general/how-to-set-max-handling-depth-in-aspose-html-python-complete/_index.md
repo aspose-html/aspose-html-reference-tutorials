@@ -54,10 +54,6 @@ title: 如何在 Aspose.HTML Python 中設定 max_handling_depth – 完整指�
 url: /zh-hant/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML Python 中設定 max_handling_depth – 完整指南
 
 有沒有想過在使用 Aspose.HTML 於 Python 載入巨大的 HTML 檔案時，**如何設定 max_handling_depth**？你並非唯一有此疑問的人。大型頁面可能包含深度嵌套的資源——例如無盡的 iframe、樣式匯入或腳本產生的片段——這些都可能導致解析器無限循環或佔用過多記憶體。
@@ -76,7 +72,7 @@ url: /zh-hant/python/general/how-to-set-max-handling-depth-in-aspose-html-python
 ## 前置條件
 
 1. 在機器上安裝 Python 3.8 或更新版本。  
-2. 安裝 Aspose.HTML for Python via .NET 套件（`aspose-html`），使用指令 `pip install aspose-html`。  
+2. 安裝 Aspose.HTML for Python via .NET 套件（`aspose-html`），使用指令 `pip install aspose-html-net`。  
 3. 準備一個範例 HTML 檔案（例如 `big_page.html`），其中包含你想要控制的嵌套資源。
 
 如果你已具備上述條件，太好了——讓我們開始吧。
@@ -264,8 +260,3 @@ Depth limit applied: 3
 - [Aspose.HTML for Java 的訊息處理與網路功能](/html/english/java/message-handling-networking/)
 - [如何在 Aspose.HTML for Java 中新增處理器](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Aspose.HTML for Java 的資料處理與串流管理](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

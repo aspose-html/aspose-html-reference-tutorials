@@ -13,10 +13,6 @@ url: /el/java/creating-managing-html-documents/create-empty-html-documents/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κενής html java χρησιμοποιώντας το Aspose.HTML
 
 ## Εισαγωγή
@@ -98,10 +94,3 @@ try {
 **Τελευταία ενημέρωση:** 2026-04-03  
 **Δοκιμή με:** Aspose.HTML for Java 23.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

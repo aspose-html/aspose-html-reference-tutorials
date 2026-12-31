@@ -70,10 +70,6 @@ title: Cách chạy scripts – thực thi JavaScript & trích xuất dữ liệ
 url: /vi/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy script – thực thi JavaScript & trích xuất dữ liệu
 
 Nếu bạn cần **how to run scripts** được nhúng trong một trang HTML từ một ứng dụng Java thuần, bạn đã đến đúng nơi. Nhiều kịch bản web‑scraping hoặc tự động hoá thất bại vì dữ liệu chỉ xuất hiện sau khi JavaScript của trang được thực thi. Trong hướng dẫn này, bạn sẽ học cách **run scripts** hoàn chỉnh, sẵn sàng cho môi trường production, sau đó **get element by id**, và cuối cùng **extract inner text** bằng Aspose.HTML cho Java. Chúng tôi cũng sẽ đề cập đến **how to execute javascript** trong các môi trường khác và tại sao **run javascript in java** có thể là yếu tố quyết định cho tự động hoá không giao diện.
@@ -344,11 +340,3 @@ Bạn giờ đã có một công thức toàn diện, đầu‑cuối cho **how 
 - [Kích hoạt thực thi script trong Java – Hướng dẫn đầy đủ Aspose HTML](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Thực thi Javascript trong Java – Hướng dẫn đầy đủ Aspose HTML](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Chạy Javascript trong HTML với Aspose HTML cho Java – Hướng dẫn đầy đủ](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

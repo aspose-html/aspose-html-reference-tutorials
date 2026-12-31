@@ -53,10 +53,6 @@ title: Создание PDF из HTML в C# – Полное руководст
 url: /ru/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML в C# – Полное руководство по программированию
 
 Ever wondered how to **create PDF from HTML** without wrestling with a dozen command‑line tools? You're not alone. Most developers hit that snag when they need to turn a dynamic web page into a printable report, an invoice, or a downloadable brochure.
@@ -229,8 +225,6 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 
 После запуска примера откройте `output.pdf` в любом просмотрщике PDF. Вы должны увидеть точную визуализацию `input.html` — заголовки, абзацы и изображения (если есть) — все размещённые на страницах A4. Размер файла обычно варьируется от 50 KB для простого текста до нескольких сотен килобайт для страниц с большим количеством изображений.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Скриншот выше показывает простую HTML‑страницу, преобразованную в чистый PDF.*
 
 ## Итоги и дальше
@@ -242,8 +236,3 @@ PdfGenerator.AddPdfPages(pdf, htmlContent, PageSize.A4,
 - [Создание PDF из HTML — пошаговое руководство C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Конвертация HTML в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Создание HTML‑документа со стилизованным текстом и экспорт в PDF — полное руководство](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

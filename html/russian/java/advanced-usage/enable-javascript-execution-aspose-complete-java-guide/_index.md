@@ -54,10 +54,6 @@ title: Включение выполнения JavaScript в Aspose – Пол�
 url: /ru/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение выполнения JavaScript в Aspose – Полное руководство
 
 Включение выполнения JavaScript в Aspose часто является недостающим элементом, когда нужно отрисовать динамический HTML в среде Java. Трудно заставить клиентские скрипты работать внутри **Aspose HTML for Java**? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при переносе веб‑ориентированных процессов в бекенд‑службы. В этом руководстве мы создадим **песочницу JavaScript**, загрузим динамическую страницу и получим окончательную разметку из `HTMLDocument`. К концу вы получите готовый, работающий пример, который можно добавить в любой проект Maven или Gradle.
@@ -225,8 +221,3 @@ Happy coding!
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

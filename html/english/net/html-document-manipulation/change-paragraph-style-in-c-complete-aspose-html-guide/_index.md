@@ -60,10 +60,6 @@ title: Change Paragraph Style in C# – Complete Aspose.HTML Guide
 url: /net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Paragraph Style in C# – Complete Aspose.HTML Guide
 
 Ever needed to **change paragraph style** in a C# application but weren’t sure where to start? You’re not the only one—many developers hit this snag when they first work with Aspose.HTML. The good news is that with a few lines of code you can load HTML from string, retrieve element by id, and **modify HTML element** attributes in a flash.
@@ -261,19 +257,10 @@ Give those a try, and you’ll quickly see how flexible Aspose.HTML can be for a
 
 Happy coding! 🚀
 
-![Styled paragraph example – change paragraph style](https://example.com/images/change-paragraph-style.png "change paragraph style example")
-
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

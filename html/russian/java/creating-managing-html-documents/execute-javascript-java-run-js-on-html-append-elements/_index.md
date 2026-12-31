@@ -23,10 +23,6 @@ title: Выполнить JavaScript Java – Запустить JS в HTML и �
 url: /ru/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить JavaScript Java – Запуск JS в HTML и добавление элементов
 
 Вы когда‑нибудь задумывались, как **execute JavaScript Java** без запуска браузера? Возможно, у вас есть HTML‑отчёт, который нужно подправить «на лету», или вы просто хотите программно добавить тег `<p>` из вашего Java‑бэкенда. Хорошая новость в том, что вам не нужен тяжёлый движок вроде Node.js — Aspose.HTML предоставляет лёгкий `ScriptEngine`, который выполняет JavaScript непосредственно над `HTMLDocument`.  
@@ -199,8 +195,6 @@ try {
 
 ## Визуальный обзор
 
-![Схема рабочего процесса Execute JavaScript Java](https://example.com/execute-js-java.png "Схема Execute JavaScript Java, показывающая загрузку документа → движок скриптов → модификацию DOM → вывод")
-
 *Текст alt изображения:* *схема execute javascript java, иллюстрирующая шаги запуска JavaScript в HTML и добавления элемента в тело.*
 
 ## Заключение
@@ -210,8 +204,3 @@ try {
 Если вы готовы исследовать дальше, попробуйте загрузить удалённый URL, изменить CSS‑классы или даже выполнить полноценный внешний скрипт. Та же последовательность — загрузить → привязать → выполнить → проверить — будет полезна для любой задачи автоматизации, связанной с DOM.  
 
 Есть дополнительные вопросы о **run js from java** или нужна помощь в масштабировании этого подхода? Оставьте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

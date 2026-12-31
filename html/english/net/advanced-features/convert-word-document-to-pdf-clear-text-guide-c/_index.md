@@ -66,10 +66,6 @@ title: Convert Word Document to PDF – Clear Text Guide (C#)
 url: /net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Word Document to PDF – Clear Text Guide (C#)
 
 Ever needed to **convert Word document to PDF** and wondered why the resulting text sometimes looks a bit blurry? You're not alone. In many projects the PDF looks fine on the screen but loses sharpness on high‑DPI monitors or when printed. The good news? A tiny tweak in the rendering options can dramatically improve PDF text clarity.
@@ -235,17 +231,10 @@ What’s next on your PDF journey? Try embedding custom fonts, experiment with i
 
 Got more questions or a tricky scenario? Drop a comment below, and let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

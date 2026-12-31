@@ -66,10 +66,6 @@ url: /zh-hant/java/creating-managing-html-documents/load-html-documents-from-str
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML for Java 從串流載入 HTML 文件
 
 ## 介紹
@@ -173,12 +169,3 @@ A: 如有任何問題，請前往[支援論壇](https://forum.aspose.com/c/html/
 - [從 URL 載入 HTML 文件 (Aspose.HTML for Java)](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [從檔案載入 HTML 文件 (Aspose.HTML for Java)](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [處理文件載入事件 (Aspose.HTML for Java)](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

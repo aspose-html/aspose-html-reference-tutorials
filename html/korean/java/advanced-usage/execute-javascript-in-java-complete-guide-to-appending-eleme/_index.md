@@ -23,10 +23,6 @@ title: Java에서 JavaScript 실행 – Body에 요소 추가하기 완전 가�
 url: /ko/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 실행 – Body에 요소 추가하기 완전 가이드
 
 Java에서 **JavaScript를 실행**하고 싶지만 두 환경을 연결하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 **JavaScript DOM 조작**을 전체 브라우저를 띄우지 않고 수행하려 할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.HTML을 사용하면 스크립트를 실행하고, **요소를 body에 추가**하고, 변경된 마크업을 저장할 수 있습니다—모두 순수 Java 코드만으로 가능합니다.
@@ -199,8 +195,3 @@ Document saved.
 ---
 
 *Happy coding! 궁금한 점이 있거나 예제를 확장한 사례가 있다면 언제든 댓글로 알려 주세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

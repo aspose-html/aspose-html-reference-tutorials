@@ -47,10 +47,6 @@ title: JavaScript'i sandbox'a alma – Tam Aspose.HTML rehberi
 url: /tr/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript'i sandbox'lamak – tam Aspose.HTML rehberi
 
 Sisteminizde kötü niyetli betiklerin delik açmasını önlemek için **JavaScript'i nasıl sandbox'layacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok web‑otomasyon veya HTML‑işleme hattında bir sayfanın kendi betiklerini çalıştırmasına izin vermeniz gerekir, ancak bu betiklerin sınırlı kalmasını da sağlamalısınız—ağ çağrıları olmamalı, sonsuz döngüler olmamalı ve ekran boyutu sürprizleri olmamalı. Bu öğretici tam da bunu gösteriyor ve ayrıca **sandbox içinde JavaScript'i nasıl çalıştıracağınız** sorusuna da Aspose.HTML kütüphanesini Java için kullanarak yanıt veriyor.
@@ -92,7 +88,6 @@ Bu rehber için harici derleme araçları gerekmez; düz bir `javac` / `java
 `HtmlLoadOptions` bir HTML belgesi yüklenirken kullanılan ayarları saklayan bir sınıftır.  
 `setScreenWidth` ve `setScreenHeight` metodları, sandbox'lanmış sayfa için görünüm alanı boyutlarını belirler.  
 `Sandbox` sınıfı, Aspose.HTML'in JavaScript'i izole eden, zamanlayıcıları sınırlayan ve dış kaynakları engelleyen güvenlik konteyneridir.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -114,19 +109,16 @@ public class SandboxJsDemo {
         // ③ Sandbox'ı yükleme seçeneklerine ekleyin
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## Adım 2: HTML belgesini sandbox içinde yükleme
 
 Sandbox hazır olduğuna göre HTML dosyanızı yükleyebilirsiniz. Aspose.HTML işaretlemi ayrıştırır, hafif bir JavaScript motoru başlatır ve betikleri sandbox kurallarına uygun şekilde çalıştırır.
 
 `HTMLDocument` bellek içindeki bir HTML belgesini temsil eder ve DOM API'si üzerinden manipüle edilebilir.  
-```text
 ```java
         // ④ Sandbox yapılandırmasıyla HTML dosyasını yükleyin
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## Adım 3: İşlenmiş DOM ile etkileşim
@@ -134,20 +126,16 @@ Sandbox hazır olduğuna göre HTML dosyanızı yükleyebilirsiniz. Aspose.HTML 
 Betikler çalıştıktan sonra DOM, sayfanın yaptığı tüm değişiklikleri yansıtır—başlık güncellemeleri, DOM mutasyonları veya hatta oluşturulan işaretlemeler. Artık belgeyi bir tarayıcıda olduğu gibi sorgulayabilirsiniz.
 
 Sandbox tarafından sunulan `document` nesnesi standart W3C DOM API'sini izler; `getElementById`, `querySelectorAll` ve diğer tanıdık yöntemleri kullanmanıza izin verir.  
-```text
 ```java
         // ⑤ Betik yürütmesinden sonra DOM'a erişin (ör. sayfa başlığını okuyun)
         String title = document.getTitle();
         System.out.println("Betik yürütmesinden sonraki başlık: " + title);
 ```
-```
 
 Tipik çıktı:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Sayfanız diğer öğeleri değiştiriyorsa, `document.getElementById`, `document.querySelectorAll` vb. yöntemlerle güvenli bir şekilde dolaşabilirsiniz; tüm bunlar sandbox içinde izole kalır.
@@ -157,7 +145,6 @@ Sayfanız diğer öğeleri değiştiriyorsa, `document.getElementById`, `documen
 Genellikle dönüştürülmüş işaretlemeyi daha sonra işlemek üzere—örneğin PDF dönüşümü veya SEO analizi için—kaydetmek istersiniz. Aspose.HTML bunu tek bir satırla yapar.
 
 `save` yöntemi, bellek içindeki DOM'u orijinal kodlama ve satır sonlarını koruyarak bir dosyaya yazar.  
-```text
 ```java
         // ⑥ İşlenmiş DOM'u yeni bir dosyaya kaydedin
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -166,7 +153,6 @@ Genellikle dönüştürülmüş işaretlemeyi daha sonra işlemek üzere—örne
     }
 }
 ```
-```
 
 `output.html` dosyasını açtığınızda `input.html` ile aynı yapıyı göreceksiniz, ancak JavaScript kaynaklı değişiklikler zaten uygulanmış olacak. Canlı bir tarayıcıya gerek yok.
 
@@ -174,20 +160,16 @@ Genellikle dönüştürülmüş işaretlemeyi daha sonra işlemek üzere—örne
 
 Sınıfı derleyip çalıştırın:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 İki konsol satırı görmelisiniz:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 `output.html` dosyasını herhangi bir metin düzenleyicide açın; `<title>` etiketinin güncellendiğini ve eklenen `<div>` gibi DOM manipülasyonlarını göreceksiniz.
@@ -203,10 +185,8 @@ Yerel kaynakları (ör. aynı sunucuda depolanan görseller) almanız gerekirken
 Uzun süren betikler hattınızı durdurabilir. Aspose.HTML'in `Sandbox` sınıfı ayrıca bir zaman aşımı ayarlamanıza izin verir:
 
 `setExecutionTimeout` bir betiğin sonlandırılmadan önce çalışabileceği maksimum süreyi (milisaniye cinsinden) belirler.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milisaniye
-```
 ```
 
 Zaman aşımı dolduğunda motor betiği durdurur ve bir `TimeoutException` fırlatır. Bu istisnayı yakalayarak kaydedebilir veya sorunsuz bir geri dönüş yapabilirsiniz.
@@ -260,8 +240,3 @@ Sonraki adımlar? Sandbox‑işlenmiş HTML'i Aspose.PDF ile PDF'e dönüştürm
 - [Java'da HTML için Sandbox Oluşturma Adım Adım Kılavuzu](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Java'da Script Çalıştırmayı Etkinleştirme – Tam Aspose HTML Rehberi](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java'da JavaScript Çalıştırma – Tam Kılavuz](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ url: /nl/java/mutation-observers-handlers/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe DOM te monitoren met Mutation Observers en Handlers in Aspose.HTML voor Java
 
 ## Inleiding
@@ -111,19 +107,12 @@ A: Aspose.HTML kan bestanden tot 500 MB aan, waarbij wijzigingen worden gestre
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-07-04  
+**Getest met:** Aspose.HTML for Java 24.10  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 
 - [Element toevoegen aan body met Aspose.HTML voor Java met een DOM Mutation Observer](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Geavanceerde Mutation Observer met Aspose.HTML voor Java](/html/java/mutation-observers-handlers/mutation-observer/)
 - [Credential Handler gebruiken in Aspose.HTML voor Java](/html/java/mutation-observers-handlers/credential-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

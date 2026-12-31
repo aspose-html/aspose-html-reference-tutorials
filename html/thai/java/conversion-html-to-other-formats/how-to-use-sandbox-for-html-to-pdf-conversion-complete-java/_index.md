@@ -52,10 +52,6 @@ title: วิธีใช้ sandbox สำหรับการแปลง HTM
 url: /th/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ sandbox สำหรับการแปลง HTML‑to‑PDF – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีใช้ sandbox** เมื่อคุณต้องการแปลงหน้าเว็บเป็น PDF โดยไม่ให้แอปพลิเคชันหลักของคุณเสี่ยงต่อสคริปต์อันตรายหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อต้อง **แปลง HTML เป็น PDF** และกังวลเกี่ยวกับ JavaScript ที่เป็นอันตรายหรือการเรียกเครือข่ายที่ไม่คาดคิด  
@@ -155,7 +151,6 @@ Conversion.convert(
 
 เมื่อโปรแกรมทำงานเสร็จ คุณจะพบ `responsive.pdf` ในโฟลเดอร์ `output`. เปิดด้วยโปรแกรมดู PDF ใดก็ได้ คุณควรเห็นเลย์เอาต์ของ `responsive.html` ที่เรนเดอร์บนหน้าจอเสมือน 1280 × 800 พร้อมค่า DPI สูง 2.0. ภาพ, ฟอนต์, และ media queries ของ CSS ควรเคารพ **ขนาด viewport** และ **user‑agent แบบกำหนดเอง** ที่เราตั้งไว้ก่อนหน้านี้
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")  
 *ข้อความแทนภาพ:* วิธีใช้ sandbox – แผนผังการทำงานของ sandbox
 
 ## ขั้นตอนที่ 5 – ตัวอย่างเต็มที่ทำงานได้
@@ -238,8 +233,3 @@ public class SandboxExample {
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

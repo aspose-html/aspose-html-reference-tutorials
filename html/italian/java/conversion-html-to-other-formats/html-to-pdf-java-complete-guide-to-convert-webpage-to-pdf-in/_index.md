@@ -46,10 +46,6 @@ title: 'html to pdf java: Guida completa per convertire una pagina web in PDF in
 url: /it/java/conversion-html-to-other-formats/html-to-pdf-java-complete-guide-to-convert-webpage-to-pdf-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – Converti una pagina web in PDF in una riga
 
 Ti sei mai chiesto come fare **html to pdf java** senza scrivere decine di righe di codice boilerplate? Non sei il solo. Che tu debba archiviare una pagina di marketing, automatizzare la generazione di fatture, o semplicemente offrire agli utenti una versione scaricabile di un report, trasformare un file HTML in PDF è una necessità comune.
@@ -66,8 +62,6 @@ In questa guida percorreremo una soluzione **convert webpage to pdf** concisa e 
 Non è richiesta alcuna esperienza pregressa con Aspose—basta un IDE Java di base e un po' di curiosità.
 
 ---
-
-![Diagram of html to pdf java conversion flow](image-placeholder.png "html to pdf java conversion flow")
 
 *Alt text: diagram illustrating the html to pdf java conversion process from source HTML file to generated PDF document.*
 
@@ -272,8 +266,3 @@ Provalo, modifica lo stile e lascia che la libreria gestisca il lavoro pesante.
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

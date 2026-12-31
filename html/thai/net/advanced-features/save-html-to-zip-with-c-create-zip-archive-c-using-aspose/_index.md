@@ -54,10 +54,6 @@ title: บันทึก HTML เป็น ZIP ด้วย C# – สร้า
 url: /th/net/advanced-features/save-html-to-zip-with-c-create-zip-archive-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น ZIP ด้วย C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัยไหมว่า **บันทึก html เป็น zip** โดยตรงจากแอปพลิเคชัน .NET ทำได้อย่างไร? บางทีคุณอาจกำลังสร้างเครื่องมือรายงานที่ต้องการบรรจุหน้า HTML พร้อมกับรูปภาพ, CSS, และ JavaScript ไว้ในแพ็กเกจเดียวที่ดาวน์โหลดได้ ข่าวดีคือ ไม่ยากอย่างที่คิด—โดยเฉพาะเมื่อคุณใช้ Aspose.HTML ร่วมด้วย
@@ -309,21 +305,12 @@ var entry = _zip.CreateEntry($"assets/{info.ResourceName}");
 
 ลองใช้งาน ปรับชื่อรายการ หรือเพิ่มการเข้ารหัส—ฟีเจอร์ต่อไปของคุณอยู่แค่ไม่กี่บรรทัดเท่านั้น มีคำถามหรือกรณีการใช้งานที่เจ๋งบ้างไหม? แคะแสดงความคิดเห็น แล้วเราจะคุยต่อกันต่อไป ขอให้สนุกกับการเขียนโค้ด!  
 
-
-
 ![Diagram showing HTML document flow into a ZIP archive using a custom resource handler – save html to zip](/images/save-html-to-zip-diagram.png)
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

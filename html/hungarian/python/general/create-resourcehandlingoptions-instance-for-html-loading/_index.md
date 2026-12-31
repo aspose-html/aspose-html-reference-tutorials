@@ -31,10 +31,6 @@ title: ResourceHandlingOptions példány létrehozása HTML betöltéshez
 url: /hu/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ResourceHandlingOptions példány létrehozása HTML betöltéshez
 
 Gondolkodtál már azon, hogyan **hozd létre a ResourceHandlingOptions példányt**, hogy egy hatalmas HTML‑oldal ne terhelje le a parser‑t? Nem vagy egyedül – a nagy dokumentumok beágyazott szkriptekkel, keretekkel vagy include‑okkal gyorsan rémálommá változtathatják az egyszerű kaparást.  
@@ -171,8 +167,3 @@ Ha hasznosnak találtad ezt az útmutatót, oszd meg, csillagozd a repót, vagy 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

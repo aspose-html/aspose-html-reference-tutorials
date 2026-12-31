@@ -23,10 +23,6 @@ title: Java에서 CSS 속성 가져오기 – 요소 배경색 읽기
 url: /ko/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 CSS 속성 가져오기 – 요소 배경색 읽기
 
 Java에서 HTML 파일을 파싱할 때 특정 요소의 **CSS 속성을 가져오는 방법**이 궁금했나요? 웹 스크래퍼, PDF 변환기 등을 만들고 있거나 페이지를 배포하기 전에 스타일 규칙을 확인해야 할 수도 있습니다. 좋은 소식은 브라우저를 띄우거나 직접 파서를 작성할 필요가 없다는 것입니다—Aspose.HTML for Java가 모든 작업을 대신해 줍니다.
@@ -252,8 +248,3 @@ A: Aspose.HTML는 속도에 최적화되어 있지만, 메가바이트 규모의
 우리는 특정 요소에 대한 **CSS 속성 가져오기**를 다루었고, **load html document java** 를 시연했으며, **read element background color** 를 보여주고, `rgb` 와 16진수 형식 모두에서 **extract background-color java** 를 수행했습니다. 이 지식을 통해 스타일을 자신 있게 검사하고, 디자인 구현을 검증하며, CSS 값을 하위 처리 파이프라인에 전달할 수 있습니다.
 
 예제에 변형이 필요하신가요? 예를 들어 단락의 `color` 나 버튼의 `border` 를 가져와야 할 수도 있습니다. 댓글을 남겨 주세요, 계속 이야기를 이어갑시다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

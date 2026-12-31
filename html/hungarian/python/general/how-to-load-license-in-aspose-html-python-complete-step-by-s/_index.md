@@ -44,10 +44,6 @@ title: Hogyan töltsük be a licencet az Aspose.HTML Pythonban – Teljes lépé
 url: /hu/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan töltsük be a licencet az Aspose.HTML Pythonban – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál **hogyan töltsük be a licencet** az Aspose.HTML for Pythonban anélkül, hogy végtelen dokumentációt kellene átböngészni? Nem vagy egyedül. Sok projektben a licencelés lépése egy fekete dobozként jelenik meg, de ha egyszer megérted, a kódod teljes mértékben ki tudja használni az Aspose erőteljes HTML‑to‑PDF, képkonvertálási és renderelési funkcióit.
@@ -60,7 +56,7 @@ Ebben az útmutatóban végigvezetünk a **licenc betöltésének** folyamatán 
 
 ## Amit szükséged lesz
 
-- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** telepítve (`pip install aspose-html-net`).  
 - Egy érvényes **Aspose.HTML licencfájl** (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (ugyanaz a verzió, amit a projektedben használsz).  
 - Hozzáférés a környezeti változók beállításához az operációs rendszereden (Windows, macOS vagy Linux).  
@@ -236,14 +232,8 @@ Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és jó kódolást
 
 ![how to load license in Aspose.HTML Python illustration](image.png "how to load license in Aspose.HTML Python example")
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

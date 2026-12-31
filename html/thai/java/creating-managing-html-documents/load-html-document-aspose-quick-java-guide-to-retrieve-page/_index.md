@@ -23,10 +23,6 @@ title: โหลดเอกสาร HTML ด้วย Aspose – คู่ม�
 url: /th/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดเอกสาร HTML ด้วย Aspose – คู่มือ Java สำหรับการดึงชื่อหน้า
 
 เคยต้องการ **load html document aspose** ในแอป Java แต่ไม่แน่ใจว่าสคริปต์ที่ฝังอยู่จะทำงานหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพบว่าการอ่านไฟล์ HTML อย่างเดียวไม่ได้ทำให้ JavaScript ทำงาน ทำให้ DOM อยู่ในสถานะที่ยังไม่สมบูรณ์  
@@ -199,8 +195,3 @@ System.out.println("Heading: " + heading);
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองโหลดหน้าที่ดึงข้อมูลจาก API, หรือทดลองใช้ `document.querySelectorAll` เพื่อเก็บรายการอิลิเมนต์ต่าง ๆ รูปแบบเดียวกันนี้ใช้ได้—โหลด, ให้ Aspose ทำงาน, แล้วอ่านผลลัพธ์  
 
 ขอให้เขียนโค้ดสนุกนะครับ, และอย่าลังเลที่จะคอมเมนต์หากเจอปัญหา ความคิดเห็นของคุณช่วยให้คู่มือนี้สดใหม่และเป็นประโยชน์ต่อชุมชนทั้งหมด!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: How to embed images when converting HTML to Markdown in Python
 url: /python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed images when converting HTML to Markdown in Python
 
 If you need to **how to embed images** during an HTML‑to‑Markdown conversion, this guide gives you a complete, ready‑to‑run solution. Using Aspose.HTML for Python you can embed images as Base‑64 strings so the resulting Markdown file contains the images inline. This eliminates broken links and makes the document portable.
@@ -82,7 +78,7 @@ Before you start, make sure you have:
 
 * Python 3.8 or newer installed.  
 * A valid Aspose.HTML for Python license (the free trial works for evaluation).  
-* `pip install aspose-html` executed in your virtual environment.  
+* `pip install aspose-html-net` executed in your virtual environment.  
 * An HTML file (`input.html`) that references local or remote images.
 
 If any of these items are missing, install them now to avoid runtime errors.
@@ -209,17 +205,10 @@ The result is **markdown with embedded images** that can be shared without worry
 
 Feel free to adapt the script to your own project requirements, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

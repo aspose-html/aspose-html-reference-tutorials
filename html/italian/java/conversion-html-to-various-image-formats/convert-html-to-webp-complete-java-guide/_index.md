@@ -21,10 +21,6 @@ title: Converti HTML in WebP – Guida completa a Java
 url: /it/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti HTML in WebP – Guida Completa per Java
 
 Hai mai avuto bisogno di **convertire HTML in WebP** ma non sapevi da dove cominciare? Non sei solo; molti sviluppatori si trovano nella stessa situazione quando vogliono un'immagine leggera, pronta per il browser, direttamente da una pagina HTML. La buona notizia è che con Aspose.HTML for Java puoi **salvare HTML come WebP**, regolare il livello di compressione e ottenere un file pronto per la produzione con poche righe di codice.
@@ -203,8 +199,3 @@ Abbiamo appena coperto tutto ciò di cui hai bisogno per **convertire HTML in We
 Qual è il prossimo passo? Prova a sperimentare con diverse dimensioni del viewport, esplora WebP lossless impostando `options.setLossless(true)`, o integra il convertitore in una pipeline CI/CD in modo che ogni modifica HTML generi automaticamente un asset WebP ottimizzato. Le possibilità sono infinite, e il codice che hai appena scritto è una solida base per qualsiasi workflow di elaborazione immagini.
 
 Buon coding, e che i tuoi file WebP rimangano nitidi e leggeri!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

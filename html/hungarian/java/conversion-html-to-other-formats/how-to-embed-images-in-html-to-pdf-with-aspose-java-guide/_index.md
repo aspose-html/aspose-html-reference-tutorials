@@ -24,10 +24,6 @@ title: Hogyan ágyazzunk be képeket HTML‑ből PDF‑be az Aspose segítségé
 url: /hu/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # képek beágyazása HTML-ből PDF-be Aspose – Java útmutató
 
 Valaha is elgondolkodtál **arról, hogyan lehet képeket beágyazni**, amikor HTML‑t PDF‑be konvertálsz Java‑ban? Nem vagy egyedül. Sok fejlesztő akad el, amikor a HTML olyan képekre hivatkozik, amelyek a JAR‑ban vagy egy privát szerveren vannak, és a konverzió üres helyőrzőkkel végződik. A jó hír? Az Aspose HTML for Java lehetővé teszi egy **egyedi erőforráskezelő** csatlakoztatását, így minden kép, CSS vagy script pontosan úgy oldható fel, ahogy szükséges.
@@ -271,10 +267,3 @@ Ha már magabiztos vagy ezzel a beállítással, a következő logikus lépések
 Boldog kódolást, és legyenek a PDF‑jeid mindig úgy, ahogy megtervezted!
 
 ---  
-
-![képek beágyazásának példája](placeholder.png "képek beágyazása PDF konverzió során")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

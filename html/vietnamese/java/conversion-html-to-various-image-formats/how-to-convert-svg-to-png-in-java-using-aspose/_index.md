@@ -52,10 +52,6 @@ title: Cách chuyển đổi SVG sang PNG trong Java bằng Aspose
 url: /vi/java/conversion-html-to-various-image-formats/how-to-convert-svg-to-png-in-java-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi SVG sang PNG trong Java bằng Aspose
 
 Nếu bạn cần **convert SVG to PNG** trong Java, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.HTML. Việc xuất SVG dưới dạng PNG rất đơn giản khi bạn làm theo các bước dưới đây.
@@ -187,7 +183,6 @@ Tiếp theo, khám phá các kịch bản chuyển đổi khác của Aspose nh�
 
 ---
 
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -195,8 +190,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to PNG in Java – Batch Conversion Guide](/html/english/java/conversion-html-to-various-image-formats/convert-svg-to-png-in-java-batch-conversion-guide/)
 - [Convert SVG to PNG in Python using Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

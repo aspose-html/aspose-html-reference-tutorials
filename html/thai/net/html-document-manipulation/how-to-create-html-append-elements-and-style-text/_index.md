@@ -22,10 +22,6 @@ title: วิธีสร้าง HTML – เพิ่มองค์ประ
 url: /th/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง HTML – เพิ่มองค์ประกอบและจัดรูปแบบข้อความ
 
 เคยสงสัย **วิธีสร้าง HTML** จาก C# โดยไม่ต้องใช้ string builder หรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายสถานการณ์เช่นการทำเว็บ‑ออโตเมชันหรือการสร้างอีเมล คุณต้องการวิธีที่สะอาดและอิง DOM ที่ให้คุณเพิ่มองค์ประกอบลงใน body, จัดรูปแบบมัน, และรักษาความปลอดภัยของประเภททั้งหมด  
@@ -218,8 +214,3 @@ If you’re comfortable with this pattern, you can expand it to generate full‑
 - **Export Options:** Feed the `HTMLDocument` directly into Aspose.PDF or Aspose.Words to produce PDFs or DOCX files without an intermediate string.
 
 Feel free to experiment, break things, and then fix them—that’s the fastest way to internalize DOM programming in C#. Got questions or a different use‑case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

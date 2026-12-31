@@ -52,10 +52,6 @@ title: HTML को Markdown में परिवर्तित करें �
 url: /hi/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में बदलें – एसेट लिमिटिंग के साथ पूर्ण गाइड
 
 क्या आपको कभी **HTML को Markdown में बदलने** की जरूरत पड़ी है लेकिन छवियों, स्क्रिप्ट्स, या गहराई‑से‑गहराई एसेट्स से उलझन महसूस हुई? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—स्टैटिक‑साइट जेनरेटर, डॉक्यूमेंटेशन पाइपलाइन, या तेज़ कंटेंट माइग्रेशन—में समृद्ध HTML से साफ़ Markdown प्राप्त करना रोज़ का दर्द बिंदु है।  
@@ -76,7 +72,7 @@ url: /hi/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 
 हम सब कुछ कवर करेंगे जो आपको जानना चाहिए, प्री‑रिक्विज़िट्स से लेकर एज‑केस हैंडलिंग तक:
 
-- **Prerequisites** – Python 3.9+, `pip install aspose-html` (या कोई समान कन्वर्टर)।  
+- **Prerequisites** – Python 3.9+, `pip install aspose-html-net` (या कोई समान कन्वर्टर)।  
 - **Step‑by‑step code** जिसे आप `html_to_md.py` नाम की फ़ाइल में डाल सकते हैं।  
 - **Why each setting matters**—विशेषकर `max_handling_depth` विकल्प जो **एसेट्स को कैसे लिमिट करें** का उत्तर देता है।  
 - **Common pitfalls** जैसे कि गायब फ़ाइलें, असमर्थित टैग्स, या अनजाने में बहुत सारे एसेट्स खींचना।  
@@ -91,7 +87,7 @@ url: /hi/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 HTML दस्तावेज़ को **लोड करने** से पहले, हमें ऐसी लाइब्रेरी चाहिए जो HTML और Markdown दोनों को समझे। इस उदाहरण में **Aspose.HTML for Python via .NET** का उपयोग किया गया है, लेकिन कोई भी लाइब्रेरी जो समान API प्रदान करती है (जैसे `html2text`, `pandoc`) काम करेगी।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** यदि आप शुद्ध‑पायथन समाधान पसंद करते हैं, तो अगले सेक्शनों में इम्पोर्ट स्टेटमेंट्स को `import html2text` से बदल दें। मुख्य अवधारणाएँ समान रहती हैं।
@@ -298,8 +294,3 @@ Python का `os.path` मॉड्यूल इसे एब्स्ट्र
 - [Java के लिए Aspose.HTML में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Java में Markdown से HTML – Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

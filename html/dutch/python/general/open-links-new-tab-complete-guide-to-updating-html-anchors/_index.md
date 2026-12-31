@@ -47,10 +47,6 @@ title: Open links in een nieuw tabblad – Complete gids voor het bijwerken van 
 url: /nl/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open Links New Tab – Complete gids voor het bijwerken van HTML-ankers
 
 Ooit nodig gehad om **open links new tab** op een statische HTML-pagina, maar wist je niet waar te beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan bij het opschonen van legacy-sites of het toevoegen van toegankelijkheidsaanpassingen. In deze tutorial lopen we een praktische oplossing door die **adds target blank**, **changes link target**, en veilig **saves modified html**—alles met een paar regels Python.
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe HTML bewerken met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Hoe CSS toevoegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

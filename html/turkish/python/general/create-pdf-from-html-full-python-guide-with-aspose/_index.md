@@ -31,10 +31,6 @@ title: HTML'den PDF Oluştur – Aspose ile Tam Python Kılavuzu
 url: /tr/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF Oluşturma – Aspose ile Tam Python Rehberi
 
 HTML'den PDF oluşturmak, web‑tarzı içeriğin yazdırılabilir bir belgeye dönüştürülmesi gerektiğinde yaygın bir ihtiyaçtır. Yerel bir HTML dosyası, ham bir HTML dizesi ya da hatta uzak bir sayfa ile çalışıyor olsanız, **Aspose.HTML for Python**, **HTML'yi PDF olarak kaydetmek** için başsız tarayıcılarla uğraşmadan güvenilir bir yol sunar.
@@ -45,7 +41,7 @@ Bu öğreticide bir HTML dosyasını PDF'ye nasıl dönüştüreceğinizi, bir H
 
 - Python 3.8+ (kod 3.10 ve üzeri sürümlerde de çalışır)  
 - Aktif bir Aspose.HTML for Python lisansı veya ücretsiz değerlendirme anahtarı  
-- `pip install aspose-html` ile kütüphaneyi PyPI'dan çekin  
+- `pip install aspose-html-net` ile kütüphaneyi PyPI'dan çekin  
 - Dönüştürmek istediğiniz yerel bir HTML dosyası, bir HTML dizesi veya bir URL  
 
 Hepsi bu kadar—ağır tarayıcılar, Selenium yok, sadece saf Python.
@@ -55,7 +51,7 @@ Hepsi bu kadar—ağır tarayıcılar, Selenium yok, sadece saf Python.
 **HTML'den PDF oluşturmak** için önce kütüphanenin kurulmuş ve içe aktarılmış olması gerekir. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Bir lisans dosyanız varsa, erişilebilir bir yere (örneğin proje kök dizinine) koyun ve erken bir aşamada yükleyin:
@@ -229,8 +225,3 @@ Kapsam dışı bir senaryonuz mu var? Yorum bırakın, birlikte çözelim. İyi 
 - [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML for Java Kullanarak HTML'yi PDF'ye Dönüştürme – Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Rehberi](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

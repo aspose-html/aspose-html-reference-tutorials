@@ -17,10 +17,6 @@ url: /fr/java/configuring-environment/use-message-handlers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion HTML en PNG avec les gestionnaires de messages Aspose.HTML en Java
 
 ## Introduction à la conversion HTML en PNG
@@ -160,10 +156,3 @@ R : Le code fonctionne avec Aspose.HTML for Java 22.10 et versions ultérieu
 **Dernière mise à jour :** 2026-05-04  
 **Testé avec :** Aspose.HTML for Java 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

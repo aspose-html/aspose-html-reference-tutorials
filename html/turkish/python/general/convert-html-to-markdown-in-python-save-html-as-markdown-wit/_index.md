@@ -34,10 +34,6 @@ title: HTML'yi Python'da Markdown'a Dönüştür – Aspose.HTML ile HTML'yi Mar
 url: /tr/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da HTML’yi Markdown’a Dönüştür – Aspose.HTML ile HTML’yi Markdown Olarak Kaydet
 
 Bir Python projesinde **HTML’yi Markdown’a dönüştürmeniz** gerektiğinde, bu kılavuz hazır‑çalışır bir çözüm sunar. Ayrıca **HTML’yi Markdown olarak diske kaydetmeyi** nasıl yapacağınızı da öğreneceksiniz. Örnek, tam özellikli bir Markdown biçimlendiricisi ve dönüşüm süreci üzerinde ince ayar yapma imkanı sağlayan resmi **Aspose.HTML for Python via .NET** kütüphanesini kullanır.
@@ -47,7 +43,7 @@ HTML’yi Markdown’a dönüştürmek, zengin içeriği hafif, sürüm‑kontro
 ## Gereksinimler
 
 - Python 3.8+ (Aspose.HTML paketi desteklenen herhangi bir sürümde çalışır)
-- `aspose.html` kütüphanesi: `pip install aspose-html` ile kurulur
+- `aspose.html` kütüphanesi: `pip install aspose-html-net` ile kurulur
 - Python fonksiyonları ve dosya yolları hakkında temel bilgi
 - (İsteğe bağlı) Bağımlılıkları izole tutmak için bir sanal ortam
 
@@ -165,17 +161,10 @@ Bundan sonra şunları yapabilirsiniz:
 
 `MarkdownFeatures` bayrakları veya biçimlendirici seçenekleriyle denemeler yaparak, aşağı akış araçlarınızın tam olarak ihtiyaç duyduğu Markdown lezzetini elde edin. Kodlamanın tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

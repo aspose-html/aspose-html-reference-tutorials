@@ -91,10 +91,6 @@ url: /vi/java/message-handling-networking/message-handler-pipeline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ ZIP bằng Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -234,20 +230,12 @@ document.renderTo(device);
 ## Kết luận
 Bạn đã biết **cách tạo PDF** từ các kho ZIP bằng Aspose.HTML cho Java, với dịch vụ mạng có thể cấu hình, một handler ZIP tùy chỉnh, và ghi log thời gian yêu cầu chính xác. Pipeline này cung cấp hiệu năng xác định, khả năng mở rộng cho xác thực hoặc cache tùy chỉnh, và chuyển đổi đáng tin cậy các gói HTML thành một PDF duy nhất — hoàn hảo cho báo cáo tự động, lưu trữ hoặc các kịch bản xử lý batch.
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-12  
+**Kiểm tra với:** Aspose.HTML for Java 24.11  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Tạo PDF được mã hóa bằng PdfDevice trong .NET với Aspose.HTML](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [Chuyển đổi HTML sang PDF trong .NET với Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Chuyển đổi SVG sang PDF trong .NET với Aspose.HTML](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Python에서 Aspose.HTML을 사용하여 HTML을 PDF로 변환하는 방�
 url: /ko/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.HTML을 사용해 HTML을 PDF로 변환하는 방법
 
 HTML을 **PDF로 빠르고 안정적으로 변환**해야 할 때, 이 가이드는 Python에서 정확히 어떻게 하는지 보여줍니다. 첫 두 문장을 읽으면 **HTML 문서를 PDF로 변환**하는 간단한 단계를 알 수 있습니다. 보고서 서비스 구축이든 청구서 자동 생성이든, 이 솔루션은 로컬 HTML 파일에 모두 적용됩니다.
@@ -101,7 +97,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *패키지에 네이티브 바이너리가 포함되어 있어 최초 설치 시 몇 초 정도 걸릴 수 있습니다.*  
@@ -180,7 +176,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | 이미지가 표시되지 않음 | 상대 `src` 경로가 작업 폴더 밖을 가리킴 | 절대 경로를 사용하거나 자산을 HTML 파일과 같은 디렉터리로 복사 |
 | CSS 스타일 누락 | 외부 스타일시트 URL이 방화벽에 차단됨 | 스타일시트를 로컬에 다운로드하고 상대 경로로 참조 |
-| Converter가 `ImportError` 발생 | 현재 환경에 Aspose.HTML이 설치되지 않음 | 활성 가상 환경에서 `pip install aspose-html` 재실행 |
+| Converter가 `ImportError` 발생 | 현재 환경에 Aspose.HTML이 설치되지 않음 | 활성 가상 환경에서 `pip install aspose-html-net` 재실행 |
 | PDF 파일 크기가 예상보다 큼 | 임베드된 폰트가 서브셋되지 않음 | 표준 폰트만 필요하면 `options.embed_fonts = False` 설정 |
 
 **프로 팁:** 다수 파일을 배치 변환할 때는 `try / except` 블록으로 변환 호출을 감싸 실패를 로그에 남기고 전체 프로세스가 중단되지 않도록 하세요.
@@ -212,18 +208,10 @@ for html_file in html_files:
 
 다음으로는 **맞춤 헤더/푸터가 포함된 HTML → PDF 변환**, **PDF를 이메일 첨부 파일로 임베드**, 혹은 **Aspose.HTML의 HTML‑to‑DOCX 기능** 등을 살펴보세요. 다양한 CSS 레이아웃, 대용량 데이터 테이블, 동적 차트를 실험해 보며 변환기가 다양한 콘텐츠에서 얼마나 높은 충실도를 유지하는지 확인해 보시기 바랍니다. 즐거운 코딩 되세요!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="HTML을 PDF로 변환 예시"}
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [Aspose.HTML으로 HTML을 PDF로 변환 – 전체 조작 가이드](/html/english/)
 - [Aspose.HTML for Java를 사용한 HTML → PDF 변환](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML으로 .NET에서 HTML을 PDF로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

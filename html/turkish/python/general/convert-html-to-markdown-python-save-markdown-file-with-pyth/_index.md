@@ -46,10 +46,6 @@ title: HTML'yi Markdown'a dönüştür Python – Markdown dosyasını Python il
 url: /tr/python/general/convert-html-to-markdown-python-save-markdown-file-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to markdown python – Full Walkthrough
 
 Hiç **html'i markdown python'a nasıl dönüştüreceğinizi** merak ettiniz mi, saçınızı yolmak istemeden? Tek başınıza değilsiniz. Birçok geliştirici, bir blog gönderisi, bir e‑posta şablonu ya da kazıyan bir sayfa gibi bir HTML parçasını alıp, statik site jeneratörleri veya dokümantasyon hatları için temiz Markdown'a dönüştürmek zorunda kalıyor.  
@@ -61,7 +57,7 @@ Hiç **html'i markdown python'a nasıl dönüştüreceğinizi** merak ettiniz mi
 İlerlemeye başlamadan önce şunların yüklü olduğundan emin olun:
 
 * Python 3.8 veya daha yeni bir sürüm.
-* `aspose-html` paketi (`pip install aspose-html`) – bu, asıl işi yapan kütüphane.
+* `aspose-html` paketi (`pip install aspose-html-net`) – bu, asıl işi yapan kütüphane.
 * Oluşturulan Markdown dosyasının bulunacağı yazılabilir bir klasör (biz buna `YOUR_DIRECTORY` diyeceğiz).
 
 Eğer bunlara sahipseniz, harika—devam edelim.
@@ -138,8 +134,6 @@ This is **bold** text.
 Bu, Aspose.HTML kullanarak **convert html to markdown python** işleminin klasik sonucudur.
 
 ---
-
-![Diagram showing the flow from HTML input to Markdown output – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python example")
 
 *Yukarıdaki illüstrasyon dönüşüm hattını görselleştiriyor.*
 
@@ -255,7 +249,6 @@ Sırada ne var? Dönüştürücüyü bir web kazıyıcıdan canlı HTML alacak �
 
 Sorularınız mı var ya da havalı bir kullanım senaryosu paylaşmak mı istiyorsunuz? Aşağıya yorum bırakın—mutlu kodlamalar!
 
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -263,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

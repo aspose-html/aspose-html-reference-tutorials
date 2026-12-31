@@ -21,10 +21,6 @@ title: Εξαγωγή κειμένου από HTML σε Java – Πλήρης ο
 url: /el/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από HTML σε Java – Πλήρης Οδηγός Προγραμματισμού
 
 Κάποτε χρειάστηκε να **εξάγετε κείμενο από HTML** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας έδινε ένα καθαρό, αξιόπιστο αποτέλεσμα; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές Java ξεκινούν με μια αναζήτηση “extract text from html” και καταλήγουν να παλεύουν με εύθραυστες regexes ή βαριές μηχανές περιήγησης.  
@@ -219,8 +215,3 @@ Products containing "Pro":
 Η εξαγωγή κειμένου από HTML δεν χρειάζεται να είναι κουραστική εργασία. Με το **loading the HTML document Java** μέσω Aspose.HTML και την αξιοποίηση του XPath, αποκτάτε μια σύντομη, συντηρήσιμη λύση που κλιμακώνεται από ένα μικρό απόσπασμα μέχρι εξαγωγή δεδομένων επιπέδου επιχείρησης. Δοκιμάστε το, προσαρμόστε το XPath στο δικό σας markup, και θα δείτε πόσο γρήγορα μπορείτε να μετατρέψετε ακατάστατες ιστοσελίδες σε καθαρά, χρήσιμα δεδομένα.
 
 Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

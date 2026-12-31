@@ -25,10 +25,6 @@ title: Δημιουργία PNG από HTML – Γρήγορη μαζική με
 url: /el/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PNG από HTML – Γρήγορη Μαζική Μετατροπή Χρησιμοποιώντας Πισίνα Νημάτων
 
 Κάποτε χρειάστηκε να **δημιουργήσετε PNG από HTML** αλλά η διαδικασία ήταν εξαιρετικά αργή; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν πρόβλημα όταν έχουν δεκάδες σελίδες προς ραστεροποίηση. Τα καλά νέα είναι ότι με λίγες γραμμές Java και τη δυναμική βιβλιοθήκη Aspose.HTML, μπορείτε να **μετατρέψετε HTML σε PNG** παράλληλα, αυξάνοντας δραστικά **την ταχύτητα μετατροπής** και **μαζικά να μετατρέψετε αρχεία HTML** χωρίς να γράψετε μια δική σας μηχανή επεξεργασίας εικόνας.
@@ -230,8 +226,3 @@ Converter.convert(htmlPath, pngPath, options);
 Καλό κώδικα, και οι μετατροπές σας να ολοκληρώνονται πάντα πριν κρυώσει ο καφές σας! 
 
 ![εικόνα δημιουργίας png από html](image.png "Διάγραμμα που δείχνει την παράλληλη διαδικασία μετατροπής για δημιουργία PNG από HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: تنفيذ جافا سكريبت في جافا – تشغيل جافا س
 url: /ar/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ JavaScript في Java – تشغيل JS من HTML
 
 هل تساءلت يوماً كيف **تنفّذ JavaScript في Java** دون تشغيل متصفح؟ لست وحدك. يحتاج العديد من المطورين إلى تشغيل سكريبت صغير موجود داخل ملف HTML — ربما لحساب قيمة، أو للتحقق من صحة البيانات، أو ببساطة لجلب متغيّر إلى منطق Java الخاص بهم.  
@@ -252,8 +248,3 @@ Expression result: 134.0
 - دمج هذه التقنية مع Selenium لاختبار واجهات بدون رأس حيث تحتاج إلى فحص القيم المحسوبة.
 
 جرّبها، عدّل المقاطع، ودع محرك JavaScript يتولى الجزء الصعب بينما يبقى كود Java نظيفًا وآمنًا من النوع. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 11
 url: /zh-hant/net/generate-jpg-and-png-images/generate-png-images-by-imagedevice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 .NET 中透過 ImageDevice 產生 PNG 映像
-
 
 您準備好利用 Aspose.HTML for .NET 的強大功能來建立令人驚嘆的網頁並操作 HTML 文件了嗎？這個全面的教程將指導您了解從先決條件到高級範例的基本知識。我們將分解每個步驟，並確保您了解這個多功能庫的各個方面。
 
@@ -115,9 +110,3 @@ A3：是的，您可以獲得 Aspose.HTML for .NET 的免費試用版[這裡](ht
 ### Q5：如何購買 Aspose.HTML for .NET 的授權？
 
  A5：您可以從以下位置購買許可證：[https://purchase.aspose.com/buy](https://purchase.aspose.com/buy).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

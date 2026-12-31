@@ -51,10 +51,6 @@ title: Đọc tệp markdown trong Python – Hướng dẫn đầy đủ với 
 url: /vi/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc tệp markdown trong Python – Hướng dẫn đầy đủ với Aspose.HTML
 
 Bạn đã bao giờ cần **đọc tệp markdown** từ một script và tự động lấy tiêu đề chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một trình tạo site tĩnh, một công cụ kiểm tra tài liệu, hay chỉ một tiện ích nhanh, việc trích xuất thẻ `<h1>` đầu tiên có thể tiết kiệm cho bạn rất nhiều công việc thủ công.
@@ -86,7 +82,7 @@ Chỉ vậy thôi—không cần framework nặng, không có API bên ngoài. H
 Đầu tiên: bạn cần gói Aspose.HTML. Nó được phân phối qua PyPI, vì vậy một lệnh `pip` duy nhất là đủ.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo:** Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước khi chạy lệnh cài đặt. Điều này giúp Python toàn cục của bạn gọn gàng.
@@ -268,8 +264,3 @@ Mỗi chủ đề trên đều tự nhiên liên quan đến **parse markdown py
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Tạo tệp MHTML từ HTML – Hướng dẫn Java đầy đủ
 url: /vi/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tệp MHTML từ HTML – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ cần **tạo tệp MHTML** từ một trang web cục bộ nhưng không chắc nên gọi API nào chưa? Bạn không phải là người duy nhất. Trong nhiều mạng nội bộ doanh nghiệp, việc lưu trữ một trang dưới dạng một tệp duy nhất, tự chứa là bắt buộc, và cách dễ nhất là **chuyển đổi HTML sang MHTML** một cách lập trình.
@@ -262,8 +258,3 @@ Mở `page.mht` trong trình duyệt và bạn sẽ thấy trang gốc được 
 Bạn đã có một mẫu mẫu sẵn sàng cho môi trường production để **tạo tệp MHTML** từ bất kỳ nguồn HTML nào bằng Java. Các bước—tải, cấu hình, lưu và xác minh—bao quát toàn bộ vòng đời, và mã hoạt động cho cả hai phần mở rộng `.mhtml` và `.mht`, đáp ứng các kịch bản **convert html to mhtml**, **save html as mhtml**, và **export html to mht**.
 
 Tiếp theo, bạn có thể
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

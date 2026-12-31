@@ -22,10 +22,6 @@ title: Jak používat Aspose – hromadně převádět HTML do PDF v Javě
 url: /cs/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose – hromadná konverze HTML do PDF v Javě
 
 Už jste se někdy zamysleli **jak používat Aspose** k převodu složky plné HTML stránek do PDF, aniž byste museli ručně zpracovávat každý soubor? Nejste sami. Mnoho vývojářů narazí na tento problém, když potřebují za běhu generovat zprávy, faktury nebo statické webové archivy. Dobrá zpráva? S **Aspose HTML Converter** můžete **převádět HTML do PDF** v jedné efektivní hromadné operaci.
@@ -237,8 +233,3 @@ Pokud jste zvědaví, jak tento vzor rozšířit, zvažte:
 - Použití **aspose html converter** k převodu dalších formátů jako **DOCX** nebo **PNG**.
 
 Vyzkoušejte to, upravte počet vláken a sledujte, jak se doba konverze zkracuje. Máte otázky ohledně **jak převést HTML do PDF** v jiném prostředí? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

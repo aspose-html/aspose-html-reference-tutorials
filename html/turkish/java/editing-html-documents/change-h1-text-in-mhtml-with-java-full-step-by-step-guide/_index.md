@@ -25,10 +25,6 @@ title: Java ile MHTML'de h1 Metnini Değiştir – Tam Adım Adım Kılavuz
 url: /tr/java/editing-html-documents/change-h1-text-in-mhtml-with-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML'de h1 Metnini Java ile Değiştirme – Tam Adım‑Adım Kılavuz
 
 Hiç MHTML dosyası içinde **h1 metnini** değiştirmek zorunda kaldınız mı ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici arşivlenmiş web sayfalarını düzenlemeye çalışırken bu sorunu yaşıyor. Bu öğreticide, bir MHTML belgesini nasıl yükleyeceğinizi, `<h1>` öğesini nasıl değiştireceğinizi ve sonucu nasıl geri kaydedeceğinizi, Aspose.HTML kullanarak birkaç Java satırıyla göreceksiniz. Ayrıca **MHTML'yi HTML'ye dönüştürme** ve **HTML DOM'u değiştirme** gibi diğer kullanım senaryolarına da göz atacağız.
@@ -204,15 +200,8 @@ Aspose.HTML, tarayıcılara benzer tam özellikli bir DOM sağlar; bu, basit diz
 
 ## Görsel Genel Bakış
 
-![h1 metni değiştirme örneği](https://example.com/images/change-h1-text.png "MHTML'de h1 metninin öncesi/sonrası gösteren diyagram")
-
 *Görsel alt metni: h1 metni değiştirme örneği* – bu resim, Java kodu çalıştırılmadan önce ve sonra başlığın nasıl göründüğünü gösterir.
 
 ## Özet
 
 Artık bir MHTML arşivinde **h1 metnini değiştirmeyi**, **MHTML'yi** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

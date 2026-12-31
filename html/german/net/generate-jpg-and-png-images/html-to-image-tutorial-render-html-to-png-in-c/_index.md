@@ -24,10 +24,6 @@ title: HTML-zu-Bild-Anleitung – HTML in PNG in C# rendern
 url: /de/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑zu‑Bild‑Tutorial – HTML nach PNG rendern in C#
 
 Schon mal überlegt, wie man einen HTML‑Snippet in eine scharfe PNG‑Datei verwandelt, ohne einen Browser zu öffnen? Sie sind nicht allein. In diesem **html to image tutorial** gehen wir die genauen Schritte durch, um **render html to png**, **save html as image** und sogar **save bitmap as png** mit der Aspose.HTML‑Bibliothek in C# zu erledigen.
@@ -135,8 +131,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 ### Erwartete Ausgabe
 
 Nach dem Ausführen des Programms (`dotnet run`) sollten Sie eine Datei namens **hello.png** im Projektordner sehen. Beim Öffnen wird eine weiße Leinwand mit einer großen „Hello, world!“-Überschrift in Arial 24 pt angezeigt.
-
-![Diagramm, das den HTML‑zu‑Bild‑Konvertierungsablauf zeigt](https://example.com/diagram.png "HTML‑zu‑Bild‑Konvertierungsablauf"){: alt="Diagramm, das den HTML‑zu‑Bild‑Konvertierungsablauf zeigt"}
 
 *(Der Alt‑Text des Bildes enthält das Haupt‑Keyword für SEO.)*
 
@@ -247,8 +241,3 @@ Mögliche nächste Schritte:
 - **Erweiterte Gestaltung** – externe CSS, SVG‑Grafiken oder sogar JavaScript‑gesteuerte Animationen einbinden (Aspose unterstützt eingeschränktes Scripting).  
 
 Passen Sie die `ImageRenderingOptions` gerne an die Bedürfnisse Ihres Projekts an und zögern Sie nicht, einen Kommentar zu hinterlassen, wenn Sie auf Probleme stoßen. Viel Spaß beim Programmieren und beim Umwandeln von HTML in scharfe Bilder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

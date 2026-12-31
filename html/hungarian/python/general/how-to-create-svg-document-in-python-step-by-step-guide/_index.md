@@ -35,10 +35,6 @@ title: Hogyan készítsünk SVG dokumentumot Pythonban – lépésről lépésre
 url: /hu/python/general/how-to-create-svg-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre SVG dokumentumot Pythonban – lépésről‑lépésre útmutató
 
 Ha programozott módon **create SVG document**-ot kell létrehoznod, ez a tutorial pontosan megmutatja, hogyan. Egy teljes, futtatható példát kapsz, amely egyszerű vektorgrafikát hoz létre, exportálja az SVG képet, és elmenti az SVG fájlt a lemezre.
@@ -235,8 +231,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [SVG dokumentumok létrehozása és kezelése az Aspose.HTML for Java-ban](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [SVG dokumentum mentése az Aspose.HTML for Java-ban](/html/english/java/saving-html-documents/save-svg-document/)
 - [Hogyan konvertáljunk SVG-t – Teljes útmutató az Aspose HTML Converter használatával](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

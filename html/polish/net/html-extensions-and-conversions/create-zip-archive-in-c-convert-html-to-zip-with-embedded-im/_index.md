@@ -24,10 +24,6 @@ title: Tworzenie archiwum ZIP w C# – Konwersja HTML do ZIP z osadzonymi obraza
 url: /pl/net/html-extensions-and-conversions/create-zip-archive-in-c-convert-html-to-zip-with-embedded-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie archiwum ZIP w C# – konwersja HTML do ZIP z osadzonymi obrazami
 
 Kiedykolwiek potrzebowałeś **utworzyć archiwum zip** z strony HTML, ale nie wiedziałeś, jak spakować HTML, jego style i wygenerowany podgląd w jednym pliku? Nie jesteś sam. W wielu scenariuszach web‑to‑desktop chcesz dostarczyć samodzielny pakiet, który zawiera oryginalny znacznik **i** obraz podglądu — pomyśl o dokumentacji offline, załącznikach e‑mail czy przenośnych demo.
@@ -295,8 +291,3 @@ Uruchomienie programu wypisuje:
 ```
 
 A `result.zip` zawiera plik HTML, wstrzyknięty CSS, wszystkie oryginalne zasoby oraz `preview.png`, który odzwierciedla pogrubiony i podkreślony `<h1>`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

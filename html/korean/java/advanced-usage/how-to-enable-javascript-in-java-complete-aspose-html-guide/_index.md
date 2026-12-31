@@ -49,10 +49,6 @@ title: Aspose.HTML와 함께 Java에서 javascript 실행 완전 가이드
 url: /ko/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML와 함께 Java에서 JavaScript 실행 완전 가이드
 
 서버에서 HTML을 처리하면서 **run JavaScript in Java**가 필요하다면, Aspose.HTML는 전체 브라우저를 실행하지 않고도 스크립트를 실행하는 가벼운 엔진을 제공합니다. 이 튜토리얼에서는 HTML 파일을 로드하고, 스크립팅 엔진을 활성화한 다음, ID로 요소의 계산된 값을 읽는 방법을 배웁니다. 최종적으로 몇 줄의 코드만으로 **run JavaScript in Java**, **read element by ID**, **retrieve element inner text**를 수행할 수 있게 됩니다.
@@ -189,7 +185,6 @@ A: `HTMLDocument` 인스턴스를 `new PDFDocument(htmlDoc, pdfOptions)`에 전�
 **테스트 환경:** Aspose.HTML 24.11 for Java  
 **작성자:** Aspose  
 
-
 ```java
         var outputElem = htmlDocWithJs.getElementById("output");
         if (outputElem != null) {
@@ -233,11 +228,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Java에서 스크립트 실행 활성화 완전 Aspose Html 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Aspose Html에서 Javascript 활성화 및 HTML 로드 후 텍스트 가져오기](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Javascript 샌드박스 완전 Aspose Html 가이드](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

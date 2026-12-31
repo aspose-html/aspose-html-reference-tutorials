@@ -56,10 +56,6 @@ title: fetch json javascript – Kompletní Java průvodce pro vytvoření HTML 
 url: /cs/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – Kompletní Java průvodce tvorbou HTML dokumentu
 
 Už jste se někdy zamýšleli, jak **fetch json javascript** z veřejného API a vložit výsledek přímo do statického HTML souboru generovaného v Javě? Nejste jediní, kdo se nad tím trápí. V mnoha projektech – například rychlých prototypových dashboardů nebo automatizovaných generátorů reportů – potřebujete načíst JSON data a **display json html** bez spouštění plnohodnotného webového serveru.
@@ -313,8 +309,3 @@ Máte otázky ohledně zpracování chyb nebo stylování?
 - [Vytvořit HTML dokumenty asynchronně v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Vytvořit HTML dokumenty ze stringu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Vytvořit HTML soubor Java a nastavit síťovou službu (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

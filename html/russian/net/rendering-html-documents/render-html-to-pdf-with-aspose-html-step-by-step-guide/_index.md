@@ -23,10 +23,6 @@ title: Преобразование HTML в PDF с помощью Aspose.HTML �
 url: /ru/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг HTML в PDF с помощью Aspose.HTML – Полный программный учебник
 
 Задумывались ли вы когда‑нибудь, как **render HTML to PDF** без борьбы с безголовым браузером или ненадёжным сторонним сервисом? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен надёжный способ превратить стилизованный HTML в чёткий PDF, особенно когда результат должен выглядеть точно так же, как веб‑страница.  
@@ -176,8 +172,6 @@ class FontStyleDemo
 
 Запуск программы создаст файл `styled.pdf` на вашем рабочем столе. При открытии вы увидите одну страницу с текстом **Hello, Aspose.HTML!** размером 24 px курсивом Arial — точно то, что указано в CSS.
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## Часто задаваемые вопросы и особые случаи
 
 ### Могу ли я использовать внешние шрифты?
@@ -216,8 +210,3 @@ htmlDoc.Save(outputPath, options);
 Не стесняйтесь экспериментировать, ломать вещи и затем исправлять их — так вы действительно освоите генерацию PDF. Если возникнут проблемы, оставьте комментарий или ознакомьтесь с документацией Aspose.HTML для более подробных сведений об API.
 
 **Счастливого кодинга и наслаждайтесь превращением вашего HTML в красивые PDF!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

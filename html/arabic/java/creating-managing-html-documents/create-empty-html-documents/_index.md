@@ -13,10 +13,6 @@ url: /ar/java/creating-managing-html-documents/create-empty-html-documents/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML فارغ باستخدام Aspose.HTML في جافا
 
 ## المقدمة
@@ -96,10 +92,3 @@ Aspose.HTML لجافا هي مكتبة تتيح للمطورين إنشاء وت
 **آخر تحديث:** 2026-04-03  
 **تم الاختبار مع:** Aspose.HTML لجافا 23.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

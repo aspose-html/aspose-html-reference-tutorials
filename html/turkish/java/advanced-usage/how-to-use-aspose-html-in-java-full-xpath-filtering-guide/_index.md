@@ -68,10 +68,6 @@ title: Aspose HTML kullanarak Java'da NodeList üzerinde nasıl yineleme yapıl�
 url: /tr/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NodeList üzerinde Java'da Aspose HTML kullanarak nasıl yineleme yapılır
 
 Hiç **Aspose'ı nasıl kullanılır** sorusunu, özel bir ayrıştırıcı yazmadan bir HTML kataloğundan veri çekmek için sormuş muydunuz? Tek başınıza değilsiniz. Çoğu Java geliştiricisi, özellikle belirli düğümler için **get element text java** hedefiyle bir HTML dosyasını XPath 3.1 ile sorgulamak zorunda kaldığında bir duvara çarpar.
@@ -137,7 +133,7 @@ Aşağıdaki snippet'i `catalog.html` adıyla `YOUR_DIRECTORY` klasörüne kayde
 
 ## Aspose HTML ile belgeyi yükleme ve filtreleme
 
-Bu başlık, **primary keyword** tam olarak SEO kurallarının istediği yerde içerir. Aşağıda süreci, doğal olarak **secondary keyword** içeren alt‑başlıklarla adım adım bölüyoruz.
+Aşağıda süreci, doğal olarak **secondary keyword** içeren alt‑başlıklarla adım adım bölüyoruz.
 
 ### Aspose HTML for Java nasıl kurulur
 
@@ -287,8 +283,6 @@ C: Evet. `NodeList` üzerinden döndükten sonra her fiyatı bir `StringBuilder`
 
 ---
 
-![How to use Aspose HTML in Java example](https://example.com/images/aspose-java-xpath.png "How to use Aspose HTML in Java – visual overview")
-
 [How to use Aspose HTML in Java example](https://example.com/images/aspose-java-xpath.png "How to use Aspose HTML in Java – visual overview")
 
 *Yukarıdaki diyagram, belgeyi yüklemeden filtrelenmiş fiyatları yazdırmaya kadar olan akışı görselleştirir.*
@@ -304,11 +298,3 @@ C: Evet. `NodeList` üzerinden döndükten sonra her fiyatı bir `StringBuilder`
 - [Iterate Nodelist Java Read Html Get Image Src](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [How To Use Xpath In Java Read Html And Extract Text](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [How To Use Aspose Html In Java Full Xpath Filtering Guide](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

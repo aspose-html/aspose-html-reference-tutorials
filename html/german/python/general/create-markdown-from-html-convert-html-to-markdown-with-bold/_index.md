@@ -50,10 +50,6 @@ title: Markdown aus HTML erstellen – HTML in Markdown konvertieren mit Fettdru
 url: /de/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown aus HTML erstellen – Schnellleitfaden zum Konvertieren von HTML zu Markdown
 
 Möchten Sie **Markdown aus HTML schnell erstellen**? In diesem Tutorial lernen Sie, wie Sie **HTML zu Markdown konvertieren** und dabei fettgedruckten Text, Links und Listenstrukturen erhalten. Egal, ob Sie einen Static‑Site‑Generator bauen oder nur eine einmalige Konvertierung benötigen, die nachfolgenden Schritte bringen Sie ohne Aufwand ans Ziel.
@@ -67,8 +63,6 @@ Wir gehen ein vollständiges, ausführbares Beispiel mit der Aspose.Words for Py
 - Grundlegendes Verständnis von HTML‑Tags (Listen, `<strong>`, `<a>`)
 
 Das ist alles – keine zusätzlichen Dienste, keine umständlichen Befehlszeilen‑Tricks. Bereit? Dann legen wir los.
-
-![Create markdown from html workflow](image-placeholder.png "Diagramm, das den Workflow zum Erstellen von Markdown aus HTML zeigt")
 
 ## Schritt 1: Ein HTML‑Dokument aus einem String erstellen
 
@@ -255,8 +249,3 @@ Haben Sie weitere Fragen zur Konvertierung komplexer HTML‑Strukturen? Hinterla
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

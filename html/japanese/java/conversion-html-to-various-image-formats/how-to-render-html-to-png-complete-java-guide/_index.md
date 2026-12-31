@@ -22,10 +22,6 @@ title: HTMLをPNGにレンダリングする方法 – 完全なJavaガイド
 url: /ja/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG に変換する方法 – 完全 Java ガイド
 
 ブラウザを起動せずに **HTML を画像ファイルに変換** したいと思ったことはありませんか？同じ悩みを持つ開発者は多く、レポートやサムネイル、PDF 用にウェブページを PNG に変換する信頼できる方法が求められています。Aspose.HTML を使えば、この作業はとても簡単です。本チュートリアルでは、HTML ドキュメントの読み込みからビューポートサイズと DPI の設定、最終的にページを PNG 画像に変換するまでの全工程を解説します。
@@ -200,8 +196,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## 期待結果のスクリーンショット
 
-![how to render html result](https://example.com/output-screenshot.png "Screenshot of the rendered PNG file – how to render html")
-
 *上の画像は、シンプルな HTML ページをレンダリングした際の典型的な出力例です。*
 
 ---
@@ -226,8 +220,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 - **パフォーマンスチューニング:** DPI 値やサンドボックスの再利用を調整し、大規模ジョブの速度を最適化  
 
 「HTML が JavaScript を使用している場合はどうすれば？」など質問があれば、コメントでお気軽にどうぞ。快適なレンダリングをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

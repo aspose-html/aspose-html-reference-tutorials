@@ -64,10 +64,6 @@ url: /ar/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصور من EPUB – تحديد موفر تدفق مخصص لتحويل EPUB إلى صورة
 
 في هذا الدرس ستتعلم **كيفية استخراج الصور من ملفات EPUB** باستخدام **Aspose.HTML for Java** مع موفر تدفق مخصص. سواءً كنت تبني خدمة معاينة كتب إلكترونية سحابية أو تحتاج إلى إنشاء صور مصغرة لمكتبة رقمية، فإن النهج الموضح هنا يمنحك تحكمًا كاملاً في مخرجات الصورة دون الحاجة إلى التعامل مع نظام الملفات.
@@ -209,14 +205,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحويل EPUB إلى صورة باستخدام Aspose.HTML for Java – تعيين حجم صفحة مخصص](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [كيفية تحويل EPUB إلى صور باستخدام Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB إلى PDF – تحديد موفر تدفق مخصص](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

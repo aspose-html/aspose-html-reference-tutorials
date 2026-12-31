@@ -82,10 +82,6 @@ url: /id/java/editing-html-documents/apply-external-css-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML dan Tambahkan CSS dengan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -246,18 +242,12 @@ A: Anda dapat mengakses dukungan komunitas melalui [forum Aspose](https://forum.
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.HTML untuk Java 24.11 (versi terbaru pada saat penulisan)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-24  
+**Diuji Dengan:** Aspose.HTML untuk Java 24.11 (versi terbaru pada saat penulisan)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Buat PDF dari HTML – Atur Lembar Gaya Pengguna di Aspose.HTML untuk Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Cara Menambahkan CSS – CSS Inline ke Dokumen HTML di Aspose.HTML untuk Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cara Mengedit CSS - Penyuntingan CSS Eksternal Lanjutan dengan Aspose.HTML untuk Java](/html/java/editing-html-documents/advanced-external-css-editing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

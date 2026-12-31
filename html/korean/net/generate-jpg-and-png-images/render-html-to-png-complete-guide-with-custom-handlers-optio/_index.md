@@ -40,10 +40,6 @@ title: HTML을 PNG로 렌더링 – 맞춤 핸들러 및 옵션을 포함한 완
 url: /ko/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PNG로 렌더링 – 커스텀 핸들러 및 옵션 완전 가이드
 
 HTML을 PNG로 **렌더링**해야 할 때가 있었지만 어떤 API 호출을 해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 뉴스레터, 썸네일, 혹은 PDF와 같은 미리보기를 만들 때 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **HTML을 이미지로 변환**할 수 있으며, *이미지 렌더링 옵션*을 조정해 날카로운 결과를 얻을 수도 있습니다.
@@ -282,8 +278,3 @@ C#에서 **HTML을 PNG로 렌더링**하기 위해 필요한 모든 요소—커
 - [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML에서 PNG 만들기 – 전체 C# 렌더링 가이드](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

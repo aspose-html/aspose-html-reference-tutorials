@@ -32,10 +32,6 @@ title: जावा में एलिमेंट डिस्प्ले व
 url: /hi/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में एलिमेंट डिस्प्ले वैल्यू प्राप्त करें – Aspose HTML सैंडबॉक्स गाइड
 
 क्या आपने कभी सोचा है कि एक लाइव HTML पेज से **get element display value** कैसे प्राप्त किया जाए जबकि आप फ़ोन पर हैं? आप अकेले नहीं हैं। कई परीक्षण या ऑटोमेशन परिदृश्यों में आपको यह जानना होता है कि नेविगेशन बार छिपा है, दिख रहा है, या CSS मीडिया क्वेरीज़ द्वारा टॉगल किया गया है। यह ट्यूटोरियल आपको ठीक वही दिखाएगा—Aspose.HTML for Java की सैंडबॉक्स सुविधा का उपयोग करके HTML दस्तावेज़ लोड करना, मोबाइल‑जैसा यूज़र एजेंट कॉन्फ़िगर करना, सेलेक्टर द्वारा एलिमेंट क्वेरी करना, और अंत में उसकी कंप्यूटेड स्टाइल पढ़ना।
@@ -231,8 +227,3 @@ public class CustomSandboxDemo {
 - [Java में HTML क्वेरी कैसे करें – पूर्ण ट्यूटोरियल](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Java में क्लास द्वारा एलिमेंट चयन – पूर्ण गाइड](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

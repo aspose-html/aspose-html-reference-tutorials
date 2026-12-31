@@ -56,10 +56,6 @@ url: /zh-hant/java/converting-epub-to-pdf/convert-epub-to-image/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose HTML for Java 將 EPUB 轉換為 PNG
 
 ## 介紹
@@ -167,15 +163,8 @@ A: 前往 Aspose 社群論壇 https://forum.aspose.com/（[https://forum.aspose.
 **測試環境：** Aspose.HTML for Java 24.12  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [epub 轉 PDF java - 使用 Aspose.HTML 轉換 EPUB 為 PDF](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [使用 Aspose.HTML for Java 將 EPUB 圖像轉換為 TIFF](/html/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
 - [將 EPUB 轉換為 BMP 及其他圖像 – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

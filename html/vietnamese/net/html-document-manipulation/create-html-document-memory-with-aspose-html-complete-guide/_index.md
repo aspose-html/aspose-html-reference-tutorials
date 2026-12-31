@@ -29,10 +29,6 @@ title: Tạo bộ nhớ tài liệu HTML với Aspose.HTML – Hướng dẫn to
 url: /vi/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bộ nhớ tài liệu HTML với Aspose.HTML – Hướng dẫn đầy đủ
 
 Bạn có bao giờ tự hỏi làm thế nào để **tạo bộ nhớ tài liệu HTML** trong C# mà không cần chạm tới hệ thống tệp? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo HTML ngay lập tức, điều chỉnh tài nguyên, và sau đó chuyển mọi thứ thành một luồng—hoàn hảo cho các API web, nội dung email, hoặc các pipeline xử lý trong bộ nhớ.  
@@ -197,8 +193,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Memory Stream Provider trong .NET với Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Tải tài liệu HTML từ Stream với Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

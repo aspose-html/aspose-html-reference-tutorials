@@ -50,10 +50,6 @@ title: HTML 轉圖像 Java – 使用 Aspose.HTML 轉換 HTML 為 TIFF
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 轉圖像 Java – 使用 Aspose.HTML 將 HTML 轉換為 TIFF
 
 如果您需要 **html to image java**，您來對地方了。在本教學中，我們將示範如何使用 Aspose.HTML for Java 將 HTML 檔案轉換為高品質的 TIFF 圖像。相同的方法也適用於 PNG、JPEG、BMP 以及其他點陣格式，為您提供可在報表引擎、歸檔系統或縮圖產生器中重複使用的彈性解決方案。您將了解此函式庫如何提供像素完美的結果，以及如何將其整合到任何 Java 專案中。
@@ -169,18 +165,12 @@ A5: Aspose.HTML for Java 完全支援 HTML5，亦支援較早的 HTML 版本，�
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-07-18  
+**測試環境：** Aspose.HTML for Java (latest)  
+**作者：** Aspose  
 
 ## 相關教學
 
 - [使用 Aspose.HTML for Java 將 HTML 轉換為 PNG](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [使用 Aspose HTML 完整 Java 指南將 Html 轉換為 Webp](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [使用 Aspose.HTML 訊息處理程式在 Java 中將 HTML 轉換為 PNG](/html/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -23,10 +23,6 @@ title: java html to pdf – Aspose를 사용하여 HTML을 PDF/A‑2b로 변환
 url: /ko/java/conversion-html-to-other-formats/java-html-to-pdf-convert-html-to-pdf-a-2b-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java html to pdf – Aspose를 사용한 HTML을 PDF/A‑2b로 변환
 
 HTML을 PDF로 변환해야 할 때, 출력물을 보관용으로 안전하게 유지하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 일반 PDF가 장기 보관을 위한 규정 준수를 깨뜨릴 수 있다는 사실을 알게 되면서 난관에 부딪히곤 합니다.  
@@ -177,8 +173,3 @@ PDF를 열면 문서 속성에 *PDF/A‑2b* 스탬프가 표시될 것입니다.
 다음 단계로 나아갈 준비가 되셨나요? 다중 페이지 HTML 보고서를 변환하거나 Aspose.PDF를 사용해 PDF/A 파일에 디지털 서명을 추가해 보세요. 가능성은 무한하며, 이제 Java 기반 PDF/A 작업을 위한 탄탄한 기반을 갖추게되었습니다.
 
 코딩 즐겁게 하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

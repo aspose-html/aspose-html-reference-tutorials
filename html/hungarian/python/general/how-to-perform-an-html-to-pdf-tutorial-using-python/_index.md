@@ -36,10 +36,6 @@ title: Hogyan hajtsunk végre egy HTML‑PDF oktatóanyagot Python használatáv
 url: /hu/python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre egy html to pdf tutorial-t Pythonban
 
 Ha **html to pdf tutorial**-ra van szükséged, ez az útmutató pontosan megmutatja, hogyan generálj PDF-et HTML-ből néhány Python sorral. Akár jelentéskészítést automatizálsz, akár webes tartalmat exportálsz offline olvasáshoz, az Aspose.HTML könyvtár gond nélkül végzi a konverziót.
@@ -60,7 +56,7 @@ Ebben az oktatóanyagban megtanulod, hogyan állítsd be a környezetet, írd me
 Nyiss egy terminált, és futtasd a következő parancsot:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Az `aspose-html` wheel tartalmazza a magas minőségű rendereléshez szükséges natív könyvtárakat, így nincs szükség további rendszerfüggőségekre.
@@ -118,8 +114,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 ```
 
 Nyisd meg az `output.pdf`-t bármely PDF megjelenítővel. A dokumentumnak az eredeti HTML oldalhoz hasonlóan kell kinéznie, beleértve a betűtípusokat, képeket és az alap CSS stílusokat.
-
-![Generált PDF előnézet](https://example.com/images/pdf-preview.png "Képernyőkép a Python segítségével HTML-ből generált PDF-ről"){: .center-image alt="Képernyőkép egy HTML fájlból Python segítségével generált PDF-ről"}
 
 ## 4. lépés: A konverzió testreszabása (opcionális)
 
@@ -251,8 +245,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
 - [HTML PDF-re konvertálása Java‑ban – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 如何在 Python 中使用 Aspose.HTML 加载大型 HTML 文件
 url: /zh/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 加载大型 HTML 文件
 
 如果您需要在 Python 中 **加载大型 HTML 文件**，Aspose.HTML 为您提供一种快速且内存高效的方式来解析和处理文档。本教程展示了完整的工作流程，从安装 SDK 到配置资源处理，让您了解 **如何设置最大深度** 以实现安全解析。
@@ -87,7 +83,7 @@ url: /zh/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 该包包含 `HTMLDocument` 类和 `ResourceHandlingOptions` 类型，供 **load html document python** 脚本使用。
@@ -231,7 +227,7 @@ python load_large_html_file.py
 | **内存不足错误** 当 HTML 文件超过数百兆时 | Aspose.HTML 将整个 DOM 加载到内存中 | 使用 `max_handling_depth` 停止深层资源获取，并考虑单独流式处理大型资产 |
 | **缺失外部图像或 CSS** | 深度限制过低，导致资源被忽略 | 将 `max_handling_depth` 提升至 `2` 或 `3` 以获取这些资源 |
 | **文件路径错误** | 相对路径基于当前工作目录解析 | 使用绝对路径或 `os.path.abspath` 进行规范化 |
-| **不支持的 HTML5 特性** | 较旧的 Aspose.HTML 版本可能未完全支持最新规范 | 升级到最新 SDK（`pip install --upgrade aspose-html`） |
+| **不支持的 HTML5 特性** | 较旧的 Aspose.HTML 版本可能未完全支持最新规范 | 升级到最新 SDK（`pip install --upgrade aspose-html-net`） |
 
 **专业提示：** 在批量处理大量大型文件时，复用同一个 `ResourceHandlingOptions` 实例以避免重复分配。
 
@@ -265,8 +261,3 @@ python load_large_html_file.py
 - [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [在 Aspose.HTML for Java 中处理文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [如何设置超时 – 在 Aspose.HTML for Java 中管理网络超时](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

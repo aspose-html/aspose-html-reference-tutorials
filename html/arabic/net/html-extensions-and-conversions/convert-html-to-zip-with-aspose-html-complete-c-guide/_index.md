@@ -52,10 +52,6 @@ title: تحويل HTML إلى ZIP باستخدام Aspose.HTML – دليل C# �
 url: /ar/net/html-extensions-and-conversions/convert-html-to-zip-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى ZIP باستخدام Aspose.HTML – دليل C# كامل
 
 هل احتجت يومًا إلى **تحويل HTML إلى ZIP** لكنك لم تكن متأكدًا من كيفية الحفاظ على الصور المرتبطة معًا؟ لست وحدك. في العديد من سيناريوهات الويب إلى المستند، لديك مقطع HTML يشير إلى صور أو سكريبتات أو أنماط، وتريد أرشيفًا واحدًا يمكنك إرساله أو تخزينه.
@@ -339,8 +335,3 @@ zipStream.Position = 0; // Ready for further processing, e.g., sending over HTTP
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [إنشاء HTML من سلسلة في C# – دليل معالج موارد مخصص](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [قراءة ملف ZIP في Java – درس معالج رسائل Aspose.HTML](/html/english/java/handling-zip-files/zip-archive-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

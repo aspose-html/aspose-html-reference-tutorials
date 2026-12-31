@@ -22,10 +22,6 @@ title: Εξαγωγή στοιχείων HTML σε Java – Πλήρης οδη�
 url: /el/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπαση Στοιχείων HTML σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε στοιχεία html** από ένα πρόγραμμα Java χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να εξάγουν δεδομένα από έναν στατικό κατάλογο ή να «σκάψουν» μια απλή σελίδα, και τα συνηθισμένα κόλπα του DOM φαίνονται αργά.  
@@ -56,8 +52,6 @@ url: /el/java/creating-managing-html-documents/how-to-query-html-in-java-complet
 - Εφαρμόστε CSS selectors, συμπεριλαμβανομένου του **select multiple css classes**.  
 - **Count elements java** προγραμματιστικά.  
 - Συμβουλές, παγίδες και παραλλαγές για πραγματικά σενάρια.  
-
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
 
 ## Πώς να Ερωτήσετε HTML – Φόρτωση του Εγγράφου
 Πριν μπορέσετε να κάνετε ερωτήσεις, χρειάζεστε ένα αντικείμενο εγγράφου για να το ερευνήσετε. Η κλάση `HTMLDocument` του Aspose.HTML κάνει τη βαριά δουλειά.
@@ -242,8 +236,3 @@ A: Η βιβλιοθήκη λειτουργεί με Java 8 και νεότε�
 **Τελευταία Ενημέρωση:** 2026-04-23  
 **Δοκιμάστηκε Με:** Aspose.HTML for Java 24.11  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

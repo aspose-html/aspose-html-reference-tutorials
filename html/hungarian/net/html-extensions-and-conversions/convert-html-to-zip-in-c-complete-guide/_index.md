@@ -25,10 +25,6 @@ title: HTML konvertálása ZIP-re C#-ban – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/convert-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása ZIP-re C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **HTML‑t ZIP‑re konvertálni**, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ütközik ebbe a falba, amikor egy weboldalt szeretne csomagolni az erőforrásaival offline használatra vagy egyszerű terjesztés céljából.  
@@ -47,8 +43,6 @@ A útmutató végére egy kis konzolalkalmazásod lesz, amely:
 Látni fogod, miért gyakran a **egyedi erőforráskezelő** a legflexibilisebb választás, különösen, ha manipulálni vagy szűrni szeretnéd az erőforrásokat, mielőtt azok az archívumba kerülnének.
 
 ---
-
-![Diagram showing convert html to zip process](https://example.com/convert-html-to-zip-diagram.png "HTML konvertálása ZIP-re folyamat")
 
 *A fenti ábra a memóriában lévő HTML‑dokumentumtól a lemezen lévő ZIP‑fájlig tartó folyamatot szemlélteti.*
 
@@ -273,8 +267,3 @@ Most **HTML‑t ZIP‑re konvertáltunk** az Aspose.HTML segítségével, bemuta
 Mi a következő lépés? Próbáld meg a `MemoryStream`‑et `FileStream`‑re cserélni a `MyHandler`‑ben, hogy gigabájt méretű képeket is kezelj, vagy integráld ezt a logikát egy ASP.NET Core végpontra, amely a ZIP‑et kérésre adja vissza. Felfedezheted a tömörítési szinteket, jelszóvédelmet, vagy a ZIP utófeldolgozását a `System.IO.Compression`‑nal.
 
 Kísérletezz nyugodtan, és írd meg a kommentekben, melyik változat működött a legjobban a projektedben. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

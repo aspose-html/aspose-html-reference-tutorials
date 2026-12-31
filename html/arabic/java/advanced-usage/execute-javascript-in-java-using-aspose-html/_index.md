@@ -51,10 +51,6 @@ title: تنفيذ جافا سكريبت في جافا باستخدام Aspose.HT
 url: /ar/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ جافاسكريبت في جافا – دليل خطوة‑بخطوة كامل
 
 هل احتجت يوماً إلى **execute javascript in java** لكن لم تكن متأكدًا من كيفية تشغيل سكريبت موجود داخل سلسلة HTML؟ لست وحدك. يواجه العديد من مطوري جافا هذا التحدي عندما يحاولون أتمتة صفحات الويب، استخراج المحتوى الديناميكي، أو اختبار منطق الجانب العميل دون متصفح.  
@@ -216,8 +212,3 @@ public class JsExecutionExample {
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

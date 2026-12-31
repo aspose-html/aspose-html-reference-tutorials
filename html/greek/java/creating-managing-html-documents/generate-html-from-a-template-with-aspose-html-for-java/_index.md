@@ -36,10 +36,6 @@ title: Δημιουργία HTML από πρότυπο με το Aspose.HTML γ�
 url: /el/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML από πρότυπο με Aspose.HTML για Java
 
 Αν χρειάζεστε **δημιουργία HTML από ένα πρότυπο** σε μια εφαρμογή Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να **μετατρέψετε το πρότυπο σε HTML** φορτώνοντας δεδομένα XML ή JSON, να γεμίσετε τα placeholders και να αποθηκεύσετε το τελικό αρχείο—όλα με το Aspose.HTML για Java.
@@ -260,8 +256,3 @@ HTML generation complete. Check populated.html.
 - [Δημιουργία νέων εγγράφων HTML χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [Πώς να μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Πώς να μετατρέψετε HTML σε JPEG χρησιμοποιώντας Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

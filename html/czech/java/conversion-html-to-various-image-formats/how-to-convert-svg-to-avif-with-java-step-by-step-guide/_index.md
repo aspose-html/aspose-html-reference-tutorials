@@ -31,10 +31,6 @@ title: Jak převést SVG na AVIF pomocí Javy – krok za krokem průvodce
 url: /cs/java/conversion-html-to-various-image-formats/how-to-convert-svg-to-avif-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést SVG na AVIF pomocí Javy – Kompletní programovací tutoriál
 
 Už jste se někdy zamysleli nad tím, **jak převést SVG na AVIF**, když váš webový projekt vyžaduje co nejmenší možnou velikost obrázku bez ztráty kvality? Nejste v tom sami. Z mé zkušenosti vývojáři narazí na tento problém, když přecházejí ze starých PNG na novější formát AVIF a potřebují spolehlivé řešení založené na Javě.  
@@ -51,8 +47,6 @@ V tomto průvodci projdeme kompletním příkladem **jak převést SVG na AVIF**
 - IDE nebo textový editor dle vašeho výběru – já používám IntelliJ IDEA, ale Eclipse funguje stejně dobře.
 
 A to je vše. Žádné další nativní závislosti, žádné nástroje příkazové řádky, jen čistá Java.
-
-![příklad převodu svg na avif](https://example.com/placeholder.png "Ilustrace procesu převodu SVG na AVIF – jak převést svg na avif")
 
 ## Krok 1: Nastavení projektu a přidání Aspose.HTML
 
@@ -223,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [svg to png java – Převod SVG na obrázek pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Jak převést SVG na XPS pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Jak převést HTML na JPEG pomocí Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

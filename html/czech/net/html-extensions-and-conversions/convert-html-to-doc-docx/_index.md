@@ -7,12 +7,7 @@ weight: 15
 url: /cs/net/html-extensions-and-conversions/convert-html-to-doc-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převeďte HTML na DOC a DOCX v .NET pomocí Aspose.HTML
-
 
 V oblasti vývoje .NET je Aspose.HTML výkonný nástroj, který vám umožňuje snadno manipulovat a zpracovávat dokumenty HTML. Ať už chcete převést HTML do jiných formátů, extrahovat data nebo jednoduše vylepšit své webové projekty, Aspose.HTML vám pomůže. V tomto komplexním průvodci vás provedeme základními kroky, jak začít s Aspose.HTML pro .NET.
 
@@ -109,9 +104,3 @@ Aspose.HTML for .NET je knihovna, která umožňuje vývojářům .NET manipulov
 
 ### Kde mohu hledat pomoc nebo podporu pro Aspose.HTML pro .NET?
  Můžete navštívit fóra Aspose pro podporu a komunitní diskuse[zde](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

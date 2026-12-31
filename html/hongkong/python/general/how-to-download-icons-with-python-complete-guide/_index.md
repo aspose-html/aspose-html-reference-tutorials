@@ -28,10 +28,6 @@ title: 如何使用 Python 下載圖示 – 完整指南
 url: /zh-hant/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 下載圖示 – 完整指南
 
 有沒有想過 **如何下載圖示** 從網站，而不必手動右鍵點擊每一個？你並不是唯一有此需求的人。無論你是在打造品牌審核工具，還是只想取得每個遇到的 favicon 的本地副本，掌握這項技巧都能為你節省時間與鍵擊次數。
@@ -48,8 +44,6 @@ url: /zh-hant/python/general/how-to-download-icons-with-python-complete-guide/
 - 不需要外部套件，但若你偏好，可使用 `beautifulsoup4` 讓流程更順暢（可選）
 
 都有了嗎？太好了——讓我們開始吧。
-
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
 
 ---
 
@@ -243,8 +237,3 @@ for index, href in enumerate(icon_hrefs):
 - [如何在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [如何將 HTML 轉換為 PDF（Java） – 使用 Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

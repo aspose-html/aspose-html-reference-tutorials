@@ -37,10 +37,6 @@ title: Πώς να αλλάξετε το χρώμα του φόντου σε Jav
 url: /el/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε το χρώμα φόντου javascript χρησιμοποιώντας Java
 
 Αν χρειάζεστε **change background color javascript** σε ένα υπάρχον αρχείο HTML, μπορείτε να το κάνετε εξ ολοκλήρου από τη Java χωρίς να ανοίξετε έναν περιηγητή. Αυτό το tutorial σας δείχνει πώς να **load html in java**, να εκτελέσετε ένα μικρό απόσπασμα JavaScript, και στη συνέχεια να **modify html with java** ώστε το φόντο της σελίδας να ενημερωθεί.  
@@ -239,8 +235,3 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 - [Αποκτήστε Υπολογιζόμενο Στυλ Java – Εξαγωγή Χρώματος Φόντου από HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [Πώς να φορτώσετε HTML, ορίσετε DPI Συσκευής & διαβάσετε το χρώμα φόντου](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Δημιουργία HTML από JavaScript σε Java – Πλήρης Οδηγός βήμα‑βήμα](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

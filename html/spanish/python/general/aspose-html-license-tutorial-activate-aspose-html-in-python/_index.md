@@ -54,10 +54,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: Tutorial de Licencia Aspose HTML – Activar Aspose.HTML en Python
 url: /es/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutorial de Licencia Aspose HTML – Activar Aspose.HTML en Python
 
@@ -96,7 +90,7 @@ Antes de sumergirnos, asegúrate de tener:
 2. El paquete **Aspose.HTML for Python via .NET** instalado. Puedes obtenerlo con:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Un **archivo de licencia Aspose.HTML válido** (`license.lic`). Si aún no tienes uno, solicítalo en el portal de Aspose.
@@ -260,8 +254,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Cómo establecer tiempo de espera en Aspose.HTML para Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Crear archivo HTML en Java y configurar el servicio de red (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Comment charger un fichier HTML en Python avec Aspose.HTML
 url: /fr/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger un fichier HTML en Python avec Aspose.HTML
 
 Si vous devez **load HTML file python** et travailler avec son DOM, ce tutoriel vous montre le flux de travail complet. Vous verrez comment importer la bibliothèque Aspose.HTML, charger un fichier HTML, manipuler le DOM en ajoutant des éléments, et enfin **convert HTML to PDF** — le tout avec du code clair et exécutable.
@@ -77,7 +73,7 @@ Travailler avec du HTML en Python s’arrête souvent à l’analyse de chaînes
 ## Étape 1 : Installer Aspose.HTML pour Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Le package inclut l’espace de noms `aspose.html` utilisé tout au long de ce guide. L’installer une fois rend la fonctionnalité **load html file python** disponible dans tout projet.
@@ -198,8 +194,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
 - [Charger des documents HTML depuis un fichier avec Aspose.HTML pour Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Comment convertir HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

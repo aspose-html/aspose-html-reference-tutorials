@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 Aspose.HTML 從檔案載入 HTML 文件
 url: /zh-hant/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.HTML 從檔案載入 HTML 文件
 
 如果您需要 **從檔案載入 HTML 文件** 並控制其渲染，本教學將提供一個完整、可直接執行的解決方案。您將會看到如何設定影像渲染、啟用文字 hinting，並提供一個自訂資源處理程式，對外部資產回傳空的串流。完成本指南後，您即可將處理過的 HTML 儲存至記憶體串流或其他任意目的地。
@@ -225,8 +221,3 @@ class MemoryResourceHandler : ResourceHandler
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

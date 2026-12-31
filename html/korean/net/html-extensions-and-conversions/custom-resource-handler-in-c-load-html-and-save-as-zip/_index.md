@@ -22,10 +22,6 @@ title: C#에서 사용자 정의 리소스 핸들러 – HTML 로드 및 ZIP으�
 url: /ko/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤 리소스 핸들러 – URL에서 HTML 로드 및 HTML을 ZIP으로 저장
 
 실제 페이지를 가져와 모든 이미지, 스크립트, 스타일시트를 저장하고, 이를 깔끔한 ZIP 파일로 배포하는 **custom resource handler**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 프로젝트—예를 들어 오프라인 리더, 아카이브 도구, 테스트 스위트—에서 **load HTML from URL**을 수행하고 모든 외부 자산을 캡처한 뒤, 디스크에 쓰지 않고 **save HTML as ZIP**을 원합니다.  
@@ -210,8 +206,3 @@ class Program
 다음 단계는? `MemoryStream`을 파일 기반 스트림으로 교체해 대규모 사이트를 처리하거나, `HtmlSaveOptions`를 실험해 출력 레이아웃을 맞춤화해 보세요. 또한 **download HTML with resources**를 ZIP이 아니라 PDF로 저장해야 할 경우를 대비해 Aspose.HTML의 PDF 변환 기능을 살펴볼 수도 있습니다.
 
 코딩을 즐기세요, 그리고 여러분의 아카이브가 언제나 깔끔하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

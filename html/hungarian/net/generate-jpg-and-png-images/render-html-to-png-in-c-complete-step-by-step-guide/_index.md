@@ -24,10 +24,6 @@ title: HTML renderelése PNG formátumba C#‑ban – Teljes lépésről‑lép�
 url: /hu/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-re C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt már **render HTML to PNG**-re, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor bélyegképeket, e‑mail előnézeteket vagy PDF‑eket szeretne generálni egy élő weboldalból. A jó hír? Az Aspose.HTML‑el néhány sor kóddal átalakíthatod a weboldalt képpé, és finomhangolt vezérlést kapsz a háttérszín, a kép méretei és a szöveg renderelése felett.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 A program futtatása után nyisd meg a `output/page.png` fájlt. Egy hűséges pillanatképet kell látnod a `https://example.com` oldalról 1024 × 768 pixel méretben, egy egységes fehér háttérrel. Ha a kép elmosódott, növeld a méreteket vagy állíts be magasabb DPI‑t a `renderingOptions.DpiX`/`DpiY` segítségével.
 
-![render html to png kimenet](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png kimenet")
-
 *Alt szöveg: render html to png kimenet*
 
 ## Gyakori buktatók és profi tippek
@@ -181,8 +175,3 @@ Most már egy stabil, termelés‑kész recepted van a **render HTML to PNG** v�
 Próbáld ki: módosítsd a méreteket, próbálj ki másik URL‑t, vagy ments JPEG‑ként. Ugyanez a minta működik PDF‑ekkel, SVG‑kkel vagy akár többoldalas TIFF‑ekkel – csak cseréld le a renderelő osztályt.  
 
 Ha bármilyen problémába ütközöl, vagy fejlettebb szcenáriókat szeretnél felfedezni, mint a fej nélküli JavaScript végrehajtás, nézd meg az Aspose hivatalos dokumentációját, vagy hagyj egy megjegyzést alább. Boldog renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

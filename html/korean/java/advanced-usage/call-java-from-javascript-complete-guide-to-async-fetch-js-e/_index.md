@@ -57,11 +57,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "JavaScript에서 Java를 호출하는 방법, async fetch 및 JS engine"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # JavaScript 비동기 fetch 및 JS 엔진에서 Java 호출 방법
 
@@ -309,9 +306,3 @@ Happy coding!
 - [Java에서 Javascript 호출, 호스트 객체 추가 및 Javascript 실행](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Java에서 Javascript 실행 완전 가이드](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Java에서 스크립트 실행 활성화 완전 Aspose HTML 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

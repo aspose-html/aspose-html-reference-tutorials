@@ -23,10 +23,6 @@ title: Jak wyodrębnić HTML w Javie – wyodrębnić tekst i podświetlić sło
 url: /pl/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić HTML w Javie – Wyodrębnianie tekstu i podświetlanie słów
 
 Zastanawiałeś się kiedyś **jak wyodrębnić html** z ogromnego pliku, nie tracąc włosów? Nie jesteś jedyny. Kiedy musisz pobrać czysty tekst z określonych stron, oznaczyć każde wystąpienie terminu i zapisać podświetloną wersję, proces może przypominać żonglowanie nożami.  
@@ -45,8 +41,6 @@ Pod koniec tego tutorialu będziesz mieć działający program, który:
 Wymagania wstępne? Wystarczy aktualny JDK (8 lub nowszy) oraz biblioteka Aspose.HTML for Java w classpath. Jeśli nigdy wcześniej nie używałeś Aspose, pomyśl o niej jak o scyzoryku szwajcarskim do manipulacji HTML‑em — szybka, niezawodna i w pełni udokumentowana.
 
 ---
-
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
 
 *Tekst alternatywny obrazu: przykład jak wyodrębnić html pokazujący przepływ pracy od ładowania do zapisu.*
 
@@ -203,8 +197,3 @@ public class TextDemo {
 Właśnie omówiliśmy **how to extract html** przy użyciu Aspose.HTML for Java, pokazaliśmy, jak **extract text from html**, przedstawiliśmy czysty sposób na **highlight word in html**, oraz wyjaśniliśmy **how to search html** dla dowolnego terminu. Pełny przykład łączy wszystko w jedną całość, więc możesz go skopiować, wkleić i uruchomić od razu.
 
 Co dalej? Spróbuj zamienić czerwone
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

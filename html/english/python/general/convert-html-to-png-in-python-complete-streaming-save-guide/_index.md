@@ -29,10 +29,6 @@ title: Convert HTML to PNG in Python – Complete Streaming Save Guide
 url: /python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to PNG in Python – Complete Streaming Save Guide
 
 Ever wondered **how to convert HTML to PNG in Python** without creating a temporary file on disk? In this tutorial we’ll walk you through the exact steps to **convert HTML to PNG** using the streaming‑save feature, so you can **write PNG to file** quickly and cleanly. Whether you’re turning a massive report page into an image or need a thumbnail for a web preview, the technique works for any size HTML document.
@@ -56,7 +52,7 @@ No prior experience with image conversion libraries is needed—just a basic gra
 Before we can **convert HTML to PNG**, we need a library that understands HTML rendering and can output raster images. In this example we’ll use **Aspose.HTML for Python via .NET**, which offers a `Converter` class with built‑in streaming support.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** If you’re on a constrained environment (e.g., AWS Lambda), consider using a slim Docker image that already contains the native dependencies. It saves you from wrestling with runtime errors later.
@@ -213,17 +209,10 @@ We’ve just covered **how to convert HTML to PNG in Python** using a streaming 
 
 What’s next? Try swapping `PNGSaveOptions` for `JpegSaveOptions` to generate compressed thumbnails, or experiment with the `Resolution` property to control DPI. You could also pipe the stream directly into an HTTP response for
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

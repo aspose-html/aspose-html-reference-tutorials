@@ -24,10 +24,6 @@ title: Ορισμός μεγέθους σελίδας PDF σε Java – Πλήρ
 url: /el/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-complete-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Μεγέθους Σελίδας PDF σε Java – Πλήρης Οδηγός HTML σε PDF
 
 Έχετε χρειαστεί ποτέ να **ορίσετε το μέγεθος σελίδας PDF** όταν μετατρέπετε ένα αρχείο HTML σε PDF χρησιμοποιώντας Java; Δεν είστε οι μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα: οι προεπιλεγμένες διαστάσεις σελίδας δεν ταιριάζουν με τη διάταξη που σχεδίασαν στο πρόγραμμα περιήγησης, και το αποτέλεσμα φαίνεται συμπιεσμένο ή υπερέκτεινο.
@@ -228,8 +224,3 @@ license.setLicense("Aspose.Total.Java.lic");
 Έχετε περισσότερες ερωτήσεις σχετικά με τη μετατροπή **html file to pdf**, ή θέλετε να δείτε πώς να ενσωματώσετε γραμματοσειρές; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή κωδικοποίηση!
 
 ![Διάγραμμα που δείχνει τη ροή μετατροπής με ορισμένο μέγεθος σελίδας pdf](/images/set-pdf-page-size.png "παράδειγμα ορισμού μεγέθους σελίδας pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

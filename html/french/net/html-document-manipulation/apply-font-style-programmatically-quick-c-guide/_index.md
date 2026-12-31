@@ -25,10 +25,6 @@ title: Appliquer le style de police par programmation – Guide rapide C#
 url: /fr/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer le style de police par programme – Guide rapide C#
 
 Vous avez déjà eu besoin **d’appliquer un style de police** à un élément UI sans savoir par où commencer ? Vous n’êtes pas seul — la plupart des développeurs rencontrent ce problème lorsqu’ils s’aventurent pour la première fois dans le formatage dynamique du texte. La bonne nouvelle ? En quelques minutes, vous saurez exactement comment modifier l’apparence d’un label, supprimer le soulignement du texte et définir du texte en gras par programme sans fouiller dans une infinité de docs.
@@ -232,10 +228,3 @@ Et après ? Essayez de combiner cette approche avec des paramètres définis p
 Si ce **tutoriel de formatage de texte** vous a été utile, n’hésitez pas à laisser un commentaire ou à partager vos propres variantes. Bon codage, et que votre UI ressemble toujours exactement à ce que vous aviez imaginé ! 
 
 ---
-
-![Capture d’écran montrant comment appliquer le style de police à un label en C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

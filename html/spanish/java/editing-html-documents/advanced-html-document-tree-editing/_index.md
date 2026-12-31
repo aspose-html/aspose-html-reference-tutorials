@@ -71,10 +71,6 @@ url: /es/java/editing-html-documents/advanced-html-document-tree-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo generar PDF a partir de HTML usando Aspose.HTML para Java
 
 ## Introducción
@@ -232,20 +228,12 @@ Ahora tienes un flujo de trabajo completo, de extremo a extremo, para **generar 
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Última actualización:** 2026-06-14  
+**Probado con:** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Convertir HTML a PDF Java – Configuración del entorno en Aspose.HTML](/html/java/configuring-environment/)
 - [Crear PDF a partir de HTML – Establecer hoja de estilo de usuario en Aspose.HTML para Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/java/editing-html-documents/edit-html-document-tree/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -22,10 +22,6 @@ title: 메모리 스트림 생성 C# – 맞춤 스트림 생성 가이드
 url: /ko/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create memory stream c# – 사용자 지정 스트림 생성 가이드
 
 Ever needed to **create memory stream c#** but weren't sure which API to pick? You're not the only one. In many legacy projects you’ll find `IOutputStorage`, while newer codebases prefer `ResourceHandler`. Either way, the goal is the same: produce a `Stream` that your framework can consume.
@@ -158,8 +154,6 @@ public class MyHandler : ResourceHandler
 
 ## 이미지 일러스트레이션
 
-![Create memory stream c# 프로세스를 보여주는 다이어그램](https://example.com/images/create-memory-stream-diagram.png)
-
 *대체 텍스트:* Create memory stream c# 프로세스를 보여주는 다이어그램
 
 ## 전체 실행 가능한 예제
@@ -269,8 +263,3 @@ A: 최신 `ResourceHandler`는 추가 베이스 클래스 로직으로 인해 �
 우리는 이제까지 실제 환경에서 마주칠 수 있는 모든 관점에서 **create memory stream c#**를 다루었습니다. 레거시 `IOutputStorage` 패턴과 최신 `ResourceHandler` 클래스를 사용한 **how to create stream** 방법을 알게 되었으며, **how to handle resources**를 책임감 있게 처리하고 대용량 파일이나 async 시나리오에 대한 **custom stream creation**을 확장하는 실용적인 팁도 확인했습니다.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

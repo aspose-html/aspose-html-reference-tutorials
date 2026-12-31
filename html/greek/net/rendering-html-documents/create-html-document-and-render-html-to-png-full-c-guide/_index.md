@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου HTML και απόδοση HTML σ�
 url: /el/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου HTML και Απόδοση HTML σε PNG – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε έγγραφο html** προγραμματιστικά και στη συνέχεια να το μετατρέψετε σε εικόνα που μπορείτε να ενσωματώσετε σε μια αναφορά; Δεν είστε ο μόνος. Σε πολλά dashboards, ενημερωτικά δελτία email ή αυτοματοποιημένες γραμμές ελέγχου, οι προγραμματιστές πρέπει να **αποδώσουν html σε png** σε πραγματικό χρόνο.  
@@ -224,8 +220,3 @@ namespace HtmlToPngDemo
 Δοκιμάστε το, προσαρμόστε τις διαστάσεις, αλλάξτε το markup, και δείτε πόσο εύκολο είναι να μετατρέψετε οποιοδήποτε απόσπασμα HTML σε καθαρό PNG. Αν αντιμετωπίσετε προβλήματα, επιστρέψτε στον πίνακα “Συχνές Ερωτήσεις” ή αφήστε ένα σχόλιο—καλή προγραμματιστική!  
 
 ![create html document rendered as PNG](images/create-html-doc.png "create html document")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

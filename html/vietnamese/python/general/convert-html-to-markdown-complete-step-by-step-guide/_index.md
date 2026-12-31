@@ -49,10 +49,6 @@ title: Chuyển đổi HTML sang Markdown – Hướng dẫn chi tiết từng b
 url: /vi/python/general/convert-html-to-markdown-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang Markdown – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm sao **chuyển đổi HTML sang Markdown** mà không phải rối bời không? Bạn không phải là người duy nhất. Dù bạn đang di chuyển một blog, tài liệu hoá một API, hay chỉ cần một phiên bản văn bản sạch của một trang web, việc chuyển HTML sang Markdown có thể tiết kiệm cho bạn hàng giờ chỉnh sửa thủ công.
@@ -67,7 +63,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng máy của bạn đã có:
 - **Aspose.HTML for Python via .NET** (hoặc bất kỳ thư viện nào cung cấp `HTMLDocument`, `MarkdownSaveOptions`, và `Converter`). Bạn có thể cài đặt nó bằng:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Một **tệp HTML mẫu** (`input.html`) đặt trong thư mục bạn kiểm soát. Tệp có thể đơn giản chỉ là một thẻ `<h1>` duy nhất hoặc phức tạp như một trang đầy đủ với bảng và hình ảnh.
@@ -250,16 +246,8 @@ Nếu bạn đã sẵn sàng bước tiếp, hãy cân nhắc:
 
 Chúc bạn chuyển đổi vui vẻ, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
 
-![ví dụ đầu ra chuyển đổi html sang markdown](https://example.com/images/convert-html-to-markdown.png "ví dụ đầu ra chuyển đổi html sang markdown")
-
-
 ## Related Tutorials
 
 - [Markdown sang HTML Java - Chuyển đổi với Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

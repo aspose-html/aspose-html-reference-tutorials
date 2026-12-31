@@ -56,10 +56,6 @@ title: 如何在 C# 中将 HTML 转换为 PDF – 步骤指南
 url: /zh/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 HTML 转换为 PDF – 步骤指南
 
 如果您需要在 .NET 应用程序中 **convert HTML to PDF**，本教程为您展示一个可直接运行的解决方案。您将看到如何 **save HTML as PDF**，配置转换选项，并从任何 HTML 源生成可靠的 PDF 文件。
@@ -264,8 +260,3 @@ class Program
 - [在 C# 中从 HTML 创建 PDF – 完整步骤指南](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
 - [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整步骤指南](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

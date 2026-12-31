@@ -48,10 +48,6 @@ title: Φόρτωση HTML από URL σε Java – Πλήρης Οδηγός μ
 url: /el/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση HTML από URL σε Java – Πλήρης Οδηγός με CSS & XPath
 
 Έχετε χρειαστεί ποτέ να **φορτώσετε HTML από URL** σε μια εφαρμογή Java και να εξάγετε συγκεκριμένους συνδέσμους χωρίς να γράψετε έναν πλήρη web‑crawler; Δεν είστε μόνοι. Είτε δημιουργείτε έναν διαχειριστή λήψεων, έναν συγκεντρωτή περιεχομένου, είτε απλώς είστε περίεργοι για τις σελίδες που επισκέπτεστε, η δυνατότητα ανάκτησης μιας σελίδας, **αναζήτησης HTML με CSS**, και στη συνέχεια **καταμέτρησης κόμβων XPath** είναι μια χρήσιμη δεξιότητα.
@@ -278,8 +274,3 @@ XPath found 3 nodes.
 - [Φόρτωση Εγγράφων HTML από Ροή με Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Φόρτωση Εγγράφων HTML από Αρχείο στο Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

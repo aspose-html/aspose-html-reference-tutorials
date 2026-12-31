@@ -23,10 +23,6 @@ title: Javaで計算されたスタイルを取得 – HTMLから背景色を抽
 url: /ja/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java の取得 – HTML から背景色を抽出する方法
 
 特定の要素の **computed style java** を取得したいが、どこから始めればよいかわからないことはありませんか？ あなたは一人ではありません。開発者は、ブラウザが最終的に適用する CSS の値を取得しようとすると壁にぶつかることが多いです。このチュートリアルでは、HTML ドキュメントを Java で読み込み、対象要素を特定し、Aspose.HTML を使用して計算されたスタイル（特に取得しにくい背景色）を取得する手順を解説します。
@@ -200,8 +196,6 @@ public class GetComputedStyleDemo {
 
 ## ビジュアルリファレンス
 
-![背景色を示す Get computed style java のコンソール出力](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *上のスクリーンショットは、背景色が正常に抽出されたときのコンソール出力例です。*
 
 ---
@@ -217,8 +211,3 @@ Aspose.HTML を使って **get computed style java** をマスターし、HTML �
 - Selenium と組み合わせて、エンドツーエンド UI テストで視覚的プロパティを検証する  
 
 ロード、ロケート、コンピュート、エクストラクトというパターンは変わりません。コーディングを楽しみ、CSS が期待通りに解決されることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

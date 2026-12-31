@@ -28,10 +28,6 @@ title: Mengambil JSON dengan JavaScript di Java – Panduan Lengkap
 url: /id/java/creating-managing-html-documents/fetch-json-with-javascript-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json with javascript in Java – Panduan Lengkap
 
 Pernah membutuhkan untuk **fetch json with javascript** saat berjalan di dalam aplikasi Java? Anda tidak sendirian. Dalam banyak skenario integrasi Anda akan ingin mengambil data remote, membiarkan skrip memprosesnya, lalu menangkap HTML yang dirender—semua tanpa meluncurkan browser.  
@@ -214,14 +210,8 @@ Cobalah, ubah skripnya, dan biarkan rendering sisi Java melakukan pekerjaan bera
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create HTML Documents Asynchronously in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

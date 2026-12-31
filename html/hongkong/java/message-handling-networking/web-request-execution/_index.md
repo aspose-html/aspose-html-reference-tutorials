@@ -9,10 +9,6 @@ url: /zh-hant/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 HTML 為 PDF – 在 Aspose.HTML for Java 中執行 Web 請求
 
 ## 介紹
@@ -162,13 +158,6 @@ A: 您可於 [purchase page](https://purchase.aspose.com/buy) 購買 Aspose.HTML
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-02-23  
+**測試環境：** Aspose.HTML for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  

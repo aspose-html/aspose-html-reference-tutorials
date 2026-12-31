@@ -25,10 +25,6 @@ title: Převod HTML do PDF a zkomprimování – Kompletní průvodce C#
 url: /cs/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF a Zip It – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **renderovat HTML do PDF** za běhu a poté poslat soubor klientovi jako jeden archiv? Možná budujete službu pro reportování, která načte živou webovou stránku, převede ji na PDF a výsledek uloží do zipu pro snadné stažení. V tomto tutoriálu vás provedeme přesně tím – renderování vzdálené webové stránky do PDF a následné **komprimování PDF v zipu** bez jakéhokoli zápisu na disk.
@@ -227,8 +223,3 @@ Pokud spustíte program a zip bude prázdný, zkontrolujte, zda je URL dostupná
 ## Závěr
 
 Ukázali jsme vám, jak **renderovat HTML do PDF**, **převést URL na PDF**, **generovat PDF z webu** a nakonec **zabalit PDF soubor do zipu** – vše v čistém, paměťově‑orientovaném workflow.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

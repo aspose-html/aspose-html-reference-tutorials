@@ -45,10 +45,6 @@ title: Ustaw innerHTML elementu span w C# przy użyciu Aspose.HTML – kompl
 url: /pl/net/html-document-manipulation/set-span-innerhtml-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienie innerHTML elementu span w C# przy użyciu Aspose.HTML – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **ustawić innerHTML elementu span** podczas tworzenia HTML w locie w C#? Być może generujesz raport, szablon e‑maila lub szybki fragment interfejsu i potrzebujesz, aby tekst był pogrubiony i pochylony. Dobra wiadomość? Dzięki Aspose.HTML możesz to zrobić w zaledwie kilku linijkach — bez skomplikowanego łączenia łańcuchów znaków.
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Dołączanie elementu do body w Aspose.HTML dla Java przy użyciu obserwatora mutacji DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Jak dodać CSS – CSS inline do dokumentów HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

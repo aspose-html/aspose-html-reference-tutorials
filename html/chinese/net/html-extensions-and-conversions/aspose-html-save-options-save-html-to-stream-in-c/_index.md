@@ -20,10 +20,6 @@ title: Aspose HTML 保存选项：在 C# 中将 HTML 保存到流
 url: /zh/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options：在 C# 中将 HTML 保存到流
 
 是否曾需要 **Aspose HTML Save Options** 来获取生成的 HTML 文档而不触及文件系统？你并不是唯一有此需求的人。在许多以 Web 为中心的应用中，我们希望将所有内容保存在内存中——无论是用于单元测试、将标记通过网络发送，还是仅仅为了避免临时文件。
@@ -223,8 +219,3 @@ class Program
 接下来可以做什么？尝试扩展处理程序以捕获 CSS 文件，或将生成的字符串直接写入 Web API 的 HTTP 响应。你也可以尝试使用 `PdfSaveOptions` 从同一内存文档生成 PDF——Aspose 让这种切换变得轻而易举。
 
 有问题或特殊使用场景？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

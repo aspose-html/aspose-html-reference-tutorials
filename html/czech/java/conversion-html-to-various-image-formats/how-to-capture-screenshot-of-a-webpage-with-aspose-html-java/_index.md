@@ -24,10 +24,6 @@ title: Jak zachytit snímek obrazovky webové stránky pomocí Aspose HTML – J
 url: /cs/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zachytit screenshot webové stránky pomocí Aspose HTML – Java průvodce
 
 Už jste se někdy zamýšleli **jak zachytit screenshot** dynamické webové stránky bez otevření prohlížeče? Nejste v tom sami. V mnoha projektech—testování, monitorování nebo archivaci obsahu—potřebujete spolehlivý způsob, jak převést HTML na bitmapový soubor. Dobrá zpráva? Aspose.HTML pro Java to dělá hračkou.
@@ -158,10 +154,3 @@ Nyní máte robustní, end‑to‑end řešení pro **how to capture screenshot*
 Neváhejte experimentovat: změňte DPI pro tiskové kvality, zaměňte PNG za JPEG, pokud záleží na velikosti souboru, nebo integrujte tento kód do CI pipeline pro automatizované UI regresní testování.
 
 Máte otázky ohledně **how to convert html** v jiných prostředích, nebo potřebujete pomoc s autentizačními triky? Zanechte komentář níže a šťastné programování!
-
-![jak zachytit screenshot webové stránky pomocí Aspose HTML Java](https://example.com/assets/screenshot-demo.png "jak zachytit screenshot webové stránky pomocí Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

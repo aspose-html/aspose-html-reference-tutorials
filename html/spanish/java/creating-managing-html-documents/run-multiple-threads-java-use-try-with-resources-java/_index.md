@@ -23,10 +23,6 @@ title: Ejecutar varios hilos en Java – usar try‑with‑resources en Java
 url: /es/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ejecutar varios hilos java – usar try with resources java
 
 ¿Alguna vez te has preguntado cómo **ejecutar varios hilos java** sin pisarse los talones? No eres el único: la mayoría de los desarrolladores se topan con el mismo obstáculo cuando intentan compartir un objeto mutable entre hilos. ¿La buena noticia? Existe una forma limpia y moderna de hacerlo, y comienza con la sentencia `try‑with‑resources`.
@@ -251,8 +247,3 @@ A partir de aquí podrías explorar:
 - Añadir manejo de errores más sofisticado o lógica de reintentos para I/O inestable.
 
 Pruébalo, ajusta el número de trabajadores y observa cómo la salida de la consola se mantiene ordenada—sin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Πώς να χρησιμοποιήσετε το Sandbox για τη με�
 url: /el/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Sandbox για Μετατροπή HTML‑σε‑PDF σε Java
 
 Έχετε αναρωτηθεί **πώς να χρησιμοποιήσετε sandbox** όταν μετατρέπετε ιστοσελίδες σε αρχεία PDF; Δεν είστε οι μόνοι—πολλοί προγραμματιστές Java συναντούν προβλήματα όταν οι κανόνες CSS @media αγνοούν τις διαστάσεις που έχετε ορίσει, ή όταν ένας απομακρυσμένος ιστότοπος μπλοκάρει το προεπιλεγμένο user‑agent. Τα καλά νέα; Ένα sandbox σας παρέχει ένα ελεγχόμενο περιβάλλον όπου καθορίζετε το μέγεθος της οθόνης, το DPI και ακόμη και τη ζώνη ώρας, εξασφαλίζοντας ότι το παραγόμενο PDF φαίνεται ακριβώς όπως το περιμένετε.
@@ -189,8 +185,6 @@ public class SandboxTutorial {
 
 ## Οπτική Επισκόπηση
 
-![Diagram illustrating how to use sandbox for HTML‑to‑PDF conversion](https://example.com/placeholder.png "how to use sandbox diagram")
-
 *Η εικόνα δείχνει τη ροή: Java code → SandboxOptions → DocumentSandbox → Converter → PDF.*
 
 ---
@@ -201,8 +195,3 @@ public class SandboxTutorial {
 - **Μετατροπή HTML σε PDF** με ασφάλεια, χωρίς παρενέργειες από το λειτουργικό σύστημα του κεντρικού μηχανήματος.  
 - **Δημιουργία PDF από HTML** με προσαρμοσμένη **set user agent** string για ιστοτόπους που περιορίζουν το περιεχόμενο.  
 - Αντιμετώπιση ακραίων περιπτώσεων όπως ελλιπείς γραμματοσειρές, Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

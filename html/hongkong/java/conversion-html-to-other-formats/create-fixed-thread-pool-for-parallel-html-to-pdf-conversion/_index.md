@@ -49,10 +49,6 @@ title: 在 fixed thread pool PDF 轉換中為 HTML 新增段落
 url: /zh-hant/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在固定執行緒池 PDF 轉換中向 HTML 添加段落
 
 如果您需要在將大量頁面批次轉換為 PDF 時 **向 HTML 添加段落**，**固定執行緒池** 能提供可預測的效能，且不會讓 CPU 超負荷。在本教學中，您將看到 Java 的 `ExecutorService` 如何與 Aspose.HTML 結合，載入每個 HTML 檔案、注入 `<p>` 標籤，並將結果儲存為 PDF——全部不犧牲穩定性。完成後，您將擁有一個可直接執行的範例，能依機器的邏輯核心數量自動擴展。
@@ -78,8 +74,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/create-fixed-thread-pool-for
 * 在保持記憶體使用可預測的前提下，**同時處理多個檔案** 的策略。  
 * 一個快速技巧，**向每個文件添加段落 HTML**，讓您看到轉換效果。  
 * **將 HTML 儲存為 PDF** 並清理執行緒池的完整步驟。
-
-![建立固定執行緒池示意圖](https://example.com/fixed-thread-pool.png "建立固定執行緒池示意圖"){alt="建立固定執行緒池示意圖"}
 
 [建立固定執行緒池示意圖](https://example.com/fixed-thread-pool.png "建立固定執行緒池示意圖")
 
@@ -151,11 +145,6 @@ executor.awaitTermination(1, TimeUnit.HOURS);
 **最後更新：** 2026-11-05  
 **測試環境：** Aspose.HTML 24.11 for Java  
 **作者：** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -272,11 +261,3 @@ public class ParallelConversion {
 - [在 Java 中使用平行固定執行緒池將 HTML 轉換為 PDF 教學](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Java 執行緒池教學：將多個 HTML 檔案轉換為 PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [為批次 HTML 轉 PDF 建立固定執行緒池](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

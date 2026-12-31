@@ -36,10 +36,6 @@ title: Cách tải tài liệu HTML từ tệp bằng Aspose.HTML trong C#
 url: /vi/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải tài liệu HTML từ tệp bằng Aspose.HTML trong C#
 
 Nếu bạn cần **load HTML document from file** và kiểm soát việc render, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách cấu hình render hình ảnh, bật text hinting, và cung cấp một custom resource handler trả về các stream rỗng cho các tài nguyên bên ngoài. Khi kết thúc hướng dẫn, bạn có thể lưu HTML đã xử lý vào một memory stream hoặc bất kỳ đích nào khác mà bạn muốn.
@@ -229,8 +225,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tải HTML bằng máy chủ từ xa trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

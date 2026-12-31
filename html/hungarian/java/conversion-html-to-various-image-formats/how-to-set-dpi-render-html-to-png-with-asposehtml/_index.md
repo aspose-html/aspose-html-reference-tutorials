@@ -24,10 +24,6 @@ title: hogyan állítsuk be a DPI-t – HTML renderelése PNG‑be az AsposeHTML
 url: /hu/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan állítsuk be a DPI-t – HTML renderelése PNG-be az AsposeHTML segítségével
 
 Valaha is elgondolkodtál már azon, **hogyan állítsuk be a DPI-t** egy weboldalról generált képernyőképszerű képhez? Lehet, hogy 300 DPI-s PNG-re van szükséged nyomtatáshoz, vagy egy alacsony felbontású bélyegképre mobilalkalmazáshoz. Bármelyik esetben a trükk, hogy megmondjuk a renderelő motornak, milyen logikai DPI-t szeretnénk, majd hagyjuk, hogy elvégezze a nehéz munkát.  
@@ -35,8 +31,6 @@ Valaha is elgondolkodtál már azon, **hogyan állítsuk be a DPI-t** egy webold
 Ebben az útmutatóban egy élő URL-t fogunk felhasználni, rendereljük PNG fájlba, **beállítjuk a viewport méretét**, módosítjuk a DPI-t, és végül **HTML-t mentünk PNG‑ként** – mindezt az Aspose.HTML for Java segítségével. Nincs külső böngésző, nincs bonyolult parancssori eszköz – csak tiszta Java kód, amelyet bármely Maven vagy Gradle projektbe beilleszthetsz.
 
 > **Pro tipp:** Ha csak egy gyors bélyegképre van szükséged, a DPI-t hagyhatod 96 DPI‑n (a legtöbb képernyő alapértelmezett értéke). Nyomtatásra kész anyagok esetén emeld 300 DPI‑ra vagy magasabbra.
-
-![hogyan állítsuk be a DPI példája](https://example.com/images/how-to-set-dpi.png "hogyan állítsuk be a DPI példája")
 
 ## Amire szükséged lesz
 
@@ -219,8 +213,3 @@ Futtasd az osztályt, és kapsz egy PNG‑t, amely tiszteletben tartja a megadot
 Innen tovább kísérletezhetsz különböző DPI értékekkel, nagyobb viewportokkal, vagy akár tömegesen feldolgozhatsz egy URL‑listát. Szeretnél egy egész weboldalt PNG bélyegképekké konvertálni? Csak iterálj egy URL‑tömbön, és használd újra ugyanazt a sandbox konfigurációt.
 
 Boldog renderelést, és legyenek a képernyőképeid mindig pixel‑tökéletesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

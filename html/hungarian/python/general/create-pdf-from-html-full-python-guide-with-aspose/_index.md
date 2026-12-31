@@ -31,10 +31,6 @@ title: PDF létrehozása HTML‑ből – Teljes Python útmutató az Aspose‑sz
 url: /hu/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML‑ből – Teljes Python útmutató az Aspose
 
 A PDF létrehozása HTML‑ből gyakori igény, amikor web‑stílusú tartalmat kell nyomtatható dokumentummá alakítani. Akár helyi HTML‑fájllal, nyers HTML‑karakterlánccal, vagy akár távoli oldallal dolgozol, a **Aspose.HTML for Python** megbízható módot biztosít a **HTML PDF‑ként mentésére**, anélkül, hogy fej nélküli böngészőkkel kellene vesződni.
@@ -45,7 +41,7 @@ Ebben az útmutatóban megmutatjuk, hogyan alakítható egy HTML‑fájl PDF‑v
 
 - Python 3.8+ (a kód 3.10‑nél és újabb verzióknál is működik)  
 - Aktív Aspose.HTML for Python licenc vagy egy ingyenes értékelő kulcs  
-- `pip install aspose-html` a könyvtár letöltéséhez a PyPI‑ról  
+- `pip install aspose-html-net` a könyvtár letöltéséhez a PyPI‑ról  
 - Akár egy helyi HTML‑fájl, egy HTML‑karakterlánc, vagy egy URL, amelyet konvertálni szeretnél  
 
 Ennyi—nincsenek nehéz böngészők, nincs Selenium, csak tiszta Python.
@@ -55,7 +51,7 @@ Ennyi—nincsenek nehéz böngészők, nincs Selenium, csak tiszta Python.
 Mielőtt **create pdf from html**‑t tudnánk végrehajtani, a könyvtárat telepíteni és importálni kell. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ha van licencfájlod, helyezd el egy elérhető helyen (például a projekt gyökerében), és töltsd be korán:
@@ -229,8 +225,3 @@ Van egy konkrét szituáció, ami nem szerepelt? Írj egy kommentet, és együtt
 - [HTML konvertálása PDF‑be .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML konvertálása PDF‑be Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML konvertálása PDF‑be az Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

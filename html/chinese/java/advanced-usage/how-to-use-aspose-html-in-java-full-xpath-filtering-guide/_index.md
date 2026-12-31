@@ -64,10 +64,6 @@ title: 如何在 Java 中使用 Aspose HTML 遍历 NodeList
 url: /zh/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose HTML 迭代 NodeList
 
 你是否曾想过 **how to use Aspose** 从 HTML 目录中提取数据，而无需编写自定义解析器？你并非唯一。大多数 Java 开发者在需要使用 XPath 3.1 查询 HTML 文件时会遇到障碍，尤其是当目标是为特定节点 **get element text java** 时。
@@ -133,7 +129,7 @@ Aspose.HTML 支持 **50+ input and output formats**，包括 HTML、XML、PDF �
 
 ## 如何使用 Aspose HTML 加载并过滤文档
 
-此标题正好在 SEO 规则要求的位置包含了 **primary keyword**。下面我们将过程拆分为若干小步骤，每个步骤都有自己的子标题，自然地融入了 **secondary keyword**。
+下面我们将过程拆分为若干小步骤，每个步骤都有自己的子标题，自然地融入了 **secondary keyword**。
 
 ### 如何为 Java 设置 Aspose HTML
 
@@ -277,8 +273,6 @@ A: 可以。遍历 `NodeList` 后，你可以将每个价格写入 `StringBuilde
 
 如果你对超出数值的 **how to filter xml** 感兴趣，请查看 Aspose 官方的 XPath 函数文档。那里有大量示例，补充了本教程的内容。
 
-![在 Java 中使用 Aspose HTML 示例](https://example.com/images/aspose-java-xpath.png "在 Java 中使用 Aspose HTML – 可视概览")
-
 [在 Java 中使用 Aspose HTML 示例](https://example.com/images/aspose-java-xpath.png "在 Java 中使用 Aspose HTML – 可视概览")
 
 *上图展示了从加载文档到打印过滤后价格的流程。*
@@ -291,10 +285,3 @@ A: 可以。遍历 `NodeList` 后，你可以将每个价格写入 `StringBuilde
 - [遍历 Nodelist Java 读取 Html 获取图像 Src](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [如何在 Java 中使用 Xpath 读取 Html 并提取文本](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [如何在 Java 中使用 Aspose Html 完整 Xpath 过滤指南](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

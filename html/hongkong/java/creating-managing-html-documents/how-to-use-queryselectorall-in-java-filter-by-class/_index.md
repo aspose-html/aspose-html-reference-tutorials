@@ -20,10 +20,6 @@ title: 在 Java 中使用 querySelectorAll – 按類別篩選
 url: /zh-hant/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 querySelectorAll – 依類別篩選
 
 在需要從 HTML 文件中抓取特定元素時，如何在 Java 中使用 querySelectorAll 是關鍵。本教學將示範如何依類別篩選元素、讀取屬性值，並遍歷 NodeList 以取得目錄頁面的商品價格。
@@ -38,8 +34,6 @@ url: /zh-hant/java/creating-managing-html-documents/how-to-use-queryselectorall-
 * **遍歷取得的 NodeList**（`iterate nodelist java`）
 
 不需要事先了解 Aspose.HTML，只要有基本的 Java 環境與一個測試用的 HTML 檔案即可。
-
-![how to use querySelectorAll in Java example](https://example.com/images/queryselectorall-java.png "how to use querySelectorAll in Java")
 
 ---
 
@@ -209,8 +203,3 @@ public class CssSelectorDemo {
 | *`querySelectorAll` 是否區分大小寫？* | 會——在 HTML5 中，類別與屬性名稱皆為大小寫敏感。 |
 | *要如何處理超大型的 HTML 檔案？* | Aspose.HTML 會以串流方式讀取文件，你也可以將選擇器限制在子樹上（`someElement.querySelectorAll(...)`）。 |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

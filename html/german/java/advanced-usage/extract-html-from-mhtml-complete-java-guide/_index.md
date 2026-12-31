@@ -53,10 +53,6 @@ title: HTML aus MHTML extrahieren – Vollständiger Java-Leitfaden
 url: /de/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML aus MHTML extrahieren – Vollständiger Java-Leitfaden
 
 Haben Sie jemals **extract HTML from MHTML** müssen, wussten aber nicht, wo Sie anfangen sollten? Sie sind nicht allein. MHTML‑Archive bündeln eine Webseite, ihr CSS, Skripte und Bilder in einer einzigen Datei – praktisch zum Speichern, aber lästig, wenn Sie die Einzelteile zurückhaben wollen. In diesem Tutorial zeigen wir Ihnen, wie Sie MHTML extrahieren, MHTML in Dateien konvertieren und sogar Bilder aus MHTML mit Aspose.HTML für Java herausziehen.
@@ -226,11 +222,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [Wie man HTML mit Aspose.HTML für Java in MHTML konvertiert](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Wie man HTML mit Aspose.HTML für Java in PDF (Java) konvertiert](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML mit Aspose.HTML für Java in XPS konvertieren](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

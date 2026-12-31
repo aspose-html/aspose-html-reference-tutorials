@@ -35,10 +35,6 @@ title: Maak opties voor resourcebeheer om grote HTML‑pagina’s te laden
 url: /nl/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak resource handling options aan om grote HTML-pagina's te laden
 
 Als je **create resource handling options** voor een enorm HTML‑bestand moet aanmaken, laat deze gids je precies zien hoe je ze instelt en vervolgens **load large HTML page**‑inhoud veilig laadt. Grote pagina's bevatten vaak diep geneste scripts, afbeeldingen of externe bronnen die ervoor kunnen zorgen dat een parser oneindig recursief wordt. Door de automatische laaddiepte te beperken, houd je het geheugenverbruik voorspelbaar en vermijd je time‑outs.
@@ -186,8 +182,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML te renderen – Complete gids met aangepaste resource handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Aangepaste resource handler in Aspose HTML – Opslaan naar stream gids](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

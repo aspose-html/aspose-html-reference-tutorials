@@ -24,10 +24,6 @@ title: Jak pobrać właściwość CSS w Javie – odczyt koloru tła elementu
 url: /pl/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać właściwość CSS w Javie – odczyt koloru tła elementu
 
 Zastanawiałeś się kiedyś **jak uzyskać właściwość CSS** konkretnego elementu podczas parsowania pliku HTML w Javie? Być może tworzysz web‑scrapera, konwerter PDF lub po prostu musisz zweryfikować zasady stylizacji przed wypuszczeniem strony. Dobrą wiadomością jest to, że nie musisz uruchamiać przeglądarki ani pisać własnego parsera — Aspose.HTML for Java wykona ciężką pracę za Ciebie.
@@ -250,8 +246,3 @@ O: Aspose.HTML jest zoptymalizowane pod kątem szybkości, ale ładowanie dokume
 Omówiliśmy **jak uzyskać właściwość CSS** dla konkretnego elementu, przedstawiliśmy **ładowanie dokumentu html w Javie**, pokazaliśmy jak **odczytać kolor tła elementu**, a nawet **wyodrębnić background-color w Javie** w formatach `rgb` i szesnastkowym. Dzięki tej wiedzy możesz pewnie sprawdzać style, weryfikować implementacje projektów lub przekazywać wartości CSS do dalszych procesów.
 
 Masz własny wariant tego przykładu? Może potrzebujesz pobrać `color` akapitu lub `border` przycisku. Dodaj komentarz i kontynuujmy dyskusję. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

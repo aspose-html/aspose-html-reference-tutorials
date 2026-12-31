@@ -22,10 +22,6 @@ title: تحويل HTML إلى PDF – الدليل الكامل لتحويل ا�
 url: /ar/java/conversion-html-to-other-formats/html-to-pdf-conversion-complete-guide-to-batch-convert-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF – دليل التحويل الجماعي المتكامل
 
 هل احتجت يومًا إلى **html to pdf conversion** لعشرات الملفات وتساءلت ما إذا كان عليك تشغيل عملية منفصلة لكل ملف؟ هذه مشكلة شائعة، خاصةً عندما يتطلب المشروع نفسه تحويل رسومات SVG إلى صور PNG أو تحويل الكتب الإلكترونية إلى مستندات Word. في هذا الدليل سنوضح لك **how to batch convert** مجموعة مختلطة من المستندات باستخدام برنامج Java واحد نظيف.  
@@ -236,8 +232,6 @@ Aspose.HTML يكتب رسائل تشخيصية إلى وحدة التحكم بش
 
 ## Visual Overview
 
-![مخطط تحويل HTML إلى PDF دفعي](https://example.com/batch-diagram.png "مخطط يوضح كيفية طابور ومعالجة تحويل HTML إلى PDF، وتحويل SVG إلى PNG، وتحويل EPUB إلى DOCX معًا")
-
 *نص بديل للصورة:* **html to pdf conversion** مخطط يوضح معالجة أنواع ملفات متعددة في تشغيل واحد.
 
 ---
@@ -249,8 +243,3 @@ Aspose.HTML يكتب رسائل تشخيصية إلى وحدة التحكم بش
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة علامة مائية إلى PDF، أو ضغط مخرجات PNG، أو دمج هذه الدفعة في خدمة مصغرة باستخدام Spring Boot. النمط نفسه قابل للتوسع—فقط استمر في إضافة المهام ودع محرك الدفعة يتولى العمل الشاق.
 
 إذا واجهت أي صعوبات أو كان لديك أفكار لتحسينات إضافية، لا تتردد في ترك تعليق أدناه. برمجة سعيدة، واستمتع ببساطة التحويل الجماعي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

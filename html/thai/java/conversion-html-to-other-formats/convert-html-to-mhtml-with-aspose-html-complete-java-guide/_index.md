@@ -22,10 +22,6 @@ title: แปลง HTML เป็น MHTML ด้วย Aspose.HTML – คู�
 url: /th/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น MHTML ด้วย Aspose.HTML – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **แปลง HTML เป็น MHTML** แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการไฟล์เก็บข้อมูลหน้าเว็บแบบไฟล์เดียวสำหรับการดูแบบออฟไลน์หรือฝังในอีเมล ข่าวดีคือ? ด้วย Aspose.HTML คุณสามารถทำได้ในไม่กี่บรรทัด และบทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจน **วิธีแปลง HTML** อย่างรวดเร็ว
@@ -132,8 +128,6 @@ public class HtmlToMhtml {
 
 > **ผลลัพธ์ที่คาดหวัง:** หลังจากรันโปรแกรม คุณจะพบไฟล์ `sample.mhtml` อยู่ในโฟลเดอร์ `output` การเปิดไฟล์นี้ในเบราว์เซอร์ (Chrome, Edge หรือ Firefox) ควรแสดงหน้าเดิมอย่างตรงตามที่คุณบันทึก HTML ไว้
 
-![แผนภาพตัวอย่างการแปลง html เป็น mhtml](https://example.com/convert-html-to-mhtml-diagram.png "แผนภาพแสดงกระบวนการจากไฟล์ HTML ไปยังผลลัพธ์ MHTML")
-
 ---
 
 ## วิธีแปลง HTML – การเตรียมสภาพแวดล้อมของคุณ
@@ -191,8 +185,3 @@ System.out.println("File size: " + converted.length + " bytes");
 ต่อไปทำอะไร? ลองแปลงหน้าที่เป็นไดนามิกและดึงข้อมูลผ่าน AJAX—เพียงดึง HTML ที่เรนเดอร์แล้วส่งให้คอนเวอร์เตอร์เดียวกัน หรือสำรวจรูปแบบอื่น ๆ เช่น PDF หรือ PNG โดยเปลี่ยน `ConversionFormat.MHTML` เป็น `ConversionFormat.PDF` ความเป็นไปได้ไม่มีที่สิ้นสุด และตรรกะหลักเดียวกันจะช่วยคุณได้ดีเสมอ
 
 มีคำถามหรือพบวิธีปรับแต่งที่เจ๋ง? ฝากคอมเมนต์ด้านล่าง แบ่งปันประสบการณ์ของคุณ และขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

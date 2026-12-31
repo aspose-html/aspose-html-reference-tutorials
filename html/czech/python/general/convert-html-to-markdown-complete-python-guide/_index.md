@@ -42,10 +42,6 @@ title: Převod HTML na Markdown – Kompletní průvodce Pythonem
 url: /cs/python/general/convert-html-to-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli **jak převést HTML** na čistý, čitelný Markdown, aniž byste ztratili důležité odkazy? Nejste v tom sami. Mnoho vývojářů potřebuje **convert HTML to Markdown** pro generátory statických stránek, dokumentační pipeline nebo prostě jen pro udržení obsahu pod verzovacím kontrolou lehkým. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které nejen **convert html to markdown**, ale také vám umožní **extract links from HTML** a **save HTML as Markdown** pomocí několika řádků Pythonu.
@@ -72,7 +68,7 @@ Než se pustíme do kódu, ujistěte se, že máte:
 Aspose.HTML je komerční knihovna, ale nabízí bezplatnou NuGet/PyPI verzi, která funguje perfektně pro většinu úloh převodu.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pokud narazíte na chybu oprávnění, přidejte před příkaz `--user` nebo spusťte příkaz ve vašem virtuálním prostředí. Po instalaci můžete importovat potřebné třídy přímo z `aspose.html`.
@@ -237,14 +233,8 @@ Vyzkoušejte ho, upravte příznaky funkcí a sledujte, jak se váš dokumentač
 
 Šťastné programování! 🚀
 
-
 ## Související tutoriály
 
 - [Markdown na HTML Java – Převod s Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

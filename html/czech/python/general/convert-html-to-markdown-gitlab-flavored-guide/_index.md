@@ -33,10 +33,6 @@ title: Převést HTML na Markdown – Průvodce s rozšířením GitLab
 url: /cs/python/general/convert-html-to-markdown-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown – GitLab Flavored Guide
 
 Už jste se někdy zamysleli, jak **převést HTML na Markdown** bez toho, abyste si trhali vlasy? Nejste v tom sami. Ať už migrujete dokumentační web na GitLab nebo jen potřebujete úhlednou čistou textovou verzi webové stránky, převod HTML na Markdown může připomínat řešení puzzle s chybějícími dílky.
@@ -195,8 +191,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

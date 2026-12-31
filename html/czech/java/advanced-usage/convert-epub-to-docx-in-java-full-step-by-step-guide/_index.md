@@ -45,10 +45,6 @@ title: Převod EPUB do DOCX v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EPUB do DOCX v Javě – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli **jak převést soubory EPUB** na editovatelné dokumenty Word bez ztráty původního rozvržení? Nejste v tom sami. V tomto tutoriálu vás provedeme přesný proces **převodu EPUB do DOCX** pomocí Aspose.HTML pro Java a zároveň vám ukážeme, jak **přidat zalomení stránky do docx**, aby každá kapitola začínala na nové stránce. Na konci budete mít připravený spustitelný Java program, který změní jakýkoli e‑book na upravitelný soubor Word – ideální pro editaci, publikaci nebo archivaci.
@@ -63,8 +59,6 @@ Probereme vše, co potřebujete: požadovanou Maven závislost, kompletní ukáz
 - IDE nebo textový editor (IntelliJ IDEA, Eclipse, VS Code… libovolný).
 
 A to je vše. Žádné těžkopádné PDF nástroje, žádná automatizace Office a žádné problémy s licencí – Aspose.HTML pro Java se postará o těžkou práci za vás.
-
-![convert epub to docx example](https://example.com/convert-epub-to-docx.png "Screenshot of Java code converting EPUB to DOCX")
 
 *Alt text: příklad převodu epub do docx zobrazující Java kód a výstupní soubor.*
 
@@ -222,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést EPUB do PDF pomocí Javy – s využitím Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – Převod EPUB do XPS tutoriál](/html/english/java/converting-epub-to-xps/)
 - [Převod EPUB na obrázky pomocí Aspose HTML pro Javu](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Cách tạo PDF từ SVG trong Python – hướng dẫn đầy đủ
 url: /vi/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ SVG trong Python – hướng dẫn đầy đủ
 
 Nếu bạn cần **tạo PDF từ SVG** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi sẽ hướng dẫn chuyển đổi một tệp SVG sang PDF bằng một công cụ chuyển đổi SVG‑to‑PDF phổ biến, để bạn có thể nhúng đồ họa vector vào báo cáo, hoá đơn hoặc sách điện tử mà không rời khỏi mã Python của mình.
@@ -65,14 +61,14 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 | Yêu cầu | Lý do |
 |-------------|--------|
 | Python 3.8+ | Thư viện nhắm tới các môi trường Python hiện đại. |
-| `aspose.svg` package | Cung cấp `SVGDocument`, `PdfSaveOptions`, và `Converter`. Cài đặt bằng `pip install aspose-svg`. |
+| `aspose.svg` package | Cung cấp `SVGDocument`, `PdfSaveOptions`, và `Converter`. Cài đặt bằng `pip install aspose-svg-net`. |
 | An SVG file (`vector.svg`) | Tệp vector SVG nguồn mà bạn muốn chuyển đổi. |
 | Write permission to the output folder | Cần thiết để **save SVG as PDF**. |
 
 Bạn có thể cài đặt thư viện bằng:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc.
@@ -88,8 +84,6 @@ Quá trình chuyển đổi bao gồm ba bước đơn giản:
 Các phần sau sẽ phân tích từng bước, giải thích *tại sao* mã được viết như vậy, và hiển thị script đầy đủ, có thể chạy được.
 
 ## Tạo PDF từ SVG bằng Aspose.SVG cho Python
-
-Tiêu đề H2 này chứa từ khóa chính **create pdf from svg**, đáp ứng yêu cầu SEO.
 
 ```python
 # step_01_load_svg.py
@@ -267,8 +261,6 @@ Chạy script sẽ tạo ra một thao tác **save SVG as PDF** mà bạn có th
 
 ### Đầu ra dự kiến trên console
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -276,8 +268,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển SVG sang PDF trong .NET với Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Tạo PDF từ SVG với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Chuyển SVG sang PDF trong .NET với Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

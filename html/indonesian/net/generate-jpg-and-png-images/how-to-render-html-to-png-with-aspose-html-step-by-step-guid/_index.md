@@ -24,10 +24,6 @@ title: Cara Merender HTML ke PNG dengan Aspose.Html – Panduan Langkah demi Lan
 url: /id/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara merender html ke PNG dengan Aspose.Html – Panduan Langkah‑by‑Step
 
 Pernah bertanya-tanya **how to render html** menjadi file bitmap? Dalam panduan ini kami akan menunjukkan **how to render html** ke PNG menggunakan Aspose.Html untuk .NET. Baik Anda sedang membangun layanan pelaporan, menghasilkan thumbnail untuk email, atau hanya membutuhkan visual cepat dari sebuah potongan kode, mengubah HTML menjadi gambar adalah trik yang berguna.
@@ -127,8 +123,6 @@ Jika direktori tidak ada, `Save` akan melemparkan exception—jadi pastikan path
 
 Setelah menjalankan program, Anda harus menemukan `output.png` di lokasi yang Anda tentukan. Membukanya akan menampilkan kanvas putih 800 × 600 dengan kata **Hello** dirender tebal, terpusat (atau rata kiri tergantung HTML Anda). Berikut placeholder visual singkat:
 
-![how to render html example](https://example.com/placeholder.png "how to render html to PNG using Aspose.Html")
-
 *Teks alt gambar*: **how to render html** – contoh output PNG yang dihasilkan oleh Aspose.Html.
 
 ## Kasus Tepi & Pertanyaan Umum
@@ -216,8 +210,3 @@ Kami telah membahas **how to render html** menjadi gambar PNG menggunakan Aspose
 Apa selanjutnya? Coba ganti format PNG dengan JPEG jika ukuran file penting, bereksperimen dengan pengaturan DPI lebih tinggi untuk output kualitas cetak, atau masukkan PNG yang dihasilkan ke dalam generator PDF untuk alur kerja dokumen lengkap. API ini cukup fleksibel untuk mengakomodasi semua skenario tersebut.
 
 Jika Anda mengalami kendala—mungkin font yang hilang atau tata letak yang tidak terduga—tinggalkan komentar di bawah. Selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

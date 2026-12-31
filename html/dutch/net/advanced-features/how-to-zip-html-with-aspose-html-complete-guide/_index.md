@@ -23,10 +23,6 @@ title: Hoe HTML te zippen met Aspose HTML – Complete gids
 url: /nl/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te zippen met Aspose HTML – Complete Gids
 
 Heb je ooit **HTML moeten zippen** samen met elke afbeelding, CSS‑bestand en script waarnaar het verwijst? Misschien bouw je een downloadpakket voor een offline hulpsysteem, of wil je gewoon een statische site als één enkel bestand leveren. Hoe dan ook, **HTML zippen** is een handige vaardigheid in de toolbox van een .NET‑ontwikkelaar.
@@ -245,8 +241,3 @@ We hebben zojuist laten zien **hoe HTML te zippen** met Aspose.HTML, een **custo
 Nu kun je vol vertrouwen zip‑pakketten maken voor statische sites, documentatie‑bundels exporteren, of zelfs offline back‑ups automatiseren — allemaal met slechts een paar regels C#.
 
 Heb je een eigen twist die je wilt delen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

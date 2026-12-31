@@ -24,10 +24,6 @@ title: C#'ta HTML Nasıl Sıkıştırılır – Tam Rehber
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML Nasıl Zip'lenir – Tam Kılavuz
 
 Hiç **how to zip html** dosyalarını .NET uygulamanızdan doğrudan, önce dosyaları diske çekmeden sıkıştırmayı düşündünüz mü? Belki bir web‑raporlama aracı oluşturdunuz ve bir sürü HTML sayfası, CSS ve resim üretiyor, ve bunları bir müşteriye göndermek için düzenli bir paketlemeniz gerekiyor. İyi haber şu ki, bunu sadece birkaç satır C# kodu ile yapabilirsiniz ve harici komut‑satırı araçlarına başvurmak zorunda değilsiniz.
@@ -244,8 +240,3 @@ class Program
 1. **Batch‑process multiple reports:** `HtmlDocument` nesnelerinin bir koleksiyonu üzerinde döngü yapın, aynı `ZipArchive`'ı yeniden kullanın ve her raporu zip içinde kendi klasörüne kaydedin.  
 2. **Serve ZIP over HTTP:** `FileStream` yerine bir `MemoryStream` kullanın, ardından `memoryStream.ToArray()`'ı `application/zip` içerik türüyle bir ASP.NET Core `FileResult`'a yazın.  
 3. **Add a manifest file:** Arşivi kapatmadan önce bir manifest dosyası oluşturun  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

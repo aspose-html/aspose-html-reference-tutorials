@@ -23,10 +23,6 @@ title: Criar documento HTML em C# – Renderizar HTML em PNG
 url: /pt/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento HTML C# – Renderizar HTML para PNG
 
 Já precisou **create HTML document C#** e transformá‑lo instantaneamente em uma imagem PNG? Talvez você esteja construindo uma ferramenta de relatórios que precise de pré‑visualizações em miniatura, ou simplesmente queira uma maneira rápida de gerar gráficos a partir de marcação. Seja como for, você está no lugar certo. Neste tutorial vamos percorrer um exemplo completo, pronto‑para‑executar que **creates an HTML document C#**, estiliza um parágrafo e **renders HTML to PNG** com Aspose.HTML.
@@ -44,8 +40,6 @@ Também vamos incluir as outras palavras‑chave que você pode estar procurando
 - Permissão de escrita em uma pasta onde o PNG será salvo
 
 É só isso—nenhum serviço extra, nenhuma API de nuvem, apenas uma única biblioteca e algumas linhas de C#.
-
-![Create HTML document C# example](https://example.com/placeholder.png "create html document c# example")
 
 *(Texto alternativo da imagem: exemplo de create html document c# – mostra um parágrafo simples renderizado como PNG)*
 
@@ -211,8 +205,3 @@ Cada uma dessas ideias se baseia no mesmo princípio central—**create HTML doc
 Agora você sabe como **create HTML document C#**, estilizar elementos e **render HTML to PNG** usando Aspose.HTML. O código completo acima cobre todo o fluxo de **convert HTML to image**, desde a criação do documento até a gravação do arquivo PNG. Sinta‑se à vontade para experimentar fontes, cores e ajustes de layout—afinal, o único limite é sua imaginação.
 
 Bom código, e que suas capturas de tela sejam sempre pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 Aspose 在 C# 中將 HTML 轉換為 PDF – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 於 C# 轉換 HTML 為 PDF – 完整指南
 
 有沒有想過如何在不與低階 PDF 原始元素糾纏的情況下 **convert HTML to PDF**？你並不孤單。許多開發者在需要將 *save HTML as PDF* 用於發票、報告或電子書時，常常卡住，結果只能自己重造輪子。  
@@ -179,8 +175,6 @@ class Program
 
 執行此程式會印出友善的確認訊息，並產生 `output.pdf`。開啟 PDF 後，你會看到文字清晰、圖形平滑、字型忠實呈現。這就是經過良好調校的 **convert html to pdf** 流程的成果。
 
-![使用 Aspose 轉換 HTML 為 PDF 的範例](https://example.com/convert-html-to-pdf.png "使用 Aspose 轉換 HTML 為 PDF 的範例")
-
 （*圖片的 alt 文字特意設定為「convert html to pdf example using Aspose」以符合 SEO 要求。*）
 
 ## 常見問題與注意事項
@@ -220,8 +214,3 @@ Aspose HTML 專注於渲染 *exact* HTML/CSS 版面，而 iTextSharp 則較偏
 ### 簡要說明
 
 我們示範了使用 Aspose HTML 在 C# 中完成 **convert html to pdf** 的完整範例。透過載入 HTML、設定 `PdfSaveOptions`（包含 **how to set font**、影像抗鋸齒與文字 hinting），最後呼叫 `Save`，即可取得可供發佈的高品質 PDF。此程式碼已具備生產環境可用性，支援 Windows、macOS 與 Linux，且可
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

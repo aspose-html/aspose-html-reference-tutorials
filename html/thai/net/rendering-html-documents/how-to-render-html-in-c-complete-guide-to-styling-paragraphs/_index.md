@@ -22,10 +22,6 @@ title: วิธีเรนเดอร์ HTML ใน C# – คู่มื�
 url: /th/net/rendering-html-documents/how-to-render-html-in-c-complete-guide-to-styling-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเรนเดอร์ HTML ใน C# – คู่มือฉบับเต็มสำหรับการจัดรูปแบบย่อหน้า
 
 เคยสงสัย **how to render html** โดยตรงจาก C# โดยไม่ต้องเปิดเบราว์เซอร์หรือไม่? บางครั้งคุณอาจต้องการภาพย่อของรายงาน หรือสร้างรูปภาพสำหรับแนบในอีเมล สรุปคือคุณต้องการวิธีที่เชื่อถือได้ในการแปลงมาร์กอัปเป็นบิตแมพ ข่าวดีคือ Aspose.HTML ทำให้เรื่องนี้ง่ายเหมือนทำขนมพาย และคุณยังสามารถ **how to style paragraph** อิลิเมนต์, **set font size**, **set font weight**, และ **set font style** ได้ในขณะเดียวกัน
@@ -210,8 +206,3 @@ class Program
 - เพิ่มภาพพื้นหลังหรือกราเดียนท์เพื่อความสวยงามยิ่งขึ้น
 
 ลองเปลี่ยนสี, สลับฟอนต์, หรือปรับขนาดแคนวาสได้ตามใจ API มีความยืดหยุ่นพอสำหรับต้นแบบเร็วและโซลูชันระดับผลิตภัณฑ์เช่นกัน ขอให้สนุกกับการเขียนโค้ดและขอให้ HTML ที่เรนเดอร์ของคุณดูเพอร์เฟ็กต์ทุกพิกเซล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

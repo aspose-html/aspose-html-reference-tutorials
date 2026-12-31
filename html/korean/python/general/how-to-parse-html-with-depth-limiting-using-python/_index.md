@@ -46,10 +46,6 @@ title: Python을 이용한 깊이 제한 HTML 파싱 방법
 url: /ko/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 깊이 제한으로 HTML 파싱하는 방법
 
 대용량 보고서에서 **how to parse html**가 필요하다면, 첫 번째 단계는 깊은 중첩을 차단하는 안전망과 함께 HTML 문서를 로드하는 것입니다. 이 튜토리얼에서는 HTML 문서를 로드하고, 최대 처리 깊이를 설정하며, 리소스가 서로를 참조할 때 **무한 재귀를 방지**하는 방법을 보여줍니다.
@@ -218,8 +214,3 @@ python parse_report.py
 - [HTML Java 파싱 방법 – 로드, 쿼리 및 요소 카운트](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Java에서 HTML 쿼리 방법 – HTML 로드, CSS 선택자, 헤딩 추출](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [Aspose.HTML for Java에서 HTML 문서 트리 편집 방법](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

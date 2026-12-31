@@ -45,10 +45,6 @@ title: 在 Python 中加载 HTML 文件 – 设置最大深度并解析大型文
 url: /zh/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 HTML 文件 Python – 设置最大深度并解析大文件
 
 是否曾经想过在 **load html file python** 时如何控制内存使用？你并不孤单——很多开发者在巨大的 HTML 页面导致解析器崩溃或脚本挂掉时卡住了。好消息是，通过配置 *max handling depth*（最大处理深度），你可以告诉解析器不要挖得太深，从而 **parse large html file** 而不让机器崩溃。
@@ -217,7 +213,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
-
+```
 
 ## 接下来你应该学习什么？
 
@@ -226,8 +222,3 @@ class HTMLDocument:
 - [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java 中的高级文件加载](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

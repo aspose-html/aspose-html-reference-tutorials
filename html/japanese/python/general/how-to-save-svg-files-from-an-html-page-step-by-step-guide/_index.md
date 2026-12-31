@@ -54,10 +54,6 @@ title: HTMLページからSVGファイルを保存する方法 – ステップ�
 url: /ja/python/general/how-to-save-svg-files-from-an-html-page-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLページからSVGファイルを保存する方法 – ステップバイステップガイド
 
 Webページから **how to save svg** を取得する必要がある場合、このチュートリアルではその手順を正確に示します。HTMLをSVGに変換し、HTMLからSVGを抽出し、そして小さなPythonプログラムを使ってWebページからSVGをエクスポートする方法を学びます。
@@ -249,8 +245,3 @@ if __name__ == "__main__":
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

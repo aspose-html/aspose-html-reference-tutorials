@@ -20,10 +20,6 @@ title: كيفية حظر HTML في جافا – إنشاء صندوق رمل و�
 url: /ar/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حظر HTML في جافا – دليل كامل
 
 إذا احتجت يومًا إلى **how to block HTML** أثناء معالجة صفحات طرف ثالث في تطبيق جافا، فأنت تعرف ألم المكالمات الشبكية غير المتوقعة وتنفيذ السكريبتات. في هذا الدرس سنوضح لك بالضبط كيفية إنشاء صندوق عزل، **open HTML file sandbox** بأمان، و**retrieve HTML title Java** دون السماح لأي موارد خارجية بالمرور. الخطوات مختصرة، والكود جاهز للتنفيذ، وستفهم لماذا كل إعداد مهم.
@@ -176,8 +172,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxDemo
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.HTML for Java 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

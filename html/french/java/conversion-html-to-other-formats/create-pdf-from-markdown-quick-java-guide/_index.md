@@ -24,10 +24,6 @@ title: Créer un PDF à partir de Markdown – Guide Java rapide
 url: /fr/java/conversion-html-to-other-formats/create-pdf-from-markdown-quick-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de Markdown – Guide Rapide Java
 
 Vous avez déjà eu besoin de **créer un PDF à partir de markdown** sans savoir quelle bibliothèque ferait le gros du travail ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à ce problème lorsqu'ils veulent générer des PDF joliment formatés directement depuis leurs fichiers `.md`. La bonne nouvelle ? Avec Aspose.HTML pour Java, vous pouvez **convertir du markdown en PDF** en seulement trois lignes de code.  
@@ -43,8 +39,6 @@ Avant de commencer, assurez‑vous d’avoir :
 * Un simple fichier markdown (`input.md`) que vous souhaitez transformer en PDF  
 
 C’est tout. Pas de frameworks lourds, pas de serveurs web. Juste un éditeur de texte et un terminal.
-
-![Exemple de création de PDF à partir de Markdown](https://example.com/create-pdf-from-markdown.png "créer pdf à partir de markdown")
 
 ## Étape 1 – Ajouter Aspose.HTML à votre projet
 
@@ -207,8 +201,3 @@ Nous venons de voir comment **créer un PDF à partir de markdown** avec Aspose.
 Maintenant que vous maîtrisez les bases, explorez d’autres fonctionnalités d’Aspose — comme la fusion de plusieurs PDFs, l’ajout de signatures numériques, ou la conversion de modèles HTML qui intègrent des extraits markdown. Le ciel est la limite, et le code que vous venez d’écrire constitue une base solide pour tout pipeline d’automatisation de documents.
 
 Vous avez d’autres questions sur la **conversion markdown vers pdf** ou besoin d’aide pour un scénario spécifique ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

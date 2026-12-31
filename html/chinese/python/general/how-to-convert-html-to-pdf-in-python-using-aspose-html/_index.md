@@ -48,10 +48,6 @@ title: 如何在 Python 中使用 Aspose.HTML 将 HTML 转换为 PDF
 url: /zh/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 将 HTML 转换为 PDF
 
 如果您需要 **快速且可靠地将 HTML 转换为 PDF**，本指南将向您展示在 Python 中的具体操作步骤。阅读前两句话后，您就能了解 **将 HTML 文档转换为 PDF** 的简明步骤，而无需离开开发环境。无论是构建报表服务还是自动生成发票，此方案都适用于任何本地 HTML 文件。
@@ -99,7 +95,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 打开终端并运行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *该包包含本机二进制文件，首次安装可能需要几秒钟。*  
@@ -178,7 +174,7 @@ Converter.convert(input_path, output_path, options)
 |------|------|----------|
 | 图像未显示 | 相对 `src` 路径指向工作文件夹之外 | 使用绝对路径或将资源复制到与 HTML 文件相同的目录 |
 | CSS 样式缺失 | 外部样式表 URL 被防火墙阻止 | 将样式表下载到本地并使用相对路径引用 |
-| Converter 抛出 `ImportError` | 当前环境未安装 Aspose.HTML | 在激活的虚拟环境中重新运行 `pip install aspose-html` |
+| Converter 抛出 `ImportError` | 当前环境未安装 Aspose.HTML | 在激活的虚拟环境中重新运行 `pip install aspose-html-net` |
 | PDF 文件体积过大 | 嵌入的字体未进行子集化 | 若仅需标准字体，可设置 `options.embed_fonts = False` |
 
 **专业提示：** 在批量转换多个文件时，将转换调用包装在 `try / except` 块中，以记录失败而不中断整个过程。
@@ -210,8 +206,6 @@ for html_file in html_files:
 
 接下来，探索以下相关主题，如 **使用自定义页眉/页脚将 HTML 文档转换为 PDF**、**将 PDF 嵌入电子邮件附件**，或 **使用 Aspose.HTML 的 HTML‑to‑DOCX 功能**。尝试不同的 CSS 布局、大型数据表和动态图表，观察转换器如何在各种内容下保持高保真度。祝编码愉快！  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="convert html to pdf example"}
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在项目中进一步运用所学技术。每个资源都提供完整的可运行代码示例和逐步解释，助您掌握更多 API 功能并探索替代实现方案。
@@ -219,8 +213,3 @@ for html_file in html_files:
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

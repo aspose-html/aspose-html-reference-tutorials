@@ -32,10 +32,6 @@ title: HTML PDF-re renderelése C#-ban – HTML sztring PDF útmutató
 url: /hu/net/html-extensions-and-conversions/render-html-to-pdf-in-c-html-string-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re renderelése C#‑ban – Teljes útmutató
 
 Valaha szükséged volt **HTML PDF‑re renderelésére** egy karakterláncból, de nem akartad érinteni a fájlrendszert? Nem vagy egyedül. Sok mikro‑szolgáltatás vagy server‑less környezetben PDF‑et kell előállítani **anélkül, hogy valaha fizikai fájlt hoznál létre**, és ekkor a **custom resource handler** igazi megmentő.
@@ -288,8 +284,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentse el a HTML-t C#‑ban – Teljes útmutató egyedi erőforráskezelő használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML‑el](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

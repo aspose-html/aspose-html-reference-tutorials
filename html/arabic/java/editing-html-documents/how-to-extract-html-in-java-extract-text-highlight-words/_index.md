@@ -21,10 +21,6 @@ title: كيفية استخراج HTML في جافا – استخراج النص 
 url: /ar/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج HTML في Java – استخراج النص وتظليل الكلمات
 
 هل تساءلت يومًا **how to extract html** من ملف ضخم دون أن تفقد أعصابك؟ لست وحدك. عندما تحتاج إلى استخراج النص العادي من صفحات محددة، وتحديد كل ظهور لمصطلح، ثم حفظ نسخة مميزة، قد يبدو العملية كأنك تتلاعب بسكاكين.  
@@ -43,8 +39,6 @@ url: /ar/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 المتطلبات؟ مجرد JDK حديث (8 أو أحدث) ومكتبة Aspose.HTML for Java على مسار الفئة. إذا لم تستخدم Aspose من قبل، ففكر فيها كأنها سكين سويسري لتعامل مع HTML—سريعة، موثوقة، ومُوثقة بالكامل.
 
 ---
-
-![مخطط كيفية استخراج html](https://example.com/placeholder.png "مثال على كيفية استخراج html")
 
 *نص بديل للصورة: مثال على كيفية استخراج html يوضح سير العمل من التحميل إلى الحفظ.*
 
@@ -185,8 +179,3 @@ public class TextDemo {
 لقد غطينا للتو **how to extract html** باستخدام Aspose.HTML for Java، وأظهرنا لك كيفية **extract text from html**، وقدمنا طريقة نظيفة لـ **highlight word in html**، وشرحنا **how to search html** لأي مصطلح يهمك. المثال الكامل يجمع كل شيء معًا، بحيث يمكنك النسخ، اللصق، وتشغيله الآن.
 
 الخطوات التالية؟ جرّب استبدال اللون الأحمر
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

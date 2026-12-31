@@ -26,10 +26,6 @@ title: Définir un agent utilisateur personnalisé en Java – Tutoriel de charg
 url: /fr/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir un agent utilisateur personnalisé en Java – Charger une page Web dans un bac à sable
 
 Vous avez déjà eu besoin de **set custom user agent in Java** mais vous ne saviez pas comment faire croire au site cible que vous êtes un navigateur mobile ? Vous n'êtes pas le seul. De nombreux sites servent un HTML différent ou même bloquent les requêtes à moins que l'en-tête *User‑Agent* ne semble familier. La bonne nouvelle ? Avec Aspose.HTML vous pouvez **set custom user agent** à l'intérieur d'un bac à sable, charger la page et travailler avec le DOM exactement comme si un vrai appareil l'avait rendu.
@@ -44,8 +40,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 - Accès Internet pour l’URL d’exemple (`https://example.com`)
 
 C’est tout—pas de serveurs supplémentaires, pas de navigateurs sans tête, juste quelques lignes de Java propre.
-
-![Exemple d'agent utilisateur personnalisé](https://example.com/image.png "agent utilisateur personnalisé en Java sandbox")
 
 ## Étape 1 : Configurer le bac à sable – l’endroit où vous **set custom user agent**
 
@@ -192,8 +186,3 @@ Ensuite, envisagez d’étendre l’exemple pour extraire des éléments spécif
 N’hésitez pas à expérimenter avec différentes chaînes d’appareil, tailles d’écran, ou même des en‑têtes personnalisés. Plus vous jouez, mieux vous comprendrez comment les serveurs réagissent à divers agents—une compétence cruciale pour l’automatisation web, les tests et l’extraction de données.
 
 Bon codage, et que vos requêtes soient toujours les bienvenues !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

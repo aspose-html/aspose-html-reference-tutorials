@@ -32,18 +32,6 @@ schemas:
   - answer: Yes. Just add the dependency to your `module-info.java` if you’re using
       the module system, and export the required packages.
     question: Does Aspose.HTML support Java 17 modules?
-  - answer: ' ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-      - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-      - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)'
-    question: What if I need to convert to other formats, like PNG?
   type: FAQPage
 tags:
 - java
@@ -53,10 +41,6 @@ tags:
 title: Mengonversi HTML ke PDF di Java – Panduan Batch Paralel
 url: /id/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mengonversi HTML ke PDF di Java – Panduan Batch Paralel
 
@@ -278,8 +262,3 @@ A: Ya. Cukup tambahkan dependensi ke `module-info.java` jika Anda menggunakan si
 
 **Q: Bagaimana jika saya perlu mengonversi ke format lain, seperti PNG?**  
 A: 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

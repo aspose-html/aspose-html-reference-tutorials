@@ -22,10 +22,6 @@ title: 使用 C# 建立 PDF 文件 – 使用 Aspose 將 HTML 轉換為 PDF
 url: /zh-hant/net/rendering-html-documents/create-pdf-document-c-render-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 文件 C# – 使用 Aspose 將 HTML 轉換為 PDF
 
 是否曾需要從動態 HTML 字串 **create PDF document C#**，卻發現 Linux 上的文字模糊不清？你並不是唯一感到困惑的人。好消息是 Aspose HTML 讓 **render HTML to PDF** 變得輕而易舉，只要加上幾個額外選項，即使在無頭伺服器上也能得到銳利的字形。
@@ -223,8 +219,3 @@ return File(pdfBytes, "application/pdf", "report.pdf");
 - 結合此轉換與背景工作佇列（例如 Hangfire），以按需產生 PDF。
 
 祝程式開發順利，願您的 PDF 永遠保持清晰！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

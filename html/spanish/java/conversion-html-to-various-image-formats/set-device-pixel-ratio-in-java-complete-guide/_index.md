@@ -24,10 +24,6 @@ title: Establecer la relación de píxeles del dispositivo en Java – Guía com
 url: /es/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la relación de píxeles del dispositivo en Java – Guía completa
 
 ¿Alguna vez te has preguntado cómo **establecer la relación de píxeles del dispositivo** al renderizar una página web desde Java? No eres el único. Muchos desarrolladores necesitan emular pantallas móviles de alta‑DPI para que las capturas de pantalla se vean nítidas, especialmente cuando luego **guardan html como imagen** para informes o materiales de marketing. En este tutorial recorreremos un ejemplo práctico que hace exactamente eso, y también te mostraremos cómo **establecer un agente de usuario personalizado**, **obtener el título de la página java**, y **convertir html a png** usando Aspose.HTML.
@@ -210,8 +206,3 @@ Siéntete libre de experimentar: cambia el DPR a 3.0, sustituye el agente de usu
 Si encontraste útil esta guía, considera explorar temas relacionados como **generación de PDF con Aspose.HTML**, **alternativas a Chrome sin cabeza**, o **renderizado por lotes de múltiples URLs**. ¡Feliz codificación, y que tus capturas siempre sean ultra‑nítidas!
 
 ![establecer relación de píxeles del dispositivo en sandbox de Java](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

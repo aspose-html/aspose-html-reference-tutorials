@@ -22,10 +22,6 @@ title: كيفية تمكين مضاد التعرّج في C# – حواف ناع
 url: /ar/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين Antialiasing في C# – حواف ناعمة
 
 هل تساءلت يومًا **كيفية تمكين Antialiasing** في روتين رسم C#؟ لست الوحيد—المطورون يواجهون باستمرار خطوطًا متعرجة ونصًا غير واضح، خاصةً عند عرض رسومات غنية بواجهة المستخدم. الخبر السار هو أن تعديل بعض الخصائص يمكن أن يحول تلك الحواف الخشنة إلى صور ناعمة كالحرير، وستحصل أيضًا على تحسين ملحوظ في جودة **تحسين عرض النص**.
@@ -218,8 +214,3 @@ renderingOptions = renderingOptions.WithProgressiveRendering(true);
 برمجة سعيدة، واستمتع بالمرئيات الناعمة كالزبد! 
 
 ![لقطة شاشة antialias_demo.png تُظهر حواف ناعمة ونص واضح – كيفية تمكين Antialiasing]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

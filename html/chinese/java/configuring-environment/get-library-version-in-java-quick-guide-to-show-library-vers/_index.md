@@ -49,10 +49,6 @@ title: 如何在 Java 中获取 JAR 版本 – 快速指南
 url: /zh/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中获取库版本 – 快速指南展示库版本
 
 是否曾在调试 Java 应用时需要 **get library version**，却不知道该去哪里查看？你并不孤单；许多开发者在构建看起来像“神秘盒子”时都会遇到这种困境。好消息是，获取版本非常简单——只需一次调用，就能在控制台中 **show library version**。本指南还将介绍如何为 Aspose.HTML **print library version java**，让你再也不会猜测实际运行的是哪个 jar。
@@ -200,15 +196,6 @@ System.out.println("Aspose.Cells version: " + com.aspose.cells.Version.getVersio
 
 ## 常见问题
 
-- **Does this work with Maven/Gradle?**  
-  Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
-- **What if I’m using a modular Java project (JPMS)?**  
-  Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
-- **Can I retrieve the version of my own library?**  
-  Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
-
-## 常见问答
-
 **Q: Will this approach work on Java 8?**  
 A: Yes, the `Version` utility is compatible with Java 8 and newer runtimes.
 
@@ -224,6 +211,15 @@ A: The call reads a single manifest entry and is negligible (<1 ms) even for l
 **Q: How often should I check the version in production?**  
 A: Typically once at application startup or during a health‑check endpoint; repeated checks add no measurable overhead.
 
+**Q: Does this work with Maven/Gradle?**  
+A: Absolutely. Just add the Aspose.HTML dependency to your `pom.xml` or `build.gradle`, and the same code works without manual classpath fiddling.
+
+**Q: What if I’m using a modular Java project (JPMS)?**  
+A: Export `com.aspose.html` from the module that contains the JAR, then the call remains unchanged.
+
+**Q: Can I retrieve the version of my own library?**  
+A: Yes—create a `META-INF/MANIFEST.MF` entry with `Implementation-Version` and expose it via a similar static helper.
+
 ## 结论
 
 现在你已经掌握了如何在 Java 中 **get library version** for Aspose.HTML，如何在控制台 **show library version**，以及在生产场景中使用日志 **print library version java**。该代码片段可直接运行，处理了空 manifest 情况，并可扩展到多个 Aspose 产品。
@@ -234,9 +230,9 @@ A: Typically once at application startup or during a health‑check endpoint; re
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-09  
+**测试环境：** Aspose.HTML 23.9 for Java  
+**作者：** Aspose
 
 ```java
 import com.aspose.html.Version;
@@ -253,11 +249,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Get Library Version In Java Quick Guide To Show Library Vers](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

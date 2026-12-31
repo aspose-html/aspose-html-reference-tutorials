@@ -44,10 +44,6 @@ title: Μετατροπή HTML σε PDF – Εξαγωγή HTML ως PDF με έ
 url: /el/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF – Εξαγωγή HTML ως PDF με Ολοκληρωμένο Οδηγό Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε HTML** σε ένα κομψό PDF χωρίς να παλεύετε με εργαλεία γραμμής εντολών; Δεν είστε οι μόνοι. Είτε χρειάζεστε να αρχειοθετήσετε ένα διαδικτυακό άρθρο, να δημιουργήσετε τιμολόγια από ένα πρότυπο, είτε να συσκευάσετε μια αναφορά για έναν πελάτη, *convert html to pdf* είναι μια εργασία που εμφανίζεται πιο συχνά απ' ό,τι νομίζετε.
@@ -70,7 +66,7 @@ url: /el/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-p
 Ο πιο εύκολος τρόπος για *convert html to pdf* σε Python είναι με το πακέτο **Aspose.HTML for Python via .NET**. Διαχειρίζεται CSS, JavaScript, και ακόμη εξωτερικούς πόρους όπως εικόνες.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν βρίσκεστε πίσω από εταιρικό proxy, προσθέστε `--proxy http://your-proxy:port` στην εντολή.
@@ -140,8 +136,6 @@ print(f"✅ PDF created at: {output_path}")
 * Οι εικόνες εμφανίζονται σωστά, προερχόμενες από το φάκελο `pdf_resources`
 * Διάταξη πανομοιότυπη με την αρχική σελίδα HTML (συμπεριλαμβανομένων των περιθωρίων, των κεφαλίδων και των υποσέλιδων)
 
-![παράδειγμα αποτελέσματος μετατροπής html σε pdf](https://example.com/images/pdf-screenshot.png "Αποτέλεσμα μετατροπής HTML σε PDF χρησιμοποιώντας Python")
-
 *Alt text:* *παράδειγμα αποτελέσματος μετατροπής html σε pdf* – δείχνει το αποτέλεσμα PDF δίπλα στο αρχικό HTML.
 
 ## Συχνές Ερωτήσεις & Ακραίες Περιπτώσεις
@@ -206,8 +200,3 @@ merged.save("final_output.pdf")
 - [Μετατροπή HTML σε PDF με Aspose.HTML – Πλήρης Οδηγός Χειρισμού](/html/english/)
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Μετατροπή HTML σε PDF σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Converter HTML para Markdown em Python – Guia Completo
 url: /pt/python/general/convert-html-to-markdown-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para Markdown em Python – Guia Completo
 
 Já se perguntou como **convert HTML to markdown** sem escrever um analisador personalizado? Você não está sozinho. Seja migrando um blog, extraindo documentação ou simplesmente precisando de uma marcação leve para controle de versão, transformar HTML em markdown pode economizar horas de ajustes manuais.
@@ -74,7 +70,7 @@ Se já tem tudo isso, ótimo — você está pronto para começar. Caso contrár
 Aspose.HTML é uma biblioteca comercial, mas oferece um teste gratuito totalmente funcional que é perfeito para aprendizado. Instale‑a via `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica de especialista:** Use um ambiente virtual (`python -m venv venv && source venv/bin/activate` no macOS/Linux ou `venv\Scripts\activate` no Windows) para que o pacote não entre em conflito com outros projetos.
@@ -259,14 +255,8 @@ Tem um trecho HTML complicado que não foi renderizado como esperado? Deixe um c
 
 ![Diagrama mostrando o fluxo do arquivo HTML para a saída Markdown no estilo Git](/images/convert-flow.png "convert html to markdown diagram")
 
-
 ## Tutoriais Relacionados
 
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 Python 中使用 Aspose.HTML 將 HTML 轉換為 PDF
 url: /zh-hant/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 將 HTML 轉換為 PDF
 
 如果您需要 **convert HTML to PDF** 快速且可靠，本指南將一步步說明如何在 Python 中完成。閱讀前兩句後，您就會知道如何在不離開開發環境的情況下 **convert an HTML document to PDF**。無論是建置報表服務或自動化發票產生，這個解決方案都適用於任何本機 HTML 檔案。
@@ -99,7 +95,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 開啟終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *此套件會捆綁原生二進位檔，首次安裝可能需要幾秒鐘。*  
@@ -178,7 +174,7 @@ Converter.convert(input_path, output_path, options)
 |-------|-------|-----|
 | Images not appearing | Relative `src` paths point outside the working folder | Use absolute paths or copy assets into the same directory as the HTML file |
 | CSS styles missing | External stylesheet URL blocked by firewall | Download the stylesheet locally and reference it with a relative path |
-| Converter throws `ImportError` | Aspose.HTML not installed in the current environment | Re‑run `pip install aspose-html` inside the active virtual environment |
+| Converter throws `ImportError` | Aspose.HTML not installed in the current environment | Re‑run `pip install aspose-html-net` inside the active virtual environment |
 | PDF is larger than expected | Embedded fonts are not subsetted | Set `options.embed_fonts = False` if you only need standard fonts |
 
 **Pro tip:** 當批次轉換多個檔案時，將轉換呼叫包在 `try / except` 區塊中，以記錄失敗而不會中斷整個流程。
@@ -210,8 +206,6 @@ for html_file in html_files:
 
 接下來，您可以探索以下相關主題，例如 **converting HTML document to PDF with custom headers/footers**、**embedding PDFs into email attachments**，或 **using Aspose.HTML’s HTML‑to‑DOCX capabilities**。嘗試不同的 CSS 版面、龐大資料表與動態圖表，觀察轉換器如何在各種內容下保持高忠實度。祝開發順利！
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="convert html to pdf example"}
-
 ## What Should You Learn Next?
 
 以下教學與本指南緊密相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
@@ -219,8 +213,3 @@ for html_file in html_files:
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

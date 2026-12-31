@@ -48,10 +48,6 @@ title: Java에서 JavaScript 실행 방법 – 완전 가이드
 url: /ko/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 실행 방법 – 완전 가이드
 
 Java 프로세스 내에서 전체 브라우저를 실행하지 않고 **Java에서 JavaScript를 실행**해야 할 경우, 이곳이 바로 정답입니다. 서버‑사이드 HTML 조작, 동적 이메일 생성, 자동화 테스트 등은 종종 Java 프로세스 안에서 JavaScript 실행을 필요로 합니다. 이 튜토리얼에서는 HTML 문서를 Java 방식으로 생성하고, 가벼운 스크립트 엔진을 연결한 뒤, **modify html java** 스니펫을 실행하고, 최종적으로 **get outer html java** 결과를 가져오는 과정을 단계별로 안내합니다.
@@ -246,9 +242,9 @@ A: 가능합니다. 최종 HTML을 Aspose.HTML의 PDF 변환 API에 전달하면
 
 ---
 
-**Last Updated:** 2026-09-24  
-**Tested With:** Aspose.HTML 23.9 (latest at time of writing)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-09-24  
+**테스트 환경:** Aspose.HTML 23.9 (latest at time of writing)  
+**작성자:** Aspose  
 
 ![How to run javascript illustration](image.png)  
 [How to run javascript illustration](image.png)
@@ -354,11 +350,3 @@ jsEngine.put("data", data);
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Async Javascript In Java Complete Step By Step Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

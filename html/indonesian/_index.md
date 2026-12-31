@@ -55,10 +55,6 @@ url: /id/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi HTML ke PDF dengan Aspose.HTML
 
 Jika Anda perlu **mengonversi HTML ke PDF dengan Aspose.HTML** dengan cepat dan dapat diandalkan, Anda berada di tempat yang tepat. Aspose.HTML memberikan Anda API yang kuat dan lintas‑platform yang tidak hanya mengubah halaman HTML menjadi PDF yang sempurna tetapi juga memungkinkan Anda **render HTML sebagai gambar**, **menghasilkan JPG dari HTML**, dan bahkan bekerja dengan file EPUB. Dalam panduan ini kami akan membahas tutorial paling berguna untuk .NET dan Java, menjelaskan mengapa kemampuan ini penting, dan menunjukkan di mana Anda dapat menemukan kode yang tepat.
@@ -95,9 +91,8 @@ Mengonversi HTML ke PDF berarti mengambil sebuah halaman web—atau markup HTML 
 - Pengetahuan dasar tentang HTML/CSS dan bahasa pemrograman yang Anda pilih.
 
 ## Tutorial Aspose.HTML untuk .NET
-{{% alert color="primary" %}}
-Temukan tutorial dan contoh komprehensif untuk memanfaatkan kemampuan Aspose.HTML untuk .NET. Selami banyak sumber daya untuk melepaskan potensi penuh Aspose.HTML, dan tingkatkan keterampilan pengembangan .NET Anda ke tingkat yang lebih tinggi. Baik Anda ingin mem-parsing, memanipulasi, atau **mengonversi HTML ke PDF**, tutorial kami menyediakan pengetahuan dan panduan yang Anda perlukan untuk berhasil dalam proyek pengembangan Anda.  
-{{% /alert %}}
+> [!NOTE]
+> Temukan tutorial dan contoh komprehensif untuk memanfaatkan kemampuan Aspose.HTML untuk .NET. Selami banyak sumber daya untuk melepaskan potensi penuh Aspose.HTML, dan tingkatkan keterampilan pengembangan .NET Anda ke tingkat yang lebih tinggi. Baik Anda ingin mem-parsing, memanipulasi, atau **mengonversi HTML ke PDF**, tutorial kami menyediakan pengetahuan dan panduan yang Anda perlukan untuk berhasil dalam proyek pengembangan Anda.  
 
 - [Ekstensi HTML dan Konversi](./net/html-extensions-and-conversions/)
 - [Manipulasi Dokumen HTML](./net/html-document-manipulation/)
@@ -115,9 +110,8 @@ Tutorial “Rendering HTML Documents” menunjukkan cara memanggil `HtmlRenderer
 Lihat bagian “HTML Extensions and Conversions” – bagian ini mencakup kode langkah‑demi‑langkah untuk mengubah paket EPUB menjadi laporan PDF atau serangkaian halaman PNG/JPG, mencakup skenario **convert epub to pdf** dan **convert epub to image**.
 
 ## Tutorial Aspose.HTML untuk Java
-{{% alert color="primary" %}}
-Jelajahi koleksi tutorial komprehensif tentang Aspose.HTML untuk Java, menawarkan panduan mendalam dan wawasan tentang fitur serbaguna pustaka yang kuat ini. Baik Anda seorang pengembang yang ingin menyesuaikan margin halaman HTML, mengimplementasikan DOM Mutation Observer, memanipulasi HTML5 Canvas, mengotomatisasi pengisian formulir HTML, atau menguasai seni mengonversi berbagai format seperti EPUB ke gambar dan PDF, tutorial ini menyediakan instruksi langkah‑demi‑langkah serta contoh kode untuk meningkatkan keterampilan pemrosesan HTML Anda. Lepaskan potensi penuh Aspose.HTML untuk Java dan permudah tugas pengembangan web serta konversi dokumen Anda dengan mudah.  
-{{% /alert %}}
+> [!NOTE]
+> Jelajahi koleksi tutorial komprehensif tentang Aspose.HTML untuk Java, menawarkan panduan mendalam dan wawasan tentang fitur serbaguna pustaka yang kuat ini. Baik Anda seorang pengembang yang ingin menyesuaikan margin halaman HTML, mengimplementasikan DOM Mutation Observer, memanipulasi HTML5 Canvas, mengotomatisasi pengisian formulir HTML, atau menguasai seni mengonversi berbagai format seperti EPUB ke gambar dan PDF, tutorial ini menyediakan instruksi langkah‑demi‑langkah serta contoh kode untuk meningkatkan keterampilan pemrosesan HTML Anda. Lepaskan potensi penuh Aspose.HTML untuk Java dan permudah tugas pengembangan web serta konversi dokumen Anda dengan mudah.  
 
 - [Penggunaan Lanjutan Aspose.HTML Java](./java/advanced-usage/)
 - [Konversi - Canvas ke PDF](./java/conversion-canvas-to-pdf/)
@@ -185,10 +179,3 @@ A: Lisensi komersial menghapus semua batas evaluasi dan memberi Anda hak penuh u
 **Terakhir diperbarui:** 2026-08-28  
 **Diuji dengan:** Aspose.HTML 24.11 untuk .NET & Java  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

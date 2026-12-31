@@ -23,10 +23,6 @@ title: जावा में HTML से मार्कडाउन बना�
 url: /hi/java/conversion-html-to-other-formats/create-markdown-from-html-in-java-step-by-step-conversion-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML से मार्कडाउन बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **HTML से मार्कडाउन बनाना** पड़ा है लेकिन जावा में कहाँ से शुरू करें, यह नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब वे वेब‑कंटेंट को स्टैटिक‑साइट जेनरेटर या डॉक्यूमेंटेशन पाइपलाइन में फीड करने की कोशिश करते हैं। अच्छी खबर? कुछ लाइनों के कोड और सही लाइब्रेरी के साथ, आप HTML को मार्कडाउन में तुरंत बदल सकते हैं।
@@ -45,8 +41,6 @@ url: /hi/java/conversion-html-to-other-formats/create-markdown-from-html-in-java
 इन प्री‑रिक्विज़िट्स को पहले से सेट करने से बाद में “क्लास नहीं मिला” जैसी समस्याओं से बचा जा सकता है।
 
 ## Overview: Create markdown from html with Aspose.HTML
-
-![HTML से मार्कडाउन बनाने का आरेख](https://example.com/create-markdown-from-html.png "आरेख जो HTML इनपुट → Aspose.HTML कनवर्टर → मार्कडाउन आउटपुट दिखाता है")
 
 ऊपर की तस्वीर (alt text में मुख्य कीवर्ड शामिल है) प्रवाह को दर्शाती है:
 
@@ -190,8 +184,3 @@ markdownOptions.setImageUrlResolver(url -> url.replace("images/", "assets/"));
 - **Aspose.HTML के बारे में अधिक पढ़ें** – आधिकारिक डॉक्यूमेंट्स (https://docs.aspose.com/html/java/) में कस्टम टैग हैंडलर्स और CSS‑aware रेंडरिंग जैसी उन्नत विकल्प हैं।
 
 **java html to markdown** के बारे में कोई प्रश्न हैं या कोई अजीब HTML स्निपेट मिला? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

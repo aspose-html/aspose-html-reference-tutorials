@@ -52,10 +52,6 @@ title: Wie man SVG in Python als PNG speichert – Schritt‑für‑Schritt‑An
 url: /de/python/general/how-to-save-svg-as-png-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SVG als PNG in Python speichert – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **SVG als PNG** schnell speichern müssen, bietet Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Sie sehen, wie Sie **SVG zu PNG konvertieren**, optionale Exportparameter festlegen und das Skript auf jeder Plattform ausführen, die Python unterstützt.  
@@ -80,7 +76,7 @@ Das Tutorial deckt alles ab, von der Installation der erforderlichen Bibliothek 
 Installieren Sie die Bibliothek mit pip, bevor Sie beginnen:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 > **Pro‑Tipp:** Wenn Sie eine leichtere Abhängigkeit bevorzugen, bietet `cairosvg` ebenfalls `svg2png`, aber die hier gezeigte API entspricht dem Original‑Snippet und funktioniert sowohl für einfache als auch für komplexe SVGs.
@@ -238,17 +234,10 @@ Durch das Beherrschen des **save svg as png**‑Workflows können Sie Asset‑Pi
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [SVG zu PNG in Python konvertieren – Leitfaden für hochauflösenden Export](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [SVG zu PNG in Python konvertieren – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/html/english/python/general/convert-svg-to-png-in-python-complete-step-by-step-guide/)
 - [SVG zu PNG in Python mit Aspose.HTML](/html/english/python/general/convert-svg-to-png-in-python-using-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

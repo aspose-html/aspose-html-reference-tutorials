@@ -22,10 +22,6 @@ title: Extrahovat audio z HTML – Jak extrahovat média a video
 url: /cs/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat audio z HTML – Full‑Stack Media Extraction Tutorial
 
 Už jste někdy potřebovali **extrahovat audio z HTML**, ale nebyli jste si jisti, která knihovna to udělá? Nejste sami. Mnoho vývojářů narazí na problém, když webová stránka vkládá videa nebo podcasty a potřebují surové soubory pro offline zpracování.  
@@ -193,8 +189,3 @@ Pokryli jsme vše, co potřebujete k **extrahování audio z HTML**, a zároveň
 Další kroky? Zkuste procházet všechny mediální elementy, experimentovat s různými výstupními formáty nebo integrovat extraktor do většího web‑crawling pipeline. Možnosti jsou tak neomezené jako samotný web.  
 
 Máte otázky nebo narazíte na podivný okrajový případ? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

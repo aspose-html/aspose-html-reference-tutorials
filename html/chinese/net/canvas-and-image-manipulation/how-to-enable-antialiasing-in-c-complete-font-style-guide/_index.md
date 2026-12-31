@@ -20,10 +20,6 @@ title: 如何在 C# 中启用抗锯齿 – 完整字体样式指南
 url: /zh/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中启用抗锯齿 – 完整字体样式指南
 
 有没有想过在 .NET 应用中**如何启用抗锯齿**来绘制文本？你并不是唯一的困惑者。大多数开发者在高 DPI 屏幕上看到 UI 锯齿时都会卡住，而解决办法往往隐藏在几个属性的切换中。在本教程中，我们将逐步演示如何打开抗锯齿、**如何应用粗体**，甚至**如何使用 hinting**让低分辨率显示器依然保持清晰。完成后，你将能够**以编程方式设置字体样式**并**组合多种字体样式**，轻松自如。
@@ -249,8 +245,3 @@ public class FullStyleDemo : Form
 - 为 UI 添加 **用户可控的复选框**（抗锯齿/Hinting），实时观察效果变化。
 
 随意修改 `TextOptions` 类、替换字体，或将此逻辑集成到 WPF、WinUI 应用中。原理不变：只需正确设置
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

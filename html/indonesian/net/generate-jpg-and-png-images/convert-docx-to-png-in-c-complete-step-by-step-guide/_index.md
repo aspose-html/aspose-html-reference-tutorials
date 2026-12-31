@@ -24,10 +24,6 @@ title: Mengonversi docx ke png di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke png – Tutorial C# Lengkap
 
 Pernah membutuhkan untuk **convert docx to png** tetapi tidak yakin pustaka atau pengaturan mana yang harus dipilih? Anda bukan satu-satunya—para pengembang terus-menerus menghadapi masalah ini ketika harus menampilkan konten Word di UI web atau menyematkannya dalam laporan.  
@@ -119,8 +115,6 @@ Berikut adalah contoh tangkapan layar PNG yang dihasilkan (gambar hanya untuk il
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Teks alt: “convert docx to png example – a rendered Word page saved as PNG”* – atribut alt ini memenuhi persyaratan SEO untuk kata kunci utama.
-
 ---
 
 ## Pertanyaan Umum & Kasus Tepi
@@ -167,8 +161,3 @@ Anda sekarang memiliki solusi lengkap, siap‑jalankan yang **convert docx to pn
 Dari sini Anda dapat mengeksplorasi konversi ke format lain (JPEG, BMP) atau mengintegrasikan PNG ke dalam API ASP.NET Core yang menyajikannya secara langsung. Tidak ada batasan—coba kombinasi `Width`/`Height` yang berbeda, mainkan `TextOptions` seperti `UseHinting`, dan saksikan konten Word Anda menjadi gambar yang tajam.  
 
 Ada pertanyaan lebih lanjut tentang konversi Word‑ke‑gambar? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

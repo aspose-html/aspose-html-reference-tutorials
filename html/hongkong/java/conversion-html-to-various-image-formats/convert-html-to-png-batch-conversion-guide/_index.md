@@ -62,10 +62,6 @@ title: 將 html 轉換為 png – 批次轉換指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 html 為 png – 批次轉換指南
 
 曾經需要**convert html to png**但手頭只有少量檔案嗎？你並非唯一——開發人員在製作縮圖、電子郵件預覽或自動化報告時常會遇到相同的困境。好消息是，只要幾行 Java 程式碼加上 Aspose.HTML 函式庫，就能批次**save html as png**，無需手動點擊。
@@ -73,8 +69,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/convert-html-to-png-
 在本教學中，我們將逐步說明一個完整、可直接執行的解決方案，**how to batch convert** 數十頁僅需數秒。完成後，你將了解如何**convert multiple html files**、PNG 檔案的存放位置，以及若頁面包含外部資源時需要調整的地方。內容簡潔實用，直接可複製貼上到你的專案中。
 
 ---
-
-![示意圖顯示從 HTML 資料夾 → Java 批次轉換器 → PNG 輸出資料夾的流程（convert html to png）](https://example.com/convert-html-to-png-flow.png "convert html to png 流程")
 
 *圖片說明文字：示意圖說明如何使用 Java 批次處理將 html 轉換為 png。*
 
@@ -295,10 +289,3 @@ A: 官方的 Aspose.HTML for Java API 文件可在 Aspose 網站的「Documentat
 - [Convert Html To Png 批次轉換指南](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Convert Html To Webp 完整 Java 指南（使用 Aspose Html）](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Convert Html To Pdf 在 Java 中的平行固定執行緒池指南](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

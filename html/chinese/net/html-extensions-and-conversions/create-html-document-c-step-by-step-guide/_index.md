@@ -22,10 +22,6 @@ title: 创建 HTML 文档 C# – 步骤指南
 url: /zh/net/html-extensions-and-conversions/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 C# – 步骤指南
 
 是否曾经需要**创建 HTML 文档 C#**并即时将其转换为 PDF？您并不是唯一遇到这个难题的人——构建报表、发票或电子邮件模板的开发者经常会提出同样的问题。好消息是，使用 Aspose.HTML 您可以快速生成 HTML 文件，使用 CSS 以编程方式进行样式设置，并且只需几行代码就能**将 HTML 渲染为 PDF**。
@@ -234,8 +230,3 @@ class Program
 ---
 
 *准备好升级了吗？获取最新的 Aspose.HTML 版本，尝试不同的 CSS 属性，并在评论中分享您的成果。祝编码愉快！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

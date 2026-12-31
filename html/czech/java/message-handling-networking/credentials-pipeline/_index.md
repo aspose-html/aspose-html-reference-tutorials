@@ -77,10 +77,6 @@ url: /cs/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zacházet s přihlašovacími údaji v Aspose.HTML pro Java
 
 ## Úvod
@@ -189,20 +185,12 @@ Nyní víte **jak zacházet s přihlašovacími údaji** v Aspose.HTML pro Java 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-12  
+**Testováno s:** Aspose.HTML for Java (latest release)  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Načíst HTML dokumenty s přihlašovacími údaji v .NET s Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Načíst HTML pomocí URL v .NET s Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Načíst HTML dokumenty asynchronně v .NET s Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

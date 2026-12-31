@@ -40,7 +40,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -64,10 +64,6 @@ title: Převést HTML na JPEG a uložit paměťový stream do souboru pomocí As
 url: /cs/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Převod HTML na JPEG a uložení paměťového proudu do souboru pomocí Aspose.HTML pro Java
 
@@ -145,8 +141,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Krok 5: Zapsání proudu do fyzického souboru
 Nakonec použijte `FileOutputStream` spolu s `Files.copy` k uložení JPEG bajtů na disk jako `output.jpg`. Tento krok je jediným místem, kde se souborový systém dotýká.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Časté problémy a řešení
 - **Out‑Of‑Memory errors on large HTML** – Zvyšte haldu JVM (`-Xmx2g`) nebo přepněte na přímý výstup do souboru pomocí `FileStreamProvider`.  
 - **Missing fonts or CSS** – Ujistěte se, že soubory fontů jsou přístupné na classpath, nebo specifikujte vlastní `ResourceResolver`.  
@@ -174,22 +168,15 @@ Nyní jste se naučili, jak **převést HTML na JPEG** pomocí Aspose.HTML pro J
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML 23.12 for Java  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2026-06-19  
+**Testováno s:** Aspose.HTML 23.12 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 
 - [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/java/data-handling-stream-management/)
 - [Převod HTML na PNG s Aspose.HTML Message Handlers v Javě](/html/java/configuring-environment/use-message-handlers/)
 - [Uložení HTML dokumentu do souboru v Aspose.HTML pro Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

@@ -52,10 +52,6 @@ title: PythonでAspose.HTMLを使用してHTMLからPDFを生成する方法
 url: /ja/python/general/how-to-generate-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLを使用してHTMLからPDFを生成する方法
 
 Pythonプロジェクトで **HTMLからPDFを生成** する必要がある場合、このガイドでは正確な手順を案内します。ローカルのHTMLファイルを単一のメソッド呼び出しでPDFに変換する方法を確認し、各操作の背後にある理由も理解できます。
@@ -74,7 +70,7 @@ HTMLからPDFへの生成は、レポート作成、請求書作成、アーカ�
 Aspose.HTML for Python は PyPI で配布されています。`pip` でインストールします：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 このパッケージには `aspose.html` モジュールと、レンダリングに必要なすべてのネイティブバイナリが含まれています。1 回インストールすれば、同じ Python インタプリタを対象とするすべてのプロジェクトで使用できます。
@@ -261,8 +257,3 @@ python convert.py
 - [Aspose.HTML を使用した HTML から PDF への変換 – 完全操作ガイド](/html/english/)
 - [Aspose.HTML を使用した HTML から PDF への変換 – 完全ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML を PDF に変換する方法 Java – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

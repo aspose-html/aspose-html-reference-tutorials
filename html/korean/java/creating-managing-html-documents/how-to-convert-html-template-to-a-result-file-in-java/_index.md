@@ -44,10 +44,6 @@ title: Java에서 HTML 템플릿을 결과 파일로 변환하는 방법
 url: /ko/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 템플릿을 Java에서 결과 파일로 변환하는 방법
 
 If you need to **convert HTML template** into a final HTML file, this guide shows you how. We'll walk through loading a JSON data source, attaching it to the template, and **generating HTML from template** with a few lines of Java code.
@@ -314,8 +310,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java로 HTML 문서 만들기 – JSON 가져와서 콘텐츠 생성](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java를 사용해 HTML을 문자열로 변환](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

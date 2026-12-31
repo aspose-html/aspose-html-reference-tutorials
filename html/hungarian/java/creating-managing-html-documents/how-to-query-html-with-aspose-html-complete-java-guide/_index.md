@@ -25,10 +25,6 @@ title: HTML lekérdezése az Aspose.HTML segítségével – Teljes Java útmuta
 url: /hu/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan kérdezzünk le html-t az Aspose.HTML – Teljes Java útmutató
 
 Gondoltad már, **hogyan kérdezzünk le html-t**, amikor egy oldalból konkrét elemeket kell kinyerni? Lehet, hogy egy scraper‑t, egy tesztkeretet építesz, vagy csak egy belső portálon szeretnéd ellenőrizni a kép‑tageket. Tapasztalatom szerint a legegyszerűbb mód, ha egy megbízható könyvtárra bízzuk a nehéz munkát, és a **Aspose.HTML for Java** pont ebbe a kategóriába illik.  
@@ -178,8 +174,3 @@ Most próbáld megcserélni az `alt='logo'` feltételt egy összetettebbre – p
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj megjegyzést, vagy fedezz fel más Aspose.HTML témákat, például a DOM módosítását vagy PDF‑re való renderelést. Boldog lekérdezést!  
 
 ![how to query html example](/images/aspose-html-query.png "how to query html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

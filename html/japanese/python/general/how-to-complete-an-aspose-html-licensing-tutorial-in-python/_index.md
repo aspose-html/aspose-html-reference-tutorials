@@ -46,10 +46,6 @@ title: PythonでAspose HTMLのライセンスチュートリアルを完了す�
 url: /ja/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML のライセンスチュートリアル（Python） – 完全ガイド
 
 Python で **aspose html licensing tutorial** を実行する必要がある場合、本ガイドでは Aspose.HTML のライセンスファイルを適用する方法を正確に示します。ライセンスが重要な理由、ライセンスの読み込み方法、ファイルが見つからない場合の対処法が分かります。
@@ -62,7 +58,7 @@ Python で **aspose html licensing tutorial** を実行する必要がある場�
 
 - 開発マシンに Python 3.8 以上がインストールされていること。
 - Aspose.HTML for Python は .NET Core ブリッジ上で動作するため、.NET 6.0（またはそれ以降）のランタイムが必要です。
-- **Aspose.HTML for Python via .NET** パッケージがインストールされていること（`pip install aspose-html`）。
+- **Aspose.HTML for Python via .NET** パッケージがインストールされていること（`pip install aspose-html-net`）。
 - `Aspose.HTML.Python.via.NET.lic` という名前の有効なライセンスファイルが既知のディレクトリに配置されていること。
 - 指定したディレクトリからライセンスファイルを読み取る権限があること。
 
@@ -127,7 +123,7 @@ print("PDF generated successfully – license is active.")
 |------|------|------|
 | `FileNotFoundError` | パス文字列が間違っている、またはファイルが存在しない | 生文字列 (`r"path"`)、二重バックスラッシュ、または `os.path.abspath` を使用して絶対パスを構築 |
 | `InvalidLicenseException` | ライセンスファイルが破損または期限切れ | Aspose ポータルからダウンロードしたライセンスファイルと一致しているか、期限が有効か確認 |
-| `ImportError` | `aspose-html` パッケージが未インストール | `pip install aspose-html` を実行し、.NET ランタイムが Python 環境からアクセス可能か確認 |
+| `ImportError` | `aspose-html` パッケージが未インストール | `pip install aspose-html-net` を実行し、.NET ランタイムが Python 環境からアクセス可能か確認 |
 | 後続オブジェクトにライセンスが適用されない | `HtmlDocument` 作成後にライセンスを設定した | `HtmlDocument` などの Aspose.HTML オブジェクトを生成する **前に** `set_license` を呼び出す |
 
 **プロのコツ:** ライセンスパスは設定ファイルまたは環境変数に保存しましょう。これによりコードがすっきりし、開発・ステージング・本番といった環境間の切り替えが容易になります。
@@ -222,7 +218,6 @@ Aspose HTML licensing tutorial completed successfully.
 
 *これで Python 用の **aspose html licensing tutorial** が完了です。パッケージのインストールからライセンスが有効であることの検証まで、すべての手順を自分のプロジェクトに適用し、ライセンスパスを必要に応じて調整し、Aspose.HTML の幅広い機能を探求してください。*
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
@@ -230,8 +225,3 @@ Aspose HTML licensing tutorial completed successfully.
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

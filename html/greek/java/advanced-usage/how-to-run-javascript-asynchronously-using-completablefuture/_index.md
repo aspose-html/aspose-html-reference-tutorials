@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Πώς να εκτελέσετε javascript σε java με CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να εκτελέσετε javascript σε java με CompletableFuture
 
@@ -153,7 +150,6 @@ Now we attach a callback with `thenAccept` to print the result, and we block the
 > **Γιατί καλούμε `get()`:** Σε μια πραγματική εφαρμογή πιθανότατα θα συνεχίσετε την επεξεργασία αλλού. Εδώ μπλοκάρουμε για να κρατήσουμε το παράδειγμα αυτό‑συνεκτικό.
 
 ## Οπτική επισκόπηση
-![Διάγραμμα που δείχνει πώς να εκτελέσετε JavaScript ασύγχρονα με CompletableFuture](https://example.com/diagram.png "Πώς να εκτελέσετε JavaScript – Ασύγχρονη ροή")
 
 [Διάγραμμα που δείχνει πώς να εκτελέσετε JavaScript ασύγχρονα με CompletableFuture](https://example.com/diagram.png "Πώς να εκτελέσετε JavaScript – Ασύγχρονη ροή")
 
@@ -221,20 +217,12 @@ A: Η μηχανή διαχειρίζεται άνετα σενάρια έως 1
 **Q: Μπορώ να περάσω αντικείμενα Java στο πλαίσιο JavaScript;**  
 A: Ναι. Χρησιμοποιήστε `scriptEngine.put("myObject", javaObject)` πριν από την αξιολόγηση· το αντικείμενο γίνεται προσβάσιμο ως παγκόσμια μεταβλητή στο σενάριο.
 
-**Last updated:** 2026-09-24  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-24  
+**Δοκιμή με:** Aspose.HTML for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να εκτελέσετε Javascript ασύγχρονα χρησιμοποιώντας Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Ενεργοποίηση Εκτέλεσης Σεναρίων σε Java – Οδηγός Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Εκτέλεση Javascript σε Java – Πλήρης Οδηγός για Εκτέλεση Js Από](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

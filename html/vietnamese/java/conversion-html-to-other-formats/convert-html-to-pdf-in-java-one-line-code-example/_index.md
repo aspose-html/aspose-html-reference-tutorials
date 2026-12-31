@@ -48,10 +48,6 @@ title: Tạo PDF từ HTML trong Java – ví dụ mã một dòng
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML trong Java – ví dụ một dòng mã
 
 Bạn đã bao giờ cần **convert HTML to PDF** nhưng cảm thấy API quá nặng? Bạn không phải là người duy nhất. Trong nhiều dự án—như hoá đơn, báo cáo, hoặc chụp nhanh trang tĩnh—cách nhanh nhất để có một PDF là chuyển HTML cho một thư viện và để nó thực hiện công việc nặng.  
@@ -175,8 +171,6 @@ Xử lý những vấn đề này sớm sẽ giúp bạn tránh việc truy tìm
 
 ## Tóm tắt trực quan
 
-![luồng công việc chuyển đổi html sang pdf](placeholder.png){alt="luồng công việc chuyển đổi html sang pdf"}
-
 [luồng công việc chuyển đổi html sang pdf](placeholder.png)
 
 Sơ đồ trên (văn bản alt bao gồm từ khóa chính) minh họa luồng đơn giản: **HTML source → Aspose HTML converter → PDF output + page count**.
@@ -209,8 +203,6 @@ Nếu bạn gặp bất kỳ vấn đề nào, hãy để lại bình luận bê
 **Cập nhật lần cuối:** 2026-10-19  
 **Kiểm tra với:** Aspose HTML for Java 24.10  
 **Tác giả:** Aspose  
-
-
 
 ```xml
 <!-- pom.xml -->
@@ -283,11 +275,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Đặt kích thước trang PDF với hướng dẫn đầy đủ Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Cách chuyển đổi Html sang Pdf với hướng dẫn Aspose Html Async Java](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

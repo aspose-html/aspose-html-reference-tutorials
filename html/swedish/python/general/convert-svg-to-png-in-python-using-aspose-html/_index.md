@@ -35,10 +35,6 @@ title: Konvertera SVG till PNG i Python med Aspose.HTML
 url: /sv/python/general/convert-svg-to-png-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera SVG till PNG i Python med Aspose.HTML
 
 Om du behöver konvertera SVG till PNG i Python visar den här guiden hur du gör det med Aspose.HTML. Att konvertera SVG‑filer till PNG‑bilder är ett vanligt krav för webb‑dashboards, rapporteringsverktyg och skrivbordsprogram.
@@ -61,7 +57,7 @@ Dessa krav säkerställer att koden körs utan ytterligare konfiguration.
 Kör följande kommando i din terminal eller virtuella miljö:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet innehåller klasserna `Converter` och `SVGDocument` som används i konverteringsprocessen. Efter installationen kan du importera dem direkt från namnutrymmet `aspose.html`.
@@ -217,17 +213,10 @@ Du vet nu hur du konverterar SVG till PNG i Python med Aspose.HTML. Handledninge
 
 Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Create PNG from SVG in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

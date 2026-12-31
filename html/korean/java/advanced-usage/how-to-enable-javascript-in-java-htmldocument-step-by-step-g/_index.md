@@ -23,10 +23,6 @@ title: Java HTMLDocument에서 JavaScript를 활성화하는 방법 – 단계�
 url: /ko/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTMLDocument에서 JavaScript를 활성화하는 방법 – 완전 가이드
 
 Java에서 HTML 파일을 로드할 때 **JavaScript를 어떻게 활성화하는지** 궁금해 본 적 있나요? 보고서 생성기, 웹‑스크래퍼, 혹은 헤드리스 프리뷰 엔진을 구축하고 페이지의 클라이언트‑사이드 로직을 실행해야 할 수도 있습니다. 좋은 소식은? Aspose.HTML을 사용하면 그 “아마도”를 확실한 “예, 작동합니다”로 바꿀 수 있습니다.
@@ -43,8 +39,6 @@ Java에서 HTML 파일을 로드할 때 **JavaScript를 어떻게 활성화하�
 - 선호하는 IDE (IntelliJ, Eclipse, VS Code 등) – Java를 컴파일할 수 있는 환경이면 충분합니다
 
 외부 브라우저나 Selenium 없이 순수 Java와 Aspose.HTML만으로 진행합니다.
-
-![how to enable JavaScript in Java HTMLDocument](placeholder.png)
 
 *Alt text: Java HTMLDocument에서 JavaScript를 활성화하는 방법*
 
@@ -240,8 +234,3 @@ public class JsExecutionDemo {
 ### Final Thoughts
 
 여러분은 이제 **Java HTMLDocument에서 JavaScript를 활성화**하고, 페이지 스크립트를 실행한 뒤 결과를 애플리케이션으로 가져오는 방법을 배웠습니다. 이 간단한 패턴은 정적인 HTML 파일에 숨겨진 많은 기능을 활용할 수 있게 해 줍니다. 예제를 자유롭게 수정하고, 다양한 스크립트를 실험해 보며, 더 큰 프로젝트에 적용해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

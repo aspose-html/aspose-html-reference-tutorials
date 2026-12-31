@@ -21,10 +21,6 @@ title: JavaでHTMLを抽出する方法 – テキスト抽出と単語のハイ
 url: /ja/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLを抽出する方法 – テキスト抽出と単語のハイライト
 
 大量のファイルから **how to extract html** を行うのに、髪の毛が抜けそうになることはありませんか？ あなただけではありません。特定のページからプレーンテキストを取得し、用語のすべての出現箇所にフラグを立て、ハイライトされたバージョンとして保存する必要があるとき、そのプロセスはナイフを投げ合うように感じられます。  
@@ -43,8 +39,6 @@ url: /ja/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 前提条件は？ 最近の JDK（8 以上）と、クラスパスに Aspose.HTML for Java ライブラリがあれば十分です。Aspose を使ったことがない方は、HTML 操作のためのスイスアーミーナイフと考えてください—高速で信頼性が高く、完全にドキュメント化されています。
 
 ---
-
-![HTML抽出のフローチャート](https://example.com/placeholder.png "HTML抽出例")
 
 *画像の代替テキスト: loading から saving までのワークフローを示す how to extract html の例です。*
 
@@ -201,8 +195,3 @@ public class TextDemo {
 ここでは Aspose.HTML for Java を使用した **how to extract html**、**extract text from html** の方法、クリーンな **highlight word in html** の実装、そして関心のある任意の語句を検索する **how to search html** の手順を紹介しました。完全なサンプルはすべてを統合しているので、今すぐコピー＆ペーストして実行できます。
 
 次のステップは？ 赤い…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

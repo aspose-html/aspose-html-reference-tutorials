@@ -21,10 +21,6 @@ title: Aspose HTML を使用してウェブページのスクリーンショッ�
 url: /ja/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML – Java ガイドでウェブページのスクリーンショットを取得する方法
 
 動的なウェブページの **スクリーンショットを取得** する方法を考えたことはありませんか？ あなただけではありません。テスト、モニタリング、コンテンツアーカイブなど、さまざまなプロジェクトで HTML をビットマップファイルに変換する信頼できる手段が必要です。朗報です。Aspose.HTML for Java を使えば、これがとても簡単になります。
@@ -157,10 +153,3 @@ for (String url : urls) {
 ぜひ試してみてください。DPI を変更して印刷品質のアセットを作ったり、ファイルサイズが重要な場合は PNG を JPEG に置き換えたり、CI パイプラインに組み込んで UI 回帰テストを自動化したりできます。
 
 **他の環境での html 変換** や認証に関する質問があれば、下のコメント欄にどうぞ。 happy coding!
-
-![ウェブページのスクリーンショットを Aspose HTML Java で取得する方法](https://example.com/assets/screenshot-demo.png "ウェブページのスクリーンショットを Aspose HTML Java で取得する方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: วิธีฝังฟอนต์ PDF ใน Java – คู่มื�
 url: /th/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน PDF ด้วย Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to embed fonts pdf** ว่าเอกสารของคุณจะดูเหมือนกันบนทุกเครื่องหรือไม่? หากคุณกำลังเขียนโค้ด Java และต้องการแปลงรายงาน HTML ให้เป็น PDF ที่ดูเรียบร้อย คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะสาธิตวิธี **convert HTML to PDF Java**, เลือกขนาดหน้าที่เหมาะสม, และทำให้ไฟล์ PDF/A‑1b เป็นไปตามมาตรฐาน—ทั้งหมดด้วย Aspose.HTML.
@@ -191,8 +187,3 @@ public class PdfConversionExample {
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [ปรับขนาดหน้าของ PDF ด้วย Aspose.HTML สำหรับ Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

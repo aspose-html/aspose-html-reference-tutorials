@@ -34,10 +34,6 @@ title: كيفية تحميل مستند HTML من ملف باستخدام Aspose
 url: /ar/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستند HTML من ملف باستخدام Aspose.HTML في C#
 
 إذا كنت بحاجة إلى **تحميل مستند HTML من ملف** والتحكم في طريقة عرضه، يوضح لك هذا الدليل حلاً كاملاً جاهزًا للتنفيذ. ستتعرف على كيفية تكوين إعدادات عرض الصور، تمكين تحسين النص، وتوفير معالج موارد مخصص يُعيد تدفقات فارغة للأصول الخارجية. في نهاية الدليل يمكنك حفظ الـ HTML المعالج في تدفق ذاكرة أو أي وجهة أخرى تفضلها.
@@ -227,8 +223,3 @@ class MemoryResourceHandler : ResourceHandler
 - [تحميل HTML باستخدام خادم بعيد في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

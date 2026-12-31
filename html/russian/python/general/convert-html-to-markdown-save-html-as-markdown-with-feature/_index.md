@@ -48,10 +48,6 @@ title: Преобразовать HTML в Markdown — Сохранить HTML �
 url: /ru/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в Markdown – Сохранение HTML как Markdown с фильтрацией элементов
 
 Когда‑нибудь задумывались, как **преобразовать HTML в Markdown** без захвата всех лишних тегов? Вы не одиноки. Многие разработчики нуждаются в чистой, лёгкой версии Markdown веб‑страницы — возможно, для статических генераторов сайтов, конвейеров документации или быстрой записи заметок. Хорошая новость: с несколькими строками кода вы можете **сохранить HTML как markdown**, выбирая только те элементы, которые вам нужны.
@@ -63,7 +59,7 @@ url: /ru/python/general/convert-html-to-markdown-save-html-as-markdown-with-feat
 Прежде чем погрузиться, убедитесь, что у вас есть:
 
 - Python 3.9+ (пример использует библиотеку Aspose.HTML for Python, но концепции применимы к любой аналогичной API)
-- Пакет `aspose.html`, установленный (`pip install aspose-html`)
+- Пакет `aspose.html`, установленный (`pip install aspose-html-net`)
 - Пример HTML‑файла (назовём его `sample.html`) в доступной папке
 - Текстовый редактор или IDE по вашему выбору
 
@@ -232,8 +228,3 @@ batch_convert("YOUR_DIRECTORY/html_files", "YOUR_DIRECTORY/markdown_output")
 - [Конвертировать HTML в Markdown с помощью Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Конвертировать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown в HTML Java — Конвертация с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

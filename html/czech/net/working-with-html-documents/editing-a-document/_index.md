@@ -7,12 +7,7 @@ weight: 12
 url: /cs/net/working-with-html-documents/editing-a-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava dokumentu v .NET pomocí Aspose.HTML
-
 
 Vítejte v našem tutoriálu o používání Aspose.HTML pro .NET, výkonného nástroje pro práci s dokumenty HTML ve vašich aplikacích .NET. V tomto tutoriálu vás provedeme základními kroky pro práci s dokumenty HTML pomocí Aspose.HTML. Ať už jste zkušený vývojář nebo s vývojem .NET teprve začínáte, tato příručka vám pomůže využít plný potenciál Aspose.HTML pro vaše projekty.
 
@@ -230,11 +225,3 @@ Aspose.HTML for .NET je výkonná knihovna pro práci s dokumenty HTML v aplikac
 
 ### Potřebuji předchozí zkušenosti s HTML, abych mohl používat Aspose.HTML pro .NET?
 I když je znalost HTML užitečná, můžete Aspose.HTML pro .NET používat, i když nejste expert na HTML.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML aus einem String in C# erstellen – Leitfaden für benutzerdefinier
 url: /de/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML aus String in C# erstellen – Anleitung für benutzerdefinierten Ressourcen‑Handler
 
 Haben Sie schon einmal **HTML aus String erstellen** müssen in einer .NET‑App, waren sich aber nicht sicher, wie Sie die Ausgabe erfassen können, ohne eine temporäre Datei zu schreiben? Sie sind nicht allein. In vielen Automatisierungsszenarien möchte man **HTML in String konvertieren**, es direkt in einen Speicher‑Puffer leiten und vielleicht **HTML in der Konsole ausgeben** zum Debuggen.  
@@ -43,8 +39,6 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch eine komplette End‑zu
 - Eine schnelle Methode, **HTML in der Konsole auszugeben** zur schnellen Überprüfung.  
 
 Keine externen Dienste, kein Datei‑I/O, nur reiner C#‑Code, den Sie in jedes Konsolen‑ oder ASP.NET‑Projekt einbinden können.
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *Bildbeschreibung: Beispiel für HTML aus String erstellen, das Code‑Snippet und Konsolenausgabe zeigt.*
 
@@ -236,8 +230,3 @@ Wir haben den gesamten Lebenszyklus behandelt, wie man einen rohen HTML‑Aussch
 Probieren Sie es in Ihrem nächsten Microservice, Unit‑Test oder Schnell‑Skript aus. Das Muster skaliert, bleibt performant und hält Ihren Code sauber.  
 
 Wenn Sie auf Probleme gestoßen sind oder Ideen für Erweiterungen haben, hinterlassen Sie einen Kommentar unten. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

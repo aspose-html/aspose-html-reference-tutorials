@@ -35,10 +35,6 @@ title: 'Aspose HTML Python: تحميل مستند HTML مع تقييد المو�
 url: /ar/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: تحميل مستند HTML مع تحديد الموارد
 
 إذا كنت بحاجة إلى **تحميل مستند HTML باستخدام Aspose HTML Python**، يوضح لك هذا الدليل حلاً كاملاً جاهزًا للتنفيذ. سترى كيفية تكوين المكتبة بحيث تتوقف الموارد المتداخلة بعد عمق محدد، مما **يمنع التكرار اللانهائي** عندما تشير الصفحة إلى نفسها بشكل متكرر.
@@ -58,7 +54,7 @@ url: /ar/python/general/aspose-html-python-load-html-document-while-limiting-res
 
 | المتطلب | كيفية الإيفاء |
 |-------------|----------------|
-| حزمة Aspose.HTML for Python | `pip install aspose-html` |
+| حزمة Aspose.HTML for Python | `pip install aspose-html-net` |
 | ملف ترخيص صالح (اختياري للتقييم) | Place `Aspose.Total.lic` in your project root or set the license programmatically. |
 | ملف HTML للاختبار | Save a simple `input.html` in a folder you can reference, e.g., `./samples/input.html`. |
 | معرفة أساسية بـ Python | This tutorial assumes you can run a script from the command line. |
@@ -160,8 +156,3 @@ Number of processed resources: 4
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

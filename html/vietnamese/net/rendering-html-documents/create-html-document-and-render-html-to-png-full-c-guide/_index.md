@@ -24,10 +24,6 @@ title: Tạo tài liệu HTML và chuyển đổi HTML sang PNG – Hướng d�
 url: /vi/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML và Render HTML thành PNG – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **create html document** một cách lập trình và sau đó chuyển nó thành một hình ảnh mà bạn có thể nhúng vào báo cáo chưa? Bạn không phải là người duy nhất. Trong nhiều bảng điều khiển, bản tin email, hoặc quy trình kiểm thử tự động, các nhà phát triển phải **render html to png** ngay lập tức.  
@@ -222,8 +218,3 @@ Từ đây bạn có thể khám phá:
 Hãy thử, điều chỉnh kích thước, thay đổi markup, và xem việc chuyển bất kỳ đoạn HTML nào thành ảnh PNG sắc nét dễ dàng như thế nào. Nếu gặp khó khăn, hãy xem lại bảng “Common Questions” hoặc để lại bình luận—chúc lập trình vui!  
 
 ![create html document rendered as PNG](images/create-html-doc.png "create html document")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

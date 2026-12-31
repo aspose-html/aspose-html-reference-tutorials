@@ -35,10 +35,6 @@ title: Cách liên kết dữ liệu vào bảng HTML động với các cột h
 url: /vi/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ràng buộc dữ liệu vào bảng HTML động với các cột họ và tên
 
 Nếu bạn cần **cách ràng buộc dữ liệu** vào một bảng mà sẽ mở rộng theo từng bản ghi, hướng dẫn này cung cấp giải pháp hoàn chỉnh. Bạn sẽ thấy cách tạo bảng HTML động, điền các hàng bảng, và hiển thị họ và tên của mỗi người mà không phải viết markup lặp lại.
@@ -317,8 +313,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

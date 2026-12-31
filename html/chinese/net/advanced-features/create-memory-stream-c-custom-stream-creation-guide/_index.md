@@ -20,10 +20,6 @@ title: 创建内存流 C# – 自定义流创建指南
 url: /zh/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建内存流 c# – 自定义流创建指南
 
 是否曾经需要**create memory stream c#**但不确定该选择哪个 API？你并不是唯一遇到这种情况的人。在许多旧项目中，你会看到 `IOutputStorage`，而较新的代码库更倾向于使用 `ResourceHandler`。无论哪种方式，目标都是相同的：生成一个你的框架可以使用的 `Stream`。
@@ -147,8 +143,6 @@ public class MyHandler : ResourceHandler
 
 ## 图片说明
 
-![显示创建内存流 c# 过程的图示](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* 显示创建内存流 c# 过程的图示
 
 ## 完整可运行示例
@@ -252,8 +246,3 @@ A: 现代的 `ResourceHandler` 因额外的基类逻辑会有轻微开销，但�
 ## 总结
 
 我们已经从各个可能遇到的角度完整讲解了**create memory stream c#**。现在你了解了使用传统 `IOutputStorage` 模式和新版 `ResourceHandler` 类的**how to create stream**方法，并掌握了负责任地**how to handle resources**的实用技巧，以及针对大文件或异步场景的**custom stream creation**扩展方式。Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

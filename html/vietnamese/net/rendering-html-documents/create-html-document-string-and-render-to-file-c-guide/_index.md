@@ -21,10 +21,6 @@ title: Tạo chuỗi tài liệu HTML và xuất ra tệp – Hướng dẫn C#
 url: /vi/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Chuỗi Tài Liệu HTML và Render ra Tập Tin – Hướng Dẫn C#
 
 Bạn đã bao giờ cần **create html document string** một cách nhanh chóng và tự hỏi làm sao để có được một tập tin thực tế từ nó chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản tự động hoá web hoặc tạo báo cáo, bạn bắt đầu với một đoạn HTML nhỏ, sau đó cần **render html to file** để các trình duyệt, client email, hoặc các dịch vụ downstream có thể sử dụng.
@@ -269,8 +265,3 @@ Mở `result.html` trong bất kỳ trình duyệt nào sẽ hiển thị tiêu 
 ## Kết Luận
 
 Bây giờ bạn đã biết **how to create html document string**, đưa nó vào Aspose.HTML, và **render html to file** trong khi giữ nguyên CSS và hình ảnh. Hướng dẫn đã bao phủ mọi thứ từ the 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

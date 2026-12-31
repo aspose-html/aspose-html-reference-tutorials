@@ -26,10 +26,6 @@ title: Zip fájl létrehozása C# – Lépésről‑lépésre útmutató a HTML 
 url: /hu/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zip fájl létrehozása C# – Teljes útmutató HTML tömörítéséhez
 
 Gondolkodtál már azon, **hogyan lehet HTML-t tömöríteni** közvetlenül a C# alkalmazásodból anélkül, hogy a fájlrendszert érintenéd? Nem vagy egyedül. Sok fejlesztőnek szüksége van **create zip file C#**‑szerű megoldásra webes jelentésekhez, e‑mail mellékletekhez vagy ideiglenes tároláshoz, és a szokásos „mentés lemezre → tömörítés” folyamat nehézkes.  
@@ -329,8 +325,3 @@ Ennyi – nincs ideiglenes mappa, nincs külső zip eszköz, és teljes kontroll
 - **Bővítsd a kezelőt** további fájlokkal (pl. JSON manifestek) a HTML mellett.  
 
 Nyugodtan kísérletezz: módosítsd a HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

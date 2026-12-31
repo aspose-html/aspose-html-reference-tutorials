@@ -23,10 +23,6 @@ title: Java में querySelectorAll का उपयोग कैसे क�
 url: /hi/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में querySelectorAll का उपयोग कैसे करें – क्लास द्वारा फ़िल्टर
 
 Java में querySelectorAll का उपयोग करना महत्वपूर्ण है जब आपको HTML दस्तावेज़ से विशिष्ट तत्वों को प्राप्त करना हो। इस ट्यूटोरियल में हम क्लास द्वारा तत्वों को फ़िल्टर करेंगे, एट्रिब्यूट मान पढ़ेंगे, और एक NodeList पर इटररेट करके कैटलॉग पेज से प्रोडक्ट कीमतें निकालेंगे।  
@@ -41,8 +37,6 @@ Java में querySelectorAll का उपयोग करना महत्
 * **Iterates the resulting NodeList** (`iterate nodelist java`).
 
 Aspose.HTML का कोई पूर्व अनुभव आवश्यक नहीं—सिर्फ एक बेसिक Java सेटअप और परीक्षण के लिए एक HTML फ़ाइल।
-
-![Java में querySelectorAll का उपयोग कैसे करें उदाहरण](https://example.com/images/queryselectorall-java.png "Java में querySelectorAll का उपयोग कैसे करें")
 
 ---
 
@@ -212,8 +206,3 @@ public class CssSelectorDemo {
 | *Is `querySelectorAll` case‑sensitive?* | हाँ—CSS selectors HTML5 में क्लास और एट्रिब्यूट नामों को केस‑सेंसिटिव मानते हैं। |
 | *How do I handle a huge HTML file?* | Aspose.HTML दस्तावेज़ को स्ट्रीम करता है, लेकिन आप सेलेक्टर को किसी सबट्री तक सीमित भी कर सकते हैं (`someElement.querySelectorAll(...)`)। |
 | *What | 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

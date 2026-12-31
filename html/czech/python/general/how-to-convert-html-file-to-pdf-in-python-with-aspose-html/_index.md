@@ -37,10 +37,6 @@ title: Jak převést soubor HTML na PDF v Pythonu s Aspose.HTML
 url: /cs/python/general/how-to-convert-html-file-to-pdf-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést soubor HTML na PDF v Pythonu s Aspose.HTML
 
 Pokud potřebujete **how to convert html file to pdf** rychle, tento tutoriál ukazuje přesné kroky, které můžete dnes spustit. Uvidíte minimální skript, který načte soubor HTML a vytvoří PDF, plus volitelné techniky pro převod živé webové stránky.
@@ -58,7 +54,7 @@ Konverzi provádí knihovna `Aspose.HTML`, která parsuje HTML, aplikuje CSS a v
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Krok 2: Importujte třídy pro konverzi
@@ -177,8 +173,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Jak převést HTML na PDF v Java – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

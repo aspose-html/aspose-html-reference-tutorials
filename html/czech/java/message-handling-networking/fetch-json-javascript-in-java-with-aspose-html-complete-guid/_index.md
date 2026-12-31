@@ -24,10 +24,6 @@ title: Načtení JSON v Javě s Aspose HTML – Kompletní průvodce
 url: /cs/java/message-handling-networking/fetch-json-javascript-in-java-with-aspose-html-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript v Java s Aspose HTML – Kompletní průvodce
 
 Už jste někdy potřebovali **fetch json javascript** data z vzdáleného API při zpracování HTML souboru v Java? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží zkombinovat client‑side JavaScript `fetch` s server‑side HTML parsing. Dobrá zpráva? S Aspose.HTML pro Java můžete spustit stejný asynchronní skript, který byste napsali v prohlížeči, a poté načíst vzniklý DOM zpět do vašeho Java kódu.
@@ -228,8 +224,3 @@ Každé z těchto témat staví na stejných základech, které jsme probírali:
 *Připraveni to vyzkoušet? Stáhněte si Aspose.HTML Maven artefakt, vložte kód do svého IDE a sledujte, jak se JSON objeví ve vaší konzoli. Pokud narazíte na problémy, neváhejte zanechat komentář — šťastné kódování!*
 
 ![fetch json javascript example](/images/fetch-json-javascript-demo.png "fetch json javascript demonstration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Java ve Aspose.HTML kullanarak HTML şablonunu son sayfaya dönüştürme
 url: /tr/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile HTML template dönüştürme – tam programlama rehberi
 
 Eğer **convert HTML template**'i kullanıma hazır bir sayfaya dönüştürmeniz gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Java'da JSON verisini nasıl yükleyeceğinizi, bir HTML dosyasıyla nasıl birleştireceğinizi ve sonunda **save the converted HTML file**'i diske nasıl kaydedeceğinizi göreceksiniz. Bu yaklaşım e-posta gövdeleri, raporlar veya anlık olarak ürettiğiniz herhangi bir dinamik web içeriği için çalışır.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java ile HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java ile HTML'yi MHTML'ye Dönüştürme](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Aspose Kullanımı – Java'da HTML'yi PDF'ye Toplu Dönüştürme](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

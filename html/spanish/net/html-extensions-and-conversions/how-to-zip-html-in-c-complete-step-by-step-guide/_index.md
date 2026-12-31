@@ -25,10 +25,6 @@ title: Cómo comprimir HTML en C# – Guía completa paso a paso
 url: /es/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo comprimir HTML en C# – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado **cómo comprimir HTML** directamente desde tu aplicación C# sin recurrir a herramientas externas de compresión? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan empaquetar un archivo HTML junto con sus recursos (CSS, imágenes, scripts) en un solo archivo para facilitar su transporte.  
@@ -238,8 +234,3 @@ Hemos cubierto **cómo comprimir HTML** en C# de principio a fin, mostrándote c
 Ahora puedes integrar este patrón en APIs web, utilidades de escritorio o pipelines de construcción que empaqueten documentación para uso offline. ¿Quieres ir más allá? Prueba a añadir cifrado al ZIP o combina varias páginas HTML en un solo archivo para generar un e‑book.
 
 ¿Tienes más preguntas sobre comprimir HTML, casos límite o integración con otras librerías .NET? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

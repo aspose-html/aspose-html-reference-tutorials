@@ -31,10 +31,6 @@ title: PythonでSVGドキュメントを作成する方法 – ステップバ�
 url: /ja/python/general/how-to-create-svg-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGドキュメントを作成する方法 – ステップバイステップガイド
 
 プログラムで **create SVG document** が必要な場合、このチュートリアルで具体的な手順を示します。シンプルなベクターグラフィックを作成し、SVG画像をエクスポートし、SVGファイルをディスクに保存する、完全な実行可能サンプルが得られます。
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java で SVG ドキュメントを作成および管理する方法](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Aspose.HTML for Java で SVG ドキュメントを保存する方法](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG の変換方法 – Aspose HTML コンバータを使用した完全ガイド](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

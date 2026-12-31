@@ -45,10 +45,6 @@ title: HTMLファイルをPythonで読み込む – 最大深さの設定と大�
 url: /ja/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLファイルをPythonで読み込む – 最大深さを設定して大きなファイルを解析
 
 巨大なHTMLページがパーサーをクラッシュさせたりスクリプトを停止させたりすることに悩んだことはありませんか？多くの開発者が同じ壁にぶつかっています。良いニュースは、*max handling depth* を設定すれば、パーサーに「これ以上深く掘り下げないで」と指示でき、**parse large html file** を実行してもマシンがフリーズしないようにできることです。
@@ -217,7 +213,7 @@ class HTMLDocument:
     def _load_and_parse(self):
         with self.file_path.open('rb') as f:
             full_tree =
-
+```
 
 ## What Should You Learn Next?
 
@@ -226,8 +222,3 @@ class HTMLDocument:
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak zapisać HTML przy użyciu Aspose.Html – Kompletny przewodnik C#
 url: /pl/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML przy użyciu Aspose.Html – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak zapisać HTML**, który pobierasz z sieci, nie zapisując tymczasowego pliku na dysku? Nie jesteś sam. Wielu programistów potrzebuje pobrać stronę, zmodyfikować ją, a następnie albo przesłać z powrotem do klienta, albo przechować w pamięci. W tym tutorialu przejdziemy krok po kroku przez to właśnie – używając Aspose.Html do **ładowania HTML z URL**, konwersji URL na HTML, pobrania wyniku **jako string**, oraz, co najważniejsze, pokażemy **jak stworzyć handler** do własnego zarządzania zasobami.
@@ -200,8 +196,3 @@ Gotowy na kolejny krok? Spróbuj zamienić `MemoryStream` na `FileStream`, aby z
 Jeśli ten przewodnik okazał się pomocny, daj mu gwiazdkę, podziel się z zespołem lub zostaw komentarz z własnymi wariacjami. Szczęśliwego kodowania i ciesz się swobodą obsługi HTML w całości w pamięci!  
 
 ![Jak zapisać HTML](/images/how-to-save-html.png "jak zapisać html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

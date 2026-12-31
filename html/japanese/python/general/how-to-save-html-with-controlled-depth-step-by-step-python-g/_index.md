@@ -25,10 +25,6 @@ title: 深さを制御してHTMLを保存する方法 – ステップバイス�
 url: /ja/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を制御された深さで保存する方法 – ステップバイステップ Python ガイド
 
 HTML を保存するのは、大量の画像、スクリプト、スタイルシートを取り込む巨大なページと格闘すると難しく感じることがあります。このチュートリアルでは、HTML ドキュメントの読み込み、リソース処理の設定、そして **深さを制限する方法** を順を追って説明し、処理が無限再帰に陥らないようにします。
@@ -47,7 +43,7 @@ HTML を保存するのは、大量の画像、スクリプト、スタイルシ
 ### 前提条件
 
 * Python 3.8 以上。  
-* `aspose.html` パッケージ（`pip install aspose-html` でインストール）。  
+* `aspose.html` パッケージ（`pip install aspose-html-net` でインストール）。  
 * 書き込み可能なフォルダーに配置したサンプル HTML ファイル（`bigpage.html`）。
 
 これらが不足している場合は今すぐインストールしてください。そうしないとコードスニペットが実行できません。
@@ -59,7 +55,7 @@ HTML を保存するのは、大量の画像、スクリプト、スタイルシ
 **HTML ドキュメントをロード** する前に、適切なツールが必要です。Aspose.HTML for Python ライブラリは、ロードと保存の両方に対してクリーンな API を提供します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -238,8 +234,3 @@ else:
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

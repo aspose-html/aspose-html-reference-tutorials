@@ -20,10 +20,6 @@ title: 如何在 Java 中读取 CSS – 模拟移动屏幕并测试媒体查询
 url: /zh/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中读取 CSS – 模拟移动屏幕并测试媒体查询
 
 是否曾经想过 **如何读取 CSS**，在一个实时的 HTML 文档中，同时假装自己在手机上？也许你正在调整一个响应式的 hero 横幅，需要验证媒体查询产生的背景颜色。在本教程中，我们将展示一个完整、可运行的解决方案，让你 **模拟移动屏幕**、**设置设备像素比**、**获取元素样式**，以及 **测试媒体查询**——全部使用 Aspose HTML for Java。
@@ -185,8 +181,6 @@ public class SandboxTutorial {
 
 ## 可视化参考
 
-![在沙盒模拟中读取 CSS 的方法](https://example.com/images/css-read-sandbox.png "在沙盒模拟中读取 CSS 的方法")
-
 *该截图显示了运行教程代码后的控制台输出。*
 
 ---
@@ -198,8 +192,3 @@ public class SandboxTutorial {
 准备好下一步了吗？尝试提取其他计算属性（字体大小、外边距等），遍历一组选择器，或将此逻辑嵌入 JUnit 测试套件。相同的模式适用于任何需要验证的响应式组件。
 
 祝编码愉快，愿你的媒体查询始终如预期般工作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

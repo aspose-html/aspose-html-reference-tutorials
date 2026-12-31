@@ -22,10 +22,6 @@ title: 建立 HTML 文件並渲染 HTML 為 PNG – 完整 C# 指南
 url: /zh-hant/net/rendering-html-documents/create-html-document-and-render-html-to-png-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 HTML 文件並將 HTML 轉換為 PNG – 完整 C# 指南
 
 是否曾需要以程式方式 **create html document**，然後將其轉換為可嵌入報告的圖片？你並非唯一有此需求的人。在許多儀表板、電子報或自動化測試流程中，開發人員必須即時 **render html to png**。
@@ -224,8 +220,3 @@ namespace HtmlToPngDemo
 試著執行、調整尺寸、替換標記，您會發現將任何 HTML 片段轉換為高品質 PNG 是多麼簡單。若遇到問題，請回顧「常見問題」表格或留下評論——祝開發順利！
 
 ![已渲染為 PNG 的建立 HTML 文件](images/create-html-doc.png "建立 HTML 文件")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

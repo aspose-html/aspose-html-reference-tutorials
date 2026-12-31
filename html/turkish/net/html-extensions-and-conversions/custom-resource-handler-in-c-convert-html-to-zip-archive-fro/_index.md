@@ -24,12 +24,6 @@ title: C#'ta Özel Kaynak İşleyicisi – Bellekten HTML'yi ZIP Arşivine Dön�
 url: /tr/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Kaynak İşleyici – HTML'yi Bellekten ZIP Arşivine Dönüştürme
 
 Her zaman bir **custom resource handler**'a ihtiyacınız oldu mu, bir HTML sayfasının çektiği tüm resimleri, CSS dosyalarını veya scriptleri yakalamak ve ardından disk dokunmadan hepsini ziplemek? Tek başınıza değilsiniz. Birçok web‑otomasyon veya e-posta‑şablonlama senaryosunda tüm sayfayı tek bir taşınabilir paket içinde toplamak istersiniz ve hız ve güvenlik için her şeyi RAM'de tutmayı tercih edersiniz.
@@ -266,8 +260,3 @@ Deneyin—`YOUR_DIRECTORY/input.html`'i istediğiniz bir sayfayla değiştirin, 
 ---
 
 *Hazır mısınız?* Sonraki adımda Aspose.HTML kullanarak **convert HTML to PDF**'i keşfedin veya ek güvenlik için ZIP'i şifrelemeyi deneyin. C#'ta bellek içi akışı ustalaştığınızda sınır yoktur. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

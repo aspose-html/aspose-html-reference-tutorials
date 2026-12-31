@@ -21,10 +21,6 @@ title: 创建画布文字 – 渲染图像文字的完整指南
 url: /zh/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建画布文本 – 完整渲染指南
 
 是否曾经需要**创建画布文本**但不确定如何在所有平台上获得清晰的字形？你并不孤单。许多开发者在 Linux 上遇到文本模糊的问题，尤其是在将 HTML 转换为图像时。
@@ -223,8 +219,3 @@ class Program
 如果你遇到任何奇怪的问题或有扩展想法，欢迎留言。祝编码愉快，尽情享受这些刀锋般锐利的字符吧！
 
 *图像展示了带有清晰文本的画布（alt text：“创建画布文本示例，展示在 Linux 上的 hinting 渲染”）。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

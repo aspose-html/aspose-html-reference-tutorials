@@ -22,12 +22,6 @@ title: Java로 HTML 문서 만들기 – JSON을 가져와 콘텐츠 생성
 url: /ko/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 만들기 – 전체 Java 튜토리얼
 
 실시간으로 **HTML 문서 만들기**가 필요했지만 원격 데이터를 어떻게 가져와야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 JavaScript로 JSON을 가져와 페이지에 삽입하고, 최종 마크업을 정적 파일로 저장하고 싶을 것입니다. 이 가이드는 Aspose.HTML for Java를 사용하여 정확히 어떻게 하는지 보여줍니다.
@@ -220,8 +214,3 @@ public class JsFetchExample {
 다음으로, 스크립트를 확장하여 객체 배열을 반복하고, CSS 스타일을 추가하거나, 동일한 기술을 사용해 여러 페이지를 작성해 보세요. `fetch` URL을 자체 API로 교체하면 동적 데이터를 정적 스냅샷으로 변환할 수 있어 SEO 친화적인 사전 렌더링에 최적입니다.
 
 코딩을 즐기세요, 그리고 댓글에 실험 결과를 자유롭게 공유해주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

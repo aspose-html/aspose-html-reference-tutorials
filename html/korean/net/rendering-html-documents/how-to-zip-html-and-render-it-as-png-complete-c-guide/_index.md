@@ -50,10 +50,6 @@ title: HTML을 압축하고 PNG로 렌더링하는 방법 – 완전한 C# 가�
 url: /ko/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 ZIP하고 PNG로 렌더링하는 방법 – 완전한 C# 가이드
 
 HTML 파일을 **ZIP**하면서 이미지로 미리볼 수 있는 방법이 궁금하셨나요? 스타일이 적용된 HTML을 빠른 PNG 썸네일과 함께 패키징해야 하는 보고 엔진을 구축하고 계실지도 모릅니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 살펴보겠습니다—스타일이 적용된 HTML 스니펫을 만들고, **굵은 밑줄** 서식을 적용하고, 전체를 ZIP 아카이브로 저장한 뒤, 마지막으로 HTML을 PNG로 렌더링하여 안티앨리어싱과 힌팅을 확인할 수 있습니다.
@@ -175,8 +171,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | `index.html`와 인라인 리소스(이 간단한 예제에는 없음)를 포함합니다. |
 | `styled_output.png` | 굵은 밑줄이 적용된 단락을 보여주는 800 × 600 PNG. |
 
-![HTML을 ZIP하는 예시 출력](https://example.com/images/styled_output.png "HTML을 ZIP하는 예시 출력")
-
 *이미지 대체 텍스트*: **HTML을 ZIP하는 예시 출력**
 
 ## 단계 6: 친절한 콘솔 메시지로 마무리
@@ -240,8 +234,3 @@ using (var ms = new MemoryStream())
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

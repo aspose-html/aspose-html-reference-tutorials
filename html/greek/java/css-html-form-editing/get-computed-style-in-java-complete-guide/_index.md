@@ -25,10 +25,6 @@ title: Απόκτηση Υπολογισμένου Στυλ σε Java – Πλή
 url: /el/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Computed Style in Java – Complete Guide
 
 Έχετε ποτέ χρειαστεί να **get computed style** ενός στοιχείου αλλά δεν ήσασταν σίγουροι ποιο API να καλέσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές Java αντιμετωπίζουν αυτό το πρόβλημα όταν εργάζονται με δυναμικό HTML.  
@@ -209,8 +205,3 @@ Next, you might want to:
 Νιώστε ελεύθεροι να πειραματιστείτε—αλλάξτε τον selector, τροποποιήστε το CSS, ή ενσωματώστε το αποτέλεσμα σε μεγαλύτερο pipeline επεξεργασίας. Το API είναι αρκετά ευέλικτο για γρήγορα scripts ή πλήρεις εφαρμογές.
 
 Καλό κώδικα, και εύχομαι τα στυλ σας να υπολογίζονται πάντα σωστά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

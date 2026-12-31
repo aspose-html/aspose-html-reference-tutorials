@@ -22,10 +22,6 @@ title: إنشاء مستند HTML C# – تحويل إلى PNG بخط عريض �
 url: /ar/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML بـ C# – التحويل إلى PNG بخط عريض مائل
 
 هل تساءلت يومًا كيف **تنشئ مستند HTML بـ C#** وتحصل فورًا على صورة PNG منه؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى **تحويل HTML إلى PNG** لصور مصغرة للبريد الإلكتروني، أو لوحات تقارير، أو مجرد معاينات سريعة.  
@@ -159,8 +155,3 @@ class FontStyleDemo
 ما الخطوة التالية؟ جرّب استبدال `<div>` بصفحة HTML كاملة، أو جرب قيم مختلفة لـ `DpiX/DpiY` للحصول على مخرجات عالية الدقة، أو اربط الشيفرة بنقطة نهاية ASP.NET تُعيد PNG مباشرةً. الاحتمالات لا حصر لها.
 
 إذا واجهت أي صعوبات أو كان لديك أفكار لتوسعات، اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Chọn div theo lớp trong Java – Hướng dẫn XPath toàn diện
 url: /vi/java/creating-managing-html-documents/select-div-by-class-in-java-complete-xpath-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chọn div theo class trong Java – Hướng dẫn XPath đầy đủ
 
 Bạn đã bao giờ cần **chọn div theo class** trong một dự án Java nhưng không chắc API nào sẽ cho kết quả đáng tin cậy? Bạn không đơn độc. Hầu hết các nhà phát triển đều gặp cùng một rào cản khi cố gắng phân tích một tệp HTML, chờ nó tải xong, rồi chạy một biểu thức XPath trả về một `NodeSet`.
@@ -223,8 +219,3 @@ Chúng ta vừa trình bày cách **chọn div theo class** trong Java bằng As
 Bước tiếp theo? Hãy thử thay đổi điều kiện cho các thuộc tính khác, thử nghiệm các hàm XPath `map` hoặc `for-each`, hoặc tích hợp đoạn mã này vào một pipeline thu thập dữ liệu web lớn hơn. Bạn đã có các khối xây dựng để **tải HTML Java**, **chờ HTML tải**, và **đánh giá XPath Java** như một chuyên gia.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại câu hỏi trong phần bình luận—không có vấn đề nào quá nhỏ khi bạn muốn làm chủ XPath trong Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: como salvar html e escrever html em um arquivo com C#
 url: /pt/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como salvar html e gravar html em arquivo com C#
 
 Já se perguntou **como salvar html** a partir de uma string ou de um objeto DOM sem perder a cabeça? Você não está sozinho. Em muitos projetos desktop ou server‑side precisamos persistir um documento HTML, talvez ajustá‑lo, e então entregá‑lo a outro sistema. A boa notícia? O trecho abaixo mostra uma forma limpa e reutilizável de **gravar html em arquivo**, e ainda orienta como transformar esse mesmo markup em PDF.
@@ -241,8 +237,3 @@ A seguir, você pode explorar:
 Experimente, e você terá uma base sólida para qualquer fluxo de automação de documentos. Tem dúvidas ou um caso de borda complicado? Deixe um comentário — feliz codificação!  
 
 ![how to save html illustration](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 將 HTML 轉換為 PDF（使用 Aspose.HTML）— 完整逐步指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整步驟指南
 
 是否曾需要 **將 HTML 轉換為 PDF**，但輸出卻模糊或字型不正確？你並不孤單。許多開發者在將 HTML 轉成 PDF（用於發票、報告或電子書）時都會遇到這個問題。好消息是？使用 Aspose.HTML，只需幾行 C# 程式碼，即可獲得清晰的向量文字、次像素平滑的影像，以及對字型樣式的完整控制。
@@ -217,8 +213,3 @@ PDF generated with custom font style, subpixel antialiasing, and text hinting.
 如果遇到任何問題，歡迎在下方留言。祝程式開發順利，願您的 PDF 永遠像素完美！  
 
 ![Screenshot of the generated PDF showing bold‑italic text and crisp images – convert html to pdf result](/images/convert-html-to-pdf-sample.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

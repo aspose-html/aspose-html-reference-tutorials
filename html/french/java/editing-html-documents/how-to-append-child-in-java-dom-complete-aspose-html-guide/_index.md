@@ -25,10 +25,6 @@ title: Comment ajouter un nœud enfant dans le DOM Java – Guide complet d’As
 url: /fr/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un enfant dans le DOM Java – Guide complet Aspose.HTML
 
 Vous vous êtes déjà demandé **how to append child** nœuds à un document HTML en Java ? Peut-être avez‑vous fixé une page statique et pensé « Je dois injecter un nouveau `<div>` sans réécrire tout le fichier. » Eh bien, vous n'êtes pas seul. Dans ce tutoriel, nous parcourrons un scénario réel où nous **add div element**, modifions son contenu avec **set inner html**, lui attribuons une **set element class**, et même **remove element by id** lorsqu'il n'est plus nécessaire.
@@ -168,8 +164,6 @@ Remarquez comment le `<div class="greeting">` apparaît à la fois comme remplac
 
 ## Vue d'ensemble visuelle
 
-![exemple d'ajout d'enfant](https://example.com/append-child-diagram.png "Diagramme montrant comment un nouveau div est ajouté au corps et remplace un ancien élément"){: alt="exemple d'ajout d'enfant"}
-
 L'illustration ci‑dessus associe chaque segment de code à l'arbre DOM résultant, facilitant la visualisation des emplacements où les nœuds sont insérés, remplacés ou supprimés.
 
 ## Questions fréquentes & cas limites
@@ -208,8 +202,3 @@ Si vous êtes curieux des astuces DOM plus avancées—comme parcourir les paren
 ---
 
 Bon codage ! N'hésitez pas à laisser un commentaire si vous rencontrez un problème, ou à partager comment vous avez personnalisé l'exemple pour vos propres projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

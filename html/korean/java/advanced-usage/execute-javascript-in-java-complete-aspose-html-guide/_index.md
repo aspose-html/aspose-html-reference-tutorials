@@ -32,10 +32,6 @@ title: Java에서 JavaScript 실행 – 완전한 Aspose.HTML 가이드
 url: /ko/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Execute JavaScript in Java – Complete Aspose.HTML Guide
 
 Java에서 **JavaScript를 실행**하는 방법을 브라우저 없이도 궁금하셨나요? 많은 자동화 시나리오에서 스크립트를 평가하고 값을 읽거나 Java 측에서 간단히 로그를 남겨야 할 때가 있습니다. 좋은 소식은 Aspose.HTML을 사용하면 이 작업이 아주 쉬워진다는 점입니다.
@@ -208,8 +204,3 @@ java -cp "out:libs/*" JsEngineDemo
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

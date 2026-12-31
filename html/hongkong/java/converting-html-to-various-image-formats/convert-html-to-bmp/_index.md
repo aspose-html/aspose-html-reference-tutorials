@@ -64,10 +64,6 @@ url: /zh-hant/java/converting-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 轉換為 BMP（使用 Aspose.HTML for Java）
 
 在本完整指南中，您將學習如何使用 Aspose.HTML for Java **將 HTML 轉換為 BMP**，此函式庫可在伺服器端提供像素完美的網頁內容渲染。無論您是需要為報告產生縮圖、將網頁存檔為無損影像，或是自動化文件工作流程，本教學都會一步步帶您完成——從環境設定到產生 BMP 檔案的 Java 程式碼。完成後，您將擁有一套可重複使用的模式，適用於任何 HTML 來源，且可延伸至 PNG、JPEG、GIF 等其他影像格式。
@@ -192,8 +188,6 @@ if (document != null) {
 **Q: 官方支援哪些 Java 版本？**  
 **A:** 完全支援 Java 8、11、17 以及更新的 LTS 版本，並對較早版本提供向後相容保證。
 
-## 常見問答 (FAQ)
-
 **Q: 轉換過程需要網路連線嗎？**  
 **A:** 不需要。只要將 Aspose.HTML JAR 放入 classpath，所有渲染皆在本機完成。外部資源（如圖片、CSS）必須可透過絕對 URL 取得或直接嵌入。
 
@@ -224,10 +218,3 @@ if (document != null) {
 - [將 HTML 轉換為各種影像格式](/html/java/converting-html-to-various-image-formats/)
 - [HTML 轉圖像 Java – 使用 Aspose.HTML 將 HTML 轉換為 TIFF](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [使用 Aspose.HTML 訊息處理程式在 Java 中將 HTML 轉換為 PNG](/html/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

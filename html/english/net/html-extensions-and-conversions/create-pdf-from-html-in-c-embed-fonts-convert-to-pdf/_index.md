@@ -22,10 +22,6 @@ title: Create PDF from HTML in C# – Embed Fonts & Convert to PDF
 url: /net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from HTML in C# – Embed Fonts & Convert to PDF
 
 Ever needed to **create PDF from HTML** but weren't sure how to keep your custom fonts looking sharp? You're not the only one—many developers hit that snag when moving web content into a printable format. The good news is that Aspose.HTML makes it painless: you can embed a web‑font, convert HTML to PDF, and even **save HTML as PDF** with just a few lines of C#.
@@ -237,8 +233,3 @@ If you hit any snags, double‑check the font path and make sure your NuGet pack
 <img src="assets/create-pdf-from-html-diagram.png" alt="Create PDF from HTML example with embedded font">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

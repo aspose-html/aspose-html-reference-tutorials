@@ -20,10 +20,6 @@ title: 在 Java 中统计 HTML 字符数 – Aspose HTML 完整指南
 url: /zh/java/creating-managing-html-documents/count-html-characters-in-java-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中统计 HTML 字符数 – Aspose HTML 完整指南
 
 是否曾经需要在一个巨大的文件中 **统计 html 字符**，却不知从何入手？你并不孤单——大多数开发者在第一次尝试分析网页抓取内容时都会遇到这个难题。好消息是，使用 Aspose HTML for Java，你只需几行代码即可完成，同时还能学习如何 *从 html 中提取文本*、进行 **case insensitive search java** 风格的搜索，以及 **retrieve character index** 任意感兴趣的词汇。
@@ -154,8 +150,6 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 
 ## 可视化概览
 
-![count html characters example](placeholder-image.png){alt="count html characters example"}
-
 该示意图（占位）展示了流程：**加载 → 提取 → 计数 → 搜索 → 检索索引**。在向团队解释时，这是一种便捷的思维模型。
 
 ## 结论
@@ -165,8 +159,3 @@ java -cp ".:path/to/aspose-html.jar" TextSearchDemo
 下一步？尝试将 “Aspose” 替换为用户动态提供的关键字，或扩展循环以收集 *所有* 匹配项。你还可以将字符计数输入到 SEO 仪表盘，或使用索引在 Web UI 中高亮搜索结果。
 
 如果你喜欢本指南，欢迎查看相关主题，如 **获取不带标签的纯 html 文本**、**流式处理大型 HTML 文件**，或 **使用 Java 构建简易全文搜索引擎**。祝编码愉快，愿你的字符计数始终精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

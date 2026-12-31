@@ -57,10 +57,6 @@ title: HTML naar Markdown converteren en markdown‑bestand opslaan in Python
 url: /nl/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar Markdown converteren en markdown‑bestand opslaan in Python
 
 Als je **HTML naar markdown wilt converteren**, laat deze gids je een complete, kant‑klaar oplossing zien. Je ziet precies hoe je externe‑resource‑afhandeling inschakelt en hoe je een **markdown‑bestand opslaat** zonder je Python‑omgeving te verlaten. Of je nu een blog migreert, documentatie genereert, of een static‑site‑pipeline bouwt, de onderstaande stappen behandelen de volledige **html to markdown python** workflow.
@@ -81,7 +77,7 @@ Er is geen voorafgaande kennis van Aspose.HTML nodig—alleen een werkende Pytho
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd  
-* Internettoegang om het Aspose.HTML‑pakket te downloaden (`pip install aspose-html`)  
+* Internettoegang om het Aspose.HTML‑pakket te downloaden (`pip install aspose-html-net`)  
 * Een HTML‑bestand dat je wilt converteren (bijv. `sample.html`)  
 
 Als je van plan bent om veel bestanden te verwerken, overweeg dan om de code in een functie of een CLI‑script te wrappen—deze tutorial richt zich op één enkele conversie voor de duidelijkheid.
@@ -93,7 +89,7 @@ Als je van plan bent om veel bestanden te verwerken, overweeg dan om de code in 
 De conversie‑API bevindt zich in het `aspose.html`‑pakket. Installeer het één keer en importeer vervolgens de klassen die je gaat gebruiken.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar Markdown – Stap‑voor‑stap Python‑gids](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [HTML naar Markdown met Python – Complete gids](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [HTML naar Markdown in Python – HTML opslaan als Markdown met Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

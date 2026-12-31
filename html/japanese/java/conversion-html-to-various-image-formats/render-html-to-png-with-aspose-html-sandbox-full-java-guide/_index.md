@@ -22,10 +22,6 @@ title: Aspose.HTML SandboxでHTMLをPNGにレンダリング – 完全なJava�
 url: /ja/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Sandbox を使用した HTML の PNG へのレンダリング – 完全 Java ガイド
 
 ライブのウェブページをサムネイルやメールプレビュー、PDF 生成用の静的画像に変換したいが、どのライブラリがピクセル単位で完璧な結果を出すか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。  
@@ -199,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Visual Confirmation  
 
-![HTML を PNG にレンダリングした出力例](https://example.com/assets/rendered-example.png "HTML を PNG にレンダリングした出力例")
-
 *上の画像はコードスニペットで生成された PNG を示しており、ページが期待通りに正確にレンダリングされたことを確認できます。*
 
 ---
@@ -212,8 +206,3 @@ renderingOptions.setOutputFile("output/example.jpeg");
 次のステップは？ 動的なダッシュボードの URL に差し替えてみたり、モバイル用スクリーンショット向けにビューポート寸法を変えて実験したり、このコードを PDF 生成パイプラインに組み込んでみたりしてください。可能性は無限大です。sandbox の分離性により、メインアプリケーションへの副作用を心配する必要もありません。
 
 質問があればコメントを残してください。実験を楽しみながら、快適なレンダリングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

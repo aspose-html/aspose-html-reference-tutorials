@@ -56,10 +56,6 @@ title: Enregistrer le HTML en ZIP avec un gestionnaire de ressources personnalis
 url: /fr/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer du HTML en ZIP avec un gestionnaire de ressources personnalisé en C#
 
 Si vous devez **enregistrer du HTML en ZIP** tout en contrôlant la façon dont les ressources liées sont stockées, ce guide fournit une solution complète. Vous apprendrez à créer un gestionnaire de ressources personnalisé, à configurer les options d’enregistrement d’Aspose.HTML, et à générer une archive ZIP portable contenant le fichier HTML et ses ressources.
@@ -312,8 +308,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire de ressources personnalisé](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Gestionnaire de ressources personnalisé en C# – Tutoriel de conversion HTML vers ZIP](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [Comment rendre du HTML – Guide complet avec gestionnaire de ressources personnalisé](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

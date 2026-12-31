@@ -23,10 +23,6 @@ title: Tạo tài liệu HTML C# – Hướng dẫn từng bước
 url: /vi/net/html-extensions-and-conversions/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu HTML C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **create HTML document C#** và chuyển nó thành PDF ngay lập tức chưa? Bạn không phải là người duy nhất gặp khó khăn này—các nhà phát triển xây dựng báo cáo, hoá đơn, hoặc mẫu email thường đặt cùng một câu hỏi. Tin tốt là với Aspose.HTML bạn có thể tạo một tệp HTML, áp dụng CSS một cách lập trình, và **render HTML to PDF** chỉ trong vài dòng mã.
@@ -235,8 +231,3 @@ Không có giới hạn—một khi bạn đã thiết lập pipeline HTML‑to�
 ---
 
 *Sẵn sàng nâng cấp? Tải phiên bản Aspose.HTML mới nhất, thử các thuộc tính CSS khác nhau, và chia sẻ kết quả của bạn trong phần bình luận. Chúc lập trình vui vẻ!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

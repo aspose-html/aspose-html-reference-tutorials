@@ -25,10 +25,6 @@ title: EPUB in PDF mit benutzerdefinierter Schriftgröße konvertieren – Java�
 url: /de/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB in PDF mit benutzerdefinierter Schriftgröße konvertieren – Java‑Leitfaden
 
 Hatten Sie schon einmal das Bedürfnis, **epub in pdf** zu konvertieren, aber die resultierende PDF‑Datei wirkt auf dem Bildschirm winzig? Das ist ein häufiges Ärgernis – EPUBs werden oft mit sehr kleinen Standardschriften ausgeliefert, und die Konvertierungsbibliotheken übernehmen das einfach. Die gute Nachricht: Sie können eingreifen, bevor die Konvertierung stattfindet, eine CSS‑Regel einfügen und eine größere Grundschriftgröße erzwingen. In diesem Leitfaden gehen wir die einzelnen Schritte durch, zeigen Ihnen den vollständigen Java‑Code und erklären, *warum* jeder Teil wichtig ist, sodass Sie am Ende ein PDF erhalten, das tatsächlich lesbar ist.
@@ -178,8 +174,6 @@ A: Verpacken Sie den Code in einer Schleife, ändern Sie die Eingabe‑/Ausgabe�
 
 ## 🎨 Visueller Überblick
 
-![Convert EPUB to PDF with larger base font size – Java illustration](https://example.com/convert-epub-to-pdf-diagram.png "convert epub to pdf")
-
 *Das Diagramm zeigt den Ablauf: EPUB laden → CSS einfügen → konvertieren → PDF mit vergrößerter Schrift.*
 
 ---
@@ -200,8 +194,3 @@ Experimentieren Sie mit verschiedenen `font-size`‑Werten, kombinieren Sie `lin
 Wir haben Ihnen einen sauberen End‑zu‑End‑Ansatz gezeigt, um **epub in pdf** zu konvertieren und dabei das visuelle Erscheinungsbild über CSS zu steuern. Durch das Laden des EPUBs als `HTMLDocument`, das Einfügen eines `<style>`‑Elements zum **Setzen der Grundschriftgröße** und anschließendem Aufruf von `Converter.convertEpubToPdf` erhalten Sie ein PDF, das Ihren typografischen Vorlieben entspricht. Das Muster ist wiederverwendbar, funktioniert mit jeder von Aspose.HTML unterstützten Version und lässt sich leicht erweitern, um Ränder, Farben oder sogar Wasserzeichen zu berücksichtigen.
 
 Probieren Sie es mit Ihrer eigenen EPUB‑Sammlung aus, passen Sie die `font-size` an, bis sie passt, und gehen Sie dann zu komplexeren Stiloptionen über. Viel Spaß beim Coden, und möge Ihre PDFs immer gut lesbar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

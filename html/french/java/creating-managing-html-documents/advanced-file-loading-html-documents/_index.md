@@ -15,10 +15,6 @@ url: /fr/java/creating-managing-html-documents/advanced-file-loading-html-docume
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – Chargement avancé de fichiers pour les documents HTML dans Aspose.HTML pour Java
 
 ## Introduction
@@ -110,10 +106,3 @@ Oui, mais la version gratuite comporte certaines limitations. Pour débloquer to
 **Dernière mise à jour :** 2026-04-12  
 **Testé avec :** Aspose.HTML pour Java 23.12 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

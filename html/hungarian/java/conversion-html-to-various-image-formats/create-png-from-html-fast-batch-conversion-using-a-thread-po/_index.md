@@ -24,10 +24,6 @@ title: PNG létrehozása HTML-ből – Gyors kötegelt konvertálás szálkészl
 url: /hu/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML‑ből – Gyors kötegelt konvertálás szálkészlettel
 
 Valaha is szükséged volt **create PNG from HTML**‑re, de úgy érezted, hogy a folyamat borzalmasan lassú? Nem vagy egyedül – a fejlesztők gyakran akadnak el, amikor tucatnyi oldalt kell rasterizálniuk. A jó hír, hogy néhány Java‑sorral és az erőteljes Aspose.HTML könyvtárral **convert HTML to PNG**‑t párhuzamosan végezhetsz, drámaian **speed up conversion**‑t és **batch convert HTML files**‑t anélkül, hogy saját képfeldolgozó motorra lenne szükséged.
@@ -229,8 +225,3 @@ Készen állsz a következő lépésre? Próbálj meg egy parancssori felületet
 Boldog kódolást, és legyenek a konvertálásaid mindig időben készre, mielőtt a kávéd kihűl!
 
 ![create png from html illustration](image.png "Diagram showing parallel conversion pipeline for creating PNG from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

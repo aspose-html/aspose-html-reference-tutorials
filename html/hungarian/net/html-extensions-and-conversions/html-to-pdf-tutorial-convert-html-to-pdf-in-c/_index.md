@@ -24,10 +24,6 @@ title: HTML‑PDF útmutató – HTML konvertálása PDF‑be C#‑ban
 url: /hu/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf útmutató – HTML PDF-re konvertálása C#-ban  
 
 Valaha is szükséged volt egy **html to pdf tutorial**-ra, ami nem hagy bizonytalomban? Nem vagy egyedül – sok fejlesztő kérdezi, *„Hogyan generáljak pdf-et html-ből anélkül, hogy a hajamat kihúznám?”* Jó hír: az Aspose.Html segítségével **create pdf from html**-t néhány kódsorral megvalósíthatsz. Ebben az útmutatóban mindent végigvezetünk, amit tudnod kell, a könyvtár telepítésétől a széljegyek kezeléséig, hogy megbízhatóan **convert web page pdf** fájlokat készíthess közvetlenül a C# projektedből.
@@ -263,8 +259,3 @@ Mentsd a fájlt `Program.cs` néven, helyezz el egy `input.html`-t mellette, fut
 Innen tovább felfedezheted a **create pdf from html** extra funkciókkal, mint például metaadatok, aszinkron feldolgozás vagy egyedi renderelési beállítások. Ha **convert web page pdf** fájlokat kell helyben generálni egy webszolgáltatásban, csak cseréld ki a szinkron hívást az aszinkron megfelelőjére, és már készen is vagy.  
 
 Van még kérdésed a **c# pdf generation**-ről? Talán érdekel a több PDF egyesítése vagy vízjelek hozzáadása – ezek természetes következő lépések. Merülj el az Aspose dokumentációjában, kísérletezz a kóddal, és hagyd, hogy a könyvtár végezze a nehéz munkát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Como obter o estilo computado em Java – Exemplo completo do Aspose.HTML
 url: /pt/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como obter o estilo computado em Java – Exemplo completo do Aspose.HTML
 
 Já se perguntou **como obter o estilo computado** de um elemento ao analisar HTML no lado do servidor? Você não está sozinho—muitos desenvolvedores Java se deparam com esse obstáculo quando precisam dos valores CSS finais calculados pelo navegador (como a cor exata `color` que aparece na tela).  
@@ -190,8 +186,3 @@ Sinta‑se à vontade para experimentar: teste diferentes seletores, extraia out
 * Explore os métodos de **traversal DOM** (`children`, `parentElement`) para consultas mais complexas.  
 
 Tens dúvidas ou uma folha de estilo complicada que não consegues decifrar? Deixe um comentário abaixo—bom código!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

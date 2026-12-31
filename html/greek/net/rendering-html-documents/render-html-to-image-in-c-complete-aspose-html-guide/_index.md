@@ -68,10 +68,6 @@ title: Απόδοση HTML σε εικόνα σε C# – Πλήρης οδηγό
 url: /el/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML σε Εικόνα σε C# – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε χρειαστεί ποτέ να **αποδώσετε HTML σε εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αποτελέσματα pixel‑perfect; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν αυτό το πρόβλημα όταν προσπαθούν να μετατρέψουν μια ζωντανή ιστοσελίδα σε PNG για αναφορές, μικρογραφίες ή προεπισκοπήσεις email.
@@ -240,8 +236,3 @@ htmlDoc.RenderTo(imageDevice);
 - [Πώς να Χρησιμοποιήσετε το Aspose για Απόδοση HTML σε PNG – Οδηγός Βήμα‑Βήμα](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Πώς να Αποδώσετε HTML σε PNG με Aspose – Πλήρης Οδηγός](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Απόδοση HTML ως PNG σε .NET με Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

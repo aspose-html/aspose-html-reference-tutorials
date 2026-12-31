@@ -56,10 +56,6 @@ title: كيفية تحميل ملف HTML في بايثون باستخدام Aspo
 url: /ar/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملف HTML في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **load HTML file python** والعمل مع DOM الخاص به، يوضح لك هذا الدرس سير العمل الكامل. ستتعرف على كيفية استيراد مكتبة Aspose.HTML، تحميل ملف HTML، تعديل DOM بإضافة عناصر، وأخيرًا **convert HTML to PDF**—كل ذلك باستخدام كود واضح وقابل للتنفيذ.
@@ -76,7 +72,7 @@ url: /ar/python/general/how-to-load-html-file-in-python-with-aspose-html/
 ## الخطوة 1: تثبيت Aspose.HTML لبايثون
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 تتضمن الحزمة مساحة الاسم `aspose.html` المستخدمة طوال هذا الدليل. تثبيتها مرة واحدة يجعل قدرة **load html file python** متاحة في أي مشروع.
@@ -197,8 +193,3 @@ HTML loaded, element appended, and PDF saved as output.pdf
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

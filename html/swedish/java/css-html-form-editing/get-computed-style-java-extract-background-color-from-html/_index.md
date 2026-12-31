@@ -23,10 +23,6 @@ title: Hämta beräknad stil i Java – Extrahera bakgrundsfärg från HTML
 url: /sv/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta beräknad stil i Java – Extrahera bakgrundsfärg från HTML
 
 Har du någonsin behövt **get computed style java** för ett specifikt element men varit osäker på var du ska börja? Du är inte ensam—utvecklare stöter ofta på problem när de försöker läsa de slutgiltiga CSS‑värdena som webbläsaren skulle tillämpa. I den här handledningen går vi igenom hur du laddar ett HTML‑dokument java, hittar mål‑elementet och använder Aspose.HTML för att hämta dess beräknade stil, inklusive den svårfångade bakgrundsfärgen.
@@ -196,8 +192,6 @@ Du kan dela strängen på kommatecken, trimma parenteserna och parsra siffrorna.
 
 ## Visuell referens
 
-![Utskrift i konsol som visar bakgrundsfärg för get computed style java](https://example.com/images/get-computed-style-java.png "Utskrift i konsol som visar bakgrundsfärg för get computed style java")
-
 *Skärmdumpen ovan illustrerar konsolutskriften när bakgrundsfärgen har extraherats framgångsrikt.*
 
 ---
@@ -213,8 +207,3 @@ Nu när grunderna sitter, fundera på att utöka exemplet:
 - Kombinera med Selenium för end‑to‑end UI‑testning där du verifierar visuella egenskaper.
 
 Himlen är gränsen, och mönstret förblir detsamma: ladda, lokalisera, beräkna, extrahera. Lycka till med kodandet, och må din CSS alltid lösa sig exakt som du förväntar dig!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

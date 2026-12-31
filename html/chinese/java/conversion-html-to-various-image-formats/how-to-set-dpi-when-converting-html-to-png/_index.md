@@ -21,10 +21,6 @@ title: 将HTML转换为PNG时如何设置DPI
 url: /zh/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 HTML 转换为 PNG 时设置 DPI
 
 是否曾经想过 **如何设置 DPI** 来为从网页生成的光栅图像设定分辨率？也许您正在构建报告工具、缩略图服务或可打印的资产流水线——这些场景通常都以需要转换为高分辨率 PNG 的 HTML 文档开始。  
@@ -57,8 +53,6 @@ url: /zh/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-conve
 ---
 
 ## 如何为 HTML 转 PNG 转换设置 DPI
-
-![代码中 DPI 设置示意图 – 将 HTML 转换为 PNG 时如何设置 DPI](https://example.com/images/dpi-setting.png)
 
 **主要步骤** 控制图像清晰度的是 `ImageSaveOptions` 的 `Resolution` 属性。下面我们将把过程拆分为若干小步骤。
 
@@ -200,8 +194,3 @@ for (Path htmlPath : Files.newDirectoryStream(Paths.get("batch_html"))) {
 接下来可以怎么做？尝试将 PNG 格式换成 JPEG，观察压缩与 DPI 的交互效果，或尝试批量处理以 **convert HTML to PNG** 大规模转换。您还可以探索添加水印或自定义元数据——这些功能均由 Aspose.HTML 丰富的 API 支持。
 
 遇到未覆盖的棘手场景？留下评论，我们一起解决。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

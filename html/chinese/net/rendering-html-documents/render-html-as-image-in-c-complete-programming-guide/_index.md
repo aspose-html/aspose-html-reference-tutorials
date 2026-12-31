@@ -21,10 +21,6 @@ title: 在 C# 中将 HTML 渲染为图像 – 完整编程指南
 url: /zh/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 渲染为图像 – 完整编程指南
 
 是否曾经需要 **render html as image**（将 HTML 渲染为图像），但不确定该选哪个库？你并不是唯一的——许多开发者在需要网页缩略图、PDF 预览或即时生成的电子邮件横幅时都会遇到这个难题。  
@@ -275,8 +271,3 @@ class Program
 - 使用 `ImageRenderingOptions.BackgroundColor` 生成自定义背景的图像。  
 
 如果遇到奇怪的问题——例如缺少字体或外部资源——请回顾 “常见问题” 部分或在下方留言。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

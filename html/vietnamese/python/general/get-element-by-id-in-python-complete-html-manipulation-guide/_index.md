@@ -52,10 +52,6 @@ title: Lấy phần tử theo id trong Python – Hướng dẫn đầy đủ v�
 url: /vi/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy phần tử theo id trong Python – Hướng dẫn Toàn diện về Manipulation HTML
 
 Bạn đã bao giờ cần **lấy phần tử theo id** từ một trang HTML khi viết một script Python nhanh chóng chưa? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp phải rào cản này khi bắt đầu crawl site hoặc chỉnh sửa báo cáo cục bộ. Tin tốt là gì? Chỉ với vài dòng code, bạn có thể đọc nội dung văn bản của phần tử, thay đổi màu nền, và thậm chí đặt các thuộc tính mới, tất cả mà không rời khỏi trình soạn thảo.
@@ -279,8 +275,3 @@ Khi đã nắm vững các kiến thức cơ bản, bạn có thể thử các b
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

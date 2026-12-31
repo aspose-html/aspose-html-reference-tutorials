@@ -40,10 +40,6 @@ title: 將 HTML 轉換為 PDF（C#）– 完整 Aspose 指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為 PDF – 完整 Aspose 指南
 
 有沒有想過 **將 HTML 轉換為 PDF** 時不必與大量第三方工具糾纏？你並不孤單。無論是要從網頁範本產生發票，或是為合規需求將網頁存檔，掌握在 C# 中「將 HTML 轉換為 PDF」的工作流程，都能為你省下無數工時。
@@ -170,8 +166,6 @@ HtmlConverter.ConvertToPdf(htmlDoc, pdfPath, pdfOptions);
 2. **字型可用性：** 自訂網頁字型必須透過 `@font-face` 內嵌於 HTML，或事先安裝於機器上。  
 3. **JavaScript 執行：** Aspose.HTML 的 JavaScript 支援有限，複雜腳本可能需要先在無頭瀏覽器中預先渲染。
 
-以下是成功轉換的截圖示例（alt 文字已包含主要關鍵字以利 SEO）：
-
 ![Convert HTML to PDF output example](output-example.png "Convert HTML to PDF output preview")
 
 ---
@@ -292,8 +286,3 @@ class Program
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

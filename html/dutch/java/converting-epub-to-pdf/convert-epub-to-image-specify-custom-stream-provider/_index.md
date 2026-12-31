@@ -65,10 +65,6 @@ url: /nl/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen extraheren uit EPUB – Aangepaste Stream Provider specificeren voor EPUB-naar-Afbeelding conversie
 
 In deze tutorial leer je **hoe je afbeeldingen uit EPUB** bestanden kunt extraheren met **Aspose.HTML for Java** met een aangepaste stream provider. Of je nu een cloud‑gebaseerde e‑book preview service bouwt of miniaturen moet genereren voor een digitale bibliotheek, de hier getoonde aanpak geeft je volledige controle over de afbeeldingoutput zonder het bestandssysteem aan te raken.
@@ -165,9 +161,9 @@ A: De bibliotheek kan ongecodeerde EPUB‑bestanden openen. Voor DRM‑beveiligd
 **Q: Welke versie van Aspose.HTML introduceerde MemoryStreamProvider?**  
 A: `MemoryStreamProvider` is beschikbaar sinds Aspose.HTML 22.9; de tutorial is getest met versie 23.10.
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-19  
+**Getest met:** Aspose.HTML for Java 23.10  
+**Auteur:** Aspose  
 
 ```java
 try (java.io.FileInputStream fileInputStream = new java.io.FileInputStream(Resources.input("input.epub"))) {
@@ -205,14 +201,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [EPUB naar afbeelding converteren met Aspose.HTML for Java – Aangepaste paginagrootte instellen](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Hoe EPUB naar afbeeldingen converteren met Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB naar PDF – Aangepaste stream provider specificeren](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

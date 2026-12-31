@@ -68,10 +68,6 @@ title: Cara mengiterasi NodeList di Java menggunakan Aspose HTML
 url: /id/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengiterasi NodeList di Java menggunakan Aspose HTML
 
 Pernah bertanya-tanya **how to use Aspose** untuk mengambil data dari katalog HTML tanpa menulis parser khusus? Anda bukan satu-satunya. Kebanyakan pengembang Java menemui kendala ketika harus menanyakan file HTML dengan XPath 3.1, terutama ketika tujuan adalah **get element text java** untuk node tertentu.  
@@ -137,7 +133,7 @@ Simpan potongan berikut sebagai `catalog.html` dalam folder bernama `YOUR_DIRECT
 
 ## Cara menggunakan Aspose HTML untuk memuat dan memfilter dokumen
 
-Judul ini berisi **kata kunci utama** tepat di tempat yang diharuskan oleh aturan SEO. Di bawah ini kami memecah proses menjadi langkah‑langkah kecil, masing‑masing dengan sub‑judul yang secara alami menyertakan **kata kunci sekunder**.
+Di bawah ini kami memecah proses menjadi langkah‑langkah kecil, masing‑masing dengan sub‑judul yang secara alami menyertakan **kata kunci sekunder**.
 
 ### Cara menyiapkan Aspose HTML untuk Java
 
@@ -285,8 +281,6 @@ A: Ya. Setelah mengiterasi `NodeList`, Anda dapat menulis setiap harga ke `Strin
 
 Jika Anda penasaran tentang **how to filter xml** di luar nilai numerik, lihat dokumentasi resmi Aspose tentang fungsi XPath. Itu adalah kumpulan contoh yang melengkapi apa yang kami bahas di sini.
 
-![Cara menggunakan Aspose HTML dalam contoh Java](https://example.com/images/aspose-java-xpath.png "Cara menggunakan Aspose HTML dalam Java – gambaran visual")
-
 [Cara menggunakan Aspose HTML dalam contoh Java](https://example.com/images/aspose-java-xpath.png "Cara menggunakan Aspose HTML dalam Java – gambaran visual")
 
 *Diagram di atas memvisualisasikan alur dari memuat dokumen hingga mencetak harga yang difilter.*
@@ -300,11 +294,3 @@ Jika Anda penasaran tentang **how to filter xml** di luar nilai numerik, lihat d
 - [Iterasi Nodelist Java Baca Html Dapatkan Src Gambar](/html/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Cara Menggunakan Xpath di Java Baca Html Dan Ekstrak Teks](/html/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Cara Menggunakan Aspose Html di Java Panduan Lengkap Penyaringan Xpath](/html/java/advanced-usage/how-to-use-aspose-html-in-java-full-xpath-filtering-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

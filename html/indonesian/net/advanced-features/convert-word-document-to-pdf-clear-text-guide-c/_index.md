@@ -68,10 +68,6 @@ title: Konversi Dokumen Word ke PDF – Panduan Teks Jelas (C#)
 url: /id/net/advanced-features/convert-word-document-to-pdf-clear-text-guide-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Dokumen Word ke PDF – Panduan Teks Jelas (C#)
 
 Pernah perlu **mengonversi dokumen Word ke PDF** dan bertanya‑tanya mengapa teks yang dihasilkan kadang terlihat agak buram? Anda tidak sendirian. Pada banyak proyek PDF terlihat baik di layar tetapi kehilangan ketajaman pada monitor DPI tinggi atau saat dicetak. Kabar baiknya? Sedikit penyesuaian pada opsi rendering dapat secara dramatis meningkatkan kejernihan teks PDF.
@@ -237,17 +233,10 @@ Apa langkah selanjutnya dalam perjalanan PDF Anda? Cobalah embed font khusus, be
 
 Punya pertanyaan lebih lanjut atau skenario rumit? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML-Dokument in C# erstellen – PNG mit fetter kursiver Schrift rendern
 url: /de/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument in C# erstellen – Rendern zu PNG mit fetter kursiver Schrift
 
 Haben Sie sich jemals gefragt, wie man **HTML-Dokument in C# erstellt** und sofort ein PNG daraus erhält? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie **HTML zu PNG rendern** müssen für E‑Mail‑Thumbnails, Reporting‑Dashboards oder einfach schnelle Vorschauen.  
@@ -161,8 +157,3 @@ Wir haben gerade gezeigt, wie man **HTML-Dokument in C# erstellt**, die Renderin
 Was kommt als Nächstes? Versuchen Sie, das `<div>` durch eine vollständige HTML‑Seite zu ersetzen, experimentieren Sie mit verschiedenen `DpiX/DpiY`‑Werten für hochauflösende Ausgaben, oder binden Sie den Code in einen ASP.NET‑Endpoint ein, der PNG on‑the‑fly zurückgibt. Die Möglichkeiten sind praktisch unbegrenzt.
 
 Wenn Sie auf Probleme stoßen oder Ideen für Erweiterungen haben, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Kaynak Sınırlamalarıyla HTML Belgesini Kaydetme – Tam Python Rehberi
 url: /tr/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Belgesini Kaydetme – Tam Python Rehberi
 
 Hiç **html belgesini nasıl kaydederim** diye merak ettiniz mi, aynı zamanda bağlantılı kaynakların boyutunu da kontrol altında tutmak istediniz mi? Belki devasa bir web sitesini taradınız, ancak dışa aktarılan HTML, her CSS ve JavaScript dosyasının daha fazla dosya çekmesi ve bu dosyaların da daha fazlasını çekmesi nedeniyle şişiyor. Kısacası, kaydediciye “birkaç seviyeden sonra dur” demeniz gerekiyor.  
@@ -86,7 +82,7 @@ Bu öğreticide, Aspose.HTML for Python ile **html belgesini nasıl kaydederim**
 ### Ön Koşullar
 
 - Python 3.8 ve üzeri yüklü.  
-- Aspose.HTML for Python paketi (`pip install aspose-html`).  
+- Aspose.HTML for Python paketi (`pip install aspose-html-net`).  
 - İşlemek istediğiniz HTML dosyasının yerel bir kopyası (ör. `big_site.html`).  
 - Python betikleme konusunda temel bilgi (ileri seviye bilgi gerekmez).
 
@@ -229,7 +225,7 @@ Oluşturulan dosyayı bir tarayıcıda açın—üçüncü seviyenin ötesindeki
 | **Döngüsel içe aktarmalar** | CSS A, B'yi içe aktarır; B tekrar A'yı içe aktarır ve sonsuz döngü oluşur. | Aspose.HTML döngüleri algılar, ancak düşük bir `max_handling_depth` (ör. 2) ayarlamak aşırı işleme önler. |
 | **Büyük gömülü resimler** | `opts.embed_images = True` etkinleştirildiğinde, büyük resimler dosya boyutunu şişirir. | Resimleri gömmeden önce yeniden boyutlandırın veya sıkıştırın, ya da dışarıda tutun. |
 | **Yanlış yol ayırıcıları** | Windows ters eğik çizgi (`\`) raw string olmadan kullanıldığında kaçış karakteri hatası verir. | Raw string kullanın (`r"C:\path\file.html"`) veya ileri eğik çizgi (`/`) tercih edin. |
-| **Sürüm uyumsuzluğu** | Eski Aspose.HTML sürümlerinde `max_handling_depth` bulunmaz. | `pip install --upgrade aspose-html` ile yükseltin. |
+| **Sürüm uyumsuzluğu** | Eski Aspose.HTML sürümlerinde `max_handling_depth` bulunmaz. | `pip install --upgrade aspose-html-net` ile yükseltin. |
 
 ### `max_handling_depth` Değerini Ne Zaman Artırmalısınız
 
@@ -266,8 +262,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere yakın konuları 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

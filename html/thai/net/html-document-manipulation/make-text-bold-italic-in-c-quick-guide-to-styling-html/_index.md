@@ -22,13 +22,6 @@ title: ทำให้ข้อความเป็นตัวหนาแล�
 url: /th/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำให้ข้อความเป็นตัวหนาและเอียงใน C# – คู่มือสั้น ๆ สำหรับการจัดรูปแบบ HTML
 
 เคยต้อง **ทำให้ข้อความเป็นตัวหนาและเอียง** ในไฟล์ HTML จากแอปพลิเคชัน C# ไหม? คุณไม่ได้เป็นคนเดียว; นี่เป็นความต้องการทั่วไปเมื่อสร้างรายงาน, อีเมล, หรือส่วนของเว็บแบบไดนามิก ข่าวดีคือ? คุณสามารถทำได้ในไม่กี่บรรทัดโดยใช้ Aspose.HTML
@@ -224,8 +217,3 @@ firstParagraph.Style.TextDecoration = TextDecoration.Underline;
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

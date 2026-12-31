@@ -55,10 +55,6 @@ title: C# में HTML कैसे सहेजें – कस्टम आ
 url: /hi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-with-custom-output-stor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML को कैसे सहेजें – कस्टम आउटपुट स्टोरेज के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to save HTML** को C# एप्लिकेशन से बिना अनचाहे फ़ाइलों या लॉक्ड स्ट्रीम्स के कैसे सहेजा जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—जैसे ई‑मेल टेम्प्लेट्स, ऑन‑द‑फ़्लाई रिपोर्ट जेनरेशन, या एक छोटा CMS—में आपको एक HTML स्ट्रिंग या फ़ाइल को साफ़, पोर्टेबल आउटपुट में बदलना पड़ता है। अच्छी ख़बर? Aspose.HTML इसे आसान बनाता है, और एक कस्टम `ResourceHandler` के साथ आपको परिणाम कहाँ जाएगा, इस पर पूरी नियंत्रण मिलती है।
@@ -246,8 +242,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

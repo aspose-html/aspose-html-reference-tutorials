@@ -68,10 +68,6 @@ url: /ko/java/conversion-html-to-other-formats/convert-html-to-mhtml/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 MHTML로 변환하는 방법 (Aspose.HTML for Java 사용)
 
 HTML을 MHTML로 변환하는 것은 HTML 페이지와 모든 리소스(이미지, CSS, 스크립트)를 하나의 휴대용 파일에 담아야 할 때 흔히 요구되는 작업입니다. 이 튜토리얼에서는 Aspose.HTML for Java를 사용하여 **HTML을 MHTML로 변환하는 방법**을 배우고, **HTML을 MHTML로 저장하는 방법**을 확인하며, **Java 스타일로 HTML 문서를 로드하는 최선의 방법**을 알아봅니다. 웹 페이지를 보관하거나, 이메일용 콘텐츠를 생성하거나, 보고 파이프라인을 구축할 때도 아래 단계들을 따라 하면 빠르게 목표를 달성할 수 있습니다.
@@ -227,11 +223,3 @@ A: Aspose.HTML for Java는 Java 8 이상 버전을 지원합니다.
 - [Aspose.HTML for Java에서 HTML 문서 저장](/html/java/saving-html-documents/save-html-document/)
 - [Java에서 HTML을 PDF로 변환 단계별 가이드 (페이지 크기 포함)](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Aspose.HTML for Java에서 URL로 HTML 문서 로드](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

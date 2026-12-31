@@ -61,10 +61,6 @@ title: जावा और Aspose.HTML का उपयोग करके HTML 
 url: /hi/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ HTML टेम्पलेट को बदलें – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको **HTML टेम्पलेट को बदलकर** तैयार‑से‑उपयोग पेज बनाना है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे करना है। आप देखेंगे कि Java में JSON डेटा कैसे लोड करें, उसे एक HTML फ़ाइल के साथ कैसे मिलाएँ, और अंत में **परिवर्तित HTML फ़ाइल को** डिस्क पर **सेव** करें। यह तरीका ईमेल बॉडी, रिपोर्ट, या किसी भी डायनामिक वेब कंटेंट के लिए काम करता है जिसे आप ऑन‑द‑फ्लाई जेनरेट करते हैं।
@@ -277,8 +273,3 @@ Conversion completed. Result saved to: YOUR_DIRECTORY/result.html
 - [Java में HTML को PDF में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java के साथ HTML को MHTML में कैसे बदलें](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Aspose का उपयोग कैसे करें – Java में HTML को PDF में बैच रूप में बदलें](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

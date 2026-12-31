@@ -24,10 +24,6 @@ title: HTML feldolgozása Java-ban – Szöveg kinyerése HTML cikkekből
 url: /hu/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan parse-oljuk a HTML-t Java-ban – Szöveg kinyerése HTML cikkekből
 
 Gondolkodtál már azon, **hogyan parse-oljuk a HTML-t**, amikor a nyers cikk szövegére van szükséged egy adatcsővezetékhez vagy egy gyors tartalomellenőrzéshez? Nem vagy egyedül – a fejlesztők folyamatosan elakadnak, amikor egy HTML fájlt próbálnak beolvasni, kinyerni a főcikket, és egyszerű szöveggé alakítani.  
@@ -246,8 +242,3 @@ Ezzel a mintával most már cikktesteket táplálhatsz keresőindexekbe, végezh
 További kérdéseid vannak a **read html file java** témában, vagy segítségre van szükséged a megoldás skálázásához? Hagyj egy megjegyzést alább, és jó parse‑olást kívánunk! 
 
 ![Képernyőkép a konzolkimenetről, amely a kinyert cikk szövegét mutatja – how to parse html](/images/parse-html-console.png "How to parse html – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Java'da HTML'yi PDF'ye Dönüştür – Paralel İş Parçacığı Havuzu
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştürme Java’da – Paralel Thread Pool Kılavuzu  
 
 Hiç **HTML'yi PDF'ye dönüştürmenin** UI'nizi engellemeden veya her dosyanın tek tek bitmesini beklemeden nasıl yapılabileceğini merak ettiniz mi? Yalnız değilsiniz. Birçok kurumsal senaryoda aynı anda PDF'ye dönüştürülmesi gereken onlarca rapor, fatura veya pazarlama sayfası bulunur ve bunu sıralı olarak yapmak verimli değildir.  
@@ -283,14 +279,8 @@ java -cp ".:libs/*" ParallelConversionDemo
 
 Artık **HTML'yi PDF'ye dönüştürmek** için **sabit thread pool** kullanan, **birden fazla HTML dosyasını** verimli bir şekilde işleyen ve **ExecutorService'i** doğru şekilde **kapatan** kanıtlanmış bir tarife sahipsiniz. Kodu projenize ekleyin
 
-
 ## Sonraki Öğrenmeniz Gerekenler?
 
 - [Java’da HTML'yi PDF'ye Dönüştürme – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java’da HTML'yi PDF'ye Dönüştürme – Aspose.HTML'de Ortamı Yapılandırma](/html/english/java/configuring-environment/)
 - [Java’da HTML'yi PDF'ye Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım Adım Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 在 C# 中将 SVG 转换为 PNG – 完整分步指南
 url: /zh/net/generate-jpg-and-png-images/create-png-from-svg-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从 SVG 创建 PNG – 完整分步指南
 
 是否曾经需要**从 SVG 创建 PNG**但不确定该选哪个库？你并不孤单——许多开发者在需要在仅支持光栅的平台上显示设计资源时都会遇到这个难题。好消息是，只需几行 C# 代码和 Aspose.HTML 库，你就可以**将 SVG 转换为 PNG**、**将 SVG 保存为 PNG**，并在几分钟内掌握整个**矢量到光栅的转换**过程。
@@ -215,8 +211,3 @@ foreach (var file in Directory.GetFiles(inputFolder, "*.svg"))
 尽情尝试：更改 `Width`/`Height`、切换 `UseAntialiasing`，或将转换集成到 ASP.NET Core API 中，实现按需提供 PNG。接下来，你可以探索对其他格式（JPEG、BMP）的**矢量到光栅转换**，或将多个 PNG 合并为雪碧图以提升网页性能。
 
 如果你对边缘情况有疑问，或想了解如何将其嵌入更大的图像处理流水线，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

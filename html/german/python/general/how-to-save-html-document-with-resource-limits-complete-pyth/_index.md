@@ -66,10 +66,6 @@ title: Wie man ein HTML‑Dokument mit Ressourcenbeschränkungen speichert – v
 url: /de/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein HTML‑Dokument speichert – Vollständiger Python‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man ein html‑Dokument speichert**, während Sie die Größe seiner verknüpften Ressourcen im Griff behalten? Vielleicht haben Sie eine riesige Website gecrawlt, aber das exportierte HTML bläht sich aus, weil jede CSS‑ und JavaScript‑Datei weitere Dateien einbindet und diese wiederum noch mehr. Kurz gesagt, Sie benötigen eine Möglichkeit, dem Saver zu sagen: „Hör nach ein paar Ebenen auf zu graben.“
@@ -87,7 +83,7 @@ In diesem Tutorial gehen wir Schritt für Schritt durch eine praktische End‑to
 ### Voraussetzungen
 
 - Python 3.8 oder neuer installiert.  
-- Aspose.HTML für Python Paket (`pip install aspose-html`).  
+- Aspose.HTML für Python Paket (`pip install aspose-html-net`).  
 - Eine lokale Kopie der HTML‑Datei, die Sie verarbeiten möchten (z. B. `big_site.html`).  
 - Grundlegende Kenntnisse in Python‑Scripting (keine fortgeschrittenen Kenntnisse erforderlich).
 
@@ -230,7 +226,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Zirkuläre Importe** | CSS A importiert B, das wiederum A importiert – führt zu einer Endlosschleife. | Aspose.HTML erkennt Zyklen, aber ein niedriges `max_handling_depth` (z. B. 2) verhindert unkontrollierte Verarbeitung. |
 | **Riesige eingebettete Bilder** | Wenn Sie später `opts.embed_images = True` aktivieren, vergrößern große Bilder die Dateigröße. | Bilder vor dem Einbetten verkleinern oder komprimieren, oder extern belassen. |
 | **Falsche Pfad‑Trennzeichen** | Verwendung von Windows‑Backslashes (`\`) ohne Roh‑Strings führt zu Escape‑Zeichen‑Problemen. | Roh‑Strings verwenden (`r"C:\path\file.html"`) oder Vorwärtsschrägstriche (`/`). |
-| **Versionskonflikt** | Ältere Aspose.HTML‑Versionen besitzen kein `max_handling_depth`. | Aktualisieren via `pip install --upgrade aspose-html`. |
+| **Versionskonflikt** | Ältere Aspose.HTML‑Versionen besitzen kein `max_handling_depth`. | Aktualisieren via `pip install --upgrade aspose-html-net`. |
 
 ### Wann `max_handling_depth` erhöhen
 
@@ -260,17 +256,10 @@ Probieren Sie es aus: variieren Sie die Tiefe, experimentieren Sie mit dem Einbe
 
 Haben Sie Fragen oder ein Anwendungsbeispiel, bei dem Sie feststecken? Hinterlassen Sie einen Kommentar unten, und wir lösen das gemeinsam. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

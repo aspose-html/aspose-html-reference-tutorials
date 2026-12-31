@@ -24,10 +24,6 @@ title: Создание PNG из HTML – пошаговое руководст
 url: /ru/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из HTML – Полный учебник по рендерингу на C#
 
 Когда‑то вам нужно **создать PNG из HTML**, но вы не знали, какая библиотека даст чёткие, сглаженные результаты? Вы не одиноки. Во многих конвейерах «web‑to‑image» самая большая проблема – заставить текст и графику выглядеть так же остро, как в браузере.  
@@ -233,8 +229,3 @@ class Program
 Дальше вы можете экспериментировать с более высоким DPI, прозрачными фонами или пакетной обработкой десятков HTML‑фрагментов. Тот же шаблон подходит как для сервиса создания миниатюр, конвейера генерации PDF, так и для инструмента предварительного просмотра статических сайтов.
 
 Удачного рендеринга, и не стесняйтесь оставлять комментарии, если столкнётесь с проблемами! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

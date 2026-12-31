@@ -57,10 +57,6 @@ title: Hogyan zipeljük a HTML-t – Teljes útmutató a weboldalak ZIP-be expor
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML ZIP‑elése – Teljes útmutató a weboldalak ZIP‑ként történő exportálásához
 
 Gondolkodtál már azon, **hogyan zip‑elheted az HTML** fájlokat anélkül, hogy manuálisan letöltenéd minden egyes erőforrást? Nem vagy egyedül. Akár megfelelőség miatt kell archiválnod egy weboldalt, akár offline biztonsági mentést szeretnél készíteni, vagy egy statikus oldalt egyetlen csomagként szeretnél szállítani, a „how to zip html” munkafolyamat elsajátítása időt és fejfájást takarít meg.
@@ -275,8 +271,3 @@ Nyugodtan kísérletezz, igazítsd a `ZipResourceHandler`‑t a saját névadás
 - [HTML ZIP‑elése C#‑ban – HTML mentése ZIP‑be](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML mentése ZIP‑ként – Teljes C# oktatóanyag](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [HTML mentése ZIP‑be C#‑ban – Teljes memóriában futó példa](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

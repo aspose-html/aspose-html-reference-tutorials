@@ -48,10 +48,6 @@ title: Converti HTML in Markdown – Salva HTML come Markdown con filtraggio del
 url: /it/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire HTML in Markdown – Salvare HTML come Markdown con filtro delle funzionalità
 
 Ti sei mai chiesto come **convert HTML to Markdown** senza includere ogni tag superfluo? Non sei il solo. Molti sviluppatori hanno bisogno di una versione Markdown pulita e leggera di una pagina web—magari per generatori di siti statici, pipeline di documentazione o per prendere appunti rapidamente. La buona notizia? Con poche righe di codice puoi **save HTML as markdown**, scegliendo esattamente gli elementi che ti interessano.
@@ -63,7 +59,7 @@ In questo tutorial percorreremo l’intero processo: caricamento di un file HTML
 Prima di iniziare, assicurati di avere:
 
 - Python 3.9+ (l’esempio utilizza la libreria Aspose.HTML per Python, ma i concetti si applicano a qualsiasi API simile)
-- pacchetto `aspose.html` installato (`pip install aspose-html`)
+- pacchetto `aspose.html` installato (`pip install aspose-html-net`)
 - Un file HTML di esempio (lo chiameremo `sample.html`) posizionato in una cartella a cui puoi fare riferimento
 - Un editor di testo o IDE a tua scelta
 
@@ -232,8 +228,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

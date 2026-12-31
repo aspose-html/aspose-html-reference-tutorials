@@ -15,10 +15,6 @@ url: /nl/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen configureren voor HTML‑naar‑PDF Java met Aspose.HTML
 
 ## Inleiding
@@ -194,10 +190,3 @@ A: De tijdelijke licentie verwijdert de 10‑pagina‑limiet en het watermerk da
 **Laatst bijgewerkt:** 2026-04-05  
 **Getest met:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 Java 线程从 HTML 创建 PDF – 完整指南
 url: /zh/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 线程从 HTML 创建 PDF – 完整指南
 
 是否曾经需要**从 HTML 创建 PDF**，却被单线程转换的慢速卡住？你并不孤单。在许多 Web 应用场景中，你会有数十个 HTML 报告必须以闪电般的速度转换为 PDF，而单个转换线程根本不够用。
@@ -287,8 +283,3 @@ public class ParallelPdfConverter {
 ## 结论
 
 我们刚刚展示了
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

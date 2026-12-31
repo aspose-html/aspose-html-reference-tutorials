@@ -31,10 +31,6 @@ title: Hogyan állítsuk be az Aspose licencet Pythonban – Gyors lépésről�
 url: /hu/python/general/how-to-set-aspose-license-in-python-quick-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az Aspose licencet Pythonban – Teljes útmutató
 
 Az Aspose licenc beállítása Pythonban gyakori akadály, amikor elkezdesz HTML‑PDF konverziókat automatizálni. Ha már valaha is egy titokzatos „License not found” hiba előtt ültél, nem vagy egyedül. Ebben az útmutatóban lépésről lépésre végigvezetünk a pontos lépéseken, hogy alkalmazd az Aspose.HTML licencet, ellenőrizd, hogy működik-e, és megoldjuk a gyakori csapdákat – találgatás nélkül.
@@ -197,16 +193,9 @@ Ha bármilyen akadályba ütközöl, nézd át újra az **Aspose licenc aktivál
 
 ---
 
-![Diagram showing the flow of applying an Aspose license in Python – how to set aspose license](https://example.com/images/aspose-license-flow.png "how to set aspose license in Python example")
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Mérő licenc alkalmazása .NET-ben az Aspose.HTML használatával](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Hogyan használjuk az Aspose-t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

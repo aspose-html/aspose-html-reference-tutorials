@@ -25,12 +25,6 @@ title: Convertir Markdown a PDF en Java – Guía completa
 url: /es/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Markdown a PDF en Java – Guía Completa
 
 ¿Necesitas **convertir markdown a pdf** en Java? No estás solo. Muchos desarrolladores se encuentran con este mismo obstáculo cuando quieren generar documentación o informes con estilo directamente desde los archivos fuente.  
@@ -207,8 +201,6 @@ Si ya dispones de una página HTML (quizá generada por un servicio web) y solo 
 
 ## Visión general visual  
 
-![Diagrama de flujo que muestra la canalización de convertir markdown a pdf – archivo markdown → cadena HTML → archivo PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *Texto alternativo:* **convert markdown to pdf** diagrama de flujo del proceso
 
 *(La imagen es ilustrativa; reemplaza la URL con un diagrama real si lo publicas.)*
@@ -242,8 +234,3 @@ Con solo unas pocas líneas de código también puedes **html to pdf java**, **g
 - **Explorar bibliotecas alternativas** – si la licencia es un problema, prueba OpenPDF + flexmark‑java (aunque requerirás dos pasos separados).
 
 ¡Experimenta y cuéntanos qué ajustes te funcionaron mejor! ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

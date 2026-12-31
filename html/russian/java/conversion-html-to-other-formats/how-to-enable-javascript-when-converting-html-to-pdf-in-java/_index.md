@@ -24,10 +24,6 @@ title: Как включить JavaScript при конвертации HTML в 
 url: /ru/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить JavaScript при конвертации HTML в PDF на Java
 
 Когда‑нибудь задумывались **как включить JavaScript** во время конвертации HTML‑в‑PDF? Возможно, вы пытались отобразить панель мониторинга, но графики остались пустыми, потому что скрипты страницы никогда не выполнялись. Это распространённая проблема — JavaScript по умолчанию отключён из соображений безопасности, поэтому динамический контент теряется.  
@@ -149,8 +145,3 @@ Aspose.HTML не ограничивается PDF. Вы можете замен�
 ---
 
 ![how to enable javascript in Aspose HTML to PDF conversion](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

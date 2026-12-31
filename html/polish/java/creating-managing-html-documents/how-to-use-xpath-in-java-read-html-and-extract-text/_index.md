@@ -22,10 +22,6 @@ title: Jak używać XPath w Javie – odczytywać HTML i wyodrębniać tekst
 url: /pl/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać XPath w Javie – Odczyt HTML i wyodrębnianie tekstu
 
 Zastanawiałeś się kiedyś **jak używać xpath**, gdy musisz odczytać plik HTML w Javie? Nie jesteś jedyny — wielu programistów napotyka dokładnie ten problem, próbując pobrać tytuły, nagłówki lub dowolny inny węzeł ze strony generowanej w sieci. Dobre wieści? Kilka linijek kodu pozwala zapytać DOM dokładnie tak, jak w przeglądarce, a następnie pobrać potrzebny tekst.
@@ -199,8 +195,3 @@ Właśnie pokazaliśmy **how to use xpath** w Javie, aby odczytać plik HTML, wy
 Następnie możesz zbadać **xpath select element java** dla bardziej złożonych zapytań, lub połączyć to podejście z **java extract element text** z wielu węzłów, aby zbudować mini‑crawler. Możliwości są nieograniczone, a kod, który właśnie napisałeś, posłuży jako niezawodny element budulcowy.  
 
 Masz pytania dotyczące obsługi atrybutów, przestrzeni nazw lub optymalizacji wydajności? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

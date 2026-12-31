@@ -23,10 +23,6 @@ title: Thiết lập user agent tùy chỉnh trong Java – Hướng dẫn tải
 url: /vi/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt custom user agent trong Java – Tải trang web trong sandbox
 
 Bạn đã bao giờ cần **set custom user agent in Java** nhưng không chắc làm sao để khiến trang mục tiêu nghĩ rằng bạn đang dùng trình duyệt di động? Bạn không phải là người duy nhất. Nhiều trang web cung cấp HTML khác nhau hoặc thậm chí chặn yêu cầu trừ khi header *User‑Agent* trông quen thuộc. Tin tốt? Với Aspose.HTML, bạn có thể **set custom user agent** trong một sandbox, tải trang và làm việc với DOM chính xác như thể một thiết bị thực tế đã render nó.
@@ -41,8 +37,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ đầy đủ, c
 - Kết nối Internet cho URL ví dụ (`https://example.com`)
 
 Chỉ vậy thôi—không cần máy chủ phụ, không cần trình duyệt không giao diện, chỉ vài dòng Java sạch sẽ.
-
-![Ví dụ đặt custom user agent](https://example.com/image.png "đặt custom user agent trong sandbox Java")
 
 ## Bước 1: Cấu hình sandbox – nơi bạn **set custom user agent**
 
@@ -189,8 +183,3 @@ Tiếp theo, hãy cân nhắc mở rộng ví dụ để trích xuất các ph�
 Bạn có thể thoải mái thử nghiệm với các chuỗi thiết bị khác nhau, kích thước màn hình, hoặc thậm chí các header tùy chỉnh. Bạn càng thử nghiệm, bạn sẽ càng hiểu cách máy chủ phản hồi với các agent khác nhau—một kỹ năng quan trọng cho tự động hoá web, kiểm thử và trích xuất dữ liệu.
 
 Chúc lập trình vui vẻ, và mong các yêu cầu của bạn luôn được chấp nhận!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

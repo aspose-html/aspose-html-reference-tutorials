@@ -25,10 +25,6 @@ title: मोबाइल व्यूपोर्ट के साथ HTML स�
 url: /hi/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मोबाइल व्यूपोर्ट के साथ HTML से PDF बनाना – पूर्ण Java गाइड
 
 क्या आपको कभी **HTML से PDF बनाना** पड़ा लेकिन आउटपुट एक छोटे फोन स्क्रीन पर डेस्कटॉप पेज जैसा दिख रहा था? आप अकेले नहीं हैं। जब आप एक रिस्पॉन्सिव वेबसाइट को PDF में बदलते हैं, तो डिफ़ॉल्ट व्यूपोर्ट अक्सर मोबाइल ब्रेकपॉइंट्स को नजरअंदाज़ कर देता है, जिससे आपको एक भीड़भाड़ वाला परिणाम मिलता है।
@@ -220,8 +216,3 @@ Files.list(Paths.get("html_folder"))
 अगली चुनौती के लिए तैयार हैं? इस दृष्टिकोण को Aspose.PDF के साथ मिलाकर वॉटरमार्क जोड़ें, कई PDFs को मर्ज करें, या दस्तावेज़ को पासवर्ड से सुरक्षित करें। और अन्य डिवाइसेज़ के साथ प्रयोग करना न भूलें—सिर्फ `Size` और `DeviceScaleFactor` मानों को बदलें ताकि आप जिस पिक्सेल डेंसिटी की जरूरत है, वह मिल सके।
 
 कोडिंग का आनंद लें, और आशा है कि आपके PDFs हमेशा कागज़ पर उतने ही स्पष्ट दिखें जितने फोन स्क्रीन पर! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML-documentstring maken en naar bestand renderen – C#‑gids
 url: /nl/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak HTML Document String en Render naar Bestand – C# Gids
 
 Heb je ooit moeten **create html document string** on the fly en je afgevraagd hoe je er een echt bestand van krijgt? Je bent niet de enige. In veel web‑automatisering- of rapportgeneratiescenario's begin je met een klein HTML‑fragment, waarna je **render html to file** moet doen zodat browsers, e‑mailclients of downstream‑services het kunnen gebruiken.  
@@ -271,8 +267,3 @@ Het openen van `result.html` in een willekeurige browser toont de gestylede kop,
 ## Conclusie
 
 Je weet nu **how to create html document string**, het aan Aspose.HTML te voeren, en **render html to file** terwijl CSS en afbeeldingen behouden blijven. De tutorial behandelde alles vanaf de
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

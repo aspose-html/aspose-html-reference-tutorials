@@ -21,10 +21,6 @@ title: 在 Java 中将 SVG 转换为 PNG – 完整的逐步指南
 url: /zh/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从 SVG 创建 PNG – 完整分步指南
 
 是否曾经需要**从 SVG 创建 PNG**，但不确定哪个库能够保持矢量的透明度？你并不孤单。在许多 Web 到桌面的流水线中，SVG 标志必须转换为栅格 PNG，以兼容旧版浏览器、电子邮件通讯或 PDF 报告。
@@ -183,8 +179,3 @@ Aspose.HTML 对渲染管道进行流式处理，因此内存消耗保持在适�
 接下来，您可以探索相关主题，例如 **svg to png java** 批处理、在 PDF 报告中嵌入 PNG，或使用 Aspose.HTML 将 SVG 栅格化为多分辨率以用于响应式 Web 资源。没有限制——请尝试、测量性能，并将代码集成到自己的流水线中。
 
 对该工作流有自己的改进？留下评论，分享您的经验，或询问具体的边缘情况。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

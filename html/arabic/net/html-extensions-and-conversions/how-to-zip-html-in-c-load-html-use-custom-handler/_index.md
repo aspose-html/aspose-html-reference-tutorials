@@ -23,10 +23,6 @@ title: كيفية ضغط HTML في C# – تحميل HTML واستخدام مع�
 url: /ar/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط HTML في C# – دليل كامل من البداية إلى النهاية
 
 هل تساءلت يومًا **كيف تضغط HTML** مع القدرة على تعديل الملف الأصلي وحتى عرضه كصورة؟ ربما تقوم بإنشاء أداة تقارير تحتاج إلى تجميع صفحة ويب مع مواردها، أو ربما تريد ببساطة شحن موقع ثابت كأرشيف واحد. في أي حال، لقد وصلت إلى المكان الصحيح.
@@ -241,10 +237,3 @@ class Program
 ما الخطوة التالية؟ جرّب ضغط صفحات متعددة في أرشيف واحد، أو توليد PDFs بدلاً من PNGs باستخدام خيارات تصيير PDF في المكتبة. يمكنك أيضًا استكشاف تشفير ZIP أو إضافة ملف بيان (manifest) لتتبع الإصدارات.
 
 برمجة سعيدة، واستمتع ببساطة تجميع محتوى الويب باستخدام C#! 
-
-![مخطط يوضح التدفق من تحميل HTML، تطبيق معالج مخصص، الضغط، والتحويل إلى PNG](https://example.com/placeholder.png "مخطط مثال كيفية ضغط HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

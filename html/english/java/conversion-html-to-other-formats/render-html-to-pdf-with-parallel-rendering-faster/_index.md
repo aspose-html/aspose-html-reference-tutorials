@@ -23,10 +23,6 @@ title: render html to pdf with Parallel Rendering – Faster
 url: /java/conversion-html-to-other-formats/render-html-to-pdf-with-parallel-rendering-faster/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # render html to pdf with Parallel Rendering – Faster
 
 Ever needed to **render html to pdf** but felt the conversion was dragging its feet? You're not the only one—many developers hit the same wall when dealing with large or complex HTML pages. The good news? Aspose HTML for Java now ships with a **parallel rendering engine** that can **improve rendering performance** dramatically, and it’s just a single line of code away.
@@ -264,8 +260,3 @@ You now have a solid, end‑to‑end solution for **render html to pdf** using A
 If you’re ready to take the next step, consider exploring these related topics:
 
 - **Convert HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

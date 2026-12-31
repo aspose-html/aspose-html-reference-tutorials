@@ -9,10 +9,6 @@ url: /ar/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java
 
 ## المقدمة
@@ -152,29 +148,21 @@ Aspose.HTML للـ Java هي مكتبة تتيح للمطورين إنشاء، �
 ### أين يمكنني العثور على الدعم الخاص بـ Aspose.HTML؟
 يمكنك الحصول على الدعم من منتدى Aspose [هنا](https://forum.aspose.com/c/html/29).
 
-## أسئلة شائعة
-**س: هل يمكنني تعديل ملف HTML موجود بدلاً من إنشاء ملف جديد؟**  
-ج: بالتأكيد. حمّل الملف باستخدام `new HTMLDocument("input.html")` ثم قم بتلاعب DOM كما في المثال أعلاه.
+### هل يمكنني تعديل ملف HTML موجود بدلاً من إنشاء ملف جديد؟
+بالتأكيد. حمّل الملف باستخدام `new HTMLDocument("input.html")` ثم قم بتلاعب DOM كما في المثال أعلاه.
 
-**س: كيف يمكنني إضافة عدة سمات مخصصة إلى عنصر؟**  
-ج: استدعِ `setAttribute` مراراً مع أسماء سمات مختلفة، مثال: `p.setAttribute("class", "myClass");`.
+### كيف يمكنني إضافة عدة سمات مخصصة إلى عنصر؟
+استدعِ `setAttribute` مراراً مع أسماء سمات مختلفة، مثال: `p.setAttribute("class", "myClass");`.
 
-**س: هل يمكن إدراج أنماط CSS برمجياً؟**  
-ج: نعم. أنشئ عنصر `<style>` عبر `document.createElement("style")`، عيّن محتوى النص، وألحقه بـ `<head>`.
+### هل يمكن إدراج أنماط CSS برمجياً؟
+نعم. أنشئ عنصر `<style>` عبر `document.createElement("style")`، عيّن محتوى النص، وألحقه بـ `<head>`.
 
-**س: هل يدعم Aspose.HTML عناصر HTML5؟**  
-ج: المكتبة تدعم بالكامل العلامات الحديثة لـ HTML5 مثل `<section>`، `<article>`، `<canvas>`، وغيرها.
+### هل يدعم Aspose.HTML عناصر HTML5؟
+المكتبة تدعم بالكامل العلامات الحديثة لـ HTML5 مثل `<section>`، `<article>`، `<canvas>`، وغيرها.
 
-**س: ما نسخة Java الموصى بها لأفضل توافق؟**  
-ج: Java 11 أو أحدث توفر بيئة تشغيل أكثر استقراراً لـ Aspose.HTML للـ Java.
+### ما نسخة Java الموصى بها لأفضل توافق؟
+Java 11 أو أحدث توفر بيئة تشغيل أكثر استقراراً لـ Aspose.HTML للـ Java.
 
 **آخر تحديث:** 2026-02-12  
 **تم الاختبار مع:** Aspose.HTML للـ Java 24.11 (أحدث نسخة وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Vytvořte HTML dokument pomocí Aspose.HTML – kompletní průvodce
 url: /cs/net/html-document-manipulation/create-html-document-with-aspose-html-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu pomocí Aspose.HTML – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit HTML dokument** z C# kódu a přemýšleli, proč příklady vždy vypadají polovičatě? Nejste v tom sami. V tomto průvodci vás provedeme čistým, end‑to‑end řešením, které přesně ukazuje **jak stylovat text**, jak **připojit element k tělu** a jak **nastavit písmo odstavce** pomocí Aspose.HTML. Na konci budete mít připravený úryvek, který můžete vložit do libovolného .NET projektu.
@@ -238,8 +234,3 @@ Vyzkoušejte je a rychle zjistíte, jak flexibilní je Aspose.HTML pro generová
 - [Vytvořit HTML dokument v Java s interním CSS pomocí Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Připojit element k tělu s Aspose.HTML pro Java pomocí DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Vytvořit HTML dokument se stylovaným textem a exportovat do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

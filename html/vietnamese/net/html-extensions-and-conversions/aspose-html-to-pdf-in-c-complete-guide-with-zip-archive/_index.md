@@ -24,10 +24,6 @@ title: Aspose HTML sang PDF trong C# – Hướng dẫn đầy đủ kèm tệp 
 url: /vi/net/html-extensions-and-conversions/aspose-html-to-pdf-in-c-complete-guide-with-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF in C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm sao **aspose html to pdf** mà không phải lục lọi vô vàn chủ đề trên diễn đàn? Bạn không phải là người duy nhất. Việc chuyển đổi các trang HTML thành PDF sắc nét là nhu cầu phổ biến—cho dù bạn đang xây dựng một engine báo cáo, lưu trữ hoá đơn, hay chỉ đơn giản là cung cấp nút *tải‑về‑PDF* trên một ứng dụng web.  
@@ -250,8 +246,3 @@ Hãy thử với các template HTML của riêng bạn, khám phá các cài đ�
 - **Tích hợp với lưu trữ đám mây** – tải trực tiếp ZIP kết quả lên Azure Blob Storage hoặc AWS S3 để phân phối quy mô lớn.
 
 Nếu bạn muốn **generate pdf from html c#** trong các kịch bản nâng cao hơn—như thêm watermark hoặc chữ ký số—hãy tham khảo các module khác của Aspose. Chúc lập trình vui vẻ, và mong PDF của bạn luôn hiển thị đúng như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

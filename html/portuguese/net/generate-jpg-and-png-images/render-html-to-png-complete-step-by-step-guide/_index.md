@@ -45,10 +45,6 @@ title: Renderizar HTML para PNG – Guia Completo Passo a Passo
 url: /pt/net/generate-jpg-and-png-images/render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar HTML para PNG – Guia Completo Passo a Passo
 
 Já se perguntou como **renderizar HTML para PNG** sem lutar com APIs gráficas de baixo nível? Você não está sozinho. Muitos desenvolvedores precisam de uma maneira confiável de **converter HTML em imagem** para relatórios, miniaturas ou pré‑visualizações de e‑mail, e frequentemente perguntam: “Qual a forma mais simples de **salvar HTML como PNG**?”  
@@ -216,7 +212,6 @@ Tem dúvidas sobre um caso específico ou precisa de ajuda para ajustar o pipeli
 
 ---
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -224,8 +219,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Usar Aspose para Renderizar HTML para PNG – Guia Passo a Passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Como Renderizar HTML para PNG com Aspose – Guia Completo](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Como Renderizar HTML como PNG – Guia Completo em C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

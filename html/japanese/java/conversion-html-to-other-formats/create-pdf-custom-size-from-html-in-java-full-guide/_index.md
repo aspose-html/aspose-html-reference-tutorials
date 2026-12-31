@@ -52,10 +52,6 @@ title: JavaでHTMLをPDFに変換する際のPDFページサイズの設定方�
 url: /ja/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換する際の PDF ページサイズの設定方法（Java）
 
 HTML ソースから **PDF カスタムサイズ** のファイルを作成したいと思ったことはありませんか？しかし、サイズや画像の鮮明さをどう制御すればよいか分からないことがあります。デフォルトの A4 出力が請求書テンプレートやマーケティングチラシに合わないと感じる開発者は多いです。
@@ -186,9 +182,7 @@ public class ConvertWithOptions {
 - **Unexpected DPI** – 後続のパイプライン（例: PDF 後処理ツール）で解像度を上書きしていないか再確認してください。  
 
 ## ビジュアルリファレンス
-以下は生成された PDF（A5 ポートレート）のスクリーンショットです。SEO 用に主要キーワードを alt テキストに含めています。
-
-![PDF カスタムサイズ作成例](https://example.com/images/create-pdf-custom-size.png "PDF カスタムサイズ作成例")
+以下は生成された PDF（A5 ポートレート）のスクリーンショットです。
 
 ## まとめ：達成したこと
 **HTML を PDF に変換する Java プログラム** を作成し、**カスタムページサイズを明示的に設定**、**DPI を上げて出力を鮮明化** しました。ソリューションは自己完結型で Aspose.HTML のみを使用し、Maven ベースのプロジェクトに簡単に組み込めます。
@@ -228,10 +222,3 @@ Happy coding, and may your PDFs always be the exact size you need!
 - [HTML を PDF に変換する Java – Aspose.HTML の環境設定](/html/java/configuring-environment/)
 - [HTML を PDF に変換する Java - Aspose.HTML でページ余白を設定する方法](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Aspose.HTML for Java でキャンバスを PDF に変換する](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

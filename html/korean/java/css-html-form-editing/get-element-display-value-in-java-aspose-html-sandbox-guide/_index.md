@@ -30,10 +30,6 @@ title: Java에서 요소 표시 값 가져오기 – Aspose HTML 샌드박스 �
 url: /ko/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 요소 표시 값 가져오기 – Aspose HTML 샌드박스 가이드
 
 실제 HTML 페이지에서 **get element display value** 를 가져오면서 마치 휴대폰에서 보는 것처럼 동작하게 만든 적 있나요? 혼자가 아닙니다. 많은 테스트나 자동화 시나리오에서 네비게이션 바가 숨겨졌는지, 표시됐는지, 혹은 CSS 미디어 쿼리에 의해 토글되는지를 알아야 할 때가 있습니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 안내합니다—Aspose.HTML for Java의 샌드박스 기능을 사용해 HTML 문서를 로드하고, 모바일과 유사한 User‑Agent를 설정하고, 셀렉터로 요소를 조회한 뒤, 최종적으로 계산된 스타일을 읽어오는 방법을 다룹니다.
@@ -231,8 +227,3 @@ public class CustomSandboxDemo {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan használjuk az Aspose-t HTML Markdown formátumba konvertálásáh
 url: /hu/java/conversion-html-to-other-formats/how-to-use-aspose-to-convert-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t HTML‑ról Markdown‑ra konvertáláshoz Java‑ban
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose‑t** egy gyors HTML‑ról‑Markdown‑ra átalakításhoz? Lehet, hogy dokumentációval, statikus weboldalkészítőkkel dolgozol, vagy egyszerűen csak egy tiszta markdown változatra van szükséged egy meglévő weboldalból. Bármi is legyen az ok, jó helyen jársz. Ebben az útmutatóban végigvezetünk a teljes folyamaton – nincs homályos hivatkozás, csak működő, futtatható kód, amelyet ma beilleszthetsz a projektedbe.
@@ -176,10 +172,6 @@ A markdown önmagában nem hordoz CSS‑t, de az Aspose beágyazhat inline stíl
 
 ## Vizuális áttekintés
 
-![hogyan használjuk az aspose konverziós folyamat diagramját](https://example.com/images/aspose-html-to-md.png "hogyan használjuk az aspose konverziós folyamatot")
-
-*A kép alt szövege tartalmazza az elsődleges kulcsszót, ezzel megfelelve az SEO követelményeknek.*
-
 ---
 
 ## Pro tippek a zökkenőmentes élményhez
@@ -211,8 +203,3 @@ V: A konverter a statikus forráskóddal dolgozik. A JavaScript által generált
 Mi a következő lépés? Próbáld meg egy egész dokumentációs mappa konvertálását, kísérletezz a `ConversionFormat.MARKDOWN_WITH_HTML`‑el, vagy integráld a konverziót egy CI pipeline‑ba, hogy a README fájlok mindig szinkronban legyenek a forrás HTML‑lel. A lehetőségek bővek, és az Aspose megbízható motorral áll a rendelkezésedre.
 
 Boldog kódolást, és legyen a markdownod mindig tiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

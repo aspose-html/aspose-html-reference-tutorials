@@ -40,7 +40,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -64,10 +64,6 @@ title: Konversi HTML ke JPEG dan Simpan Memory Stream ke File menggunakan Aspose
 url: /id/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mengonversi HTML ke JPEG dan Menyimpan Memory Stream ke File menggunakan Aspose.HTML untuk Java
 
@@ -145,8 +141,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Langkah 5: Tulis Stream ke File Fisik
 Akhirnya, gunakan `FileOutputStream` bersama `Files.copy` untuk menyimpan byte JPEG ke disk sebagai `output.jpg`. Langkah ini adalah satu-satunya tempat sistem file disentuh.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Masalah Umum dan Solusinya
 - **Kesalahan Out‑Of‑Memory pada HTML besar** – Tingkatkan heap JVM (`-Xmx2g`) atau beralih ke output file langsung menggunakan `FileStreamProvider`.  
 - **Font atau CSS yang hilang** – Pastikan file font dapat diakses pada classpath atau tentukan `ResourceResolver` khusus.  
@@ -178,18 +172,11 @@ Anda kini telah mempelajari cara **convert HTML to JPEG** menggunakan Aspose.HTM
 **Diuji Dengan:** Aspose.HTML 23.12 untuk Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Penanganan Data dan Manajemen Stream di Aspose.HTML untuk Java](/html/java/data-handling-stream-management/)
 - [Mengonversi HTML ke PNG dengan Aspose.HTML Message Handlers di Java](/html/java/configuring-environment/use-message-handlers/)
 - [Menyimpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

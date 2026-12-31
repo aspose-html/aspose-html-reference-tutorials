@@ -35,10 +35,6 @@ title: Lizenzpfad aspose.html in Python festlegen – vollständige Anleitung
 url: /de/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenzpfad aspose.html in Python festlegen – vollständige Anleitung
 
 Wenn Sie den **Lizenzpfad aspose.html** für Ihr Python‑Projekt festlegen müssen, zeigt Ihnen diese Anleitung genau, wie Sie die Aspose.HTML‑Lizenzdatei laden. Sie vermeiden Einschränkungen im Evaluierungsmodus und schalten den vollen Funktionsumfang des **Aspose.HTML Python**‑SDK frei.
@@ -63,7 +59,7 @@ Eine Test‑ oder Voll‑Lizenz erhalten Sie auf der [Aspose HTML for Python Pro
 Das SDK wird über PyPI bereitgestellt. Führen Sie den folgenden Befehl in Ihrem Terminal oder der Eingabeaufforderung aus:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Der Befehl lädt die neueste **Aspose HTML SDK**‑Version, die die später im Tutorial verwendete `License`‑Klasse enthält.
@@ -185,17 +181,10 @@ Experimentieren Sie gern mit verschiedenen Lizenzstandorten und integrieren Sie 
 
 ![Lizenzpfad aspose.html Beispiel‑Diagramm](license_path_diagram.png)
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

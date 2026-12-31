@@ -10,10 +10,6 @@ url: /sv/java/converting-epub-to-pdf/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera EPUB till JPG med Aspose.HTML för Java
 
 ## Snabba svar
@@ -95,23 +91,6 @@ Klart! Du har framgångsrikt utfört en **epub‑bildkonvertering** från EPUB t
 - **Saknade typsnitt** – Säkerställ att inbäddade typsnitt är åtkomliga; Aspose.HTML extraherar dem automatiskt, men anpassade typsnitt kan behöva läggas till i classpath.  
 - **Felaktig bildorientering** – Verifiera käll‑EPUB:ens CSS; du kan rotera bilder efter konvertering med standard Java‑bildbibliotek om så behövs.
 
-## Vanliga frågor (FAQ)
-
-### Är Aspose.HTML för Java gratis att använda?
-Aspose.HTML för Java är ett kommersiellt bibliotek, men du kan prova det med en [free trial](https://releases.aspose.com/).
-
-### Kan jag konvertera andra filformat med Aspose.HTML för Java?
-Ja, Aspose.HTML för Java stödjer konvertering av olika format, inklusive HTML, EPUB och mer.
-
-### Hur kan jag få en tillfällig licens för Aspose.HTML för Java?
-Du kan få en tillfällig licens från [here](https://purchase.aspose.com/temporary-license/).
-
-### Finns det omfattande dokumentationsresurser för Aspose.HTML för Java?
-Ja, du kan hitta detaljerad dokumentation på [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
-
-### Var kan jag köpa en full licens för Aspose.HTML för Java?
-Du kan köpa en full licens från [here](https://purchase.aspose.com/buy).
-
 ## Ytterligare vanliga frågor
 
 **Q: Kan jag ange en anpassad bildstorlek för varje sida?**  
@@ -126,6 +105,21 @@ A: Absolut. Använd `ImageFormat.Png` när du skapar `ImageSaveOptions`.
 **Q: Stöder API:et att bara konvertera utvalda sidor?**  
 A: Du kan sätta `options.setPageIndex(startIndex)` och `options.setPageCount(count)` för att begränsa konverteringen.
 
+**Q: Är Aspose.HTML för Java gratis att använda?**  
+A: Aspose.HTML för Java är ett kommersiellt bibliotek, men du kan prova det med en [free trial](https://releases.aspose.com/).
+
+**Q: Kan jag konvertera andra filformat med Aspose.HTML för Java?**  
+A: Ja, Aspose.HTML för Java stödjer konvertering av olika format, inklusive HTML, EPUB och mer.
+
+**Q: Hur kan jag få en tillfällig licens för Aspose.HTML för Java?**  
+A: Du kan få en tillfällig licens från [here](https://purchase.aspose.com/temporary-license/).
+
+**Q: Finns det omfattande dokumentationsresurser för Aspose.HTML för Java?**  
+A: Ja, du kan hitta detaljerad dokumentation på [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/).
+
+**Q: Var kan jag köpa en full licens för Aspose.HTML för Java?**  
+A: Du kan köpa en full licens från [here](https://purchase.aspose.com/buy).
+
 ---
 
 **Slutsats**
@@ -134,13 +128,6 @@ I den här handledningen har vi gått igenom allt du behöver för att **convert
 
 Om du stöter på problem eller har ytterligare frågor, tveka inte att söka hjälp i Aspose‑gemenskapen på [Aspose Forums](https://forum.aspose.com/).
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-03-24  
+**Testat med:** Aspose.HTML for Java 23.12  
+**Författare:** Aspose  

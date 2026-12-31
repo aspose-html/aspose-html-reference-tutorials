@@ -22,10 +22,6 @@ title: Java로 epub을 pdf로 변환하기 – 단계별 가이드
 url: /ko/java/converting-epub-to-pdf/convert-epub-to-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub을 pdf로 변환 – 완전한 Java 튜토리얼
 
 서드파티 웹 서비스를 찾지 않고 **convert epub to pdf** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—개발자들은 종종 전자책을 인쇄 가능한 PDF로 변환하는 신뢰할 수 있는 프로그래밍 방식을 필요로 합니다, 특히 출판 파이프라인을 구축할 때요. 이 튜토리얼에서는 Aspose.HTML for Java를 사용하여 EPUB 파일을 PDF **and** DOCX로 변환하는 과정을 단계별로 안내합니다. 끝까지 따라오시면 한 번의 호출로 두 가지 변환을 수행하는 실행 가능한 Java 클래스를 얻게 됩니다.
@@ -199,8 +195,3 @@ Aspose.HTML은 PDF에 참조된 폰트를 자동으로 임베드합니다. DOCX�
 이제 배치 처리, PDF에 워터마크 추가, 혹은 웹 서비스와의 통합 등을 탐색해 볼 수 있습니다. 가능성은 무한하며, 핵심 패턴은 변하지 않습니다.
 
 *how to convert epub to pdf* 또는 *how to convert epub to docx*에 대한 추가 질문이 있나요? 댓글을 남기거나 Aspose.HTML 문서를 확인해 고급 설정을 살펴보세요. 즐거운 변환 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Niestandardowy handler zasobów – konwersja strony internetowej do ZIP 
 url: /pl/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # niestandardowy handler zasobów – konwertuj stronę internetową do ZIP w C#
 
 Czy kiedykolwiek potrzebowałeś **custom resource handler**, aby pobrać żywą stronę i umieścić każdy zasób w jednym pliku ZIP? Tak, to scenariusz, z którym wielu z nas się spotyka, gdy chcemy zarchiwizować stronę docelową marketingową lub dostarczyć offline'ową kopię artykułu pomocy. Dobre wieści? Z Aspose.HTML możesz **convert URL to zip** w kilku linijkach C# — bez zewnętrznych narzędzi, bez ręcznego zip‑owania.
@@ -272,8 +268,3 @@ Uruchom go poleceniem `dotnet run`. Po kilku sekundach zobaczysz `output.zip` w 
 ## Podsumowanie
 
 Właśnie pokazaliśmy, jak **custom resource handler** może zamienić dowolny żywy URL w schludny pakiet ZIP — w zasadzie narzędzie **download webpage zip** zbudowane kilkoma linijkami C#. Podejście jest
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

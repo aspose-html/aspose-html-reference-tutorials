@@ -54,10 +54,6 @@ title: jak používat sandbox pro konverzi HTML na PDF – kompletní Java prův
 url: /cs/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak použít sandbox pro konverzi HTML‑to‑PDF – Kompletní průvodce pro Java
 
 Už jste se někdy zamýšleli **jak použít sandbox**, když potřebujete převést webovou stránku na PDF, aniž byste vystavili hlavní aplikaci rizikovým skriptům? Nejste v tom sami. Mnoho vývojářů narazí na problémy, když se snaží **převést HTML na PDF** a obávají se škodlivého JavaScriptu nebo neočekávaných síťových volání.  
@@ -157,8 +153,6 @@ Nahraďte `YOUR_DIRECTORY` absolutní nebo relativní cestou, kde se nachází v
 
 Po dokončení programu najdete `responsive.pdf` ve složce `output`. Otevřete jej libovolným PDF prohlížečem a měli byste vidět přesné rozložení `responsive.html` vykreslené na virtuálním displeji 1280 × 800 s DPI faktorem 2.0. Všechny obrázky, fonty a CSS media queries by měly respektovat **nastavenou velikost viewportu** a **vlastní user‑agent**, které jsme definovali dříve.
 
-![jak použít sandbox příklad diagram](https://example.com/images/sandbox-diagram.png "jak použít sandbox")
-
 *Image alt text:* jak použít sandbox – diagram workflow sandboxu
 
 ## Step 5 – Full Working Example
@@ -241,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose.HTML pro konfiguraci fontů při konverzi HTML‑to‑PDF v Javě](/html/english/java/configuring-environment/configure-fonts/)
 - [Vytvořit PDF z HTML – nastavit uživatelský stylový list v Aspose.HTML pro Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Jak převést HTML na PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

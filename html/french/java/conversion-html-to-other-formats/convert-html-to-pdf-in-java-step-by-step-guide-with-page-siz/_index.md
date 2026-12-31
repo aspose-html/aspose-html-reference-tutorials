@@ -73,10 +73,6 @@ title: 'Comment fonctionne la conversion html to pdf java : définir la taille d
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF en Java – guide complet
 
 Si vous avez besoin de **html to pdf java** rapidement et que vous souhaitez un contrôle total sur le document résultant, vous êtes au bon endroit. Dans ce tutoriel, vous verrez comment Aspose.HTML for Java vous permet de définir la taille de page PDF, d'incorporer des polices personnalisées, d'augmenter le DPI jusqu'à 300 dpi, et même d'ajouter une protection par mot de passe — le tout en quelques lignes de code. À la fin, vous disposerez d'un extrait réutilisable qui s'intègre à n'importe quel build Maven ou Gradle, et vous comprendrez le « pourquoi » de chaque paramètre afin de l'adapter aux projets réels.
@@ -260,7 +256,6 @@ Réutilisez une seule instance de `PdfSaveOptions` pour éviter la création d'o
 
 ## Résumé visuel
 
-![exemple de conversion html en pdf](https://example.com/images/convert-html-to-pdf.png "exemple de conversion html en pdf")
 [exemple de conversion html en pdf](https://example.com/images/convert-html-to-pdf.png "exemple de conversion html en pdf")
 
 *L'image montre une vue côte à côte du HTML original et du PDF généré.*
@@ -298,8 +293,3 @@ Bon codage, et que vos PDF se rendent toujours exactement comme vous l'imaginez�
 - [Convertir HTML en PDF Java – Configuration de l'environnement dans Aspose.HTML](/html/java/configuring-environment/)
 - [Définir la taille de page PDF avec le guide complet Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Ajouter des numéros de page avec Aspose.HTML Java – Utilisation avancée](/html/java/advanced-usage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

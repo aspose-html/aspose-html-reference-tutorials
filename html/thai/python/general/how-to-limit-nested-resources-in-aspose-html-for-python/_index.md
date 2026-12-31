@@ -27,7 +27,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -49,10 +49,6 @@ title: วิธีจำกัดทรัพยากรซ้อนใน Asp
 url: /th/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดทรัพยากรที่ซ้อนกันใน Aspose.HTML สำหรับ Python
 
 หากคุณต้องการ **จำกัดทรัพยากรที่ซ้อนกัน** ขณะโหลดเอกสาร HTML ด้วย Aspose.HTML คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด การควบคุมความลึกของการจัดการทรัพยากรยังช่วย **ป้องกันการทำซ้ำแบบไม่มีที่สิ้นสุด** เมื่อหน้าเว็บอ้างอิงตัวเองผ่าน CSS, สคริปต์ หรือรูปภาพ
@@ -69,7 +65,7 @@ url: /th/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ### ข้อกำหนดเบื้องต้น
 
 * Python 3.8 หรือใหม่กว่า
-* Aspose.HTML for Python ติดตั้งแล้ว (`pip install aspose-html`)
+* Aspose.HTML for Python ติดตั้งแล้ว (`pip install aspose-html-net`)
 * ไฟล์ HTML ภายในเครื่องที่มีการเชื่อมโยงทรัพยากรหลายระดับ (เช่น CSS → @import → CSS เพิ่มเติม)
 
 ---
@@ -232,8 +228,3 @@ options.resource_handling_event_handler = lambda sender, args: \
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Sandbox JavaScript – Complete Aspose.HTML Guide](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Render HTML to PDF with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

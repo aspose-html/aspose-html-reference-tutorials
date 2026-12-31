@@ -53,10 +53,6 @@ title: Преобразовать локальный HTML‑файл в PDF — 
 url: /ru/java/conversion-html-to-other-formats/convert-local-html-file-to-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация локального HTML‑файла в PDF – Полное руководство на Java
 
 Когда‑нибудь вам нужно было **конвертировать локальный HTML‑файл в PDF** в Java‑приложении, но вы не знали, с чего начать? Вы не одиноки. Независимо от того, создаёте ли вы инструмент отчётности, генератор счетов или просто хотите архивировать веб‑страницы, преобразование статического HTML в аккуратный PDF — распространённая задача.  
@@ -223,8 +219,3 @@ Conversion completed: output.pdf
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Конвертация HTML в PDF на Java – настройка окружения в Aspose.HTML](/html/english/java/configuring-environment/)
 - [Установка размера страницы PDF – конвертация HTML в PDF на Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

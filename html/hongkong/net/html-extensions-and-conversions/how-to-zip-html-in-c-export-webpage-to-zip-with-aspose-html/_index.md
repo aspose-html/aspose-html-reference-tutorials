@@ -23,10 +23,6 @@ title: 如何在 C# 中壓縮 HTML – 使用 Aspose.HTML 將網頁匯出為 ZIP
 url: /zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中壓縮 HTML – 使用 Aspose.HTML 匯出網頁為 ZIP
 
 有沒有想過直接在 C# 應用程式中 **how to zip HTML**？你並不孤單。在許多專案中，我們需要 **export webpage** 內容，取得所有圖片、CSS 與腳本，然後將它們打包成單一壓縮檔，以供離線使用或分發。
@@ -236,8 +232,3 @@ class Program
 ## 結論
 
 我們剛剛從頭到尾說明了在 C# 中 **how to zip HTML** 的完整流程，示範了如何 **export webpage** 資源、**download webpage resources**，以及使用自訂 `ResourceHandler` **save HTML as zip**。此方法足夠彈性，能處理大型檔案、需要驗證的
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

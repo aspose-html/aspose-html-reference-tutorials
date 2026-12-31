@@ -25,10 +25,6 @@ title: Jak ustawić DPI przy konwertowaniu SVG na PNG w Javie
 url: /pl/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić DPI przy konwersji SVG do PNG w Javie
 
 Zastanawiałeś się kiedyś **jak ustawić DPI** przy konwersji SVG‑do‑PNG, aby wynik wyglądał ostro na plakacie gotowym do druku? Nie jesteś sam. W wielu projektach — myśl o ulotkach marketingowych, makietach UI czy diagramach technicznych — uzyskanie wysokiej rozdzielczości PNG z SVG jest nie do negocjacji.  
@@ -148,11 +144,4 @@ Aby **jak ustawić DPI** przy konwersji SVG‑do‑PNG, utwórz obiekt `ImageCon
 
 ---
 
-![jak ustawić dpi](placeholder-image.png "Ilustracja ustawiania DPI w przepływie konwersji Java")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

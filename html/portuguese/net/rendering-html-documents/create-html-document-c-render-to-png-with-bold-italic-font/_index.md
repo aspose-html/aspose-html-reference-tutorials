@@ -23,10 +23,6 @@ title: Criar documento HTML C# – Renderizar para PNG com fonte em negrito e it
 url: /pt/net/rendering-html-documents/create-html-document-c-render-to-png-with-bold-italic-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar documento HTML C# – Renderizar para PNG com fonte negrito itálico
 
 Já se perguntou como **criar documento HTML C#** e obter instantaneamente um PNG a partir dele? Você não está sozinho. Muitos desenvolvedores se deparam com dificuldades quando precisam **renderizar HTML para PNG** para miniaturas de e‑mail, painéis de relatórios ou apenas pré‑visualizações rápidas.  
@@ -160,8 +156,3 @@ Acabamos de demonstrar como **criar documento HTML C#**, configurar o pipeline d
 O que vem a seguir? Experimente substituir o `<div>` por uma página HTML completa, experimente diferentes valores de `DpiX/DpiY` para saída de alta resolução ou integre o código em um endpoint ASP.NET que retorne PNG em tempo real. As possibilidades são praticamente infinitas.
 
 Se encontrar algum problema ou tiver ideias para extensões, deixe um comentário abaixo. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,8 +51,7 @@ schemas:
     question: What if my HTML contains JavaScript?
   - answer: 'Absolutely. Replace the file path with the URL string: `Converter.convert_html_to_pdf("https://example.com/report.html",
       "report.pdf")`. Just be aware of network latency and possible authentication
-      requirements. ## Full Working Example Recap Below is the entire script—including
-      imports, conversion l'
+      requirements.'
     question: Can I convert a remote URL directly?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: Genera PDF da HTML in Python – Guida completa a Aspose.HTML
 url: /it/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Generare PDF da HTML in Python – Guida completa Aspose.HTML
 
@@ -97,7 +92,7 @@ Non sono richieste altre dipendenze; Aspose.HTML include tutto il necessario.
 Prima di tutto—otteniamo la libreria sul tuo sistema. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Quel singolo comando scarica l'ultima wheel di Aspose.HTML e le sue librerie native. Se stai usando un ambiente virtuale (altamente consigliato), assicurati che sia attivato prima di eseguire l'installazione.
@@ -297,8 +292,3 @@ Sentiti libero di sperimentare, e se incontri problemi, lascia un commento qui s
 - [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
 - [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converti HTML in PDF in .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

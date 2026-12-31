@@ -32,15 +32,7 @@ schemas:
       → `*italic*`. If you only want links and paragraphs, those lines will be stripped
       by our filter, but you can relax the filter to keep them.'
   - name: 3. Is the conversion Unicode‑safe?
-    text: ' ## Related Tutorials
-
-      - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-      - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-      - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+    text: Related Tutorials
   type: HowTo
 tags:
 - HTML
@@ -50,10 +42,6 @@ tags:
 title: แปลง HTML เป็น Markdown ด้วย Python – ไลบรารี HTML to Markdown
 url: /th/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # แปลง html เป็น markdown – คู่มือเต็ม Python
 
@@ -253,8 +241,3 @@ elif keep_tables and stripped.startswith("|"):
 `markdownify` แปล `<strong>` → `**bold**` และ `<em>` → `*italic*` โดยอัตโนมัติ. หากคุณต้องการเฉพาะลิงก์และย่อหน้า, บรรทัดเหล่านั้นจะถูกลบโดยฟิลเตอร์ของเรา, แต่คุณสามารถผ่อนคลายฟิลเตอร์เพื่อเก็บไว้ได้.
 
 ### 3. การแปลงนี้ปลอดภัยต่อ Unicode หรือไม่?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

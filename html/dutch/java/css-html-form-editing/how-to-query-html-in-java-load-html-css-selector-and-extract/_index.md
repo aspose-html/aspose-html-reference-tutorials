@@ -25,10 +25,6 @@ title: Hoe HTML te query'en in Java – HTML laden, CSS-selectors gebruiken en k
 url: /nl/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML te query'en in Java – Volledige Tutorial
 
 Heb je je ooit afgevraagd **hoe je HTML kunt query'en** vanuit een lokaal bestand met gewone Java? Misschien bouw je een prijs‑watcher, een content‑scraper, of moet je gewoon hoofdstuktitels uit een e‑book halen. Naar mijn ervaring is de grootste hindernis niet de bibliotheek—het is het vinden van de juiste combinatie van laden, selecteren en extraheren van data zonder je haar uit je hoofd te trekken.  
@@ -168,8 +164,6 @@ Als de aantallen nul zijn, controleer dan je selector‑syntaxis en de daadwerke
 
 ## Bonus: Visueel overzicht (Afbeelding)
 
-![diagram hoe html te query'en, toont laden → CSS‑selector → XPath‑extractie](https://example.com/images/query-html-diagram.png "diagram hoe html te query'en")
-
 *Alt‑tekst bevat het primaire zoekwoord, wat voldoet aan SEO‑vereisten voor afbeeldingen.*
 
 ## Conclusie
@@ -185,8 +179,3 @@ Als je deze walkthrough leuk vond, probeer dan de volgende stappen:
 * **Combineren met Selenium** voor dynamische pagina's die JavaScript‑executie vereisen.
 
 Veel plezier met coderen, en moge je HTML‑queries altijd de gegevens opleveren die je nodig hebt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

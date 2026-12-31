@@ -22,10 +22,6 @@ title: Como salvar HTML com Aspose – Guia completo em C#
 url: /pt/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar HTML com Aspose – Guia Completo em C#
 
 **Como salvar HTML** é uma tarefa comum quando você precisa arquivar uma página da web, enviá‑la para outro serviço ou simplesmente inspecionar seus recursos offline. Já se perguntou como carregar HTML a partir de uma URL, usar Aspose e escrever HTML para um stream sem lidar com arquivos temporários? Neste tutorial vamos percorrer uma solução prática, de ponta a ponta, que faz exatamente isso.
@@ -239,8 +235,6 @@ Execute‑o, e você verá todo o pacote HTML impresso no console. Substitua a U
 
 ## Ilustração da Imagem
 
-![exemplo de como salvar html](https://example.com/placeholder-image.png)
-
 *Texto alternativo:* **exemplo de como salvar html** – visualiza o stream de memória contendo HTML + recursos.
 
 ---
@@ -248,8 +242,3 @@ Execute‑o, e você verá todo o pacote HTML impresso no console. Substitua a U
 ## Encerramento
 
 Acabamos de demonstrar **como salvar HTML** usando a poderosa API do Aspose, abordamos as nuances de **carregar html a partir da url**, explicamos **como usar Aspose** para o tratamento de recursos e mostramos uma forma limpa de **escrever HTML para stream**. A abordagem é leve, não requer arquivos temporários e pode ser adaptada para funções em nuvem, trabalhos em segundo plano,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

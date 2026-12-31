@@ -53,10 +53,6 @@ title: SVG-document maken – Stapsgewijze gids voor beginners
 url: /nl/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-document maken – Stapsgewijze handleiding voor beginners
 
 Heb je je ooit afgevraagd hoe je **SVG-document kunt maken** zonder een grafische editor te openen? Je bent niet de enige. Of je nu een klein pictogram voor een webpagina nodig hebt of een dynamische grafiek die on‑the‑fly wordt gegenereerd, het kunnen **SVG-document maken** via code bespaart tijd en houdt alles versie‑gecontroleerd.
@@ -279,8 +275,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

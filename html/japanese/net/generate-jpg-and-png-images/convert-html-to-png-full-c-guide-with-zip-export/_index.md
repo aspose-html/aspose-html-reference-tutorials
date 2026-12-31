@@ -21,10 +21,6 @@ title: HTML を PNG に変換 – ZIP エクスポート付きの完全 C# ガ�
 url: /ja/net/generate-jpg-and-png-images/convert-html-to-png-full-c-guide-with-zip-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG に変換 – ZIP エクスポート付き 完全 C# ガイド
 
 HTML を PNG に **変換**したいが、ヘッドレスブラウザを導入せずに実現できるライブラリが分からない、ということはありませんか？メールのサムネイルやドキュメントのプレビュー、クイックビュー画像など、ウェブページを静的な画像に変換する必要は実務で頻繁に出てきます。  
@@ -225,8 +221,3 @@ class Converter
 問題が発生したり、拡張アイデアがあれば下のコメント欄にぜひ書き込んでください。ハッピーコーディング！
 
 ![HTML を PNG に変換した例](example.png "HTML を PNG に変換した例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

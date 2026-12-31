@@ -47,10 +47,6 @@ title: 固定スレッドプールでのPDF変換時にHTMLに段落を追加す
 url: /ja/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 固定スレッドプールでのPDF変換時にHTMLに段落を追加する
 
 大規模なページバッチをPDFに変換しながら **HTMLに段落を追加** する必要がある場合、 **fixed thread pool** を使用すると予測可能なパフォーマンスが得られ、CPUの過負荷を防げます。このチュートリアルでは、Java の `ExecutorService` が Aspose.HTML と連携して各 HTML ファイルを読み込み、`<p>` タグを挿入し、結果を PDF として保存する方法を示します—安定性を犠牲にすることはありません。最後まで実行すれば、任意のマシンの論理コア数に合わせてスケールする、すぐに使えるサンプルが手に入ります。
@@ -79,8 +75,6 @@ url: /ja/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-para
 * メモリ使用量を予測可能に保ちつつ **複数ファイルを同時に処理** する戦略。  
 * 各ドキュメントに **HTML に段落を追加** する簡単なトリック。  
 * **HTML を PDF として保存** し、スレッドプールをクリーンアップする正確な手順。
-
-![固定スレッドプールの図](https://example.com/fixed-thread-pool.png "固定スレッドプールの図"){alt="固定スレッドプールの図"}
 
 [固定スレッドプールの図](https://example.com/fixed-thread-pool.png "固定スレッドプールの図")
 
@@ -155,9 +149,9 @@ executor.awaitTermination(1, TimeUnit.HOURS);
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested With:** Aspose.HTML 24.11 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-11-05  
+**テスト環境:** Aspose.HTML 24.11 for Java  
+**作者:** Aspose  
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -274,10 +268,3 @@ public class ParallelConversion {
 - [Java の並列固定スレッドプールで HTML を PDF に変換するガイド](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Java スレッドプールチュートリアル：複数の HTML ファイルを PDF に変換](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [バッチ HTML から PDF 変換のための固定スレッドプール作成](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cara menerapkan lisensi di Aspose.HTML untuk Python
 url: /id/python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan lisensi di Aspose.HTML untuk Python
 
 Jika Anda perlu **cara menerapkan lisensi** di Aspose.HTML untuk Python, panduan ini memberikan solusi lengkap yang siap dijalankan. Pada akhir dua kalimat pertama Anda akan tahu persis cara mengatur jalur lisensi sehingga perpustakaan berfungsi tanpa batasan mode percobaan.
@@ -78,7 +74,7 @@ Jika Anda sudah memiliki prasyarat ini, Anda dapat langsung ke implementasi.
 Aspose.HTML untuk Python didistribusikan sebagai paket berbasis .NET yang Anda instal melalui `pip`. Jalankan perintah berikut di terminal atau command prompt Anda:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Instaler mengunduh komponen runtime .NET yang diperlukan dan membuat namespace `aspose.html` tersedia untuk kode Python Anda. Menginstal paket adalah langkah satu kali; setelah itu Anda dapat fokus pada **cara menerapkan lisensi** dalam skrip Anda.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Mengonversi HTML ke PDF dengan Aspose HTML – Panduan Async Java](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

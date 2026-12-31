@@ -52,10 +52,6 @@ title: 如何在 Python 中解析 HTML – 完整指南
 url: /zh-hant/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中解析 HTML – 完整指南
 
 有沒有想過在 Python 腳本中 **如何解析 HTML**，卻不需要載入龐大的瀏覽器？你並不孤單。我們大多只需要 **載入 HTML 檔案**，抓取幾個標題，甚至可能取得一兩個下載連結。在本教學中，我會示範如何使用一個小型函式庫、CSS selector 以及 XPath contains 範例來 **取得 href 屬性** 的值。
@@ -232,8 +228,6 @@ if __name__ == "__main__":
 
 ![HTML 解析流程圖示，顯示載入檔案 → CSS selector → XPath contains → 取得 href 屬性](how-to-parse-html-flow.png "HTML 解析流程圖示")
 
-*Alt 文字包含主要關鍵字以符合 SEO 需求。*
-
 ---
 
 ## 結論
@@ -253,8 +247,3 @@ if __name__ == "__main__":
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [在 Aspose.HTML for Java 中編輯 HTML 文件樹](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [在 Aspose.HTML for Java 中為 HTML 文件新增 CSS – 行內 CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

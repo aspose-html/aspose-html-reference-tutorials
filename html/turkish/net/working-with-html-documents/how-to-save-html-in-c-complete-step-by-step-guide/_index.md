@@ -23,10 +23,6 @@ title: C#'de HTML Nasıl Kaydedilir – Tam Adım Adım Rehber
 url: /tr/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta HTML Kaydetme – Tam Adım‑Adım Kılavuz
 
 Hiç **how to save html**'i bir `HTMLDocument`'ten dosya sistemine dokunmadan kaydetmeyi merak ettiniz mi? Belki oluşturulan işaretlemeyi yanıt olarak döndürmesi gereken bir web‑servis geliştiriyorsunuzdur, ya da sadece test için her şeyi bellekte tutmak istiyorsunuzdur. Hangi durumda olursanız olun, doğru yerdesiniz.
@@ -238,8 +234,3 @@ Denemekten çekinmeyin: HTML dizesini bir Razor görünümüyle değiştirin, ak
 Daha fazla senaryo merak ediyorsanız yorum bırakın, kodlamanız keyifli olsun! 
 
 ![HTML kaydetme örneği](/images/save-html.png "HTML kaydetme görseli")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

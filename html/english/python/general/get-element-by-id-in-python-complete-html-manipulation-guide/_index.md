@@ -52,10 +52,6 @@ title: Get element by id in Python – Complete HTML Manipulation Guide
 url: /python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get element by id in Python – Complete HTML Manipulation Guide
 
 Ever needed to **get element by id** from an HTML page while writing a quick Python script? You’re not alone—most developers hit that exact roadblock when they start crawling sites or tweaking local reports. The good news? With a handful of lines of code you can read the element’s text, change its background colour, and even set new attributes, all without leaving your editor.
@@ -274,14 +270,8 @@ Now that you’ve mastered the basics, consider these next steps:
 - **Replace text content** – Call `elem.text = "New text"` to alter the visible string.  
 - **Add child elements** – Use `
 
-
 ## What Should You Learn Next?
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

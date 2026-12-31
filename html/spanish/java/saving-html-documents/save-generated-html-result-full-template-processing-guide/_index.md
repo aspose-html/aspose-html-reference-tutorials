@@ -58,10 +58,6 @@ title: Guardar el resultado HTML generado – Guía completa de procesamiento de
 url: /es/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar el Resultado HTML Generado – Guía Completa de Procesamiento de Plantillas
 
 ¿Alguna vez te has preguntado cómo **guardar el resultado HTML generado** sin volverte loco? No eres el único. Ya sea que estés construyendo un generador de sitios estáticos, un motor de plantillas para correos electrónicos, o simplemente necesites volcar algunos datos en una página bien formateada, los pasos son sorprendentemente simples una vez que los desglosas.
@@ -265,8 +261,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cargar Documentos HTML desde Archivo en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Guardar Documento HTML en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Manejo de Datos y Gestión de Flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: जावास्क्रिप्ट से java को कॉल क�
 url: /hi/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावास्क्रिप्ट से जावा को कॉल करें – होस्ट ऑब्जेक्ट जोड़ें और जावास्क्रिप्ट को जावा में चलाएँ
 
 क्या आपको कभी **call java from javascript** करने की जरूरत पड़ी है किसी Java एप्लिकेशन के भीतर? शायद आप एक डायनामिक HTML रिपोर्ट इंजन बना रहे हैं या आप बस एक Java logger को उस स्क्रिप्ट में एक्सपोज़ करना चाहते हैं जिसे आप नियंत्रित करते हैं। इस ट्यूटोरियल में आप देखेंगे कि कैसे होस्ट ऑब्जेक्ट जोड़ें, Java में JavaScript चलाएँ, और यहाँ तक कि **log from JavaScript** को JVM में वापस लॉग करें—सभी Aspose.HTML के साथ।
@@ -316,11 +312,6 @@ A: किसी भी बाहरी स्क्रिप्ट को अस
 **परीक्षण किया गया:** Aspose.HTML for Java 23.10  
 **लेखक:** Aspose  
 
-
-
-
-
-
 ```java
 document.getWindow().addHostObject("javaLogger", new Logger());
 ```
@@ -334,11 +325,3 @@ javaLogger.log('Hello from JavaScript!');
 - [जावा में स्क्रिप्ट निष्पादन सक्षम करें – पूर्ण Aspose HTML गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [जावा में जावास्क्रिप्ट निष्पादित करें – चलाने के लिए पूर्ण गाइड](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [जावास्क्रिप्ट को सैंडबॉक्स करें – पूर्ण Aspose HTML गाइड](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

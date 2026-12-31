@@ -82,10 +82,6 @@ url: /fr/java/editing-html-documents/apply-external-css-html-documents/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML et ajouter du CSS avec Aspose.HTML pour Java
 
 ## Introduction
@@ -255,8 +251,3 @@ R : Vous pouvez accéder au support communautaire via le [forum Aspose](https:
 - [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML pour Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Comment ajouter du CSS – CSS inline aux documents HTML dans Aspose.HTML pour Java](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Comment éditer le CSS – Édition avancée de CSS externe avec Aspose.HTML pour Java](/html/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -59,10 +59,6 @@ title: Python'da akışla HTML belgesi nasıl yüklenir
 url: /tr/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da akış (streaming) ile html belgesi nasıl yüklenir
 
 Eğer birkaç yüz megabayt ya da daha büyük **html belgesini yükleme** dosyalarına ihtiyacınız varsa, kısa sürede bellek kullanım sorunlarıyla karşılaşırsınız. Bu kılavuz, **HTML streaming** kullanarak bellek tüketimini düşük tutan ve yine de belgenin içeriğine tam erişim sağlayan eksiksiz, hazır bir çözüm gösterir.
@@ -72,7 +68,7 @@ Eğer birkaç yüz megabayt ya da daha büyük **html belgesini yükleme** dosya
 ## Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm yüklü.
-* `aspose.html` kütüphanesi (`pip install aspose-html`) – bu, `HTMLDocument` ve `HtmlSaveOptions` sağlar.
+* `aspose.html` kütüphanesi (`pip install aspose-html-net`) – bu, `HTMLDocument` ve `HtmlSaveOptions` sağlar.
 * Çalışmak istediğiniz büyük HTML dosyasını içeren bir dizin (örnek: `large.html`).
 
 Bu gereksinimler minimaldir, böylece bir HTML belgesini verimli bir şekilde yüklemenin temel mantığına odaklanabilirsiniz.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Convertir le HTML en PDF en C# – Guide complet avec des conseils pour l
 url: /fr/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-complete-guide-with-text-clarity-ti/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF avec C# – Guide complet avec astuces pour la netteté du texte
 
 Vous avez déjà eu besoin de **convertir HTML en PDF** dans une application .NET mais vous ne saviez pas quels paramètres donnent un résultat net et lisible ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un PDF flou sur des écrans à basse résolution, surtout lorsque le HTML source contient beaucoup de petites polices ou des mises en page complexes.  
@@ -261,17 +257,10 @@ Rappelez‑vous : la clé d’un PDF clair réside dans de bons paramètres de
 
 Des questions sur la gestion de CSS complexes, l’intégration de polices ou la mise à l’échelle vers un service web ? Laissez un commentaire ci‑dessous, et bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants traitent de sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches alternatives dans vos propres projets.
 
 - [Convertir HTML en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Convertir EPUB en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Convertir SVG en PDF en .NET avec Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

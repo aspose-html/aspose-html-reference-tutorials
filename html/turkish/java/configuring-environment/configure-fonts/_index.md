@@ -15,10 +15,6 @@ url: /tr/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑to‑PDF Java için Aspose.HTML ile Yazı Tiplerini Yapılandırma
 
 ## Giriş
@@ -194,10 +190,3 @@ C: Geçici lisans, değerlendirme modunda görülen 10‑sayfa sınırını ve f
 **Son Güncelleme:** 2026-04-05  
 **Test Edilen Sürüm:** Aspose.HTML for Java 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

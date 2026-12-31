@@ -29,10 +29,6 @@ title: Buat Font Tebal Miring di C# – Panduan Lengkap
 url: /id/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Font Tebal Miring di C# – Panduan Lengkap
 
 Pernahkah Anda perlu **create font bold italic** dalam proyek rendering web C# tetapi tidak yakin API mana yang harus dipanggil? Anda bukan satu-satunya—banyak pengembang mengalami kendala yang sama saat pertama kali menggunakan Aspose.Html. Kabar baiknya, Anda dapat **create font bold italic** hanya dengan dua baris kode, dan Anda juga akan belajar cara **apply multiple font styles** dan **set font size family** sekaligus.
@@ -175,8 +171,6 @@ Apa selanjutnya? Coba ganti keluarga `Font`, bereksperimen dengan `WebFontStyle.
 
 Silakan ubah contoh ini, masukkan ke dalam pipeline generasi web yang lebih besar, atau bagikan penyesuaian Anda di komentar. Selamat coding!
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -184,8 +178,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun teknik yang ditu
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF di Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

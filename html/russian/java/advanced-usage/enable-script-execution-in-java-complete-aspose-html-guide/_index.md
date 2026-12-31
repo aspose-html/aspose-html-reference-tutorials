@@ -24,10 +24,6 @@ title: Включение выполнения скриптов в Java – П�
 url: /ru/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение выполнения скриптов в Java – Полное руководство по Aspose.HTML
 
 Когда‑нибудь задумывались, как **включить выполнение скриптов** при обработке HTML‑файла в Java? Возможно, вы создаёте серверный рендерер, или вам просто нужно извлечь значения, генерируемые JavaScript‑ом во время выполнения. В этом руководстве вы увидите, как именно включить выполнение скриптов, **установить тайм‑аут скрипта**, и получить вычисленный цвет фона динамического элемента — всё с помощью Aspose.HTML.
@@ -210,8 +206,3 @@ A: Absolutely. The `ComputedStyle` object exposes every CSS property—`getFontS
 ---
 
 ![Screenshot showing enable script execution in Aspose.HTML](/images/enable-script-execution.png "Enable script execution in Aspose.HTML example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

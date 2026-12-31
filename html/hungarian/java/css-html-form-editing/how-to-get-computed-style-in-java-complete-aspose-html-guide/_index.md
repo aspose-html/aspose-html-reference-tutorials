@@ -25,10 +25,6 @@ title: Hogyan lehet lekérni a számított stílust Java-ban – Teljes Aspose.H
 url: /hu/java/css-html-form-editing/how-to-get-computed-style-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerezhetünk Computed Style-t Java‑ban – Teljes Aspose.HTML útmutató
 
 Gondoltad már valaha, **how to get computed style** egy DOM csomóponthoz, amikor Java‑val dolgozol? Lehet, hogy PDF generátort, web‑scrapert építesz, vagy egyszerűen csak ellenőrizned kell egy oldal végső megjelenését – bármelyik esetben is, szükséged lesz a pontos CSS értékekre, miután a kaszkád lefutott.  
@@ -226,8 +222,3 @@ Next, you might want to explore:
 - Az Aspose.HTML kombinálása PDF konverzióval, hogy a stílusos tartalmat közvetlenül PDF‑be ágyazzuk.
 
 Próbáld ki, módosítsd a selectort, kérdezz le különböző tulajdonságokat, és nézd meg, hogyan alkalmazkodnak a számított értékek. Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

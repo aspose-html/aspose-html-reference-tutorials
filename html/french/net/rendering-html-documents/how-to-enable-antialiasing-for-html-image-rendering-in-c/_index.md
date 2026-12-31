@@ -37,10 +37,6 @@ title: Comment activer l'anticrénelage pour le rendu d'images HTML en C#
 url: /fr/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage pour le rendu d'images HTML en C#
 
 Si vous avez besoin de **comment activer l'anticrénelage** lors de la conversion de contenu web en bitmap, ce tutoriel vous fournit une solution complète, prête à l’emploi. Un rendu d’image de haute qualité est essentiel lorsque vous générez des vignettes, des PDF ou des captures d’écran qui doivent rester nettes sur n’importe quel affichage. À la fin de ce guide, vous serez capable de rendre du HTML en image avec des bords lisses et sans artefacts dentelés.
@@ -172,8 +168,6 @@ Lorsque vous générez un lot d’images, réutilisez une seule instance `HTMLDo
 
 Voici le programme complet que vous pouvez copier dans un nouveau projet console et exécuter immédiatement.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -181,8 +175,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment rendre le HTML en image avec C# – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [Tutoriel HTML vers Image – Rendre le HTML en PNG en C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Comment utiliser Aspose pour rendre le HTML en PNG – Guide étape par étape](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Как заархивировать HTML и отобразить его �
 url: /ru/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заархивировать HTML и отобразить его как PNG – Полное руководство на C#
 
 Когда‑то задавались вопросом **как заархивировать HTML**‑файлы и при этом иметь возможность просматривать их как изображения? Возможно, вы создаёте движок отчётности, которому нужно упаковать стилизованный HTML вместе с миниатюрой‑PNG для быстрого просмотра. В этом руководстве мы пройдём именно этот процесс — создадим стилизованный фрагмент HTML, применим **жирное подчёркивание**, сохраним всё в ZIP‑архив, а затем отрендерим HTML в PNG, чтобы проверить сглаживание и хинтинг.
@@ -176,8 +172,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | Содержит `index.html` и любые встроенные ресурсы (в этом простом примере их нет). |
 | `styled_output.png` | PNG 800 × 600 с абзацем, оформленным жирным подчёркиванием. |
 
-![пример вывода zip html](https://example.com/images/styled_output.png "пример вывода zip html")
-
 *Текст alt изображения*: **пример вывода zip html**
 
 ## Шаг 6: Завершение дружеским сообщением в консоли
@@ -241,8 +235,3 @@ using (var ms = new MemoryStream())
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

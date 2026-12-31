@@ -56,10 +56,6 @@ title: PythonでHTML要素のIDを取得する – 完全ガイド
 url: /ja/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTML要素IDを取得する – 完全ガイド
 
 **PythonでHTML要素IDを取得**したいことはありますか？しかし、生のバイト列をドキュメントとして読み込む方法が分からない…という方へ。本チュートリアルでは、**バイト列をHTMLに変換**し、**IDで要素を取得**し、**HTML要素を表示**する方法をAspose.HTMLライブラリを使って解説します。
@@ -74,7 +70,7 @@ APIのレスポンスやファイルからHTMLのスニペットをコピーし�
 
 **前提条件**  
 - Python 3.8+ がインストールされていること  
-- `aspose-html` パッケージ（`pip install aspose-html` でインストール）  
+- `aspose-html` パッケージ（`pip install aspose-html-net` でインストール）  
 - HTML構造の基本的な理解（タグとIDが分かっていればOK）
 
 ターミナルで `pip` が使える環境さえあれば、すぐに始められます。さあ、始めましょう。
@@ -252,8 +248,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

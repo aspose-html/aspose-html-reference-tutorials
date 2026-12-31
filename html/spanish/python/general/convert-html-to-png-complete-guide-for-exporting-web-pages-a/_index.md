@@ -51,10 +51,6 @@ title: Convertir HTML a PNG – Guía completa para exportar páginas web como i
 url: /es/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a PNG – Guía completa para exportar páginas web como imágenes
 
 ¿Alguna vez necesitaste **convertir HTML a PNG** pero no estabas seguro de qué biblioteca haría el trabajo sin un millón de dependencias? No estás solo. Ya sea que estés construyendo un servicio de miniaturas, generando recibos a partir de facturas web, o simplemente necesites una captura de pantalla rápida para documentación, dominar cómo **convertir HTML a imagen** es una habilidad útil en la caja de herramientas de cualquier desarrollador.
@@ -201,17 +197,10 @@ Ahora dispones de un patrón sólido y listo para usar para **convertir HTML a P
 
 ¡Feliz codificación, y que tus capturas de pantalla siempre sean pixel‑perfectas!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

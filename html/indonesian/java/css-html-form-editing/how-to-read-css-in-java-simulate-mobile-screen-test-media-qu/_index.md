@@ -23,10 +23,6 @@ title: Cara Membaca CSS di Java – Simulasi Layar Ponsel & Uji Media Query
 url: /id/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca CSS di Java – Simulasikan Layar Mobile & Uji Media Queries
 
 Pernah bertanya-tanya **bagaimana cara membaca CSS** dari dokumen HTML yang hidup sambil berpura‑pura Anda berada di ponsel? Mungkin Anda sedang mengubah banner hero responsif dan perlu memverifikasi warna latar belakang yang dihasilkan oleh media query. Dalam tutorial ini kami akan menunjukkan solusi lengkap yang dapat dijalankan yang memungkinkan Anda **mensimulasikan layar mobile**, **mengatur rasio piksel perangkat**, **mengambil gaya elemen**, dan **menguji media queries**—semua dengan Aspose HTML for Java.
@@ -178,8 +174,6 @@ Buat `SandboxConfiguration` baru dengan nilai `setDevicePixelRatio()` yang berbe
 
 ## Referensi Visual
 
-![cara membaca css dalam simulasi sandbox](https://example.com/images/css-read-sandbox.png "cara membaca css dalam simulasi sandbox")
-
 *Tangkapan layar menunjukkan output konsol setelah menjalankan kode tutorial.*
 
 ## Kesimpulan
@@ -189,8 +183,3 @@ Anda kini memiliki resep lengkap yang solid untuk **cara membaca CSS** dari doku
 Siap untuk langkah selanjutnya? Cobalah mengekstrak properti terhitung lain (ukuran font, margin, dll.), iterasi melalui daftar selector, atau sematkan logika ini ke dalam suite tes JUnit. Pola yang sama bekerja untuk komponen responsif apa pun yang perlu Anda validasi.
 
 Selamat coding, semoga media queries Anda selalu berperilaku sesuai yang diharapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

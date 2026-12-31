@@ -23,10 +23,6 @@ title: 맞춤 글꼴 크기로 EPUB을 PDF로 변환 – Java 가이드
 url: /ko/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 맞춤 폰트 크기로 EPUB을 PDF로 변환 – Java 가이드
 
 스크린에서 PDF가 너무 작게 보이는 **convert epub to pdf**가 필요했던 적이 있나요? 이는 흔한 불만입니다—EPUB은 종종 매우 작은 기본 폰트로 제공되고, 변환 라이브러리는 이를 그대로 유지합니다. 좋은 소식은 변환이 일어나기 전에 개입하여 CSS 규칙을 삽입하고 기본 폰트 크기를 크게 강제할 수 있다는 것입니다. 이 가이드에서는 정확한 단계들을 안내하고, 전체 Java 코드를 보여주며, 각 부분이 왜 중요한지 *왜* 설명하여 실제로 읽기 쉬운 PDF를 만들 수 있도록 합니다.
@@ -176,8 +172,6 @@ A: 코드를 루프 안에 넣고 각 반복마다 입력/출력 경로를 변�
 
 ## 🎨 시각적 개요
 
-![기본 폰트 크기를 크게 설정한 EPUB → PDF 변환 – Java 일러스트](https://example.com/convert-epub-to-pdf-diagram.png "EPUB을 PDF로 변환")
-
 *다이어그램은 흐름을 보여줍니다: EPUB 로드 → CSS 삽입 → 변환 → 폰트가 증가된 PDF.*
 
 ---
@@ -198,8 +192,3 @@ A: 코드를 루프 안에 넣고 각 반복마다 입력/출력 경로를 변�
 우리는 CSS를 통해 시각적 모습을 제어하면서 **convert epub to pdf**를 수행하는 깔끔하고 완전한 방법을 보여드렸습니다. EPUB을 `HTMLDocument`로 로드하고, `<style>` 요소를 삽입해 **set base font size**를 지정한 뒤 `Converter.convertEpubToPdf`를 호출하면, 원하는 타이포그래피 설정을 반영한 PDF를 얻을 수 있습니다. 이 패턴은 재사용 가능하고 모든 Aspose.HTML 지원 버전에서 동작하며, 여백, 색상, 워터마크 등으로 확장할 수 있습니다.
 
 자신의 EPUB 컬렉션으로 시도해 보고, `font-size`를 적절히 조정한 뒤 더 고급 스타일링으로 넘어가세요. 즐거운 코딩 되시길 바라며, 여러분의 PDF가 언제나 읽기 쉬우길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

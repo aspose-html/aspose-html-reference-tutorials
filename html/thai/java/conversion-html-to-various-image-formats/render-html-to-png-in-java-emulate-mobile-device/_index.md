@@ -22,10 +22,6 @@ title: เรนเดอร์ HTML เป็น PNG ใน Java – จำล�
 url: /th/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-emulate-mobile-device/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG in Java – Emulate Mobile Device
 
 เคยต้องการ **render HTML to PNG** แต่ไม่แน่ใจว่าจะทำให้ได้ลักษณะเหมือนมือถือจริงๆ อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายๆ pipeline การทดสอบ เราต้องจับภาพหน้าตาเว็บให้ตรงกับที่จะแสดงบนโทรศัพท์ และการทำแบบโปรแกรมช่วยประหยัดเวลามนุษย์หลายชั่วโมง  
@@ -172,8 +168,4 @@ public class SandboxRendering {
         sandbox.setViewportWidth(375);
         sandbox.setViewportHeight(667);
         sandbox
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

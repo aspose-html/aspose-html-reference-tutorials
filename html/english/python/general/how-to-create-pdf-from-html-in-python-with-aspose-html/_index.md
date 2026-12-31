@@ -51,10 +51,6 @@ title: How to create PDF from HTML in Python with Aspose.HTML
 url: /python/general/how-to-create-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF from HTML in Python with Aspose.HTML
 
 If you need to **create PDF from HTML** in a Python project, this guide shows you a complete, ready‑to‑run solution. Whether you are building a reporting service, an invoice generator, or a static‑site exporter, you can convert any HTML page to a high‑quality PDF with just a few lines of code.
@@ -77,7 +73,7 @@ If you are new to Aspose.HTML for Python, the library is distributed via PyPI an
 Run the following command in your terminal:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package includes the `Converter` class and the `PdfSaveOptions` class you will use to **convert html to pdf**. Installation typically finishes in a few seconds and adds the `aspose.html` module to your site‑packages.
@@ -288,16 +284,9 @@ Next, you might explore:
 * Adding a custom header/footer with `PdfSaveOptions` page events.
 * Con
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF from HTML with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

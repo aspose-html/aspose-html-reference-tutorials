@@ -43,10 +43,6 @@ title: แปลง HTML เป็น PDF ด้วย Java – คู่มื�
 url: /th/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-parallel-batch-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น PDF ด้วย Java – คู่มือการประมวลผลแบบขนาน (Batch)
 
 เคยต้อง **convert HTML to PDF** แต่รู้สึกติดขัดกับการจัดการไฟล์หลายสิบไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องสร้างตัวสร้างรายงานหรือผู้ส่งออกใบแจ้งหนี้ ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ Java และ thread pool ที่ฉลาด คุณสามารถ **batch convert HTML to PDF** ได้อย่างรวดเร็ว, **save HTML document as PDF**, และแม้กระทั่ง **shutdown ExecutorService gracefully** เมื่อทำงานเสร็จ
@@ -208,8 +204,6 @@ public class HTMLDocument {
 
 ด้านล่างเป็นโปรแกรมทั้งหมดที่คุณสามารถคัดลอก‑วางลงในไฟล์ `HtmlToPdfBatch.java` ไฟล์เดียว เพียงเพิ่ม dependency ของ OpenHTMLtoPDF (หรือไลบรารีที่คุณเลือก) ลงใน `pom.xml` หรือ Gradle build แล้วคุณก็พร้อมใช้งาน
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -217,8 +211,3 @@ public class HTMLDocument {
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [แปลง HTML เป็น PDF ด้วย Java – การตั้งค่าสภาพแวดล้อมใน Aspose.HTML](/html/english/java/configuring-environment/)
 - [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนพร้อมการตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

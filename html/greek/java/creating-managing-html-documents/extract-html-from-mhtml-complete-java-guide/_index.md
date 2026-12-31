@@ -24,10 +24,6 @@ title: Εξαγωγή HTML από MHTML – Πλήρης Οδηγός Java
 url: /el/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή HTML από MHTML – Πλήρης Οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **εξάγετε HTML από MHTML** αλλά δεν ήξερες από πού να ξεκινήσεις; Ίσως λάβατε ένα αρχειοθετημένο email (`.mht`) και θέλετε το καθαρό σώμα για προεπισκόπηση στο web, ή δημιουργείτε ένα script μετεγκατάστασης που μετατρέπει παλιά αρχεία σε σύγχρονες σελίδες HTML. Σε κάθε περίπτωση, το πρόβλημα είναι το ίδιο: έχετε ένα αρχείο‑αρχείο web και χρειάζεστε το ακατέργαστο HTML markup από αυτό.
@@ -214,8 +210,3 @@ Files.writeString(
 - Συνδυάστε αυτό με **Apache POI** για ενσωμάτωση του καθαρισμένου HTML σε έγγραφα Word ή PDF.
 
 Έχετε ερωτήσεις για κάποιο συγκεκριμένο edge case ή θέλετε να μοιραστείτε πώς επεκτείνετε το script; Αφήστε ένα σχόλιο παρακάτω—καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: كيفية استخدام Aspose – تحويل HTML إلى Markdown وا
 url: /ar/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose – تحويل HTML إلى Markdown واستخراج الروابط
 
 هل تساءلت يومًا **كيف تستخدم Aspose** لتحويل صفحة HTML فوضوية إلى ملف Markdown مرتب؟ لست الوحيد. يحتاج العديد من المطورين إلى استخراج الروابط والفقرات فقط من مستند HTML — فكر في جمع محتوى مدونة للنشرة الإخبارية أو بناء مولد مواقع ثابتة. الخبر السار؟ Aspose.HTML للغة Python يجعل ذلك سهلًا للغاية.
@@ -57,7 +53,7 @@ url: /ar/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 ## المتطلبات المسبقة
 
 - Python 3.8 أو أحدث  
-- حزمة `aspose.html` (تثبيت عبر `pip install aspose-html`)  
+- حزمة `aspose.html` (تثبيت عبر `pip install aspose-html-net`)  
 - ملف HTML إدخال (`input.html`) تريد معالجته  
 - إذن كتابة إلى دليل الإخراج  
 
@@ -68,7 +64,7 @@ url: /ar/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-l
 أولًا، تحتاج إلى مكتبة Aspose.HTML. إنها منتج تجاري، لكن النسخة التجريبية المجانية تكفي للتعلم.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 بعد التثبيت، استورد الفئات التي سنستخدمها:
@@ -266,8 +262,3 @@ Contact us at support@example.com.
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML للغة Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية تحويل HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

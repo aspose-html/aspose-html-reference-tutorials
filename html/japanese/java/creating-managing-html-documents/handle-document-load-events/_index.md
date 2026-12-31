@@ -14,10 +14,6 @@ url: /ja/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java で外部HTMLを取得し、ロードイベントを処理する
 
 ## はじめに
@@ -125,10 +121,3 @@ A: [Aspose の一時ライセンスページ](https://purchase.aspose.com/tempor
 **最終更新日:** 2026-04-23  
 **テスト済み:** Aspose.HTML for Java 24.11  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

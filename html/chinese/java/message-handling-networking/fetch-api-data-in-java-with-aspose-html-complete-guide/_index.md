@@ -45,10 +45,6 @@ title: 在 Java 中使用 Aspose.HTML 获取 API 数据 - 完整指南
 url: /zh/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.HTML 获取 API 数据 – 完整指南
 
 有没有想过在不离开 IDE 的情况下 **fetch api data**（获取 API 数据）？你并不孤单。许多开发者在需要从 Aspose.HTML 渲染的 HTML 页面调用远程服务并将结果拉回 Java 时会卡住。
@@ -104,8 +100,6 @@ url: /zh/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 ```
 
 将此文件保存到可访问的位置，例如 `C:/temp/async-page.html`。路径将在 Java 代码中使用。
-
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
 
 *图片 alt 文本：fetch api data example，显示 GitHub 星标数的控制台输出。*
 
@@ -273,8 +267,3 @@ Aspose.HTML 自带 JavaScript 引擎，无需 Nashorn 或 GraalVM。不过，`tr
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

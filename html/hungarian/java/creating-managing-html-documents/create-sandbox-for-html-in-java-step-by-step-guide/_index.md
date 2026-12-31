@@ -21,10 +21,6 @@ title: HTML blokkolása Java-ban – Homokozó létrehozása és cím lekérése
 url: /hu/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan blokkoljuk a HTML-t Java‑ban – Teljes útmutató
 
 Ha valaha is szükséged volt **how to block HTML**‑re, miközben harmadik féltől származó oldalakat dolgozol fel egy Java‑alkalmazásban, ismered a váratlan hálózati hívások és a szkript végrehajtás okozta fájdalmat. Ebben az útmutatóban pontosan megmutatjuk, hogyan hozhatsz létre egy sandboxot, **open HTML file sandbox**‑t biztonságosan, és **retrieve HTML title Java**‑t anélkül, hogy bármilyen külső erőforrás átcsúszna. A lépések tömörek, a kód készen áll a futtatásra, és megérted, miért fontos minden beállítás.
@@ -176,11 +172,6 @@ V: A `sandbox.open()` hívást a példában látható módon try‑catch blokkba
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-04-12  
+**Tesztelve:** Aspose.HTML for Java 24.11  
+**Szerző:** Aspose  

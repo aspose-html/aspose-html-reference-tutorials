@@ -25,10 +25,6 @@ title: HTML को PNG में बदलें – HTML तालिकाओ�
 url: /hi/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to png – जावा गाइड HTML तालिकाओं को छवियों के रूप में रेंडर करने के लिए
 
 क्या आपको कभी **convert html to png** करने की ज़रूरत पड़ी लेकिन शुरू कहाँ से करें, समझ नहीं आया? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उन्हें एक डायनामिक HTML स्निपेट—विशेषकर वह जो JavaScript से बना हो—को एक स्थिर छवि में बदलना पड़ता है। इस ट्यूटोरियल में हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से दिखाएंगे कि कैसे एक छोटी HTML पेज ले, JavaScript से तालिका को भरें, और अंत में Aspose.HTML for Java का उपयोग करके उसे PNG फ़ाइल के रूप में रेंडर करें।  
@@ -177,8 +173,6 @@ public class JsDomManipulation {
 
 जब आप `table.png` खोलेंगे, तो आपको कुछ इस तरह दिखना चाहिए:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 छवि में 5‑पंक्तियों वाली तालिका दिखेगी जिसमें “Row 1 – Odd” … “Row 5 – Odd” पैटर्न होगा, पतले बॉर्डर और पैडिंग के साथ स्टाइल किया हुआ।
 
 ## Common pitfalls and how to avoid them
@@ -201,8 +195,3 @@ public class JsDomManipulation {
 अब आपके पास शुद्ध Java का उपयोग करके **convert html to png** करने की एक ठोस, प्रोडक्शन‑रेडी रेसिपी है। ट्यूटोरियल ने खाली HTML दस्तावेज़ बनाने, मार्कअप लिखने, **populate html table javascript**, **render html to png** विकल्प कॉन्फ़िगर करने, और अंत में रूपांतरण करने के सभी चरणों को कवर किया।  
 
 बिना हिचकिचाहट प्रयोग करें: बड़े तालिकाएँ, विभिन्न CSS थीम, या यहाँ तक कि SVG ग्राफ़िक्स एम्बेड करें। जब आप तैयार हों, तो Aspose.HTML की अन्य सुविधाएँ जैसे PDF रूपांतरण या HTML‑to‑DOCX को एक्सप्लोर करें। Happy coding, और आपकी स्क्रीनशॉट हमेशा पिक्सेल‑परफेक्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

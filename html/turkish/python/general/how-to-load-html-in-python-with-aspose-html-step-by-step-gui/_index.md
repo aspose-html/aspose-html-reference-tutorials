@@ -52,10 +52,6 @@ title: Aspose.HTML ile Python’da HTML nasıl yüklenir – adım adım rehber
 url: /tr/python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose.HTML ile HTML Nasıl Yüklenir – Adım‑Adım Rehber
 
 Eğer bir Python projesinde **how to load html** arıyorsanız, doğru yere geldiniz. Bu öğreticide bir HTML dosyasını python ile okuma, bir HTML belgesi oluşturma ve bir HTML dizesini Aspose.HTML ile kullanılabilir bir nesneye dönüştürme gösterilmektedir. Sonunda, ek bağımlılıklar olmadan yerel dosyaları ve ham işaretlemeyi işleyebilen tam işlevli bir betiğe sahip olacaksınız.
@@ -65,7 +61,7 @@ Python’da HTML ile çalışmak genellikle birden fazla kütüphaneyle uğraşm
 ## Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm yüklü olmalı.
-* `aspose.html` paketi (kurulum: `pip install aspose-html`).
+* `aspose.html` paketi (kurulum: `pip install aspose-html-net`).
 * Bilinen bir dizinde örnek bir HTML dosyası (örn. `index.html`).
 * Python’un import sistemine temel bir aşinalık.
 
@@ -77,7 +73,7 @@ Ek bir üçüncü‑taraf ayrıştırıcıya ihtiyaç yoktur.
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument
@@ -270,8 +266,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java'da HTML Nasıl Yüklenir – Adım‑Adım Rehber](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
 - [Aspose HTML'de JavaScript Nasıl Etkinleştirilir – HTML Yükle & Metin Al](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Aspose.HTML Kullanarak Java'da Dahili CSS ile HTML Belgesi Oluşturma](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

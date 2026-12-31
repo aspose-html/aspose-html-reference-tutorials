@@ -22,10 +22,6 @@ title: 在将HTML转换为PNG时如何设置DPI——完整的Java指南
 url: /zh/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-java-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 HTML 转换为 PNG 时设置 DPI – 完整 Java 指南
 
 是否曾想过 **如何为从 HTML 生成的图像设置 DPI**？也许你正在准备可打印的报告，而默认的 96 DPI 在纸上看起来模糊。好消息是，你不需要寻找晦涩的库——Aspose.HTML 已经帮你完成了大部分工作，只需几行代码即可控制分辨率。在本教程中，我们还将演示如何 **将 HTML 转换为 PNG**、**导出 HTML 为 PNG**，以及如何 **用纯色替换透明背景**。
@@ -182,8 +178,3 @@ Aspose.HTML 会根据 HTML 文件所在位置解析相对 URL。确保所有资�
 ![Diagram showing DPI conversion flow – how to set DPI when converting HTML to PNG](/images/dpi-conversion-diagram.png){: .img-responsive alt="如何在将HTML转换为PNG时设置DPI"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

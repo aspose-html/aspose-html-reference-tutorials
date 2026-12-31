@@ -49,10 +49,6 @@ title: Tạo PDF từ HTML trong Java – Hướng dẫn đầy đủ Aspose.HTM
 url: /vi/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML trong Java – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ tự hỏi làm thế nào **tạo PDF từ HTML** mà không phải vật lộn với việc render CSS lộn xộn hay các dịch vụ web bên thứ ba? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, bạn cần chuyển một báo cáo HTML động thành PDF có thể in được, và làm điều này một cách đáng tin cậy có thể giống như săn bắt một con kỳ lân.  
@@ -227,8 +223,6 @@ Những tinh chỉnh này cho thấy tại sao **convert html to pdf** không ch
 
 Dưới đây là một sơ đồ đơn giản tóm tắt luồng từ tệp HTML đến tệp PDF bằng Aspose.HTML.
 
-![Diagram showing create pdf from html flow](https://example.com/images/html-to-pdf-flow.png "Diagram showing create pdf from html flow")
-
 *Văn bản thay thế hình ảnh:* **Diagram showing create pdf from html flow** – mô tả các bước đọc HTML, xử lý tài nguyên và ghi PDF.
 
 ## Kiểm tra kết quả
@@ -274,8 +268,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

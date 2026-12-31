@@ -23,10 +23,6 @@ title: كيفية تضمين الصور عند تحويل MHTML إلى PDF – �
 url: /ar/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور عند تحويل MHTML إلى PDF – دليل Aspose
 
 هل تساءلت يومًا **عن كيفية تضمين الصور** أثناء تحويل MHTML‑إلى‑PDF وكيف تجعل الملف الناتج خفيفًا؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يزداد حجم ملفات PDF لأن كل مورد—الخطوط، السكريبتات، حتى الأيقونات الصغيرة—يُدمج داخل الملف. الخبر السار؟ مع Aspose.HTML for Java يمكنك إخبار المحول بتضمين **الصور فقط**، مع ترك كل شيء آخر كمرجع خارجي. هذه التغييرة الوحيدة غالبًا ما تقلل حجم PDF بشكل كبير.
@@ -194,8 +190,3 @@ Aspose.HTML يبث المحتوى، لذا يبقى استهلاك الذاكر�
 سواء كنت تبني خدمة تقارير، أو خط أنابيب تحويل بريد إلكتروني إلى PDF، أو مجرد تنظيم صفحات ويب مؤرشفة، فإن التحكم فيما يتم تضمينه هو رافعة أساسية للأداء والتكلفة. جرّبه، عدّل الإعدادات، ودع ملفات PDF تبقى خفيفة قدر الإمكان.
 
 *برمجة سعيدة!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

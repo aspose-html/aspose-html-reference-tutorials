@@ -52,10 +52,6 @@ title: Jak parsovat HTML v Pythonu – Kompletní průvodce
 url: /cs/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak parsovat HTML v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak parsovat HTML** v Python skriptu bez tahání těžkopádného prohlížeče? Nejste sami. Většina z nás potřebuje jen **načíst HTML soubor**, vytáhnout pár titulků a možná získat jeden či dva odkazy ke stažení. V tomto tutoriálu vám přesně ukážu—jak použít malou knihovnu, CSS selektor a příklad XPath contains k **získání hodnot atributu href**.
@@ -232,8 +228,6 @@ Spuštění skriptu poskytne stejný výstup jako dříve, ale nyní je elegantn
 
 ![Diagram průběhu parsování HTML ukazující načtení souboru → CSS selektor → XPath contains → získání atributu href](how-to-parse-html-flow.png "Diagram průběhu parsování HTML")
 
-*Alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ---
 
 ## Závěr
@@ -253,8 +247,3 @@ Jste připraveni na další výzvu? Zkuste rozšířit skript o:
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Jak přidat CSS – Inline CSS do HTML dokumentů v Aspose.HTML pro Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

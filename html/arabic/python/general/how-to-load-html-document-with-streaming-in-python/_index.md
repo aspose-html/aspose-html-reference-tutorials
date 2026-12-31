@@ -58,10 +58,6 @@ title: كيفية تحميل مستند HTML باستخدام البث في با
 url: /ar/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل مستند html باستخدام البث في بايثون
 
 إذا كنت بحاجة إلى **load html document** ملفات بحجم عدة مئات من الميجابايت أو أكثر، فستواجه بسرعة مشاكل في استهلاك الذاكرة. يوضح هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ يستخدم **HTML streaming** للحفاظ على استهلاك الذاكرة منخفضًا مع الاستمرار في إعطائك وصولًا كاملًا إلى محتويات المستند.
@@ -71,7 +67,7 @@ url: /ar/python/general/how-to-load-html-document-with-streaming-in-python/
 ## المتطلبات المسبقة
 
 * تثبيت Python 3.8 أو أحدث.
-* مكتبة `aspose.html` (`pip install aspose-html`) – توفر `HTMLDocument` و `HtmlSaveOptions`.
+* مكتبة `aspose.html` (`pip install aspose-html-net`) – توفر `HTMLDocument` و `HtmlSaveOptions`.
 * دليل يحتوي على ملف HTML كبير تريد العمل معه (مثال: `large.html`).
 
 هذه المتطلبات قليلة، لذا يمكنك التركيز على المنطق الأساسي لتحميل مستند HTML بكفاءة.
@@ -229,8 +225,3 @@ print(f"Memory after save: {process.memory_info().rss / 1024**2:.2f} MB")
 - [تحميل مستند HTML Java – دليل كامل مع XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [كيفية تمكين JavaScript في Aspose HTML – تحميل HTML والحصول على النص](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

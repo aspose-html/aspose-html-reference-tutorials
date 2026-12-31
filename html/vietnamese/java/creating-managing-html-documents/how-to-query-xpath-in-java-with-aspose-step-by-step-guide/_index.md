@@ -25,10 +25,6 @@ title: Cách truy vấn xpath trong Java với Aspose – Hướng dẫn từng 
 url: /vi/java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách truy vấn xpath trong Java với Aspose – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách truy vấn xpath** trong một chương trình Java mà không cần kéo vào một thư viện DOM nặng? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần đọc một tệp HTML java, xác định các phần tử cụ thể, và sau đó đếm liên kết hoặc lặp qua một NodeList java—tất cả trong một cách sạch sẽ, an toàn kiểu.  
@@ -218,8 +214,3 @@ Bạn đã biết **cách truy vấn xpath** trong Java bằng Aspose HTML API, 
 Bước tiếp theo? Hãy thử trích xuất các thuộc tính khác (như `data-id`), chuyển bộ chọn để nhắm tới các phần tử `<section>`, hoặc thử nghiệm các hàm XPath như `position()` để phân trang kết quả. Mẫu này mở rộng từ các đoạn mã nhỏ đến các công cụ web‑scraping đầy đủ.
 
 Có một cách tiếp cận bạn muốn chia sẻ? Để lại bình luận, hoặc fork đoạn mã trên GitHub và gửi pull request. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

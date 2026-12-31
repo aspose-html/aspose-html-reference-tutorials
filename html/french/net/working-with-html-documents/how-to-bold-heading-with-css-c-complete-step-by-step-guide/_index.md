@@ -24,10 +24,6 @@ title: Comment mettre en gras un titre avec CSS et C# – Guide complet étape p
 url: /fr/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment mettre en gras un titre – Guide complet pour CSS & C#
 
 Vous vous êtes déjà demandé **comment mettre en gras un titre** sur une page web sans fouiller dans d'innombrables documents ? Vous n'êtes pas le seul. La plupart des développeurs rencontrent ce problème lorsqu'ils ont besoin d'un ajustement visuel rapide, surtout lorsqu'ils combinent HTML, CSS et un peu de C# pour piloter l'interface.  
@@ -287,8 +283,3 @@ Le gras et l’italique sont des indices visuels, pas sémantiques. Pour les lec
 ## Conclusion
 
 Nous avons couvert tout ce qu’il faut savoir sur **comment mettre en gras un titre** et **comment appliquer l’italique**, ainsi que l’astuce pour **appliquer le gras et l’italique** ensemble et **définir le poids de police du titre** de façon programmatique depuis C#. En utilisant une petite page HTML, un hôte WinForms WebView2 et quelques appels `ExecuteScriptAsync`,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

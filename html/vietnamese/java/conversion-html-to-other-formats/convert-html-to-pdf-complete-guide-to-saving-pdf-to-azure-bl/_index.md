@@ -23,10 +23,6 @@ title: Chuyển đổi HTML sang PDF – Hướng dẫn đầy đủ về việc
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF – Hướng dẫn đầy đủ để lưu PDF vào Azure Blob
 
 Bạn đã bao giờ cần **convert HTML to PDF** và sau đó lưu trực tiếp PDF vào Azure Blob storage chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải rào cản này khi xây dựng các pipeline báo cáo, công cụ tạo hoá đơn, hoặc bộ xuất static‑site. Tin tốt? Với Aspose HTML Cloud, bạn có thể thực hiện chỉ trong vài dòng Java—không cần thư viện PDF cục bộ.
@@ -163,8 +159,6 @@ Nếu kích thước bằng 0, hãy kiểm tra lại đường dẫn HTML nguồ
 
 ---
 
-![chuyển đổi html sang pdf bằng Aspose và Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "chuyển đổi html sang pdf bằng Aspose và Azure Blob")
-
 *Văn bản thay thế hình ảnh:* **chuyển đổi html sang pdf bằng Aspose và Azure Blob**
 
 ---
@@ -176,8 +170,3 @@ Bạn giờ đã có một mẫu hoàn chỉnh, sẵn sàng cho môi trường p
 Tiếp theo bạn muốn làm gì? Hãy thử thay `PdfSaveOptions` bằng `ImageSaveOptions` để tạo PNG thay vì PDF, hoặc kết nối hàm này với trigger Azure Event Grid để mỗi tệp HTML mới đều được chuyển đổi tự động. Khi kết hợp lưu trữ đám mây với chuyển đổi theo yêu cầu, khả năng của bạn là vô hạn.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu bạn gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

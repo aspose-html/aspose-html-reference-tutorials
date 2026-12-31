@@ -23,10 +23,6 @@ title: как сохранить HTML и записать HTML в файл с п
 url: /ru/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как сохранить html и записать html в файл с C#
 
 Когда‑нибудь задавались вопросом **как сохранить html** из строки или объекта DOM, не теряя волосы? Вы не одиноки. Во многих настольных или серверных проектах нам нужно сохранять HTML‑документ, возможно, немного изменить его, а затем передать в другую систему. Хорошая новость? Приведённый ниже фрагмент кода демонстрирует чистый, переиспользуемый способ **записать html в файл**, а также показывает, как превратить тот же markup в PDF.
@@ -241,8 +237,3 @@ htmlDoc.Save("YOUR_DIRECTORY/out.html", new HTMLSaveOptions());
 Попробуйте, и у вас будет надёжная база для любой автоматизации документооборота. Есть вопросы или сложный краевой случай? Оставляйте комментарий — happy coding!  
 
 ![как сохранить html иллюстрация](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

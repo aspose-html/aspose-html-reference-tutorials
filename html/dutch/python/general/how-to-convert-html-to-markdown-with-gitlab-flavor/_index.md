@@ -54,10 +54,6 @@ title: Hoe HTML naar markdown te converteren met GitLab-smaak
 url: /nl/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML naar markdown converteren met GitLab-smaak
 
 Als je **HTML naar markdown wilt converteren**, leidt deze gids je door een volledige Python‑oplossing met de Aspose.HTML‑bibliotheek. We laten ook zien **hoe je links uit HTML kunt extraheren** en een **GitLab‑geflavorde markdown**‑bestand in één stap kunt genereren.
@@ -75,7 +71,7 @@ Aan het einde van deze tutorial kun je een één‑regelige script uitvoeren dat
 | Vereiste | Reden |
 |----------|-------|
 | Python ≥ 3.8 | Vereist voor het Aspose.HTML Python‑pakket. |
-| `aspose.html` package | Biedt `HTMLDocument`, `MarkdownSaveOptions` en `Converter`. Installeer met `pip install aspose-html`. |
+| `aspose.html` package | Biedt `HTMLDocument`, `MarkdownSaveOptions` en `Converter`. Installeer met `pip install aspose-html-net`. |
 | Een HTML‑bronbestand (bijv. `article.html`) | Het bestand dat je wilt converteren. |
 | Schrijfrechten voor de doelmap | Het script maakt `article.md` aan. |
 
@@ -84,7 +80,7 @@ Aan het einde van deze tutorial kun je een één‑regelige script uitvoeren dat
 ## Installeer het Aspose.HTML Python‑pakket
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Het pakket bevat de native binaries voor Windows, macOS en Linux, dus er zijn geen extra systeem‑bibliotheken nodig.
@@ -244,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML naar Markdown converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown naar HTML converteren – Java‑gids met PDF‑output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

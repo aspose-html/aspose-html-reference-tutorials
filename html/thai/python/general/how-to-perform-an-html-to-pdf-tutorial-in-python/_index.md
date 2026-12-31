@@ -48,10 +48,6 @@ title: วิธีทำการสอนแปลง HTML เป็น PDF �
 url: /th/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ tutorial html to pdf ด้วย Python
 
 หากคุณต้องการ **html to pdf tutorial** คู่มือนี้จะแสดงวิธี **save html as pdf**, **convert html to pdf**, และ **export html to pdf** ด้วย Python คุณยังจะได้เรียนรู้วิธีกำหนดค่า **resource handling pdf** เพื่อให้การแปลงทำได้อย่างรวดเร็วและเชื่อถือได้
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF in Java – Set PDF Page Size, Resolution, and Save HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML to PDF Tutorial: Convert Web Pages to PDF with Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Convert HTML to PDF in Java in One Line](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: संसाधन गहराई को संसाधन हैंड
 url: /hi/python/general/how-to-limit-resource-depth-with-resource-handling-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संसाधन हैंडलिंग विकल्पों के साथ संसाधन गहराई को सीमित कैसे करें
 
 यदि आपको बड़े HTML फ़ाइल को प्रोसेस करते समय **संसाधन गहराई को सीमित** करने की आवश्यकता है, तो यह गाइड आपको ठीक‑ठीक बताता है कि इसे कैसे करें। ट्यूटोरियल के अंत तक आप यह भी जानेंगे कि **संसाधन हैंडलिंग लागू** कैसे करें ताकि सहेजने का ऑपरेशन गहराई सीमा का सम्मान करे और अनियंत्रित प्रोसेसिंग से बचे।
@@ -187,8 +183,3 @@ else:
 - [Aspose.HTML Python में max_handling_depth सेट करने का तरीका – पूर्ण गाइड](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
 - [Python में संसाधन हैंडलिंग विकल्प बनाएं और HTML दस्तावेज़ लोड करें](/html/english/python/general/create-resource-handling-options-and-load-an-html-document-i/)
 - [नियंत्रित गहराई के साथ HTML सहेजने का तरीका – चरण‑दर‑चरण Python गाइड](/html/english/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

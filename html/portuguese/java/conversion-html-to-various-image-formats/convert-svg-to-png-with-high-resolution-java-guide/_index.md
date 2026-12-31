@@ -22,10 +22,6 @@ title: Converter SVG para PNG com alta resolução – Guia Java
 url: /pt/java/conversion-html-to-various-image-formats/convert-svg-to-png-with-high-resolution-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter SVG para PNG – Tutorial Java de Alta Resolução
 
 Já precisou **converter SVG para PNG** mas a saída ficou borrada ou o fundo ficou transparente? Você não está sozinho. Em muitas web‑apps e ferramentas de relatório o PNG precisa ser nítido em 300 DPI e ter um fundo branco sólido, caso contrário a imagem parece desbotada em mídia impressa.  
@@ -179,8 +175,3 @@ Cobremos tudo o que você precisa para **converter SVG para PNG**, **substituir 
 Em seguida, você pode explorar **salvar SVG como PNG** com diferentes profundidades de cor, ou **renderizar SVG como PNG** dentro de um endpoint REST Spring Boot para geração de imagens sob demanda. Ambos os cenários reutilizam o mesmo padrão `ImageSaveOptions`, então você já está preparado para essas extensões.
 
 Tem perguntas sobre dimensionamento, desempenho ou integração com outras bibliotecas de imagem? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

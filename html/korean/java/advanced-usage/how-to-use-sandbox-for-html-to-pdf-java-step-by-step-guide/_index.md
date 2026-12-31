@@ -58,10 +58,6 @@ title: sandbox 단계별로 HTML Java에서 PDF 만들기
 url: /ko/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 샌드박스를 사용한 HTML Java에서 PDF 생성 단계별 가이드
 
 HTML 페이지를 Java로 PDF로 변환할 때 **샌드박스를 어떻게 사용하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—HTML이 스크립트나 특정 브라우저 지문에 의존할 경우, 변환 결과가 원본과 전혀 다르게 나오는 경우가 많습니다.  
@@ -263,11 +259,6 @@ A: 예, 프로덕션 배포에는 유효한 Aspose.HTML 라이선스가 필요�
 **테스트 환경:** Aspose.HTML for Java 4.0  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.converters.*;
@@ -348,11 +339,3 @@ public class SandboxExample {
 - [HTML을 PDF(Java)로 변환 – Aspose.HTML 환경 구성](/html/java/configuring-environment/)
 - [Aspose HTML 샌드박스 완전 가이드 (Java)](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [샌드박스 사용, 사용자 에이전트 설정, 뷰포트 크기 가져오기](/html/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /vi/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích thước trang PDF tùy chỉnh: Đặt tùy chọn lưu PDF cho EPUB sang PDF
 
 ## Giới thiệu
@@ -197,19 +193,12 @@ A: Bạn có thể tìm câu trả lời và nhận hỗ trợ trên [diễn đ�
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.HTML for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-30  
+**Kiểm tra với:** Aspose.HTML for Java 24.11 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Điều chỉnh kích thước trang PDF với Aspose.HTML cho Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Cách chuyển đổi EPUB sang PDF bằng Java – Sử dụng Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Chuyển đổi EPUB sang PDF và hình ảnh với Aspose.HTML cho Java](/html/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

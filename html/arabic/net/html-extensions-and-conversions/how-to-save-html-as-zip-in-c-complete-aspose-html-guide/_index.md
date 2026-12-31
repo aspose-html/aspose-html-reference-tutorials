@@ -23,10 +23,6 @@ title: كيفية حفظ HTML كملف ZIP في C# – دليل Aspose.HTML ال
 url: /ar/net/html-extensions-and-conversions/how-to-save-html-as-zip-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML كملف ZIP في C# – دليل Aspose.HTML الكامل
 
 هل تساءلت يومًا **كيفية حفظ html كملف zip** دون كتابة مجموعة من الملفات المؤقتة على القرص؟ لست وحدك. يحتاج العديد من المطورين إلى تجميع صفحة HTML مع صورها وملفات CSS أو JavaScript في أرشيف واحد — خاصة عند إرسال رسائل بريد إلكتروني أو توفير نقطة تنزيل.  
@@ -251,8 +247,4 @@ class Program
             string htmlFileName = "document.html";
             ZipArchiveEntry htmlEntry = zip.CreateEntry(htmlFileName, CompressionLevel.Optimal);
             using (Stream htmlStream =
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

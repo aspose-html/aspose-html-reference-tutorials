@@ -24,10 +24,6 @@ title: HTML belgesi oluştur ve zip olarak kaydet – Tam C# Rehberi
 url: /tr/net/html-extensions-and-conversions/create-html-document-and-save-as-zip-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML belgesi oluşturun ve zip olarak kaydedin – Tam C# Kılavuzu
 
 Hiç **HTML belgesi** oluşturup anında bir ZIP dosyasına paketlemek zorunda kaldınız mı? Belki kendine özgü bir HTML paketi üreten bir raporlama servisi geliştiriyorsunuzdur, ya da oluşturulan sayfayı görselleri, CSS’i ve fontlarıyla birlikte arşivlemek istiyorsunuzdur. Hangi senaryo olursa olsun, doğru yerdesiniz.
@@ -216,8 +212,3 @@ Artık **HTML belgesi oluşturma**, **html’i zip’e dönüştürme** ve **htm
 Bir sonraki adıma hazır mısınız? Boş `MemoryStream` yerine gerçek görseller ekleyin, CSS’i bir CDN’den çekin ya da fontları gömün. Aynı desen, daha büyük raporlar, e‑posta şablonları veya kendine özgü HTML paketlerinin değerli olduğu her senaryo için geçerlidir.
 
 İyi kodlamalar, ZIP’leriniz her zaman düzenli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

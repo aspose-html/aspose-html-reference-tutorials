@@ -16,10 +16,6 @@ url: /ru/java/converting-html-to-various-image-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PNG из HTML и конвертировать HTML в BMP, GIF, JPG
 
 Если вам нужно **create png from html** или генерировать другие растровые изображения, такие как BMP, GIF или JPG, вы попали в нужное место. Это руководство проведёт вас через процесс конвертации HTML‑документов в высококачественные файлы изображений с помощью Aspose.HTML for Java, объясняя, зачем это нужно, что требуется заранее и как выполнить каждый шаг конвертации.
@@ -98,10 +94,3 @@ A: Постоянная лицензия с возможными договор�
 **Автор:** Aspose  
 ### [Преобразование HTML в PNG и JPEG](./html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/)
 Конвертируйте HTML-файлы в PNG и JPEG с помощью Aspose.HTML для Java. Пошаговое руководство для быстрого результата.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

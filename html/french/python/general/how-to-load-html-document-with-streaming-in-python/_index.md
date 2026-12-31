@@ -59,10 +59,6 @@ title: Comment charger un document HTML en streaming avec Python
 url: /fr/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment charger un document HTML avec streaming en Python
 
 Si vous devez **charger des fichiers de document html** qui font plusieurs centaines de mégaoctets ou plus, vous rencontrerez rapidement des problèmes d’utilisation de la mémoire. Ce guide vous montre une solution complète, prête à l’emploi, qui utilise le **streaming HTML** pour maintenir une faible consommation de mémoire tout en vous donnant un accès complet au contenu du document.
@@ -74,7 +70,7 @@ Vous apprendrez à configurer `HtmlSaveOptions`, activer le streaming et enregis
 Avant de commencer, assurez‑vous d’avoir :
 
 * Python 3.8 ou une version plus récente installé.
-* La bibliothèque `aspose.html` (`pip install aspose-html`) – elle fournit `HTMLDocument` et `HtmlSaveOptions`.
+* La bibliothèque `aspose.html` (`pip install aspose-html-net`) – elle fournit `HTMLDocument` et `HtmlSaveOptions`.
 * Un répertoire contenant le gros fichier HTML avec lequel vous souhaitez travailler (par ex., `large.html`).
 
 Ces exigences sont minimales, vous permettant de vous concentrer sur la logique principale du chargement efficace d’un document HTML.
@@ -227,14 +223,8 @@ Bon codage, et profitez de cette méthode économique en mémoire pour **load ht
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

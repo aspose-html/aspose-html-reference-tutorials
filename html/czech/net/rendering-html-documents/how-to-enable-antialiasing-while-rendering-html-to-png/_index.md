@@ -51,10 +51,6 @@ title: Jak povolit antialiasing při renderování HTML do PNG
 url: /cs/net/rendering-html-documents/how-to-enable-antialiasing-while-rendering-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit antialiasing při renderování HTML do PNG
 
 Pokud potřebujete **jak povolit antialiasing** při převodu webových stránek na bitmapové soubory, tento návod vám ukáže přesné kroky. Na konci tutoriálu budete schopni **renderovat HTML do PNG**, použít tučné a kurzívní styly písma a vytvořit vysoce kvalitní obrázek z libovolného HTML dokumentu.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která navazu
 - [Jak renderovat HTML do PNG s Aspose – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Jak renderovat HTML do PNG – Kompletní krok‑za‑krokem průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [Jak nastavit DPI při převodu HTML do PNG – Kompletní průvodce](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

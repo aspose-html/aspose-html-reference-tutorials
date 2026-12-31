@@ -45,10 +45,6 @@ title: Hogyan konvertáljunk HTML sablont eredményfájlba Java-ban
 url: /hu/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML sablont eredményfájlra Java-ban
 
 Ha **HTML sablont** szeretnél **végleges HTML fájlra** konvertálni, ez az útmutató megmutatja, hogyan teheted. Végigvezetünk a JSON adatforrás betöltésén, a sablonhoz való csatolásán, és a **HTML generálásán a sablonból** néhány Java sor segítségével.
@@ -278,7 +274,6 @@ Most már szilárd alapod van a **HTML sablon konvertálás** feladatokhoz Java�
 
 ---
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
@@ -286,8 +281,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML dokumentum létrehozása Java‑val – JSON lekérése és tartalom generálása](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [HTML konvertálása PDF‑re Java‑val – Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML konvertálása String‑gé Aspose.HTML for Java‑val](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

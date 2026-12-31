@@ -33,10 +33,6 @@ title: تعيين مسار الترخيص aspose.html في بايثون – دل
 url: /ar/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مسار الترخيص aspose.html في بايثون – دليل كامل
 
 إذا كنت بحاجة إلى **set license path aspose.html** لمشروع بايثون الخاص بك، يوضح لك هذا الدليل بالضبط كيفية تحميل ملف ترخيص Aspose.HTML. ستتجنب قيود وضع التقييم وتفتح مجموعة الميزات الكاملة لـ **Aspose.HTML Python** SDK.
@@ -59,7 +55,7 @@ url: /ar/python/general/set-license-path-aspose-html-in-python-complete-guide/
 يتم توزيع SDK عبر PyPI. نفّذ الأمر التالي في الطرفية أو موجه الأوامر:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 الأمر يجلب أحدث نسخة من **Aspose HTML SDK**، والتي تتضمن فئة `License` المستخدمة لاحقًا في البرنامج التعليمي.
@@ -181,7 +177,6 @@ License applied successfully – Aspose.HTML is fully functional.
 
 ![set license path aspose.html example diagram](license_path_diagram.png)
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -189,8 +184,3 @@ License applied successfully – Aspose.HTML is fully functional.
 - [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [استخدام Aspose.HTML لتطبيق ترخيص مدفوع في .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [تطبيق ترخيص مدفوع في .NET مع Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

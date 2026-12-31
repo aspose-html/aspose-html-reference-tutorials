@@ -25,10 +25,6 @@ title: HTML को PDF में रेंडर करें और ज़ि�
 url: /hi/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF में रेंडर करें और ज़िप करें – पूर्ण C# गाइड
 
 क्या आपको कभी **HTML को PDF में रेंडर** करने की ज़रूरत पड़ी है और फिर फ़ाइल को क्लाइंट को एक ही आर्काइव के रूप में भेजना था? शायद आप एक रिपोर्टिंग सर्विस बना रहे हैं जो लाइव वेबपेज को खींचती है, उसे PDF में बदलती है, और आसान डाउनलोड के लिए परिणाम को ज़िप में स्टोर करती है। इस ट्यूटोरियल में हम ठीक यही करेंगे—एक रिमोट वेब पेज को PDF में रेंडर करेंगे, फिर **PDF को ज़िप में कॉम्प्रेस** करेंगे बिना डिस्क को छुए।
@@ -226,8 +222,3 @@ class Program
 ## Wrapping Up
 
 हमने आपको दिखाया कि कैसे **HTML को PDF में रेंडर करें**, **URL को PDF में बदलें**, **वेबसाइट से PDF जेनरेट करें**, और अंत में **PDF फ़ाइल को ज़िप करें**—सभी एक साफ़, इन‑मेमोरी वर्कफ़्लो में।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

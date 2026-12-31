@@ -34,10 +34,6 @@ title: Hoe HTML opslaan als ZIP met Aspose.HTML in C#
 url: /nl/net/html-extensions-and-conversions/how-to-save-html-as-zip-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als ZIP met Aspose.HTML in C#
 
 Als je **HTML als ZIP wilt opslaan** in een .NET‑applicatie, leidt deze gids je door een complete, in‑memory‑oplossing met Aspose.HTML. Of je nu een web‑naar‑PDF‑service bouwt, e‑mail‑templates archiveert, of statische assets voorbereidt voor download, je ziet precies hoe je **HTML naar ZIP kunt converteren** zonder tijdelijke bestanden naar schijf te schrijven.
@@ -224,8 +220,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Save HTML in C# – Custom Resource Handlers & ZIP](/html/english/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Zip HTML in C# – Complete Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

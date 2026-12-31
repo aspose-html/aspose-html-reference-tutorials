@@ -51,10 +51,6 @@ title: HTML konvertálása PDF‑be Java‑ban – Teljes, magas minőségű út
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-high-quality-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF‑re Java‑ban – Teljes, magas minőségű útmutató
 
 Valaha is szükséged volt **HTML PDF‑re konvertálásra**, de aggódtál, hogy az eredmény homályos lesz vagy hiányozni fog egy betűtípus? Nem vagy egyedül. Akár egy webes jelentést nyomtatható számlává alakítasz, akár egy blogbejegyzést archiválsz megfelelőség miatt, egy éles, professzionális PDF nagyon fontos.
@@ -233,8 +229,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Hogyan használjuk az Aspose.HTML‑t betűtípusok konfigurálásához HTML‑PDF konvertáláshoz Java‑ban](/html/english/java/configuring-environment/configure-fonts/)
 - [PDF létrehozása HTML‑ből – Felhasználói stíluslap beállítása az Aspose.HTML for Java‑ban](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

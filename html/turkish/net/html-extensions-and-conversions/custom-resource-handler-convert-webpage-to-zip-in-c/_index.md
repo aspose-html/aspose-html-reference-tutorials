@@ -25,10 +25,6 @@ title: özel kaynak işleyicisi – C#'ta Web Sayfasını ZIP'e Dönüştür
 url: /tr/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # özel kaynak işleyicisi – Web Sayfasını ZIP'e Dönüştürme C# ile
 
 Canlı bir sayfayı alıp tüm varlıkları tek bir ZIP dosyasına koymak için **özel bir kaynak işleyicisine** ihtiyaç duydunuz mu? Evet, bu senaryo, bir pazarlama açılış sayfasını arşivlemek ya da bir yardım makalesinin çevrim dışı kopyasını göndermek istediğimizde sıkça karşımıza çıkar. İyi haber? Aspose.HTML ile sadece birkaç C# satırıyla **URL'yi zip'e dönüştürebilir**siniz—harici araçlar, manuel zipleme yok.
@@ -271,8 +267,3 @@ class Program
 ## Sonuç
 
 Bir **custom resource handler** ile herhangi bir canlı URL'yi düzenli bir ZIP paketine dönüştürebileceğimizi gösterdik—temelde birkaç satır C# ile oluşturulmuş bir **download webpage zip** aracına dönüştürdük. Yaklaşım şu şekildedir:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

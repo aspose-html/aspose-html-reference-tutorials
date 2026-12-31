@@ -20,10 +20,6 @@ title: カスタムリソースハンドラを使用してC#でHTMLを保存す�
 url: /ja/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタムリソースハンドラを使用して HTML を保存する方法
 
 文字列から直接 **HTML を保存する方法** を知りたくありませんか？ディスクに書き込むことなくレポートをその場で生成したり、ブラウザへストリーム配信したりしたい開発者は多いです。Aspose.HTML を使えばこのプロセスはとても簡単になり、さらにカスタムリソースハンドラで独自の保存ロジックを組み込むこともできます。
@@ -231,8 +227,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **エンコーディングを変更できるか？**  
   はい。`saveOptions.Encoding = Encoding.UTF8`（または任意のエンコーディング）を設定してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

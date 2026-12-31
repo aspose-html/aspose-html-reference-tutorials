@@ -22,10 +22,6 @@ title: إلحاق عنصر فرعي بالـ body في جافا – دليل Asp
 url: /ar/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلحاق عنصر فرعي إلى body في Java – دليل Aspose.HTML الكامل
 
 هل احتجت يومًا إلى **append child to body** لملف HTML أثناء العمل بـ Java، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يرغبون في **add paragraph to html** بشكل فوري، خاصةً عند التعامل مع قوالب البريد الإلكتروني أو صفحات الويب الديناميكية.
@@ -140,8 +136,6 @@ HTML edited and saved.
 
 لاحظ الفقرة الجديدة `<p>` قبل وسم الإغلاق `</body>` – هذا هو تأثير **append child to body** الذي سعى لتحقيقه.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *نص بديل للصورة: **append child to body** توضيح*
 
 ## أسئلة شائعة ومشكلات محتملة
@@ -186,8 +180,3 @@ Aspose.HTML يقدم أيضًا واجهات برمجة تطبيقات تدفق 
 إذا تابعت معنا، فأنت الآن تمتلك أساسًا قويًا لتوليد HTML ديناميكي في Java. لا تتردد في تعديل المثال، دمجه مع مكتبات أخرى، أو إدماجه في خدمة ويب أكبر. السماء هي الحد.
 
 برمجة سعيدة، ولتكن عمليات تعديل DOM لديك دائمًا سلسة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: NodeList をイテレートする Java – HTML を読み込んで画像 
 url: /ja/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate NodeList Java – Read HTML & Get Image src
 
 HTML ページから画像 URL を取得するために **iterate nodelist java** が必要だったことはありませんか？同じ壁にぶつかる Java 開発者は多いです。良いニュースは、数行の Aspose.HTML コードで HTML ドキュメントを読み込み、解析し、すべての `<img>` `src` 属性を瞬時に抽出できることです。
@@ -51,8 +47,6 @@ HTML ページから画像 URL を取得するために **iterate nodelist java*
 - IDE またはテキストエディタ（IntelliJ IDEA、VS Code、Eclipse など）お好みで
 
 以上です。余計なパーサーや Selenium は不要、純粋な Java と Aspose.HTML だけで完結します。
-
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
 
 *画像の代替テキスト: iterate nodelist java の例*
 
@@ -219,8 +213,3 @@ htmlDoc.getOptions().setEnableCss(false);
 ぜひ試してみてください。リンクが欲しければ XPath を `//a/@href` に変えるだけ、ライブページを対象にしたい場合は事前に HTML を取得すれば OKです。パターンは変わらず、応用範囲はほぼ無限です。
 
 質問や改善案があればコメントで教えてください。楽しいコーディングを！ NodeList のイテレーションを存分に活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

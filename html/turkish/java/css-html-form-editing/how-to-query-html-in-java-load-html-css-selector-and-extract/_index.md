@@ -24,10 +24,6 @@ title: Java'da HTML sorgulama – HTML yükleme, CSS seçici ve başlıkları ç
 url: /tr/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Sorgulama – Tam Özellikli Eğitim
 
 Düz Java kullanarak yerel bir dosyadan **how to query html** sorgulamayı hiç merak ettiniz mi? Belki bir fiyat izleyici, içerik kazıyıcı geliştiriyorsunuz ya da sadece bir e‑kitaptan bölüm başlıklarını çekmeniz gerekiyor. Benim deneyimime göre en büyük engel kütüphane değil; doğru yükleme, seçim ve veri çıkarma kombinasyonunu bulmak, saçınızı yolmak kadar zor olabiliyor.  
@@ -181,10 +177,6 @@ Sayılar sıfır ise, seçici sözdiziminizi ve gerçek HTML içeriğini tekrar 
 
 ## Bonus: Görsel Genel Bakış (Resim)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
-*Alt metin, birincil anahtar kelimeyi içerir ve SEO için resim açıklaması sağlar.*
-
 ---
 
 ## Sonuç
@@ -200,8 +192,3 @@ Bu rehberi beğendiyseniz bir sonraki adımları deneyin:
 * **Combine with Selenium** for dynamic pages that need JavaScript execution.
 
 Kodlamaktan keyif alın, HTML sorgularınız her zaman ihtiyacınız olan veriyi getirsin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Создание PDF из HTML в Java — однострочный пр�
 url: /ru/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML в Java – пример кода в одну строку
 
 Когда‑нибудь вам нужно было **convert HTML to PDF**, но API казался слишком тяжёлым? Вы не одиноки. Во многих проектах — например, счета, отчёты или снимки статических сайтов — самый быстрый способ получить PDF — передать HTML библиотеке и позволить ей выполнить тяжёлую работу.  
@@ -176,8 +172,6 @@ PdfConversionResult result = Converter.convertHTML(htmlSource, "output.pdf", opt
 
 ## Визуальное резюме
 
-![диаграмма рабочего процесса конвертации html в pdf](placeholder.png){alt="диаграмма рабочего процесса конвертации html в pdf"}
-
 [диаграмма рабочего процесса конвертации html в pdf](placeholder.png)
 
 Диаграмма выше (alt‑текст включает основной ключевой запрос) иллюстрирует простой поток: **HTML source → Aspose HTML converter → PDF output + page count**.
@@ -284,10 +278,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [Конвертация HTML в PDF Java — настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Установка размера страницы PDF с помощью полного руководства Aspose Html Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Как конвертировать Html в Pdf с помощью асинхронного руководства Aspose Html Java](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

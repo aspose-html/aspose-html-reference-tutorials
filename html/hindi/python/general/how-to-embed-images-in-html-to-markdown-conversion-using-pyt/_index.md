@@ -59,10 +59,6 @@ title: Python का उपयोग करके HTML से Markdown रूप
 url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को Markdown में बदलते समय Python का उपयोग करके छवियों को एम्बेड कैसे करें
 
 यदि आपको HTML फ़ाइल को Markdown में बदलते समय **छवियों को एम्बेड करने** की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तुरंत चलाने योग्य समाधान देता है। Aspose.HTML for Python का उपयोग करके आप HTML को Markdown में बदल सकते हैं, प्रत्येक छवि को Base64 स्ट्रिंग के रूप में एम्बेड कर सकते हैं, और एक ही कॉल से परिणाम सहेज सकते हैं।
@@ -71,12 +67,10 @@ url: /hi/python/general/how-to-embed-images-in-html-to-markdown-conversion-using
 
 > **आवश्यकताएँ**  
 > • Python 3.8+ स्थापित  
-> • `aspose.html` पैकेज (`pip install aspose-html`)  
+> • `aspose.html` पैकेज (`pip install aspose-html-net`)  
 > • एक स्थानीय HTML फ़ाइल (`sample.html`) जिसमें कम से कम एक `<img>` टैग हो  
 
 इस गाइड के अंत तक आप एक स्क्रिप्ट चला सकेंगे जो `embedded_images.md` उत्पन्न करती है, एक Markdown फ़ाइल जिसमें प्रत्येक छवि पहले से ही Base64 डेटा URI के रूप में एम्बेड की गई है।
-
-![HTML को Markdown में बदलते समय Python का उपयोग करके छवियों को एम्बेड करने का तरीका](https://example.com/placeholder-image.png){.align-center width=600 alt="स्क्रीनशॉट जो दिखाता है कि HTML को Markdown में बदलते समय Python का उपयोग करके छवियों को कैसे एम्बेड किया जाए"}
 
 ## HTML को Markdown में बदलते समय छवियों को एम्बेड करने का तरीका
 
@@ -240,8 +234,3 @@ Aspose.HTML द्वारा समर्थित अन्य भाषा�
 - [HTML को GIF के रूप में सहेजने का तरीका Aspose.HTML for Java के साथ](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [Aspose.HTML for Java का उपयोग करके HTML को JPEG में बदलने का तरीका](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Aspose.HTML for Java के साथ HTML को PDF में बदलने का तरीका – Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

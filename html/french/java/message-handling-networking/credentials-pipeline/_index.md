@@ -77,10 +77,6 @@ url: /fr/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment gérer les informations d’identification dans Aspose.HTML pour Java
 
 ## Introduction
@@ -198,11 +194,3 @@ Vous savez maintenant **comment gérer les informations d’identification** dan
 - [Load HTML Documents with Credentials in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Load HTML Documents Asynchronously in .NET with Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

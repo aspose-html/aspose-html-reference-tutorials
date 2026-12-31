@@ -41,10 +41,6 @@ title: How to Resize SVG in Python – Step‑by‑Step Guide
 url: /python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Resize SVG in Python – Complete Tutorial
 
 Ever wondered **how to resize SVG** without opening a graphics editor? Maybe you have a logo that needs to be 200 px wide for a web banner, or you’re prepping dozens of icons for a mobile app. The good news? You can do it all in Python—no Photoshop, no Inkscape UI, just a few lines of code.
@@ -235,17 +231,10 @@ Give it a spin: try different widths, experiment with height‑only resizing, or
 
 Got questions about handling gradients, embedded fonts, or integrating this into a Flask app? Drop a comment, and we’ll explore those corners together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

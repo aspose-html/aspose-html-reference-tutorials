@@ -23,10 +23,6 @@ title: DOCX को PNG/JPG में बदलते समय एंटीए�
 url: /hi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX को PNG/JPG में बदलते समय एंटीएलियासिंग कैसे सक्षम करें
 
 क्या आपने कभी **एंटीएलियासिंग को सक्षम करने** के बारे में सोचा है ताकि आपके परिवर्तित DOCX चित्र स्पष्ट दिखें, किनारे खुरदुरे न हों? आप अकेले नहीं हैं। कई डेवलपर्स को Word दस्तावेज़ को PNG या JPG में बदलते समय रेखाओं और टेक्स्ट के किनारे धुंधले मिलते हैं। अच्छी खबर? कुछ ही C# लाइनों से आप इस खुरदुरे आउटपुट को पिक्सेल‑परफेक्ट ग्राफ़िक्स में बदल सकते हैं—बिना किसी थर्ड‑पार्टी इमेज एडिटर के।
@@ -252,8 +248,3 @@ class Program
 ## निष्कर्ष
 
 हमने **DOCX को PNG या JPG में बदलते समय एंटीएलियासिंग को कैसे सक्षम करें** को कवर किया, **convert docx to png**, **convert docx to jpg**, और यहाँ तक कि **how to render docx** के कस्टम चरणों को भी समझा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Cách Lưu HTML trong C# – Hướng Dẫn Toàn Diện Sử Dụng Trì
 url: /vi/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML trong C# – Hướng Dẫn Đầy Đủ Sử Dụng Trình Xử Lý Tài Nguyên Tùy Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách lưu HTML** mà không cần chạm tới hệ thống tệp chưa? Có thể bạn đang xây dựng một dịch vụ cloud‑native cần tạo trang HTML ngay lập tức, nén lại, hoặc gửi trực tiếp về cho client. Trong trường hợp đó, cách tiếp cận chỉ dùng bộ nhớ là chính xác những gì bạn cần.  
@@ -259,8 +255,3 @@ Cách tiếp cận này nhẹ, thân thiện với test, và hoàn hảo cho ki�
 - Stream kết quả trực tiếp tới phản hồi HTTP trong ASP.NET Core.
 
 Hãy thử, tùy chỉnh trình xử lý cho phù hợp với nhu cầu, và để phép thuật trong bộ nhớ đơn giản hoá pipeline xử lý HTML của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

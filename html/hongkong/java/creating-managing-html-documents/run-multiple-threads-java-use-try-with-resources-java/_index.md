@@ -19,10 +19,6 @@ title: 執行多執行緒 Java – 使用 try-with-resources Java
 url: /zh-hant/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中執行多執行緒 – 使用 try‑with‑resources
 
 有沒有想過如何在 **run multiple threads java** 時不互相干擾？你並不是唯一有此疑問的人——大多數開發者在嘗試在執行緒間共享可變物件時，都會碰到同樣的障礙。好消息是，有一種乾淨、現代的做法可以解決，而它就從 `try‑with‑resources` 陳述式開始。
@@ -247,8 +243,3 @@ executor.awaitTermination(1, TimeUnit.MINUTES);
 - 為不穩定的 I/O 加入更完善的錯誤處理或重試機制。
 
 試著執行、調整工作者數量，觀察主控台輸出保持有序——不
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

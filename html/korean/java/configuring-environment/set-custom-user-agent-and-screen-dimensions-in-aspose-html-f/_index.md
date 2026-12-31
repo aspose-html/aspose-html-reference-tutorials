@@ -36,10 +36,6 @@ title: Aspose.HTML for Java에서 사용자 정의 사용자 에이전트와 화
 url: /ko/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java에서 사용자 지정 User Agent와 화면 크기 설정하기
 
 HTML을 Aspose.HTML for Java로 렌더링할 때 **사용자 지정 User Agent**를 설정해야 하는 경우, 이 가이드는 정확한 방법을 보여줍니다. 샌드박스를 구성하면 **가상 화면 크기**를 설정할 수 있어 레이아웃이 실제 브라우저 뷰포트와 일치하도록 할 수 있습니다.
@@ -177,17 +173,10 @@ public class SandboxDemo {
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배울 내용
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [Java에서 고 DPI 렌더링 – 사용자 지정 User Agent로 웹페이지 스크린샷 캡처](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [HTML 로드, 디바이스 DPI 설정 및 배경 색상 읽기](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [HTML 파일 Java 생성 및 네트워크 서비스 설정 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

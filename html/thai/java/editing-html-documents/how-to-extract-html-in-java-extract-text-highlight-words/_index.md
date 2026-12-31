@@ -21,10 +21,6 @@ title: วิธีดึง HTML ใน Java – ดึงข้อความ
 url: /th/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึง HTML ใน Java – ดึงข้อความและไฮไลท์คำ
 
 เคยสงสัย **how to extract html** จากไฟล์ขนาดใหญ่โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น เมื่อคุณต้องการดึงข้อความธรรมดาจากหน้าที่ระบุ, ทำเครื่องหมายทุกครั้งที่พบคำ, แล้วบันทึกเวอร์ชันที่ไฮไลท์ กระบวนการนี้อาจรู้สึกเหมือนการเล่นมีดหลายเล่ม  
@@ -43,8 +39,6 @@ url: /th/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 ข้อกำหนดเบื้องต้น? เพียง JDK รุ่นใหม่ (8 หรือใหม่กว่า) และไลบรารี Aspose.HTML for Java บน classpath ของคุณ หากคุณยังไม่เคยใช้ Aspose มาก่อน ให้คิดว่าเป็นมีดสวิสสำหรับการจัดการ HTML—เร็ว, น่าเชื่อถือ, และมีเอกสารครบถ้วน
 
 ---
-
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
 
 *Image alt text: ตัวอย่างการดึง html แสดงขั้นตอนการทำงานตั้งแต่การโหลดจนถึงการบันทึก.*
 
@@ -201,8 +195,3 @@ public class TextDemo {
 เราได้ครอบคลุม **how to extract html** ด้วย Aspose.HTML for Java, แสดงวิธี **extract text from html**, สาธิตวิธี **highlight word in html** อย่างสะอาด, และอธิบาย **how to search html** สำหรับคำใดก็ได้ ตัวอย่างเต็มเชื่อมทุกขั้นตอนเข้าด้วยกัน เพื่อให้คุณคัดลอก, วาง, และรันได้ทันที
 
 ขั้นตอนต่อไป? ลองสลับสีแดง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

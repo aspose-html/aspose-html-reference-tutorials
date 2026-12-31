@@ -58,10 +58,6 @@ title: Aspose.HTML와 함께 C#에서 HtmlSaveOptions 사용 방법
 url: /ko/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.HTML에서 HtmlSaveOptions 사용 방법
 
 Aspose.HTML가 HTML 문서를 저장하는 방식을 제어해야 한다면, **HtmlSaveOptions 사용 방법을 배우는 것이 필수**입니다. 이 튜토리얼에서는 문서를 저장할 때 굵은 글씨와 기울임꼴 웹 폰트 스타일을 활성화하도록 HtmlSaveOptions를 사용하는 방법을 단계별로 보여줍니다.
@@ -303,8 +299,3 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 - [Aspose.Html으로 HTML 저장하기 – 완전한 C# 가이드](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [C#에서 Aspose를 사용해 HTML을 PNG로 렌더링하는 방법](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하기 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

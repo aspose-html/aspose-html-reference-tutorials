@@ -53,10 +53,6 @@ tags:
 title: How to retrieve Aspose.HTML library version in Java – quick guide
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get library version in Java – quick guide to show library version
 
 Ever needed to **get library version** while debugging a Java app and weren’t sure where to look? You’re not alone; many developers hit that wall when the build feels “mystery‑boxed”. The good news is that retrieving the version is a piece of cake—just a single call, and you can **show library version** right in your console. In this guide we’ll also cover how to **print library version java** for Aspose.HTML, so you’ll never wonder which jar you’re actually running.
@@ -236,11 +232,6 @@ Next steps? Try embedding this call into your health‑check endpoint, or automa
 
 Happy coding, and remember—knowing the exact version you’re running is the first line of defense against mysterious bugs!
 
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-10-09  
@@ -259,14 +250,6 @@ if (!"23.9.0".equals(Version.getVersion())) {
 
 ## Related Tutorials
 
-- [Get Library Version In Java Quick Guide To Show Library Vers]({{< relref "html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/" >}})
-- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial]({{< relref "html/java/handling-zip-files/zip-archive-message-handler/" >}})
-- [Read ZIP Entry Java – ZIP Handler in Aspose.HTML]({{< relref "html/java/handling-zip-files/zip-file-schema-handler/" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Get Library Version In Java Quick Guide To Show Library Vers](./)
+- [Read ZIP File Java – Aspose.HTML Message Handler Tutorial](../../handling-zip-files/zip-archive-message-handler/)
+- [Read ZIP Entry Java – ZIP Handler in Aspose.HTML](../../handling-zip-files/zip-file-schema-handler/)

@@ -43,10 +43,6 @@ title: Ottieni lo stile calcolato in Java – Guida completa alla programmazione
 url: /it/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni lo stile calcolato Java – Guida completa di programmazione
 
 Ti sei mai chiesto come **get computed style java** per un elemento specifico quando stai analizzando HTML in un'applicazione Java? Non sei solo: molti sviluppatori incontrano questo stesso ostacolo quando cercano di leggere i valori CSS finali che il browser applicherebbe. In questo tutorial vedremo come caricare un documento HTML java, recuperare un elemento per id java e infine estrarre il colore di sfondo calcolato usando Aspose.HTML. Alla fine avrai un programma pronto all'uso e una solida comprensione del perché ogni passaggio è importante.
@@ -231,8 +227,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Gestire gli eventi di caricamento del documento in Aspose.HTML per Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Salvare il documento HTML in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

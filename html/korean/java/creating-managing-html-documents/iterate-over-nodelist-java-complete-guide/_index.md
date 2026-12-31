@@ -23,10 +23,6 @@ title: NodeList를 반복하기 Java – 완전 가이드
 url: /ko/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NodeList Java 반복 – 완전 가이드
 
 **NodeList Java**를 **반복**하여 링크 URL을 추출해야 하나요? 이 튜토리얼에서는 정확히 그 작업을 수행하는 실제 예제를 단계별로 안내합니다. 크롤러를 만들든, 데이터 마이그레이션 스크립트를 작성하든, 혹은 몇 개의 앵커 태그만 스크랩하든, 아래 단계들을 따라 하면 원시 HTML 파일을 몇 초 만에 `href` 값 목록으로 변환할 수 있습니다.
@@ -128,10 +124,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![Iterate over NodeList Java diagram showing loading, namespace registration, querySelectorAll, and iteration steps](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Conclusion
@@ -141,8 +133,3 @@ https://example.com/page2
 다음 단계는 무엇일까요? 선택자를 다른 요소(`x|div`, `x|span[data-id]`)로 바꾸어 보거나, 수집한 URL을 CSV 파일로 내보내 보세요. 파일을 동시에 여러 개 처리해야 한다면 비동기 로딩을 실험해 보는 것도 좋습니다.
 
 궁금한 점이 있으면 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

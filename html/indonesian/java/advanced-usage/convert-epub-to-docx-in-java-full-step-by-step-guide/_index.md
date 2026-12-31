@@ -45,10 +45,6 @@ title: Mengonversi EPUB ke DOCX dengan Java – Panduan Lengkap Langkah demi Lan
 url: /id/java/advanced-usage/convert-epub-to-docx-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi EPUB ke DOCX di Java – Panduan Langkah-demi-Langkah Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengonversi EPUB** menjadi dokumen Word yang dapat diedit tanpa kehilangan tata letak aslinya? Anda tidak sendirian. Dalam tutorial ini kami akan menjelaskan proses tepat untuk **mengonversi EPUB ke DOCX** menggunakan Aspose.HTML untuk Java, dan kami juga akan menunjukkan cara **menambahkan page breaks docx** sehingga setiap bab dimulai pada halaman baru. Pada akhir tutorial, Anda akan memiliki program Java siap‑jalankan yang mengubah e‑book apa pun menjadi file Word yang rapi—sempurna untuk penyuntingan, penerbitan, atau pengarsipan.
@@ -63,8 +59,6 @@ Kami akan membahas semua yang Anda butuhkan: dependensi Maven yang diperlukan, c
 - IDE atau editor teks (IntelliJ IDEA, Eclipse, VS Code… semuanya dapat digunakan).
 
 Itu saja. Tanpa alat PDF berat, tanpa otomasi Office, dan tanpa masalah lisensi—Aspose.HTML untuk Java menangani semua pekerjaan berat untuk Anda.
-
-![convert epub to docx example](https://example.com/convert-epub-to-docx.png "Screenshot of Java code converting EPUB to DOCX")
 
 *Alt text: contoh mengonversi epub ke docx yang menampilkan kode Java dan file output.*
 
@@ -222,8 +216,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Aspose HTML Java – Tutorial Mengonversi EPUB ke XPS](/html/english/java/converting-epub-to-xps/)
 - [Mengonversi EPUB ke Gambar Menggunakan Aspose HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

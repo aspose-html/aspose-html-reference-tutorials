@@ -44,10 +44,6 @@ title: HTML을 PDF로 변환 파이썬 – 대용량 HTML을 PDF로 변환
 url: /ko/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to pdf python – 완전 가이드
 
 웹‑보고서나 청구서를 위해 **convert html to pdf python**이 필요하다면, 이 가이드는 Aspose.HTML을 사용하여 수행하는 방법을 보여줍니다. 소스 문서에 많은 중첩 리소스가 포함된 경우, 메모리를 고갈시키거나 재귀 제한에 걸리지 않고 **convert large html to pdf**하는 방법도 배울 수 있습니다.
@@ -60,7 +56,7 @@ url: /ko/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 - Python 3.8 이상 설치  
 - 활성화된 Aspose.HTML for Python 라이선스(또는 무료 체험)  
-- `aspose-html` 패키지 설치 (`pip install aspose-html`)  
+- `aspose-html` 패키지 설치 (`pip install aspose-html-net`)  
 - 변환하려는 HTML 파일이 들어 있는 폴더(예: `big.html`)  
 
 이 요구 사항은 코드가 Windows, macOS, Linux에서 추가 설정 없이 실행되도록 보장합니다.
@@ -71,7 +67,7 @@ url: /ko/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the essential Aspose.HTML classes
 from aspose.html import Converter, HTMLDocument, ResourceHandlingOptions
@@ -264,8 +260,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Jak przekształcić szablon HTML w gotową stronę przy użyciu Javy i As
 url: /pl/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie szablonu HTML w Javie – kompletny przewodnik programistyczny
 
 Jeśli potrzebujesz **convert HTML template** do gotowej do użycia strony, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak wczytać dane JSON w Javie, połączyć je z plikiem HTML i w końcu **save the converted HTML file** na dysku. Podejście działa dla treści e‑maili, raportów lub dowolnej dynamicznej zawartości webowej generowanej w locie.
@@ -278,8 +274,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

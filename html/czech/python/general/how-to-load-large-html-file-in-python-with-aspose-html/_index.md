@@ -58,10 +58,6 @@ title: Jak načíst velký HTML soubor v Pythonu pomocí Aspose.HTML
 url: /cs/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst velký HTML soubor v Pythonu s Aspose.HTML
 
 Pokud potřebujete **load large HTML file** v Pythonu, Aspose.HTML vám poskytuje rychlý, paměťově úsporný způsob, jak dokument analyzovat a zpracovat. Tento tutoriál ukazuje kompletní workflow, od instalace SDK až po konfiguraci zpracování zdrojů, abyste věděli **how to set max depth** pro bezpečné parsování.
@@ -89,7 +85,7 @@ Níže uvedené kroky fungují s Python 3.9+ na Windows, macOS nebo Linuxu. Ž
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje třídu `HTMLDocument` a typ `ResourceHandlingOptions`, potřebné pro **load html document python** skripty.
@@ -231,7 +227,7 @@ Měli byste vidět název a úryvek HTML zdroje vytištěný do konzole, což po
 | **Out‑of‑memory errors** když HTML soubor přesáhne několik stovek megabajtů | Aspose.HTML načítá celý DOM do paměti | Použijte `max_handling_depth` k zastavení hlubokého načítání zdrojů a zvažte streamování velkých aktiv odděleně |
 | **Missing external images or CSS** | Limit hloubky je příliš nízký, takže jsou zdroje ignorovány | Zvyšte `max_handling_depth` na `2` nebo `3`, pokud tyto zdroje potřebujete |
 | **Incorrect file path** | Relativní cesty jsou řešeny vůči aktuálnímu pracovnímu adresáři | Používejte absolutní cesty nebo `os.path.abspath` pro normalizaci |
-| **Unsupported HTML5 features** | Starší verze Aspose.HTML nemusí plně podporovat nejnovější specifikace | Aktualizujte na nejnovější SDK (`pip install --upgrade aspose-html`) |
+| **Unsupported HTML5 features** | Starší verze Aspose.HTML nemusí plně podporovat nejnovější specifikace | Aktualizujte na nejnovější SDK (`pip install --upgrade aspose-html-net`) |
 
 **Pro tip:** Při zpracování mnoha velkých souborů najednou znovu použijte jedinou instanci `ResourceHandlingOptions`, abyste se vyhnuli opakovaným alokacím.
 
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Zpracování událostí načtení dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Jak nastavit timeout – Správa síťového timeoutu v Aspose.HTML pro Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

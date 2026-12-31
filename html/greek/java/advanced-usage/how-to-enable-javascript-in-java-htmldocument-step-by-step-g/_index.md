@@ -25,10 +25,6 @@ title: Πώς να ενεργοποιήσετε τη JavaScript σε Java HTMLDo
 url: /el/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε τη JavaScript σε Java HTMLDocument – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε τη JavaScript** όταν φορτώνετε ένα αρχείο HTML από τη Java; Ίσως δημιουργείτε έναν γεννήτορα αναφορών, έναν web‑scraper ή μια μη‑απεικονιζόμενη μηχανή προεπισκόπησης και χρειάζεστε την λογική της σελίδας στην πλευρά του πελάτη να εκτελείται. Τα καλά νέα; Με το Aspose.HTML μπορείτε να μετατρέψετε αυτό το “ίσως” σε ένα στέρεο “ναι, λειτουργεί”.
@@ -45,8 +41,6 @@ url: /el/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 - Ένα αγαπημένο IDE (IntelliJ, Eclipse, VS Code…) – οτιδήποτε μπορεί να μεταγλωττίσει Java
 
 Χωρίς εξωτερικά προγράμματα περιήγησης, χωρίς Selenium, μόνο καθαρή Java και Aspose.HTML.
-
-![πώς να ενεργοποιήσετε τη JavaScript σε Java HTMLDocument](placeholder.png)
 
 *Κείμενο εναλλακτικού: πώς να ενεργοποιήσετε τη JavaScript σε Java HTMLDocument*
 
@@ -224,8 +218,3 @@ public class JsExecutionDemo {
 ### Τελευταίες Σκέψεις
 
 Μόλις μάθατε **πώς να ενεργοποιήσετε τη JavaScript** σε ένα Java HTMLDocument, εκτελέσατε ένα script σελίδας και αντλήσατε το αποτέλεσμα πίσω στην εφαρμογή σας. Είναι ένα απλό μοτίβο που ξεκλειδώνει πολλές κρυφές λειτουργίες σε διαφορετικά στατικά αρχεία HTML. Μη διστάσετε να τροποποιήσετε το παράδειγμα, να πειραματιστείτε με διαφορετικά scripts και να ενσωματώσετε την προσέγγιση σε μεγαλύτερα έργα. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Từng Bước
 url: /vi/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML từ Chuỗi trong C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ cần **tạo HTML từ chuỗi** trong một ứng dụng .NET và không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi muốn tạo các trang động, nội dung email, hoặc markup sẵn sàng cho PDF một cách nhanh chóng. Tin tốt? Với Aspose.HTML bạn có thể biến một chuỗi thô thành một tài liệu HTML đầy đủ, quyết định chính xác cách nó được lưu, và thậm chí truyền kết quả trực tiếp vào một memory stream. Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình—**cách lưu HTML**, **chuyển HTML sang stream**, và tích hợp **bộ xử lý tài nguyên tùy chỉnh** bằng `HtmlSaveOptions`.
@@ -40,8 +36,6 @@ Bạn đã bao giờ cần **tạo HTML từ chuỗi** trong một ứng dụng 
 - Visual Studio, Rider, hoặc bất kỳ trình soạn thảo nào bạn thích.
 
 Chỉ vậy thôi. Không có dịch vụ phụ trợ, không có tệp bên ngoài, chỉ cần code.
-
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
 
 ## Bước 1 – Thiết Lập Dự Án và Cài Đặt Aspose.HTML
 
@@ -213,8 +207,3 @@ Nếu bạn thích hướng dẫn này, hãy thử thay thế constructor `HTMLD
 ### TL;DR
 
 Bạn giờ đã biết cách **tạo HTML từ chuỗi** trong C#, kiểm soát **cách lưu HTML**, **chuyển HTML sang stream**, và tích hợp **bộ xử lý tài nguyên tùy chỉnh** qua `Aspose.HtmlSaving.HtmlSaveOptions`. Code có thể chạy đầy đủ, các giải thích bao gồm cả *cái gì* và *tại sao*, và bạn đã có các mẹo cho các trường hợp thực tế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

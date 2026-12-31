@@ -22,10 +22,6 @@ title: Как сжать PDF с помощью Aspose HTML to PDF – руков
 url: /ru/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сжать PDF с помощью Aspose HTML to PDF – руководство для Java
 
 Когда‑нибудь задумывались **как сжать pdf** файлы «на лету» при преобразовании HTML‑страниц в PDF? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их PDF‑файлы резко увеличиваются в размере после конвертации, особенно на сайтах, ориентированных на мобильные устройства, где важна пропускная способность. Хорошая новость? С Aspose.HTML для Java вы можете уменьшить размер этих PDF — и также указать конвертеру отображать страницу так, как если бы она открывалась на устройстве с пользовательскими размерами.
@@ -193,8 +189,6 @@ Aspose.HTML разрешает относительные URL‑ы исходя 
 
 ## Визуальный обзор
 
-![пример схемы сжатия pdf](https://example.com/images/compress-pdf-diagram.png "Схема, показывающая конвейер конвертации от HTML → Sandbox (пользовательский экран) → параметры PDF (сжатие) → выходной PDF")
-
 *Текст alt включает основной ключевой запрос для удовлетворения требований SEO.*
 
 ## Заключение
@@ -204,8 +198,3 @@ Aspose.HTML разрешает относительные URL‑ы исходя 
 Что дальше? Поэкспериментируйте с разными размерами экрана, подрегулируйте `setImageQuality` для более сильного сжатия или соедините конвертацию с шагом подписи PDF. Вы также можете изучить другие форматы вывода Aspose (например, DOCX или PNG), используя ту же технику sandbox.
 
 Счастливого кодинга и приятных компактных PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: PNG maken van HTML met Aspose.HTML – Stapsgewijze gids
 url: /nl/python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG maken van HTML met Aspose.HTML – Stapsgewijze gids
 
 Heb je ooit **PNG maken van HTML** nodig gehad maar wist je niet welke bibliotheek pixel‑perfecte resultaten levert? Je bent niet de enige. In veel web‑automatiseringsprojecten is het omzetten van een gestylede pagina naar een hoge‑resolutie‑afbeelding een dagelijkse klus, en het de eerste keer goed doen bespaart uren aan debuggen.
@@ -96,7 +92,7 @@ Voordat we in de conversiecode duiken, zorg ervoor dat je het volgende hebt:
 Open een terminal en voer uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Als je achter een corporate proxy zit, voeg `--proxy http://your-proxy:port` toe aan het commando.
@@ -295,8 +291,3 @@ Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan een
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hoe HTML naar JPEG te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-various-image-forms/convert-html-to-jpeg/)
 - [Hoe HTML naar PDF te converteren met Java – Met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

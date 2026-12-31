@@ -24,10 +24,6 @@ title: Cách Đọc CSS trong Java – Giả lập Màn hình Di động & Kiể
 url: /vi/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc CSS trong Java – Mô Phỏng Màn Hình Di Động & Kiểm Tra Media Queries
 
 Bạn đã bao giờ tự hỏi **cách đọc CSS** từ một tài liệu HTML đang chạy trong khi giả vờ bạn đang dùng điện thoại chưa? Có thể bạn đang chỉnh sửa một banner hero đáp ứng và cần xác minh màu nền mà một media query tạo ra. Trong hướng dẫn này, chúng tôi sẽ cho bạn thấy một giải pháp hoàn chỉnh, có thể chạy được, cho phép bạn **mô phỏng màn hình di động**, **đặt tỷ lệ pixel của thiết bị**, **lấy style của phần tử**, và **kiểm tra media queries**—tất cả với Aspose HTML for Java.
@@ -193,8 +189,6 @@ Tạo một `SandboxConfiguration` mới với giá trị `setDevicePixelRatio()
 
 ## Visual Reference
 
-![how to read css in a sandbox simulation](https://example.com/images/css-read-sandbox.png "how to read css in a sandbox simulation")
-
 *Ảnh chụp màn hình cho thấy đầu ra console sau khi chạy mã hướng dẫn.*
 
 ---
@@ -206,8 +200,3 @@ Bạn giờ đã có một công thức toàn diện, đầu‑cuối cho **các
 Sẵn sàng cho bước tiếp theo? Hãy thử trích xuất các thuộc tính đã tính toán khác (kích thước font, margin, v.v.), lặp qua danh sách các selector, hoặc nhúng logic này vào bộ kiểm thử JUnit. Mẫu này hoạt động cho bất kỳ thành phần đáp ứng nào bạn cần xác thực.
 
 Chúc lập trình vui vẻ, và hy vọng các media query của bạn luôn hoạt động như mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

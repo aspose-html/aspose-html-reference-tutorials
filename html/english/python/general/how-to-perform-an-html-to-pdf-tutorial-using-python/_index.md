@@ -34,10 +34,6 @@ title: How to perform an html to pdf tutorial using Python
 url: /python/general/how-to-perform-an-html-to-pdf-tutorial-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to perform an html to pdf tutorial using Python
 
 If you need an **html to pdf tutorial**, this guide shows you exactly how to generate a PDF from HTML with just a few lines of Python code. Whether you are automating report creation or exporting web content for offline reading, the Aspose.HTML library makes the conversion painless.
@@ -60,7 +56,7 @@ Before you start, make sure you have:
 Open a terminal and run the following command:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The `aspose-html` wheel bundles the native libraries needed for high‑quality rendering, so no additional system dependencies are required.
@@ -118,8 +114,6 @@ Success: PDF generated at /full/path/YOUR_DIRECTORY/output.pdf
 ```
 
 Open `output.pdf` with any PDF viewer. The document should look identical to the original HTML page, including fonts, images, and basic CSS styling.
-
-![Generated PDF preview](https://example.com/images/pdf-preview.png "Screenshot of generated PDF from HTML using Python"){: .center-image alt="Screenshot of a PDF generated from an HTML file using Python"}
 
 ## Step 4: Customizing the conversion (optional)
 
@@ -246,17 +240,10 @@ From here you can explore related topics such as **how to generate pdf** with wa
 
 Happy coding, and enjoy turning your HTML content into polished PDFs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: เรนเดอร์ HTML เป็น PNG ใน C# – คู่ม
 url: /th/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ HTML เป็น PNG ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **render HTML to PNG** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรในโครงการ .NET? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องการภาพสแนปช็อตที่พิกเซล‑เพอร์เฟ็กต์ของหน้าเว็บโดยไม่ต้องเปิดเบราว์เซอร์เต็มรูปแบบ
@@ -266,8 +262,3 @@ class ZipPacker : ResourceHandler
 ขอให้เขียนโค้ดอย่างสนุกสนาน และภาพหน้าจอของคุณ luôn ชัดเจนเหมือนคริสตัล!
 
 ![Rendered PNG preview showing the bold‑italic heading](/images/rendered-preview.png "render html to png example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

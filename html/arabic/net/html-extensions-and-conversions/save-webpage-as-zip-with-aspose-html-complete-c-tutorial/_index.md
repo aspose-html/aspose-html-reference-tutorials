@@ -25,10 +25,6 @@ title: حفظ صفحة الويب كملف ZIP باستخدام Aspose.HTML – 
 url: /ar/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صفحة الويب كملف ZIP باستخدام Aspose.HTML – دليل C# كامل
 
 هل تحتاج إلى **حفظ صفحة الويب كملف zip** لأرشفة غير متصلة بالإنترنت، أو للاختبار الآلي، أو فقط لتوزيع نسخة من موقع؟ لست وحدك. في هذا الدرس سنستعرض كيفية **تحويل URL إلى zip**، **تصدير HTML إلى zip**، وحتى **تنزيل صفحة الويب كملف zip** ببضع أسطر نظيفة من C#.
@@ -211,8 +207,3 @@ Console.WriteLine("✅ Webpage saved as ZIP! Check 'result.zip' in your project 
 
 - **أعد استخدام `ZipHandler`** عند معالجة عدة صفحات على دفعة؛ فقط أعد تعيين `MemoryStream` الأساسي بين كل تشغيل.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

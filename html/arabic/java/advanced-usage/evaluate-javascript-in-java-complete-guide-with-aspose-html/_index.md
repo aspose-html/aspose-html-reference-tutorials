@@ -21,10 +21,6 @@ title: تقييم JavaScript في Java – دليل كامل مع Aspose.HTML
 url: /ar/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقييم JavaScript في Java – دليل كامل مع Aspose.HTML
 
 هل احتجت يوماً إلى **تقييم JavaScript في Java** لكن لم تكن متأكدًا من أي API يمكنه سد الفجوة؟ لست وحدك؛ يواجه العديد من مطوري Java هذا العائق عند محاولة تعديل HTML أو تشغيل منطق جانب العميل على الخادم. الخبر السار؟ Aspose.HTML يزودك بمحرك سكريبت يتيح لك **تشغيل JavaScript من Java**، تعديل الـ DOM، واستدعاء الدوال—كل ذلك دون الحاجة إلى متصفح.
@@ -118,8 +114,6 @@ Aspose.HTML يزودك بـ `ScriptEngine` يتبع عقدة JSR‑223 (javax.sc
 
 ---
 
-![evaluate javascript in java example](https://example.com/images/eval-js-in-java.png)
-
 *نص بديل للصورة: مثال تقييم جافا سكريبت في جافا – يظهر وحدة تحكم جافا تطبع النتائج*
 
 ## تنوعات شائعة وحالات حافة
@@ -208,8 +202,3 @@ Body text: Hello
 لا تتردد في التجربة—استبدل دالة `add` بشيء أكثر تعقيدًا، أو مرر سلاسل JSON إلى السكريبت ثم حللها مرة أخرى في Java. الإمكانيات مفتوحة كما هو الحال في وحدة تحكم المتصفح، لكن مع أمان وأداء عملية Java على الخادم.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

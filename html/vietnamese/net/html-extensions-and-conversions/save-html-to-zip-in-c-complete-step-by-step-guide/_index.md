@@ -23,10 +23,6 @@ title: Lưu HTML thành ZIP trong C# – Hướng dẫn chi tiết từng bướ
 url: /vi/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu HTML thành ZIP trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **lưu HTML thành ZIP** nhưng không chắc phải dùng lớp nào không? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một khó khăn khi họ muốn một tệp lưu trữ duy nhất chứa một trang HTML cùng với mọi hình ảnh, CSS hoặc script mà nó tham chiếu.
@@ -244,8 +240,3 @@ foreach (var (html, name) in pages)
 Hãy nhớ đặt cho mỗi tệp HTML một tên riêng biệt trong zip (`info.FileName` có thể được ghi đè bằng cách thiết lập `saveOptions.FileName = $"{name}.html"`).
 
 ## Kết luận
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

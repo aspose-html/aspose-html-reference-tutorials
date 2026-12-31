@@ -29,10 +29,6 @@ title: URL에서 HTML 로드 및 웹사이트 아이콘 가져오기 – 완전 
 url: /ko/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL에서 HTML 로드하고 웹사이트 아이콘 가져오기 – 완전 가이드
 
 사이트의 작은 로고를 가져오기 위해 **URL에서 HTML을 로드**해야 했던 적 있나요? 당신만 그런 것이 아닙니다. 북마크 관리자, SEO 대시보드, 혹은 개인 취미 프로젝트를 만들 때, 웹사이트 아이콘을 얻는 것은 퍼즐의 작지만 필수적인 조각입니다.
@@ -202,8 +198,3 @@ for site in domains:
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Imposta il rapporto pixel del dispositivo in Java – Guida alla simulazi
 url: /it/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # impostare il rapporto pixel del dispositivo in Java – Guida alla simulazione mobile
 
 Ti è mai capitato di dover **impostare il rapporto pixel del dispositivo** in Java per vedere come appare una pagina su un telefono con display retina? Non sei l'unico. Con Aspose.HTML puoi avviare un sandbox, **impostare un user agent personalizzato**, e persino **recuperare lo sfondo dell'elemento**—tutto senza uscire dal tuo IDE.
@@ -136,8 +132,6 @@ Se la pagina utilizza un'intestazione scura per il mobile, l'output lo rifletter
 
 ## Panoramica visiva
 
-![Diagramma che mostra come impostare il rapporto pixel del dispositivo, user agent personalizzato e viewport si combinano all'interno del sandbox Aspose.HTML per simulare un dispositivo mobile](https://example.com/images/sandbox-diagram.png)
-
 *Il testo alternativo dell'immagine contiene la parola chiave principale, aiutando sia i crawler di ricerca sia gli screen reader.*
 
 ## Problemi comuni e come evitarli
@@ -162,8 +156,3 @@ Hai appena imparato come **impostare il rapporto pixel del dispositivo** in Java
 Sentiti libero di modificare le dimensioni del viewport, provare un URL diverso o sperimentare con altre proprietà CSS come `font-size` o `margin`. Lo stesso schema funziona per qualsiasi elemento tu debba ispezionare, rendendo questo approccio uno strumento versatile nella tua cassetta degli attrezzi per il testing web.
 
 Se hai trovato utile questa guida, considera di condividerla con i colleghi o di mettere una stella al repository Aspose.HTML su GitHub. Buon coding, e che i tuoi test pixel‑perfect passino sempre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

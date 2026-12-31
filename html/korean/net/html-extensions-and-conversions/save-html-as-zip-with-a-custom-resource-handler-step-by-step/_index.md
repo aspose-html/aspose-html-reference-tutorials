@@ -22,10 +22,6 @@ title: 맞춤 리소스 핸들러로 HTML을 ZIP으로 저장하기 – 단계�
 url: /ko/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save html as zip – Complete Tutorial
 
 전체 페이지와 이미지, CSS, 스크립트를 하나의 깔끔한 패키지로 저장해야 할 때가 있나요? 크롤러를 만들어 기사들을 보관하거나, 사용자에게 “HTML을 ZIP으로 다운로드” 버튼을 제공하고 싶을 때 말이죠. 어떤 방법으로 파일‑IO 코드를 많이 작성하지 않고도 할 수 있을지 궁금하실 겁니다.
@@ -233,8 +229,3 @@ class Program
 *이미지 대체 텍스트:* **HTML을 ZIP으로 저장하는 워크플로우 다이어그램**
 
 이 튜토리얼이 도움이 되었다면 댓글을 남기거나, 팀원과 공유하거나, 유틸리티 스크립트를 보관하고 있는 레포에 별표를 달아 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

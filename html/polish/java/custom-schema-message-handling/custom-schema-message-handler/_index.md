@@ -34,10 +34,6 @@ url: /pl/java/custom-schema-message-handling/custom-schema-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć własny obsługujący schemat w Aspose.HTML dla Javy
 
 ## Wprowadzenie
@@ -171,20 +167,12 @@ A: Wsparcie możesz uzyskać, odwiedzając forum Aspose poświęcone HTML [tutaj
 
 ---
 
-**Last Updated:** 2026-06-14  
-**Tested With:** Aspose.HTML for Java (latest)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-14  
+**Testowano z:** Aspose.HTML for Java (latest)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Filtr schematu niestandardowego i obsługa wiadomości w Aspose.HTML dla Javy](/html/java/custom-schema-message-handling/)
 - [Jak filtrować HTML przy użyciu niestandardowego filtru schematu (Java)](/html/java/custom-schema-message-handling/custom-schema-message-filter/)
 - [Obsługa wiadomości i sieci w Aspose.HTML dla Javy](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

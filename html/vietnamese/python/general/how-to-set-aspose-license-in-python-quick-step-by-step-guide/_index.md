@@ -30,10 +30,6 @@ title: Cách thiết lập giấy phép Aspose trong Python – Hướng dẫn n
 url: /vi/python/general/how-to-set-aspose-license-in-python-quick-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Giấy Phép Aspose trong Python – Hướng Dẫn Toàn Diện
 
 Cách đặt giấy phép Aspose trong Python là một rào cản phổ biến khi bạn bắt đầu tự động chuyển đổi HTML‑to‑PDF. Nếu bạn từng nhìn chằm chằm vào lỗi “License not found” khó hiểu, bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để áp dụng giấy phép Aspose.HTML của bạn, xác minh rằng nó hoạt động, và khắc phục các vấn đề thường gặp—không cần đoán mò.
@@ -196,16 +192,9 @@ Nếu bạn gặp bất kỳ khó khăn nào, hãy xem lại phần **kích ho�
 
 ---
 
-![Sơ đồ mô tả quy trình áp dụng giấy phép Aspose trong Python – cách đặt giấy phép aspose](https://example.com/images/aspose-license-flow.png "ví dụ cách đặt giấy phép aspose trong Python")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Áp Dụng Giấy Phép Được Định Mức trong .NET với Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Từng Bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

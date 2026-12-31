@@ -48,10 +48,6 @@ title: Buat Markdown dari HTML – Konversi HTML ke Markdown dengan Teks Tebal d
 url: /id/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Markdown dari HTML – Panduan Cepat Mengonversi HTML ke Markdown
 
 Perlu **membuat markdown dari html** dengan cepat? Dalam tutorial ini Anda akan belajar cara **mengonversi html ke markdown** sambil mempertahankan teks tebal, tautan, dan struktur daftar. Baik Anda sedang membangun generator situs statis atau hanya membutuhkan konversi satu kali, langkah‑langkah di bawah ini akan membantu Anda tanpa ribet.
@@ -65,8 +61,6 @@ Kami akan membimbing Anda melalui contoh lengkap yang dapat dijalankan menggunak
 - Pemahaman dasar tentang tag HTML (daftar, `<strong>`, `<a>`)
 
 Itu saja—tanpa layanan tambahan, tanpa trik baris perintah yang rumit. Siap? Mari kita mulai.
-
-![Buat markdown dari alur kerja html](image-placeholder.png "Diagram yang menunjukkan alur kerja membuat markdown dari html")
 
 ## Langkah 1: Buat Dokumen HTML dari String
 
@@ -253,8 +247,3 @@ Punya pertanyaan lebih lanjut tentang mengonversi struktur HTML yang kompleks? T
 - [Konversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown ke HTML Java - Konversi dengan Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

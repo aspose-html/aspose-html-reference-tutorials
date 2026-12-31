@@ -59,17 +59,11 @@ title: كيفية استخدام Aspose لتحويل HTML إلى PDF – دلي�
 url: /ar/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose لتحويل HTML إلى PDF – دليل كامل
 
 هل تساءلت يومًا **كيفية استخدام Aspose** عندما تحتاج إلى تحويل تقرير HTML ضخم إلى PDF أنيق؟ لست وحدك. يواجه العديد من المطورين صعوبة في **تحويل HTML إلى PDF** دون استهلاك الذاكرة، خاصةً عندما يكون ملف المصدر عدة ميغابايت.  
 
 في هذا الدرس سنستعرض مثالًا عمليًا يوضح لك بالضبط **كيفية استخدام Aspose** لـ **حفظ HTML كـ PDF**، وتفعيل البث (streaming)، والتحقق من أن الناتج يبدو صحيحًا. في النهاية ستحصل على قطعة شفرة قابلة لإعادة الاستخدام يمكنك وضعها في أي مشروع Python.
-
-![how to use aspose conversion flow](placeholder-image.png)
 
 ## ما يغطيه هذا الدليل
 
@@ -86,7 +80,7 @@ url: /ar/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | المتطلب | لماذا يهم |
 |-------------|----------------|
 | Python 3.8+ | تستهدف حزم Aspose.HTML إصدارات 3.8 وما فوق. |
-| `aspose.html` package (`pip install aspose-html`) | المكتبة الأساسية التي تقوم بالمعالجة. |
+| `aspose.html` package (`pip install aspose-html-net`) | المكتبة الأساسية التي تقوم بالمعالجة. |
 | A valid HTML file (`huge_report.html`) | الملف المصدر الذي ستقوم بتحويله. |
 | Write permission to the output folder | مطلوب لـ **حفظ HTML كـ PDF**. |
 
@@ -97,7 +91,7 @@ url: /ar/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 أولًا وقبل كل شيء. تحتاج إلى المكتبة في بيئة العمل الافتراضية الخاصة بك. افتح الطرفية واكتب:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 بعد التثبيت، استورد الفئات التي ستعمل معها:
@@ -280,8 +274,3 @@ options.pdf_security.user_password = "user456"
 - [كيفية تحويل HTML إلى PDF Java – باستخدام Aspose.HTML لـ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [كيفية استخدام Aspose.HTML لتكوين الخطوط لتحويل HTML إلى PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [تحويل HTML إلى PDF – تنفيذ طلب ويب في Aspose.HTML لـ Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan zipeljük a HTML-t C#-ban – egyedi erőforráskezelő útmutató
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan zip-eljük a HTML-t C#-ban – egyedi erőforráskezelő útmutató
 
 Valaha is elgondolkodtál **hogyan zip-elj HTML-t** közvetlenül a C# kódodból anélkül, hogy előbb lemezre írnád a fájlokat? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor egy HTML oldalt a hozzá tartozó CSS‑szel, képekkel és betűtípusokkal kell offline terjesztésre csomagolni, és ilyenkor ad‑hoc fájlrendszer‑kódot ír, ami gyorsan karbantartási rémtámasszá válik.
@@ -240,8 +236,3 @@ namespace ZipHtmlDemo
 ## Gyakori variációk és szélhelyzetek
 
 | Scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

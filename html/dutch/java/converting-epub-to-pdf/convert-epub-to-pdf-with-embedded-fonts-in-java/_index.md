@@ -24,10 +24,6 @@ title: Converteer EPUB naar PDF met ingesloten lettertypen in Java
 url: /nl/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB naar PDF converteren met ingesloten lettertypen in Java
 
 Heb je ooit **EPUB naar PDF moeten converteren** en was je bang dat het resulterende bestand zijn mooie typografie zou verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dat probleem aan wanneer de PDF terugvalt op generieke lettertypen, waardoor de leeservaring wordt verpest.  
@@ -44,8 +40,6 @@ Aan het einde van deze gids heb je een kant‑klaar Java‑programma dat een EPU
 - Een degelijke IDE (IntelliJ IDEA, Eclipse, of zelfs VS Code).  
 
 Dat is alles. Als je al een Maven‑ of Gradle‑project hebt, voeg dan gewoon de Aspose.HTML‑dependency toe en je bent klaar om te gaan.
-
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
 
 ## Stap 1: Zet je project op en voeg Aspose.HTML toe
 
@@ -202,8 +196,3 @@ Experimenteer met de bovenstaande opties, en je zult snel vertrouwd raken met le
 We hebben een volledig, uitvoerbaar voorbeeld doorlopen dat **convert epub to pdf** terwijl **embed fonts in pdf**, **how to embed fonts pdf**, **subset fonts in pdf**, en **enable font embedding pdf**—allemaal met slechts een handvol Java‑code. De belangrijkste les? Schakel `setEmbedFonts` en `setSubsetFonts` in om typografie te behouden en bestandsgroottes beheersbaar te houden.  
 
 Probeer het met je eigen EPUB‑bestanden, pas de conversie‑opties aan, en je hebt een robuuste pijplijn voor het leveren van prachtig gerenderde PDF’s elke keer. Vragen of een lastig EPUB‑bestand dat niet wil meewerken? Laat een reactie achter—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

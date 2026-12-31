@@ -56,10 +56,6 @@ title: Como Compactar HTML – Guia Completo para Exportar Páginas Web como ZIP
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML – Guia Completo para Exportar Páginas Web como ZIP
 
 Já se perguntou **como compactar HTML** sem precisar baixar manualmente cada recurso? Você não está sozinho. Seja para arquivar uma página web por questões de conformidade, criar um backup offline ou distribuir um site estático como um único pacote, dominar o fluxo de trabalho “como compactar html” economiza tempo e dores de cabeça.
@@ -269,14 +265,8 @@ Sinta‑se à vontade para experimentar, adaptar o `ZipResourceHandler` às suas
 
 ![Diagrama mostrando o processo de como compactar html](/images/how-to-zip-html-diagram.png "diagrama do processo de como compactar html")
 
-
 ## Tutoriais Relacionados
 
 - [Como Compactar HTML em C# – Salvar HTML em Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Salvar HTML como ZIP – Tutorial Completo em C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Salvar HTML em ZIP em C# – Exemplo Completo em Memória](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Wie man Sandbox für die HTML‑zu‑PDF-Konvertierung verwendet – Voll
 url: /de/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wie man sandbox für HTML‑zu‑PDF-Konvertierung verwendet – vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man sandbox verwendet**, wenn Sie eine Webseite in ein PDF umwandeln müssen, ohne Ihre Hauptanwendung riskanten Skripten auszusetzen? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn sie versuchen, **HTML zu PDF zu konvertieren**, und sich Sorgen über bösartigen JavaScript oder unerwartete Netzwerkaufrufe machen.
@@ -158,8 +154,6 @@ Ersetzen Sie `YOUR_DIRECTORY` durch den absoluten oder relativen Pfad, in dem Ih
 
 Nach Abschluss des Programms finden Sie `responsive.pdf` im Ordner `output`. Öffnen Sie es mit einem beliebigen PDF‑Betrachter und Sie sollten das genaue Layout von `responsive.html` sehen, das auf einem virtuellen Bildschirm von 1280 × 800 mit einem High‑DPI‑Faktor von 2,0 gerendert wurde. Alle Bilder, Schriften und CSS‑Media‑Queries sollten die zuvor **festgelegte Viewport‑Größe** und den **benutzerdefinierten User‑Agent** berücksichtigen.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Bild‑Alt‑Text:* how to use sandbox – Diagramm des Sandbox‑Arbeitsablaufs
 
 ## Schritt 5 – Vollständiges funktionierendes Beispiel
@@ -242,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Aspose.HTML verwendet, um Schriften für HTML‑zu‑PDF in Java zu konfigurieren](/html/english/java/configuring-environment/configure-fonts/)
 - [PDF aus HTML erstellen – Benutzer‑Stylesheet in Aspose.HTML für Java festlegen](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Wie man HTML zu PDF in Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /vi/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lọc tin nhắn bằng Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -116,19 +112,12 @@ A: Có, bạn nên duy trì các định danh phiên bản trong tin nhắn và 
 **Q: Cần giấy phép nào cho việc sử dụng trong môi trường sản xuất?**  
 A: Cần giấy phép thương mại Aspose.HTML cho Java cho việc triển khai ngoài giai đoạn đánh giá.
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML for Java 23.12 (latest)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-06-09  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (latest)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
 - [Cách tạo bộ xử lý schema tùy chỉnh với Aspose.HTML cho Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Xử lý Dữ liệu và Quản lý Luồng trong Aspose.HTML cho Java](/html/java/data-handling-stream-management/)
 - [Xử lý Tin nhắn và Mạng trong Aspose.HTML cho Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

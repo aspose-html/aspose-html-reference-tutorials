@@ -8,10 +8,6 @@ url: /ja/java/conversion-html-to-other-formats/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Java - 変換 - HTMLから他のフォーマットへのチュートリアル
 
 今日の急速に変化するデジタル環境において、**HTML to PDF Java** をはじめとするフォーマットへの変換を Java アプリケーションから直接実行できることは大きなアドバンテージです。印刷可能なレポート、オフラインアーカイブ、クロスプラットフォームの文書が必要な場合でも、Aspose.HTML for Java が信頼性の高い高品質ソリューションを提供します。本ガイドでは、HTML、Markdown、SVG コンテンツを PDF、MHTML、XPS、画像などに変換するための完全なチュートリアルを順を追って解説します。
@@ -385,13 +381,6 @@ A: はい。保存前に `PdfSaveOptions` オブジェクトを使用して、�
 
 ---
 
-**Last Updated:** 2025-12-18  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2025-12-18  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  

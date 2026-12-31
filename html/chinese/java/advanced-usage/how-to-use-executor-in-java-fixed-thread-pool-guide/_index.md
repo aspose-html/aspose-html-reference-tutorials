@@ -27,10 +27,6 @@ title: 如何在 Java 中使用 Executor – 固定线程池指南
 url: /zh/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Executor – 固定线程池指南
 
 有没有想过 **如何使用 executor** 来一次运行大量任务而不耗尽内存？你并不孤单。在许多真实场景的应用中，你需要遍历一个 HTML 文件夹，提取正文文本，并且要快速完成——这正是本教程要解决的情形。
@@ -245,8 +241,3 @@ YOUR_DIRECTORY/d.html → 1120 chars
 - [Fixed thread pool java – 使用 ExecutorService 并行 HTML 清理](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [如何在 Java 中查询 HTML – 完整教程](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [如何在 Java 中使用 Aspose.HTML - 精通 HTML5 Canvas 渲染](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

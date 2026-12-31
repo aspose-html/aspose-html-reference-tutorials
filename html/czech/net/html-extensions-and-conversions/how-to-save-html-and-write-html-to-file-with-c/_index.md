@@ -23,10 +23,6 @@ title: jak uložit html a zapsat html do souboru pomocí C#
 url: /cs/net/html-extensions-and-conversions/how-to-save-html-and-write-html-to-file-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak uložit html a zapsat html do souboru pomocí C#
 
 Už jste se někdy zamysleli **jak uložit html** ze řetězce nebo objektu DOM, aniž byste si trhali vlasy? Nejste v tom sami. V mnoha desktopových nebo server‑side projektech potřebujeme uchovat HTML dokument, možná ho upravit a pak jej předat jinému systému. Dobrá zpráva? Níže uvedený úryvek ukazuje čistý, znovupoužitelný způsob, jak **zapsat html do souboru**, a dokonce vás provede převodem stejného markupu do PDF.
@@ -241,8 +237,3 @@ Dále můžete zkusit:
 Vyzkoušejte to a získáte pevný základ pro jakýkoli workflow automatizace dokumentů. Máte otázky nebo obtížný okrajový případ? Zanechte komentář — šťastné kódování!  
 
 ![jak uložit html ilustrace](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,18 +24,6 @@ title: Tạo văn bản đậm nghiêng trong C# – Hướng dẫn nhanh về �
 url: /vi/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Văn Bản Đậm Nghiêng trong C# – Hướng Dẫn Nhanh về Định Dạng HTML
 
 Bạn đã bao giờ cần **đặt văn bản in đậm và nghiêng** trong một tệp HTML từ ứng dụng C# chưa? Bạn không phải là người duy nhất; đây là yêu cầu phổ biến khi tạo báo cáo, email hoặc các đoạn mã web động. Tin tốt là gì? Bạn có thể thực hiện điều này chỉ trong vài dòng code bằng Aspose.HTML.
@@ -231,8 +219,3 @@ Có thêm câu hỏi nào về việc thao tác HTML trong C#? Hãy khám phá c
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

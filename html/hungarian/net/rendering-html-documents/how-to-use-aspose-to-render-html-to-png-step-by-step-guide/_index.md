@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose-t HTML PNG-re rendereléshez – Lépésről
 url: /hu/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose‑t – HTML renderelése PNG‑re C#‑ban
 
 Gondolkodtál már azon, **hogyan használjuk az Aspose‑t** egy apró HTML részlet éles PNG‑fájllá alakításához? Nem vagy egyedül. Sok fejlesztő akad el, amikor *HTML‑t PNG‑re kell renderelni* egy Linux szerveren vagy egy CI pipeline‑ban, és végül a kerék újra feltalálásával vesztegeti az időt.
@@ -45,8 +41,6 @@ A jó hír, hogy az Aspose.HTML a teljes folyamatot gyerekjátékra változtatja
 - A NuGet csomag `Aspose.Html` (az első lépésben telepítjük)
 
 Ennyi—nincs külső böngésző, nincs nehéz renderelő motor. Készen állsz? Merüljünk el.
-
-![hogyan használjuk az aspose renderelési példát](https://example.com/placeholder.png "hogyan használjuk az aspose renderelési példát")
 
 ## 1. lépés – Az Aspose.HTML NuGet csomag telepítése
 
@@ -196,8 +190,3 @@ Most már tudod, **hogyan használjuk az Aspose‑t** a **HTML‑ről PNG‑re r
 - Renderelj egy `Bitmap`‑re, és mentsd PNG‑ként (vagy bármely más formátumba, amire szükséged van).  
 
 Innen tovább kísérletezhetsz magasabb DPI‑beállításokkal, többoldalas rendereléssel, vagy akár a PNG‑t PDF‑generátorba csővezetékbe (pipeline) küldheted teljes dokumentum munkafolyamatokhoz. Az Aspose.HTML rugalmassága szinte korlátlan—legyen szó bélyegkép‑szolgáltatásról, jelentés‑generátorról vagy fej nélküli képernyőképkészítő eszközről.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

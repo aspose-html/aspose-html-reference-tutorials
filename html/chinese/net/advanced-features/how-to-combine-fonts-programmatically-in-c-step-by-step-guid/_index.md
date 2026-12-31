@@ -20,10 +20,6 @@ title: 如何在 C# 中以编程方式合并字体 – 步骤指南
 url: /zh/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中以编程方式组合字体
 
 是否曾好奇 **如何在一行 C# 代码中组合字体**？也许你正在构建基于 Web 的编辑器、PDF 生成器，或游戏 UI，需要同时呈现 **粗体** *和* *斜体* 的文本。好消息是，你不必编写大量的调用——只需一个小小的位运算技巧，即可搞定。
@@ -238,8 +234,3 @@ myLabel.Font = new Font(myLabel.Font, FontStyle.Bold | FontStyle.Italic);
 掌握了这个技巧后，尽情实验——添加下划线、删除线，甚至自定义的阴影或浮雕标志。该模式具备良好的可扩展性，让你的 UI 代码保持简洁且富有表现力。
 
 如果你觉得本指南有帮助，请与团队分享，或在你保存图形工具库的仓库上点星。祝编码愉快，愿你的文本始终呈现出你设想的完美效果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

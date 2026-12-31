@@ -33,10 +33,6 @@ title: 如何使用简单脚本将HTML转换为Markdown
 url: /zh/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用简单脚本将 HTML 转换为 Markdown
 
 如果你需要 **从 HTML 创建 Markdown**，本指南提供了一个完整、可直接运行的解决方案。无论是为静态站点编写文档、迁移博客文章，还是自动化内容管道，你都可以看到仅用三行代码即可将 HTML 转换为 Markdown 的完整过程。
@@ -48,7 +44,7 @@ url: /zh/python/general/how-to-create-markdown-from-html-using-a-simple-script/
 在开始之前，请确保你已经：
 
 * 安装了 Python 3.8+（脚本使用 `aspose.html` 包，但任何具有类似 API 的库都可工作）。
-* 安装了 `aspose.html` 包：`pip install aspose-html`。
+* 安装了 `aspose.html` 包：`pip install aspose-html-net`。
 * 拥有一个需要转换的 HTML 文件，例如位于可引用文件夹中的 `article.html`。
 
 > **小贴士：** 如果你倾向于使用虚拟环境，可使用 `python -m venv venv` 创建并在安装包之前激活它。
@@ -62,7 +58,7 @@ mkdir markdown_converter
 cd markdown_converter
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 这将创建一个隔离的环境，使 **html to markdown script** 不会与其他项目产生冲突。安装完成后，你即可编写转换代码。
@@ -185,7 +181,6 @@ for filename in os.listdir(input_dir):
 
 欢迎尝试可选设置、将脚本集成到 CI 流水线，或替换底层库以更好地匹配你的技术栈。祝转换愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
@@ -193,8 +188,3 @@ for filename in os.listdir(input_dir):
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

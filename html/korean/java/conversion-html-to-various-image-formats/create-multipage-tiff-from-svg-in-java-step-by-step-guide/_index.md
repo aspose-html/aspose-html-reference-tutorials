@@ -21,10 +21,6 @@ title: Java에서 SVG로 멀티페이지 TIFF 만들기 – 단계별 가이드
 url: /ko/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 SVG를 사용해 다중 페이지 TIFF 만들기 – 단계별 가이드
 
 SVG에서 **다중 페이지 tiff 만들기**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 인쇄 가능하고 손실 없는 문서를 여러 페이지에 걸쳐 필요로 할 때 바로 이 문제에 부딪힙니다. 이 가이드에서는 **SVG를 TIFF로 변환하는 방법**을 보여주는 완전하고 바로 실행 가능한 솔루션을 단계별로 살펴보고, Java에서 SVG 문서를 로드하고, LZW 압축을 사용해 **다중 페이지 tiff 만들기** 파일을 만들 수 있도록 출력 옵션을 구성합니다.
@@ -159,8 +155,3 @@ public class SvgToMultipageTiff {
 다음 도전 과제가 준비되셨나요? SVG 폴더를 하나의 다중 페이지 TIFF로 변환해 보거나, 다양한 압축 방식을 실험하거나, `TiffConversionOptions`를 `PdfConversionOptions`로 교체해 PDF 출력도 시도해 보세요. 같은 원칙이 적용되므로 다른 포맷에도 쉽게 확장할 수 있습니다.
 
 질문이 있거나 특이한 SVG 엣지 케이스에 부딪혔다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Abrir links em nova aba – Guia completo para atualizar âncoras HTML
 url: /pt/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrir Links em Nova Aba – Guia Completo para Atualizar Âncoras HTML
 
 Já precisou **abrir links em nova aba** em uma página HTML estática, mas não sabia por onde começar? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao limpar sites legados ou adicionar ajustes de acessibilidade. Neste tutorial, vamos percorrer uma solução prática que **adiciona target blank**, **altera o alvo do link** e salva **html modificado** com segurança — tudo com algumas linhas de Python.
@@ -265,8 +261,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

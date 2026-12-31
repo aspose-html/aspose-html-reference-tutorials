@@ -63,10 +63,6 @@ title: リソース制限付きでHTMLドキュメントを保存する方法 �
 url: /ja/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Document の保存方法 – 完全な Python ガイド
 
 HTML ドキュメントのサイズをリンクされたリソースのサイズでしっかり管理しながら、**how to save html document** ができるか気になったことはありませんか？大規模なサイトをクローリングしたものの、エクスポートされた HTML が膨らんでしまうことがあります。これは、すべての CSS と JavaScript ファイルがさらにファイルを呼び出し、それがさらに呼び出すためです。要するに、セーバーに「数レベルで掘り下げを止めて」と指示する方法が必要です。
@@ -84,7 +80,7 @@ HTML ドキュメントのサイズをリンクされたリソースのサイズ
 ### 前提条件
 
 - Python 3.8 以上がインストールされていること。  
-- Aspose.HTML for Python パッケージ (`pip install aspose-html`) が利用可能。  
+- Aspose.HTML for Python パッケージ (`pip install aspose-html-net`) が利用可能。  
 - 処理対象となるローカルの HTML ファイル（例: `big_site.html`）。  
 - 基本的な Python スクリプトの知識（高度な知識は不要）。
 
@@ -227,7 +223,7 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 | **Circular imports** | CSS A が B をインポートし、B が再び A をインポートして無限ループになる。 | Aspose.HTML はサイクルを検出しますが、`max_handling_depth` を低く（例: 2）設定すると過剰処理を防げます。 |
 | **Huge embedded images** | 後で `opts.embed_images = True` を有効にすると、大容量画像がファイルサイズを膨らませる。 | 埋め込む前に画像をリサイズ・圧縮するか、外部参照のままにする。 |
 | **Incorrect path separators** | Windows のバックスラッシュ (`\`) を生文字列なしで使用するとエスケープ文字になる。 | 生文字列 (`r"C:\path\file.html"`) またはスラッシュ (`/`) を使用する。 |
-| **Version mismatch** | 古い Aspose.HTML バージョンには `max_handling_depth` が存在しない。 | `pip install --upgrade aspose-html` でアップグレードする。 |
+| **Version mismatch** | 古い Aspose.HTML バージョンには `max_handling_depth` が存在しない。 | `pip install --upgrade aspose-html-net` でアップグレードする。 |
 
 ### `max_handling_depth` を増やすべきとき
 
@@ -264,8 +260,3 @@ Saved limited HTML to 'YOUR_DIRECTORY/big_site_limited.html' with max depth 3.
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# で HTML を Zip にする方法 – HTML を Zip に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Aspose.HTML for Java で HTML ドキュメントを保存する](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

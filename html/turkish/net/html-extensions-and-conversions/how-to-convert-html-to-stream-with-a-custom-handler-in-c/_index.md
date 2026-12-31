@@ -58,10 +58,6 @@ title: HTML'yi C#'ta özel bir işleyici kullanarak akışa nasıl dönüştür�
 url: /tr/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi bir özel işleyiciyle C#'ta akışa dönüştürme
 
 Bir .NET uygulamasında **HTML'yi akışa dönüştürmeniz** gerektiğinde, bu kılavuz hazır‑çalıştır çözümü gösterir. *Özel kaynak işleyicisinin* oluşturulan HTML çıktısını doğrudan bir `MemoryStream` içine yakalamanın önerilen yol olduğunu görecek ve projenize bugün yapıştırabileceğiniz tam kodu elde edeceksiniz.
@@ -284,17 +280,10 @@ Response.ContentType = "text/html";
 
 Artık C#'ta **HTML'yi akışa dönüştürmek** için tam, üretim‑hazır bir deseniniz var. Bir **özel kaynak işleyicisi** oluşturarak, **HtmlSaveOptions**'ı yapılandırarak ve bir **memory stream** kullanarak tüm süreci bellek içinde tutabilirsiniz,
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı olarak ele alan tam çalışan kod örnekleri içerir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar sunar.
 
 - [Aspose HTML'de Özel Kaynak İşleyicisi – Akışa Kaydetme Kılavuzu](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Kaydetme Seçenekleri: C#'ta HTML'yi Akışa Kaydetme](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [C#'ta Özel Kaynak İşleyicisi ile HTML Kaydetme](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Python'da SVG belgesi oluşturma ve görüntü olarak dışa aktarma
 url: /tr/python/general/how-to-create-svg-document-and-export-it-as-an-image-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da SVG belgesi oluşturma ve görüntü olarak dışa aktarma
 
 Programlı olarak **SVG belgesi oluşturmanız** gerekiyorsa, bu öğretici Python ile bunu tam olarak nasıl yapacağınızı gösterir. Basit bir daire oluşturan, SVG'yi dosyaya kaydeden ve istediğiniz yere yerleştirebileceğiniz dışa aktarılabilir bir SVG görüntüsü üreten tam bir betik göreceksiniz.
@@ -208,8 +204,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili 
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

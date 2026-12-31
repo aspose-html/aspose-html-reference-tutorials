@@ -35,10 +35,6 @@ title: วิธีดึง SVG – คู่มือครบวงจรใ�
 url: /th/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึง SVG – คู่มือครบถ้วนในการบันทึกไฟล์ SVG จาก HTML
 
 เคยสงสัย **วิธีดึง SVG** จากหน้าเว็บโดยไม่ต้องคัดลอก markup ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนามักต้องการดึงกราฟิกเวกเตอร์ออกจากหน้า HTML — ไม่ว่าจะเพื่อสร้างไลบรารีสินทรัพย์การออกแบบหรือเพื่อประมวลผลไอคอนเป็นชุด ในบทแนะนำนี้คุณจะได้เห็นวิธีที่รวดเร็วและเชื่อถือได้ในการ **ดึง SVG จาก HTML**, บันทึกกราฟิกแต่ละอันเป็นไฟล์ของตนเอง, และแม้กระทั่งแปลง snippet ของ SVG ใน HTML ให้เป็นสินทรัพย์อิสระ
@@ -273,8 +269,3 @@ Saved YOUR_DIRECTORY/svg_output/svg_1.svg
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

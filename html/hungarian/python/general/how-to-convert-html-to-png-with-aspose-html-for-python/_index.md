@@ -54,10 +54,6 @@ title: HTML konvertálása PNG-re az Aspose.HTML for Python segítségével
 url: /hu/python/general/how-to-convert-html-to-png-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t PNG-re az Aspose.HTML for Python segítségével
 
 Ha egy Python projektben **HTML-t PNG-re kell konvertálni**, ez az útmutató bemutatja a pontos lépéseket. Megtanulja, hogyan menthet HTML-t PNG-ként, hogyan exportálhat HTML-t PNG-re, és hogyan generálhat PNG-t HTML-ből az Aspose.HTML könyvtár segítségével.
@@ -80,7 +76,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik:
 Futtassa a következő parancsot a terminálban vagy a parancssorban:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a `Converter`, `RasterImageSaveOptions` és `ImageFormat` osztályokat, amelyeket a **HTML PNG-re konvertálásához** használni fog.
@@ -242,8 +238,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
 - [Convert HTML to PNG – Batch Conversion Guide](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

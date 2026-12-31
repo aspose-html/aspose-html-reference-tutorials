@@ -52,10 +52,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -67,10 +66,6 @@ title: 如何设置 Aspose 许可证——完整 Python 指南
 url: /zh/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置 Aspose 许可证 – 完整 Python 指南
 
 是否曾经想过 **如何为你的 Python 项目设置 Aspose 许可证** 而不触及评估限制？你并不是唯一遇到这种情况的人。许多开发者在看到第一条评估信息时会卡住，而一旦了解正确的步骤，解决方法其实非常简单。
@@ -81,7 +76,7 @@ url: /zh/python/general/how-to-set-aspose-license-complete-python-guide/
 
 在开始之前，请确保你具备以下条件：
 
-- 已安装 **Aspose.HTML for Python via .NET**（`pip install aspose-html`）。
+- 已安装 **Aspose.HTML for Python via .NET**（`pip install aspose-html-net`）。
 - 拥有有效的 **Aspose.HTML .NET 许可证文件**（`Aspose.HTML.Python.via.NET.lic`）。
 - 与该包兼容的 .NET 运行时（通常在 Windows、macOS 或 Linux 上为 .NET 6 及以上）。
 - 基本的 Python 知识以及你喜欢的 IDE 或编辑器。
@@ -196,8 +191,3 @@ A: 每个产品都有各自的环境变量（`ASPOSE_PDF_LICENSE_PATH`、`ASPOSE
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何在 Aspose.HTML 的 Java 运行时服务中设置超时](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

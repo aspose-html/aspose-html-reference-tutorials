@@ -50,10 +50,6 @@ title: Cara mengonversi HTML ke Markdown dengan tautan di Python
 url: /id/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi HTML ke Markdown dengan tautan di Python
 
 Jika Anda perlu **mengonversi HTML ke Markdown** dengan cepat, panduan ini menunjukkan langkah‑langkah tepat untuk melakukannya sambil mempertahankan hyperlink dan struktur paragraf. Anda juga akan menemukan **cara menyertakan tautan** sehingga markdown yang dihasilkan terbaca secara alami.  
@@ -69,7 +65,7 @@ Pada bagian berikut kami akan membahas semuanya mulai dari menginstal pustaka hi
 Anda dapat menginstal paket Aspose.HTML dengan pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip profesional:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi.
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik y
 - [Cara Menggunakan Aspose – Mengonversi HTML ke Markdown dan Mengekstrak Tautan](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [Cara Mengekspor Tautan: Mengonversi HTML ke Markdown dengan Aspose.Words](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [Mengonversi HTML ke Markdown dengan Aspose – Panduan Python Lengkap](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

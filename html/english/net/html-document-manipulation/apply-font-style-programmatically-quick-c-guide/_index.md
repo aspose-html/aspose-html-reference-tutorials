@@ -24,10 +24,6 @@ title: Apply Font Style Programmatically – Quick C# Guide
 url: /net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Font Style Programmatically – Quick C# Guide
 
 Ever needed to **apply font style** to a UI element but weren’t sure where to start? You’re not the only one—most developers hit that snag when they first dabble with dynamic text formatting. The good news? In just a few minutes you’ll know exactly how to change a label’s appearance, remove underline from text, and set bold text programmatically without hunting through endless docs.
@@ -231,10 +227,3 @@ What’s next? Try combining this approach with user‑driven settings, or exper
 If you found this **text formatting tutorial** helpful, feel free to drop a comment or share your own variations. Happy coding, and may your UI always look exactly the way you intended! 
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

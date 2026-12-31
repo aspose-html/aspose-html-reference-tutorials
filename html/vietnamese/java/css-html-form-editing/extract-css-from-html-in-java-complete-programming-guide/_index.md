@@ -30,10 +30,6 @@ title: Trích xuất CSS từ HTML trong Java – Hướng dẫn lập trình to
 url: /vi/java/css-html-form-editing/extract-css-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất CSS từ HTML trong Java – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất CSS từ HTML** khi đang xây dựng một công cụ scraper bằng Java hoặc một công cụ kiểm thử UI? Bạn không đơn độc—nhiều lập trình viên gặp khó khăn khi muốn đọc các style đã tính toán mà không có trình duyệt. Tin tốt là gì? Với Aspose.HTML cho Java, bạn có thể tải một tệp HTML, chạy một truy vấn **query selector Java**, và ngay lập tức **lấy giá trị style đã tính toán Java**. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình, từ phân tích tài liệu đến in ra một thuộc tính CSS duy nhất.
@@ -211,8 +207,3 @@ Có câu hỏi hoặc đoạn HTML khó khăn mà bạn không phá vỡ đượ
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

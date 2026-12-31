@@ -22,10 +22,6 @@ title: HTML을 이미지로 변환 튜토리얼 – C#에서 Aspose.HTML로 HTML
 url: /ko/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-with-aspose-html-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to image tutorial – Aspose.HTML으로 HTML을 PNG로 렌더링
 
 끝‑까지 실제로 동작하는 **html to image tutorial**이 필요했나요? 보고서 대시보드를 만들었는데 이메일용 정적 스냅샷이 필요하거나 CMS용 썸네일을 생성하고 있을 수도 있습니다. 어느 쪽이든 HTML을 PNG로 변환하는 것이 어려운 일은 아니지만, 올바른 단계와 약간의 코드가 필요합니다.
@@ -228,8 +224,6 @@ Aspose.HTML의 렌더링 엔진은 JavaScript를 **실행하지** 않습니다. 
 
 ## Visual Overview
 
-![Diagram illustrating the html to image tutorial workflow – load HTML, configure options, render, and save PNG](https://example.com/placeholder.png "html to image tutorial diagram")
-
 *위 이미지는 이 튜토리얼에서 설명한 전체 프로세스를 한눈에 보여줍니다.*
 
 ## Conclusion
@@ -239,8 +233,3 @@ Aspose.HTML의 렌더링 엔진은 JavaScript를 **실행하지** 않습니다. 
 **Next steps:** 다양한 `TextOptions`(예: 커스텀 웹 폰트) 실험, PDF 출력이 필요하면 `PdfRenderingOptions` 클래스 탐색, 혹은 ASP.NET Core 엔드포인트에 통합해 실시간 스크린샷 서비스를 제공해 보세요. 각각은 **render html to png** 워크플로우를 자연스럽게 확장하고 Aspose.HTML 활용 능력을 한 단계 끌어올립니다.
 
 Happy coding, and may your images always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

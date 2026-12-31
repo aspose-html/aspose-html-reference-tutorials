@@ -7,10 +7,6 @@ weight: 17
 url: /ru/java/creating-managing-html-documents/generate-new-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новых HTML-документов с помощью Aspose.HTML для Java
 
 ## Введение
@@ -72,9 +68,3 @@ Aspose.HTML для Java — это библиотека, предназначе�
 Конечно! Библиотека поддерживает широкий спектр функций HTML, включая стили CSS и интеграцию JavaScript.
 ### Где я могу найти дополнительную помощь и поддержку по Aspose.HTML?
  Вы можете посетить форум поддержки Aspose по адресу[Форум Aspose](https://forum.aspose.com/c/html/29) за помощь и поддержку общества.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

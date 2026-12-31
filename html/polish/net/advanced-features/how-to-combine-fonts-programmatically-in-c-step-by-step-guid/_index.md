@@ -23,10 +23,6 @@ title: Jak programowo łączyć czcionki w C# – Przewodnik krok po kroku
 url: /pl/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak łączyć czcionki programowo w C#
 
 Zastanawiałeś się kiedyś **jak łączyć czcionki** w jednej linii kodu C#? Być może tworzysz edytor internetowy, generator PDF lub interfejs gry i potrzebujesz tekstu, który jest jednocześnie **pogrubiony** *i* *pochylony*. Dobra wiadomość – nie musisz pisać dziesiątki oddzielnych wywołań – wystarczy mały trik bitowy i gotowe.
@@ -241,8 +237,3 @@ Omówiliśmy **jak łączyć czcionki** w C# od podstaw: definiowanie enumu `[Fl
 Teraz, gdy znasz ten trik, eksperymentuj – dodaj podkreślenie, przekreślenie lub nawet własne flagi dla cienia czy efektu wytłoczenia. Wzorzec skaluje się znakomicie, pozwalając utrzymać kod UI czystym i wyrazistym.
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim z zespołem lub daj gwiazdkę repozytorium, w którym przechowujesz swoje narzędzia graficzne. Szczęśliwego kodowania i niech Twój tekst zawsze wygląda dokładnie tak, jak sobie wyobrażasz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

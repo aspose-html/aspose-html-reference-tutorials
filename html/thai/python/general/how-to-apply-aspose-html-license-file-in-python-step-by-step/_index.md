@@ -59,10 +59,6 @@ title: วิธีนำไฟล์ใบอนุญาต Aspose.HTML ไป
 url: /th/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการใช้ไฟล์ลิขสิทธิ์ Aspose.HTML ใน Python – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้อง **ใช้ไฟล์ลิขสิทธิ์ Aspose.HTML** ในโครงการ Python คู่มือนี้จะแสดงโค้ดที่คุณต้องใช้อย่างแม่นยำ ไม่ว่าคุณจะสร้างเครื่องมือเว็บ‑สแครปหรือสร้างรายงาน HTML การโหลดลิขสิทธิ์อย่างถูกต้องจะเปิดใช้งานคุณสมบัติทั้งหมดโดยไม่มีลายน้ำการประเมินผล
@@ -74,7 +70,7 @@ url: /th/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-
 ก่อนเริ่มทำตามขั้นตอน ให้ตรวจสอบว่าคุณมี:
 
 * Python 3.8 หรือใหม่กว่า
-* แพคเกจ **Aspose.HTML for Python via .NET** (`aspose-html`) ที่ติดตั้งด้วย `pip install aspose-html`
+* แพคเกจ **Aspose.HTML for Python via .NET** (`aspose-html`) ที่ติดตั้งด้วย `pip install aspose-html-net`
 * ไฟล์ลิขสิทธิ์ที่ถูกต้อง (`Aspose.HTML.Python.via.NET.lic`) อยู่ในตำแหน่งที่โค้ดของคุณสามารถอ่านได้
 * .NET runtime ที่ตรงกับเวอร์ชันของ Aspose.HTML (โดยทั่วไปตัวติดตั้งแพคเกจจะจัดการให้)
 
@@ -218,7 +214,6 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 
 *พร้อมจะลุยต่อหรือยัง? ตรวจสอบบทเรียนต่อไป “Aspose.HTML การแปลง HTML เป็น PDF ใน Python” และ “การจัดการ DOM ด้วย Aspose.HTML สำหรับ Python”*
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -226,8 +221,3 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

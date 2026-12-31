@@ -45,10 +45,6 @@ title: Chuyển đổi HTML sang WebP trong Java – Hướng dẫn chi tiết t
 url: /vi/java/conversion-html-to-various-image-formats/convert-html-to-webp-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang WebP trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi cách **convert html to webp** mà không phải kéo tóc rụng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần *save html as webp* cho các trang đáp ứng hoặc bản tin email băng thông thấp.
@@ -228,8 +224,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

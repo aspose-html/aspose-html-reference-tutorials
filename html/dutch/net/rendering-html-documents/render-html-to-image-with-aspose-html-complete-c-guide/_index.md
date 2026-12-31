@@ -43,10 +43,6 @@ title: HTML renderen naar afbeelding met Aspose.HTML – Complete C#‑gids
 url: /nl/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar afbeelding renderen met Aspose.HTML – Complete C#-gids
 
 Heb je je ooit afgevraagd hoe je **render html to image** direct vanuit een .NET‑applicatie kunt uitvoeren? Je bent niet de enige—veel ontwikkelaars hebben een snelle manier nodig om een complexe webpagina om te zetten naar een PNG of JPEG voor rapporten, miniaturen of e‑mailvoorbeelden. In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat niet alleen HTML naar een afbeelding rendert, maar je ook laat zien **how to convert html to pdf**, de oorspronkelijke bronnen zippen en een paar prestatie‑optimalisatietips toevoegen.
@@ -266,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hoe HTML naar PNG te renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML renderen als PNG in .NET met Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

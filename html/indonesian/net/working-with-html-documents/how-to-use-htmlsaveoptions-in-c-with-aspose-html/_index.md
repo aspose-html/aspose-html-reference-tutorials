@@ -61,10 +61,6 @@ title: Cara menggunakan HtmlSaveOptions di C# dengan Aspose.HTML
 url: /id/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan HtmlSaveOptions di C# dengan Aspose.HTML
 
 Jika Anda perlu mengontrol cara Aspose.HTML menyimpan dokumen HTML, **memahami cara menggunakan HtmlSaveOptions sangat penting**. Tutorial ini menunjukkan langkah‑demi‑langkah cara menggunakan HtmlSaveOptions untuk mengaktifkan gaya web‑font tebal dan miring saat menyimpan dokumen.
@@ -299,17 +295,10 @@ Selanjutnya Anda dapat menjelajahi properti `HtmlSaveOptions` lainnya seperti `I
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Use Aspose to Render HTML to PNG in C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

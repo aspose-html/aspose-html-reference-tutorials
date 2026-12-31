@@ -48,10 +48,6 @@ title: HTML-Dokument mit eingebettetem JavaScript erstellen – Java‑Beispiel
 url: /de/java/creating-managing-html-documents/create-html-document-with-embedded-javascript-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument mit eingebettetem JavaScript erstellen – Java-Beispiel
 
 Haben Sie jemals **HTML-Dokument** aus Java-Code erstellen müssen und sich gefragt, wie man JavaScript darin einbettet? In diesem Leitfaden zeigen wir Ihnen genau das, Schritt für Schritt, und Sie erhalten ein funktionierendes Script‑Engine‑Beispiel, das den endgültigen Zählerwert ausgibt.  
@@ -307,7 +303,7 @@ public class HtmlJsDemo {
           + "<script>"
           + "for (let i = 0; i < 5; i++) {"
           + "  document.getElementById('counter').innerHTML = i
-
+```
 
 ## Was sollten Sie als Nächstes lernen?
 
@@ -316,8 +312,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Leere HTML-Dokumente in Aspose.HTML für Java erstellen](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [HTML-Dokumente aus String in Aspose.HTML für Java erstellen](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [HTML-Dokument in Aspose.HTML für Java speichern](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

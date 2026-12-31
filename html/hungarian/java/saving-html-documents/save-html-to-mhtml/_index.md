@@ -7,10 +7,6 @@ weight: 13
 url: /hu/java/saving-html-documents/save-html-to-mhtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentse a HTML-t MHTML-be az Aspose.HTML for Java-ban
 
 ## Bevezetés
@@ -115,9 +111,3 @@ Igen, az Aspose.HTML különféle fájlformátumokat támogat, lehetővé téve 
 
 ### Hol találok további dokumentációt az Aspose.HTML for Java-ról?
  Részletes dokumentációt és példákat találhat az oldalon[Aspose HTML dokumentációs oldal](https://reference.aspose.com/html/java/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

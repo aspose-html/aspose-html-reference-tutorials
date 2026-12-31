@@ -24,10 +24,6 @@ title: Como salvar HTML em C# – Guia completo usando um manipulador de recurso
 url: /pt/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado
 
 Já se perguntou **como salvar HTML** sem tocar no sistema de arquivos? Talvez você esteja construindo um serviço nativo da nuvem que precise gerar uma página HTML on‑the‑fly, compactá‑la ou enviá‑la diretamente de volta a um cliente. Nesse caso, uma abordagem apenas em memória é exatamente o que você precisa.  
@@ -257,8 +253,3 @@ A abordagem é leve, amigável a testes e perfeita para arquiteturas cloud‑fir
 - Transmitir o resultado diretamente para uma resposta HTTP em ASP.NET Core.
 
 Experimente, ajuste o manipulador conforme suas necessidades e deixe a magia em memória simplificar seu pipeline de processamento de HTML. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

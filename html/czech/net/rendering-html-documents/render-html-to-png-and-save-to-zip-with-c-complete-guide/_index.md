@@ -23,10 +23,6 @@ title: Vykreslení HTML do PNG a uložení do ZIP pomocí C# – Kompletní prů
 url: /cs/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderování HTML do PNG a uložení do ZIP pomocí C# – Kompletní průvodce
 
 Už jste někdy potřebovali **renderovat HTML do PNG**, ale nevedeli ste, jak udržet obrázek a původní markup pohromadě? Nejste v tom sami – mnoho vývojářů narazí na tento problém při tvorbě reportovacích nástrojů, náhledů e‑mailů nebo offline balíčků dokumentace.  
@@ -272,8 +268,3 @@ A: Vestavěná třída `ZipArchive` nepodporuje šifrování. Pro takovou funkci
 ## Závěr
 
 Nyní máte
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

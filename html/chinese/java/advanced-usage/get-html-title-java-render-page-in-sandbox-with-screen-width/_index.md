@@ -18,10 +18,6 @@ title: 获取 HTML 标题 Java – 在沙盒中按屏幕宽度渲染页面
 url: /zh/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 HTML 标题 Java – 在沙盒中使用屏幕宽度渲染页面
 
 是否曾经需要 **获取 HTML 标题 Java**，但不确定如何避免网络意外或渲染不一致？你并不孤单。在许多自动化项目中，页面标题是你首先获取的数据，但可靠地获取它可能是一件头疼的事——尤其是当页面依赖特定视口大小时。  
@@ -165,10 +161,3 @@ Selenium 驱动真实浏览器，重量大且更难沙盒化。Aspose.HTML 离�
 我们展示了如何通过创建一个 **设置屏幕宽度 Java** 的沙盒，加载远程页面，然后使用单行方法 **提取页面标题 Java**，可靠地 **获取 HTML 标题 Java**。该示例完整、开箱即用，说明了控制视口对获得确定性结果的重要性。  
 
 试一试，调整屏幕尺寸，观察不同断点下标题的变化。当你熟悉后，可以将模式扩展到抓取 meta 描述、Open Graph 标签，甚至完整的 DOM 片段。祝编码愉快，愿你的标题永远准确！
-
-![获取 HTML 标题 Java 示例输出](https://example.com/images/get-html-title-java.png "获取 HTML 标题 Java – 控制台输出显示提取的标题")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

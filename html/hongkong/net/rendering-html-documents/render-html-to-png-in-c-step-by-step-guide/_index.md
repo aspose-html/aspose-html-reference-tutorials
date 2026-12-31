@@ -22,10 +22,6 @@ title: 在 C# 中將 HTML 轉換為 PNG – 步驟指南
 url: /zh-hant/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為 PNG – 完整程式教學
 
 曾經需要 **render HTML to PNG**，卻不確定哪個函式庫能提供像素完美的結果嗎？你並不孤單。在許多 web‑to‑image 工作流程中，開發人員常會碰到缺少字型、文字模糊，或是那個令人頭疼的「如何在不先寫入磁碟的情況下擷取 HTML？」  
@@ -137,14 +133,6 @@ Console.WriteLine("Rendered image saved.");
 ```
 
 執行程式後，你會在工作目錄看到名為 `output.png` 的檔案。裡面包含以粗斜體樣式渲染的 `<h1>` 標題。
-
-### 預期輸出
-
-| Description | Screenshot |
-|-------------|------------|
-| 渲染的 PNG，顯示 “Aspose.HTML demo – render html to png” 以粗斜體呈現 | ![render html to png example output](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png example output* – 這符合 alt 屬性的 SEO 要求。
 
 ---
 
@@ -261,8 +249,3 @@ Rendered image saved.
 - **PDF conversion:** 若需 **convert html to pdf** 而非 PNG，可將 `ImageRenderer` 換成 `PdfRenderer`。
 
 歡迎嘗試不同的渲染選項、切換輸出格式，或將程式碼嵌入即時回傳影像的 Web API 中。若遇到問題，請在下方留言 – 祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

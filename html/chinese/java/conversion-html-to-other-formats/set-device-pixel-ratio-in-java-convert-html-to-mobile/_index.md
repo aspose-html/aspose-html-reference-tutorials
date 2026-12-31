@@ -22,10 +22,6 @@ title: 在 Java 中设置设备像素比率 – 将 HTML 转换为移动端
 url: /zh/java/conversion-html-to-other-formats/set-device-pixel-ratio-in-java-convert-html-to-mobile/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置设备像素比 – 将 HTML 转换为移动端
 
 是否曾想过如何在 Java 中 **设置设备像素比**，让你的 HTML 看起来就像在手机上一样？你并不孤单。许多开发者在尝试 **将 HTML 转换为移动端** 时会卡住，因为没有真实设备，只能猜测布局是否真的有效。  
@@ -166,8 +162,3 @@ public class MobileSandbox {
 ## 小结
 
 现在你已经掌握了一套可靠的 **设置设备像素比** 工作流，能够 **将 HTML 转换为移动端** 并在本地进行完整的渲染与保存。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

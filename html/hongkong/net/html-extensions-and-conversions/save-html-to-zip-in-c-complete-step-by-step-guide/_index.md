@@ -23,10 +23,6 @@ title: 在 C# 中將 HTML 儲存為 ZIP – 完整逐步指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 儲存為 ZIP – 完整分步指南
 
 曾經需要 **save HTML to ZIP** 卻不確定該使用哪些類別嗎？你並不孤單——許多開發者在想要一個包含 HTML 頁面以及其所有圖片、CSS 或腳本的單一壓縮檔時，都會碰到同樣的問題。  
@@ -268,8 +264,3 @@ foreach (var (html, name) in pages)
 ---
 
 ## 結論
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

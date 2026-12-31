@@ -22,10 +22,6 @@ title: 在 C# 中從字串建立 HTML – 自訂資源處理程式指南
 url: /zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從字串建立 HTML – 自訂資源處理器指南
 
 是否曾在 .NET 應用程式中需要 **從字串建立 html**，卻不確定要如何在不寫入暫存檔的情況下取得輸出？你並不孤單。在許多自動化情境下，你會想要 **將 html 轉換為字串**，直接把它導入記憶體緩衝區，甚至 **在主控台輸出 html** 以進行除錯。  
@@ -41,8 +37,6 @@ url: /zh-hant/net/html-document-manipulation/create-html-from-string-in-c-custom
 - 快速 **在主控台輸出 html** 以便快速驗證。  
 
 不需要外部服務、檔案 I/O，只有純 C# 程式碼，隨時可放入任何 Console 或 ASP.NET 專案。
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *圖片說明：展示程式碼片段與主控台輸出的「從字串建立 HTML」範例。*
 
@@ -234,8 +228,3 @@ class Program
 在你的下一個微服務、單元測試或快速腳本中試試看吧。此模式具備可擴充性、效能佳，且能讓程式碼保持整潔。  
 
 如果在實作過程中遇到問題或有其他想法，歡迎在下方留言討論。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

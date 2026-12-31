@@ -21,10 +21,6 @@ title: HTML 轉 PDF 教學 – 使用 Aspose 將 HTML 轉換為 PDF
 url: /zh-hant/net/html-extensions-and-conversions/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF 教學 – 使用 Aspose 將 HTML 轉換為 PDF
 
 有沒有想過如何在不抓狂的情況下，將雜亂的網頁轉換成清晰的 PDF 檔案？你並不孤單。在本 **html to pdf tutorial** 中，我們將示範如何使用 Aspose HTML for .NET **render html as pdf**，並支援 JavaScript 執行與抗鋸齒，讓結果看起來更專業。
@@ -173,8 +169,6 @@ class Program
 
 **預期輸出：** 會產生一個名為 `output.pdf` 的檔案，與 `input.html` 同目錄。開啟後，你會看到與原始頁面忠實對應的 PDF，且包含所有由 JavaScript 產生的內容。
 
-![HTML to PDF 教學輸出預覽](https://example.com/preview.png "HTML to PDF 教學 – 呈現的 PDF 結果")
-
 *圖片替代文字：* **html to pdf tutorial** 預覽，顯示渲染後的 PDF 頁面。
 
 ## 結論  
@@ -184,8 +178,3 @@ class Program
 接下來可以做什麼？試著讓轉換器接受 URL 而非本機檔案、測試列印用的 CSS media queries，或將程式碼整合到 ASP.NET Core 端點，讓使用者即時下載 PDF。只要結合 Aspose 的彈性與對渲染管線的深入了解，應用無限可能。
 
 對於邊緣案例、授權或效能有任何疑問嗎？在下方留言，我們會盡快回覆，祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan zipeljük a HTML-t C#-ban – HTML betöltése és egyéni kezelő
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan zip‑eljük a HTML‑t C#‑ban – Teljes vég‑től‑végig útmutató
 
 Gondolkodtál már azon, **hogyan zip‑elheted a HTML‑t**, miközben még mindig szerkesztheted az eredeti fájlt, sőt képként is megjelenítheted? Lehet, hogy egy jelentéskészítő eszközt építesz, amelynek egy weboldalt és annak erőforrásait kell egy csomagba foglalnia, vagy egyszerűen csak egy statikus webhelyet szeretnél egyetlen archívumban szállítani. Bármelyik esetben a megfelelő helyen jársz.
@@ -243,10 +239,3 @@ Igen – állítsd be a `renderingOptions.Width` és `renderingOptions.Height` �
 Mi a következő lépés? Próbáld meg több oldalt egy archívumba tömöríteni, vagy PDF‑eket generálni PNG helyett a könyvtár PDF renderelési opcióival. Továbbá felfedezheted a ZIP titkosítását vagy egy manifest fájl hozzáadását a verziókezeléshez.
 
 Boldog kódolást, és élvezd a webtartalom C#‑os csomagolásának egyszerűségét! 
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "hogyan zip‑eljük a html példadiagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

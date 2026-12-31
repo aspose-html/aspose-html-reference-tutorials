@@ -22,10 +22,6 @@ title: Cara merender HTML menjadi gambar dengan C# – Panduan Lengkap
 url: /id/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara merender html menjadi gambar dengan C# – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara merender html** menjadi bitmap tanpa harus mengunduh mesin peramban yang berat? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka membutuhkan PNG cepat dari sebuah potongan, halaman penuh, atau bahkan dokumen HTML yang dikemas dalam ZIP. Pada tutorial ini kami akan membahas solusi praktis yang **mengaktifkan antialiasing**, memungkinkan Anda **memuat file HTML**, mendukung **HTML dari string**, dan menunjukkan cara menerapkan **gaya huruf tebal**—semua dalam C# biasa.
@@ -228,10 +224,3 @@ Kami telah membahas **cara merender html** menjadi gambar menggunakan C#, mendem
 Langkah selanjutnya? Coba ganti `WebFontStyle.Bold` dengan `Italic` atau keluarga font khusus, bereksperimen dengan kombinasi `Width`/`Height` yang berbeda, atau integrasikan pipeline ini ke endpoint ASP.NET Core yang mengembalikan PNG sesuai permintaan. Langit adalah batasnya.
 
 Punya pertanyaan lebih lanjut tentang rendering HTML, trik antialiasing, atau pengemasan ZIP? Tinggalkan komentar, dan selamat coding! 
-
-![Contoh cara merender html](image-placeholder.png "Contoh cara merender html – PNG yang dirender dengan antialiasing dan teks tebal")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

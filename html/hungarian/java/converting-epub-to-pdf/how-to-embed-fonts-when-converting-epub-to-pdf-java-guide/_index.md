@@ -25,10 +25,6 @@ title: Hogyan ágyazzuk be a betűtípusokat az EPUB PDF-re konvertálásakor �
 url: /hu/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzuk be a betűtípusokat EPUB PDF‑re konvertálásakor – Java útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzuk be a betűtípusokat**, amikor egy EPUB fájlt egy kifinomult PDF‑vé kell alakítani? Nem vagy egyedül. Sok fejlesztő szembesül a problémával, hogy a kapott PDF alapértelmezett rendszerbetűtípusok kusza keverékét mutatja, ahelyett, hogy az eredeti e‑könyv gyönyörű tipográfiáját tükrözné.
@@ -175,8 +171,6 @@ A program futtatása kiír egy megerősítő sort, és létrehozza az `output.pd
 
 ## Vizuális összefoglaló
 
-![Diagram, amely bemutatja a betűtípusok beágyazását EPUB‑PDF konverzió során](https://example.com/diagram-embed-fonts.png "Hogyan ágyazzuk be a betűtípusokat")
-
 *A fenti kép a folyamatot ábrázolja: EPUB → HTMLDocument → PdfSaveOptions (betűtípusok beágyazása + margók) → Converter → PDF.*
 
 ## Következtetés
@@ -190,8 +184,3 @@ Ezután érdemes lehet felfedezni:
 - Különböző margóértékek kipróbálása a specifikus oldalméretekhez (`set pdf margins` a célnyomtatóhoz).
 
 Nyugodtan módosítsd a kódot, próbálj ki különböző betűtípusokat, vagy kombináld ezt más Aspose funkciókkal, például PDF titkosítással. Boldog kódolást, és legyenek a PDF‑eid mindig tökéletes tipográfiával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

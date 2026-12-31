@@ -21,10 +21,6 @@ title: 在 C# 中從 HTML 產生圖片 – 完整逐步教學
 url: /zh-hant/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 HTML 建立影像 – 完整步驟指南
 
 曾經需要 **從 HTML 建立影像**，卻不確定該選哪個函式庫嗎？你並不孤單。許多開發者在想把網頁樣式的報表轉成 PNG（用於電子郵件附件或縮圖）時，都會卡在同一個問題上。
@@ -224,8 +220,3 @@ HTML rendered and saved to memory stream.
 現在你已掌握 **如何在 C# 中使用 Aspose.HTML 從 HTML 建立影像**、**如何將 HTML 轉換為 PNG**，以及 **如何在不產生中間檔案的情況下將串流寫入檔案**。此方法乾淨、全受管理，且跨平台運作。
 
 快試試看，調整尺寸、改用 JPEG，或把程式碼掛到 Web 服務上——可能性無限。如果遇到任何問題，歡迎留下評論，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

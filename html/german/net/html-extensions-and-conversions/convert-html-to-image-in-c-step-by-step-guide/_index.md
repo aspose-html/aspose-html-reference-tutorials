@@ -50,10 +50,6 @@ title: HTML in ein Bild konvertieren in C# – Schritt‑für‑Schritt‑Anleit
 url: /de/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in Bild konvertieren in C# – Komplettanleitung
 
 Haben Sie jemals **HTML in Bild konvertieren** müssen, waren sich aber nicht sicher, welche Bibliothek pixelgenaue Ergebnisse liefert? Sie sind nicht allein. Egal, ob Sie einen Thumbnail‑Dienst erstellen, eine Webseite archivieren oder Social‑Media‑Vorschauen generieren, das Umwandeln einer Live‑Seite in ein PNG ist ein nützlicher Trick für Ihr Werkzeugset.
@@ -288,16 +284,8 @@ Bereit für die nächste Herausforderung? Versuchen Sie, einen Vollbild‑Screen
 
 Wenn Sie auf ein Problem stoßen oder einen coolen Anwendungsfall teilen möchten, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden!  
 
-![Beispielausgabe der HTML‑zu‑Bild‑Konvertierung](https://example.com/placeholder-output.png "Beispielausgabe der HTML‑zu‑Bild‑Konvertierung")
-
-
 ## Verwandte Tutorials
 
 - [HTML zu PNG Java – HTML mit Aspose.HTML in PNG konvertieren](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML in PNG in .NET mit Aspose.HTML konvertieren](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [HTML zu PNG mit Aspose rendern – Komplettanleitung](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

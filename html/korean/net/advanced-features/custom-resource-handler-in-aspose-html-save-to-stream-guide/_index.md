@@ -23,10 +23,6 @@ title: Aspose HTML의 사용자 정의 리소스 핸들러 – 스트림 저�
 url: /ko/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler – Capture HTML Output with Aspose HTML
 
 Aspose HTML이 변환 중에 쓰는 모든 파일을 가로채는 **custom resource handler**가 필요했던 적 있나요? HTML, 이미지, CSS 등을 디스크가 아닌 메모리로 바로 파이프하고 싶었을 수도 있습니다. 이는 상태를 유지하지 않아야 하는 웹 서비스나, 나중에 처리하기 위해 **HTML을 스트림에 저장**하고자 할 때 매우 흔한 시나리오입니다.
@@ -279,8 +275,3 @@ class SaveToStreamTutorial
 - **ASP.NET Core에서 HTTP 응답으로 직접 스트리밍**하여 즉시 다운로드 제공.
 
 한 번 적용해 보면 맞춤형 **custom resource handler**가 실제 시나리오에서 얼마나 강력한지 체감할 수 있을 겁니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

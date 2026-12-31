@@ -25,10 +25,6 @@ title: Buat Memory Stream di C# – Panduan Lengkap dengan Rendering HTML & Eksp
 url: /id/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Memory Stream di C# – Panduan Lengkap dengan Rendering HTML & Ekspor ZIP
 
 Pernah bertanya-tanya bagaimana cara **create memory stream** di C# dan kemudian mengubah dokumen HTML menjadi gambar PNG, file ZIP, atau bahkan mengubah gaya font secara langsung? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan representasi dokumen dalam memori tetapi tidak ingin menyentuh sistem file.  
@@ -170,10 +166,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **Apa yang akan Anda lihat:** File PNG bernama `out.png` di dalam `YOUR_DIRECTORY` yang terlihat persis seperti browser merender HTML, tetapi dengan gaya bold‑italic yang kami setel sebelumnya.
 
-![Tangkapan layar output create memory stream](placeholder-image.png "contoh create memory stream")
-
-*Teks alt gambar mencakup kata kunci utama untuk memenuhi SEO.*
-
 ## Pertanyaan Umum & Hal-hal yang Perlu Diwaspadai
 
 | Pertanyaan | Jawaban |
@@ -274,8 +266,3 @@ Jika Anda siap melanjutkan, coba:
 - **Gabungkan beberapa halaman HTML** menjadi satu ZIP untuk ekspor massal.
 
 Silakan bereksperimen, dan jangan ragu untuk meninggalkan komentar jika Anda mengalami kendala. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

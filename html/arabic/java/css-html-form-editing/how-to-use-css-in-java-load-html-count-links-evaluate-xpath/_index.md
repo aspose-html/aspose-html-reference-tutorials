@@ -50,10 +50,6 @@ title: كيفية استخدام CSS في جافا – تحميل HTML، عد ا
 url: /ar/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام CSS في Java – تحميل HTML، عد الروابط وتقييم XPath
 
 هل تساءلت يومًا **كيف تستخدم محددات CSS** أثناء معالجة ملف HTML في Java؟ ربما تقوم بإنشاء زاحف ويب، أو أداة استخراج بيانات، أو تحتاج فقط إلى تدقيق موقع ثابت. الخبر السار؟ لا تحتاج إلى كتابة محلل مخصص من الصفر—المكتبات الحديثة تتيح لك دمج محددات CSS4 مع تعبيرات XPath 3.1 في سير عمل واحد ومنظم.
@@ -261,10 +257,7 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في مشاركته، أو وضع نجمة على المستودع، أو ترك تعليق بحالات الاستخدام الخاصة بك. برمجة سعيدة!
 
-![مخطط مثال كيفية استخدام CSS](https://example.com/diagram.png "مثال كيفية استخدام CSS")
-
 ---
-
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
@@ -273,8 +266,3 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

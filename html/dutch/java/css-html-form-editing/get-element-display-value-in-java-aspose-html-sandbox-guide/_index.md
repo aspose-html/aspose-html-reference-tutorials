@@ -32,10 +32,6 @@ title: Element‑weergavewaarde ophalen in Java – Aspose HTML Sandbox‑gids
 url: /nl/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Element Display-waarde ophalen in Java – Aspose HTML Sandbox-gids
 
 Heb je je ooit afgevraagd hoe je **get element display value** kunt ophalen van een live HTML‑pagina terwijl je doet alsof je op een telefoon zit? Je bent niet de enige. In veel test‑ of automatiseringsscenario's moet je weten of een navigatiebalk verborgen, zichtbaar of door CSS‑media‑queries wordt omgeschakeld. Deze tutorial leidt je stap voor stap door dat proces—met behulp van de sandbox‑functie van Aspose.HTML for Java om een HTML‑document te laden, een mobiel‑achtige user‑agent te configureren, een element op selector te zoeken en uiteindelijk de berekende stijl uit te lezen.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Как получить CSS в Java — с использованием q
 url: /ru/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить CSS в Java – используя querySelector и вычисленный стиль
 
 Когда‑нибудь задумывались **как получить CSS** из HTML‑узла, пока пишете код на Java? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен фактически отрендеренный стиль — например, окончательный `color` у `<p>`, у которого несколько каскадных правил. Хорошая новость? С Aspose.HTML вы можете выполнять запрос к DOM, попросить движок выдать *вычисленный* стиль и получить ровно то, что нужно.
@@ -201,8 +197,3 @@ Aspose.HTML стремится к рендерингу, соответствую
 Мы рассмотрели **how to get CSS** в Java с использованием Aspose.HTML, продемонстрировали полный рабочий процесс **query selector java**, и показали, как **get computed style** и читать любое нужное вам свойство. Обладая этим шаблоном, извлечение CSS из HTML становится простым делом — больше не нужно гадать, какое правило выигрывает каскад.
 
 Попробуйте, измените селектор, извлеките разные свойства, и вы быстро поймёте, почему этот подход является предпочтительным для серверного анализа стилей. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

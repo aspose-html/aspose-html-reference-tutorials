@@ -52,10 +52,6 @@ title: Converter HTML para PDF em Java – Guia de Pool de Threads Paralelas
 url: /pt/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para PDF em Java – Guia de Pool de Threads Paralelas  
 
 Já se perguntou como **converter HTML para PDF** sem bloquear sua UI ou esperar que cada arquivo termine um por um? Você não está sozinho. Em muitos cenários corporativos temos dezenas de relatórios, faturas ou páginas de marketing que precisam se tornar PDFs ao mesmo tempo, e fazer isso sequencialmente simplesmente não é eficiente.  
@@ -288,8 +284,3 @@ Agora você tem uma receita testada em batalha para **converter HTML para PDF** 
 - [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converter HTML para PDF Java – Configurando o Ambiente no Aspose.HTML](/html/english/java/configuring-environment/)
 - [Converter HTML para PDF em Java – Guia Passo a Passo com Configurações de Tamanho de Página](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

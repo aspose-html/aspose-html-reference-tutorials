@@ -24,10 +24,6 @@ title: Πώς να αναλύσετε HTML με Java – Φόρτωση, ερώ�
 url: /el/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναλύσετε HTML Java – Φόρτωση, Ερώτημα & Καταμέτρηση Στοιχείων
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναλύσετε HTML Java** όταν χρειάζεται να εξάγετε δεδομένα προϊόντων ή να αναλύσετε μια ιστοσελίδα; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν δυσκολίες προσπαθώντας να διαβάσουν ένα στατικό αρχείο HTML και να εξάγουν μόνο τα τμήματα που τους ενδιαφέρουν.  
@@ -174,8 +170,3 @@ Gallery contains 12 images.
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα thumbs‑up, μοιραστείτε τον με έναν συνεργάτη, ή αφήστε ένα σχόλιο παρακάτω με τη δική σας περίπτωση χρήσης. Καλή ανάλυση!  
 
 ![Παράδειγμα πώς να αναλύσετε HTML Java](/images/how-to-parse-html-java.png)<!-- alt: πώς να αναλύσετε html java -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

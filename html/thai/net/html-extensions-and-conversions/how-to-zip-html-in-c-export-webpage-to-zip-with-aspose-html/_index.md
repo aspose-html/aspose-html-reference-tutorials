@@ -23,10 +23,6 @@ title: วิธีบีบอัด HTML เป็น ZIP ใน C# – ส่
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-in-c-export-webpage-to-zip-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด HTML เป็น ZIP ใน C# – ส่งออกหน้าเว็บเป็น ZIP ด้วย Aspose.HTML
 
 เคยสงสัย **วิธีบีบอัด HTML** โดยตรงจากแอปพลิเคชัน C# ของคุณหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการเราต้อง **ส่งออกหน้าเว็บ** โดยดึงรูปภาพ, CSS, และสคริปต์ทั้งหมด แล้วบรรจุไว้ในไฟล์เดียวเพื่อใช้งานออฟไลน์หรือแจกจ่าย  
@@ -238,8 +234,3 @@ class Program
 ## สรุป
 
 เราได้อธิบาย **วิธีบีบอัด HTML** ใน C# ตั้งแต่ต้นจนจบ แสดงวิธี **export webpage** ทรัพยากร, **download webpage resources**, และ **save HTML as zip** ด้วย `ResourceHandler` ที่กำหนดเอง วิธีนี้ยืดหยุ่นพอที่จะจัดการไฟล์ขนาดใหญ่, การยืนยันตัวตน, และกรณีอื่น ๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

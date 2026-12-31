@@ -31,10 +31,6 @@ title: Cách sử dụng SaveOptions trong Python – Cắt bớt các trang HTM
 url: /vi/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng SaveOptions trong Python – Cắt Bớt Trang HTML
 
 Bạn đã bao giờ tự hỏi **cách sử dụng SaveOptions** để thu gọn một tệp HTML khổng lồ mà không làm hỏng gì không? Bạn không phải là người duy nhất. Khi bạn tải một trang có hàng chục tài nguyên lồng nhau—như CSS, JS, hoặc thậm chí các đoạn HTML khác—kết quả đầu ra có thể phình to không kiểm soát được.  
@@ -194,8 +190,6 @@ Chạy script, chỉ định `INPUT` tới bất kỳ tệp HTML phức tạp n�
 
 Dưới đây là một sơ đồ nhanh minh họa luồng—từ việc tải tài liệu, qua xử lý tài nguyên, đến lưu kết quả đã cắt bớt.
 
-![ví dụ cách sử dụng saveoptions](https://example.com/placeholder.png "Sơ đồ minh họa cách sử dụng SaveOptions để cắt bớt các trang HTML")
-
 *Văn bản thay thế:* **ví dụ cách sử dụng saveoptions** – hiển thị quy trình ba bước: tải, cấu hình và lưu tài liệu HTML.
 
 ---
@@ -234,8 +228,3 @@ Hãy thử nghiệm, thay đổi giá trị `max_handling_depth` và để các 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

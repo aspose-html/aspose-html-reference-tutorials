@@ -45,10 +45,6 @@ title: HTML'den PDF Oluştur – Aspose HTML'den PDF'ye Tam Kılavuz
 url: /tr/python/general/create-pdf-from-html-complete-aspose-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF Oluştur – Tam Aspose HTML to PDF Kılavuzu
 
 Hiç **HTML'den PDF oluştur**manız gerekti ama işi bir milyon bağımlılık olmadan yapacak kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Birçok web‑uygulama senaryosunda—faturalar, raporlar veya statik site anlık görüntüleri gibi—**HTML'yi PDF olarak kaydetmek** isteyeceksiniz ve Aspose'un HTML dönüştürücüsü bunu çok kolay hâle getiriyor.
@@ -65,7 +61,7 @@ Bu **HTML to PDF tutorial**da ihtiyacınız olan her satırı adım adım incele
 > Pro ipucu: Windows kullanıyorsanız önce **pythonnet** paketini kurun; bu paket Python ile Aspose'un kullandığı .NET kütüphanesi arasında köprü görevi görür.
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Şimdi ön koşullar halledildi, işe koyulalım.
@@ -269,8 +265,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java ile HTML'den PDF Oluştur – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [HTML'den PDF Oluştur – Aspose.HTML for Java'da Kullanıcı Stil Sayfası Ayarla](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: HTML opslaan als ZIP met een aangepaste resourcehandler in C#
 url: /nl/net/advanced-features/save-html-as-zip-with-a-custom-resource-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als ZIP met een aangepaste resource‑handler in C#
 
 Als je **HTML als ZIP wilt opslaan** terwijl je controle hebt over hoe gekoppelde resources worden opgeslagen, biedt deze gids een volledige oplossing. Je leert hoe je een aangepaste resource‑handler maakt, Aspose.HTML‑opslaan‑opties configureert en een draagbaar ZIP‑archief genereert dat het HTML‑bestand en de bijbehorende assets bevat.
@@ -313,8 +309,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in C# – Convert HTML to ZIP Tutorial](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

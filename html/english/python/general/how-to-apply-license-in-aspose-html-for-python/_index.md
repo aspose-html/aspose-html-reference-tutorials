@@ -50,10 +50,6 @@ title: How to apply license in Aspose.HTML for Python
 url: /python/general/how-to-apply-license-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to apply license in Aspose.HTML for Python
 
 If you need to **how to apply license** in Aspose.HTML for Python, this guide gives you a complete, ready‑to‑run solution. By the end of the first two sentences you’ll know exactly how to set license path so the library works without trial‑mode limitations.
@@ -77,7 +73,7 @@ If you already have these prerequisites, you can move straight to the implementa
 Aspose.HTML for Python is distributed as a .NET‑based package that you install via `pip`. Run the following command in your terminal or command prompt:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The installer pulls the necessary .NET runtime components and makes the `aspose.html` namespace available to your Python code. Installing the package is a one‑time step; after that you can focus on **how to apply license** in your scripts.
@@ -225,17 +221,10 @@ Running this script will:
 2. **Set license path** – use a robust, platform‑independent construction.  
 3. Produce `license_demo.pdf` without any watermark, confirming that
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF with Aspose HTML – Async Java Guide](/html/english/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

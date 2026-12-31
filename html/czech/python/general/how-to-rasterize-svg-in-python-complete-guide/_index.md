@@ -47,10 +47,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: Jak rasterizovat SVG v Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak rasterizovat SVG v Pythonu – Kompletní průvodce
 
@@ -77,12 +71,10 @@ Before we dive, make sure you have:
 
 - Python 3.8 nebo novější (knihovna podporuje 3.6+)
 - Instalovatelná kopie **Aspose.HTML for Python via .NET** pomocí pipu  
-  (`pip install aspose-html`) – jedná se o jedinou externí závislost.
+  (`pip install aspose-html-net`) – jedná se o jedinou externí závislost.
 - SVG soubor, který chcete rasterizovat (libovolná vektorová grafika stačí).
 
 To je vše. Žádné těžké balíky pro zpracování obrazu, žádné externí CLI nástroje. Pouze Python a jeden balíček.
-
-![Jak rasterizovat SVG v Pythonu – diagram procesu konverze](https://example.com/placeholder-image.png "Jak rasterizovat SVG v Pythonu – diagram procesu konverze")
 
 ## Krok 1: Instalace a import Aspose.HTML
 
@@ -90,7 +82,7 @@ Nejprve – nainstalujte knihovnu na svůj počítač a importujte třídy, kter
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -271,8 +263,3 @@ Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komen
 - [Jak převést SVG na obrázek s Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG dokumentu jako PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Převod SVG na PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

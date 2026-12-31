@@ -24,10 +24,6 @@ title: تحويل ماركداون إلى HTML في جافا – دليل سري
 url: /ar/java/creating-managing-html-documents/convert-markdown-to-html-in-java-quick-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Markdown إلى HTML في Java – دليل سريع مع Aspose
 
 هل تساءلت يومًا كيف **تحويل markdown إلى html** دون أن تشد شعرك؟ أنت لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحتاجون إلى تحويل ملفات `.md` الخفيفة إلى صفحات جاهزة للمتصفح، خاصةً داخل بيئة Java.
@@ -44,8 +40,6 @@ url: /ar/java/creating-managing-html-documents/convert-markdown-to-html-in-java-
 | Maven 3.6+ (or Gradle) | يبسط إدارة التبعيات. |
 | A plain‑text Markdown file (`input.md`) | هذا هو المصدر الذي ستقوم بتحويله. |
 | An IDE or text editor (IntelliJ, VS Code, Eclipse) | لتحرير وتشغيل الشيفرة. |
-
-![مخطط عملية تحويل markdown إلى html](https://example.com/markdown-to-html.png "تحويل markdown إلى html")  
 
 *Image alt text: مخطط عملية تحويل markdown إلى html*
 
@@ -224,8 +218,4 @@ my-markdown-converter/
         <dependency>
             <groupId>com.aspose</groupId>
             <
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

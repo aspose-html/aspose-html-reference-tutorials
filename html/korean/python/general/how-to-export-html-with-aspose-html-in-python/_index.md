@@ -46,10 +46,6 @@ title: Python에서 Aspose.HTML을 사용하여 HTML 내보내는 방법
 url: /ko/python/general/how-to-export-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 내보내기 방법 – 완전한 Python 가이드
 
 웹 페이지에서 **HTML을 내보내어** 깔끔한 PDF, 선명한 PNG, 혹은 순수 텍스트 Markdown으로 변환하고 싶으신가요? 여러분만 그런 것이 아닙니다. 많은 프로젝트에서 동적인 HTML 보고서를 공유 가능한 문서로 바꾸는 필요성이 “렌더링”이라는 말을 하기 전에 급히 떠오르곤 합니다. 다행히도 Python용 Aspose.HTML 라이브러리를 사용하면 이 작업이 식은 죽 먹기입니다.
@@ -72,7 +68,7 @@ url: /ko/python/general/how-to-export-html-with-aspose-html-in-python/
 먼저 라이브러리를 머신에 설치합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 그 다음 스크립트에서 `Converter` 클래스를 임포트합니다.
@@ -229,8 +225,6 @@ python export_html.py
 
 ![HTML 내보내기 예시 출력](image.png "HTML 내보내기 미리보기")
 
-*Alt 텍스트는 SEO 준수를 위해 주요 키워드를 포함합니다.*
-
 ## 자주 묻는 질문 및 주의 사항
 
 | Question | Answer |
@@ -265,8 +259,3 @@ Aspose.HTML for Python을 사용해 **HTML을 내보내는** 전체 과정을 �
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

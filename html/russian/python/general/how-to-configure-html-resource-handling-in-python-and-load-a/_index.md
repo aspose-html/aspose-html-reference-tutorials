@@ -33,10 +33,6 @@ title: Как настроить обработку HTML‑ресурсов в P
 url: /ru/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как настроить обработку HTML‑ресурсов в Python и загрузить HTML‑документ
 
 Если вам нужно **настроить обработку HTML‑ресурсов** при работе с HTML‑файлами в Python, это руководство покажет, как это сделать. Вы также узнаете лучший способ **загрузить HTML‑документ python** с помощью библиотеки Aspose.HTML for Python, чтобы безопасно и эффективно обрабатывать вложенные ресурсы.
@@ -48,7 +44,7 @@ url: /ru/python/general/how-to-configure-html-resource-handling-in-python-and-lo
 Перед началом убедитесь, что у вас есть:
 
 - Python 3.8 или новее.
-- Пакет `aspose.html` (устанавливается командой `pip install aspose-html`).
+- Пакет `aspose.html` (устанавливается командой `pip install aspose-html-net`).
 - Входной HTML‑файл, расположенный в известной директории (например, `YOUR_DIRECTORY/input.html`).
 
 Эти требования гарантируют, что код будет работать без дополнительной настройки.
@@ -171,7 +167,7 @@ python configure_html_resource_handling_example.py
 
 ## Troubleshooting checklist
 
-- **ImportError** – Убедитесь, что `aspose-html` установлен (`pip install aspose-html`).
+- **ImportError** – Убедитесь, что `aspose-html` установлен (`pip install aspose-html-net`).
 - **FileNotFoundError** – Проверьте, что `input_path` указывает на существующий файл.
 - **Unexpected resource loss** – Если ресурсы исчезают, увеличьте `max_handling_depth` или включите конкретные флаги `handle_*`.
 - **Performance concerns** – Уменьшите глубину или отключите ненужные обработчики (например, JavaScript), чтобы ускорить процесс.
@@ -191,8 +187,3 @@ Happy coding!
 - [Как отобразить HTML – Полное руководство с пользовательским обработчиком ресурсов](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Создание HTML‑документа с Aspose.HTML – Пошаговое руководство](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [Создание HTML из строки в C# – Руководство по пользовательскому обработчику ресурсов](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

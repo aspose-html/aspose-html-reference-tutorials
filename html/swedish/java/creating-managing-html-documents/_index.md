@@ -7,12 +7,6 @@ weight: 27
 url: /sv/java/creating-managing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa och hantera HTML-dokument i Aspose.HTML för Java
 
 ## Introduktion
@@ -200,8 +194,3 @@ Lär dig hur du skapar och sparar HTML i Java med Aspose.HTML, inklusive hur du 
 
 ### [Java XPath‑handledning: extrahera bild‑src från en HTML‑fil](./java-xpath-tutorial-extract-image-src-from-an-html-file/)
 Java XPath‑tutorial visar hur man läser en HTML‑fil i Java, laddar ett HTML‑dokument i Java och extraherar bildens src i Java med XPath. Komplett, körbart exempel medföljer.
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: JavaでHTMLを読み取り、テキストを抽出する方法 – ステ
 url: /ja/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLを読み取りテキストを抽出する方法 – ステップバイステップガイド
 
 ローカルファイルから **how to read html** を読み取る必要がある場合、このガイドは完全なソリューションを提供します。HTMLドキュメントの読み込み、プレーンテキストの抽出、そして必要に応じてHTMLを細かく制御しながらテキストに変換する方法を学びます。チュートリアルの最後には、サンプルコードを実行して抽出されたテキストがコンソールに出力されるのを確認できます。
@@ -304,8 +300,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [JavaでXPathを使用する方法 – HTMLを読み取りテキストを抽出する](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [JavaでHTMLを解析する方法 – HTML記事からテキストを抽出する](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [JavaでHTMLからテキストを抽出する – 完全ステップバイステップガイド](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

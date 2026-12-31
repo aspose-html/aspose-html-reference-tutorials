@@ -55,10 +55,6 @@ title: Jak używać ZipHandler – archiwizować stronę internetową jako ZIP w
 url: /pl/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać ZipHandler – Archiwizowanie strony internetowej jako ZIP w C#
 
 Zastanawiałeś się kiedyś **jak używać ZipHandler**, aby zapisać całą stronę internetową w schludnym pliku ZIP? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz narzędzie do tworzenia kopii zapasowych, usługę buforowania treści, czy po prostu potrzebujesz szybkiego sposobu na pobranie strony do czytania offline, opanowanie tego wzorca może zaoszczędzić Ci godziny ręcznej pracy.
@@ -73,8 +69,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 - IDE lub edytor według własnego wyboru (Visual Studio, VS Code, Rider — wybierz to, co jest dla Ciebie najwygodniejsze).
 
 To wszystko. Gotowy? Zaczynajmy.
-
-![Diagram ilustrujący, jak używać ZipHandler do archiwizacji strony internetowej jako zip](https://example.com/ziphandler-diagram.png "Diagram pokazujący, jak używać ZipHandler do archiwizacji strony internetowej jako zip")
 
 ## Jak używać ZipHandler: Konfigurowanie archiwum ZIP
 
@@ -243,8 +237,3 @@ Szczęśliwego kodowania i niech Twoje archiwa ZIP zawsze będą czyste i komple
 - [Jak spakować HTML w C# – Zapisz HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem własnego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak renderować HTML jako PNG – Kompletny przewodnik C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

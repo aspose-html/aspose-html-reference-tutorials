@@ -27,10 +27,6 @@ title: PythonでHTMLをPNGに変換 – 完全ストリーミング保存ガイ�
 url: /ja/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLをPNGに変換 – 完全ストリーミング保存ガイド
 
 ディスクに一時ファイルを作成せずに **how to convert HTML to PNG in Python** できる方法を考えたことはありますか？このチュートリアルでは、ストリーミング‑セーブ機能を使って **convert HTML to PNG** する正確な手順を解説し、**write PNG to file** を迅速かつクリーンに行えるようにします。大規模なレポートページを画像に変換したい場合や、ウェブプレビュー用のサムネイルが必要な場合でも、この手法はあらゆるサイズのHTMLドキュメントで機能します。
@@ -54,7 +50,7 @@ url: /ja/python/general/convert-html-to-png-in-python-complete-streaming-save-gu
 **convert HTML to PNG** を行う前に、HTML のレンダリングとラスタ画像の出力を理解できるライブラリが必要です。この例では、ストリーミングサポートが組み込まれた `Converter` クラスを提供する **Aspose.HTML for Python via .NET** を使用します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 制約のある環境（例: AWS Lambda）で実行する場合は、ネイティブ依存関係がすでに含まれたスリムな Docker イメージを使用することを検討してください。後でランタイムエラーに悩まされるリスクを減らせます。
@@ -198,8 +194,3 @@ file YOUR_DIRECTORY/huge-page.png
 - [Asposeを使用してHTMLをPNGにレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML to PNG Java - Aspose.HTMLでHTMLをPNGに変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [AsposeでHTMLをPNGにレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

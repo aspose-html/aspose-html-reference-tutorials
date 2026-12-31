@@ -23,10 +23,6 @@ title: Atur User Agent untuk Rendering HTML Tanpa Kepala – Panduan Lengkap
 url: /id/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur User Agent untuk Rendering HTML Headless – Panduan Lengkap
 
 Pernah perlu **mengatur user agent** saat melakukan scraping situs tetapi tidak yakin bagaimana pengaruhnya terhadap halaman yang dirender? Anda tidak sendirian. Dalam banyak skenario headless, server memutuskan HTML apa yang dikirim berdasarkan string UA, jadi mengaturnya dengan benar dapat menjadi perbedaan antara halaman kosong dan konten yang sebenarnya Anda butuhkan.  
@@ -193,8 +189,3 @@ Anda kini tahu cara **mengatur user agent** untuk **rendering HTML headless** ya
 Selanjutnya, coba ganti URL dengan situs yang menyajikan konten berbeda berdasarkan string UA, atau bereksperimen dengan nilai DPI yang lebih tinggi untuk melihat bagaimana tata letak CSS berubah. Anda juga dapat mengeksplorasi overload `HTMLDocument.save` pada perpustakaan untuk menghasilkan PDF—cara praktis lain untuk mengarsipkan halaman yang dirender.
 
 Selamat coding, semoga scraper Anda tetap tak terdeteksi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment interroger le HTML en Java – charger le HTML, sélectionner ave
 url: /fr/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment interroger le HTML en Java – Tutoriel complet
 
 Vous vous êtes déjà demandé **comment interroger le HTML** à partir d'un fichier local en utilisant du Java pur ? Peut-être que vous créez un comparateur de prix, un extracteur de contenu, ou que vous avez simplement besoin d'extraire les titres de chapitres d'un e‑book. D'après mon expérience, le principal obstacle n'est pas la bibliothèque — c'est de trouver la bonne combinaison de chargement, de sélection et d'extraction de données sans perdre patience.  
@@ -182,9 +178,6 @@ Si les décomptes sont à zéro, revérifiez la syntaxe de votre sélecteur et l
 
 ## Bonus : Vue d'ensemble visuelle (Image)
 
-![diagramme comment interroger le html montrant le chargement → sélecteur CSS → extraction XPath](https://example.com/images/query-html-diagram.png "diagramme comment interroger le html")
-*Le texte alternatif inclut le mot‑clé principal, satisfaisant le SEO pour les images.*
-
 ---
 
 ## Conclusion
@@ -200,8 +193,3 @@ Si vous avez apprécié ce guide, essayez les étapes suivantes :
 * **Combiner avec Selenium** pour les pages dynamiques nécessitant l'exécution de JavaScript.
 
 Bon codage, et que vos requêtes HTML renvoient toujours les données dont vous avez besoin !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

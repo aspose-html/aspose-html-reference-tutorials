@@ -52,10 +52,6 @@ title: Cara menghasilkan PDF dari HTML di Python dengan Aspose.HTML
 url: /id/python/general/how-to-generate-pdf-from-html-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan PDF dari HTML di Python dengan Aspose.HTML
 
 Jika Anda perlu **menghasilkan PDF dari HTML** dalam proyek Python, panduan ini akan menuntun Anda melalui langkah‑langkah yang tepat. Anda akan melihat cara mengonversi file HTML lokal ke PDF dengan satu pemanggilan metode, dan memahami alasan di balik setiap operasi.
@@ -76,7 +72,7 @@ Sebelum memulai, pastikan Anda memiliki:
 Aspose.HTML untuk Python didistribusikan melalui PyPI. Instal dengan `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket ini menyertakan modul `aspose.html` dan semua binari native yang diperlukan untuk rendering. Menginstalnya sekali sudah cukup untuk setiap proyek yang menargetkan interpreter Python yang sama.
@@ -263,8 +259,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

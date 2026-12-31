@@ -21,10 +21,6 @@ title: C#でdocxをpngに変換する – 完全ステップバイステップ�
 url: /ja/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to png – 完全な C# チュートリアル
 
 Word の内容を Web UI に表示したりレポートに埋め込んだりする際に、**docx を png に変換**したいけどどのライブラリや設定を選べばいいか分からない、という経験はありませんか？ 開発者はこの壁に頻繁に直面します。
@@ -116,8 +112,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 ![docx を png に変換した例 – レンダリングされた Word ページを PNG として保存](/images/convert-docx-to-png-example.png)
 
-*Alt text: “docx を png に変換した例 – レンダリングされた Word ページを PNG として保存”* – この alt 属性は主要キーワードの SEO 要件を満たします。
-
 ---
 
 ## よくある質問とエッジケース
@@ -164,8 +158,3 @@ using (var image = doc.RenderToImage(imageRenderingOptions, pageIndex))
 次のステップとして、JPEG や BMP への変換、あるいは ASP.NET Core API に組み込んでオンデマンドで PNG を配信することも検討してください。`Width`/`Height` の組み合わせを試したり、`UseHinting` などの `TextOptions` を調整したりすれば、Word コンテンツが鮮明な画像として生き生きと表現されます。
 
 Word‑to‑image 変換についてさらに質問があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

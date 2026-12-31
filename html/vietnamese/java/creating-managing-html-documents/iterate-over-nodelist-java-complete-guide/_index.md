@@ -25,10 +25,6 @@ title: Duyệt NodeList trong Java – Hướng dẫn toàn diện
 url: /vi/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lặp lại NodeList Java – Hướng Dẫn Toàn Diện
 
 Cần **iterate over NodeList Java** để lấy các URL liên kết? Trong hướng dẫn này chúng tôi sẽ đưa bạn qua một ví dụ thực tế thực hiện đúng như vậy. Dù bạn đang xây dựng một crawler, một script di chuyển dữ liệu, hay chỉ cần thu thập một vài thẻ anchor, các bước dưới đây sẽ đưa bạn từ một tệp HTML thô tới danh sách các giá trị `href` trong vài giây.
@@ -130,10 +126,6 @@ https://example.com/page2
 
 ## Bonus – Tóm tắt trực quan
 
-![Sơ đồ Iterate over NodeList Java hiển thị quá trình tải, đăng ký namespace, querySelectorAll và các bước lặp](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
-*Văn bản thay thế bao gồm từ khóa chính để đáp ứng SEO.*
-
 ---
 
 ## Kết luận
@@ -143,8 +135,3 @@ Bây giờ bạn đã biết cách **iterate over NodeList Java**, sử dụng *
 Tiếp theo? Hãy thử thay đổi selector sang các phần tử khác (`x|div`, `x|span[data-id]`) hoặc xuất các URL đã thu thập ra file CSV. Bạn cũng có thể thử nghiệm tải bất đồng bộ nếu đang xử lý hàng chục tệp song song.
 
 Nếu gặp khó khăn, hãy thoải mái để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Javaで要素の計算済みスタイルを取得する – 完全ステ�
 url: /ja/java/css-html-form-editing/get-element-computed-style-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで要素の計算済みスタイルを取得 – 完全ステップバイステップガイド
 
 Javaで **get element computed style** が必要だったことはありませんか？どの API を使えば良いか分からないこともあるでしょう。ブラウザ側のスクリプトからサーバー側の処理へ移行する際、多くの開発者がこの壁にぶつかります。良いニュースは、Aspose.HTML を使えば HTML ファイルをロードし、クラスで要素を選択し、任意の CSS プロパティ（中でも取得が難しい background color さえ）を Java から抜き出せるということです。
@@ -219,8 +215,3 @@ if (highlightedDiv == null) {
 次のステップとして、同クラスの全要素をループ処理したり、抽出したスタイルを JSON に書き出してさらなる分析に活用したりしてみてください。また、Aspose.PDF と組み合わせて、計算済みカラーを含むレポートを自動生成すれば、UI テストの自動化パイプラインにも最適です。
 
 質問があればコメントを残すか、Aspose の公式ドキュメントで DOM API の詳細を確認してください。コーディングを楽しみながら、サーバーサイド CSS 抽出の力を存分に活用しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

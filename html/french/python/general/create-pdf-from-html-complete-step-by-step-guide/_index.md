@@ -55,10 +55,6 @@ title: Créer un PDF à partir de HTML – Guide complet étape par étape
 url: /fr/python/general/create-pdf-from-html-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **créer un PDF à partir de HTML** mais vous vous êtes inquiété des images cassées ou des délais d’attente interminables ? Vous n'êtes pas le seul. Dans de nombreux pipelines web‑to‑PDF, l'absence de fichiers CSS ou les liens d'images morts peuvent faire échouer toute la conversion, transformant une tâche simple en cauchemar.
@@ -205,8 +201,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

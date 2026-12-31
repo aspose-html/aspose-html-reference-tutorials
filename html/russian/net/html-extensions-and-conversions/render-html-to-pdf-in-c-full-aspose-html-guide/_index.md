@@ -48,10 +48,6 @@ title: Преобразование HTML в PDF в C# – Полное руко
 url: /ru/net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг HTML в PDF на C# – Полное руководство по Aspose.HTML
 
 Когда‑нибудь вам нужно было **рендерить HTML в PDF** в приложении .NET и вы не были уверены, какая библиотека или подход дадут самый чистый результат? Вы не одиноки. Во многих корпоративных сценариях — подумайте о счетах‑фактурах, маркетинговых брошюрах или автоматических отчетах — вам придётся **генерировать PDF из HTML в C#** на лету.
@@ -275,8 +271,3 @@ namespace HtmlToPdfDemo
 - [Конвертировать HTML в PDF в .NET с помощью Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Создать зашифрованный PDF с помощью PdfDevice в .NET с Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [Конвертировать EPUB в PDF в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

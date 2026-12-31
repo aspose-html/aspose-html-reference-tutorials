@@ -24,10 +24,6 @@ title: C# में HTML से PNG बनाएं – चरण-दर-चर�
 url: /hi/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML से PNG बनाएं – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी .NET एप्लिकेशन में **HTML से PNG बनाना** पड़ा है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को वेब पेज को ईमेल, रिपोर्ट या थंबनेल के लिए बिटमैप में बदलते समय यह समस्या आती है। अच्छी खबर यह है कि Aspose.HTML के साथ आप कुछ ही कोड लाइनों में HTML को PNG में रेंडर कर सकते हैं, और आपको **HTML को इमेज में बदलने** की क्षमता भी मिलती है, जिसमें उच्च‑गुणवत्ता एंटीएलियासिंग और टेक्स्ट हिन्टिंग शामिल है।
@@ -50,8 +46,6 @@ dotnet add package Aspose.HTML
 ```
 
 बस इतना ही—कोई अतिरिक्त नेटिव बाइनरी या सिस्टम‑व्यापी इंस्टॉलेशन आवश्यक नहीं है।
-
-![HTML से बनाई गई परिणामस्वरूप PNG छवि – create png from html](placeholder.png "HTML से बनाई गई परिणामस्वरूप PNG छवि – create png from html")
 
 *(alt text: “HTML से बनाई गई परिणामस्वरूप PNG छवि – create png from html”)*
 
@@ -187,8 +181,3 @@ class Program
 - ओवरले ग्राफ़िक्स के लिए पारदर्शिता बनाए रखते हुए **HTML को PNG के रूप में सेव** करें।
 
 इन सभी विविधताएँ उसी कोर कोड पर आधारित हैं, इसलिए आप जल्दी से अनुकूलित कर पाएँगे। यदि आपको बाहरी रिसोर्सेज़ लोड न होने या मेमोरी स्पाइक जैसी समस्याएँ आती हैं, तो ऊपर दी गई किनारे‑केस तालिका देखें। खुश रेंडरिंग, और आपके PNG हमेशा पिक्सेल‑परफ़ेक्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

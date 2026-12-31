@@ -49,10 +49,6 @@ title: 将HTML转换为Markdown——完整指南（含资产限制）
 url: /zh/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown – 完整指南（带资源限制）
 
 是否曾经需要**将 HTML 转换为 Markdown**，却被图片、脚本或深层嵌套的资源搞得一团糟？你并非唯一遇到这种情况的人。在许多项目——静态站点生成器、文档流水线或快速内容迁移——从丰富的 HTML 获取干净的 Markdown 是日常痛点。
@@ -73,7 +69,7 @@ url: /zh/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 
 我们将覆盖你需要了解的一切，从前置条件到边缘情况处理：
 
-- **前置条件** – Python 3.9+，`pip install aspose-html`（或任何类似的转换器）。  
+- **前置条件** – Python 3.9+，`pip install aspose-html-net`（或任何类似的转换器）。  
 - **一步步代码**，可直接放入名为 `html_to_md.py` 的文件中。  
 - **每个设置为何重要**——尤其是 `max_handling_depth` 选项，它回答了**如何限制资源**。  
 - **常见陷阱**，如文件缺失、不支持的标签，或意外拉取过多资源。  
@@ -88,7 +84,7 @@ url: /zh/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 在我们能够**加载 HTML 文档**之前，需要一个能够同时理解 HTML 和 Markdown 的库。示例使用 **Aspose.HTML for Python via .NET**，但任何提供类似 API 的库（如 `html2text`、`pandoc`）都可以工作。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 如果你更倾向于纯 Python 方案，可将后续章节的导入语句替换为 `import html2text`。核心概念保持不变。
@@ -293,8 +289,3 @@ Python 的 `os.path` 模块会自动处理。使用 `os.path.join(BASE_DIR, "ric
 - [在 Aspose.HTML for Java 中将 HTML 转换为 Markdown](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown 转 HTML（Java）- 使用 Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [在 .NET 中使用 Aspose.HTML 将 HTML 转换为 Markdown](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

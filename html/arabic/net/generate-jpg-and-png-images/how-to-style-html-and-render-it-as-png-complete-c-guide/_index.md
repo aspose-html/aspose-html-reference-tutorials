@@ -22,10 +22,6 @@ title: كيفية تنسيق HTML وتحويله إلى PNG – دليل C# ال
 url: /ar/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تصمم HTML – تحويل HTML إلى PNG باستخدام C#
 
 هل تساءلت يومًا **كيف تصمم HTML** ثم تحول تلك العلامة المصممة إلى صورة يمكنك إدراجها في تقرير أو بريد إلكتروني؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى صورة PNG سريعة لفقرة بخط مخصص، مزيج من الغامق‑المائل، وحجم دقيق—دون فتح متصفح.
@@ -176,8 +172,3 @@ htmlDoc.Save("output.pdf", pdfOptions);
 - استكشف المعالجة الدفعية: تحويل مجموعة من مقاطع HTML إلى معرض من PNGs.  
 
 هل لديك أسئلة حول توسيع هذا الحل أو دمجه في API بـ ASP.NET Core؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Thực thi JavaScript Java – Chạy JS trên HTML & Thêm phần tử
 url: /vi/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực thi JavaScript Java – Chạy JS trên HTML & Thêm phần tử
 
 Bạn đã bao giờ tự hỏi làm thế nào để **execute JavaScript Java** mà không cần khởi chạy trình duyệt? Có thể bạn có một báo cáo HTML cần chỉnh sửa nhanh, hoặc bạn chỉ muốn thêm một thẻ `<p>` một cách lập trình từ backend Java của mình. Tin tốt là bạn không cần một engine nặng như Node.js—Aspose.HTML cung cấp cho bạn một `ScriptEngine` nhẹ, chạy JavaScript trực tiếp trên một `HTMLDocument`.  
@@ -199,8 +195,6 @@ Nếu bạn cần tính toán layout CSS hoặc render thực tế, vẫn cần 
 
 ## Tổng quan hình ảnh
 
-![Sơ đồ quy trình Execute JavaScript Java](https://example.com/execute-js-java.png "Sơ đồ Execute JavaScript Java hiển thị quá trình tải tài liệu → engine script → sửa đổi DOM → đầu ra")
-
 *Image alt text:* *sơ đồ execute javascript java minh họa các bước chạy JavaScript trên HTML và thêm một phần tử vào body.*
 
 ## Kết luận
@@ -210,8 +204,3 @@ Chúng ta vừa chứng minh cách **execute JavaScript Java** để **run javas
 Nếu bạn muốn khám phá sâu hơn, hãy thử tải một URL từ xa, thao tác các lớp CSS, hoặc thậm chí đánh giá một file script bên ngoài đầy đủ. Mẫu pattern—tải → bind → evaluate → verify—sẽ phục vụ tốt cho bất kỳ nhiệm vụ tự động hóa tập trung vào DOM nào.
 
 Có thêm câu hỏi về **run js from java** hoặc cần hỗ trợ mở rộng cách tiếp cận này? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

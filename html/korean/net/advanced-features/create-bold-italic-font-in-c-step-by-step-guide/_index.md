@@ -51,10 +51,6 @@ title: C#에서 굵은 이탤릭체 폰트 만들기 – 단계별 가이드
 url: /ko/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 굵은 이탤릭체 폰트 만들기 – 단계별 가이드
 
 C#에서 **굵은 이탤릭체 폰트**를 만들어야 한다면, 이 가이드는 정확한 방법을 보여줍니다. 표준 .NET `Font` 클래스를 사용하여 **C#에서 폰트 만들기**를 시연하는 완전한 실행 예제도 확인할 수 있습니다.
@@ -251,8 +247,3 @@ class Program
 - [Cara Menggabungkan Font Secara Programatis di C# – Panduan Langkah demi Langkah](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PNG létrehozása SVG‑ből C#‑ban – Teljes lépésről‑lépésre 
 url: /hu/net/generate-jpg-and-png-images/create-png-from-svg-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása SVG-ből C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **PNG létrehozására SVG‑ből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor egy tervezési elemnek csak raszteres platformon kell megjelennie. A jó hír, hogy néhány C#‑sorral és az Aspose.HTML könyvtárral **konvertálhatod az SVG‑t PNG‑re**, **elmentheted az SVG‑t PNG‑ként**, és percek alatt elsajátíthatod a teljes **vektor‑raszter konverzió** folyamatát.
@@ -217,8 +213,3 @@ Most már egy teljes, termelés‑kész útmutatóval rendelkezel a **PNG létre
 Nyugodtan kísérletezz: változtasd a `Width`/`Height` értékeket, kapcsolj be vagy ki `UseAntialiasing`‑t, vagy integráld a konverziót egy ASP.NET Core API‑ba, amely igény szerint PNG‑ket szolgáltat. Legközelebb felfedezheted a **vektor‑raszter konverzió** további formátumait (JPEG, BMP), vagy kombinálhatod a PNG‑ket egy sprite sheet‑be a webes teljesítmény javítása érdekében.
 
 Van kérdésed a szélhelyzetekkel kapcsolatban, vagy szeretnéd látni, hogyan illeszkedik ez egy nagyobb kép‑feldolgozó csővezetékbe? Írj egy megjegyzést alább, és jó kódolást kívánok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

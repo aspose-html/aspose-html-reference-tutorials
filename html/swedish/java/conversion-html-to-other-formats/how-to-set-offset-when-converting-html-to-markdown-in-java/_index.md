@@ -22,13 +22,6 @@ title: Hur man ställer in offset när man konverterar HTML till Markdown i Java
 url: /sv/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger offset när man konverterar HTML till Markdown i Java
 
 Har du någonsin funderat **hur man anger offset** så att dina rubriker hamnar precis rätt efter att du *konverterar HTML till markdown*? Du är inte ensam. Många utvecklare stöter på problem när den genererade Markdown‑filen börjar med `#` istället för `##`, särskilt när käll‑HTML redan använder toppnivå‑rubriker. I den här handledningen går vi igenom hela processen – läsa in en HTML‑fil, justera rubriknivå‑offseten, konvertera den och slutligen **spara markdown‑filen**.
@@ -52,8 +45,6 @@ Om du redan har detta, toppen – låt oss gå vidare. Om inte, lägg bara till 
 ```
 
 > **Proffstips:** Aspose erbjuder en gratis provlicens; du kan byta ut den kommersiella nyckeln senare utan att ändra någon kod.
-
-![How to set offset in HTML to Markdown conversion](https://example.com/placeholder-image.png "how to set offset")
 
 ## Hur man anger offset i konverteringsprocessen
 
@@ -181,8 +172,3 @@ Varje av dessa ämnen bygger naturligt vidare på *html to markdown java*-arbets
 ### TL;DR
 
 Vi gick igenom **hur man anger offset** med `MarkdownSaveOptions`, demonstrerade ett komplett *convert html to markdown*-exempel och visade hur man **sparar markdown‑filen** på ett säkert sätt. Med dessa steg kan du på ett pålitligt sätt omvandla HTML‑innehåll till ren, hierarki‑medveten Markdown direkt från Java. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

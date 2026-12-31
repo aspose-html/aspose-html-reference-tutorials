@@ -24,10 +24,6 @@ title: 如何在 Java 中將網頁轉換為 PDF – 步驟教學
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將網頁轉換為 PDF – 完整教學
 
 有沒有想過 **how to convert webpage to pdf** 而不必與外部服務糾纏或玩弄無頭瀏覽器？你並不孤單。在許多專案中——無論是建立報表引擎、發票產生器，或是一個簡單的「下載為 PDF」按鈕——你都會需要將 HTML 頁面轉換為可攜帶的 PDF 檔案。
@@ -59,8 +55,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pd
 ```
 
 ---
-
-![如何將網頁轉換為 PDF 範例](https://example.com/images/convert-webpage-to-pdf.png "使用 Aspose.HTML 在 Java 中將網頁轉換為 PDF 的示意圖")
 
 ## 第一步 – 設定渲染 Sandbox（主要關鍵字實作）
 
@@ -230,8 +224,3 @@ Verification passed – page count: 3
 我們示範了一套完整、可投入生產的 **how to convert webpage to pdf** Java 解決方案，使用 Aspose.HTML 的 sandbox 渲染引擎。教學說明了每一步的原因與做法，提供完整可執行的範例，並強調 **save pdf file java**、**generate pdf from url java**、**convert html to pdf java** 與 **convert html document to pdf** 的實用技巧。試試看，調整 sandbox 設定以符合目標裝置，你就能在幾分鐘內擁有可靠的 PDF 產生管線。
 
 如果遇到任何問題或有進一步的改進想法，歡迎留言。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

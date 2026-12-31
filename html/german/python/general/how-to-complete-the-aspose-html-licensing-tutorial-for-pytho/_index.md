@@ -52,10 +52,6 @@ title: Wie man das Aspose HTML‑Lizenzierungstutorial für Python abschließt
 url: /de/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Lizenzierungs‑Tutorial – Aktivieren Sie Ihre Lizenz in Python
 
 Wenn Sie nach einem **aspose html licensing tutorial** suchen, sind Sie hier genau richtig. Dieser Leitfaden führt Sie Schritt für Schritt durch das Laden und Aktivieren einer Aspose.HTML‑Lizenz, wenn Sie mit Python auf der .NET‑Laufzeit arbeiten. Am Ende des Artikels haben Sie eine vollständig lizenzierte Umgebung und eine schnelle Möglichkeit, zu überprüfen, ob die Lizenz korrekt angewendet wurde.
@@ -68,7 +64,7 @@ Bevor Sie das **aspose html licensing tutorial** starten, stellen Sie sicher, da
 
 * Eine gültige Aspose.HTML‑Lizenzdatei (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 oder neuer, installiert auf einem Rechner mit der .NET‑Laufzeit (das Tutorial geht von .NET 6+ aus).  
-* Das Paket `aspose.html`, installiert via `pip install aspose-html`.  
+* Das Paket `aspose.html`, installiert via `pip install aspose-html-net`.  
 * Grundlegende Kenntnisse von Python‑Importen und Ausnahmebehandlung.
 
 > **Pro‑Tipp:** Bewahren Sie die Lizenzdatei außerhalb Ihres Source‑Control‑Verzeichnisses auf, um eine versehentliche Offenlegung des Schlüssels zu vermeiden.
@@ -228,8 +224,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Metered‑Lizenz in .NET mit Aspose.HTML anwenden](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

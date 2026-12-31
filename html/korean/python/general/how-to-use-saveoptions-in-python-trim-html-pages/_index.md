@@ -29,10 +29,6 @@ title: Python에서 SaveOptions 사용하기 – HTML 페이지 트리밍
 url: /ko/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SaveOptions 사용 방법 – HTML 페이지 트림
 
 거대한 HTML 파일을 깨뜨리지 않고 축소하려면 **SaveOptions 사용 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. CSS, JS, 혹은 다른 HTML 조각과 같이 수십 개의 중첩된 리소스를 포함하는 페이지를 가져오면 출력이 통제 불가능하게 커질 수 있습니다.  
@@ -192,8 +188,6 @@ if __name__ == "__main__":
 
 아래 다이어그램은 문서 로드 → 리소스 처리 → 트림된 결과 저장 흐름을 간략히 보여줍니다.
 
-![SaveOptions 사용 예시](https://example.com/placeholder.png "Diagram showing how to use SaveOptions to trim HTML pages")
-
 *Alt text:* **SaveOptions 사용 예시** – 로드, 구성, 저장의 3단계 프로세스를 보여줍니다.
 
 ---
@@ -232,8 +226,3 @@ if __name__ == "__main__":
 - [C#에서 HTML 저장하기 – 사용자 정의 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML을 PNG로 렌더링하기 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [C#에서 HTML을 Zip으로 압축하기 – HTML을 Zip에 저장](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

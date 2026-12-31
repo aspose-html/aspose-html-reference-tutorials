@@ -73,10 +73,6 @@ title: Konwertuj stronę internetową na PDF w Javie – Przewodnik Aspose HTML
 url: /pl/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie strony internetowej do PDF w Javie – Przewodnik Aspose HTML
 
 Czy kiedykolwiek potrzebowałeś **konwertować stronę internetową do PDF**, ale nie byłeś pewien, która biblioteka zapewni Ci precyzyjną kontrolę? Nie jesteś sam. W ekosystemie Java Aspose.HTML ułatwia to zadanie, pozwalając określić rozmiar strony, orientację, marginesy oraz nawet rozdzielczość rastrową — wszystko w kilku linijkach kodu.
@@ -98,7 +94,7 @@ Stworzymy małą klasę w Javie, która pobierze `https://example.com`, zastosuj
 
 ## Implementacja krok po kroku
 
-Poniżej dzielimy rozwiązanie na logiczne kroki. Każdy krok jest otoczony nagłówkiem H2, a przynajmniej jeden H2 zawiera **główne słowo kluczowe**, aby spełnić wymagania SEO.
+Poniżej dzielimy rozwiązanie na logiczne kroki.
 
 ### 1. Konfiguracja projektu i dodanie zależności Aspose.HTML
 
@@ -262,8 +258,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak konwertować HTML do PDF w Javie – Ustawianie marginesów strony przy użyciu Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Konwersja HTML do PDF w Javie – Przewodnik krok po kroku z ustawieniami rozmiaru strony](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Konwersja HTML do PDF w Javie – Konfigurowanie środowiska w Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

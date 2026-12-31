@@ -69,10 +69,6 @@ url: /th/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกวิเคราะห์ JSON ใน Java ขณะโหลด HTML – อัตโนมัติการกรอกแบบฟอร์ม
 
 ในบริการแบ็กเอนด์ของ Java สมัยใหม่ คุณมักต้อง **parse JSON in Java** หลังจากโต้ตอบกับหน้าเว็บโดยโปรแกรม การใช้ Aspose.HTML for Java คุณสามารถโหลดเอกสาร HTML, เติมค่าให้กับองค์ประกอบ `<form>` ของมัน, ส่งคำขอ, และจากนั้น **json parsing java** payload JSON ของเซิร์ฟเวอร์ — ทั้งหมดโดยไม่ต้องใช้เบราว์เซอร์แบบ headless tutorial นี้จะพาคุณผ่านทุกขั้นตอน ตั้งแต่การโหลดหน้าเว็บจนถึงการดึงข้อมูลตอบกลับในรูปแบบ JSON เพื่อให้คุณสามารถฝังการอัตโนมัติแบบฟอร์มลงในแอปพลิเคชัน Java ของคุณได้โดยตรง.
@@ -220,11 +216,3 @@ A: For technical support, visit the Aspose.HTML support forum **[Aspose.HTML sup
 - [โหลดเอกสาร HTML จาก URL ด้วย Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [ตรวจสอบการส่งฟอร์ม - การแก้ไขและส่งฟอร์ม HTML ด้วย Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

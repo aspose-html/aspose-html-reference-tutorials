@@ -48,10 +48,6 @@ title: Comment obtenir le CSS d'un élément HTML en Java – Guide complet
 url: /fr/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir le CSS d'un élément HTML en Java – Guide complet
 
 Obtenir le CSS d'un élément HTML est une question que de nombreux développeurs Java se posent lorsqu'ils doivent inspecter les styles de manière programmatique. Dans ce tutoriel, nous parcourrons un exemple concret qui montre **comment obtenir le CSS** sans ouvrir de navigateur, et vous verrez le résultat affiché directement dans la console.
@@ -200,8 +196,6 @@ Un bref aperçu de **retrieve computed style** :
 
 En rassemblant tous les éléments, voici le programme complet, prêt à être exécuté. Collez‑le dans un fichier nommé `CssInspector.java`, ajoutez la dépendance `jsoup`, et assurez‑vous que JavaFX se trouve sur votre chemin de modules (ou utilisez un JDK qui l’inclut).
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -209,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Sélectionner un élément par classe en Java – Guide complet](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Comment ajouter du CSS – CSS en ligne aux documents HTML dans Aspose.HTML pour Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Comment modifier le CSS – Édition avancée de CSS externe avec Aspose.HTML pour Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

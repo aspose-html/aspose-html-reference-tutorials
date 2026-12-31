@@ -37,10 +37,6 @@ title: Cara memuat dokumen HTML dari file dengan Aspose.HTML di C#
 url: /id/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat dokumen HTML dari file dengan Aspose.HTML di C#
 
 Jika Anda perlu **memuat dokumen HTML dari file** dan mengontrol proses rendering‑nya, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara mengonfigurasi rendering gambar, mengaktifkan text hinting, dan menyediakan custom resource handler yang mengembalikan stream kosong untuk aset eksternal. Pada akhir panduan Anda dapat menyimpan HTML yang telah diproses ke dalam memory stream atau tujuan lain yang Anda inginkan.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Load HTML Using a Remote Server in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

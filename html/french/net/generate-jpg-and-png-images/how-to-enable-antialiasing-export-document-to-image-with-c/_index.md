@@ -24,10 +24,6 @@ title: Comment activer l'anticrénelage – Exporter le document en image avec C
 url: /fr/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer l'anticrénelage – Exporter un document en image en C#
 
 Vous vous êtes déjà demandé **comment activer l'anticrénelage** lors de la conversion d'un document en image ? Peut‑être avez‑vous essayé un appel rapide à `Save` et le résultat était dentelé, surtout sur les lignes diagonales. La bonne nouvelle, c’est que vous n’avez pas besoin d’être un magicien du graphisme — juste quelques lignes de C# et les bonnes options.
@@ -217,8 +213,3 @@ Ensuite, vous pourriez explorer l’ajout de filigranes, l’ajustement du DPI p
 Bon codage, et profitez de ces images nettes et antialiasées !
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

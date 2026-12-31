@@ -55,10 +55,6 @@ title: Convert HTML to markdown with Python – step‑by‑step guide
 url: /python/general/convert-html-to-markdown-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to markdown with Python – step‑by‑step guide
 
 If you need to **convert HTML to markdown**, this tutorial shows you exactly how to do it in Python. You’ll see a concise, production‑ready example that answers **how to convert html file to markdown** without leaving your IDE.
@@ -80,7 +76,7 @@ Before you start, make sure you have:
 Aspose.HTML provides the `Converter` class and `MarkdownSaveOptions` used in the example.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package includes all native binaries, so no additional system libraries are required.
@@ -240,17 +236,10 @@ You now know how to **convert HTML to markdown** in Python and understand **how 
 
 Feel free to experiment with the options, add custom CSS handling, or combine this approach with other Aspose.HTML features such as PDF conversion. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

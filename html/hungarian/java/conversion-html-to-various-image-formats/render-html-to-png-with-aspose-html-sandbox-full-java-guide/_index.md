@@ -24,10 +24,6 @@ title: HTML renderelése PNG-re az Aspose.HTML Sandbox segítségével – Telje
 url: /hu/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # render html to png with Aspose.HTML Sandbox – Teljes Java útmutató
 
 Valaha szükséged volt **render html to png**-re, de nem tudtad, melyik könyvtár adna pixel‑tökéletes eredményt? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor egy élő weboldalt statikus képpé akar alakítani bélyegképekhez, e‑mail előnézetekhez vagy PDF generáláshoz.  
@@ -199,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Vizuális ellenőrzés  
 
-![render html to png kimeneti példa](https://example.com/assets/rendered-example.png "render html to png kimeneti példa")
-
 *A fenti kép a kódrészlet által előállított PNG‑t mutatja, megerősítve, hogy az oldal pontosan úgy lett renderelve, ahogy vártuk.*
 
 ---
@@ -212,8 +206,3 @@ Most már egy stabil, vég‑től‑végig megoldással rendelkezel a **render h
 Következő lépések? Próbáld ki egy dinamikus irányítópult URL‑jét, kísérletezz különböző viewport méretekkel mobil képernyőképekhez, vagy kapcsolj be ezt a kódot egy PDF generálási folyamatba. A lehetőségek végtelenek, és a sandbox izolációjával nem kell aggódnod a fő alkalmazásodra gyakorolt mellékhatások miatt.
 
 Van még kérdésed? Írj egy megjegyzést, kísérletezz, és jó renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: كيفية تحميل ملف HTML كبير في بايثون باستخد
 url: /ar/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملف HTML كبير في بايثون باستخدام Aspose.HTML
 
 إذا كنت بحاجة إلى **load large HTML file** في بايثون، فإن Aspose.HTML يوفر لك طريقة سريعة وفعّالة من حيث الذاكرة لتحليل ومعالجة المستند. يوضح هذا البرنامج التعليمي سير العمل الكامل، بدءًا من تثبيت SDK وحتى تكوين معالجة الموارد حتى تعرف **how to set max depth** للتحليل الآمن.
@@ -89,7 +85,7 @@ url: /ar/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 الحزمة تحتوي على الفئة `HTMLDocument` والنوع `ResourceHandlingOptions` اللازم لـ **load html document python**.
@@ -233,7 +229,7 @@ python load_large_html_file.py
 | **أخطاء نفاد الذاكرة** عندما يتجاوز حجم ملف HTML عدة مئات من الميجابايت | Aspose.HTML يحمل شجرة DOM بالكامل في الذاكرة | استخدم `max_handling_depth` لإيقاف جلب الموارد المتعمقة، وفكّ تدفق الأصول الكبيرة بشكل منفصل |
 | **فقدان الصور أو CSS الخارجية** | حد العمق منخفض جدًا، لذا تُهمل الموارد | زد `max_handling_depth` إلى `2` أو `3` إذا كنت بحاجة لتلك الموارد |
 | **مسار ملف غير صحيح** | يتم حل المسارات النسبية بالنسبة إلى دليل العمل الحالي | استخدم مسارات مطلقة أو `os.path.abspath` لتطبيع المسار |
-| **ميزات HTML5 غير مدعومة** | إصدارات Aspose.HTML القديمة قد لا تدعم المواصفات الحديثة بالكامل | حدّث إلى أحدث SDK (`pip install --upgrade aspose-html`) |
+| **ميزات HTML5 غير مدعومة** | إصدارات Aspose.HTML القديمة قد لا تدعم المواصفات الحديثة بالكامل | حدّث إلى أحدث SDK (`pip install --upgrade aspose-html-net`) |
 
 **نصيحة احترافية:** عند معالجة العديد من الملفات الكبيرة دفعةً واحدة، أعد استخدام كائن `ResourceHandlingOptions` واحد لتجنب تخصيصات متكررة.
 
@@ -267,8 +263,3 @@ python load_large_html_file.py
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Δημιουργία PDF προσαρμοσμένου μεγέθους �
 url: /el/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF Προσαρμοσμένου Μεγέθους – Μετατροπή HTML σε PDF με Aspose
 
 Σας έχει ξανασυμβεί να χρειαστείτε **να δημιουργήσετε PDF προσαρμοσμένου μεγέθους** από ένα αρχείο HTML; Σε αυτό το tutorial θα σας δείξουμε πώς να **μετατρέψετε HTML σε PDF** και να ορίσετε το μέγεθος της σελίδας PDF χρησιμοποιώντας το Aspose.HTML for Java.  
@@ -190,8 +186,3 @@ pdfOptions.setUseMemoryCache(true);
 Μη διστάσετε να πειραματιστείτε—αντικαταστήστε το `PageSize.LETTER` με νομικό μέγεθος, τροποποιήστε τα περιθώρια ή ενσωματώστε τις δικές σας γραμματοσειρές. Στη συνέχεια, μπορείτε να εξερευνήσετε **προσθήκη υδατογραφήματος**, **κρυπτογράφηση του PDF**, ή **μαζική επεξεργασία πολλαπλών αρχείων HTML**. Όλα αυτά τα θέματα βασίζονται στις ίδιες βασικές έννοιες που καλύψαμε.  
 
 Έχετε ερώτηση για κάποια συγκεκριμένη ακραία περίπτωση; Αφήστε ένα σχόλιο παρακάτω και θα σας βοηθήσω να το επιλύσετε. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak pobrać styl w Javie – znajdź element i odczytaj tło
 url: /pl/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać styl w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak uzyskać styl** elementu DOM podczas pracy w Javie? Być może tworzysz scraper internetowy, generator PDF lub po prostu musisz zweryfikować wygląd strony. W takim razie trafiłeś we właściwe miejsce. Ten tutorial pokazuje, **jak uzyskać styl** przy użyciu Aspose.HTML – od załadowania pliku HTML po odczytanie koloru tła konkretnego `<div>`.
@@ -190,8 +186,3 @@ Powinieneś zobaczyć obliczony kolor tła wypisany w konsoli, co potwierdzi, ż
 - **Wiele plików CSS** – Aspose.HTML automatycznie ładuje zewnętrzne arkusze stylów wskazane w tagach `<link>`. Upewnij się tylko, że ścieżki `href` są dostępne z systemu plików lub URL.
 - **Inline vs. External** – Atrybuty `style` w linii mają wyższy priorytet, ale obliczony styl już uwzględnia kaskadę, więc nie potrzebujesz dodatkowej logiki.
 - **Obsługa przezroczystości** – Jeśli
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

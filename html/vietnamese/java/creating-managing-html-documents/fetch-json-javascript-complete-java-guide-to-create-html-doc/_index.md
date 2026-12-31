@@ -56,10 +56,6 @@ title: fetch json bằng JavaScript – Hướng dẫn Java hoàn chỉnh để 
 url: /vi/java/creating-managing-html-documents/fetch-json-javascript-complete-java-guide-to-create-html-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch json javascript – Hướng dẫn Java đầy đủ để tạo tài liệu HTML
 
 Bạn đã bao giờ tự hỏi cách **fetch json javascript** từ một API công cộng và nhúng kết quả trực tiếp vào một tệp HTML tĩnh được tạo bởi Java chưa? Bạn không phải là người duy nhất bối rối về điều này. Trong nhiều dự án—hãy nghĩ đến các bảng điều khiển prototype nhanh hoặc các công cụ tạo báo cáo tự động—bạn cần lấy dữ liệu JSON và **display json html** mà không cần khởi chạy một máy chủ web đầy đủ.
@@ -313,8 +309,3 @@ Có câu hỏi nào về xử lý lỗi hoặc định dạng không?
 - [Tạo tài liệu HTML bất đồng bộ trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-async/)
 - [Tạo tài liệu HTML từ chuỗi trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Tạo tệp HTML Java & Cài đặt dịch vụ mạng (Aspose.HTML)]( /html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

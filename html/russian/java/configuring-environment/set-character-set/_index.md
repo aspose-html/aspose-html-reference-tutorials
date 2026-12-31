@@ -13,10 +13,6 @@ url: /ru/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить кодировку в Java с помощью Aspose.HTML
 
 ## Введение
@@ -157,13 +153,6 @@ try {
 
 ---
 
-**Last Updated:** 2026-04-05  
+**Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

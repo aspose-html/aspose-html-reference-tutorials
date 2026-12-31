@@ -36,10 +36,6 @@ title: Cara mengonversi EPUB ke PDF dengan Python menggunakan Aspose.HTML
 url: /id/python/general/how-to-convert-epub-to-pdf-with-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi EPUB ke PDF dengan Python menggunakan Aspose.HTML
 
 Jika Anda perlu **mengonversi EPUB ke PDF** dengan cepat, tutorial ini menunjukkan langkah‑langkah tepatnya. Anda akan belajar cara menghasilkan PDF dari file EPUB, menjalankan konversi tunggal, dan memperluas proses menjadi alur kerja batch EPUB ke PDF.
@@ -54,7 +50,7 @@ Mengonversi e‑book adalah tugas yang sering dilakukan oleh pengembang yang mem
 * Paket `aspose.html`, yang dapat Anda instal dengan pip.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi dari proyek lain.
@@ -205,8 +201,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Mengonversi EPUB ke PDF dengan Java – Menggunakan Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Mengonversi EPUB ke PDF di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Mengonversi EPUB ke PDF dan Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

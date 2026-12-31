@@ -27,10 +27,6 @@ title: JavaでExecutorを使う方法 – 固定スレッドプールガイド
 url: /ja/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExecutorを使用する方法 – 固定スレッドプールガイド
 
 メモリを大量に消費せずに多数のタスクを同時に実行する **how to use executor** を考えたことはありますか？ あなただけではありません。実際のアプリケーションでは、HTMLファイルが入ったフォルダをクロールし、本文テキストを抽出し、かつ高速に処理する必要があります――このチュートリアルが解決するシナリオです。
@@ -259,8 +255,3 @@ Happy coding, and may your threads always stay alive (until you shut them down, 
 - [Fixed thread pool java – Parallel HTML Cleaning with ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Use Aspose.HTML for Java - Mastering HTML5 Canvas Rendering](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

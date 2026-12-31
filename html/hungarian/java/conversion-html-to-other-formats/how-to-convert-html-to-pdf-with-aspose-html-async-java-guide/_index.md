@@ -24,10 +24,6 @@ title: HTML PDF-re konvertálása az Aspose HTML segítségével – Aszinkron J
 url: /hu/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t PDF-re az Aspose HTML segítségével – Aszinkron Java útmutató
 
 Gondolkodtál már azon, **hogyan konvertáljunk HTML-t** PDF-re anélkül, hogy blokkolnánk az alkalmazásodat? Nem vagy egyedül. Sok Java fejlesztő akadályba ütközik, amikor PDF-eket kell generálni menet közben, különösen, ha a konverzió néhány másodpercet vehet igénybe, és nem szeretnéd, hogy a UI vagy egy webkérés lefagyjon.  
@@ -286,8 +282,3 @@ Próbáld ki – cseréld le egy összetett számla sablonra, finomítsd a `PdfS
 - **Integrálás Spring Boot-tal**: egy `ResponseEntity<Resource>` visszaadása, amint a `conversionFuture` befejeződik.
 
 Van még kérdésed a “hogyan konvertáljunk HTML-t” különböző környezetekben? Írd meg
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

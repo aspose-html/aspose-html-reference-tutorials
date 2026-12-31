@@ -30,10 +30,6 @@ title: HTML konvertálása TIFF-re Java-ban – Teljes programozási útmutató
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-tiff-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása TIFF formátumba Java‑ban – Teljes programozási útmutató
 
 Szükséged volt már **HTML‑t TIFF‑re konvertálni**, de nem tudtad, melyik könyvtár ad professzionális minőséget? Nem vagy egyedül. Sok vállalati folyamatban – gondoljunk csak számlagenerálásra vagy weboldalak archiválására – elengedhetetlen egy éles, 300 DPI‑s TIFF.  
@@ -173,17 +169,10 @@ Mi a következő? Próbáld ki a kimeneti formátum cseréjét PNG‑ra vagy JPE
 
 Boldog kódolást, és legyenek a TIFF‑jeid mindig borotvaélesek!
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert EPUB to Image Using Aspose.HTML for Java – Set Custom Page Size](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Convert EPUB to High Quality TIFF with Aspose.HTML for Java](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

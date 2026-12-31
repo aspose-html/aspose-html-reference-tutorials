@@ -22,10 +22,6 @@ title: JavaでJavaScriptを実行 – HTMLからJSを実行
 url: /ja/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでJavaScriptを実行する – HTMLからJSを実行する
 
 ブラウザを起動せずに **JavaでJavaScriptを実行** する方法を考えたことはありませんか？ あなたは一人ではありません。多くの開発者は、HTMLファイル内にある小さなスクリプトを実行する必要があります—たとえば値を計算したり、データを検証したり、単に変数をJavaのロジックに取り込んだりするためです。
@@ -247,8 +243,3 @@ Expression result: 134.0
 - ユーザー提供の数式を `ScriptEngine.evaluate` に渡す（セキュリティに注意）。  
 - HTML に小さなチャートライブラリを埋め込み、Java で SVG データを抽出する。  
 - この手法を Selenium と組み合わせ、計算結果を検査するヘッドレス UI テストを行う。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

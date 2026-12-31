@@ -24,10 +24,6 @@ title: Buat PDF dari HTML di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/html-extensions-and-conversions/create-pdf-from-html-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari HTML di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Perlu **membuat PDF dari HTML di C#**? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika harus mengubah halaman web dinamis menjadi faktur, laporan, atau e‑book yang dapat dicetak. Kabar baiknya, dengan Aspose.HTML Anda dapat **mengonversi HTML ke PDF** hanya dengan beberapa baris kode, dan Anda juga akan belajar cara **menyimpan HTML sebagai PDF** dengan kontrol penuh atas opsi rendering.
@@ -143,8 +139,6 @@ dotnet run
 
 Jika semuanya terhubung dengan benar, Anda akan melihat pesan konfirmasi di console, dan **output.pdf** baru akan muncul di folder yang sama.
 
-![Contoh membuat PDF dari HTML](https://example.com/create-pdf-from-html.png "Membuat PDF dari HTML di C#")
-
 *Teks alt gambar: "contoh screenshot membuat pdf dari html yang menunjukkan file output.pdf"*  
 
 > **Waspada:** Jika Anda mendapatkan `FileNotFoundException`, periksa kembali pemisah jalur (`\` vs `/`) dan pastikan **YOUR_DIRECTORY** memang ada. Jalur relatif dapat menjadi rumit ketika direktori kerja bukan root proyek.
@@ -225,8 +219,3 @@ Langkah selanjutnya? Cobalah bereksperimen dengan fitur **html to pdf c#** seper
 Semua ini dibangun di atas fondasi yang sama, sehingga Anda siap menghadapi tantangan pembuatan PDF apa pun yang muncul.
 
 Selamat coding, dan semoga PDF Anda selalu ter-render persis seperti yang Anda inginkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

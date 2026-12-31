@@ -71,10 +71,6 @@ title: Πώς να εκτελέσετε σενάρια – εκτέλεση Java
 url: /el/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε σενάρια – εκτέλεση JavaScript & εξαγωγή δεδομένων
 
 Αν χρειάζεστε **how to run scripts** που είναι ενσωματωμένα σε μια σελίδα HTML από μια απλή εφαρμογή Java, βρίσκεστε στο σωστό μέρος. Πολλά σενάρια web‑scraping ή αυτοματοποίησης αποτυγχάνουν επειδή τα δεδομένα εμφανίζονται μόνο μετά την εκτέλεση του JavaScript της σελίδας. Σε αυτό το μάθημα θα μάθετε έναν πλήρη, έτοιμο για παραγωγή τρόπο να **run scripts**, στη συνέχεια **get element by id**, και τέλος **extract inner text** χρησιμοποιώντας το Aspose.HTML για Java. Θα αγγίξουμε επίσης **how to execute javascript** σε άλλα περιβάλλοντα και γιατί το **run javascript in java** μπορεί να είναι καθοριστικό για headless αυτοματοποίηση.
@@ -321,10 +317,3 @@ A: Τοποθετήστε το αρχείο `.lic` στην classpath ή καλ�
 - [Ενεργοποίηση Εκτέλεσης Σεναρίων σε Java – Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Εκτέλεση Javascript σε Java – Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Εκτέλεση Javascript σε HTML με Aspose Html για Java – Πλήρης Οδηγός](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: Benutzerdefinierten User-Agent und Bildschirmabmessungen in Aspose.HTML f
 url: /de/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierten User-Agent und Bildschirmabmessungen in Aspose.HTML für Java festlegen
 
 Wenn Sie beim Rendern von HTML mit Aspose.HTML für Java **einen benutzerdefinierten User-Agent festlegen** müssen, zeigt Ihnen dieser Leitfaden genau, wie das geht. Durch die Konfiguration eines Sandboxes erhalten Sie außerdem die Möglichkeit, **die virtuelle Bildschirmgröße festzulegen**, sodass das Layout einem echten Browser-Viewport entspricht.
@@ -188,8 +184,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [High‑DPI‑Rendering in Java – Webseiten‑Screenshots mit benutzerdefiniertem User‑Agent erfassen](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [Wie man HTML lädt, Geräte‑DPI festlegt & Hintergrundfarbe ausliest](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [HTML‑Datei in Java erstellen & Netzwerk‑Service einrichten (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

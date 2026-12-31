@@ -53,10 +53,6 @@ title: Python으로 HTML 파일을 파싱하고 문자열로부터 문서 생성
 url: /ko/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML 파일을 파싱하고 문자열로부터 문서 생성
 
 Python에서 **HTML 파일을 파싱**해야 한다면, 이 가이드는 로컬 HTML 파일을 읽고, 파일에서 HTML 문서를 로드하며, **문자열로부터 HTML 문서를 생성**하는 방법을 정확히 보여줍니다. 데이터를 스크래핑하거나, 템플릿을 테스트하거나, 동적 콘텐츠를 생성할 때, 아래 단계들은 완전하고 실행 가능한 솔루션을 제공합니다.
@@ -211,8 +207,6 @@ You can now call `safe_load_html("index.html")` and get the same `HTMLDocument` 
 
 Below is a self‑contained script that demonstrates every step discussed. Save it as `html_demo.py` and run `python html_demo.py`.
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -220,8 +214,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Java용 Aspose.HTML에서 HTML 문서를 파일로 저장](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Java용 Aspose.HTML에서 파일로부터 HTML 문서 로드](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML으로 HTML 문서 만들기 – 단계별 가이드](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

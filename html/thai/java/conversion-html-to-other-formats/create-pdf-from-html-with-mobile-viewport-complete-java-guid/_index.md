@@ -24,10 +24,6 @@ title: สร้าง PDF จาก HTML ด้วย Mobile Viewport – ค�
 url: /th/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ด้วย Mobile Viewport – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง PDF จาก HTML** แต่ผลลัพธ์ดูเหมือนหน้าเดสก์ท็อปบนหน้าจอโทรศัพท์ขนาดเล็กหรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณแปลงเว็บไซต์ที่ตอบสนองต่อขนาดหน้าจอเป็น PDF, viewport เริ่มต้นมักจะละเลย breakpoint ของมือถือ, ทำให้คุณได้ผลลัพธ์ที่แออัด  
@@ -226,8 +222,6 @@ Files.list(Paths.get("html_folder"))
 ด้านล่างเป็นภาพประกอบของหน้า PDF สุดท้าย (จำลอง mobile viewport).  
 ![ภาพหน้าจอของ PDF ที่สร้างจากการสาธิต create pdf from html แสดงเลย์เอาต์ขนาด iPhone]  
 
-*ข้อความ alt ของรูปภาพรวมคีย์เวิร์ดหลักสำหรับ SEO.*
-
 ---
 
 ## Conclusion
@@ -239,8 +233,3 @@ Files.list(Paths.get("html_folder"))
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ PDF ของคุณดูคมชัดบนกระดาษเท่ากับบนหน้าจอโทรศัพท์!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /vi/java/html5-canvas-rendering/html5-canvas/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML sang PDF Java – Kết xuất HTML5 Canvas với Aspose.HTML
 
 ## Giới thiệu
@@ -204,21 +200,12 @@ Bạn đã có một hướng dẫn thực hành đầy đủ cho **html to pdf 
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.HTML for Java 23.12 (phiên bản mới nhất tại thời điểm viết)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-18  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (phiên bản mới nhất tại thời điểm viết)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Tạo PDF từ Canvas bằng Aspose.HTML cho Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

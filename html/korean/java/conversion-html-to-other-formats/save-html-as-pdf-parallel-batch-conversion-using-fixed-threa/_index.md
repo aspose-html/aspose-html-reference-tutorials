@@ -23,10 +23,6 @@ title: HTML을 PDF로 저장 – 고정 스레드 풀을 이용한 병렬 배치
 url: /ko/java/conversion-html-to-other-formats/save-html-as-pdf-parallel-batch-conversion-using-fixed-threa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 저장 – 고정 스레드 풀 Java를 이용한 병렬 배치 변환
 
 Ever needed to **save html as pdf** but found the single‑threaded approach painfully slow? You're not the only one—developers often hit a wall when converting dozens of pages one after another. The good news is that you can **convert html to pdf** in parallel, letting your CPU do the heavy lifting while you sip coffee.
@@ -219,8 +215,3 @@ public class ParallelConversionDemo {
 다음 단계는? 프로그램에 디렉터리 스캔 (`Files.list(Paths.get("YOUR_DIRECTORY"))`) 을 적용해 자동으로 파일을 찾게 하거나, `PdfSaveOptions` 로 압축 및 메타데이터를 조정해 보세요. 또한 이 로직을 Spring Boot REST 엔드포인트에 통합하면 온‑디맨드 HTML‑to‑PDF API 서비스를 만들 수 있습니다.
 
 코드를 자유롭게 수정하고, 로깅을 추가하거나 Aspose.HTML을 다른 라이브러리로 교체해도 됩니다—핵심 아이디어는 동일합니다: 재사용 가능한 문서를 확보하고, 변환을 병렬로 실행하며, 항상 executor를 정리하세요. 즐거운 코딩 되시고, 속도 향상을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

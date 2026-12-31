@@ -51,10 +51,6 @@ title: Lägg till stycke i HTML i fast trådpool för PDF-konvertering
 url: /sv/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till stycke i HTML i fast trådpool PDF‑konvertering
 
 Om du behöver **lägga till ett stycke i HTML** medan du konverterar en stor mängd sidor till PDF, ger en **fixed thread pool** dig förutsägbar prestanda och undviker att överbelasta CPU:n. I den här handledningen kommer du att se hur Javas `ExecutorService` samverkar med Aspose.HTML för att läsa in varje HTML‑fil, injicera ett `<p>`‑element och spara resultatet som en PDF — utan att kompromissa med stabiliteten. I slutet har du ett färdigt exempel som skalar med antalet logiska kärnor på vilken maskin som helst.
@@ -80,8 +76,6 @@ Under de kommande minuterna kommer vi att gå igenom:
 * Strategier för att **behandla flera filer samtidigt** samtidigt som minnesanvändningen hålls förutsägbar.  
 * Ett snabbt trick för att **lägga till stycke HTML** i varje dokument så att du kan se transformationen.  
 * De exakta stegen för att **spara HTML som PDF** och rensa trådpoolen.
-
-![Skapa fast trådpool-diagram](https://example.com/fixed-thread-pool.png "Skapa fast trådpool-diagram"){alt="Skapa fast trådpool-diagram"}
 
 [Skapa fast trådpool-diagram](https://example.com/fixed-thread-pool.png "Skapa fast trådpool-diagram")
 
@@ -153,11 +147,6 @@ Om du tyckte att den här guiden var hjälpsam, ge den ett stjärnmärke, dela d
 **Senast uppdaterad:** 2026-11-05  
 **Testad med:** Aspose.HTML 24.11 for Java  
 **Författare:** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -274,11 +263,3 @@ public class ParallelConversion {
 - [Konvertera Html till Pdf i Java Parallel Fast Trådpool Guide](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Java Trådpool Handledning Konvertera Flera Html-filer till Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Skapa Fast Trådpool för Batch Html till Pdf Konvertering](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

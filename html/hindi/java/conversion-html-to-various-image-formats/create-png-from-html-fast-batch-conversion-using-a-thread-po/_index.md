@@ -23,10 +23,6 @@ title: HTML से PNG बनाएं – थ्रेड पूल का उ�
 url: /hi/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PNG बनाएं – थ्रेड पूल का उपयोग करके तेज़ बैच रूपांतरण
 
 क्या आपको कभी **HTML से PNG बनाना** पड़ा और प्रक्रिया बहुत धीमी लगती रही? आप अकेले नहीं हैं—डेवलपर्स अक्सर तब अटक जाते हैं जब उनके पास रास्टराइज़ करने के लिए दर्जनों पेज होते हैं। अच्छी खबर यह है कि कुछ ही Java लाइनों और शक्तिशाली Aspose.HTML लाइब्रेरी के साथ, आप **HTML को PNG में** समानांतर रूप से बदल सकते हैं, रूपांतरण को **तेज़ी से बढ़ा** सकते हैं और **HTML फ़ाइलों को बैच में बदल** सकते हैं, बिना किसी कस्टम इमेज‑प्रोसेसिंग इंजन के लिखे।
@@ -228,8 +224,3 @@ Aspose.HTML पूर्ण रूप से रिलेटिव URLs को �
 हैप्पी कोडिंग, और आपकी रूपांतरणें हमेशा आपके कॉफ़ी ठंडा होने से पहले पूरी हों!  
 
 ![HTML से PNG बनाने का चित्रण](image.png "HTML से PNG बनाने के लिए समानांतर रूपांतरण पाइपलाइन दिखाने वाला आरेख")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

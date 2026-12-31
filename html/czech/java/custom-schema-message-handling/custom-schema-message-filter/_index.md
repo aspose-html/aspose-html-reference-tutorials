@@ -58,10 +58,6 @@ url: /cs/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak filtrovat HTML pomocí vlastního filtru schématu (Java)
 
 ## Úvod
@@ -201,11 +197,3 @@ A: Obrátit se můžete prostřednictvím [Aspose support forum](https://forum.a
 - [Vlastní filtr schématu a zpracování zpráv v Aspose.HTML pro Java](/html/java/custom-schema-message-handling/)
 - [Jak vytvořit vlastní obslužný program schématu s Aspose.HTML pro Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Zpracování zpráv a síťování v Aspose.HTML pro Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

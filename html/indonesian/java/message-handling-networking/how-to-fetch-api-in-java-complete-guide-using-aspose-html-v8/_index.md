@@ -26,10 +26,6 @@ title: Cara Mengambil API di Java – Panduan Lengkap Menggunakan Mesin Aspose�
 url: /id/java/message-handling-networking/how-to-fetch-api-in-java-complete-guide-using-aspose-html-v8/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengambil API di Java – Panduan Lengkap Menggunakan Mesin V8 Aspose HTML
 
 Pernah bertanya-tanya **cara mengambil API** dari Java tanpa harus menggunakan klien HTTP yang berat? Anda bukan satu-satunya. Banyak pengembang beralih ke Apache HttpClient atau OkHttp, lalu menatap kode boilerplate dan berpikir, “Harus ada cara yang lebih bersih.”  
@@ -194,8 +190,3 @@ Solusi lengkap hanya beberapa baris kode, namun menghilangkan kebutuhan akan per
 Silakan bereksperimen—ganti API placeholder dengan API Anda sendiri, ubah ekstraksi JSON, atau bahkan render data yang di‑fetch ke dalam template HTML menggunakan fitur manipulasi DOM Aspose HTML. Tidak ada batasan ketika Anda menggabungkan ketangguhan Java dengan fleksibilitas JavaScript.
 
 Selamat coding, dan nikmati kesederhanaan mengambil API dengan cara **how to fetch api**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

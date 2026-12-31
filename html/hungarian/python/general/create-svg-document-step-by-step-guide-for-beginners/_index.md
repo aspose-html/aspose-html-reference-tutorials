@@ -54,10 +54,6 @@ title: SVG-dokumentum létrehozása – Lépésről lépésre útmutató kezdők
 url: /hu/python/general/create-svg-document-step-by-step-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG dokumentum létrehozása – Lépésről lépésre útmutató kezdőknek
 
 Gondolkodtál már azon, hogyan **create SVG document**-ot lehet létrehozni grafikus szerkesztő megnyitása nélkül? Nem vagy egyedül. Akár egy apró ikont kell egy weboldalhoz, akár egy dinamikus diagramot generálsz menet közben, a **create SVG document** programozott módon történő létrehozása időt takarít meg, és minden verzió‑kezelhető marad.
@@ -278,8 +274,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

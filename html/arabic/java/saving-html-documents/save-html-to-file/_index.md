@@ -75,10 +75,6 @@ url: /ar/java/saving-html-documents/save-html-to-file/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف HTML باستخدام Aspose.HTML للغة Java
 
 ## مقدمة
@@ -195,11 +191,3 @@ document.save("save-with-linked-file_out.html", options);
 - [إنشاء مستندات HTML فارغة في Aspose.HTML للغة Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [إنشاء مستندات HTML من سلسلة في Aspose.HTML للغة Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [حفظ مستند HTML في Aspose.HTML للغة Java](/html/java/saving-html-documents/save-html-document/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

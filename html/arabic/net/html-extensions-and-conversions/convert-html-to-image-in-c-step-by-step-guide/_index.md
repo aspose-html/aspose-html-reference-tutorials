@@ -48,10 +48,6 @@ title: تحويل HTML إلى صورة في C# – دليل خطوة بخطوة
 url: /ar/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى صورة في C# – دليل كامل
 
 هل احتجت يومًا إلى **convert HTML to image** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نتائج دقيقة على مستوى البكسل؟ لست وحدك. سواء كنت تبني خدمة مصغرات، أو تقوم بأرشفة صفحة ويب، أو تولد معاينات لوسائل التواصل الاجتماعي، فإن تحويل موقع حي إلى PNG هو حيلة مفيدة لتضيفها إلى صندوق أدواتك.
@@ -286,15 +282,8 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 
 إذا واجهت مشكلة أو لديك حالة استخدام مميزة تريد مشاركتها، اترك تعليقًا أدناه. برمجة سعيدة!  
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## دروس ذات صلة
 
 - [HTML إلى PNG Java - تحويل HTML إلى PNG باستخدام Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [تحويل HTML إلى PNG في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [كيفية تصيير HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Načtení HTML z URL a získání ikon webových stránek – kompletní 
 url: /cs/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení HTML z URL a získání ikon webových stránek – kompletní průvodce
 
 Už jste někdy potřebovali **načíst HTML z URL**, jen abyste získali malý logo stránky? Nejste sami. Ať už vytváříte správce záložek, SEO dashboard, nebo jen osobní koníčkový projekt, získání ikon webových stránek je malý, ale nezbytný kousek skládačky.
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načtení HTML dokumentů ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Načtení HTML dokumentů ze streamu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Zpracování událostí načítání dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

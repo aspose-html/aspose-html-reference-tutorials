@@ -59,10 +59,6 @@ title: كيفية تطبيق ملف ترخيص Aspose.HTML في بايثون –
 url: /ar/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق ملف ترخيص Aspose.HTML في Python – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تطبيق ملف ترخيص Aspose.HTML** في مشروع Python، يوضح لك هذا الدليل الشيفرة الدقيقة التي تحتاجها. سواءً كنت تبني أداة استخراج بيانات من الويب أو تولد تقارير HTML، فإن تحميل الترخيص بشكل صحيح يفتح مجموعة الميزات الكاملة دون علامات مائية للتقييم.
@@ -74,7 +70,7 @@ url: /ar/python/general/how-to-apply-aspose-html-license-file-in-python-step-by-
 قبل أن تبدأ، تأكد من أن لديك:
 
 * Python 3.8 أو أحدث مثبت.
-* حزمة **Aspose.HTML for Python via .NET** (`aspose-html`) مثبتة عبر `pip install aspose-html`.
+* حزمة **Aspose.HTML for Python via .NET** (`aspose-html`) مثبتة عبر `pip install aspose-html-net`.
 * ملف ترخيص صالح (`Aspose.HTML.Python.via.NET.lic`) موضوع في مكان يمكن لكودك قراءته.
 * بيئة تشغيل .NET التي تتطابق مع نسخة Aspose.HTML (عادةً ما يتعامل معها مثبت الحزمة).
 
@@ -223,8 +219,3 @@ def apply_license_from_bytes(lic_bytes: bytes) -> None:
 - [تطبيق ترخيص مدفوع في .NET باستخدام Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [تطبيق ترخيص مدفوع باستخدام Aspose.HTML في .NET](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [استخدام ترخيص مدفوع في .NET مع Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งานการทำแอนตี�
 url: /th/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน Antialiasing เมื่อแปลง DOCX เป็น PNG/JPG
 
 เคยสงสัย **how to enable antialiasing** เพื่อให้ภาพ DOCX ที่แปลงออกมาดูคมชัดแทนที่จะเป็นขอบหยักหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแปลงเอกสาร Word เป็น PNG หรือ JPG แล้วได้ขอบที่เบลอของเส้นและข้อความ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถเปลี่ยนผลลัพธ์ที่หยาบเหล่านั้นให้เป็นกราฟิกที่พิกเซล‑เพอร์เฟค—ไม่ต้องใช้โปรแกรมแก้ไขภาพของบุคคลที่สาม
@@ -251,8 +247,3 @@ class Program
 ## สรุป
 
 เราได้ครอบคลุม **how to enable antialiasing** เมื่อคุณ **convert DOCX to PNG หรือ JPG**, ผ่านขั้นตอนที่แม่นยำเพื่อ **convert docx to png**, **convert docx to jpg**, และแม้กระทั่งได้สัมผัส **how to render docx** สำหรับการปรับแต่งเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

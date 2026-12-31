@@ -57,10 +57,6 @@ title: 如何从HTML中提取SVG——一步步Python指南
 url: /zh/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 HTML 中提取 SVG – 完整 Python 指南
 
 是否曾想过 **如何从 HTML 页面中提取 SVG** 而不必手动复制标记？你并不孤单。许多开发者需要将网页中的矢量图形提取出来，以便在报告、设计系统或离线文档中重复使用。好消息是，只需几行 Python 代码和 Aspose.HTML，就可以实现全自动化——无需拖拽。
@@ -70,7 +66,7 @@ url: /zh/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ## 你需要准备的环境
 
 - Python 3.8 或更高（脚本使用类型提示，建议使用最新解释器）
-- `aspose.html` Python 库（`pip install aspose-html`）
+- `aspose.html` Python 库（`pip install aspose-html-net`）
 - 包含一个或多个 `<svg>` 标签的示例 HTML 文件（这里我们称之为 `page_with_svgs.html`）
 - 对希望保存提取后 SVG 的目录拥有写入权限
 
@@ -148,7 +144,7 @@ for index, svg_node in enumerate(svg_elements):
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path
@@ -260,7 +256,6 @@ for start in range(0, len(svg_nodes), batch_size):
 
 ![如何提取 SVG 示例](extracted_svgs_demo.png "如何提取 SVG – 提取文件的可视化演示")
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。
@@ -268,8 +263,3 @@ for start in range(0, len(svg_nodes), batch_size):
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

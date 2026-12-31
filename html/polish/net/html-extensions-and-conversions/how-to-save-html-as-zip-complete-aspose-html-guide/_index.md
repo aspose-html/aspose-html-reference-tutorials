@@ -33,10 +33,6 @@ title: Jak zapisać HTML jako ZIP – Kompletny przewodnik Aspose.HTML
 url: /pl/net/html-extensions-and-conversions/how-to-save-html-as-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać HTML jako ZIP – Kompletny przewodnik Aspose.HTML
 
 Zastanawiałeś się kiedyś **jak zapisać html** w jednym, przenośnym pakiecie? Być może musisz udostępnić stronę internetową ze wszystkimi jej zasobami, albo chcesz archiwizować generowane raporty bez rozpraszania plików. Tak czy inaczej, rozwiązanie jest prostsze niż myślisz, gdy używasz Aspose.HTML.
@@ -288,8 +284,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zapisać HTML w C# – Kompletny przewodnik z użyciem niestandardowego obsługiwacza zasobów](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak spakować HTML w C# – Zapisz HTML do Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Zapisz HTML jako ZIP – Kompletny samouczek C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

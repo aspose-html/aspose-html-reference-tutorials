@@ -21,10 +21,6 @@ title: 创建 HTML 文档字符串并渲染到文件 – C# 指南
 url: /zh/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档字符串并渲染到文件 – C# 指南
 
 是否曾经需要在运行时 **create html document string**，并且想知道如何将其生成真实文件？你并非唯一。在许多网页自动化或报告生成场景中，你会从一个小的 HTML 片段开始，然后需要 **render html to file**，以便浏览器、电子邮件客户端或下游服务能够使用它。  
@@ -271,8 +267,3 @@ Verification passed – heading is present.
 ## 结论
 
 现在你已经了解 **how to create html document string**，将其提供给 Aspose.HTML，并 **render html to file**，同时保留 CSS 和图像。本教程涵盖了从 ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

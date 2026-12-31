@@ -47,10 +47,6 @@ title: Cara melakukan sandbox pada JavaScript – Panduan lengkap Aspose.HTML
 url: /id/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyandikan JavaScript – panduan lengkap Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara menyandikan JavaScript** sehingga skrip jahat tidak dapat merusak sistem Anda? Anda tidak sendirian. Dalam banyak pipeline otomatisasi web atau pemrosesan HTML, Anda perlu membiarkan halaman menjalankan skripnya sendiri, namun Anda harus menjaga skrip tersebut tetap terbatas—tanpa panggilan jaringan, tanpa loop tak berujung, dan tanpa kejutan ukuran layar. Tutorial ini menunjukkan hal tersebut secara tepat, dan juga menjawab pertanyaan terkait **bagaimana cara menjalankan JavaScript dalam sandbox** menggunakan pustaka Aspose.HTML untuk Java.
@@ -94,7 +90,6 @@ Objek **load options** adalah tempat Anda memberi tahu Aspose.HTML bagaimana mem
 `HtmlLoadOptions` adalah kelas yang menyimpan pengaturan yang digunakan saat memuat dokumen HTML.  
 Metode `setScreenWidth` dan `setScreenHeight` menentukan dimensi viewport untuk halaman yang disandikan.  
 Kelas `Sandbox` adalah kontainer keamanan Aspose.HTML yang mengisolasi JavaScript, membatasi timer, dan memblokir sumber daya eksternal.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.net.HtmlLoadOptions;
@@ -116,19 +111,16 @@ public class SandboxJsDemo {
         // ③ Attach the sandbox to the load options
         loadOptions.setSandbox(sandbox);
 ```
-```
 
 ## Langkah 2: memuat dokumen HTML di dalam sandbox
 
 Setelah sandbox siap, Anda dapat memuat file HTML Anda. Aspose.HTML akan mengurai markup, memulai mesin JavaScript ringan, dan mengeksekusi skrip sesuai aturan sandbox.
 
 `HTMLDocument` mewakili dokumen HTML dalam memori yang dapat dimanipulasi melalui API DOM.  
-```text
 ```java
         // ④ Load the HTML file using the sandboxed options
         String inputPath = "YOUR_DIRECTORY/input.html";
         HTMLDocument document = new HTMLDocument(inputPath, loadOptions);
-```
 ```
 
 ## Langkah 3: berinteraksi dengan DOM yang telah diproses
@@ -136,20 +128,16 @@ Setelah sandbox siap, Anda dapat memuat file HTML Anda. Aspose.HTML akan mengura
 Setelah skrip dijalankan, DOM mencerminkan setiap perubahan yang dibuat halaman—pembaruan judul, mutasi DOM, atau markup yang dihasilkan. Anda kini dapat menanyakan dokumen seperti layaknya di browser.
 
 Objek `document` yang diekspos oleh sandbox mengikuti API DOM W3C standar, memungkinkan `getElementById`, `querySelectorAll`, dan metode familiar lainnya.  
-```text
 ```java
         // ⑤ Access the DOM after script execution (e.g., read the page title)
         String title = document.getTitle();
         System.out.println("Title after script execution: " + title);
 ```
-```
 
 Typical output:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
-```
 ```
 
 Jika halaman Anda memodifikasi elemen lain, Anda dapat menelusurnya menggunakan `document.getElementById`, `document.querySelectorAll`, dll., semuanya tetap aman dalam sandbox.
@@ -159,7 +147,6 @@ Jika halaman Anda memodifikasi elemen lain, Anda dapat menelusurnya menggunakan 
 Seringkali Anda ingin menyimpan markup yang telah diubah untuk pemrosesan selanjutnya—mungkin untuk konversi PDF atau analisis SEO. Aspose.HTML membuatnya menjadi satu baris kode.
 
 Metode `save` menulis DOM dalam memori kembali ke file sambil mempertahankan encoding dan akhir baris asli.  
-```text
 ```java
         // ⑥ Save the processed DOM to a new file
         String outputPath = "YOUR_DIRECTORY/output.html";
@@ -168,7 +155,6 @@ Metode `save` menulis DOM dalam memori kembali ke file sambil mempertahankan enc
     }
 }
 ```
-```
 
 Saat Anda membuka `output.html` Anda akan melihat struktur yang sama dengan `input.html`, namun dengan perubahan yang dipicu JavaScript sudah diterapkan. Tidak perlu browser hidup.
 
@@ -176,20 +162,16 @@ Saat Anda membuka `output.html` Anda akan melihat struktur yang sama dengan `inp
 
 Kompilasi dan eksekusi kelas:
 
-```text
 ```bash
 javac -cp "aspose-html-23.9.jar" SandboxJsDemo.java
 java -cp ".:aspose-html-23.9.jar" SandboxJsDemo
-```
 ```
 
 Anda akan melihat dua baris konsol:
 
 ```text
-```
 Title after script execution: Welcome to My Dynamic Page
 Processed HTML saved to: YOUR_DIRECTORY/output.html
-```
 ```
 
 Buka `output.html` di editor teks apa pun; Anda akan memperhatikan tag `<title>` telah diperbarui, dan setiap manipulasi DOM (seperti `<div>` yang disisipkan) hadir.
@@ -205,10 +187,8 @@ Jika Anda perlu mengambil sumber daya lokal (misalnya gambar yang disimpan di se
 Skrip yang berjalan lama dapat menghambat pipeline Anda. `Sandbox` Aspose.HTML juga memungkinkan Anda menetapkan batas waktu:
 
 `setExecutionTimeout` menentukan waktu maksimum (dalam milidetik) sebuah skrip dapat berjalan sebelum dihentikan.  
-```text
 ```java
 sandbox.setExecutionTimeout(5000); // milliseconds
-```
 ```
 
 Saat batas waktu habis, mesin menghentikan skrip dan melempar `TimeoutException`. Tangkap pengecualian ini untuk mencatat atau melakukan fallback dengan elegan.
@@ -264,9 +244,3 @@ Selamat coding, dan ingat—sandbox bukan hanya jaring pengaman; ia adalah cara 
 - [Create Sandbox For Html In Java Step By Step Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [How To Run Javascript In Java Complete Guide](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

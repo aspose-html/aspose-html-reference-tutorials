@@ -30,10 +30,6 @@ title: Create HTML Document in C# – Complete Programming Guide
 url: /net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document in C# – Complete Programming Guide
 
 Ever needed to **create html document** in C# but weren’t sure where to start? You’re not alone; many developers hit that wall when they first try to manipulate HTML on the server side. In this guide we’ll walk through how to **load html string**, locate a node with **get element by id**, and then **set font style** or **modify paragraph style** without pulling in a heavyweight browser engine.
@@ -261,17 +257,10 @@ We’ve just **created html document** in C#, **loaded html string**, used **get
 
 What’s next? Try swapping the inline CSS for a
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

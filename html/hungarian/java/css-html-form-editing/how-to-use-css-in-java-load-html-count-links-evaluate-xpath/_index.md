@@ -52,10 +52,6 @@ title: CSS használata Java-ban – HTML betöltése, linkek számlálása és X
 url: /hu/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk CSS-t Java-ban – HTML betöltése, linkek számlálása és XPath kiértékelése
 
 Gondolkodtál már azon, **hogyan használjunk CSS** szelektorokat egy HTML fájl feldolgozása közben Java-ban? Lehet, hogy web‑crawler‑t, scraper‑t építesz, vagy csak egy statikus weboldalt szeretnél auditálni. A jó hír? Nem kell saját parsereket írni a semmiből – a modern könyvtárak lehetővé teszik a CSS4 szelektorok és az XPath 3.1 kifejezések egyetlen, rendezett munkafolyamatban való kombinálását.
@@ -263,8 +259,6 @@ Készen állsz a kísérletezésre? Próbáld ki a CSS szelektor cseréjét `sec
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, csillagozd a repót, vagy hagyj egy megjegyzést a saját felhasználási eseteiddel. Boldog kódolást!
 
-![hogyan használjunk css példadiagram](https://example.com/diagram.png "hogyan használjunk css példa")
-
 ---
 
 ## What Should You Learn Next?
@@ -274,8 +268,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a be
 - [Hogyan adjunk hozzá CSS-t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszünk CSS-t – Haladó külső CSS szerkesztés Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Hogyan szerkesszük a HTML dokumentum fát Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

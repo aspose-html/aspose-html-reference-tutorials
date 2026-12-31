@@ -61,10 +61,6 @@ title: Tạo JPEG từ Word – Hướng dẫn C# đầy đủ
 url: /vi/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo JPEG từ Word – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo JPEG từ Word** nhưng không chắc nên chọn API nào chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi họ muốn nhúng bản xem trước tài liệu trên website hoặc tạo thumbnail cho chiến dịch email.  
@@ -281,8 +277,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [chuyển docx sang png – tạo tệp zip c# hướng dẫn](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Cách bật Antialiasing khi chuyển DOCX sang PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Chuyển HTML sang JPEG trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

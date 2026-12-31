@@ -48,10 +48,6 @@ title: สร้าง PDF จาก HTML ใน Java – คู่มือ Asp
 url: /th/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ใน Java – คู่มือเต็มของ Aspose.HTML
 
 เคยสงสัยไหมว่า **สร้าง PDF จาก HTML** อย่างไรโดยไม่ต้องต่อสู้กับการเรนเดอร์ CSS ที่ยุ่งยากหรือบริการเว็บของบุคคลที่สาม? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันระดับองค์กรคุณต้องแปลงรายงาน HTML แบบไดนามิกให้เป็น PDF ที่พิมพ์ได้ และการทำให้มันทำงานได้อย่างน่าเชื่อถืออาจรู้สึกเหมือนตามหาม้ายในตะกร้า  
@@ -226,8 +222,6 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 
 ด้านล่างเป็นแผนภาพง่าย ๆ ที่สรุปกระบวนการจากไฟล์ HTML ไปยังไฟล์ PDF ด้วย Aspose.HTML
 
-![แผนภาพแสดงกระบวนการสร้าง pdf จาก html](https://example.com/images/html-to-pdf-flow.png "แผนภาพแสดงกระบวนการสร้าง pdf จาก html")
-
 *ข้อความแทนภาพ:* **แผนภาพแสดงกระบวนการสร้าง pdf จาก html** – แสดงขั้นตอนการอ่าน HTML, ประมวลผลทรัพยากร, และเขียน PDF
 
 ## การทดสอบผลลัพธ์
@@ -273,8 +267,3 @@ pdfOptions.setPdfStandard(PdfStandard.PDF_A_1B);
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [แปลง HTML เป็น PDF ใน Java – คู่มือขั้นตอนพร้อมตั้งค่าขนาดหน้า](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่าแบบอักษรสำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

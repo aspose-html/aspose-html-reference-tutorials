@@ -24,10 +24,6 @@ title: Cách lưu HTML bằng Aspose.Html – Hướng dẫn đầy đủ C#
 url: /vi/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu HTML với Aspose.Html – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ tự hỏi **cách lưu HTML** mà bạn lấy từ web mà không cần ghi một tệp tạm thời vào đĩa chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần lấy một trang, chỉnh sửa nó, và sau đó hoặc truyền lại cho client hoặc lưu trong bộ nhớ. Trong hướng dẫn này chúng ta sẽ đi qua chính xác điều đó—sử dụng Aspose.Html để **load HTML từ URL**, chuyển đổi URL thành HTML, lấy kết quả **dưới dạng chuỗi**, và quan trọng nhất, cho thấy **cách tạo handler** cho việc quản lý tài nguyên tùy chỉnh.
@@ -198,8 +194,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay `MemoryStream` bằng `File
 Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh sao, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các biến thể của bạn. Chúc lập trình vui vẻ, và tận hưởng tự do xử lý HTML hoàn toàn trong bộ nhớ!  
 
 ![How to Save HTML](/images/how-to-save-html.png "how to save html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

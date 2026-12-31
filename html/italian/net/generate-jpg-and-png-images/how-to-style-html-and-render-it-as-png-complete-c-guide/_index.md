@@ -24,10 +24,6 @@ title: Come stilizzare HTML e renderizzarlo come PNG – Guida completa C#
 url: /it/net/generate-jpg-and-png-images/how-to-style-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come stilizzare html – Render HTML to PNG with C#
 
 Ti sei mai chiesto **come stilizzare html** e poi trasformare quel markup stilizzato in un'immagine che puoi inserire in un report o in un'email? Non sei solo. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un PNG veloce di un paragrafo con un font personalizzato, una combinazione grassetto‑corsivo e una dimensione precisa—senza aprire un browser.
@@ -141,8 +137,6 @@ Quando apri `styled.png` vedrai **“Sample text”** renderizzato in **Arial 24
 
 ![esempio di come stilizzare html che mostra testo Arial grassetto‑corsivo renderizzato come PNG](styled-html-example.png "come stilizzare html")
 
-*Il testo alternativo dell'immagine include la parola chiave principale per la SEO.*
-
 ## Problemi comuni e consigli professionali
 
 | Problema | Cosa succede | Come risolvere |
@@ -178,8 +172,3 @@ Lo stesso codice di styling funziona invariato, dimostrando quanto sia flessibil
 - Esplora l'elaborazione batch: renderizza una collezione di frammenti HTML in una galleria di PNG.
 
 Hai domande su come scalare questa soluzione o integrarla in un'API ASP.NET Core? Lascia un commento, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

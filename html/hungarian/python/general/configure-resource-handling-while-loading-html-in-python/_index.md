@@ -35,10 +35,6 @@ title: Erőforrás-kezelés konfigurálása HTML betöltésekor Pythonban
 url: /hu/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erőforráskezelés konfigurálása HTML betöltésekor Pythonban
 
 Ha **erőforráskezelést** kell konfigurálnod egy HTML átalakítási csővezetékhez, ez az útmutató pontosan megmutatja, hogyan teheted ezt Pythonban az Aspose.HTML használatával. Emellett megtanulod a legmegbízhatóbb módot egy **HTML dokumentum betöltésére Pythonban**, így a kódod biztonságosan fut, még akkor is, ha a forrás sok külső erőforrást tartalmaz.
@@ -51,7 +47,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel:
 
 * Python 3.8 vagy újabb telepítve.
 * Aktív Aspose.HTML for Python licenc (vagy ingyenes próba) – a licencet az Aspose weboldaláról szerezheted be.
-* `aspose-html` csomag telepítve a `pip install aspose-html` paranccsal.
+* `aspose-html` csomag telepítve a `pip install aspose-html-net` paranccsal.
 * Egy mappa, amely tartalmazza a feldolgozni kívánt `input.html` fájlt.
 
 Ezek a követelmények minimálisak; az útmutató bármely általad preferált IDE-ben vagy szerkesztőben működik.
@@ -183,8 +179,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az erőforrás beállításokat az Aspose.HTML for Python-nál](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [HTML dokumentum mentése erőforráskorlátokkal – Teljes Python útmutató](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Hogyan állítsuk be a max_handling_depth értéket az Aspose.HTML Pythonban – Teljes útmutató](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

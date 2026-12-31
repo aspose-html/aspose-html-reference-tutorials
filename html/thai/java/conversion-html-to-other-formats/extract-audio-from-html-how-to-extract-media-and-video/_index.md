@@ -22,10 +22,6 @@ title: สกัดเสียงจาก HTML – วิธีสกัดส
 url: /th/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงเสียงจาก HTML – การสอนการสกัดสื่อแบบ Full‑Stack
 
 เคยต้อง **extract audio from HTML** แต่ไม่แน่ใจว่าจะใช้ไลบรารีไหนทำงานหนักได้บ้างไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่หน้าเว็บฝังวิดีโอหรือพอดแคสต์และต้องการไฟล์ดิบเพื่อประมวลผลแบบออฟไลน์  
@@ -193,8 +189,3 @@ public class ExtractMedia {
 ขั้นตอนต่อไป? ลองวนลูปดึงสื่อทั้งหมด, ทดลองฟอร์แมตเอาต์พุตต่าง ๆ, หรือรวม extractor เข้าไปใน pipeline การรวบรวมเว็บของคุณ ความเป็นไปได้ไม่มีขีดจำกัดเหมือนเว็บเอง  
 
 มีคำถามหรือเจอกรณีขอบที่แปลก? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

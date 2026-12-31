@@ -23,10 +23,6 @@ title: 建立自訂尺寸 PDF – 使用 Aspose 將 HTML 轉換為 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-custom-size-convert-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立自訂尺寸 PDF – 使用 Aspose 將 HTML 轉換為 PDF
 
 有沒有需要從 HTML 檔案 **建立自訂尺寸 PDF**？在本教學中，我們將示範如何 **將 HTML 轉換為 PDF**，並使用 Aspose.HTML for Java 設定 PDF 頁面尺寸。  
@@ -187,8 +183,3 @@ pdfOptions.setUseMemoryCache(true);
 歡迎自行實驗——將 `PageSize.LETTER` 換成 Legal 尺寸、調整邊距，或內嵌自己的字型。接下來，您可以探索 **加入浮水印**、**加密 PDF**，或 **批次處理多個 HTML 檔案**。所有這些主題皆建立在我們剛剛討論的核心概念上。  
 
 對特定邊緣情況有疑問嗎？在下方留言，我會協助您排除問題。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

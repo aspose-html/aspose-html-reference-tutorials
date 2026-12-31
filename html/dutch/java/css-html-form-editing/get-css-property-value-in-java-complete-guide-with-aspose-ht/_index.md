@@ -75,10 +75,6 @@ title: CSS‑eigenschapwaarde ophalen in Java – Complete gids met Aspose.HTML
 url: /nl/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS‑eigenschapwaarde ophalen in Java – Complete gids met Aspose.HTML
 
 Heb je ooit **CSS‑eigenschapwaarde** moeten ophalen in Java, maar wist je niet welke API je moest gebruiken? Je bent niet de enige. Of je nu een web‑scraper, een PDF‑renderer of een UI‑test‑harnas bouwt, het ophalen van een berekende stijl zoals de breedte van een element kan je veel giswerk besparen. In deze tutorial lopen we stap‑voor‑stap door een praktisch voorbeeld dat precies laat zien hoe je **element breedte java** kunt **get element width java**, CSS‑eigenschappen kunt lezen en met het berekende stijlobject kunt werken met behulp van Aspose.HTML.
@@ -290,8 +286,3 @@ Probeer het, pas de CSS aan, en zie hoe de cijfers veranderen. Als je ergens vas
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

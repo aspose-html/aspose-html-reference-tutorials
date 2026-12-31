@@ -62,10 +62,6 @@ title: Word'den JPEG Oluştur – Tam C# Rehberi
 url: /tr/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word'den JPEG Oluşturma – Tam C# Kılavuzu
 
 Ever needed to **Word'den JPEG oluşturma** but weren’t sure which API to pick? You’re not alone—many developers hit this snag when they want to embed a document preview on a website or generate thumbnails for an email campaign.  
@@ -282,8 +278,3 @@ The following tutorials cover closely related topics that build on the technique
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Convert HTML to JPEG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

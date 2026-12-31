@@ -49,10 +49,6 @@ title: Pythonでリソース処理オプションを作成する – 完全ガ�
 url: /ja/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでリソースハンドリングオプションを作成する – 完全ガイド
 
 巨大なHTMLページのためにメモリを使い果たさずに **リソースハンドリングオプションを作成** する方法を考えたことがありますか？ あなただけではありません。巨大なドキュメントをパーサに渡すと、フレーム、iframe、リンクされたCSSなどの入れ子になったリソースがすぐに制御不能になります。  
@@ -237,8 +233,3 @@ Loaded 'YOUR_DIRECTORY/preview_page.html' with max depth 1.
 - [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C#でHTMLを保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [JavaでHTMLのサンドボックスを作成 – ステップバイステップガイド](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

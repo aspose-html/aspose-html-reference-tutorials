@@ -30,10 +30,6 @@ title: Převod HTML na PNG – Kompletní průvodce Pythonem
 url: /cs/python/general/convert-html-to-png-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na PNG – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli, jak **převést HTML na PNG** bez boje s prohlížečem? Nejste v tom jediní. Ať už potřebujete generovat miniatury pro e‑maily, archivovat webové stránky nebo vložit obrázky do pipeline strojového učení, převod HTML souboru na ostrý PNG je užitečný trik, který se vám může hodit.  
@@ -45,7 +41,7 @@ V tomto tutoriálu projdeme čistý, tříkrokový Python skript, který **ulož
 Než se pustíme dál, ujistěte se, že máte:
 
 - Python 3.8+ nainstalovaný (kód funguje na Windows, macOS a Linuxu)
-- `aspose.html` balíček – můžete jej nainstalovat pomocí `pip install aspose-html`
+- `aspose.html` balíček – můžete jej nainstalovat pomocí `pip install aspose-html-net`
 - Jednoduchý HTML soubor, který chcete převést (nazveme jej `input.html`)
 
 Žádné další systémové závislosti, žádné headless prohlížeče. Pouze čistý Python.
@@ -196,8 +192,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [HTML na PNG v Java - Převod HTML na PNG pomocí Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Převod HTML na PNG v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Jak převést HTML na JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

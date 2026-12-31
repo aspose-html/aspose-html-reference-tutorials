@@ -24,10 +24,6 @@ title: Java Thread'leriyle HTML'den PDF Oluşturma – Tam Rehber
 url: /tr/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Thread'leri ile HTML'den PDF Oluşturma – Tam Kılavuz
 
 Ever needed to **create PDF from HTML** but felt stuck watching a single‑threaded conversion crawl? You're not alone. In many web‑app scenarios you have dozens of HTML reports that must become PDFs at lightning speed, and a single conversion thread just won’t cut it.
@@ -270,8 +266,3 @@ public class ParallelPdfConverter {
 ## Conclusion
 
 Şimdiye kadar gösterdiklerimiz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

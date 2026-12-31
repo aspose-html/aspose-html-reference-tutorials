@@ -36,10 +36,6 @@ title: 'Java XPath‑handledning: extrahera bild‑src från en HTML‑fil'
 url: /sv/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath‑tutorial – extrahera bild‑src från en HTML‑fil
 
 Om du behöver en **java xpath tutorial**, visar den här guiden hur du läser en HTML‑fil, laddar HTML‑dokumentet och extraherar varje bilds `src`‑attribut med XPath. Du får se ett komplett, kompileringsklart program och förstå varför varje steg är viktigt.
@@ -201,8 +197,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ladda HTML‑dokument Java – Komplett guide med XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Iterera NodeList Java – Läs HTML & hämta bild‑src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [Hur man använder XPath i Java – Läs HTML och extrahera text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

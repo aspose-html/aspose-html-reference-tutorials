@@ -54,10 +54,6 @@ title: แยกวิเคราะห์ไฟล์ HTML ด้วย Python
 url: /th/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกวิเคราะห์ไฟล์ HTML ด้วย Python และสร้างเอกสารจากสตริง
 
 หากคุณต้องการ **แยกวิเคราะห์ไฟล์ HTML ด้วย Python** คำแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องอ่านไฟล์ HTML ที่อยู่ในเครื่องอย่างไร โหลดเอกสาร HTML จากไฟล์ และ **สร้างเอกสาร HTML จากสตริง** อย่างไร ไม่ว่าคุณจะทำการดึงข้อมูล การทดสอบเทมเพลต หรือการสร้างเนื้อหาแบบไดนามิก ขั้นตอนด้านล่างจะให้โซลูชันที่สมบูรณ์และสามารถรันได้
@@ -267,7 +263,7 @@ def main():
     # Create from a raw string
     html_str = "<html><head><title>Hello</title></head><body><h1>Hello</h1></body></html>"
     string_doc = HTMLDocument(html
-
+```
 
 ## What Should You Learn Next?
 
@@ -276,8 +272,3 @@ def main():
 - [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [สร้างเอกสาร HTML ด้วย Aspose.HTML – คู่มือขั้นตอนโดยละเอียด](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

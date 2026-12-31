@@ -51,10 +51,6 @@ title: Pobierz tytuł strony java – ustaw device pixel ratio w samouczku Java 
 url: /pl/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-sandbox-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz tytuł strony java – ustaw współczynnik pikseli urządzenia w samouczku piaskownicy Java
 
 Czy kiedykolwiek potrzebowałeś **ustawić współczynnik pikseli urządzenia** podczas testowania responsywnej witryny w Javie? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy strona wygląda idealnie na komputerze, ale psuje się na telefonach z wysoką rozdzielczością DPI. Dobre wieści? Dzięki piaskownicy Aspose.HTML możesz emulować iPhone X (lub dowolne urządzenie) bezpośrednio z kodu Java — bez przeglądarki.
@@ -220,8 +216,6 @@ O: Każda instancja `Sandbox` jest odizolowana, ale nie należy współdzielić 
 
 ## Przegląd wizualny
 
-![Diagram przedstawiający ustawienie współczynnika pikseli urządzenia w mobilnej piaskownicy](https://example.com/images/sandbox-diagram.png "diagram ustawienia współczynnika pikseli urządzenia")
-
 [Diagram przedstawiający ustawienie współczynnika pikseli urządzenia w mobilnej piaskownicy](https://example.com/images/sandbox-diagram.png "diagram ustawienia współczynnika pikseli urządzenia")
 
 *Ilustracja powyżej przedstawia przepływ od konfiguracji `SandboxOptions` (w tym **ustawienie szerokości i wysokości ekranu** oraz **ustawienie współczynnika pikseli urządzenia**) po załadowanie URL i wyodrębnienie tytułu.*
@@ -243,10 +237,3 @@ Miłego kodowania i niech Twoje układy mobilne zawsze wyglądają ostro — bez
 - [Pobierz tytuł HTML Java renderowanie strony w piaskownicy z szerokością ekranu](/html/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/)
 - [Utwórz kompletny przewodnik po piaskownicy Aspose HTML w Javie](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Ustaw współczynnik pikseli urządzenia w Javie – kompletny przewodnik](/html/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

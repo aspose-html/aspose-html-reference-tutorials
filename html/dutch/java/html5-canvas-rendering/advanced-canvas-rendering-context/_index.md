@@ -85,10 +85,6 @@ url: /nl/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een verloop tekenen op Canvas met Aspose.HTML voor Java
 
 ## Inleiding
@@ -233,15 +229,8 @@ Je hebt nu geleerd **how to draw gradient** op een HTML5 Canvas met Aspose.HTML 
 **Getest met:** Aspose.HTML for Java (latest release)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [HTML naar PDF converteren Java – Omgeving configureren in Aspose.HTML](/html/java/configuring-environment/)
 - [PDF maken van Canvas met Aspose.HTML voor Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [Hoe Aspose.HTML voor Java te gebruiken - Meesterschap in HTML5 Canvas Rendering](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

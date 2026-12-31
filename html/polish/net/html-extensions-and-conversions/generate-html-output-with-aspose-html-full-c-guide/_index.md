@@ -24,10 +24,6 @@ title: Generowanie wyjścia HTML przy użyciu Aspose.HTML – Pełny przewodnik 
 url: /pl/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie wyjścia HTML przy użyciu Aspose.HTML – Pełny przewodnik C#  
 
 Zastanawiałeś się kiedyś, jak **generować wyjście HTML** z szablonu bez dotykania systemu plików? Nie jesteś jedyny. W wielu scenariuszach po stronie serwera potrzebujesz HTML jako strumień — być może, aby spakować go, wysłać przez HTTP lub osadzić w innym dokumencie.  
@@ -239,8 +235,3 @@ Kolejne kroki mogą obejmować:
 * **Strumieniowanie wyniku do punktu końcowego ASP.NET Core** w celu konwersji na PDF w locie.  
 
 Wypróbuj je, a szybko zobaczysz, jak elastyczny jest silnik renderujący Aspose.HTML. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

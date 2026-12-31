@@ -52,10 +52,6 @@ title: كيفية ضبط حجم صفحة PDF عند تحويل HTML إلى PDF �
 url: /ar/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين حجم صفحة PDF عند تحويل HTML إلى PDF في Java
 
 هل احتجت يومًا إلى **إنشاء ملفات PDF بحجم مخصص** من مصدر HTML لكنك لم تكن متأكدًا من كيفية التحكم في الأبعاد أو وضوح الصورة؟ لست وحدك — يواجه العديد من المطورين هذه المشكلة عندما يبدو إخراج A4 الافتراضي غير مناسب لقوالب الفواتير أو النشرات التسويقية الخاصة بهم.
@@ -188,8 +184,6 @@ public class ConvertWithOptions {
 ## مرجع بصري
 فيما يلي لقطة سريعة للـ PDF المُولد (Portrait A5). نص alt يحتوي عمدًا على الكلمة الرئيسية الأساسية لأغراض تحسين محركات البحث.
 
-![مثال على إنشاء PDF بحجم مخصص](https://example.com/images/create-pdf-custom-size.png "مثال على إنشاء PDF بحجم مخصص")
-
 ## ملخص: ما أنجزناه
 لقد **أنشأنا برنامج Java يحول HTML إلى PDF**، مع **تحديد حجم صفحة مخصص** صراحةً، و**زيادة DPI** للحصول على إخراج أكثر حدة. الحل مستقل، يستخدم فقط Aspose.HTML، ويمكن دمجه في أي مشروع يعتمد على Maven.
 
@@ -228,10 +222,3 @@ public class ConvertWithOptions {
 - [تحويل HTML إلى PDF Java – تكوين البيئة في Aspose.HTML](/html/java/configuring-environment/)
 - [كيفية تحويل HTML إلى PDF Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [تحويل Canvas إلى PDF باستخدام Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

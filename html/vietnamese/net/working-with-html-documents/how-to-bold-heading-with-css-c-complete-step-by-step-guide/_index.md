@@ -24,10 +24,6 @@ title: Cách làm tiêu đề đậm bằng CSS & C# – Hướng dẫn chi ti�
 url: /vi/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách làm Đậm Tiêu đề – Hướng dẫn đầy đủ cho CSS & C#
 
 Bạn đã bao giờ tự hỏi **cách làm đậm tiêu đề** trong một trang web mà không phải lục lọi qua vô vàn tài liệu chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn này khi họ cần một chỉnh sửa nhanh về giao diện, đặc biệt khi họ đang kết hợp HTML, CSS và một chút C# để điều khiển UI.  
@@ -285,8 +281,3 @@ h1 {
 ## Kết luận
 
 Chúng tôi đã bao phủ mọi thứ bạn cần biết về **cách làm đậm tiêu đề** và **cách áp dụng nghiêng**, cùng với thủ thuật **áp dụng đậm và nghiêng** đồng thời và **đặt trọng lượng phông chữ cho tiêu đề** một cách lập trình từ C#. Bằng cách sử dụng một trang HTML nhỏ, một host WinForms WebView2, và một vài lời gọi `ExecuteScriptAsync`, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

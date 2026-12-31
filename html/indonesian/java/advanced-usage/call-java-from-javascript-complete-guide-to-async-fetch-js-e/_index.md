@@ -59,11 +59,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Cara memanggil Java dari JavaScript async fetch dan mesin JS"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara memanggil Java dari JavaScript async fetch dan mesin JS
 
@@ -311,9 +308,3 @@ Selamat coding!
 - [Memanggil Java Dari Javascript Tambahkan Objek Host Dan Jalankan Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Cara Menjalankan Javascript Di Java Panduan Lengkap](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Aktifkan Eksekusi Skrip Di Java Panduan Lengkap Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Hoe een Aspose HTML-licentietutorial in Python te voltooien
 url: /nl/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML licentie‑tutorial voor Python – volledige gids
 
 Als je een **aspose html licensing tutorial** in Python moet uitvoeren, laat deze gids precies zien hoe je je Aspose.HTML‑licentiebestand toepast. Je ziet waarom licenseren belangrijk is, hoe je de licentie laadt en wat je moet doen als het bestand niet gevonden kan worden.
@@ -62,7 +58,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 
 - Python 3.8+ geïnstalleerd op je ontwikkelmachine.  
 - .NET 6.0 (of later) runtime omdat Aspose.HTML voor Python draait op de .NET Core‑bridge.  
-- Het **Aspose.HTML for Python via .NET**‑pakket geïnstalleerd (`pip install aspose-html`).  
+- Het **Aspose.HTML for Python via .NET**‑pakket geïnstalleerd (`pip install aspose-html-net`).  
 - Een geldig licentiebestand met de naam `Aspose.HTML.Python.via.NET.lic` geplaatst in een bekende map.  
 - Rechten om het licentiebestand te lezen vanuit de map die je opgeeft.
 
@@ -127,7 +123,7 @@ Als het script zonder een licentie‑exception draait en de resulterende PDF gee
 |----------|---------|-----------|
 | `FileNotFoundError` | Onjuiste padstring of ontbrekend bestand | Gebruik een raw‑string (`r"path"`), dubbele backslashes, of `os.path.abspath` om een absoluut pad op te bouwen. |
 | `InvalidLicenseException` | Beschadigd of verlopen licentiebestand | Controleer of het licentiebestand overeenkomt met het bestand dat je van het Aspose‑portaal hebt gedownload en of de vervaldatum nog geldig is. |
-| `ImportError` | `aspose-html`‑pakket niet geïnstalleerd | Voer `pip install aspose-html` uit en zorg dat de .NET‑runtime toegankelijk is vanuit de Python‑omgeving. |
+| `ImportError` | `aspose-html`‑pakket niet geïnstalleerd | Voer `pip install aspose-html-net` uit en zorg dat de .NET‑runtime toegankelijk is vanuit de Python‑omgeving. |
 | Licentie niet toegepast op volgende objecten | Licentie ingesteld na het aanmaken van een `HtmlDocument` | Roep `set_license` **voor** het instantieren van enige Aspose.HTML‑objecten aan. |
 
 **Pro tip:** Bewaar het licentiepad in een configuratie‑bestand of omgevingsvariabele. Dit houdt de code overzichtelijk en maakt het eenvoudig om van omgeving te wisselen (development, staging, production).
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Metered‑licentie toepassen in .NET met Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

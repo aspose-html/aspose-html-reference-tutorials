@@ -26,10 +26,6 @@ title: Как прочитать файл XHTML в Java – пример исп
 url: /ru/java/creating-managing-html-documents/how-to-read-xhtml-file-in-java-xpath-namespace-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать XHTML файл в Java – пример с пространством имён XPath
 
 Когда‑нибудь нужно было **прочитать XHTML файл** и извлечь из него все ссылки, но пространство имён XML постоянно мешало? Вы не одиноки. В моей повседневной работе с веб‑скрейпингом и обработкой документов столкновение с атрибутом `xmlns` — обычное препятствие, особенно когда вам нужен просто быстрый список значений `href`.  
@@ -252,10 +248,3 @@ System.out.println(resolved);
 - **Добавить модульные тесты** с использованием JUnit, чтобы проверить, что ваше XPath‑выражение возвращает ожидаемое количество ссылок.
 
 Удачной разработки, и не позволяйте пространствам имён замедлять вас!  
-
-![Диаграмма, показывающая как Java‑программа читает XHTML файл, применяет XPath с учётом пространства имён и выводит значения href – как читать xhtml файл](https://example.com/images/xhtml-read-diagram.png "как читать xhtml файл")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

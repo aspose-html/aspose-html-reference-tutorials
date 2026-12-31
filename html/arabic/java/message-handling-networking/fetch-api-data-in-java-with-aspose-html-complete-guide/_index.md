@@ -46,10 +46,6 @@ title: جلب بيانات API في جافا باستخدام Aspose.HTML - دل
 url: /ar/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جلب بيانات API في Java باستخدام Aspose.HTML – دليل كامل
 
 هل تساءلت يومًا كيف **fetch api data** في Java دون مغادرة بيئة التطوير المتكاملة الخاصة بك؟ لست وحدك. يواجه العديد من المطورين جدارًا عندما يحتاجون إلى استدعاء خدمة عن بُعد من صفحة HTML تم عرضها بواسطة Aspose.HTML ثم سحب النتيجة مرة أخرى إلى Java.  
@@ -105,8 +101,6 @@ url: /ar/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 ```
 
 احفظ هذا الملف في مكان يمكن الوصول إليه، مثلاً `C:/temp/async-page.html`. سيُستخدم المسار في شيفرة Java.
-
-![مثال على جلب بيانات API](https://example.com/fetch-api-data.png "مثال على جلب بيانات API")
 
 *نص بديل الصورة: مثال على جلب بيانات API يظهر مخرجات وحدة التحكم لعدد نجوم GitHub.*
 
@@ -272,8 +266,3 @@ await fetch('https://api.example.com/secure', {
 - [كيفية تشغيل JavaScript في Java – دليل كامل](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [إضافة عنصر إلى الـ Body باستخدام Aspose.HTML for Java ومراقب تعديل DOM](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [كيفية ضبط مهلة – إدارة مهلة الشبكة في Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

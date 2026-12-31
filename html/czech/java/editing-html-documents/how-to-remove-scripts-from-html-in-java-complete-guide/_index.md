@@ -22,10 +22,6 @@ title: Jak odstranit skripty z HTML v Javě – kompletní průvodce
 url: /cs/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit skripty z HTML v Javě – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak odstranit skripty** z stránky, kterou jste právě načetli? Možná sbíráte data pro zpravodajský agregátor, nebo potřebujete čistou kopii webu pro offline analýzu. Dobrou zprávou je, že s několika řádky Javy a knihovnou Aspose.HTML můžete odstranit JavaScript z HTML, načíst HTML z URL a projít každý uzel v NodeListu, aniž byste narušili strukturu dokumentu.
@@ -176,8 +172,3 @@ Probrali jsme **jak odstranit skripty** z HTML dokumentu pomocí Javy, ukázali,
 Jste připraveni na další výzvu? Zkuste rozšířit příklad tak, aby odstraňoval inline event handlery, nebo jej zkombinujte s whitelistem povolených značek pro kompletní HTML sanitizaci. Možnosti jsou neomezené a nyní máte pevný základ, na kterém můžete stavět.
 
 Šťastné kódování a ať je vaše HTML vždy bez skriptů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

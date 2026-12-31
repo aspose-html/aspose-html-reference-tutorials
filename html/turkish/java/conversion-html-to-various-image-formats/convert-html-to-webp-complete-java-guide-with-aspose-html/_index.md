@@ -50,10 +50,6 @@ title: Aspose HTML Maven'ı kullanarak HTML'yi WebP'ye dönüştürme – tam Ja
 url: /tr/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Maven'ı HTML'den WebP'ye dönüştürmek için nasıl kullanılır – tam Java rehberi
 
 Java uygulamasında **HTML'yi WebP'ye dönüştürmeniz** gerekiyorsa, en güvenilir yol **Aspose HTML Maven**'ı kullanmaktır. Bu kütüphane, başsız HTML render'ı, font gömme ve WebP kodlamasını sadece birkaç satır kodla yönetir. Sonraki bölümlerde Maven artefaktını nasıl ekleyeceğinizi, görüntü kalitesini nasıl yapılandıracağınızı ve hatta modern bir geri dönüşüm olarak AVIF üretmeyi—harici araçlar olmadan—göreceksiniz.
@@ -135,8 +131,6 @@ public class ImageConvertDemo {
 Programı çalıştırdığınızda kaynak dosyanızın yanında `output.webp` oluşturulur. Modern bir tarayıcıda açtığınızda render edilen HTML'nin pikselle tam eşleşen bir anlık görüntüsünü görürsünüz. WebP, PNG'ye göre daha verimli sıkıştırma yaptığı için dosya boyutu genellikle %30‑50 daha küçüktür.
 
 ![HTML'den oluşturulan bir WebP görüntüsünün ekran görüntüsü – html'yi webp'ye dönüştür](/images/webp-sample.png "html'yi webp'ye dönüştür")
-
-*(Görsel alt metni SEO için birincil anahtar kelimeyi içerir.)*
 
 ## HTML'yi WebP olarak kaydederken görüntü kalitesini nasıl kontrol edebilirsiniz?
 Farklı projelerin farklı bant genişliği kısıtlamaları vardır, bu yüzden kalite değerleriyle 60 ile 95 arasında deneme yapmanız gerekebilir. Daha düşük değerler dosya boyutunu büyük ölçüde küçültür ancak görsel bozulmalara yol açar; daha yüksek değerler detayları korur ancak bayt sayısını artırır. 60‑95 aralığında değerlerle deneyerek belirli kullanım durumunuz için en iyi dengeyi bulun, hem görsel kaliteyi hem de dosya boyutunu test edin.
@@ -307,10 +301,3 @@ C: Tüm modern tarayıcılar (Chrome, Edge, Firefox, Safari 14+) WebP'yi yerel
 - [HTML'den Görüntü Java – Aspose.HTML ile HTML'yi TIFF'e Dönüştür](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Aspose.HTML Mesaj İşleyicileri ile Java'da HTML'yi PNG'ye Dönüştür](/html/java/configuring-environment/use-message-handlers/)
 - [svg'den png'ye java – Aspose.HTML for Java ile SVG'yi Görüntüye Dönüştür](/html/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

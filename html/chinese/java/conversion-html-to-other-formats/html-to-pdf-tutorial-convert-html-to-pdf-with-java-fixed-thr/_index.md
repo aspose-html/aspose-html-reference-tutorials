@@ -23,10 +23,6 @@ title: HTML 转 PDF 教程 – 使用 Java 固定线程池将 HTML 转换为 PDF
 url: /zh/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf 教程 – 使用 Java 固定线程池进行并行转换
 
 有没有想过如何在不占用大量 CPU 的情况下批量将数十个 HTML 页面转换为 PDF？在 **html to pdf 教程** 中，你会很快发现，朴素的循环会成为性能噩梦，尤其是每次转换都要访问磁盘和 Aspose 引擎。
@@ -241,8 +237,3 @@ Converted: YOUR_DIRECTORY/d.html → YOUR_DIRECTORY/d.pdf
 现在，你拥有了可复用的代码片段、对 **aspose pdf save options** 的理解，以及将解决方案扩展到更大批次的路线图。尝试调节池大小、微调 `PdfSaveOptions`，或将逻辑集成到 Web 服务中——你的下一个 PDF 生成挑战只差几行代码。
 
 *祝转换愉快，欢迎在评论区分享你的改进方案！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

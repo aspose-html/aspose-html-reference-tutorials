@@ -58,10 +58,6 @@ title: إنشاء مستند من HTML – دليل كامل لتصدير HTML �
 url: /ar/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند من HTML – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء مستند من HTML** لكنك لم تكن متأكدًا من كيفية الحفاظ على الصور معًا؟ لست وحدك. في العديد من سيناريوهات الويب إلى المستند، تُفقد الصور، مما يترك صفحة مكسورة لا تشبه الأصل على الإطلاق.  
@@ -303,8 +299,3 @@ class Program
 - [كيفية ضغط HTML في C# – حفظ HTML إلى ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [حفظ HTML كـ ZIP – دليل C# كامل](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

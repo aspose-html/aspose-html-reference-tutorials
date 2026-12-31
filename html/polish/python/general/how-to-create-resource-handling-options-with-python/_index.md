@@ -34,10 +34,6 @@ title: Jak stworzyć opcje obsługi zasobów w Pythonie
 url: /pl/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć opcje obsługi zasobów w Pythonie
 
 Jeśli potrzebujesz **utworzyć opcje obsługi zasobów** dla eksportu Markdown, ten przewodnik zapewnia pełne rozwiązanie. Zobaczysz dokładnie **jak ustawić maksymalną głębokość obsługi**, aby zagnieżdżone zasoby przestały być przetwarzane po osiągnięciu określonego poziomu.
@@ -185,8 +181,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

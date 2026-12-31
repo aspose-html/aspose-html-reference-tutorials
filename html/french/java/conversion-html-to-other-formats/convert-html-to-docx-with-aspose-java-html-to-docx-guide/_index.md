@@ -47,10 +47,6 @@ title: Convertir HTML en DOCX avec Aspose – Guide Java HTML vers DOCX
 url: /fr/java/conversion-html-to-other-formats/convert-html-to-docx-with-aspose-java-html-to-docx-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir html en docx avec Aspose – guide Java html vers docx
 
 Vous avez déjà eu besoin de **convertir html en docx** mais vous n'étiez pas sûr de quelle bibliothèque garderait vos tableaux complexes intacts ? Vous n'êtes pas seul—de nombreux développeurs Java rencontrent ce problème lorsqu'ils essaient de transférer du contenu au style web au format Word.  
@@ -207,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment convertir HTML en PDF Java – En utilisant Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment convertir HTML en MHTML avec Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Comment convertir HTML en JPEG en utilisant Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

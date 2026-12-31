@@ -7,10 +7,6 @@ weight: 10
 url: /th/net/licensing-and-initialization/apply-metered-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สมัครใช้ใบอนุญาตแบบมิเตอร์ใน .NET ด้วย Aspose.HTML
 
 ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการสมัครใบอนุญาตแบบมิเตอร์ในแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.HTML ใบอนุญาตแบบมิเตอร์เป็นวิธีที่สะดวกในการจัดการใบอนุญาตสำหรับความต้องการในการจัดการ HTML ของคุณ เมื่อทำตามขั้นตอนด้านล่างแล้ว คุณจะสามารถใช้ใบอนุญาตแบบมิเตอร์กับโครงการ Aspose.HTML สำหรับ .NET ของคุณได้
@@ -94,9 +90,3 @@ using Aspose.Html;
 
 ### ฉันสามารถรับการสนับสนุนหรือถามคำถามเกี่ยวกับ Aspose.HTML สำหรับ .NET ได้จากที่ไหน
  คุณสามารถเข้าร่วมชุมชนและขอรับการสนับสนุนได้ที่[ฟอรั่ม Aspose](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Aspose.HTMLでHTMLをPNGとしてレンダリングする方法
 url: /ja/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG にレンダリングする方法 (Aspose.HTML 使用)
 
 HTML を直接画像ファイルにレンダリングする方法を考えたことがありますか？ブラウザのスクリーンショットを使わずに。ニュースレター用のサムネイルジェネレータを作る場合や、ユーザー生成マークアップのプレビューが必要な場合など、HTML を画像に変換するのは便利なテクニックです。このチュートリアルでは、**HTML を画像に変換**、**画像サイズの設定**、**テキストオプションの設定**という全工程を解説し、数行の C# で **HTML を PNG として保存**できるようにします。
@@ -240,8 +236,3 @@ namespace HtmlToPngDemo
 - [Aspose を使用した HTML の PNG へのレンダリング – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

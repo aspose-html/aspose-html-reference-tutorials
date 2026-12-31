@@ -54,10 +54,6 @@ title: 儲存產生的 HTML 結果 – 完整模板處理指南
 url: /zh-hant/java/saving-html-documents/save-generated-html-result-full-template-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存產生的 HTML 結果 – 完整範本處理指南
 
 有沒有想過如何 **save generated HTML result** 而不至於抓狂？你並不是唯一有此困擾的人。無論你是在構建靜態網站生成器、電子郵件範本引擎，或只是需要把一些資料匯出到格式整齊的頁面，當你把步驟拆開來看時，會發現其實相當簡單。
@@ -271,8 +267,3 @@ public class TemplateRunner {
 - [在 Aspose.HTML for Java 中從檔案載入 HTML 文件](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [在 Aspose.HTML for Java 中儲存 HTML 文件](/html/english/java/saving-html-documents/save-html-document/)
 - [在 Aspose.HTML for Java 中的資料處理與串流管理](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo PNG từ HTML trong C# – Hướng dẫn đầy đủ Aspose.HTML
 url: /vi/net/generate-jpg-and-png-images/create-png-from-html-in-c-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG từ HTML trong C# – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ cần **tạo PNG từ HTML** nhưng không chắc thư viện nào sẽ cho bạn kết quả pixel‑perfect? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi họ cố gắng chuyển một trang web động thành hình ảnh tĩnh, đặc biệt trên Linux nơi các trình duyệt không giao diện người dùng (headless) có thể khó chịu.  
@@ -215,8 +211,3 @@ Trong một chương trình tự chứa duy nhất, bạn có thể **render HTM
 Bước tiếp theo? Hãy thử tích hợp renderer này vào một web API để người dùng có thể tải lên HTML và nhận PNG ngay lập tức, hoặc kết hợp với thư viện PDF để tạo báo cáo đa trang bao gồm các phần HTML đã render. Các khả năng gần như vô hạn.
 
 Chúc lập trình vui vẻ, và mong các ảnh chụp màn hình của bạn luôn sắc nét! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

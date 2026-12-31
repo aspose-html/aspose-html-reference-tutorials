@@ -50,10 +50,6 @@ title: How to embed fonts pdf in Java – Complete Guide
 url: /java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts pdf in Java – Complete Guide
 
 Ever wondered **how to embed fonts pdf** so your documents look identical on every machine? If you’re writing Java code and need to turn HTML reports into polished PDFs, you’re in the right spot. In this tutorial we’ll also show you how to **convert HTML to PDF Java**, pick the right page dimensions, and make the output PDF/A‑1b compliant—all with Aspose.HTML.
@@ -184,17 +180,10 @@ Ready for the next challenge? Try adding a header/footer, inserting images, or g
 
 If you hit any snags, drop a comment below or explore the Aspose.HTML Java API reference for deeper customisation. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

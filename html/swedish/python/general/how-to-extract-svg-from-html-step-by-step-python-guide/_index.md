@@ -59,10 +59,6 @@ title: Hur man extraherar SVG från HTML – Steg‑för‑steg Python‑guide
 url: /sv/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar SVG från HTML – Komplett Python‑guide
 
 Har du någonsin undrat **hur man extraherar SVG** från en HTML‑sida utan att manuellt kopiera markupen? Du är inte ensam. Många utvecklare behöver hämta vektorgrafik från webbsidor för återanvändning i rapporter, designsystem eller offline‑dokumentation. Den goda nyheten? Med några rader Python och Aspose.HTML kan du automatisera hela processen—ingen drag‑and‑drop krävs.
@@ -72,7 +68,7 @@ I den här handledningen går vi igenom hur man extraherar varje `<svg>`‑eleme
 ## Vad du behöver
 
 - Python 3.8 eller nyare (skriptet använder typindikatorer, så en nyare interpreter är bäst)
-- `aspose.html`‑biblioteket för Python (`pip install aspose-html`)
+- `aspose.html`‑biblioteket för Python (`pip install aspose-html-net`)
 - En exempel‑HTML‑fil som innehåller en eller flera `<svg>`‑taggar (vi kallar den `page_with_svgs.html`)
 - Skrivrättighet till den katalog där du vill spara de extraherade SVG‑filerna
 
@@ -150,7 +146,7 @@ När du sätter ihop allt får du ett kompakt, produktionsklart skript. Känn di
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path
@@ -269,8 +265,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara SVG-dokument i Aspose.HTML för Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg till png java – Konvertera SVG till bild med Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Konvertera SVG till PDF i .NET med Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

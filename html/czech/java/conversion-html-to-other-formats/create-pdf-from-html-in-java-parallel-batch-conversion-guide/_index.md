@@ -23,10 +23,6 @@ title: Vytvoření PDF z HTML v Javě – Průvodce paralelní dávkovou konverz
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML – Paralelní dávková konverze v Javě
 
 Už jste někdy potřebovali **vytvořit PDF z HTML**, ale uvízli jste v ručním zpracování desítek souborů jeden po druhém? Nejste v tom sami. V mnoha projektech – generátorech faktur, archivátorech statických stránek nebo automatizovaných pipelinech pro reporty – je převod hromady HTML stránek na PDF každodenní rutina.  
@@ -234,8 +230,6 @@ Každá konverze načte celý HTML dokument do paměti. Pokud pracujete s obrovs
 
 ## Vizualizace
 
-![Diagram showing HTML files → ThreadPool → Aspose Conversion → PDF files](https://example.com/diagram.png "create pdf from html workflow")
-
 *Alt text obrázku:* **create pdf from html workflow**
 
 ---
@@ -249,8 +243,3 @@ Pamatujte, že hlavní myšlenky – **convert html to pdf**, **how to use threa
 Jste připraveni na další krok? Vyzkoušejte přidat vlastní `PdfSaveOptions`, experimentujte s dynamickým skenováním adresářů nebo integrujte tento úryvek do Spring Boot mikroservisu, který přijímá HTML nahrávky přes REST. Možnosti jsou neomezené a nyní máte pevný základ, na kterém můžete stavět.
 
 Šťastné programování a ať se vaše PDF vždy vykreslí perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: जावा में स्टाइल कैसे प्राप्
 url: /hi/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में स्टाइल कैसे प्राप्त करें – पूर्ण गाइड
 
 क्या आप कभी यह सोचते रहे हैं कि Java के साथ काम करते समय DOM तत्व की **how to get style** कैसे प्राप्त की जाए? शायद आप एक वेब‑स्क्रैपर, PDF जेनरेटर बना रहे हैं, या सिर्फ पेज की लुक‑एंड‑फील की जाँच करनी है। ऐसे में आप सही जगह पर आए हैं। यह ट्यूटोरियल आपको Aspose.HTML का उपयोग करके **how to get style** दिखाता है, HTML फ़ाइल लोड करने से लेकर किसी विशिष्ट `<div>` की बैकग्राउंड‑कलर पढ़ने तक।
@@ -190,8 +186,3 @@ java -cp ".:path/to/aspose-html.jar" ComputedStyleDemo
 - **Multiple CSS files** – Aspose.HTML स्वचालित रूप से `<link>` टैग द्वारा संदर्भित बाहरी स्टाइलशीट लोड करता है। बस यह सुनिश्चित करें कि `href` पाथ फ़ाइल सिस्टम या URL से पहुँच योग्य हों।
 - **Inline vs. External** – Inline `style` एट्रिब्यूट्स की प्राथमिकता अधिक होती है, लेकिन computed style पहले से ही कैस्केड को ध्यान में रखता है, इसलिए आपको अतिरिक्त लॉजिक की आवश्यकता नहीं है।
 - **Transparency handling** – If the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

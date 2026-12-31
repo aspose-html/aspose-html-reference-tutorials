@@ -21,10 +21,6 @@ title: HTMLからPDFを作成する – 開発者向けステップバイステ�
 url: /ja/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLからPDFを作成 – 完全なC#チュートリアル
 
 **HTMLからPDFを作成**したいけれど、どの API 呼び出しを使えばいいのか分からないことはありませんか？ あなたは一人ではありません。レポートダッシュボード、請求書ジェネレータ、あるいは静的サイトエクスポーターを構築している場合でも、HTML を PDF に変換することは、モダンな Web 中心のアプリケーションにおいて頻繁に求められる要件です。
@@ -196,8 +192,3 @@ using (var pdfReader = new PdfReader(outputPath))
 ---
 
 *Happy coding! If you run into any quirks, drop a comment below or check out the library’s GitHub issues page. The community is great at sharing tweaks that make **html to pdf conversion** even smoother.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

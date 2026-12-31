@@ -50,10 +50,6 @@ title: Java에서 PDF에 폰트를 삽입하는 방법 – 완전 가이드
 url: /ko/java/conversion-html-to-other-formats/how-to-embed-fonts-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 폰트 PDF 삽입 방법 – 완전 가이드
 
 문서가 모든 컴퓨터에서 동일하게 보이도록 **폰트 PDF 삽입** 방법이 궁금하신가요? Java 코드를 작성하면서 HTML 보고서를 깔끔한 PDF로 변환해야 한다면 바로 여기입니다. 이번 튜토리얼에서는 **HTML을 PDF Java로 변환**하는 방법, 적절한 페이지 크기 선택, 그리고 출력 PDF가 PDF/A‑1b 규격을 만족하도록 만드는 방법을 Aspose.HTML을 사용해 보여드립니다.
@@ -186,14 +182,8 @@ Aspose.HTML for Java를 사용해 **폰트 PDF 삽입** 방법을 살펴보았�
 
 ## 다음에 배워야 할 내용
 
-
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 연관된 주제를 자세히 설명합니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Adjust PDF Page Size with Aspose.HTML for Java](/html/english/java/advanced-usage/adjust-pdf-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

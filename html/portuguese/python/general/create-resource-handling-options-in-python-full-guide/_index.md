@@ -54,10 +54,6 @@ title: Criar opções de manipulação de recursos em Python – Guia completo
 url: /pt/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar opções de manipulação de recursos em Python – Guia Completo
 
 Já se perguntou como **criar opções de manipulação de recursos** para uma página HTML enorme sem estourar sua memória? Você não está sozinho. Quando você alimenta um documento gigantesco em um analisador, recursos aninhados como frames, iframes ou CSS vinculados podem rapidamente sair de controle.  
@@ -242,8 +238,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar HTML a partir de String em C# – Guia de Manipulador de Recursos Personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Como Salvar HTML em C# – Guia Completo Usando um Manipulador de Recursos Personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Criar sandbox para HTML em Java – Guia Passo a Passo](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C# में HTML‑to‑PDF के लिए एंटीएलिया
 url: /hi/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML‑to‑PDF के लिए एंटीएलियासिंग कैसे सक्षम करें
 
 क्या आपने कभी **HTML पेज को PDF में बदलते समय एंटीएलियासिंग कैसे सक्षम करें** के बारे में सोचा है? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब आउटपुट खुरदुरा दिखता है, विशेषकर Linux‑आधारित CI पाइपलाइनों में। अच्छी खबर? कुछ ही लाइनों के Aspose.Html कोड से आप किनारों को स्मूद कर सकते हैं, बोल्ड स्टाइल लागू कर सकते हैं, और बिना किसी परेशानी के एक साफ़ PDF प्राप्त कर सकते हैं।
@@ -187,8 +183,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 हमने **HTML PDF रेंडर करते समय एंटीएलियासिंग कैसे सक्षम करें** को कवर किया, **बोल्ड स्टाइलिंग कैसे लागू करें** दिखाया, और **Aspose.Html** का उपयोग करके **HTML को C# में कैसे कनवर्ट करें** के विभिन्न पहलुओं को समझाया। ऊपर दिया गया पूर्ण कोड स्निपेट किसी भी .NET प्रोजेक्ट में डालने के लिए तैयार है, और वैकल्पिक वैरिएशन्स आपको स्ट्रीमिंग या Docker‑आधारित बिल्ड जैसी जटिल परिस्थितियों के लिए एक ठोस आधार प्रदान करते हैं।
 
 अगला कदम? `PdfSaveOptions` को `PngSaveOptions` से बदलें ताकि हाई‑रेज़ोल्यूशन स्क्रीनशॉट बन सकें, या डायनामिक ब्रांडिंग के लिए कस्टम CSS के साथ प्रयोग करें। यदि आप अन्य आउटपुट के बारे में जिज्ञासु हैं
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

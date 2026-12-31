@@ -21,10 +21,6 @@ title: 如何在 C# 中压缩 HTML – 加载 HTML 并使用自定义处理程�
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中压缩 HTML – 完整端到端指南
 
 有没有想过 **如何压缩 HTML**，同时还能编辑原始文件，甚至将其渲染为图片？也许你正在构建一个需要将网页及其资源打包的报表工具，或者你只是想把静态站点作为单个归档文件发布。无论哪种情况，你都来对地方了。
@@ -239,10 +235,3 @@ class Program
 下一步？尝试将多个页面压缩到同一个归档，或使用库的 PDF 渲染选项生成 PDF。你也可以探索对 ZIP 加密或添加用于版本管理的清单文件。
 
 祝编码愉快，尽情享受使用 C# 打包网页内容的简洁体验！
-
-![展示从加载 HTML、应用自定义处理器、压缩到渲染为 PNG 的流程图](https://example.com/placeholder.png "如何压缩 HTML 示例图示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

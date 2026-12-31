@@ -29,10 +29,6 @@ title: Извлечение CSS из HTML в Java – Полное руково
 url: /ru/java/css-html-form-editing/extract-css-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение CSS из HTML в Java – Полное руководство по программированию
 
 Когда‑нибудь задумывались, как **извлечь CSS из HTML**, когда вы создаёте скрейпер на Java или инструмент UI‑тестирования? Вы не одиноки — многие разработчики сталкиваются с проблемой чтения вычисленных стилей без браузера. Хорошая новость? С Aspose.HTML for Java вы можете загрузить HTML‑файл, выполнить запрос **query selector Java**, и мгновенно **получить вычисленные стили Java**. В этом руководстве мы пройдём весь процесс, от парсинга документа до вывода одного CSS‑свойства.
@@ -210,8 +206,3 @@ System.out.println("Title font-size: " + fontSize);
 - [Как выполнять запросы к HTML в Java – Полное руководство](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Как добавить CSS – Inline CSS в HTML‑документы в Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Как редактировать CSS – Продвинутое редактирование внешних CSS с Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

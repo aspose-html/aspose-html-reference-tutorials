@@ -37,10 +37,6 @@ title: Čtení HTML dokumentu v Pythonu – kompletní krok za krokem průvodce
 url: /cs/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení HTML dokumentu v Pythonu – kompletní průvodce krok za krokem
 
 Pokud potřebujete **číst HTML dokument v Pythonu**, tento tutoriál vám přesně ukáže, jak na to. Ať už chcete parsovat HTML soubor v Pythonu, načíst HTML z webové stránky v Pythonu, nebo jednoduše načíst HTML v Pythonu pro extrakci dat, níže uvedené řešení pokrývá všechny běžné scénáře.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

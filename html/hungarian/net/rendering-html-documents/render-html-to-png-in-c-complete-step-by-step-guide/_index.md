@@ -24,10 +24,6 @@ title: HTML konvertálása PNG-re C#‑ban – Teljes lépésről‑lépésre ú
 url: /hu/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **HTML PNG‑be renderelésére**, de nem tudtad, hol kezdj egy .NET projektben? Nem vagy egyedül. Sok fejlesztő akad el, amikor pixel‑pontos pillanatképet szeretne egy weboldalról anélkül, hogy teljes böngészőt indítana.
@@ -250,8 +246,3 @@ Készen állsz a következő lépésre? Próbáld meg több oldalt egyetlen töb
 Boldog kódolást, és legyenek a képernyőképeid mindig kristálytisztaak!
 
 ![Renderelt PNG előnézet, amely a félkövér‑dőlt címsort mutatja](/images/rendered-preview.png "render html to png példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

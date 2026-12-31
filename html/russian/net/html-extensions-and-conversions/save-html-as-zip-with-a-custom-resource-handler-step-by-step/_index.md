@@ -26,10 +26,6 @@ title: Сохранить HTML как ZIP с пользовательским о
 url: /ru/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # сохранить html в zip – Полный учебник
 
 Когда‑нибудь вам нужно было **save html as zip**, чтобы упаковать целую страницу вместе с изображениями, CSS и скриптами в один аккуратный архив? Возможно, вы создаёте краулер, архивирующий статьи, или просто хотите добавить кнопку «download html as zip» для своих пользователей. В любом случае, вы, вероятно, задаётесь вопросом, как сделать это без написания миллионов строк кода ввода‑вывода файлов.
@@ -235,8 +231,3 @@ class Program
 *Image alt text:* **save html as zip workflow diagram**
 
 Если этот учебник оказался полезным, оставьте комментарий, поделитесь им с коллегой или поставьте звёздочку репозиторию, где храните свои утилиты. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

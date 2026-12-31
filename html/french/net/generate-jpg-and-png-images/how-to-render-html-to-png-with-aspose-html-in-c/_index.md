@@ -46,10 +46,6 @@ title: Comment rendre du HTML en PNG avec Aspose.HTML en C#
 url: /fr/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre du HTML en PNG avec Aspose.HTML en C#
 
 Si vous devez **rendre du HTML en PNG** dans une application .NET, ce tutoriel vous montre une solution complète, prête pour la production. Vous verrez comment **convertir du HTML en image** tout en contrôlant l’antialiasing, le hinting du texte et les styles de polices web. Le guide vous accompagne à chaque étape requise, explique pourquoi chaque paramètre est important et fournit un exemple de code prêt à l’emploi.
@@ -268,17 +264,10 @@ N’hésitez pas à expérimenter avec différents paramètres `ImageRenderingOp
 
 ![Render HTML to PNG workflow](/images/render-html-to-png-workflow.png "Diagram showing render HTML to PNG workflow using Aspose.HTML")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
 - [HTML to Image Tutorial – Render HTML to PNG in C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

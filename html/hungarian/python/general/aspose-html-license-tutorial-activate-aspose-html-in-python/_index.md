@@ -54,10 +54,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: Aspose HTML licenc útmutató – Az Aspose.HTML aktiválása Pythonban
 url: /hu/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose HTML licenc tutorial – Aktiválja az Aspose.HTML-t Pythonban
 
@@ -96,7 +90,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel a következőkkel:
 2. A **Aspose.HTML for Python via .NET** csomag telepítve. A következővel szerezheted be:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Egy érvényes **Aspose.HTML license file** (`license.lic`). Ha még nincs, kérd le az Aspose portálon.
@@ -260,8 +254,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Metered licenc alkalmazása .NET‑ben az Aspose.HTML‑vel](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Időkorlát beállítása az Aspose.HTML Java Runtime Service‑ben](/html/english/java/configuring-environment/configure-runtime-service/)
 - [HTML fájl létrehozása Java‑ban és hálózati szolgáltatás beállítása (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

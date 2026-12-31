@@ -22,10 +22,6 @@ title: NodeList を反復処理する Java – 完全ガイド
 url: /ja/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # NodeList Java の反復 – 完全ガイド
 
 リンク URL を抽出するために **iterate over NodeList Java** が必要ですか？このチュートリアルでは、まさにそれを行う実践的な例をご紹介します。クローラを作成する場合でも、データ移行スクリプトでも、数個のアンカータグをスクレイプしたいだけでも、以下の手順で生の HTML ファイルから `href` 値のリストを数秒で取得できます。
@@ -127,10 +123,6 @@ https://example.com/page2
 
 ## Bonus – ビジュアルサマリー
 
-![NodeList Java の反復を示す図（ロード、名前空間登録、querySelectorAll、反復ステップ）](https://example.com/iterate-nodelist-java.png "NodeList Java の反復")
-
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## 結論
@@ -140,8 +132,3 @@ https://example.com/page2
 次は何をしますか？セレクタを他の要素（`x|div`、`x|span[data-id]`）に置き換えてみるか、収集した URL を CSV ファイルにエクスポートしてみてください。また、数十ファイルを並列で処理する場合は非同期ロードを試すこともできます。
 
 質問や問題があれば遠慮なくコメントしてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

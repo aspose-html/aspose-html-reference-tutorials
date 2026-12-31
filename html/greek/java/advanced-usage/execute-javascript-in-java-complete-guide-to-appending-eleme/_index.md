@@ -25,10 +25,6 @@ title: Εκτέλεση JavaScript σε Java – Πλήρης Οδηγός γι�
 url: /el/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση JavaScript σε Java – Πλήρης Οδηγός για Προσθήκη Στοιχείων στο Body
 
 Έχετε χρειαστεί ποτέ να **εκτελέσετε JavaScript σε Java** αλλά δεν ήξερατε πώς να γεφυρώσετε τα δύο περιβάλλοντα; Δεν είστε μόνοι. Πολλοί προγραμματιστές Java συναντούν εμπόδια όταν θέλουν να κάνουν **JavaScript DOM manipulation** χωρίς να ανοίξουν έναν πλήρη περιηγητή. Τα καλά νέα; Με το Aspose.HTML μπορείτε να τρέξετε ένα script, **να προσθέσετε στοιχείο στο body**, και να αποθηκεύσετε το τροποποιημένο markup—όλα από καθαρό κώδικα Java.
@@ -201,8 +197,3 @@ Document saved.
 ---
 
 *Καλή προγραμματιστική! Μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε δυσκολίες ή θέλετε να μοιραστείτε πώς επεκτείνετε αυτό το παράδειγμα.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

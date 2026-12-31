@@ -24,10 +24,6 @@ title: एंटीएलियासिंग कैसे सक्षम क�
 url: /hi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-export-document-to-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एंटीएलियासिंग को कैसे सक्षम करें – C# में दस्तावेज़ को इमेज में निर्यात करें
 
 क्या आपने कभी सोचा है **एंटीएलियासिंग को कैसे सक्षम करें** जब आप एक दस्तावेज़ को चित्र में बदल रहे हों? शायद आपने एक त्वरित `Save` कॉल आज़माई और परिणाम खुरदुरा दिखा, विशेष रूप से तिरछी लाइनों पर। अच्छी खबर यह है कि आपको ग्राफ़िक्स जादूगर की जरूरत नहीं है—सिर्फ कुछ पंक्तियों का C# कोड और सही विकल्पों की आवश्यकता है।
@@ -217,8 +213,3 @@ class Program
 कोडिंग का आनंद लें, और उन स्पष्ट, एंटीएलियास्ड इमेजेज़ का मज़ा लें! 
 
 ![Rendered PNG with antialiasing enabled](output.png "Rendered PNG with antialiasing enabled")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

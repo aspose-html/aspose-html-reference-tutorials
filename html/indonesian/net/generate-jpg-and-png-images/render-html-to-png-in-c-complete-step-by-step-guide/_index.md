@@ -24,10 +24,6 @@ title: Render HTML ke PNG di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PNG di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **render HTML ke PNG** tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian—banyak pengembang mengalami kebingungan saat ingin menghasilkan thumbnail, pratinjau email, atau PDF dari halaman web yang hidup. Kabar baiknya? Dengan Aspose.HTML Anda dapat mengonversi halaman web menjadi gambar hanya dengan beberapa baris kode, dan Anda juga mendapatkan kontrol detail atas warna latar belakang, dimensi gambar, serta rendering teks.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Setelah menjalankan program, buka `output/page.png`. Anda akan melihat snapshot akurat dari `https://example.com` dengan resolusi 1024 × 768 piksel, serta latar belakang putih solid. Jika gambar terlihat buram, tingkatkan dimensi atau aktifkan DPI lebih tinggi melalui `renderingOptions.DpiX`/`DpiY`.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: hasil render html ke png*
 
 ---
@@ -187,8 +181,3 @@ Anda kini memiliki resep solid dan siap produksi untuk **render HTML ke PNG** me
 Cobalah: ubah dimensi, coba URL lain, atau output ke JPEG. Pola yang sama juga berlaku untuk PDF, SVG, atau bahkan TIFF multi‑halaman—cukup ganti kelas renderer.  
 
 Jika Anda menemukan kendala atau ingin menjelajahi skenario lanjutan seperti eksekusi JavaScript tanpa kepala, lihat dokumentasi resmi Aspose atau tinggalkan komentar di bawah. Selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Hur man hämtar CSS från ett HTML‑element i Java – Komplett guide
 url: /sv/java/css-html-form-editing/how-to-get-css-from-an-html-element-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man får CSS från ett HTML‑element i Java – Komplett guide
 
 Att hämta CSS från ett HTML‑element är en fråga som många Java‑utvecklare ställs inför när de behöver inspektera stilar programatiskt. I den här handledningen går vi igenom ett konkret exempel som visar **hur man får CSS** utan att öppna en webbläsare, och du kommer att se resultatet skrivet direkt till konsolen.
@@ -198,8 +194,6 @@ En snabb genomgång av **retrieve computed style**:
 
 Sätter vi ihop allt, så får du det kompletta, körklara programmet. Klistra in det i en fil med namnet `CssInspector.java`, lägg till `jsoup`‑beroendet och se till att JavaFX finns på din modul‑sökväg (eller använd en JDK som inkluderar det).
 
-
-
 ## Vad du bör lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -207,8 +201,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [välj element efter klass i Java – Komplett guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

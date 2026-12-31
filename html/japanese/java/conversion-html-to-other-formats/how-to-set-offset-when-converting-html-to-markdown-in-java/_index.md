@@ -20,10 +20,6 @@ title: JavaでHTMLをMarkdownに変換する際のオフセット設定方法
 url: /ja/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換するときのオフセット設定方法（Java）
 
 Ever wondered **how to set offset** so your headings line up just right after you *convert HTML to markdown*? You're not alone. Many developers hit a snag when the generated Markdown starts with `#` instead of `##`, especially when the source HTML already uses top‑level headings. In this tutorial we’ll walk through the whole process—loading an HTML file, tweaking the heading level offset, converting it, and finally **saving the markdown file**.
@@ -47,8 +43,6 @@ If you already have those, great—let’s move on. If not, just add the followi
 ```
 
 > **プロのコツ:** Aspose は無料トライアル ライセンスを提供しています。後で商用キーに差し替えてもコードを変更する必要はありません。
-
-![HTML を Markdown に変換する際のオフセット設定方法](https://example.com/placeholder-image.png "オフセット設定方法")
 
 ## 変換プロセスでオフセットを設定する方法
 
@@ -176,8 +170,3 @@ Each of these topics naturally extends the *html to markdown java* workflow and 
 ### TL;DR
 
 We covered **how to set offset** using `MarkdownSaveOptions`, demonstrated a full *convert html to markdown* example, and showed how to **save the markdown file** safely. With these steps you can reliably transform HTML content into clean, hierarchy‑aware Markdown right from Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

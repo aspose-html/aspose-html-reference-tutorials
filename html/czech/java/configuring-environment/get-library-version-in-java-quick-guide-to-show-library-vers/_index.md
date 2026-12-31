@@ -51,10 +51,6 @@ title: Jak získat verzi JAR v Javě – rychlý průvodce
 url: /cs/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání verze knihovny v Javě – rychlý průvodce pro zobrazení verze knihovny
 
 Už jste někdy potřebovali **získat verzi knihovny** při ladění Java aplikace a nebyli jste si jisti, kde hledat? Nejste sami; mnoho vývojářů narazí na tuto překážku, když se sestavení zdá být „záhadně zabalené“. Dobrou zprávou je, že získání verze je hračka – stačí jediný volání a můžete **zobrazit verzi knihovny** přímo v konzoli. V tomto průvodci také ukážeme, jak **vytisknout verzi knihovny java** pro Aspose.HTML, takže už se nebudete divit, který jar skutečně používáte.
@@ -253,11 +249,3 @@ if (!"23.9.0".equals(Version.getVersion())) {
 - [Získání verze knihovny v Javě – rychlý průvodce pro zobrazení verze](/html/java/configuring-environment/get-library-version-in-java-quick-guide-to-show-library-vers/)
 - [Čtení ZIP souboru v Javě – tutoriál Aspose.HTML Message Handler](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Čtení ZIP položky v Javě – ZIP Handler v Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

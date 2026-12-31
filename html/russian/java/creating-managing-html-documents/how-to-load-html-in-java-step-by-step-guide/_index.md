@@ -22,10 +22,6 @@ title: Как загрузить HTML в Java – пошаговое руков
 url: /ru/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить HTML в Java – Полное руководство по программированию
 
 Когда‑то задавались вопросом **как загрузить HTML** в Java‑приложении, не теряя волосы? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда нужно прочитать статическую страницу, вытащить несколько ссылок или подсчитать количество изображений. Хорошая новость? С Aspose.HTML вы можете сделать всё это — и даже больше — всего в нескольких строках кода.
@@ -39,8 +35,6 @@ url: /ru/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 - Пример HTML‑файла (`sample.html`), размещённый в папке, к которой вы можете обратиться, например `C:/myproject/resources/`.
 
 Если вы комфортно работаете в IDE вроде IntelliJ IDEA или Eclipse, то всё готово. В противном случае подойдёт простая команда `javac`/`java` в консоли.
-
-![how to load html example](placeholder.png){alt="как загрузить html"}
 
 ## Как загрузить HTML и получить доступ к его содержимому
 
@@ -198,8 +192,3 @@ Serialized HTML size: 45231
 Готовы к следующему шагу? Попробуйте добавить процедуру, которая переписывает каждый атрибут `src`, указывая на CDN, или создайте небольшой генератор карты сайта, обходящий DOM в глубину. Возможности безграничны, как только вы освоите основы.
 
 Если это руководство оказалось полезным, поделитесь им, оставьте комментарий со своим кейсом или изучите другие возможности Aspose для работы с HTML, такие как конвертация в PDF или генерация скриншотов. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

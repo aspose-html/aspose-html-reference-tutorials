@@ -24,10 +24,6 @@ title: PDF maken van URL – Complete C#‑gids
 url: /nl/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van URL – Complete C# Gids
 
 Heb je ooit **PDF maken van URL** moeten doen, maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen die muur aan wanneer ze een webpagina willen archiveren, facturen willen genereren vanuit een online sjabloon, of simpelweg een “download als PDF”‑knop op hun site willen aanbieden.
@@ -193,8 +189,3 @@ Voel je vrij om te experimenteren: wijzig de paginagrootte naar `Letter`, wissel
 - **Aspose.PDF** gebruiken om meerdere PDF’s, gegenereerd vanuit verschillende URL’s, samen te voegen tot één rapport.
 
 Heb je vragen? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

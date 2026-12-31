@@ -47,10 +47,6 @@ title: 在 C# 中將 HTML 轉換為圖像 – 步驟指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為圖像 – 完整指南
 
 是否曾需要 **將 HTML 轉換為圖像**，卻不確定哪個函式庫能提供像素完美的效果？你並不孤單。無論是建立縮圖服務、存檔網頁，或產生社交媒體預覽，將即時網站轉成 PNG 都是個實用的技巧。
@@ -285,16 +281,8 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 
 如果在實作過程中遇到問題，或有有趣的使用案例想分享，歡迎在下方留言。祝開發愉快！  
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
-
 ## 相關教學
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,15 +32,7 @@ schemas:
       → `*italic*`. If you only want links and paragraphs, those lines will be stripped
       by our filter, but you can relax the filter to keep them.'
   - name: 3. Is the conversion Unicode‑safe?
-    text: ' ## Related Tutorials
-
-      - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-      - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-      - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+    text: Related Tutorials
   type: HowTo
 tags:
 - HTML
@@ -50,10 +42,6 @@ tags:
 title: Převést HTML na Markdown pomocí Pythonu – knihovna html to markdown
 url: /cs/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # převod html na markdown – kompletní průvodce v Pythonu
 
@@ -253,8 +241,3 @@ Přidejte parametr `keep_tables` do signatury funkce a nastavte jej na `True`, k
 `markdownify` automaticky převádí `<strong>` → `**bold**` a `<em>` → `*italic*`. Pokud chcete jen odkazy a odstavce, tyto řádky filtr naším filtrem odstraní, ale můžete filtr uvolnit, aby je zachoval.
 
 ### 3. Je převod Unicode‑bezpečný?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

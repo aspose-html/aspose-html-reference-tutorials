@@ -55,10 +55,6 @@ title: html opslaan in zip met C# – zip‑archief maken c# met Aspose
 url: /nl/net/advanced-features/save-html-to-zip-with-c-create-zip-archive-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html opslaan in zip met C# – Complete Programmeergids
 
 Heb je je ooit afgevraagd hoe je **html opslaan in zip** direct vanuit een .NET‑applicatie kunt doen? Misschien bouw je een rapportagetool die een HTML‑pagina moet bundelen met zijn afbeeldingen, CSS en JavaScript in één downloadbaar pakket. Het goede nieuws? Het is niet zo cryptisch als het klinkt—vooral niet wanneer je Aspose.HTML toevoegt aan de mix.
@@ -310,21 +306,12 @@ Vanaf hier kun je:
 
 Probeer het, pas de entry‑namen aan, of voeg encryptie toe—je volgende feature is slechts een paar regels code verwijderd. Vragen of een cool use‑case? Laat een reactie achter, en laten we het gesprek gaande houden. Happy coding!  
 
-
-
 ![Diagram showing HTML document flow into a ZIP archive using a custom resource handler – save html to zip](/images/save-html-to-zip-diagram.png)
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

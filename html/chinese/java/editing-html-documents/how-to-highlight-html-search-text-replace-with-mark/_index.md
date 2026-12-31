@@ -21,10 +21,6 @@ title: 如何在HTML中高亮显示——搜索文本并替换为<mark>
 url: /zh/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中高亮显示 – 搜索文本并用 `<mark>` 替换
 
 是否曾经想过 **如何在 HTML 中高亮显示** 当某个词出现多次时？也许你正在构建文档站点、博客引擎，或仅仅需要在静态页面中强调品牌名称。好消息是？只要了解如何在 HTML 中搜索文本并用 `<mark>` 元素包裹结果，这其实相当简单。
@@ -192,8 +188,3 @@ public class HighlightAspose {
 这些变体将加深你对 Aspose.HTML API 以及通用文本处理模式的理解。
 
 如果你遇到任何问题或有进一步改进的想法，请在下方留言。祝你高亮愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

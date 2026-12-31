@@ -49,10 +49,6 @@ title: Hur man kör JavaScript i Java – komplett guide
 url: /sv/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör JavaScript i Java – komplett guide
 
 Om du behöver **run JavaScript in Java** utan att starta en fullständig webbläsare, är du på rätt plats. Server‑sidig HTML‑manipulation, dynamisk e‑postgenerering och automatiserade tester kräver ofta JavaScript‑exekvering inom en Java‑process. Denna handledning guidar dig genom att skapa ett HTML‑dokument i Java‑stil, ansluta en lättviktig skriptmotor, köra ett kodsnutt som **modify html java**, och slutligen hämta resultatet från **get outer html java** för vidare användning.
@@ -354,10 +350,3 @@ jsEngine.put("data", data);
 - [Aktivera skriptexekvering i Java Komplett Aspose HTML Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Kör asynkron JavaScript i Java Komplett Steg‑för‑steg Guide](/html/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/)
 - [Skapa Sandbox för HTML i Java Steg‑för‑steg Guide](/html/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

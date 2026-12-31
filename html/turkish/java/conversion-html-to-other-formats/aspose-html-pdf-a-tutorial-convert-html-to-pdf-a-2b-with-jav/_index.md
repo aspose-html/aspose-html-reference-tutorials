@@ -51,10 +51,6 @@ title: Java'da Aspose.HTML ile HTML'den PDF/A oluşturma
 url: /tr/java/conversion-html-to-other-formats/aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML PDF/A öğreticisi – HTML'yi Java'da PDF/A‑2b'ye dönüştürme
 
 Hiç bir düz HTML faturasını arşiv kontrollerinden geçen bir PDF/A‑2b dosyasına nasıl dönüştürebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Bu **aspose html pdfa tutorial** içinde ortamı kurmaktan uyumluluğu doğrulamaya kadar ihtiyacınız olan adımları, hazır‑çalıştır Java kodu ile göstereceğiz. **HTML'den PDF/A** oluşturmak, uzun vadeli belge depolama için yaygın bir gereksinimdir ve bu rehber, üretim‑hazır bir yol gösterir.
@@ -319,11 +315,3 @@ Bu **aspose html pdfa tutorial** içinde, **Aspose.HTML for Java** kullanarak he
 - [HTML'yi PDF Java'ya Dönüştür – Aspose.HTML'de Ortamı Yapılandırma](/html/java/configuring-environment/)
 - [HTML'yi PDF Java'ya Dönüştürme – Aspose.HTML for Java Kullanarak](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML'yi PDF Java'ya Dönüştür – Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

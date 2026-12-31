@@ -21,10 +21,6 @@ title: 在 Java 中取得計算樣式 – 完整指南
 url: /zh-hant/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中取得計算後樣式 – 完整指南
 
 是否曾需要 **取得元素的計算後樣式**，卻不確定要呼叫哪個 API？你並不孤單——許多 Java 開發者在處理動態 HTML 時都會碰到這個問題。
@@ -205,8 +201,3 @@ Computed background-color: rgb(255, 102, 0)
 盡情實驗吧——更換 selector、調整 CSS，或將結果串接至更大的處理流程。此 API 足以支援簡易腳本，也能應付完整應用程式。
 
 祝開發順利，願你的樣式永遠正確計算！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

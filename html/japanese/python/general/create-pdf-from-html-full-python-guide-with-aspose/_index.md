@@ -29,10 +29,6 @@ title: HTMLからPDFを作成 – Asposeを使用した完全なPythonガイド
 url: /ja/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から PDF を作成 – Aspose を使った完全 Python ガイド
 
 HTML から PDF を作成する必要は、ウェブスタイルのコンテンツを印刷可能なドキュメントに変換したいときに頻繁に出てきます。ローカルの HTML ファイル、文字列としての生 HTML、あるいはリモートページでも、**Aspose.HTML for Python** を使えば、ヘッドレスブラウザと格闘することなく **HTML を PDF として保存** できます。
@@ -43,7 +39,7 @@ HTML から PDF を作成する必要は、ウェブスタイルのコンテン�
 
 - Python 3.8+（コードは 3.10 以降でも動作します）  
 - 有効な Aspose.HTML for Python ライセンス、または無料評価キー  
-- `pip install aspose-html` で PyPI からライブラリを取得  
+- `pip install aspose-html-net` で PyPI からライブラリを取得  
 - 変換したいローカル HTML ファイル、HTML 文字列、または URL のいずれか  
 
 以上です—重いブラウザや Selenium は不要、純粋な Python だけで完結します。
@@ -53,7 +49,7 @@ HTML から PDF を作成する必要は、ウェブスタイルのコンテン�
 **create pdf from html** を実行する前に、ライブラリをインストールしてインポートする必要があります。ターミナルで次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ライセンスファイルを持っている場合は、（例: プロジェクトのルート）アクセス可能な場所に配置し、早い段階で読み込んでおきます。
@@ -227,8 +223,3 @@ verify_pdf("monthly_report.pdf")
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

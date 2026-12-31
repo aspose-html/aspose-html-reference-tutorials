@@ -21,10 +21,6 @@ title: Πώς να αποθηκεύσετε HTML με το Aspose.Html – Οδ�
 url: /el/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε HTML με το Aspose.Html – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε html** από μια εφαρμογή C# χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν μια σελίδα επί τόπου—ίσως ένα τιμολόγιο, μια αναφορά ή ένα δυναμικό πρότυπο email—και στη συνέχεια να γράφουν αυτή τη σελίδα στο δίσκο. Τα καλά νέα είναι ότι το Aspose.Html κάνει όλη τη διαδικασία απροσδόκητα εύκολη.
@@ -226,10 +222,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 Έτοιμοι για πειραματισμό; Δοκιμάστε να αλλάξετε το markup ώστε να περιλαμβάνει ένα CSS block, ή τροποποιήστε τον handler ώστε να γράφει τους πόρους σε έναν υποφάκελο `assets`. Η ευελιξία του Aspose.Html σημαίνει ότι μπορείτε να προσαρμόσετε την ίδια λογική σε οτιδήποτε—from email templates to full‑blown report generators.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα thumbs‑up, μοιραστείτε τον με έναν συνεργάτη, ή αφήστε ένα σχόλιο με τις δικές σας παραλλαγές. Καλό coding!
-
-![Διάγραμμα που δείχνει τη ροή από τη συμβολοσειρά HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (πώς να αποθηκεύσετε html)](image-placeholder.png "διάγραμμα ροής πώς να αποθηκεύσετε html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

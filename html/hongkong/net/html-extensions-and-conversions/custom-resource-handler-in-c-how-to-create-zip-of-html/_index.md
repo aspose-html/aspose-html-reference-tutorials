@@ -58,10 +58,6 @@ title: C# 中的自訂資源處理程式 – 如何建立 HTML 壓縮檔
 url: /zh-hant/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的自訂資源處理程式 – 如何建立 HTML 的 ZIP 檔案
 
 有沒有想過要建立一個 **自訂資源處理程式**，把 HTML 文件打包成整齊的 ZIP 檔案？你並不是唯一有此需求的人。許多開發者在需要將 HTML 頁面與其 CSS、圖片、腳本一起離線使用時，常常卡關。好消息是？只要使用 Aspose.HTML，幾行 C# 程式碼就能完成，而且你可以完整掌控每個資源的存放位置。
@@ -303,8 +299,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

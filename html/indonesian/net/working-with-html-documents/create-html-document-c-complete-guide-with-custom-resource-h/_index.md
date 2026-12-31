@@ -20,10 +20,6 @@ title: Membuat Dokumen HTML C# – Panduan Lengkap dengan Penangan Sumber Daya K
 url: /id/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen HTML C# – Panduan Lengkap dengan Penangan Sumber Daya Kustom
 
 Pernah bertanya-tanya bagaimana cara **membuat dokumen HTML C#** tanpa menulis file statis ke disk? Anda tidak sendirian. Banyak pengembang perlu menghasilkan HTML secara dinamis—misalnya isi email, laporan dinamis, atau rendering sisi‑server—tetapi mereka tidak ingin mencemari sistem file.  
@@ -235,8 +231,3 @@ Kami baru saja menunjukkan cara **create HTML document C#** menggunakan Aspose.H
 Langkah selanjutnya? Coba tambahkan stylesheet CSS melalui penangan, atau alirkan HTML langsung ke respons ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Anda juga dapat menghubungkan output ke konverter PDF atau perpustakaan HTML‑to‑image untuk alur kerja yang lebih kaya.
 
 Punya pertanyaan tentang penangan gambar, penyimpanan async, atau integrasi dengan pustaka lain? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

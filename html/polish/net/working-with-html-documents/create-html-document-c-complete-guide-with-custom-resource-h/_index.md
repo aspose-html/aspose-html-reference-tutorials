@@ -21,10 +21,6 @@ title: Tworzenie dokumentu HTML w C# – Kompletny przewodnik z niestandardowym 
 url: /pl/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie dokumentu HTML w C# – Kompletny przewodnik z własnym obsługiwaczem zasobów
 
 Zastanawiałeś się kiedyś, jak **tworzyć dokument HTML w C#** bez zapisywania statycznego pliku na dysku? Nie jesteś jedyny. Wielu programistów musi generować HTML w locie — myśl o treściach e‑maili, dynamicznych raportach czy renderowaniu po stronie serwera — a nie chcą zaś zanieczyszczać systemu plików.  
@@ -236,8 +232,3 @@ Pokazaliśmy, jak **create HTML document C#** przy użyciu Aspose.HTML, przechwy
 Co dalej? Spróbuj dodać arkusz CSS przez handler, albo strumieniowo przekazać HTML bezpośrednio w odpowiedzi ASP.NET Core (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`). Możesz także podłączyć wynik do konwertera PDF lub biblioteki HTML‑to‑image, aby uzyskać bardziej rozbudowane przepływy pracy.
 
 Masz pytania dotyczące obsługi obrazów, asynchronicznego zapisu lub integracji z innymi bibliotekami? Zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Comment créer du HTML avec Aspose – Trouver l’élément, appliquer l
 url: /fr/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment créer du html avec Aspose – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **comment créer du html** avec une bibliothèque qui gère les détails fastidieux pour vous ? Vous n'êtes pas seul. Dans ce tutoriel, nous allons parcourir comment trouver un élément par id et **comment appliquer du gras** en utilisant l'API Aspose.HTML pour .NET, afin que vous puissiez générer des pages propres et stylisées sans vous battre avec la concaténation de chaînes.
@@ -175,8 +171,3 @@ Nous avons couvert **comment créer du html** avec Aspose depuis le départ, dé
 N’hésitez pas à expérimenter — changez le texte, modifiez le style, ou enchaînez plusieurs propriétés `Style`. L’API Aspose.HTML est conçue pour être intuitive, et avec les modèles présentés dans ce guide vous êtes prêt à générer du HTML sophistiqué de manière programmatique.
 
 Vous avez des questions sur **comment utiliser Aspose** pour des scénarios plus avancés ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

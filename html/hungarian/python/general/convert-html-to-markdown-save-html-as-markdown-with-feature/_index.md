@@ -49,10 +49,6 @@ title: HTML konvertálása Markdownra – HTML mentése Markdownként funkciósz
 url: /hu/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása Markdown-re – HTML mentése Markdown formátumban funkciószűréssel
 
 Gondolkodtál már azon, hogyan **konvertálhatod a HTML-t Markdown-re** anélkül, hogy minden felesleges tagot behoznál? Nem vagy egyedül. Sok fejlesztőnek szüksége van egy tiszta, könnyű Markdown változatra egy weboldalról – legyen szó statikus weboldalkészítőkről, dokumentációs folyamatokról vagy gyors jegyzetelésről. A jó hír? Néhány kódsorral **mentheted a HTML-t markdownként**, és pontosan kiválaszthatod, mely elemekre van szükséged.
@@ -64,7 +60,7 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: egy HTML fájl betö
 Mielőtt belevágnánk, ellenőrizd, hogy a következők rendelkezésedre állnak:
 
 - Python 3.9+ (a példa az Aspose.HTML for Python könyvtárat használja, de a koncepciók bármely hasonló API-ra alkalmazhatók)
-- `aspose.html` csomag telepítve (`pip install aspose-html`)
+- `aspose.html` csomag telepítve (`pip install aspose-html-net`)
 - Egy minta HTML fájl (nevezzük `sample.html`‑nek), amelyet egy elérhető mappában helyezel el
 - Egy szövegszerkesztő vagy IDE, amit kedvelsz
 
@@ -233,8 +229,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

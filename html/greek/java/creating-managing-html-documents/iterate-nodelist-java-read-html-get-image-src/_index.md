@@ -25,10 +25,6 @@ title: Επανάληψη NodeList Java – Ανάγνωση HTML & Λήψη src
 url: /el/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη NodeList Java – Ανάγνωση HTML & Λήψη src εικόνας
 
 Έχετε ποτέ χρειαστεί να **iterate nodelist java** για να εξάγετε URLs εικόνων από μια σελίδα HTML; Δεν είστε μόνοι—πολλοί προγραμματιστές Java αντιμετωπίζουν αυτό το ίδιο εμπόδιο όταν προσπαθούν να συλλέξουν ή να επεξεργαστούν περιεχόμενο web. Τα καλά νέα; Με λίγες γραμμές κώδικα Aspose.HTML μπορείτε να φορτώσετε ένα έγγραφο HTML, να το αναλύσετε και να εξάγετε κάθε χαρακτηριστικό `src` του `<img>` σε μια στιγμή.
@@ -52,8 +48,6 @@ url: /el/java/creating-managing-html-documents/iterate-nodelist-java-read-html-g
 - Ένα IDE ή κειμενογράφο—IntelliJ IDEA, VS Code, Eclipse—ό,τι προτιμάτε.
 
 Αυτό είναι όλο. Χωρίς επιπλέον parsers, χωρίς Selenium, μόνο καθαρή Java και Aspose.HTML.
-
-![iterate nodelist java example](https://example.com/iterate-nodelist-java.png "iterate nodelist java example")
 
 *Κείμενο alt εικόνας: iterate nodelist java example*
 
@@ -220,8 +214,3 @@ htmlDoc.getOptions().setEnableCss(false);
 Δοκιμάστε το—αντικαταστήστε το ερώτημα XPath με `//a/@href` αν χρειάζεστε συνδέσμους, ή αλλάξτε τη διαδρομή του αρχείου ώστε να δείχνει σε ζωντανή ιστοσελίδα (απλώς θυμηθείτε να κατεβάσετε πρώτα το HTML). Το μοτίβο παραμένει το ίδιο, και οι δυνατότητες είναι πρακτικά ατελείωτες.
 
 Αν αντιμετωπίσατε προβλήματα ή έχετε ιδέες για επέκταση αυτού του tutorial, αφήστε ένα σχόλιο παρακάτω. Καλό προγραμματισμό και καλή διασκέδαση με τις επαναλήψεις των NodeLists!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

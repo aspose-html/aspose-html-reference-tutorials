@@ -48,10 +48,6 @@ title: Como concluir um tutorial de licenciamento do Aspose HTML em Python
 url: /pt/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de licenciamento Aspose HTML para Python – guia completo
 
 Se você precisa executar um **aspose html licensing tutorial** em Python, este guia mostra exatamente como aplicar seu arquivo de licença Aspose.HTML. Você verá por que o licenciamento é importante, como carregar a licença e o que fazer se o arquivo não for encontrado.
@@ -64,7 +60,7 @@ Antes de começar, certifique‑se de que você tem:
 
 - Python 3.8+ instalado na sua máquina de desenvolvimento.  
 - Runtime .NET 6.0 (ou superior) porque o Aspose.HTML para Python funciona sobre a ponte .NET Core.  
-- O pacote **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html`).  
+- O pacote **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html-net`).  
 - Um arquivo de licença válido chamado `Aspose.HTML.Python.via.NET.lic` colocado em um diretório conhecido.  
 - Permissões para ler o arquivo de licença a partir do diretório especificado.
 
@@ -129,7 +125,7 @@ Se o script for executado sem levantar uma exceção de licenciamento e o PDF re
 |----------|-------|---------|
 | `FileNotFoundError` | String de caminho incorreta ou arquivo ausente | Use uma string bruta (`r"path"`), barras invertidas duplas ou `os.path.abspath` para construir um caminho absoluto. |
 | `InvalidLicenseException` | Arquivo de licença corrompido ou expirado | Verifique se o arquivo de licença corresponde ao baixado do portal Aspose e se a data de validade ainda é válida. |
-| `ImportError` | Pacote `aspose-html` não instalado | Execute `pip install aspose-html` e garanta que o runtime .NET esteja acessível a partir do ambiente Python. |
+| `ImportError` | Pacote `aspose-html` não instalado | Execute `pip install aspose-html-net` e garanta que o runtime .NET esteja acessível a partir do ambiente Python. |
 | Licença não aplicada a objetos subsequentes | Licença definida após a criação de um `HtmlDocument` | Chame `set_license` **antes** de qualquer objeto Aspose.HTML ser instanciado. |
 
 **Dica profissional:** Armazene o caminho da licença em um arquivo de configuração ou variável de ambiente. Isso mantém o código limpo e facilita a troca de ambientes (desenvolvimento, teste, produção).
@@ -231,8 +227,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Aplicar Licença Medida em .NET com Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

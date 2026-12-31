@@ -33,10 +33,6 @@ title: Javaでリンクを新しいタブで開く方法
 url: /ja/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでリンクを新しいタブで開く方法
 
 静的HTMLファイルから **リンクを新しいタブで開く** 必要がある場合、このガイドで手順をすべて解説します。**JavaでHTMLをパース**し、**外部リンクを検出**し、**target="_blank" を追加**し、**変更後のHTMLを保存**する方法を IDE を離れることなく学べます。
@@ -224,8 +220,3 @@ public class LinkUpdater {
 - [How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

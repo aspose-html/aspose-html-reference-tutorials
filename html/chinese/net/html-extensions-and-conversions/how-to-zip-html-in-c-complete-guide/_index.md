@@ -22,10 +22,6 @@ title: 如何在 C# 中压缩 HTML – 完整指南
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中压缩 HTML – 完整指南
 
 是否曾想过 **如何压缩 html** 文件，直接在 .NET 应用程序中完成，而不必先将文件写入磁盘？也许你已经构建了一个网页报表工具，能够生成一堆 HTML 页面、CSS 和图片，而你需要一个整洁的压缩包发送给客户。好消息是，只需几行 C# 代码即可实现，而且无需依赖外部命令行工具。
@@ -240,8 +236,3 @@ class Program
 2. **通过 HTTP 返回 ZIP：** 将 `FileStream` 替换为 `MemoryStream`，随后将 `memoryStream.ToArray()` 写入 ASP.NET Core 的 `FileResult`，并设置 `application/zip` 内容类型。
 
 3. **添加清单文件：** 在关闭 archive 之前，创建
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

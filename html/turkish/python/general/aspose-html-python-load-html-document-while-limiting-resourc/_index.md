@@ -37,10 +37,6 @@ title: 'Aspose HTML Python: Kaynakları Sınırlayarak HTML Belgesini Yükle'
 url: /tr/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: HTML belgesini yüklerken kaynakları sınırlama
 
 Aspose HTML Python ile **HTML belgesi yüklemeniz** gerekiyorsa, bu kılavuz size eksiksiz, doğrudan çalıştırılabilir bir çözüm gösterir. Kütüphaneyi, iç içe kaynakların tanımlı bir derinliğin ardından duracak şekilde nasıl yapılandıracağınızı göreceksiniz; bu da bir sayfanın kendisini tekrar tekrar referans alması durumunda **sonsuz özyinelemeyi önler**.
@@ -62,7 +58,7 @@ Makalenin sonunda şunları yapabileceksiniz:
 
 | Gereksinim | Nasıl karşılanır |
 |-------------|----------------|
-| Aspose.HTML for Python paketi | `pip install aspose-html` |
+| Aspose.HTML for Python paketi | `pip install aspose-html-net` |
 | Geçerli lisans dosyası (değerlendirme için isteğe bağlı) | `Aspose.Total.lic` dosyasını proje kök dizininize yerleştirin veya lisansı programatik olarak ayarlayın. |
 | Test için bir HTML dosyası | Referans verebileceğiniz bir klasöre basit bir `input.html` kaydedin, ör. `./samples/input.html`. |
 | Temel Python bilgisi | Bu öğretici, komut satırından bir betik çalıştırabildiğinizi varsayar. |
@@ -178,8 +174,3 @@ Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili ko
 - [Aspose.HTML for Java'da Dosyadan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java'da URL'den HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Aspose.HTML for Java ile Akıştan HTML Belgeleri Yükleme](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

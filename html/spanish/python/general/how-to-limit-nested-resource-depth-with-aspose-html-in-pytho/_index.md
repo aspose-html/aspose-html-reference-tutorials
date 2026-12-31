@@ -64,10 +64,6 @@ title: Cómo limitar la profundidad de recursos anidados con Aspose.HTML en Pyth
 url: /es/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo limitar la profundidad de recursos anidados con Aspose.HTML en Python
 
 Si necesitas **limitar la profundidad de recursos anidados** al convertir HTML con Aspose.HTML, esta guía te muestra exactamente cómo hacerlo en Python. Controlar la propiedad `max_handling_depth` evita recursiones descontroladas cuando una página incluye recursos profundamente anidados como frames o hojas de estilo vinculadas.
@@ -79,7 +75,7 @@ También aprenderás por qué establecer un límite de profundidad es importante
 Antes de comenzar, asegúrate de tener:
 
 - Python 3.8 o superior instalado  
-- El paquete `aspose.html` (`pip install aspose-html`)  
+- El paquete `aspose.html` (`pip install aspose-html-net`)  
 - Familiaridad básica con el flujo de trabajo de conversión de Aspose.HTML  
 
 Estos son los únicos dependencias para los ejemplos a continuación.
@@ -200,19 +196,11 @@ Ahora sabes cómo **limitar la profundidad de recursos anidados** al trabajar co
 --- 
 
 *Imagen que ilustra la configuración del límite de profundidad (opcional):*  
-![Captura de pantalla que muestra la configuración de límite de recursos anidados en Python](placeholder.png "límite de profundidad de recursos anidados")
-
 
 ## ¿Qué deberías aprender a continuación?
-
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

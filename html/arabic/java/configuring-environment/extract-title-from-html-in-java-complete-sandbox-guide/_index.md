@@ -21,10 +21,6 @@ title: استخراج العنوان من HTML في جافا – دليل الس
 url: /ar/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج العنوان من HTML في Java – دليل الساندبوكس الكامل
 
 هل احتجت يومًا إلى **استخراج العنوان من HTML** لكن لم تكن متأكدًا من كيفية تشغيل الصفحة بأمان؟  
@@ -37,8 +33,6 @@ url: /ar/java/configuring-environment/extract-title-from-html-in-java-complete-s
 > - الخطوات الدقيقة لـ **load HTML document Java** باستخدام Aspose HTML.  
 > - كيفية **configure script timeout** حتى لا تتسبب النصوص البرمجية الخبيثة في تعليق تطبيقك.  
 > - كيفية قراءة وسم `<title>` الناتج بعد انتهاء النص البرمجي (أو انتهاء مهلة التنفيذ).
-
-![استخراج العنوان من HTML في ساندبوكس](image-placeholder.png "استخراج العنوان من HTML باستخدام ساندبوكس Java")
 
 ## نظرة عامة: لماذا الساندبوكس مهم عند استخراج العنوان من HTML
 
@@ -178,8 +172,3 @@ catch (com.aspose.html.environment.ScriptTimeoutException toe) {
 إذا واجهت أي شذوذ، اترك تعليقًا أو راجع توثيق Aspose HTML for Java — هناك الكثير من الأمثلة على التعامل مع الإطارات، SVG، وأكثر.
 
 برمجة سعيدة، ولتكن عناوينك دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

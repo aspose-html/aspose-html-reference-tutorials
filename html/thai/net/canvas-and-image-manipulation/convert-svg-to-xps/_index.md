@@ -7,12 +7,7 @@ weight: 13
 url: /th/net/canvas-and-image-manipulation/convert-svg-to-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง SVG เป็น XPS ใน .NET ด้วย Aspose.HTML
-
 
 ในภูมิทัศน์ของการพัฒนาเว็บและการสร้างเนื้อหาที่เปลี่ยนแปลงตลอดเวลา ความต้องการเครื่องมือที่มีประสิทธิภาพถือเป็นสิ่งสำคัญที่สุด Aspose.HTML สำหรับ .NET เป็นหนึ่งในเครื่องมือดังกล่าวที่ช่วยให้นักพัฒนาทำงานกับเอกสาร HTML และ SVG ได้อย่างราบรื่น ในบทช่วยสอนนี้ เราจะแนะนำคุณตลอดขั้นตอนการใช้ Aspose.HTML สำหรับ .NET เพื่อแปลง SVG เป็น XPS โดยแสดงให้เห็นถึงความสะดวกและประสิทธิภาพของไลบรารีนี้
 
@@ -104,9 +99,3 @@ A1: Aspose.HTML สำหรับ .NET เหมาะสำหรับทั�
 ### คำถามที่ 5: ข้อดีของการแปลง SVG เป็น XPS คืออะไร
 
 A5: การแปลง SVG เป็น XPS ช่วยให้คุณสามารถสร้างกราฟิกแบบเวกเตอร์ที่สามารถดูและพิมพ์ได้อย่างง่ายดายในแอปพลิเคชันต่างๆ ทำให้เป็นเครื่องมือที่มีคุณค่าสำหรับการสร้างเอกสารและงานพิมพ์
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

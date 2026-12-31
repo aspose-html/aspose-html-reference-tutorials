@@ -51,10 +51,6 @@ title: Markdown fájl olvasása Pythonban – Teljes útmutató az Aspose.HTML-h
 url: /hu/python/general/read-markdown-file-in-python-full-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown fájl olvasása Pythonban – Teljes útmutató az Aspose.HTML használatával
 
 Valaha is szükséged volt **markdown fájl olvasására** egy szkriptből, hogy automatikusan kinyerd a címet? Nem vagy egyedül. Akár statikus site generátort, dokumentációs lintert vagy csak egy gyors segédeszközt építesz, az első `<h1>` kinyerése rengeteg kézi munkát takaríthat meg.
@@ -86,7 +82,7 @@ Ennyi—nincsenek nehéz keretrendszerek, nincs külső API. Kezdjünk bele.
 Először is: szükséged van az Aspose.HTML csomagra. A PyPI-n keresztül terjesztik, így egyetlen `pip` parancs elvégzi a feladatot.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetet használsz (erősen ajánlott), aktiváld azt a telepítési parancs futtatása előtt. Így a globális Python környezeted rendezett marad.
@@ -268,8 +264,3 @@ Ez a teljes válasz a “**how to get h1**” és a “**print heading text**”
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为 Markdown](/html/chinese/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/spanish/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

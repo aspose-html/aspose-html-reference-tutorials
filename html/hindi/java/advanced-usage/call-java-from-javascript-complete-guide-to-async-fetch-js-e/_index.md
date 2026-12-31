@@ -58,11 +58,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "JavaScript से Java को कॉल करने का तरीका, async fetch और JS engine"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # JavaScript async fetch और JS इंजन से Java को कैसे कॉल करें
 
@@ -292,8 +289,3 @@ A: Use the `JavaScriptEngine.setDebugMode(true)` method to output console messag
 - [Java से Javascript कॉल करें, होस्ट ऑब्जेक्ट जोड़ें और Javascript चलाएँ](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Java में Javascript चलाने की पूरी गाइड](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Java में स्क्रिप्ट निष्पादन सक्षम करें – पूरी Aspose Html गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

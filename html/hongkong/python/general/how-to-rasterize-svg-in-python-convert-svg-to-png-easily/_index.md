@@ -53,10 +53,6 @@ title: 如何在 Python 中點陣化 SVG – 輕鬆將 SVG 轉換為 PNG
 url: /zh-hant/python/general/how-to-rasterize-svg-in-python-convert-svg-to-png-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中光柵化 SVG – 輕鬆將 SVG 轉換為 PNG
 
 如果你需要在網頁應用、報告或自動化建置中 **how to rasterize svg**，本指南提供即時可執行的解決方案。你將看到只需幾行 Python 就能 **convert svg to png**，且產生的 PNG 清晰銳利，可立即儲存或提供服務。
@@ -221,7 +217,6 @@ if __name__ == "__main__":
 
 Running `python svg_to_png
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與步驟說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -229,8 +224,3 @@ Running `python svg_to_png
 - [如何在 Python 中光柵化 SVG – 完整指南](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
 - [在 Python 中將 SVG 轉換為 PNG – 高解析度匯出指南](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [在 Python 中建立 SVG 文件 – SVG 轉 PNG 指南](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

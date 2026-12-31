@@ -24,10 +24,6 @@ title: Δημιουργία PDF από HTML με το Aspose.HTML – Οδηγό
 url: /el/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML – Πλήρης Εκπαιδευτικό Υλικό Aspose.HTML
 
 Έχετε ποτέ χρειαστεί να **create pdf from html** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει λεπτομερή έλεγχο πάνω στις γραμματοσειρές, το μέγεθος σελίδας και το στυλ; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε από ένα πραγματικό παράδειγμα που **convert html to pdf** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML for .NET, ενώ θα σας δείξουμε επίσης πώς να **set pdf page size** και **append style to head** για προσαρμοσμένες γραμματοσειρές.
@@ -217,8 +213,3 @@ class Program
 Καλή προγραμματιστική δουλειά, και εύχομαι τα PDF σας να φαίνονται πάντα ακριβώς όπως το θέλετε! 
 
 ![Create PDF from HTML example](/images/create-pdf-from-html.png "Screenshot showing the generated PDF – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

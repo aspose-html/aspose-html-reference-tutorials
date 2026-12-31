@@ -24,10 +24,6 @@ title: 'javascript settimeout async: Jalankan JavaScript di Java dan Perbarui HT
 url: /id/java/creating-managing-html-documents/javascript-settimeout-async-run-javascript-in-java-and-updat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript settimeout async – Jalankan JavaScript di Java & Perbarui HTML
 
 Pernah bertanya-tanya bagaimana **javascript settimeout async** bekerja ketika Anda perlu menjeda skrip di dalam halaman yang di‑host oleh Java? Anda tidak sendirian. Banyak pengembang menemui kebuntuan saat mencoba *run javascript in java* sekaligus ingin **load html document java** dan kemudian **update page content javascript** setelah penundaan yang disimulasikan.  
@@ -212,8 +208,3 @@ Siap untuk langkah selanjutnya? Coba ganti promise `setTimeout` dengan panggilan
 Jika tutorial ini membantu Anda, bagikan, tinggalkan komentar, atau selami dokumen Aspose.HTML untuk kustomisasi yang lebih mendalam. Selamat coding, dan semoga skrip async Anda selalu selesai tepat waktu!  
 
 ![Illustration of javascript settimeout async flow in Java](/images/js-settimeout-async-java.png "javascript settimeout async diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

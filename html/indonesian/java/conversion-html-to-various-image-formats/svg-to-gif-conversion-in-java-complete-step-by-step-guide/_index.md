@@ -23,10 +23,6 @@ title: Konversi SVG ke GIF di Java – Panduan Lengkap Langkah demi Langkah
 url: /id/java/conversion-html-to-various-image-formats/svg-to-gif-conversion-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # konversi svg ke gif di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan **konversi svg ke gif** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mencoba mengubah gambar vektor yang tajam menjadi GIF animasi yang hidup. Kabar baiknya? Dengan beberapa baris Java dan pustaka Aspose.HTML Anda dapat menghasilkan GIF animasi yang sempurna dalam hitungan detik.
@@ -246,8 +242,3 @@ Sekarang setelah Anda menguasai dasar‑dasarnya, coba bereksperimen:
 * Ubah frame rate menjadi 24 fps untuk gerakan ultra‑halus.  
 * Mainkan `setLoopCount` untuk membuat GIF yang berhenti setelah tiga pengulangan.  
 * Gabungkan alur kerja ini dengan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

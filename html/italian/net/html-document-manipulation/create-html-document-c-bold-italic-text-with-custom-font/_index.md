@@ -24,10 +24,6 @@ title: Crea documento HTML C# – Testo in grassetto e corsivo con font personal
 url: /it/net/html-document-manipulation/create-html-document-c-bold-italic-text-with-custom-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare documento HTML C# – Testo grassetto e corsivo con font personalizzato
 
 Ti è mai capitato di **creare documento html c#** e ti sei chiesto come rendere il testo sia grassetto *che* corsivo senza lottare con concatenazioni di stringhe ingarbugliate? Non sei solo—la maggior parte degli sviluppatori incontra questo ostacolo quando tenta per la prima volta di stilizzare HTML dal codice. La buona notizia è che con Aspose.Html puoi generare un file HTML completo in poche righe, quindi **rendere il testo grassetto e corsivo** applicando uno stile di font personalizzato.
@@ -164,8 +160,3 @@ Usare una classe mantiene il tuo HTML più pulito, soprattutto quando hai decine
 | Assumere che `FirstChild` sia sempre un `<p>` | Convalida con `if (htmlDoc.Body.FirstChild is HTMLParagraphElement paragraph) { … }` |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

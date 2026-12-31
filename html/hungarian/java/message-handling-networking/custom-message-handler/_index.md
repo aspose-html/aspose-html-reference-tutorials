@@ -58,10 +58,6 @@ url: /hu/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá egyedi kezelőt Java-ban az Aspose.HTML-hez
 
 ## Bevezetés
@@ -180,8 +176,3 @@ Az itt bemutatott lépések követésével most már tudja, **hogyan adjon hozz�
 - [HTML betöltése URL használatával .NET-ben az Aspose.HTML segítségével](/html/net/html-document-manipulation/load-html-using-url/)
 - [Környezet konfiguráció .NET-ben az Aspose.HTML segítségével](/html/net/advanced-features/environment-configuration/)
 - [Stream Provider létrehozása .NET-ben az Aspose.HTML segítségével](/html/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

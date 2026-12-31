@@ -44,10 +44,6 @@ title: Come convertire un modello HTML in un file di risultato in Java
 url: /it/java/creating-managing-html-documents/how-to-convert-html-template-to-a-result-file-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convertire un modello HTML in un file risultato in Java
 
 Se hai bisogno di **convertire un modello HTML** in un file HTML finale, questa guida ti mostra come fare. Passeremo in rassegna il caricamento di una sorgente dati JSON, il suo collegamento al modello e **generare HTML dal modello** con poche righe di codice Java.
@@ -277,7 +273,6 @@ Ora hai una solida base per le attività di **convertire modelli HTML** in Java.
 
 ---
 
-
 ## What Should You Learn Next?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -285,8 +280,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Creare documento HTML con Java – Recuperare JSON e generare contenuto](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Come convertire HTML in PDF con Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convertire HTML in stringa usando Aspose.HTML per Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

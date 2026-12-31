@@ -47,10 +47,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: วิธีแปลง SVG เป็นภาพแรสเตอร์ใน Python – คู่มือฉบับสมบูรณ์
 url: /th/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธี Rasterize SVG ใน Python – คู่มือฉบับสมบูรณ์
 
@@ -77,12 +71,10 @@ url: /th/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 หรือใหม่กว่า (ไลบรารีรองรับ 3.6+)
 - สำเนาที่ติดตั้งผ่าน pip ของ **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – นี่คือ dependency ภายนอกเพียงอย่างเดียว
+  (`pip install aspose-html-net`) – นี่คือ dependency ภายนอกเพียงอย่างเดียว
 - ไฟล์ SVG ที่คุณต้องการ rasterize (กราฟิกเวกเตอร์ใดก็ได้)
 
 เท่านี้เอง ไม่ต้องใช้ชุดเครื่องมือประมวลผลภาพหนัก, ไม่ต้องมีเครื่องมือ CLI ภายนอก เพียง Python และแพ็กเกจเดียว
-
-![วิธี rasterize SVG ใน Python – แผนภาพกระบวนการแปลง](https://example.com/placeholder-image.png "วิธี rasterize SVG ใน Python – แผนภาพกระบวนการแปลง")
 
 ## ขั้นตอนที่ 1: ติดตั้งและนำเข้า Aspose.HTML
 
@@ -90,7 +82,7 @@ url: /th/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -271,8 +263,3 @@ print(f"✅ Done! SVG edited at {OUTPUT_SVG} and rasterized PNG saved at {OUTPUT
 - [How to Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render SVG Doc as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

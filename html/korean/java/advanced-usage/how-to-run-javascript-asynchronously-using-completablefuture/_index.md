@@ -47,11 +47,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "CompletableFuture로 Java에서 JavaScript 실행하는 방법"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # CompletableFuture를 사용하여 Java에서 JavaScript 실행하기
 
@@ -151,7 +148,6 @@ public class JsAsyncDemo {
 > **왜 `get()`을 호출하는가:** 실제 애플리케이션에서는 아마도 다른 곳에서 처리를 계속할 것입니다. 여기서는 예제를 자체 포함시키기 위해 차단합니다.
 
 ## 시각적 개요
-![Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
 [Diagram showing how to run JavaScript asynchronously with CompletableFuture](https://example.com/diagram.png "How to Run JavaScript – Async Flow")
 
@@ -219,19 +215,12 @@ A: 엔진은 10 MB까지의 스크립트를 편안하게 처리합니다; 더 
 **Q: Java 객체를 JavaScript 컨텍스트에 전달할 수 있나요?**  
 A: 네. 평가 전에 `scriptEngine.put("myObject", javaObject)`를 호출하면 해당 객체가 스크립트 내 전역 변수로 접근 가능합니다.
 
-**Last updated:** 2026-09-24  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-24  
+**테스트 환경:** Aspose.HTML for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [CompletableFuture를 사용하여 JavaScript를 비동기적으로 실행하는 방법](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Java에서 스크립트 실행 활성화 – Aspose HTML 전체 가이드](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java에서 JavaScript 실행 완전 가이드](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

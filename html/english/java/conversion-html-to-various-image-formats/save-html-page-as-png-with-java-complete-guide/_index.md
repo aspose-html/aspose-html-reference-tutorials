@@ -55,10 +55,6 @@ title: Save HTML page as PNG with Java – Complete Guide
 url: /java/conversion-html-to-various-image-formats/save-html-page-as-png-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save HTML page as PNG with Java – Complete Guide
 
 Ever wondered how to **save HTML page as PNG** with Java without wrestling with headless browsers? You're not the only one. In this tutorial we’ll walk through rendering a webpage as an image using Aspose.HTML, and we’ll even show you how to **configure device pixel ratio** for crisp mobile screenshots. By the end you’ll know exactly how to **convert HTML to image Java** style, no guesswork required.
@@ -233,17 +229,10 @@ If you’re curious about other ways to **render webpage as image**, check out A
 
 Happy coding, and may your screenshots always be pixel‑perfect!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

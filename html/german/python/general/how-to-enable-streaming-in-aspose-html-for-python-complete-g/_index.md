@@ -30,10 +30,6 @@ title: Wie man Streaming in Aspose HTML für Python aktiviert – Komplettanle
 url: /de/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Streaming in Aspose HTML für Python aktiviert – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Streaming** aktiviert, wenn Sie mit großen HTML‑Dateien in Python arbeiten? In vielen realen Projekten stoßen Sie sofort an Speichergrenzen, sobald Sie versuchen, eine umfangreiche Seite zu laden oder zu speichern – genau hier kommt das Streaming zum Einsatz, um den Tag zu retten.  
@@ -43,19 +39,17 @@ In diesem Tutorial führen wir Sie Schritt für Schritt durch das **Laden eines 
 ## Voraussetzungen
 
 - Python 3.8+ (die aktuelle 3.x‑Serie wird bevorzugt)  
-- `aspose.html`‑Paket installiert (`pip install aspose-html`)  
+- `aspose.html`‑Paket installiert (`pip install aspose-html-net`)  
 - Ein wenig Festplattenspeicher für die Eingabe‑ und Ausgabedateien  
 
 Wenn Sie das haben, legen wir los.
-
-![Diagramm, das den Streaming‑Arbeitsablauf zeigt – wie man Streaming in Aspose HTML Python Beispiel aktiviert](https://example.com/placeholder.png "wie man Streaming in Aspose HTML Python Beispiel aktiviert")
 
 ## Schritt 1: Aspose.HTML installieren und importieren
 
 Bevor irgendein Code ausgeführt wird, benötigen Sie die Bibliothek. Öffnen Sie ein Terminal und geben Sie ein:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importieren Sie dann die Klassen, die wir verwenden werden:
@@ -156,14 +150,8 @@ Fragen? Hinterlassen Sie einen Kommentar, und happy streaming!
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

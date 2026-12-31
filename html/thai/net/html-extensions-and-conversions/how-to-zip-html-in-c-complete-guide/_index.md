@@ -23,10 +23,6 @@ title: วิธีบีบอัด HTML ด้วย C# – คู่มื�
 url: /th/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัดไฟล์ HTML เป็น ZIP ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบีบอัดไฟล์ html** โดยตรงจากแอปพลิเคชัน .NET ของคุณโดยไม่ต้องดึงไฟล์ลงดิสก์ก่อนหรือไม่? บางทีคุณอาจสร้างเครื่องมือรายงานเว็บที่สร้างหน้า HTML, CSS และรูปภาพหลายหน้า แล้วต้องการแพคเกจที่เรียบร้อยเพื่อส่งให้ลูกค้า ข่าวดีคือคุณทำได้ด้วยไม่กี่บรรทัดของโค้ด C# และไม่ต้องพึ่งเครื่องมือบรรทัดคำสั่งภายนอก
@@ -241,8 +237,3 @@ class Program
 2. **ให้บริการ ZIP ผ่าน HTTP:** แทนที่ `FileStream` ด้วย `MemoryStream` แล้วเขียน `memoryStream.ToArray()` ไปยัง `FileResult` ของ ASP.NET Core พร้อม `application/zip` เป็น Content‑Type  
 
 3. **เพิ่มไฟล์ manifest:** ก่อนปิด archive ให้สร้าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

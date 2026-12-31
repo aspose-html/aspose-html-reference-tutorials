@@ -54,10 +54,6 @@ title: วิธีแปลงไฟล์ HTML เป็น PDF ใน Java �
 url: /th/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงไฟล์ HTML เป็น PDF ใน Java – คู่มือเต็ม
 
 เคยสงสัย **วิธีแปลงไฟล์ HTML เป็น PDF** โดยไม่ต้องต่อสู้กับเครื่องมือบรรทัดคำสั่งหลายสิบตัวหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—ระบบบิลลิง, แดชบอร์ดรายงาน, หรือแม้แต่จดหมายข่าวทางอีเมล—คุณจะต้องการวิธีที่เชื่อถือได้ในการแปลงมาร์กอัปให้เป็นเอกสารที่พิมพ์ได้  
@@ -89,8 +85,6 @@ url: /th/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-i
 แค่นั้นเอง หากคุณมีสามอย่างนี้แล้ว คุณก็พร้อมเริ่มต้น
 
 ---
-
-![Diagram showing how to convert HTML file to PDF in Java](https://example.com/images/convert-html-to-pdf-java.png "How to Convert HTML File to PDF in Java")
 
 *ข้อความแทนรูป: แผนภาพแสดงวิธีแปลงไฟล์ HTML เป็น PDF ใน Java*
 
@@ -298,8 +292,3 @@ System.out.println(new String(header, 0, Math.min(header.length, 8))); // prints
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

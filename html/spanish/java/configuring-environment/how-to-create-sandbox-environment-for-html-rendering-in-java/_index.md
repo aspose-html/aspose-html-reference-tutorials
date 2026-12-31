@@ -36,10 +36,6 @@ title: Cómo crear un entorno sandbox para la renderización de HTML en Java
 url: /es/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un entorno sandbox para renderizado HTML en Java
 
 Si necesitas **crear un entorno sandbox** para renderizar páginas web, esta guía te muestra exactamente cómo hacerlo. Al final podrás **establecer el tamaño del viewport**, cargar cualquier archivo HTML local y mantener el proceso de renderizado aislado del resto de tu aplicación.
@@ -191,17 +187,10 @@ Ahora sabes cómo **crear un entorno sandbox**, **establecer el tamaño del view
 
 A continuación, explora temas relacionados como **cómo establecer el viewport** dinámicamente según la relación de píxeles del dispositivo, o integra un navegador sin cabeza como **Playwright** para interacciones más complejas. Experimenta con diferentes dimensiones de viewport, habilita o deshabilita JavaScript y combina el sandbox con pruebas UI automatizadas para lograr pipelines de renderizado fiables y repetibles.
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Use Sandbox – Set User Agent & Get Viewport Size](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [How to create Aspose sandbox java – complete guide](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [How to Use Sandbox for HTML to PDF Java – Step‑by‑Step Guide](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Jak przekonwertować HTML na PDF w C# – przewodnik krok po kroku
 url: /pl/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować HTML do PDF w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz **konwertować HTML do PDF** w aplikacji .NET, ten tutorial pokazuje gotowe rozwiązanie. Zobaczysz, jak **zapisać HTML jako PDF**, skonfigurować opcje konwersji i wygenerować niezawodny plik PDF z dowolnego źródła HTML.
@@ -269,8 +265,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz PDF z HTML w C# – Kompletny przewodnik krok po kroku](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
 - [Konwertuj HTML do PDF przy użyciu Aspose.HTML – Pełny przewodnik krok po kroku](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Konwertuj HTML do PDF przy użyciu Aspose.HTML – Pełny przewodnik manipulacji](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

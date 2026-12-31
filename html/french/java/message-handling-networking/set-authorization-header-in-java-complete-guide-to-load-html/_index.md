@@ -26,10 +26,6 @@ title: Définir l’en-tête d’autorisation en Java – Guide complet pour cha
 url: /fr/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'en-tête d'autorisation – Charger du HTML depuis une URL avec Aspose.HTML
 
 Vous avez déjà eu besoin de **définir l'en-tête d'autorisation** lors du chargement d'une page web protégée en Java ? Peut‑être récupérez‑vous un rapport depuis une API interne, ou grattez‑vous un tableau de bord que seul votre jeton de service peut déverrouiller. La bonne nouvelle, c’est que vous n’avez pas besoin de bricoler du code bas‑niveau `HttpURLConnection`. Avec Aspose.HTML, vous pouvez attacher des en‑têtes HTTP personnalisés—*y compris* l’en‑tête `Authorization` indispensable—directement au chargeur de document.
@@ -210,8 +206,3 @@ Vous savez maintenant comment **définir l'en‑tête d'autorisation**, **défin
 Ensuite, vous voudrez peut‑être **ajouter des en‑têtes HTTP à la façon Java** pour des requêtes POST, analyser le DOM récupéré, ou intégrer ce fragment dans un cadre de web‑scraping plus vaste. Quoi que vous choisissiez, le modèle reste le même : construisez une map d’en‑têtes, attachez‑la via `HTMLDocumentLoadOptions`, et laissez Aspose.HTML faire le travail lourd.
 
 Bon codage, et que vos appels HTTP renvoient toujours les données dont vous avez besoin !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

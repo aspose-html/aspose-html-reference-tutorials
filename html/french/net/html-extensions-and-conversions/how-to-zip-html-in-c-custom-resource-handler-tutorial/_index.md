@@ -25,10 +25,6 @@ title: Comment compresser du HTML en C# – Tutoriel sur le gestionnaire de ress
 url: /fr/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment compresser du HTML en ZIP avec C# – Tutoriel sur le gestionnaire de ressources personnalisé
 
 Vous vous êtes déjà demandé **comment compresser du HTML en ZIP** directement depuis votre application .NET sans toucher au système de fichiers ? Vous n'êtes pas seul. De nombreux développeurs doivent empaqueter un document HTML avec ses ressources — images, CSS, scripts — dans un seul fichier ZIP pour faciliter le transport ou le stockage.  
@@ -233,8 +229,3 @@ Vous disposez maintenant d’une méthode solide, **comment compresser du HTML e
 Prêt pour l’étape suivante ? Essayez d’étendre le gestionnaire pour compresser davantage la sortie avec `System.IO.Compression.GZipStream`, ou intégrez‑le dans un contrôleur ASP.NET Core qui renvoie le ZIP directement au navigateur. Le ciel est la limite, et vous avez maintenant la base pour construire dessus.
 
 Bon codage ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

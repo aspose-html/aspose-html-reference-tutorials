@@ -49,10 +49,6 @@ title: Převod HTML na obrázek v C# – průvodce krok za krokem
 url: /cs/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na obrázek v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **convert HTML to image**, ale nebyli jste si jisti, která knihovna vám poskytne pixel‑dokonalé výsledky? Nejste v tom sami. Ať už vytváříte službu pro miniatury, archivujete webovou stránku nebo generujete náhledy pro sociální sítě, převod živé stránky na PNG je užitečný trik, který byste měli mít ve svém nástroji.
@@ -273,15 +269,8 @@ Jste připraveni na další výzvu? Zkuste renderovat screenshot na celou obrazo
 
 Pokud narazíte na problém nebo máte zajímavý případ použití, zanechte komentář níže. Šťastné kódování!  
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## Související tutoriály
 
 - [HTML na PNG Java – Převod HTML na PNG pomocí Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Převod HTML na PNG v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Jak renderovat HTML na PNG s Aspose – Kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

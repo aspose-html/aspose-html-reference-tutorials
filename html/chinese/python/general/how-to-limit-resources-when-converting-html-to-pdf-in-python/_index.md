@@ -32,10 +32,6 @@ title: 在 Python 中将 HTML 转换为 PDF 时如何限制资源
 url: /zh/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中将 HTML 转换为 PDF 时如何限制资源
 
 如果您需要在 HTML 转 PDF 的转换过程中 **how to limit resources**，本指南提供了一个完整、可直接运行的解决方案。通过配置资源处理，您可以防止深层链接抓取、大图片下载或无限脚本执行，从而保持转换快速且可预测。
@@ -53,7 +49,7 @@ url: /zh/python/general/how-to-limit-resources-when-converting-html-to-pdf-in-py
 ## 步骤 1：安装 Aspose.HTML 包
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` 包提供用于加载、配置和保存文档的类。只需安装一次即可满足后续的所有导入需求。
@@ -136,7 +132,7 @@ doc.save("YOUR_DIRECTORY/big_page.pdf", pdf_opts)
 # -------------------------------------------------------------
 # Full example: limit resources while converting HTML to PDF
 # -------------------------------------------------------------
-# pip install aspose-html   # Run once before execution
+# pip install aspose-html-net   # Run once before execution
 # -------------------------------------------------------------
 
 from aspose.html import HTMLDocument
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - [如何在 C# 中保存 HTML – 使用自定义资源处理器的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [创建带样式文本的 HTML 文档并导出为 PDF – 完整指南](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [使用 Aspose.HTML 将 HTML 转换为 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

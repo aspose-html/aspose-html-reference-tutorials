@@ -70,10 +70,6 @@ title: Как запускать скрипты – выполнять JavaScrip
 url: /ru/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять скрипты – выполнять JavaScript и извлекать данные
 
 Если вам нужно **how to run scripts**, встроенные в HTML‑страницу, из обычного Java‑приложения, вы попали по адресу. Многие сценарии веб‑скрейпинга или автоматизации терпят неудачу, потому что данные появляются только после выполнения JavaScript на странице. В этом руководстве вы узнаете полностью готовый к продакшну способ **run scripts**, затем **get element by id**, и наконец **extract inner text** с помощью Aspose.HTML for Java. Мы также коснёмся **how to execute javascript** в других средах и объясним, почему **run javascript in java** может стать переломным моментом для безголовой автоматизации.
@@ -338,19 +334,12 @@ A: Поместите файл `.lic` в classpath или вызовите `Lice
 
 ---
 
-**Last Updated:** 2026-11-05  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-11-05  
+**Тестировано с:** Aspose.HTML for Java 24.11  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Включение выполнения скриптов в Java Полное руководство Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Выполнение Javascript в Java Полное руководство Aspose Html](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Запуск Javascript в HTML с Aspose Html для Java Полное руководство](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

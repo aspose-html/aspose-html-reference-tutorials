@@ -10,10 +10,6 @@ url: /pl/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolor tła obrazu przy konwersji EPUB na obraz
 
 W nowoczesnych przepływach pracy w sieci i dokumentach **Aspose.HTML for Java** daje możliwość konwersji e‑booków, takich jak EPUB, na obrazy rastrowe, zapewniając pełną kontrolę nad wyglądem wyjścia. Korzystając z opcji **set image background color** wraz z **custom page size**, możesz tworzyć obrazy idealnie dopasowane do komponentów UI, układów drukowanych lub dowolnych wymagań dalszego przetwarzania. W tym przewodniku przeprowadzimy Cię przez cały proces – od wymagań wstępnych po końcową konwersję – abyś mógł **convert EPUB to image** z pełnym przekonaniem.
@@ -128,16 +124,14 @@ Tak, Aspose.HTML for Java obsługuje różne konwersje, w tym HTML → PDF, 
 ### 5. Czy Aspose.HTML for Java jest odpowiedni zarówno dla początkujących, jak i doświadczonych programistów?
 Zdecydowanie! Początkujący mogą zaczynać od prostych przykładów, a zaawansowani użytkownicy mogą wykorzystywać pełne API do skomplikowanych przepływów pracy.
 
-**Dodatkowe Q&A**
+### 6. Czy mogę konwertować wiele stron EPUB na osobne obrazy?
+Tak. Użyj pętli po indeksach stron, dostosuj `options.setPageSetup(pageSetup)` dla każdej strony i wywołuj `Converter.convertEPUB` wielokrotnie.
 
-**Q: Czy mogę konwertować wiele stron EPUB na osobne obrazy?**  
-A: Tak. Użyj pętli po indeksach stron, dostosuj `options.setPageSetup(pageSetup)` dla każdej strony i wywołuj `Converter.convertEPUB` wielokrotnie.
+### 7. Jak zmienić jakość obrazu przy wyjściu JPEG?
+Ustaw `options.setQuality(90)` (wartość 0‑100) przed wywołaniem konwersji.
 
-**Q: Jak zmienić jakość obrazu przy wyjściu JPEG?**  
-A: Ustaw `options.setQuality(90)` (wartość 0‑100) przed wywołaniem konwersji.
-
-**Q: Czy biblioteka obsługuje przezroczyste tła?**  
-A: Dla wyjścia PNG możesz użyć `options.setBackgroundColor(Color.getTransparent())`.
+### 8. Czy biblioteka obsługuje przezroczyste tła?
+Dla wyjścia PNG możesz użyć `options.setBackgroundColor(Color.getTransparent())`.
 
 ## Powiązane tematy, które możesz zbadać
 - **How to convert EPUB to PNG** – przełącz `ImageFormat.Png` i opcjonalnie ustaw przezroczyste tło.  
@@ -155,10 +149,3 @@ Masz pytania lub potrzebujesz pomocy? Skontaktuj się ze społecznością [Aspos
 **Ostatnia aktualizacja:** 2026-03-24  
 **Testowano z:** Aspose.HTML for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

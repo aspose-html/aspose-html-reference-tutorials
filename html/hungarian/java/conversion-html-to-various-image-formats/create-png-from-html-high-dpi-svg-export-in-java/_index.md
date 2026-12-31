@@ -25,10 +25,6 @@ title: PNG készítése HTML‑ből – Nagy DPI‑s SVG export Java‑ban
 url: /hu/java/conversion-html-to-various-image-formats/create-png-from-html-high-dpi-svg-export-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML‑ből – High‑DPI SVG exportálás Java‑ban
 
 Valaha is szükséged volt **create PNG from HTML**-re, de nem tudtad, hogyan tartsd meg a vektor élességét? Nem vagy egyedül. Sok Java fejlesztő akad el, amikor megpróbál egy HTML‑be beágyazott SVG‑t renderelni, és nyomtatásra kész PNG‑t vár.
@@ -120,8 +116,6 @@ Nyisd meg a generált fájlt bármely képnézőben. Egy éles zöld körnek kel
 
 ![High‑DPI PNG generálva HTML‑ből, amely SVG‑t tartalmaz – create png from html példa](/images/highdpi-example.png)
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO érdekében.*
-
 ---
 
 ## Frequently Asked Questions
@@ -201,8 +195,3 @@ Nyugodtan kísérletezz: változtasd meg az SVG alakzatát, cseréld a színeket
 3. **További optimalizálás:** Fedezd fel a `renderOpts.setPageSize()`‑t, hogy a kimeneti méreteket a DPI‑tól függetlenül szabályozd.  
 
 Van még kérdésed a **render svg to png**, **how to export png**, vagy bármilyen más kép‑feldolgozási kihívással kapcsolatban? Írj egy megjegyzést alább, és tartsuk fenn a beszélgetést. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

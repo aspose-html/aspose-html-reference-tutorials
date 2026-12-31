@@ -52,10 +52,6 @@ title: 使用 Aspose 將 HTML 轉換為 PDF – 完整程式設計指南
 url: /zh-hant/python/general/convert-html-to-pdf-with-aspose-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 將 HTML 轉換為 PDF – 完整程式指南
 
 有沒有想過如何 **convert HTML to PDF** 而不遺失頁面中嵌入的圖片？你並不是唯一有此疑問的人。無論你是在開發報表工具、發票產生器，或只是需要可靠的方式來保存網頁內容，將 HTML 轉換成清晰的 PDF 同時提取所有圖片，都是許多開發者面臨的實務問題。
@@ -96,7 +92,7 @@ url: /zh-hant/python/general/convert-html-to-pdf-with-aspose-complete-programmin
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 保持虛擬環境的獨立性；這可避免在之後加入其他 PDF 函式庫時發生版本衝突。
@@ -302,8 +298,3 @@ du -sh YOUR_DIRECTORY/images
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [使用 Aspose.HTML 將 HTML 轉換為 PDF – 完整操作指南](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

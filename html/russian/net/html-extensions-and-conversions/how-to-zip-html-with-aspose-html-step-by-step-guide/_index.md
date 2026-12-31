@@ -24,10 +24,6 @@ title: Как заархивировать HTML с помощью Aspose.HTML �
 url: /ru/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как упаковать HTML в ZIP с помощью Aspose.HTML – пошаговое руководство
 
 Когда‑нибудь задавались вопросом, **как упаковать HTML** файлы без использования командной строки или написания кучи шаблонного кода? Вы не одиноки. Многие разработчики нуждаются в том, чтобы собрать HTML‑страницу вместе с её изображениями, CSS и скриптами, чтобы отправить её в виде единого архива — представьте себе переносимый пакет веб‑страницы, который можно отправить по электронной почте или хранить в облаке.
@@ -157,8 +153,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html` (основной документ)  
 - Все подключённые изображения, CSS‑файлы, JavaScript‑файлы и т.д., сохраняя их иерархию папок.
 
-![пример zip html](https://example.com/placeholder.png "пример zip html")
-
 *Изображение выше иллюстрирует структуру папок внутри созданного ZIP‑архива.*
 
 ---
@@ -202,8 +196,3 @@ Files inside the generated ZIP:
 | **Проблемы с Unicode‑именами файлов** | Не‑ASCII символы кодируются некорректно. | Убедитесь, что проект использует UTF‑8 и задайте `entry.NameEncoding = Encoding.UTF8`. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

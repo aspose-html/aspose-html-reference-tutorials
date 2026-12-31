@@ -24,10 +24,6 @@ title: إنشاء تدفق الذاكرة في C# – دليل كامل مع ع�
 url: /ar/net/rendering-html-documents/create-memory-stream-in-c-full-guide-with-html-rendering-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Memory Stream في C# – دليل كامل مع عرض HTML وتصدير ZIP
 
 هل تساءلت يومًا كيف **تنشئ memory stream** في C# ثم تحول مستند HTML إلى صورة PNG، أو ملف ZIP، أو حتى تغير نمط الخط في الوقت الفعلي؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تمثيل المستند في الذاكرة دون الحاجة إلى التعامل مع نظام الملفات.  
@@ -169,8 +165,6 @@ new ImageRenderer(renderingOptions).Render(htmlDoc, "YOUR_DIRECTORY/out.png");
 
 **ما ستراه:** ملف PNG باسم `out.png` داخل `YOUR_DIRECTORY` يبدو تمامًا كما يعرض المتصفح الـ HTML، مع نمط الخط الغامق‑المائل الذي ضبطناه مسبقًا.
 
-![لقطة شاشة لإخراج إنشاء memory stream](placeholder-image.png "مثال إنشاء memory stream")
-
 *يتضمن نص alt الصورة الكلمة المفتاحية الأساسية لتلبية متطلبات SEO.*
 
 ## أسئلة شائعة ومشكلات محتملة
@@ -273,8 +267,3 @@ class Program
 - **دمج صفحات HTML متعددة** في ZIP واحد للتصدير الجماعي.
 
 لا تتردد في التجربة، وإذا واجهت أي صعوبة اترك تعليقًا. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

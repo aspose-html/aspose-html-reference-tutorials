@@ -41,10 +41,6 @@ title: วิธีเพิ่มคำนำหน้าให้หัวข�
 url: /th/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มคำนำหน้าให้หัวข้อ HTML ด้วย Python – บทเรียนครบถ้วน
 
 การเพิ่มคำนำหน้าให้หัวข้อ HTML ด้วย Python เป็นความต้องการที่พบบ่อยเมื่อคุณดูแลเว็บไซต์ที่มีการอัปเดตบ่อยครั้ง ในคู่มือนี้เราจะอธิบายขั้นตอนการเลือกหลายหัวข้อ, การเปลี่ยนชื่อ HTML, และการบันทึก HTML ที่แก้ไขแล้ว—ทั้งหมดโดยไม่ต้องออกจากโปรแกรมแก้ไขของคุณ  
@@ -257,8 +253,3 @@ for html_path in source_dir.glob("*.html"):
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

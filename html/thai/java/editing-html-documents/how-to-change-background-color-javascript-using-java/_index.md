@@ -35,10 +35,6 @@ title: วิธีเปลี่ยนสีพื้นหลังด้ว�
 url: /th/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนสีพื้นหลังด้วย JavaScript โดยใช้ Java
 
 หากคุณต้องการ **change background color javascript** ในไฟล์ HTML ที่มีอยู่ คุณสามารถทำได้ทั้งหมดจาก Java โดยไม่ต้องเปิดเบราว์เซอร์ tutorial นี้จะแสดงวิธี **load html in java**, รันส่วนย่อย JavaScript เล็ก ๆ แล้ว **modify html with java** เพื่อให้พื้นหลังของหน้าได้รับการอัปเดต  
@@ -237,8 +233,3 @@ Background color changed to 'lightblue' and saved to YOUR_DIRECTORY/js_modified.
 - [รับสไตล์ที่คำนวณแล้วใน Java – ดึงสีพื้นหลังจาก HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [วิธีโหลด HTML, ตั้งค่า DPI ของอุปกรณ์ & อ่านสีพื้นหลัง](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [สร้าง HTML จาก JavaScript ใน Java – คู่มือขั้นตอนเต็ม](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

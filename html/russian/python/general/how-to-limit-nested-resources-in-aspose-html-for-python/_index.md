@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -51,10 +51,6 @@ title: Как ограничить вложенные ресурсы в Aspose.H
 url: /ru/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить вложенные ресурсы в Aspose.HTML для Python
 
 Если вам нужно **ограничить вложенные ресурсы** при загрузке HTML‑документа с помощью Aspose.HTML, это руководство покажет, как это сделать. Контроль глубины обработки ресурсов также **предотвращает бесконечную рекурсию**, когда страница ссылается на себя через CSS, скрипты или изображения.
@@ -71,7 +67,7 @@ url: /ru/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ### Предварительные требования
 
 * Python 3.8 или новее.
-* Aspose.HTML для Python установлен (`pip install aspose-html`).
+* Aspose.HTML для Python установлен (`pip install aspose-html-net`).
 * Локальный HTML‑файл, содержащий несколько уровней связанных ресурсов (например, CSS → @import → другой CSS).
 
 ---
@@ -234,8 +230,3 @@ options.resource_handling_event_handler = lambda sender, args: \
 - [Пользовательский обработчик ресурсов в Aspose HTML – руководство по сохранению в поток](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Как изолировать JavaScript – полное руководство Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Рендеринг HTML в PDF с Aspose.HTML – пошаговое руководство](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Vlastní handler zdrojů v C# – Návod na převod HTML do ZIP
 url: /cs/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní manipulátor zdrojů – Převod HTML do ZIP v C#
 
 Už jste se někdy zamýšleli, jak **vlastním manipulátorem zdrojů** převést surové HTML přímo do souboru ZIP? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují zabalit HTML stránku s jejími prostředky, aniž by zaplnili disk dočasnými soubory. Dobrá zpráva? S Aspose.HTML můžete vše provést v paměti a trik spočívá ve vlastním manipulátoru zdrojů.
@@ -235,10 +231,3 @@ Jste připraveni na další krok? Zkuste vložit CSS a obrázky přímo do HTML,
 --- 
 
 *Obrázek ilustrující tok vlastního manipulátoru zdrojů, který mění HTML na ZIP soubor.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

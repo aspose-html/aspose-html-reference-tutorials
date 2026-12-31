@@ -58,10 +58,6 @@ title: Dapatkan ID Elemen HTML di Python – Panduan Lengkap
 url: /id/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan ID Elemen HTML di Python – Panduan Lengkap
 
 Pernah membutuhkan untuk **get HTML element ID in Python** tetapi tidak yakin cara memuat byte mentah sebagai dokumen? Dalam tutorial ini kami akan menunjukkan cara **convert bytes to HTML**, **retrieve element by ID**, dan **display HTML element** menggunakan library Aspose.HTML.  
@@ -76,7 +72,7 @@ Jika Anda pernah menyalin potongan HTML dari respons API atau file dan bertanya-
 
 **Prasyarat**  
 - Python 3.8+ terpasang di mesin Anda.  
-- Paket `aspose-html` (pasang via `pip install aspose-html`).  
+- Paket `aspose-html` (pasang via `pip install aspose-html-net`).  
 - Pemahaman dasar tentang struktur HTML—tidak rumit, hanya tag dan ID.
 
 Jika Anda nyaman dengan terminal dan dapat menjalankan `pip`, Anda siap. Mari kita mulai.
@@ -254,8 +250,3 @@ Punya potongan HTML rumit yang tidak dapat Anda parse? Tinggalkan komentar di ba
 - [Menambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

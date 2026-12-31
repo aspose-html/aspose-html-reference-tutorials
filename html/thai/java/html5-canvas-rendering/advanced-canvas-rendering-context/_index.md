@@ -84,10 +84,6 @@ url: /th/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดไล่ระดับสีบน Canvas ด้วย Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -231,15 +227,8 @@ A: คุณสามารถรับใบอนุญาตชั่วค�
 **ทดสอบด้วย:** Aspose.HTML for Java (latest release)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [แปลง HTML เป็น PDF ด้วย Java – การกำหนดสภาพแวดล้อมใน Aspose.HTML](/html/java/configuring-environment/)
 - [สร้าง PDF จาก Canvas ด้วย Aspose.HTML for Java](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [วิธีใช้ Aspose.HTML for Java - การเชี่ยวชาญการเรนเดอร์ HTML5 Canvas](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

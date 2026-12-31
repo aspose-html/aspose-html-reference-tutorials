@@ -56,10 +56,6 @@ title: Πώς να μετατρέψετε ένα αρχείο HTML σε PDF στ
 url: /el/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε Αρχείο HTML σε PDF με Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε αρχείο HTML σε PDF** χωρίς να παλεύετε με μια δεκάδα εργαλείων γραμμής εντολών; Δεν είστε μόνοι. Σε πολλά έργα—συστήματα τιμολόγησης, πίνακες ελέγχου αναφορών ή ακόμη και ενημερωτικά δελτία email—θα χρειαστείτε έναν αξιόπιστο τρόπο να μετατρέψετε το markup σε εκτυπώσιμο έγγραφο.  
@@ -87,8 +83,6 @@ url: /el/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-i
 - Ένα αρχείο HTML που θέλετε να μετατρέψετε σε PDF (θα χρησιμοποιήσουμε το `input.html` ως παράδειγμα)  
 
 Αυτό είναι όλο. Αν έχετε αυτά τα τρία στοιχεία, είστε έτοιμοι να ξεκινήσετε.
-
-![Διάγραμμα που δείχνει πώς να μετατρέψετε αρχείο HTML σε PDF με Java](https://example.com/images/convert-html-to-pdf-java.png "Πώς να Μετατρέψετε Αρχείο HTML σε PDF με Java")
 
 *Κείμενο alt εικόνας: Διάγραμμα που δείχνει πώς να μετατρέψετε αρχείο HTML σε PDF με Java*
 
@@ -276,8 +270,3 @@ System.out.println(new String(header, 0, Math.min(header.length, 8))); // prints
 - [Πώς να Μετατρέψετε HTML σε PDF Java – Χρησιμοποιώντας Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Μετατροπή HTML σε PDF Java – Ρύθμιση Περιβάλλοντος στο Aspose.HTML](/html/english/java/configuring-environment/)
 - [Μετατροπή HTML σε PDF σε Java – Οδηγός Βήμα‑Βήμα με Ρυθμίσεις Μεγέθους Σελίδας](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية قراءة CSS في جافا – استخراج الأنماط
 url: /ar/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة CSS في Java – استخراج الأنماط المحسوبة خطوة بخطوة
 
 هل تساءلت يومًا **كيفية قراءة CSS** من ملف HTML أثناء كتابة كود Java؟ ربما تحتاج إلى استخراج لون الخلفية لفقرة مميزة أو أنك تبني محركًا للسمات يتكيف مع الأنماط المعرفة من قبل المستخدم. باختصار، تريد **select element by class**، جلب النمط المحسوب، ثم **extract CSS properties** للمعالجة الإضافية.  
@@ -223,8 +219,3 @@ public class CssExtractionTutorial {
 هل لديك أسئلة أو تريد مشاركة حالة استخدام مميزة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
 
 ![مخطط يوضح كيف يقرأ Java CSS، يختار عنصرًا بالفئة، ويستخرج النمط المحسوب – كيفية قراءة css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,7 @@ weight: 15
 url: /cs/net/rendering-html-documents/render-svg-doc-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderujte SVG Doc jako PNG v .NET pomocí Aspose.HTML
-
 
 V neustále se vyvíjejícím prostředí webového vývoje je pro zajištění úspěchu vašich projektů zásadní mít k dispozici ty správné nástroje. Aspose.HTML for .NET je jedním z takových nástrojů, který může výrazně zjednodušit vaši manipulaci s HTML a úlohy vykreslování. V tomto tutoriálu se ponoříme do světa Aspose.HTML pro .NET, rozebereme jeho klíčové funkce a poskytneme podrobné příklady, které vám pomohou začít.
 
@@ -95,10 +90,3 @@ Doufáme, že tento výukový program byl informativní a že jste nyní připra
 
 5. ### Mohu převést HTML dokumenty do jiných formátů pomocí Aspose.HTML pro .NET?
    Ano, pomocí Aspose.HTML for .NET můžete převádět dokumenty HTML do různých formátů, včetně obrázků, PDF a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

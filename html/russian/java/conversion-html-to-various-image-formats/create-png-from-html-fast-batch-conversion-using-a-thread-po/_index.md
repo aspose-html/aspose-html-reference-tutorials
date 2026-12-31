@@ -25,10 +25,6 @@ title: Создание PNG из HTML – Быстрая пакетная ко
 url: /ru/java/conversion-html-to-various-image-formats/create-png-from-html-fast-batch-conversion-using-a-thread-po/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из HTML – Быстрая пакетная конверсия с использованием пула потоков
 
 Когда‑то вам нужно **создать PNG из HTML**, но процесс кажется чертовски медленным? Вы не одиноки — разработчики часто сталкиваются с проблемой, когда нужно растеризовать десятки страниц. Хорошая новость в том, что с несколькими строками Java и мощной библиотекой Aspose.HTML вы можете **конвертировать HTML в PNG** параллельно, значительно **ускорив конверсию** и **пакетно преобразовать HTML‑файлы** без написания собственного движка обработки изображений.
@@ -230,8 +226,3 @@ Aspose.HTML полностью разрешает относительные URL
 Счастливого кодинга, и пусть ваши конверсии всегда завершаются до того, как ваш кофе остынет! 
 
 ![create png from html illustration](image.png "Diagram showing parallel conversion pipeline for creating PNG from HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

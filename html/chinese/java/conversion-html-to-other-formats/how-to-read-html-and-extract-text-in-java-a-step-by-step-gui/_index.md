@@ -49,10 +49,6 @@ title: 如何在 Java 中读取 HTML 并提取文本——一步一步的指南
 url: /zh/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中读取 HTML 并提取文本 – 步骤指南
 
 如果你需要 **how to read html**（从本地文件读取 HTML），本指南提供完整的解决方案。你将学习如何加载 HTML 文档、提取纯文本，并可选地在细粒度控制下将 HTML 转换为文本。教程结束时，你可以运行示例代码并在控制台看到提取的文本。
@@ -305,8 +301,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [How to Parse HTML in Java – Extract Text from HTML Articles](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Extract text from HTML with Java – Complete Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

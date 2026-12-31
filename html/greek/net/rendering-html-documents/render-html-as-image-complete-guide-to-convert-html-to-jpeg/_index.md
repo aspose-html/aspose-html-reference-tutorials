@@ -24,10 +24,6 @@ title: Απόδοση HTML ως εικόνα – Πλήρης οδηγός γι�
 url: /el/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση HTML ως Εικόνα – Πλήρης Εκπαίδευση C#
 
 Έχετε ποτέ χρειαστεί να **render HTML as image** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν θέλουν να μετατρέψουν ένα απόσπασμα ιστοσελίδας σε JPEG για μικρογραφίες email, PDFs ή πίνακες ελέγχου αναφορών. Τα καλά νέα; Με το Aspose.HTML μπορείτε να **render HTML as image** με λίγες γραμμές κώδικα C#, και επίσης θα μάθετε πώς να **convert HTML to JPEG**, **save HTML as JPG**, και **generate image from HTML document** χωρίς να φύγετε από το IDE.
@@ -217,8 +213,3 @@ using (FileStream fs = new FileStream(outputPath, FileMode.Create))
 Επόμενα βήματα; Δοκιμάστε να αλλάξετε τη μορφή εξόδου σε PNG, πειραματιστείτε με διαφορετικές ρυθμίσεις DPI, ή ενσωματώστε τον κώδικα σε ένα endpoint ASP.NET Core ώστε η web εφαρμογή σας να επιστρέφει προεπισκοπήσεις JPEG άμεσα. Οι δυνατότητες είναι ατελείωτες, και με τις γνώσεις που μόλις αποκτήσατε, είστε έτοιμοι να ξεκινήσετε.
 
 Καλό κώδικα, και εύχομαι οι εικόνες σας να αποδίδουν πάντα καθαρά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

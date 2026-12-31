@@ -22,10 +22,6 @@ title: كيفية تنسيق HTML باستخدام Aspose.Html – تعيين ن
 url: /ar/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنسيق HTML باستخدام Aspose.Html – تعيين نمط الخط في C#
 
 هل تساءلت يومًا **كيف تنسق HTML** برمجيًا دون الحاجة إلى تعديل ملف CSS؟ ربما تكون بصدد بناء محرك تقارير ينتج HTML في الوقت الفعلي، أو تحتاج إلى فرض مظهر وهوية شركة موحدة عبر العشرات من الصفحات المُولدة. في كلتا الحالتين، ستحتاج إلى طريقة موثوقة **لتحميل مستند HTML**، تعديل مظهره، وحفظ النتيجة—كل ذلك من خلال C#.
@@ -150,8 +146,6 @@ htmlDoc.Save(outputPath);
 
 افتح `styled.html` في أي متصفح. يجب أن ترى كل النصوص **عريضة ومائلة** (إلا إذا تم تجاوزها بقواعد CSS أكثر تحديدًا). إذا أضفت قاعدة لـ `h1`، فستظهر العناوين فقط بالنمط المدمج.
 
-![مثال على تنسيق HTML](https://example.com/placeholder.png "مثال على تنسيق HTML")
-
 *يتضمن نص بديل الصورة الكلمة المفتاحية الأساسية لتحسين محركات البحث.*
 
 ---
@@ -246,8 +240,3 @@ defaultStyleSheet.FontFamily = "MyFont";
 لا تتردد في التجربة—ربما تضيف شعار الشركة، تدرج علامة مائية، أو تغير نوع الخط. الاحتمالات لا حصر لها، والـ API يجعل كل ذلك بسيطًا.
 
 هل لديك سؤال أو حالة استخدام مميزة؟ اترك تعليقًا أدناه، ولنستمر في النقاش. styling سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

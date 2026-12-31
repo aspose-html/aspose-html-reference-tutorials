@@ -59,10 +59,6 @@ title: PNG létrehozása HTML‑ből Aspose‑szal – HTML renderelése PNG‑b
 url: /hu/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png létrehozása html‑ből – Teljes C# útmutató Aspose.HTML‑el
 
 Gondolkodtál már azon, hogyan **hozz létre png‑t html‑ből** anélkül, hogy rengeteg parancssori eszközzel kellene bajlódni? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyors képernyőképre van szüksége egy HTML‑darabról – legyen az egy e‑mail bélyegkép, egy jelentés előnézete vagy egy közösségi média kártya. A jó hír? Az Aspose.HTML‑el **render html to png** néhány sor kóddal megvalósítható, és teljesen a .NET ökoszisztémán belül maradsz.
@@ -77,8 +73,6 @@ Ebben az útmutatóban végigvezetünk mindenen, ami a **convert html to image**
 - Írási jogosultság egy mappához, ahová a PNG mentésre kerül
 
 Ennyi—nincs szükség extra binárisokra vagy rendszer‑betűtípusokra, mivel az Aspose saját renderelő motorját csomagolja. Kész? Kezdjünk bele.
-
-![create png from html example](placeholder.png "create png from html example")
 
 ## png létrehozása html‑ből – Lépésről‑lépésre útmutató
 
@@ -223,15 +217,10 @@ class Program
 
         // Step 2: Set rendering options (font, DPI, etc.).
         var renderingOptions =
-
+```
 
 ## Kapcsolódó útmutatók
 
 - [Hogyan használjuk az Aspose‑t HTML PNG‑re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML renderelése PNG‑re Aspose‑szal – Teljes útmutató](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [HTML renderelése PNG‑ként .NET‑ben az Aspose.HTML‑el](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

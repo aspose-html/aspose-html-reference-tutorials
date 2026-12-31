@@ -25,10 +25,6 @@ title: Μάθημα HTML σε PDF – Μετατροπή HTML σε PDF με το
 url: /el/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-aspose-html-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Μετατροπή HTML σε PDF με Aspose.HTML Java
 
 Έχετε ποτέ χρειαστεί έναν **οδηγό html σε pdf** επειδή ένας πελάτης ζήτησε ένα λήψιμο τιμολόγιο, ή θέλατε να αρχειοθετήσετε μια ιστοσελίδα ως PDF; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα πρέπει να **δημιουργούμε pdf από html** άμεσα, και η σωστή υλοποίηση εξοικονομεί χρόνο και προβλήματα αργότερα.  
@@ -229,8 +225,3 @@ pdfOptions.getFontSettings().setFontFolder("path/to/custom/fonts");
 ---
 
 ![Diagram of the html to pdf conversion flow](/images/html-to-pdf-conversion.png "html to pdf tutorial diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

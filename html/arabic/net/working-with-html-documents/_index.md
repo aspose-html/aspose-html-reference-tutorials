@@ -7,12 +7,7 @@ weight: 23
 url: /ar/net/working-with-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع مستندات HTML
-
 
 هل أنت مطور ويب تتطلع إلى التعمق في عالم إنشاء مستندات HTML ومعالجتها باستخدام .NET؟ لا مزيد من البحث! في سلسلة الدروس الشاملة هذه، سنستكشف قوة Aspose.HTML وكيف يمكنها تبسيط مهامك. سواء كنت مبتدئًا أو مطورًا متمرسًا، فستجد رؤى قيمة ونصائح عملية لتعزيز مهاراتك.
 
@@ -66,10 +61,3 @@ url: /ar/net/working-with-html-documents/
 ### [إنشاء معالج موارد مخصص في C# لتحميل HTML](./create-custom-resource-handler-in-c-for-html-loading/)
 ### [كيفية استخدام HtmlSaveOptions في C# مع Aspose.HTML](./how-to-use-htmlsaveoptions-in-c-with-aspose-html/)
 ### [كيفية تحميل مستند HTML من ملف باستخدام Aspose.HTML في C#](./how-to-load-html-document-from-file-with-aspose-html-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

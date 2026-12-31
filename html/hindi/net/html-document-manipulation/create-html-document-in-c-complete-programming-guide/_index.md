@@ -32,10 +32,6 @@ title: C# में HTML दस्तावेज़ बनाएं – पू�
 url: /hi/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में HTML दस्तावेज़ बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **create html document** C# में बनाना पड़ा लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं; कई डेवलपर्स को सर्वर‑साइड पर HTML को मैनीपुलेट करने की कोशिश करते समय यही दिक्कत आती है। इस गाइड में हम देखेंगे कि कैसे **load html string** लोड करें, **get element by id** से एक नोड खोजें, और फिर **set font style** या **modify paragraph style** लागू करें बिना किसी भारी ब्राउज़र इंजन को जोड़े।
@@ -258,8 +254,3 @@ What’s next? Try swapping the inline CSS for a
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [स्टाइल्ड टेक्स्ट के साथ HTML दस्तावेज़ बनाएं और PDF में निर्यात करें – पूर्ण गाइड](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [HTML से PDF बनाएं – C# चरण‑दर‑चरण गाइड](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

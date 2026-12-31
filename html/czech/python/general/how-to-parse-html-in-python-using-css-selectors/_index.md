@@ -32,10 +32,6 @@ title: Jak parsovat HTML v Pythonu pomocí CSS selektorů
 url: /cs/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak parsovat HTML v Pythonu pomocí CSS selektorů
 
 Pokud potřebujete **how to parse html** v Python skriptu, tento návod vám přesně ukáže, jak na to. Naučíte se, jak načíst HTML dokument, jak použít syntaxi selektoru k nalezení elementů a jak extrahovat hypertextové odkazy z html bez psaní vlastního parseru.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nakonfigurovat zpracování HTML zdrojů v Pythonu a načíst HTML dokument](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Jak parsovat HTML v Pythonu – Kompletní průvodce](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [Jak načíst HTML v Pythonu – Krok za krokem průvodce](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

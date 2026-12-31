@@ -52,10 +52,6 @@ title: Word को PNG में परिवर्तित करते सम
 url: /hi/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word को PNG में बदलते समय इमेज की चौड़ाई और ऊँचाई सेट करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **set image width height** कैसे सेट करें जबकि आप **convert Word to PNG** कर रहे हैं? आप अकेले नहीं हैं। कई डेवलपर्स को डिफ़ॉल्ट एक्सपोर्ट से धुंधली तस्वीर या गलत आयाम मिलने पर समस्या आती है, और फिर वे वास्तव में काम करने वाला समाधान खोजने में घंटे बिता देते हैं।
@@ -254,8 +250,3 @@ namespace WordToPngDemo
 - [DOCX को PNG/JPG में बदलते समय एंटीएलियासिंग कैसे सक्षम करें](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – zip आर्काइव बनाएं c# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Aspose का उपयोग करके HTML को PNG में रेंडर कैसे करें – चरण‑दर‑चरण गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

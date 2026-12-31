@@ -20,10 +20,6 @@ title: JavaでHTMLを解析：CSSプロパティを抽出しフォントサイ�
 url: /ja/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLを解析 – CSSプロパティの抽出とフォントサイズ取得の完全ガイド
 
 Ever wondered how to **parse HTML with Java** and pull out the exact styling of an element? You're not the only one. Many developers hit a wall when they need to read a paragraph’s color or its font‑size straight from the markup, especially when the page uses external stylesheets or inline rules.
@@ -246,8 +242,3 @@ A: 各 `HtmlDocument` インスタンスは独立しているため、同じオ�
 ## 結論
 
 **parse HTML with Java** の方法を示す、完全で実行可能な例を順に解説しました、
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

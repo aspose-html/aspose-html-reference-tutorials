@@ -56,10 +56,6 @@ title: Cách Giới Hạn Đệ Quy Trong Xử Lý HTML – Hướng Dẫn Toàn
 url: /vi/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Giới Hạn Đệ Quy Khi Xử Lý HTML – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách giới hạn đệ quy** khi phân tích một tệp HTML khổng lồ chưa? Rất có thể bạn đã gặp lỗi tràn ngăn xếp hoặc script của bạn chỉ đứng yên mãi vì một tài nguyên liên tục kéo thêm các tài nguyên khác. Nói ngắn gọn, độ sâu đệ quy không kiểm soát có thể biến một phép biến đổi đơn giản thành cơn ác mộng.  
@@ -93,7 +89,7 @@ Trước khi bắt đầu, hãy chắc chắn bạn có:
 | Một tệp HTML lớn (`big_document.html`) mà bạn muốn làm sạch | Minh họa giới hạn đệ quy trong thực tế |
 | Quyền ghi vào thư mục đầu ra | Cần thiết cho `doc.save(...)` |
 
-Nếu thiếu bất kỳ mục nào, hãy cài đặt thư viện bằng `pip install aspose.html` (hoặc gói tương ứng) và bạn sẽ sẵn sàng.
+Nếu thiếu bất kỳ mục nào, hãy cài đặt thư viện bằng `pip install aspose-html-net` (hoặc gói tương ứng) và bạn sẽ sẵn sàng.
 
 ---
 
@@ -250,13 +246,7 @@ Có thêm câu hỏi về giới hạn đệ quy, xử lý tài nguyên, hoặc 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

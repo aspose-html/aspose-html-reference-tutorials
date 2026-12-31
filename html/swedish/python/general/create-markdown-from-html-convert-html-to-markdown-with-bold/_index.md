@@ -48,10 +48,6 @@ title: Skapa Markdown från HTML – Konvertera HTML till Markdown med fetstil o
 url: /sv/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Markdown från HTML – Snabbguide för att konvertera HTML till Markdown
 
 Behöver du **skapa markdown från html** snabbt? I den här handledningen lär du dig hur du **konverterar html till markdown** samtidigt som du bevarar fet text, länkar och liststrukturer. Oavsett om du bygger en statisk webbplatsgenerator eller bara behöver en engångskonvertering, så får du stegen nedan gjort utan krångel.
@@ -65,8 +61,6 @@ Vi går igenom ett komplett, körbart exempel med Aspose.Words för Python‑bib
 - Grundläggande förståelse för HTML‑taggar (listor, `<strong>`, `<a>`)
 
 Det är allt—inga extra tjänster, inga krångliga kommandorads‑trick. Klar? Låt oss dyka in.
-
-![Skapa markdown från html arbetsflöde](image-placeholder.png "Diagram som visar skapa markdown från html arbetsflöde")
 
 ## Steg 1: Skapa ett HTML‑dokument från en sträng
 
@@ -251,8 +245,3 @@ Har du fler frågor om att konvertera komplexa HTML‑strukturer? Lämna en komm
 - [Konvertera HTML till Markdown i Aspose.HTML för Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konvertera HTML till Markdown i .NET med Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown till HTML Java – Konvertera med Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

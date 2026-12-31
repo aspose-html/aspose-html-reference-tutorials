@@ -10,10 +10,6 @@ url: /th/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่า Timeout – จัดการ Network Timeout ใน Aspose.HTML สำหรับ Java
 
 ## Introduction
@@ -127,13 +123,6 @@ A: คุณสามารถขอรับลิขสิทธิ์ชั�
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-02-23  
+**ทดสอบด้วย:** Aspose.HTML for Java 23.12  
+**ผู้เขียน:** Aspose  

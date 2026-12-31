@@ -23,10 +23,6 @@ title: HTML renderelése Java-ban – Teljes útmutató az oldal betöltésének
 url: /hu/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése Java‑ban – Teljes útmutató
 
 Volt már szükséged **HTML renderelésére Java‑ban**, de az oldal örökké töltött, mert aszinkron szkriptek futottak? Nem vagy egyedül ebben a helyzetben. A modern oldalak `async/await`‑et, fetch hívásokat és kliens‑oldali sablonkezelést használnak, így egy egyszerű `HttpURLConnection` csak a vázat adja vissza, nem a végleges DOM‑ot, amelyre valójában szükséged van.
@@ -162,8 +158,3 @@ Mi a következő? Például:
 Nyugodtan kísérletezz különböző szelektorokkal, készíts képernyőképeket (`htmlDoc.save("page.png")`), vagy akár saját JavaScript‑et is injektálj a `waitForLoad()` hívása előtt. A lehetőségek olyan végtelenek, mint maga a web.
 
 Van kérdésed vagy furcsa hibába ütköztél? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

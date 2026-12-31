@@ -43,10 +43,6 @@ title: Lấy Kiểu Tính Toán trong Java – Hướng Dẫn Lập Trình Toàn
 url: /vi/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Computed Style Java – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi cách **get computed style java** cho một phần tử cụ thể khi bạn đang phân tích HTML trong một ứng dụng Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi cố gắng đọc các giá trị CSS cuối cùng mà trình duyệt sẽ áp dụng. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải một tài liệu HTML java, truy xuất một phần tử theo id java, và cuối cùng lấy màu nền đã tính toán bằng Aspose.HTML. Khi kết thúc, bạn sẽ có một chương trình sẵn sàng chạy và hiểu rõ lý do mỗi bước quan trọng.
@@ -231,8 +227,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Lưu tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: DOCXからHTMLアーカイブを作成する – ステップバイステ
 url: /ja/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX から HTML アーカイブを作成 – 完全 C# チュートリアル
 
 DOCX から **HTML アーカイブを作成** したいと思ったことはありませんか？ しかし、生成されたファイルを 1 つのパッケージにまとめる方法が分からない…という方は多いです。Web プレビュー機能を実装する場合や、オフラインで使用するためにドキュメントをエクスポートする場合など、Word ファイルを自己完結型の HTML ZIP に変換するのは一般的な要件です。
@@ -179,8 +175,6 @@ styles.css   (auto‑generated stylesheet)
 
 任意のブラウザーで `document.html` を開くと、`input.docx` と同等のビジュアルが忠実に再現されます。画像が欠けていたりリンクが切れていたりすることはなく、アーカイブは完全に自己完結しています。
 
-![DOCX から HTML アーカイブ、ZIP ファイルへのフローを示す図](https://example.com/diagram-create-html-archive-from-docx.png "DOCX から HTML アーカイブを作成するフローダイアグラム")
-
 *画像の代替テキスト: 「DOCX から HTML アーカイブを作成し、Word ドキュメントから ZIP ファイルを生成する方法を示す図」*
 
 ---
@@ -192,8 +186,3 @@ styles.css   (auto‑generated stylesheet)
 このスニペットを Web API、バックグラウンドサービス、デスクトップツールなど、より大規模なアプリケーションに組み込むことができます。次はカスタム CSS の適用やフォント埋め込み、JSON マニフェストの追加など、統合をさらにリッチにする実験に挑戦してみてください。
 
 問題が発生したり、拡張アイデアがあれば下のコメント欄にぜひ書き込んでください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: วิธีแปลง HTML เป็น PNG – คู่มือ C# 
 url: /th/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง html เป็น png – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to render html** ให้เป็นภาพ PNG ที่คมชัดโดยไม่ต้องต่อสู้กับ API กราฟิกระดับต่ำ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการภาพย่อสำหรับพรีวิวอีเมล, ภาพสแนปช็อตสำหรับชุดทดสอบ, หรือทรัพยากรคงที่สำหรับการจำลอง UI, การแปลง HTML เป็น bitmap เป็นเทคนิคที่มีประโยชน์ในเครื่องมือของคุณ  
@@ -211,8 +207,3 @@ class RenderTextWithNewOptions
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเรนเดอร์รายงานหลายหน้า, ทดลองฟอนต์ต่าง ๆ, หรือเปลี่ยนรูปแบบผลลัพธ์เป็น JPEG หรือ BMP รูปแบบเดียวกันนี้ใช้ได้เช่นกัน ทำให้คุณขยายโซลูชันนี้ได้อย่างง่ายดาย  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และให้ภาพหน้าจอของคุณเต็มไปด้วยความคมชัดเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

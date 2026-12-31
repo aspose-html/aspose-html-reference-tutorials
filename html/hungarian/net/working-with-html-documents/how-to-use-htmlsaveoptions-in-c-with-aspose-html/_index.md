@@ -61,10 +61,6 @@ title: Hogyan használjuk a HtmlSaveOptions-t C#-ban az Aspose.HTML segítségé
 url: /hu/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a HtmlSaveOptions-t C#-ban az Aspose.HTML-lel
 
 Ha szabályozni szeretné, hogyan menti az Aspose.HTML a HTML dokumentumot, **a HtmlSaveOptions használatának megtanulása elengedhetetlen**. Ez az útmutató lépésről lépésre bemutatja, hogyan használja a HtmlSaveOptions-t a félkövér és dőlt web‑font stílusok engedélyezéséhez a dokumentum mentésekor.
@@ -306,8 +302,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan mentse el a HTML-t az Aspose.Html – Teljes C# útmutató](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [Hogyan használja az Aspose-t HTML PNG-re rendereléshez C#-ban](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [Hogyan használja az Aspose-t HTML PNG-re rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

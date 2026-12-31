@@ -24,10 +24,6 @@ title: Membuat Dokumen HTML C# – Panduan Langkah demi Langkah
 url: /id/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen HTML C# – Panduan Langkah‑ demi‑Langkah
 
 Pernahkah Anda perlu **membuat dokumen HTML C#** dari awal dan kemudian mengubah tampilan satu paragraf? Anda bukan satu‑satunya. Dalam banyak proyek otomasi web, Anda akan membuat file HTML, mencari tag berdasarkan ID‑nya, dan kemudian menerapkan beberapa gaya—sering kali tebal + miring—tanpa pernah menyentuh browser.  
@@ -183,8 +179,3 @@ Kami baru saja **membuat dokumen HTML C#**, **mendapatkan elemen berdasarkan id*
 Siap untuk langkah selanjutnya? Coba ganti `WebFontStyle` dengan enum lain seperti `Underline` atau gabungkan beberapa gaya secara manual. Atau bereksperimen dengan memuat file HTML eksternal dan menerapkan teknik yang sama pada ratusan elemen. Tidak ada batasan, dan kini Anda memiliki fondasi yang kuat untuk dibangun.
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

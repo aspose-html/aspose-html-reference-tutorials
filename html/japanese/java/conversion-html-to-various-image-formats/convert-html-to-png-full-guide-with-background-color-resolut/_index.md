@@ -21,10 +21,6 @@ title: HTML を PNG に変換 – 背景色と解像度を含む完全ガイド
 url: /ja/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PNG に変換 – 完全プログラミングチュートリアル
 
 HTML を PNG に変換したいが、出力を鮮明に保ち、適切な背景にしたいですか？ Aspose.HTML for Java を使用した HTML から PNG への変換はシンプルで、数行のコードで **画像の背景色を変更**、**透明背景を置き換え**、**出力解像度を設定** することもできます。  
@@ -227,8 +223,3 @@ public class ImageConversionOptions {
 ![HTML を PNG に変換した例の出力](/images/convert-html-to-png.png "HTML から生成された PNG を示すスクリーンショット – convert html to png")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

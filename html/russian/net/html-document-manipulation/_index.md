@@ -7,12 +7,7 @@ weight: 21
 url: /ru/net/html-document-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка HTML-документов
-
 
 Вы готовы использовать весь потенциал манипуляции HTML-документами в .NET Framework? С Aspose.HTML для .NET у вас есть возможность преобразовывать, улучшать и манипулировать HTML-документами, как никогда раньше. Эта статья проведет вас по нашему всеобъемлющему списку учебных пособий, снабдив вас знаниями и инструментами, необходимыми для овладения манипуляцией HTML-документами без особых усилий.
 
@@ -107,10 +102,3 @@ Aspose.HTML для .NET выделяется своей простотой и м
 Узнайте, как создавать HTML-документы в памяти с помощью Aspose.HTML, используя полный пошаговый гид.
 ### [Создание HTML-документа в C# – Полное руководство по программированию](./create-html-document-in-c-complete-programming-guide/)
 Полное руководство по созданию HTML-документов в C# с использованием Aspose.HTML, включая примеры кода и лучшие практики.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

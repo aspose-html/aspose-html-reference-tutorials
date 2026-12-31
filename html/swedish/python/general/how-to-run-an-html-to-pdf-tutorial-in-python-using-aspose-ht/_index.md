@@ -34,10 +34,6 @@ title: Hur man kör en HTML‑till‑PDF‑handledning i Python med Aspose.HTML
 url: /sv/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML till PDF-handledning i Python – snabbguide med Aspose.HTML
 
 Om du behöver en **html to pdf tutorial**, guidar den här artikeln dig genom hela processen. Du kommer att lära dig hur du **generate pdf from html** med Python och Aspose HTML-konverteraren, utan att lämna din IDE.
@@ -59,7 +55,7 @@ Det första steget är att installera det officiella Aspose.HTML-paketet. Det le
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Att köra kommandot ovan lägger till `aspose.html`‑modulen i din Python‑miljö. Efter installationen kan du importera `Converter`‑klassen, som är kärnan i **aspose html converter**.
@@ -205,8 +201,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

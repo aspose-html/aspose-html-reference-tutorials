@@ -23,10 +23,6 @@ title: Java'da HTML'yi PDF'ye Dönüştürme – Tam Rehber
 url: /tr/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML’yi PDF’ye Dönüştürme – Tam Kılavuz
 
 Hiç **html'yi pdf'ye nasıl dönüştüreceğinizi** sonsuz forum dizileri arasında aramaktan sıkıldınız mı? Yalnız değilsiniz. Çoğu geliştirici, bir web sayfasını yazdırılabilir bir PDF’ye dönüştürmenin güvenilir bir yoluna ihtiyaç duyduğunda, özellikle **pdf'ye sayfa numaraları ekleme** ve düzeni koruma isteği olduğunda bir duvara çarpar.  
@@ -41,8 +37,6 @@ Bu öğreticide Aspose.HTML for Java kullanarak tam, çalıştırmaya hazır bir
 - Sevdiğiniz bir IDE (IntelliJ, Eclipse, VS Code – size uygun olanı seçin).  
 
 Hepsi bu. Ek bir derleme aracı, sunucu yok, sadece saf Java ve Aspose kütüphanesi.
-
-![how to convert html to pdf example](placeholder-image.png){alt="html'yi pdf'ye dönüştürme örneği"}
 
 ## Adım 1: HTML Belgesini Yükleyin – **how to convert html to pdf**'nin Temeli
 
@@ -174,8 +168,3 @@ Artık Java ve Aspose.HTML kullanarak **how to convert html to pdf** sorusuna sa
 Kodu çalıştırın, header/footer HTML’ini ayarlayın ve farklı sayfa boyutlarıyla deneyler yapın. Ne kadar çok oynarsanız, Java’da PDF üretimi o kadar rahat hâle gelir.  
 
 Herhangi bir sorunla karşılaştıysanız ya da ek geliştirme fikirleriniz varsa, aşağıya yorum bırakın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

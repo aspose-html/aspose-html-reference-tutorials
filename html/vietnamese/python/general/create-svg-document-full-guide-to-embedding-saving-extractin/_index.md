@@ -48,10 +48,6 @@ title: Tạo tài liệu SVG – Hướng dẫn đầy đủ về nhúng, lưu v
 url: /vi/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu SVG – Hướng dẫn đầy đủ về Nhúng, Lưu & Trích xuất SVG
 
 Bạn đã bao giờ tự hỏi làm sao **tạo tài liệu SVG** một cách lập trình mà không cần mở trình chỉnh sửa đồ họa chưa? Bạn không phải là người duy nhất. Dù bạn cần một logo động cho ứng dụng web hay một biểu đồ nhanh cho báo cáo, việc tạo SVG ngay lập tức có thể tiết kiệm hàng giờ công việc thủ công. Trong hướng dẫn này, chúng ta sẽ đi qua cách tạo tài liệu SVG, nhúng SVG vào trang HTML, lưu file SVG, và cuối cùng là trích xuất SVG ra lại—tất cả đều sử dụng Aspose.HTML cho Python.
@@ -61,7 +57,7 @@ Chúng ta cũng sẽ đề cập tới *lý do* của mỗi bước để bạn 
 ## Các yêu cầu trước
 
 - Python 3.8+ đã được cài đặt  
-- Gói `aspose.html` (`pip install aspose-html`)  
+- Gói `aspose.html` (`pip install aspose-html-net`)  
 - Kiến thức cơ bản về cú pháp SVG (một hình chữ nhật là đủ để bắt đầu)  
 - Một thư mục trống nơi các tệp được tạo sẽ được lưu (thay `YOUR_DIRECTORY` trong mã)
 
@@ -282,8 +278,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Lưu Tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Tạo và Quản lý Tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Cách Chuyển đổi SVG sang XPS với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Учебник по преобразованию HTML в PDF – Конв
 url: /ru/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Преобразование HTML в PDF на Java
 
 Когда‑нибудь задумывались, как преобразовать html в pdf без борьбы с инструментами командной строки или хаками браузера? Вы не одиноки. В этом **html to pdf tutorial** мы покажем вам чистый программный способ превратить любой HTML‑файл в красиво отформатированный PDF с помощью Aspose.HTML for Java.
@@ -78,8 +74,6 @@ url: /ru/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html
 * Простой HTML‑файл, который вы хотите конвертировать (назовём его `sample.html`).  
 
 Вот и всё. Никакого Docker, безголового Chrome, без гимнастики с PDF‑box.
-
-![Скриншот сгенерированного PDF из учебника html to pdf](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
 
 ## Шаг 1 – Добавьте Aspose.HTML в ваш проект
 
@@ -276,18 +270,12 @@ import com.aspose.html.saving.HtmlLoadOptions;
  *   • generate pdf from html
  *   • programmatically create pdf with custom options
  */
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Java에서 URL로부터 HTML 로드하기 – CSS 및 XPath 완전 가이
 url: /ko/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # URL에서 HTML 로드하기 (Java) – CSS 및 XPath 완전 가이드
 
 Java 애플리케이션에서 **URL에서 HTML 로드**하고 전체 웹 크롤러를 작성하지 않고도 특정 링크를 추출해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 다운로드 매니저, 콘텐츠 집계기 등을 만들거나 방문한 페이지가 궁금할 때, 페이지를 가져와 **CSS로 HTML 검색**하고 **XPath 노드 수를 셀** 수 있다면 매우 유용한 스킬이 됩니다.  
@@ -278,8 +274,3 @@ XPath found 3 nodes.
 - [스트림으로 HTML 문서 로드하기 (Aspose.HTML for Java)](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [파일에서 HTML 문서 로드하기 (Aspose.HTML for Java)](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for Java에서 문서 로드 이벤트 처리하기](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: जावा में कस्टम यूज़र एजेंट �
 url: /hi/java/message-handling-networking/set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set custom user agent in Java – Load webpage in sandbox
 
 क्या आपको कभी **Java में कस्टम यूज़र एजेंट सेट** करना पड़ा, लेकिन यह नहीं पता था कि टार्गेट साइट को कैसे यह भरोसा दिलाएँ कि आप मोबाइल ब्राउज़र हैं? आप अकेले नहीं हैं। कई साइटें अलग HTML देती हैं या यहाँ तक कि अनुरोध को ब्लॉक कर देती हैं जब तक कि *User‑Agent* हेडर परिचित न दिखे। अच्छी खबर? Aspose.HTML के साथ आप **कस्टम यूज़र एजेंट सेट** कर सकते हैं, एक सैंडबॉक्स में पेज लोड कर सकते हैं, और DOM के साथ उसी तरह काम कर सकते हैं जैसे वास्तविक डिवाइस ने रेंडर किया हो।
@@ -42,8 +38,6 @@ url: /hi/java/message-handling-networking/set-custom-user-agent-in-java-load-web
 - उदाहरण URL (`https://example.com`) के लिए इंटरनेट एक्सेस
 
 बस इतना ही—कोई अतिरिक्त सर्वर नहीं, कोई हेडलेस ब्राउज़र नहीं, सिर्फ कुछ ही लाइनों का साफ़ Java।
-
-![Set custom user agent example](https://example.com/image.png "set custom user agent in Java sandbox")
 
 ## Step 1: Configure the sandbox – the place where you **set custom user agent**
 
@@ -190,8 +184,3 @@ sandboxOptions.setIgnoreCertificateErrors(true);
 विभिन्न डिवाइस स्ट्रिंग्स, स्क्रीन साइज, या कस्टम हेडर के साथ प्रयोग करने में संकोच न करें। जितना अधिक आप प्रयोग करेंगे, उतना ही समझेंगे कि सर्वर विभिन्न एजेंट्स पर कैसे प्रतिक्रिया देते हैं—वेब ऑटोमेशन, टेस्टिंग, और डेटा एक्सट्रैक्शन के लिए यह एक महत्वपूर्ण कौशल है।
 
 Happy coding, and may your requests always be welcomed!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

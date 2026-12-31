@@ -16,10 +16,6 @@ url: /pt/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter HTML Externo e Manipular Eventos de Carregamento no Aspose.HTML para Java
 
 ## Introdução
@@ -124,13 +120,6 @@ A: Você pode solicitar uma licença temporária visitando a [página de licenç
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última atualização:** 2026-04-23  
+**Testado com:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose

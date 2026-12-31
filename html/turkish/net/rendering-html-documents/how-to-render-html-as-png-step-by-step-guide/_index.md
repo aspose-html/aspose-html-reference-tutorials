@@ -23,10 +23,6 @@ title: HTML'yi PNG Olarak Render Etme – Adım Adım Rehber
 url: /tr/net/rendering-html-documents/how-to-render-html-as-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG Olarak Render Etme – Tam C# Öğreticisi
 
 Hiç **html'yi doğrudan bir resim dosyasına nasıl render edeceğinizi** merak ettiniz mi? Tek başına bir tarayıcı başlatmadan? Yalnız değilsiniz. Birçok geliştirici, web içeriğinden küçük resimler, e‑posta ön izlemeleri ya da PDF'ler oluşturmak istiyor ve en hızlı yol genellikle **html'yi png'ye dönüştürmek** oluyor.  
@@ -231,8 +227,3 @@ Artık Aspose.HTML kullanarak **html'yi PNG dosyasına nasıl render edeceğiniz
 Bir sonraki adıma hazır mısınız? Farklı DPI değerleriyle deneyler yapın, çıktı formatını JPEG (`ImageFormat.Jpeg`) olarak değiştirin ya da PNG'yi doğrudan bir PDF'e Aspose.PDF ile gömün. Her varyasyon, az önce öğrendiğiniz temel prensipler üzerine inşa edilir.
 
 Bu öğreticiyi faydalı bulduysanız, paylaşın, kullanım senaryonuzu yorum olarak bırakın veya görüntü işleme ve belge otomasyonu üzerine diğer kılavuzlarımıza göz atın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Comment utiliser Aspose – Convertir le HTML en Markdown et extraire les
 url: /fr/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose – Convertir du HTML en Markdown et extraire les liens
 
 Vous vous êtes déjà demandé **comment utiliser Aspose** pour transformer une page HTML désordonnée en un fichier Markdown propre ? Vous n'êtes pas le seul. De nombreux développeurs doivent extraire uniquement les liens et les paragraphes d’un document HTML — pensez à récupérer le contenu d’un blog pour une newsletter ou à créer un générateur de site statique. Bonne nouvelle ? Aspose.HTML pour Python rend cela très simple.
@@ -61,7 +57,7 @@ Dans ce tutoriel, nous allons parcourir la conversion d’un fichier HTML en **f
 ## Prérequis
 
 - Python 3.8 ou plus récent  
-- `aspose.html` package (install via `pip install aspose-html`)  
+- `aspose.html` package (install via `pip install aspose-html-net`)  
 - Un fichier HTML d’entrée (`input.html`) que vous souhaitez traiter  
 - Permission d’écriture sur le répertoire de sortie  
 
@@ -72,7 +68,7 @@ Maintenant, mettons les mains à la pâte.
 Tout d’abord, vous avez besoin de la bibliothèque Aspose.HTML. C’est un produit commercial, mais une version d’essai gratuite suffit pour apprendre.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Une fois installé, importez les classes que nous allons utiliser :
@@ -270,8 +266,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir du HTML en Markdown en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Comment convertir du HTML en PDF Java – Utilisation d’Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Comment rendre du HTML en PNG avec Aspose – Guide complet](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

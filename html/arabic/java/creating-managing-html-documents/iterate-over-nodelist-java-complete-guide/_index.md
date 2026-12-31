@@ -23,10 +23,6 @@ title: التكرار على NodeList في Java – دليل كامل
 url: /ar/java/creating-managing-html-documents/iterate-over-nodelist-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التكرار على NodeList Java – دليل شامل
 
 هل تحتاج إلى **التكرار على NodeList Java** لاستخراج عناوين الروابط؟ في هذا الدرس سنرشدك عبر مثال واقعي يحقق ذلك بالضبط. سواءً كنت تبني أداة زاحف، أو سكريبت ترحيل بيانات، أو فقط تحتاج إلى استخراج بعض وسوم الـ anchor، فإن الخطوات أدناه ستحول ملف HTML خام إلى قائمة قيم `href` في ثوانٍ.
@@ -128,8 +124,6 @@ https://example.com/page2
 
 ## Bonus – Visual Summary
 
-![Iterate over NodeList Java diagram showing loading, namespace registration, querySelectorAll, and iteration steps](https://example.com/iterate-nodelist-java.png "Iterate over NodeList Java")
-
 *النص البديل يتضمن الكلمة المفتاحية الأساسية لتلبية تحسين محركات البحث.*
 
 ---
@@ -141,8 +135,3 @@ https://example.com/page2
 ما الخطوة التالية؟ جرّب استبدال المحدد بعناصر أخرى (`x|div`, `x|span[data-id]`) أو صدّر الروابط المجمعة إلى ملف CSV. يمكنك أيضًا تجربة التحميل غير المتزامن إذا كنت تعالج عشرات الملفات بالتوازي.
 
 لا تتردد في ترك تعليق إذا واجهت أي مشكلة، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

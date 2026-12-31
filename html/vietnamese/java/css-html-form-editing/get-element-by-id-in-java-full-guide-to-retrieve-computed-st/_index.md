@@ -26,10 +26,6 @@ title: Lấy phần tử theo ID trong Java – Hướng dẫn đầy đủ đ�
 url: /vi/java/css-html-form-editing/get-element-by-id-in-java-full-guide-to-retrieve-computed-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy phần tử theo id trong Java – Hướng dẫn đầy đủ để lấy các kiểu đã tính toán
 
 Bạn đã bao giờ cần **lấy phần tử theo id** trong Java nhưng không chắc cách lấy các giá trị CSS chính xác mà trình duyệt sẽ hiển thị cuối cùng? Bạn không đơn độc. Trong nhiều dự án tự động hoá web hoặc xử lý HTML, thủ thuật không chỉ là tìm node mà còn là yêu cầu engine render cung cấp các giá trị *đã tính toán*—đặc biệt khi bạn muốn **lấy màu nền java** cho một bài kiểm tra UI động.
@@ -231,8 +227,3 @@ Với mẫu này, bạn có thể lấy font, margin, opacity, hoặc bất kỳ
 Hãy thoải mái thử nghiệm: thay đổi CSS, thêm nhiều ID, hoặc thậm chí phân tích các trang HTML từ xa. API đủ linh hoạt để xử lý hầu hết các kịch bản bạn sẽ gặp trong các ứng dụng Java hiện đại.
 
 Chúc lập trình vui vẻ, và mong các truy vấn style của bạn luôn trả về màu sắc chính xác như mong đợi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

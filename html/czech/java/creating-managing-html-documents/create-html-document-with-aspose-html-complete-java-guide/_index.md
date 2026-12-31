@@ -32,10 +32,6 @@ title: Vytvořte HTML dokument pomocí Aspose.HTML – Kompletní průvodce pro 
 url: /cs/java/creating-managing-html-documents/create-html-document-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu pomocí Aspose.HTML – Kompletní průvodce pro Javu
 
 Už jste se někdy zamýšleli, jak **vytvořit HTML dokument pomocí Aspose.HTML** bez nutnosti používat celý prohlížečový engine? Nejste v tom sami. Mnoho vývojářů v Javě potřebuje lehký způsob, jak generovat nebo upravovat HTML na serverové straně, a Aspose.HTML to dělá překvapivě snadno.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit html dokument v Javě s interním CSS pomocí Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Javu](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Uložit HTML dokument v Aspose.HTML pro Javu](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

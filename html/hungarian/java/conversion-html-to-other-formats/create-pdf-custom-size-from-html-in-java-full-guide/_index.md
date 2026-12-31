@@ -52,10 +52,6 @@ title: Hogyan állítsuk be a PDF oldalméretet HTML PDF-re konvertáláskor Jav
 url: /hu/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a PDF oldalméretet HTML‑ról PDF‑re konvertáláskor Java‑ban
 
 Valaha is szükséged volt **PDF egyedi méretű** fájlok létrehozására egy HTML forrásból, de nem tudtad, hogyan szabályozd a méreteket vagy a kép élességét? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor az alapértelmezett A4 kimenet nem megfelelő a számlasablonjaikhoz vagy marketing szórólapjaikhoz.  
@@ -188,8 +184,6 @@ Fordítsd le az osztályt, futtasd, és nyisd meg a `output.pdf`‑t. Egy **A5�
 ## Vizuális referencia
 Az alábbi gyors képernyőkép a generált PDF‑et (A5 álló) mutatja. Az alt szöveg szándékosan tartalmazza a fő kulcsszót SEO‑célokra.
 
-![Create PDF custom size example](https://example.com/images/create-pdf-custom-size.png "Create PDF custom size example")
-
 ## Összefoglalás: mit értünk el
 **Létrehoztunk egy Java programot, amely HTML‑t PDF‑re konvertál**, kifejezetten **beállítja az egyedi oldalméretet**, és **növeli a DPI‑t** a tisztább kimenetért. A megoldás önálló, csak az Aspose.HTML‑t használja, és bármely Maven‑alapú projektbe beilleszthető.
 
@@ -230,11 +224,3 @@ A: Egy kereskedelmi Aspose.HTML licenc szükséges a termeléshez; fejlesztéshe
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert Canvas to PDF with Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

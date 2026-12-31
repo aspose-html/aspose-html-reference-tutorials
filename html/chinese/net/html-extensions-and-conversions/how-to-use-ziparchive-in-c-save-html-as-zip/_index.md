@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 ZipArchive – 将 HTML 保存为 ZIP
 url: /zh/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 ZipArchive – 将 HTML 保存为 ZIP
 
 是否曾想过在需要将 HTML 页面连同图片、CSS 和字体一起打包时，如何在 C# 中使用 ZipArchive？你并不是唯一有此需求的人。在许多 Web‑to‑Desktop 场景中，最简单的方式就是把整个页面打包成 ZIP 文件。
@@ -246,8 +242,3 @@ class Program
 现在，你可以将此模式集成到 Web‑to‑Desktop 导出器、离线文档生成器或任何需要将 HTML 页面及其资产打包的场景中。
 
 想进一步扩展？尝试将多个 HTML 页面压缩到同一个归档，或添加一个列出所有条目的清单文件。你甚至可以探索对 ZIP 进行加密的实现。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

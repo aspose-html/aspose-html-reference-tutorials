@@ -23,10 +23,6 @@ title: Nastavte velikost stránky PDF v C# – Převod HTML na PDF
 url: /cs/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte velikost stránky PDF v C# – Převod HTML na PDF
 
 Už jste někdy potřebovali **nastavit velikost stránky PDF** při *převodu HTML na PDF* a přemýšleli, proč výstup vypadá posunutý? Nejste v tom sami. V tomto tutoriálu vám ukážeme, jak **nastavit velikost stránky PDF** pomocí Aspose.HTML, uložit HTML jako PDF a dokonce vygenerovat PDF formátu A4 s ostrým textovým hintováním.
@@ -180,8 +176,6 @@ Jedná se o kompaktní způsob, jak **c# html to pdf**, aniž byste pokaždé p�
 
 ![Diagram ukazující, jak HTML obsah proudí do Aspose.HTML, je vykreslen s TextOptions a nakonec uložen jako PDF se specifikovanou velikostí stránky](/images/set-pdf-page-size-diagram.png)
 
-*Image alt text includes the primary keyword to help SEO.*
-
 ## Závěr
 
 Prošli jsme celý proces, jak **nastavit velikost stránky PDF** při **konverzi HTML na PDF** pomocí Aspose.HTML v C#. Naučili jste se, jak **uložit HTML jako PDF**, povolit textové hintování pro ostřejší výstup a **vygenerovat PDF formátu A4** s přesnými rozměry. Znovupoužitelná metoda pomocníka ukazuje čistý způsob, jak provádět **c# html to pdf** konverze napříč projekty.
@@ -189,8 +183,3 @@ Prošli jsme celý proces, jak **nastavit velikost stránky PDF** při **konverz
 Co dál? Zkuste nahradit rozměry A4 vlastní velikostí účtenky, experimentujte s různými `TextOptions` (např. `FontEmbeddingMode`) nebo spojte více HTML fragmentů do vícestránkového PDF. Knihovna je flexibilní – tak neváhejte posouvat hranice.
 
 Pokud vám tento průvodce přišel užitečný, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegy nebo zanechte komentář s vlastními tipy. Šťastné programování a užívejte si ty perfektně velké PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

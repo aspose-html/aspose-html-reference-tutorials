@@ -49,10 +49,6 @@ title: 从 HTML 创建 Markdown – 完整的 Python 指南（含图片）
 url: /zh/python/general/create-markdown-from-html-full-python-guide-with-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 Markdown – 完整 Python 指南（含图片）
 
 是否曾经需要 **create markdown from html**，却不确定如何保留图片？你并不是唯一的遇到这种情况的人。无论是迁移博客、构建静态站点生成器，还是仅仅需要一份干净的复制粘贴文档，将 HTML 转换为 Markdown 并保留资源都可能像在玩火把一样困难。
@@ -81,7 +77,7 @@ url: /zh/python/general/create-markdown-from-html-full-python-guide-with-images/
 - 包含待转换 HTML 的文件夹。  
 - 对 Python 的 import 机制有基本了解。
 
-如果上述任意一点不熟悉，请先暂停，使用 PyPI 安装库 (`pip install aspose-html`) 并从 Aspose 官网获取试用密钥。准备好后，继续下面的步骤。
+如果上述任意一点不熟悉，请先暂停，使用 PyPI 安装库 (`pip install aspose-html-net`) 并从 Aspose 官网获取试用密钥。准备好后，继续下面的步骤。
 
 ---
 
@@ -90,7 +86,7 @@ url: /zh/python/general/create-markdown-from-html-full-python-guide-with-images/
 在能够 **convert html with images** 之前，需要确保库已在你的环境中。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 安装完成后，创建一个小项目文件夹：
@@ -312,8 +308,3 @@ if __name__ == "__main__":
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

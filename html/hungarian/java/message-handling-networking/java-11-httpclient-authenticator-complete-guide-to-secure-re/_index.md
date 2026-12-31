@@ -25,10 +25,6 @@ title: java 11 httpclient authenticator – A biztonságos kérések teljes útm
 url: /hu/java/message-handling-networking/java-11-httpclient-authenticator-complete-guide-to-secure-re/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 11 httpclient authenticator – Teljes útmutató a biztonságos kérésekhez
 
 Valaha szükséged volt egy **java 11 httpclient authenticator**-ra, hogy adatot nyerj ki egy védett API-ból? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy egyszerű GET kérés 401‑re válik, mert a szerver Basic Auth‑ot vár. Ebben az útmutatóban megmutatjuk, hogyan **how to set basic auth java**-t a modern `HttpClient` segítségével, amely a Java 11‑gyel együtt érkezik, és összekapcsoljuk az Aspose.HTML‑lel, hogy könnyedén betölthess távoli HTML dokumentumokat.
@@ -221,8 +217,3 @@ Innen tovább:
 - Implementálj token frissítési logikát OAuth‑val védett végpontokhoz.
 
 Próbáld ki, módosítsd a hitelesítő adatokat, és nézd meg, milyen könnyedén tud a Java 11 kódod kommunikálni a védett szolgáltatásokkal. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Автоматическое освобождение блокировк�
 url: /ru/java/editing-html-documents/automatic-lock-release-in-java-thread-safe-html-editing-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическое освобождение блокировки в Java – Руководство по потокобезопасному редактированию HTML
 
 Когда‑нибудь вам нужен был **автоматический выпуск блокировки**, пока вы работаете с несколькими потоками, которые обращаются к одному и тому же HTML‑файлу? Это распространённая проблема — ваш код легко может «наступить себе на пятки», вызывая повреждённую разметку или случайные исключения. В этом руководстве мы покажем, как загрузить HTML‑документ в Java, создать HTML‑элемент в Java и безопасно добавить абзац в HTML, всё это при **run multiple threads java** без ручного снятия блокировки.
@@ -197,8 +193,3 @@ new Thread(imageTask, "ImgThread").start();
 - Исследуйте API манипуляции CSS в Aspose.HTML, чтобы стилизовать только что добавленные абзацы.
 
 Не стесняйтесь оставлять комментарии, если столкнётесь с проблемами, или делиться тем, как вы адаптировали этот шаблон в своих проектах. Приятного многопоточного программирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

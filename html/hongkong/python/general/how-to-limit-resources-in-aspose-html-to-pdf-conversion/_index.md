@@ -58,10 +58,6 @@ title: 如何在 Aspose HTML 轉 PDF 轉換時限制資源
 url: /zh-hant/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose HTML 轉 PDF 時限制資源
 
 有沒有想過 **如何限制資源**，在使用 Aspose 轉換 HTML 為 PDF 時？你並不孤單——許多開發者在面對複雜頁面不斷載入樣式、腳本或圖片時，會遇到轉換卡住或記憶體耗盡的問題。好消息是，你可以告訴 Aspose 只追蹤外部資源的深度，讓整個過程既快速又可預測。
@@ -76,7 +72,7 @@ url: /zh-hant/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conver
 
 - 已安裝 Python 3.8+（程式碼使用官方的 Aspose.HTML for Python 套件）。
 - Aspose.HTML for Python 授權或有效的評估金鑰。
-- 已安裝 `aspose-html` 套件（`pip install aspose-html`）。
+- 已安裝 `aspose-html` 套件（`pip install aspose-html-net`）。
 - 一個範例 HTML 檔案（`complex_page.html`），其中引用了外部 CSS/JS/圖片——這類檔案通常會導致深層資源遞迴。
 
 就這些——不需要大型框架，也不需要 Docker。只要純粹的 Python 與 Aspose。
@@ -86,7 +82,7 @@ url: /zh-hant/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conver
 首先，從 PyPI 取得套件。打開終端機並執行：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 使用虛擬環境（`python -m venv venv`）可以讓專案的相依性保持整潔。
@@ -230,8 +226,6 @@ else:
 
 遇到仍然異常的 HTML 頁面嗎？在下方留言，我們一起排除問題。祝你轉換順利！
 
-![Diagram illustrating how to limit resources during Aspose HTML to PDF conversion](https://example.com/limit-resources-diagram.png "如何限制資源")
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧密切相關，能幫助你進一步掌握 API 功能，並在自己的專案中探索其他實作方式。
@@ -239,8 +233,3 @@ else:
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

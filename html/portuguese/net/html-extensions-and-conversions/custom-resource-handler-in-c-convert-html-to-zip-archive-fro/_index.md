@@ -27,15 +27,6 @@ title: Manipulador de Recurso Personalizado em C# – Converter HTML para Arquiv
 url: /pt/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulador de Recurso Personalizado – Converter HTML em Arquivo ZIP a partir da Memória
 
 Já precisou de um **custom resource handler** para capturar cada imagem, arquivo CSS ou script que uma página HTML carrega, e então compactar tudo sem tocar no disco? Você não está sozinho. Em muitos cenários de automação web ou de modelagem de e‑mail, você quer a página inteira empacotada como um único pacote portátil, e prefere manter tudo na RAM para velocidade e segurança.
@@ -272,8 +263,3 @@ Experimente — troque `YOUR_DIRECTORY/input.html` por qualquer página que dese
 ---
 
 *Pronto para evoluir?* Em seguida, explore como **convert HTML to PDF** usando Aspose.HTML, ou experimente criptografar o ZIP para maior segurança. O céu é o limite quando você domina streaming em memória no C#. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

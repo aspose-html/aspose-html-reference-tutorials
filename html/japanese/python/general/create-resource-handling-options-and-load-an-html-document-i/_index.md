@@ -48,10 +48,6 @@ title: リソース処理オプションを作成し、PythonでHTMLドキュメ
 url: /ja/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLドキュメントをロードし、リソース処理オプションを作成する
 
 HTMLインポート用に **リソース処理オプションを作成** する必要がある場合、このガイドが具体的な手順を示します。規模の小さいページでも、外部アセットを多数取得する *大きなHTMLページ* でも、以下の手順に従うことで深さを制御し、循環参照を回避し、メモリ使用量を予測可能に保つことができます。
@@ -63,7 +59,7 @@ HTMLインポート用に **リソース処理オプションを作成** する�
 開始する前に、以下が揃っていることを確認してください。
 
 - Python 3.8 以上がインストールされていること。  
-- `aspose-html` パッケージ（`pip install aspose-html` でインストール）。  
+- `aspose-html` パッケージ（`pip install aspose-html-net` でインストール）。  
 - テストしたいローカルHTMLファイル（例: `big_page.html`）。  
 - Python と HTML のリソース読み込みに関する基本的な知識。
 
@@ -225,8 +221,3 @@ Fetched 8 external resources (max depth = 3).
 - [HTMLのレンダリング方法 – カスタムリソースハンドラ付き完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [Aspose.HTML を使用した .NET の URL から HTML をロードする方法](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Aspose.HTML を使用した .NET のリモートサーバーから HTML をロードする方法](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

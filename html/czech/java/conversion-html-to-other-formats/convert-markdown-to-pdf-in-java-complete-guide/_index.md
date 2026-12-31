@@ -25,10 +25,6 @@ title: Převod Markdownu do PDF v Javě – Kompletní průvodce
 url: /cs/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Markdownu na PDF v Javě – Kompletní průvodce
 
 Potřebujete **převést markdown na pdf** v Javě? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když chtějí distribuovat pěkně naformátovanou dokumentaci nebo zprávy přímo ze zdrojových souborů.  
@@ -205,8 +201,6 @@ Pokud již máte HTML stránku (např. vygenerovanou webovou službou) a jen pot
 
 ## Vizualizace  
 
-![Diagram toku ukazující pipeline převodu markdown na pdf – soubor markdown → řetězec HTML → soubor PDF](https://example.com/markdown-to-pdf-flow.png)
-
 *Alt text:* **convert markdown to pdf** diagram toku procesu
 
 *(Obrázek je ilustrativní; pokud publikujete, nahraďte URL skutečným diagramem.)*
@@ -240,8 +234,3 @@ S několika řádky kódu můžete také **html to pdf java**, **generate pdf fr
 - **Prozkoumat alternativní knihovny** – pokud je licencování problém, podívejte se na OpenPDF + flexmark‑java (i když budete potřebovat dva samostatné kroky).
 
 Klidně experimentujte a dejte nám vědět, které úpravy vám nejvíce pomohly. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

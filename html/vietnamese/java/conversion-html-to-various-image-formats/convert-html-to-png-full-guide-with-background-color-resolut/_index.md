@@ -25,10 +25,6 @@ title: Chuyển đổi HTML sang PNG – Hướng dẫn chi tiết về màu n�
 url: /vi/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PNG – Hướng dẫn lập trình đầy đủ
 
 Cần **chuyển đổi HTML sang PNG** nhưng vẫn muốn đầu ra sắc nét và có nền đúng? Chuyển đổi HTML sang PNG với Aspose.HTML cho Java rất đơn giản, và bạn cũng có thể **thay đổi màu nền của hình ảnh**, **thay thế nền trong suốt**, và **đặt độ phân giải đầu ra** chỉ trong vài dòng mã.  
@@ -231,8 +227,3 @@ Hãy thoải mái thử nghiệm, phá vỡ, và quay lại hướng dẫn này 
 ![Ví dụ đầu ra PNG chuyển đổi HTML](/images/convert-html-to-png.png "Ảnh chụp màn hình hiển thị PNG được tạo từ HTML – chuyển đổi html sang png")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

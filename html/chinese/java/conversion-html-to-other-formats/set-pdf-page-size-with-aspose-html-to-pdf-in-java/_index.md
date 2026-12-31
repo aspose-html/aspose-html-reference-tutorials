@@ -22,10 +22,6 @@ title: 在 Java 中使用 Aspose HTML 转 PDF 设置 PDF 页面大小
 url: /zh/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose HTML 转 PDF 在 Java 中设置 PDF 页面大小
 
 有没有在将网页转换为可打印的 PDF 时需要**设置 PDF 页面大小**？你并不是唯一遇到这种情况的人。许多开发者在默认页面尺寸与报告布局不匹配时会卡住，尤其是在使用 Aspose HTML to PDF 时。
@@ -173,8 +169,3 @@ Conversion finished with custom settings.
 我们已经完整演示了在 Java 中进行 **set pdf page size** 的 **aspose html to pdf** 转换方案。通过配置 `ConversionContext`、启用 JavaScript、选择 *print* 媒体类型并开启压缩，你可以可靠地**从 URL 生成 PDF**，并应对所有典型的 **convert html to pdf java** 挑战。
 
 现在你已经拥有坚实的基础——可以调整页面尺寸、替换源 URL，或将代码嵌入更大的批处理流水线。祝编码愉快，愿你的 PDF 始终如你所愿完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

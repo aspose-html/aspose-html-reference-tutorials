@@ -51,10 +51,6 @@ title: Convertir HTML en PNG – Guide complet pour exporter les pages web en im
 url: /fr/python/general/convert-html-to-png-complete-guide-for-exporting-web-pages-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PNG – Guide complet pour exporter des pages Web en images
 
 Vous avez déjà eu besoin de **convertir HTML en PNG** sans savoir quelle bibliothèque choisir, sans des millions de dépendances ? Vous n'êtes pas seul. Que vous construisiez un service de miniatures, que vous génériez des reçus à partir de pages web, ou que vous ayez simplement besoin d’une capture d’écran rapide pour de la documentation, maîtriser la **conversion HTML en image** est une compétence pratique dans la boîte à outils de tout développeur.
@@ -201,17 +197,10 @@ Prêt pour le prochain défi ? Essayez de remplacer `ImageFormat.PNG` par `Ima
 
 Bon codage, et que vos captures d’écran soient toujours pixel‑perfect !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [HTML to PNG Java - Convert HTML to PNG with Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

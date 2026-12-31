@@ -24,10 +24,6 @@ title: Comment compresser du HTML avec Aspose HTML – Guide complet
 url: /fr/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment zipper du HTML avec Aspose HTML – Guide complet
 
 Vous avez déjà eu besoin de **zipper du HTML** avec chaque image, fichier CSS et script qu’il référence ? Peut-être que vous créez un paquet de téléchargement pour un système d’aide hors ligne, ou que vous souhaitez simplement livrer un site statique sous forme d’un seul fichier. Dans tous les cas, apprendre **comment zipper du HTML** est une compétence pratique dans la boîte à outils d’un développeur .NET.
@@ -226,8 +222,3 @@ Nous venons de démontrer **comment zipper du HTML** en utilisant Aspose.HTML, u
 Vous pouvez maintenant créer en toute confiance des packages zip pour des sites statiques, exporter des bundles de documentation, ou même automatiser des sauvegardes hors ligne—tout cela avec seulement quelques lignes de C#.
 
 Vous avez une variante à partager ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

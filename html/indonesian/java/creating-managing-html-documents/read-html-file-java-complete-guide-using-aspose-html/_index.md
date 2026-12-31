@@ -49,10 +49,6 @@ title: Membaca File HTML Java – Panduan Lengkap Menggunakan Aspose.HTML
 url: /id/java/creating-managing-html-documents/read-html-file-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca File HTML Java – Panduan Lengkap Menggunakan Aspose.HTML
 
 Pernah bertanya-tanya bagaimana cara **read HTML file Java** dan mengambil tautan tertentu tanpa menulis parser khusus? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti perayap web, alat SEO, atau pengujian otomatis—kemampuan memuat dokumen HTML dan menanyakan elemennya adalah kebutuhan harian.  
@@ -266,8 +262,6 @@ Jika Anda memiliki anggaran ketat, pustaka open‑source **JSoup** juga dapat me
 
 ## 🎨 Ikhtisar Visual
 
-![Read HTML file Java – Diagram ekstraksi DOM](https://example.com/images/read-html-java-diagram.png "Read HTML file Java – alur langkah demi langkah")
-
 *Teks Alt:* **read html file java** diagram alur yang menunjukkan langkah memuat, menanyakan, dan mengekstrak atribut.
 
 ---
@@ -287,8 +281,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Pemuat File Lanjutan untuk Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

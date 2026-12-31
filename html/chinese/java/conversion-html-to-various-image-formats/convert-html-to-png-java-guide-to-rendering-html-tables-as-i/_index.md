@@ -22,10 +22,6 @@ title: 将 HTML 转换为 PNG – Java 渲染 HTML 表格为图像的指南
 url: /zh/java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to png – Java guide to rendering HTML tables as images
 
 是否曾经需要 **convert html to png**，却不知从何入手？你并不孤单。许多开发者在将动态 HTML 片段——尤其是使用 JavaScript 构建的——转换为静态图片时会卡住。本文将通过一个完整、可运行的示例，演示如何使用 Aspose.HTML for Java 将一个小型 HTML 页面、通过 JavaScript 填充表格，最终渲染为 PNG 文件。
@@ -174,8 +170,6 @@ public class JsDomManipulation {
 
 打开 `table.png`，你应该看到类似下图的内容：
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 该图片展示了一个 5 行表格，行标签为 “Row 1 – Odd” … “Row 5 – Odd”，并带有细边框和内边距。
 
 ## Common pitfalls and how to avoid them
@@ -198,8 +192,3 @@ public class JsDomManipulation {
 现在，你已经掌握了使用纯 Java **convert html to png** 的完整、可投入生产的方案。教程涵盖了从创建空 HTML 文档、编写标记、**populate html table javascript**、配置 **render html to png** 选项，到最终执行转换的全部步骤。
 
 尽情尝试吧：可以尝试更大的表格、不同的 CSS 主题，甚至嵌入 SVG 图形。当你准备好后，进一步探索 Aspose.HTML 的其他功能，如 PDF 转换或 HTML‑to‑DOCX。祝编码愉快，愿你的截图始终像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

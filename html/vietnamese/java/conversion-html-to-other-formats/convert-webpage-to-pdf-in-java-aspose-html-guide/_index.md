@@ -72,10 +72,6 @@ title: Chuyển đổi trang web sang PDF trong Java – Hướng dẫn Aspose H
 url: /vi/java/conversion-html-to-other-formats/convert-webpage-to-pdf-in-java-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Trang Web Sang PDF trong Java – Hướng Dẫn Aspose HTML
 
 Bạn đã bao giờ cần **chuyển đổi trang web sang PDF** nhưng không chắc thư viện nào sẽ cho phép kiểm soát chi tiết? Bạn không cô đơn. Trong hệ sinh thái Java, Aspose.HTML giúp công việc trở nên dễ dàng, cho phép bạn chỉ định kích thước trang, hướng, lề và thậm chí độ phân giải raster — tất cả chỉ với vài dòng mã.
@@ -97,7 +93,7 @@ Chúng ta sẽ tạo một lớp Java nhỏ, tải `https://example.com`, áp d�
 
 ## Thực Hiện Bước‑Theo‑Bước
 
-Dưới đây chúng tôi chia giải pháp thành các bước logic. Mỗi bước được bọc trong một tiêu đề H2, và ít nhất một H2 chứa **từ khóa chính** để đáp ứng SEO.
+Dưới đây chúng tôi chia giải pháp thành các bước logic.
 
 ### 1. Thiết Lập Dự Án và Thêm Phụ Thuộc Aspose.HTML
 
@@ -256,14 +252,8 @@ Tiếp theo, hãy khám phá các tính năng nâng cao của **aspose html pdf 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

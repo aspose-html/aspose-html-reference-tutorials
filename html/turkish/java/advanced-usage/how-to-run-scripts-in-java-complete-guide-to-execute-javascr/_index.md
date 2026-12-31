@@ -71,10 +71,6 @@ title: Betikleri nasıl çalıştırılır – JavaScript çalıştırma ve veri
 url: /tr/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betikleri Çalıştırma – JavaScript'i Yürütme ve Veri Çıkarma
 
 Düz bir Java uygulamasından bir HTML sayfasına gömülü **betikleri çalıştırma** ihtiyacınız varsa, doğru yerdesiniz. Birçok web kazıma veya otomasyon senaryosu, verilerin yalnızca sayfanın JavaScript'i çalıştıktan sonra ortaya çıkması nedeniyle başarısız olur. Bu öğreticide, Aspose.HTML for Java kullanarak **betikleri çalıştırma**, ardından **id ile öğe alma** ve son olarak **iç metni çıkarma** konusunda eksiksiz, üretim‑hazır bir yöntem öğreneceksiniz. Ayrıca **başka ortamlarda javascript yürütme** ve **java içinde javascript çalıştırma**'nın başsız otomasyon için neden bir oyun değiştirici olabileceğine de değineceğiz.
@@ -345,10 +341,3 @@ Artık **betikleri nasıl çalıştıracağınız**, ID ile öğeleri alacağın
 - [Java'da Betik Yürütmeyi Etkinleştirme – Tam Aspose Html Rehberi](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java'da Javascript Yürütme – Tam Aspose Html Rehberi](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Aspose Html for Java ile HTML'de Javascript Çalıştırma – Tam Rehber](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Пользовательский обработчик ресурсов �
 url: /ru/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # пользовательский обработчик ресурсов – Convert Webpage to ZIP in C#
 
 Когда‑нибудь вам нужен был **custom resource handler** для получения живой страницы и сохранения всех ресурсов в один ZIP‑файл? Да, это ситуация, с которой сталкивается многие из нас, когда нужно заархивировать маркетинговую посадочную страницу или отправить офлайн‑копию справочной статьи. Хорошая новость? С Aspose.HTML вы можете **convert URL to zip** всего за несколько строк C# — без внешних инструментов, без ручного создания zip‑архива.
@@ -273,8 +269,3 @@ class Program
 ## Итоги
 
 Мы только что показали, как **custom resource handler** может превратить любой живой URL в аккуратный ZIP‑пакет — по сути утилиту **download webpage zip**, построенную всего несколькими строками C#. Подход является
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

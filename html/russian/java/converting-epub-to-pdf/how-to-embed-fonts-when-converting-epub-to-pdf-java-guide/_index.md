@@ -25,10 +25,6 @@ title: Как внедрить шрифты при конвертации EPUB �
 url: /ru/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты при конвертации EPUB в PDF – руководство для Java
 
 Когда‑нибудь задавались вопросом **как встраивать шрифты**, если нужно превратить файл EPUB в отшлифованный PDF? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда полученный PDF выглядит как набор шрифтов по умолчанию системы, а не как красивая типографика оригинального электронного издания.  
@@ -185,8 +181,6 @@ public class ConvertEpubToPdf {
 
 ## Визуальное резюме
 
-![Диаграмма, иллюстрирующая встраивание шрифтов при конвертации EPUB в PDF](https://example.com/diagram-embed-fonts.png "Как встраивать шрифты")
-
 *На изображении показан поток: EPUB → HTMLDocument → PdfSaveOptions (встраивание шрифтов + поля) → Converter → PDF.*
 
 ---
@@ -202,8 +196,3 @@ public class ConvertEpubToPdf {
 - Эксперименты с различными значениями полей для подгонки под конкретные размеры страниц (`set pdf margins` под целевой принтер).  
 
 Не стесняйтесь менять код, пробовать разные шрифты или комбинировать это с другими возможностями Aspose, такими как шифрование PDF. Приятного кодинга, и пусть ваши PDF всегда сохраняют идеальную типографику!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

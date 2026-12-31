@@ -23,10 +23,6 @@ title: 'Java multithreading tutoriál: Paralelní spouštění úloh s fixním p
 url: /cs/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java multithreading tutorial – Jednoduché paralelní provádění
 
 Už jste se někdy zamysleli, jak **run tasks parallel** v Javě provést, aniž byste se topili v nízkoúrovňové správě vláken? V tomto **java multithreading tutorial** vás provedeme přesně tímto: použitím **fixed thread pool java**, výpisem jména každého vlákna a čistým **shutdown executorservice**, když je práce hotová.  
@@ -38,8 +34,6 @@ Provedeme vše, co potřebujete – žádná externí dokumentace, jen čistý J
 > **Prerequisites**: Java 8+ (balíček `java.util.concurrent` je stabilní už roky), IDE nebo jednoduchý příkazový řádek `javac`/`java` a základní pochopení OOP. Žádné další knihovny nejsou potřeba kromě Aspose HTML for Java jar, který již máte.
 
 ---
-
-![diagram java multithreading tutorial ukazující napájení úloh thread poolem](https://example.com/images/java-multithreading-tutorial.png "diagram java multithreading tutorial")
 
 ## java multithreading tutorial – Nastavení Fixed Thread Pool
 
@@ -139,8 +133,3 @@ Nyní máte solidní **java multithreading tutorial**, který ukazuje, jak **run
 Co dál? Zkuste nahradit `HTMLDocument` vlastním HTTP klientem, experimentujte s různými velikostmi poolu nebo integrujte `CompletionService` pro sběr výsledků, jakmile jsou hotové. Můžete také prozkoumat `java.util.concurrent.Flow` pro reaktivní proudy, pokud potřebujete řízení zpětného tlaku nad rámec jednoduché fronty.
 
 Šťastné programování a pamatujte: se správnou strategií thread‑poolu se souběžnost stane *piece of cake*, nikoli zdrojem chyb. Pokud máte otázky, neváhejte zanechat komentář – vždy rád povídám o Java concurrency!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

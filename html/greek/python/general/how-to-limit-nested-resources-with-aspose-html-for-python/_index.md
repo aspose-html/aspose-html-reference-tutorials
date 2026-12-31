@@ -36,10 +36,6 @@ title: Πώς να περιορίσετε τους ένθετους πόρους
 url: /el/python/general/how-to-limit-nested-resources-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να περιορίσετε τους ένθετους πόρους με Aspose.HTML για Python
 
 Αν χρειάζεστε να **περιορίσετε τους ένθετους πόρους** κατά τη φόρτωση μιας μεγάλης σελίδας HTML, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για να σταματήσετε την βαθιά επανάληψη χρησιμοποιώντας το Aspose.HTML για Python. Με τη διαμόρφωση του `ResourceHandlingOptions` μπορείτε να αποτρέψετε τον parser από το να κυνηγά ατελείωτα frames, iframes ή εισαγωγές CSS που διαφορετικά θα εξαντλούσαν τη μνήμη.
@@ -51,7 +47,7 @@ url: /el/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Πριν ξεκινήσετε, βεβαιωθείτε ότι έχετε:
 
 * Εγκατεστημένη Python 3.8 ή νεότερη.
-* Το πακέτο **Aspose.HTML for Python via .NET** (`aspose.html`) εγκατεστημένο (`pip install aspose-html`).
+* Το πακέτο **Aspose.HTML for Python via .NET** (`aspose.html`) εγκατεστημένο (`pip install aspose-html-net`).
 * Τοπικό αντίγραφο του αρχείου HTML που θέλετε να φορτώσετε (π.χ., `large_page.html`).
 * Βασική εξοικείωση με τη διαχείριση εξαιρέσεων στην Python.
 
@@ -60,7 +56,7 @@ url: /el/python/general/how-to-limit-nested-resources-with-aspose-html-for-pytho
 Πρώτα, εγκαταστήστε τη βιβλιοθήκη αν δεν το έχετε κάνει ήδη:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Στη συνέχεια, εισάγετε τις κλάσεις που θα χρησιμοποιήσετε. Η κλάση `ResourceHandlingOptions` είναι το κλειδί για **περιορισμό των ένθετων πόρων**, ενώ το `HTMLDocument` εκτελεί την πραγματική φόρτωση.
@@ -199,8 +195,3 @@ Applied nesting limit: 5
 Τώρα γνωρίζετε πώς να **περιορίσετε τους ένθετους πόρους** κατά τη φόρτωση HTML με το Aspose.HTML για Python. Δημιουργώντας ένα αντικείμενο `ResourceHandlingOptions`, ορίζοντας το `max_handling_depth` και περνώντας το στο `HTMLDocument`, προστατεύετε την εφαρμογή σας από ανεξέλεγκτη επανάληψη ενώ εξακολουθείτε να διαχειρίζεστε τους πόρους που χρειάζεστε. Ρυθμίστε το βάθος ώστε να ταιριάζει στις απαιτήσεις απόδοσης και πληρότητας, και συνδυάστε αυτήν την τεχνική με άλλες δυνατότητες του Aspose.HTML για πλήρη pipelines επεξεργασίας HTML.
 
 Έτοιμοι να επεξεργαστείτε περισσότερα HTML; Δοκιμάστε να πειραματιστείτε με το `ResourceLoadingMode` για να ελέγξετε πώς λαμβάνονται εικόνες και scripts, ή συνδέστε το φορτωμένο έγγραφο με το API μετατροπής σε PDF για αυτοματοποιημένη δημιουργία αναφορών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

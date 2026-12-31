@@ -24,10 +24,6 @@ title: HTML को ZIP के रूप में सहेजें – HTML �
 url: /hi/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को ZIP के रूप में सहेजें – HTML को ZIP में बदलने के लिए पूर्ण C# गाइड
 
 क्या आपको कभी **HTML को ZIP के रूप में सहेजने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑से API कॉल्स को एक साथ जोड़ना है? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे एक HTML पेज को उसके CSS, इमेजेज और फ़ॉन्ट्स के साथ एक ही आर्काइव में बंडल करना चाहते हैं—विशेषकर जब वे चाहते हैं कि सब कुछ मेमोरी में रहे जब तक वे तय न करें कि आगे क्या करना है।  
@@ -234,10 +230,3 @@ A: `HTMLDocument` का दूसरा आर्ग्यूमेंट (`"."
 इसे आज़माएँ: `MemoryStream` को क्लाउड स्टोरेज स्ट्रीम से बदलें, पासवर्ड प्रोटेक्शन जोड़ें, या डज़न्स पेजेज को पैरलल प्रोसेस करें। मूल पैटर्न—लोड, हैंडल, कॉन्फ़िगर, सेव—एक ही रहता है, जिससे यह किसी भी .NET सॉल्यूशन के लिए एक पुन: उपयोग योग्य बिल्डिंग ब्लॉक बन जाता है जो **HTML को ZIP में रेंडर** या **HTML से ZIP बनाना** चाहता है।
 
 कस्टम रिसोर्स हैंडलिंग या Aspose.HTML की अन्य सुविधाओं के बारे में और सवाल हैं? नीचे कमेंट करें, और कोडिंग का आनंद लें!  
-
-![HTML स्रोत से इन‑मे़मोरी ZIP आर्काइव तक के फ्लो को दिखाता डायग्राम](placeholder.png "save html as zip example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

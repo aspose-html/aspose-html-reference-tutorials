@@ -25,10 +25,6 @@ title: Weboldal mentése ZIP-ként az Aspose.HTML segítségével – Teljes C# 
 url: /hu/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weboldal mentése ZIP-be az Aspose.HTML segítségével – Teljes C# útmutató
 
 Szükséged van **weboldal ZIP-be mentésére** offline archiváláshoz, automatizált teszteléshez, vagy egyszerűen csak egy oldal pillanatképének elküldéséhez? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk a **URL ZIP-be konvertálásán**, **HTML exportálásán ZIP-be**, és még **weboldal letöltésén ZIP-ként** néhány tiszta C# sorral.  
@@ -211,8 +207,3 @@ V: A beépített `ZipArchive` nem támogat titkosítást. Ebben az esetben a kim
 
 - **Használd újra a `ZipHandler`‑t** több oldal batch‑feldolgozásakor; csak a mögöttes `MemoryStream`‑et állítsd vissza a futások között.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

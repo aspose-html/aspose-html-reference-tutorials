@@ -54,10 +54,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: Tutorial Lisensi Aspose HTML – Aktifkan Aspose.HTML di Python
 url: /id/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutorial Lisensi Aspose HTML – Aktifkan Aspose.HTML di Python
 
@@ -96,7 +90,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 2. Paket **Aspose.HTML for Python via .NET** terpasang. Anda dapat mengunduhnya dengan:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. File lisensi **Aspose.HTML** yang valid (`license.lic`). Jika Anda belum memilikinya, minta dari portal Aspose.
@@ -260,8 +254,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Terapkan Lisensi Metered di .NET dengan Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Cara Mengatur Timeout di Aspose.HTML untuk Layanan Runtime Java](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Buat File HTML Java & Siapkan Layanan Jaringan (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

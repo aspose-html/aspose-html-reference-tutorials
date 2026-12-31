@@ -58,10 +58,6 @@ url: /hi/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML दस्तावेज़ जावा को Aspose.HTML के साथ कैसे बनाएं – उन्नत म्यूटेशन ऑब्ज़र्वर
 
 ## परिचय
@@ -195,9 +191,9 @@ A: आप विस्तृत API रेफ़रेंसेज़, कोड
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-04  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.10  
+**लेखक:** Aspose
 
 ```java
 System.out.println("Waiting for mutation. Press any key to continue...");
@@ -209,11 +205,3 @@ System.in.read();
 - [DOM म्यूटेशन ऑब्ज़र्वर का उपयोग करके Aspose.HTML for Java के साथ बॉडी में तत्व जोड़ें](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Aspose.HTML for Java में स्ट्रिंग से HTML दस्तावेज़ बनाएं](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को संभालें](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

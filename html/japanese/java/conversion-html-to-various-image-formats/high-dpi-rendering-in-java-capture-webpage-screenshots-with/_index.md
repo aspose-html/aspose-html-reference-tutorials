@@ -21,10 +21,6 @@ title: Javaでの高DPIレンダリング – カスタムユーザーエージ�
 url: /ja/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高 DPI レンダリング – Java でウェブページのスクリーンショットを取得
 
 ウェブページのスクリーンショットで **high dpi rendering** が必要だったが、Java で Retina ディスプレイをどのように模倣すればよいか分からなかったことはありませんか？ あなたは一人ではありません。特に Java で HTML を画像に変換する際、高解像度モニターで出力がぼやけて見えるという壁にぶつかる開発者が多いです。  
@@ -214,10 +210,3 @@ A: 比率が高くなるほどピクセル数が増えるため、2× DPI の画
 ぜひ実験してみてください——URL を変えたり、DPI を調整したり、出力形式を切り替えたり。サムネイル生成、PDF 作成、あるいは機械学習パイプラインへの画像投入など、同じパターンがさまざまなユースケースで活用できます。  
 
 質問があればコメントで教えてください。ハッピーコーディング！
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

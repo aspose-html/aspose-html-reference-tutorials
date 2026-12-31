@@ -82,10 +82,6 @@ url: /hi/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java में HTML दस्तावेज़ कैसे सहेजें
 
 ## परिचय
@@ -219,15 +215,8 @@ A: आप लाइसेंस को [Aspose Purchase Page](https://purchase.a
 **परीक्षित संस्करण:** Aspose.HTML for Java 23.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML for Java में खाली HTML दस्तावेज़ बनाएं](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Aspose.HTML for Java में स्ट्रिंग से HTML दस्तावेज़ बनाएं](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java में URL से HTML दस्तावेज़ लोड करें](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

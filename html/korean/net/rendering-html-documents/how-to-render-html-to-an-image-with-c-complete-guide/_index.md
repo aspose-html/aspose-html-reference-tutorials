@@ -21,10 +21,6 @@ title: C#로 HTML을 이미지로 렌더링하는 방법 – 완전 가이드
 url: /ko/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 HTML을 이미지로 렌더링하는 방법 – 완전 가이드
 
 무거운 브라우저 엔진을 사용하지 않고 비트맵으로 **HTML을 렌더링하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 코드 조각, 전체 페이지, 혹은 ZIP으로 압축된 HTML 문서의 빠른 PNG가 필요할 때 난관에 부딪히곤 합니다. 이 튜토리얼에서는 **안티앨리어싱을 활성화**하고, **HTML 파일을 로드**하며, **문자열에서 HTML**을 지원하고, **굵은 글꼴 스타일**을 적용하는 방법을 순차적으로 살펴보겠습니다—모두 순수 C#로 구현합니다.
@@ -213,10 +209,3 @@ C#를 사용해 **HTML을 이미지로 렌더링하는 방법**을 다루었고,
 다음 단계는? `WebFontStyle.Bold`를 `Italic`이나 사용자 정의 폰트 패밀리로 교체해 보거나, 다양한 `Width`/`Height` 조합을 실험하거나, 이 파이프라인을 ASP.NET Core 엔드포인트에 통합해 필요 시 PNG를 반환하도록 해 보세요. 가능성은 무한합니다.
 
 HTML 렌더링, 안티앨리어싱 팁, ZIP 패키징 등에 대해 더 궁금한 점이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
-
-![HTML 렌더링 예시](image-placeholder.png "HTML 렌더링 예시 – 안티앨리어싱 및 굵은 텍스트가 적용된 PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

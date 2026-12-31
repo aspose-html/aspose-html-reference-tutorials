@@ -9,10 +9,6 @@ url: /tr/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java’da HTML Belge Ağacını Düzenleme
 
 ## Giriş
@@ -152,31 +148,23 @@ Evet, uzun vadeli kullanım için geçerli bir lisans gerekir; ancak geçici bir
 ### Aspose.HTML için destek nereden alınır?
 Destek için Aspose forumuna **[buradan](https://forum.aspose.com/c/html/29)** ulaşabilirsiniz.
 
-## Sıkça Sorulan Sorular
-**S: Yeni bir dosya oluşturmak yerine mevcut bir HTML dosyasını düzenleyebilir miyim?**  
-C: Kesinlikle. `new HTMLDocument("input.html")` ile dosyayı yükleyin ve yukarıdaki örnek gibi DOM’u manipüle edin.
+### Yeni bir dosya oluşturmak yerine mevcut bir HTML dosyasını düzenleyebilir miyim?
+Kesinlikle. `new HTMLDocument("input.html")` ile dosyayı yükleyin ve yukarıdaki örnek gibi DOM’u manipüle edin.
 
-**S: Bir öğeye birden fazla özel nitelik ekleyebilir miyim?**  
-C: `setAttribute` metodunu farklı nitelik adlarıyla tekrar tekrar çağırarak yapabilirsiniz; örneğin `p.setAttribute("class", "myClass");`.
+### Bir öğeye birden fazla özel nitelik ekleyebilir miyim?
+`setAttribute` metodunu farklı nitelik adlarıyla tekrar tekrar çağırarak yapabilirsiniz; örneğin `p.setAttribute("class", "myClass");`.
 
-**S: CSS stillerini programatik olarak eklemek mümkün mü?**  
-C: Evet. `document.createElement("style")` ile bir `<style>` öğesi oluşturun, metin içeriğini ayarlayın ve `<head>` içine ekleyin.
+### CSS stillerini programatik olarak eklemek mümkün mü?
+Evet. `document.createElement("style")` ile bir `<style>` öğesi oluşturun, metin içeriğini ayarlayın ve `<head>` içine ekleyin.
 
-**S: Aspose.HTML HTML5 öğelerini destekliyor mu?**  
-C: Kütüphane, `<section>`, `<article>`, `<canvas>` gibi modern HTML5 etiketlerini tam olarak destekler.
+### Aspose.HTML HTML5 öğelerini destekliyor mu?
+Kütüphane, `<section>`, `<article>`, `<canvas>` gibi modern HTML5 etiketlerini tam olarak destekler.
 
-**S: En iyi uyumluluk için hangi Java sürümü önerilir?**  
-C: Java 11 veya üzeri, Aspose.HTML for Java için en kararlı çalışma ortamını sağlar.
+### En iyi uyumluluk için hangi Java sürümü önerilir?
+Java 11 veya üzeri, Aspose.HTML for Java için en kararlı çalışma ortamını sağlar.
 
 ---
 
 **Son Güncelleme:** 2026-02-12  
 **Test Edilen Sürüm:** Aspose.HTML for Java 24.11 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

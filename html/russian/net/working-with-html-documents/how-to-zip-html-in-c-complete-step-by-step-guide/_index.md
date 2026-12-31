@@ -25,16 +25,6 @@ title: Как упаковать HTML в zip в C# — Полное пошаго
 url: /ru/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как заархивировать html в C# – Полное пошаговое руководство
 
 Когда‑то вам нужно было **как заархивировать html** файлы, чтобы можно было упаковать страницу вместе с её CSS, изображениями и скриптами в один пакет? Вы не одиноки. Во многих сценариях развертывания веб‑приложений требуется переносимый архив, который коллега может просто скопировать в папку и открыть сразу. Хорошие новости: несколько строк кода на C# и библиотека Aspose.HTML позволяют **сохранить html с css**, встроить картинки и **создать zip‑архив c#** без создания временных папок.
@@ -270,8 +260,3 @@ class Program
 Если руководство оказалось полезным, поделитесь им, оставьте комментарий со своими доработками или изучите документацию Aspose.HTML для более продвинутых сценариев, таких как конвертация в PDF или рендеринг HTML в изображение. Приятного кодинга! 
 
 ![как заархивировать html](/images/how-to-zip-html.png){: .center-image alt="иллюстрация как заархивировать html"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

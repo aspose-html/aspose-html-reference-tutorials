@@ -25,10 +25,6 @@ title: Tải tài liệu HTML bằng Java – Hướng dẫn toàn diện với 
 url: /vi/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tài Liệu HTML Java – Hướng Dẫn Toàn Diện với XPath & CSS
 
 Bạn đã bao giờ cần **load HTML document Java** và sau đó trích xuất các phần tử cụ thể mà không phải đau đầu không? Bạn không phải là người duy nhất. Dù bạn đang thu thập dữ liệu từ một trang sản phẩm hay xây dựng một trình thu thập nhẹ, việc thành thạo cách **parse html file java** là một kỹ năng không thể thiếu.  
@@ -220,8 +216,3 @@ Chúng ta vừa **load html document java** từ đĩa, trình diễn cả **que
 Bước tiếp theo? Hãy thử thay đổi biểu thức XPath thành `//div[@id='content']//p` hoặc thử nghiệm các combinator CSS phức tạp hơn (`figure.photo img[data-large]`). Bạn cũng có thể khám phá phương thức `HTMLDocument.save` của Aspose.HTML để ghi lại phiên bản đã được làm sạch của nguồn về đĩa.
 
 Có selector khó khăn mà bạn không giải quyết được? Để lại bình luận, chúng tôi sẽ cùng bạn khắc phục. Chúc bạn parsing vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

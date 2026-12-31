@@ -24,10 +24,6 @@ title: PDF oldalméret beállítása C#‑ban – HTML PDF‑be konvertálása
 url: /hu/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméret beállítása C#‑ban – HTML konvertálása PDF‑be
 
 Volt már, hogy **PDF oldalméretet** kellett beállítanod, miközben *HTML‑t PDF‑be* konvertálsz, és a végeredmény mindig kissé elcsúszottnak tűnt? Nem vagy egyedül. Ebben az útmutatóban pontosan megmutatjuk, hogyan **állíthatod be a PDF oldalméretet** az Aspose.HTML segítségével, hogyan mentheted el a HTML‑t PDF‑ként, és hogyan generálhatsz A4‑es PDF‑et éles szövegjavaslattal.
@@ -190,8 +186,3 @@ Végigjártuk a teljes folyamatot, hogy **beállítsd a pdf oldalméretet**, ami
 Mi a következő lépés? Próbáld ki az A4 méretek helyett egy egyedi nyugta méretet, kísérletezz különböző `TextOptions`‑okkal (pl. `FontEmbeddingMode`), vagy láncolj több HTML‑t egy többoldalas PDF‑be. A könyvtár rugalmas – nyugodtan feszegetd a határokat.
 
 Ha hasznosnak találtad ezt az útmutatót, csillagozd a GitHub‑on, oszd meg a csapattal, vagy hagyj kommentet a saját tippjeiddel. Boldog kódolást, és élvezd a tökéletes méretű PDF‑eket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Wie man Optionen zur Ressourcenverwaltung mit Python erstellt
 url: /de/python/general/how-to-create-resource-handling-options-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Ressourcen‑Handling‑Optionen mit Python erstellt
 
 Wenn Sie **Ressourcen‑Handling‑Optionen** für einen Markdown‑Export erstellen müssen, bietet Ihnen diese Anleitung eine vollständige Lösung. Sie sehen genau **wie man die maximale Handling‑Tiefe festlegt**, sodass verschachtelte Ressourcen nach dem gewünschten Level nicht weiter verarbeitet werden.
@@ -178,17 +174,10 @@ Nächste Schritte, die Sie erkunden könnten:
 
 Passen Sie die Code‑Snippets gern an Ihren eigenen Workflow an und teilen Sie Ihre Erkenntnisse mit der Community. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Custom Resource Handler Tutorial](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/)
 - [How to create custom schema handler with Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/custom-schema-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

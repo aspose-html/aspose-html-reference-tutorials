@@ -14,10 +14,6 @@ keywords:
 - create svg java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create SVG Documents with Aspose.HTML for Java
 
 Scalable Vector Graphics (SVG) give you crisp, resolution‑independent graphics that scale on any device. In this tutorial you’ll learn **how to create SVG** images programmatically using Aspose.HTML for Java, set SVG fill color, dynamically generate shapes, and finally export the SVG document as a file. Whether you’re building a reporting tool, a charting library, or just need vector graphics on the fly, this guide shows you every step.
@@ -133,10 +129,3 @@ You can find support in the [Aspose forum](https://forum.aspose.com/c/html/29).
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.HTML for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

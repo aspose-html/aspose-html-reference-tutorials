@@ -24,10 +24,6 @@ title: Render HTML ke PNG di C# – Panduan Langkah demi Langkah
 url: /id/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML ke PNG di C# – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **render HTML ke PNG** tetapi tidak yakin perpustakaan mana yang akan memberikan hasil pixel‑perfect? Anda tidak sendirian. Dalam banyak pipeline web‑to‑image, pengembang sering mengalami masalah font yang hilang, teks yang buram, atau pertanyaan menakutkan “bagaimana cara menangkap HTML tanpa menulisnya ke disk terlebih dahulu?”  
@@ -140,14 +136,6 @@ Console.WriteLine("Rendered image saved.");
 
 Jika Anda menjalankan program, Anda akan melihat file bernama `output.png` di direktori kerja. File tersebut berisi heading `<h1>` yang dirender dengan gaya bold‑italic.
 
-### Output yang Diharapkan
-
-| Description | Screenshot |
-|-------------|------------|
-| PNG yang dirender menampilkan “Aspose.HTML demo – render html to png” dalam bold italic | ![contoh output render html ke png](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *contoh output render html ke png* – ini memenuhi persyaratan SEO untuk atribut alt.
-
 ---
 
 ## Langkah 5: Contoh Kerja Lengkap  
@@ -259,8 +247,3 @@ Dalam panduan ini kami **rendered HTML to PNG** menggunakan Aspose.HTML, menunju
 - **PDF conversion:** Ganti `ImageRenderer` dengan `PdfRenderer` jika Anda pernah perlu **convert html to pdf** alih-alih PNG.  
 
 Silakan bereksperimen dengan opsi rendering yang berbeda, ubah format output, atau sambungkan kode ke web API yang mengembalikan gambar secara langsung. Jika Anda mengalami masalah, tinggalkan komentar di bawah – selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تمكين JavaScript في Java HTMLDocument – دليل خط
 url: /ar/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين JavaScript في Java HTMLDocument – دليل شامل
 
 هل تساءلت يومًا **كيف يتم تمكين JavaScript** عند تحميل ملف HTML من Java؟ ربما تقوم بإنشاء مولد تقارير، أو أداة استخراج ويب، أو محرك معاينة بدون واجهة وتحتاج إلى تشغيل منطق الجانب العميل للصفحة. الخبر السار؟ مع Aspose.HTML يمكنك تحويل تلك "ربما" إلى "نعم، يعمل".
@@ -43,8 +39,6 @@ url: /ar/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-
 - بيئة تطوير مفضلة (IntelliJ، Eclipse، VS Code…) – أي شيء يمكنه تجميع Java
 
 لا متصفحات خارجية، لا Selenium، فقط Java صافية وAspose.HTML.
-
-![how to enable JavaScript in Java HTMLDocument](placeholder.png)
 
 *نص بديل: كيفية تمكين JavaScript في Java HTMLDocument*
 
@@ -240,8 +234,3 @@ public class JsExecutionDemo {
 ### أفكار نهائية
 
 لقد تعلمت الآن **كيفية تمكين JavaScript** في Java HTMLDocument، نفّذت سكريبت صفحة، واسترجعت النتيجة إلى تطبيقك. هذا نمط بسيط يفتح الكثير من الوظائف المخفية في ملفات HTML الساكنة. لا تتردد في تعديل المثال، تجربة سكريبتات مختلفة، ودمج النهج في مشاريع أكبر. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,10 +19,6 @@ title: HTMLドキュメント文字列を作成し、ファイルにレンダリ
 url: /ja/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML ドキュメント文字列の作成とファイルへのレンダリング – C# ガイド
 
 リアルタイムで **create html document string** が必要になったことはありませんか？ それだけではありません。多くのウェブ自動化やレポート生成シナリオでは、まず小さな HTML スニペットから始め、次に **render html to file** が必要になり、ブラウザやメールクライアント、下流サービスがそれを利用できるようにします。  
@@ -267,8 +263,3 @@ Verification passed – heading is present.
 ## 結論
 
 これで **how to create html document string** を作成し、Aspose.HTML に渡して **render html to file** し、CSS と画像を保持する方法が分かりました。チュートリアルでは、以下の内容を網羅しました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

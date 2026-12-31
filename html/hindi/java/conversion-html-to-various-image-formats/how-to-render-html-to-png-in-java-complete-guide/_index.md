@@ -25,10 +25,6 @@ title: जावा में HTML को PNG में रेंडर कै�
 url: /hi/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML को PNG में रेंडर कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **HTML को सीधे एक इमेज फ़ाइल में रेंडर** करने के बारे में, बिना ब्राउज़र खोले? शायद आपको ईमेल के लिए एक थंबनेल चाहिए, या किसी डायनामिक रिपोर्ट का त्वरित स्नैपशॉट चाहिए। चाहे जो भी कारण हो, समस्या एक ही है: आपके पास कुछ मार्कअप है, संभवतः CSS Grid के साथ, और आप एक PNG चाहते हैं जो बिल्कुल वही दिखे जैसा ब्राउज़र रेंडर करता है।
@@ -146,8 +142,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 ## चरण 5: परिणाम की जाँच करें (What to Expect)
 
 अपने IDE से या `java -cp ...` कमांड से प्रोग्राम चलाएँ और `output/cssGrid.png` देखें। आपको 400 × 200 px का एक आयताकार आकार दिखना चाहिए जिसमें दो रंगीन सेल “A” और “B” लेबल के साथ हों, 10‑पिक्सेल गैप से अलग, और सभी के चारों ओर एक डार्क लाइन हो।
-
-![how to render html to PNG example](https://example.com/assets/cssGrid.png "Result of rendering HTML to PNG using Aspose.HTML")
 
 *Alt text:* **how to render html** उदाहरण जो CSS Grid को PNG के रूप में रेंडर दिखाता है।
 
@@ -269,8 +263,3 @@ public class CssGridExample {
 अगली चुनौती के लिए तैयार हैं? एक मल्टी‑पेज HTML डॉक्यूमेंट को PNG की श्रृंखला में रेंडर करने की कोशिश करें, या `SaveFormat.PNG` को `SaveFormat.PDF` से बदलकर PDF आउटपुट एक्सपेरिमेंट करें। वही API इसे बेहद आसान बनाता है।
 
 यदि यह गाइड आपके काम आया, तो इसे शेयर करें, अपने उपयोग‑केस के साथ कमेंट डालें, या Aspose की अन्य HTML प्रोसेसिंग सुविधाओं जैसे PDF कन्वर्ज़न और DOM मैनीपुलेशन को एक्सप्लोर करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

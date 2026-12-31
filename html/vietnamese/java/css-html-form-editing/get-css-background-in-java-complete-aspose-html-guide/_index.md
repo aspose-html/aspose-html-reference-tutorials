@@ -33,10 +33,6 @@ title: Lấy nền CSS trong Java – Hướng dẫn đầy đủ Aspose.HTML
 url: /vi/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy CSS Background trong Java – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ cần **lấy CSS background** của một phần tử khi xử lý HTML phía máy chủ chưa? Có thể bạn đang xây dựng một trình tạo PDF, một công cụ web‑scraper, hoặc chỉ muốn xác thực kiểu dáng. Trong Java, thư viện Aspose.HTML giúp việc này trở nên cực kỳ đơn giản. Trong hướng dẫn này chúng ta sẽ **load HTML document Java**, trích xuất style đã tính toán, và **lấy màu nền** cũng như **lấy kích thước phông chữ**—tất cả chỉ trong vài dòng code.
@@ -266,17 +262,10 @@ Nếu gặp khó khăn, đừng ngần ngại để lại bình luận. Chúc b�
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

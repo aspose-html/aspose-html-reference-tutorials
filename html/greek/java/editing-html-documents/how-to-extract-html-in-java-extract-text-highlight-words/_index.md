@@ -23,10 +23,6 @@ title: Πώς να εξάγετε HTML σε Java – Εξαγωγή κειμέν
 url: /el/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε HTML σε Java – Εξαγωγή Κειμένου & Επισήμανση Λέξεων
 
 Έχετε αναρωτηθεί ποτέ **how to extract html** από ένα τεράστιο αρχείο χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Όταν χρειάζεται να εξάγετε απλό κείμενο από συγκεκριμένες σελίδες, να σημαδέψετε κάθε εμφάνιση ενός όρου και στη συνέχεια να αποθηκεύσετε μια επισημασμένη έκδοση, η διαδικασία μπορεί να μοιάζει με άσκηση με μαχαίρια.
@@ -45,8 +41,6 @@ url: /el/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 Απαιτήσεις; Μόνο ένα πρόσφατο JDK (8 ή νεότερο) και η βιβλιοθήκη Aspose.HTML for Java στο classpath σας. Αν δεν έχετε χρησιμοποιήσει ποτέ το Aspose, σκεφτείτε το ως ένα πολυεργαλείο Σουίσου για τη διαχείριση HTML—γρήγορο, αξιόπιστο και πλήρως τεκμηριωμένο.
 
 ---
-
-![διάγραμμα εξαγωγής html](https://example.com/placeholder.png "παράδειγμα εξαγωγής html")
 
 *Κείμενο εναλλακτικής εικόνας: παράδειγμα εξαγωγής html που δείχνει τη ροή εργασίας από τη φόρτωση έως την αποθήκευση.*
 
@@ -203,8 +197,3 @@ public class TextDemo {
 Συνοψίσαμε πώς να **how to extract html** με το Aspose.HTML for Java, σας δείξαμε πώς να **extract text from html**, παρουσιάσαμε έναν καθαρό τρόπο **highlight word in html**, και εξηγήσαμε **how to search html** για οποιονδήποτε όρο σας ενδιαφέρει. Το πλήρες παράδειγμα ενώνει όλα τα παραπάνω, ώστε να μπορείτε να το αντιγράψετε, να το επικολλήσετε και να το τρέξετε αμέσως.
 
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε το κόκκινο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

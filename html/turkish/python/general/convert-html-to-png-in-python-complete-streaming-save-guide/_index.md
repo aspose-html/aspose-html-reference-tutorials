@@ -29,10 +29,6 @@ title: Python'da HTML'yi PNG'ye Dönüştür – Tam Akış Kaydetme Rehberi
 url: /tr/python/general/convert-html-to-png-in-python-complete-streaming-save-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Python'da PNG'ye Dönüştür – Tam Akış Kaydetme Kılavuzu
 
 Hiç **Python'da HTML'yi PNG'ye nasıl dönüştüreceğinizi** geçici bir dosya oluşturmadan merak ettiniz mi? Bu öğreticide, **HTML'yi PNG'ye dönüştürmek** için streaming‑save özelliğini kullanarak tam adımları göstereceğiz, böylece **PNG'yi dosyaya yazmak** hızlı ve temiz bir şekilde mümkün olacak. İster devasa bir rapor sayfasını görüntüye dönüştürün, ister web önizlemesi için bir küçük resim ihtiyacınız olsun, bu teknik her boyutta HTML belgesi için çalışır.
@@ -56,7 +52,7 @@ Görüntü dönüştürme kütüphaneleriyle ilgili önceden bir deneyime ihtiya
 **HTML'yi PNG'ye dönüştürmeden** önce, HTML renderlamasını anlayan ve raster görüntüler üretebilen bir kütüphaneye ihtiyacımız var. Bu örnekte **Aspose.HTML for Python via .NET**'i kullanacağız; bu kütüphane, yerleşik streaming desteğine sahip bir `Converter` sınıfı sunar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Kısıtlı bir ortamda (ör. AWS Lambda) iseniz, yerel bağımlılıkları zaten içeren ince bir Docker imajı kullanmayı düşünün. Bu, daha sonra çalışma zamanı hatalarıyla uğraşmanızı önler.
@@ -202,8 +198,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose Kullanarak HTML'yi PNG'ye Render Etme – Adım Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML'den PNG'ye Java - Aspose.HTML ile HTML'yi PNG'ye Dönüştür](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose ile HTML'yi PNG'ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

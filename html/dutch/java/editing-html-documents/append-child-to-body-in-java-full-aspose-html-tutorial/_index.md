@@ -24,10 +24,6 @@ title: Kind toevoegen aan body in Java – Volledige Aspose.HTML tutorial
 url: /nl/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kind toevoegen aan body in Java – Complete Aspose.HTML‑gids
 
 Heb je ooit **een kind aan body moeten toevoegen** van een HTML‑bestand terwijl je in Java werkte, maar wist je niet waar te beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer ze **een alinea aan html willen toevoegen** on‑the‑fly, vooral bij e‑mailtemplates of dynamische webpagina’s.
@@ -142,8 +138,6 @@ En `modified.html` ziet er nu zo uit (excerpt):
 
 Merk de nieuwe `<p>` vlak voor de sluitende `</body>`‑tag op – dat is het **append child to body**‑effect dat we wilden bereiken.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Afbeeldings‑alt‑tekst: **illustratie van append child to body***  
 
 ## Veelgestelde vragen & valkuilen
@@ -188,8 +182,3 @@ We begonnen met een simpel HTML‑bestand, **een kind aan body toegevoegd** door
 Als je dit hebt gevolgd, heb je nu een solide basis voor dynamische HTML‑generatie in Java. Voel je vrij om het voorbeeld aan te passen, te combineren met andere bibliotheken, of te integreren in een grotere web‑service. De mogelijkheden zijn eindeloos.
 
 Veel programmeerplezier, en moge je DOM‑manipulaties altijd soepel verlopen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

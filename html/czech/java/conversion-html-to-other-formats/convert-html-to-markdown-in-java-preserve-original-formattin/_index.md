@@ -22,10 +22,6 @@ title: Převod HTML na Markdown v Javě – Zachovat původní formátování
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-markdown-in-java-preserve-original-formattin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown v Javě – Zachování původního formátování
 
 Už jste někdy potřebovali **převést HTML na markdown**, ale obávali jste se, že ztratíte odsazení, tabulky nebo inline značky? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když se snaží přesunout obsah z webové stránky do čistého, verzovacímu systému přátelského formátu. Dobrá zpráva? S několika řádky Javy a Aspose HTML můžete **vytvořit markdown soubor**, který vypadá přesně jako zdroj, včetně mezer.
@@ -198,8 +194,3 @@ Dále můžete zkoumat:
 - Kombinování tohoto přístupu s CI/CD krokem, který automaticky aktualizuje vaši dokumentaci při každé změně zdrojového HTML.
 
 Neváhejte experimentovat a zanechte komentář, pokud narazíte na problémy. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Преобразование HTML в Markdown с помощью Aspose �
 url: /ru/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в Markdown с Aspose – Полное руководство на Python
 
 Когда‑нибудь задумывались, как **преобразовать HTML в Markdown** без написания собственного парсера? Вы не одиноки. Во многих проектах — генераторах документации, конвейерах статических сайтов, даже скриптах CI/CD — вам понадобится быстро и надёжно превратить насыщенные HTML‑страницы в чистый Markdown в стиле GitLab.
@@ -90,7 +86,7 @@ url: /ru/python/general/convert-html-to-markdown-with-aspose-complete-python-gui
 3. Пакет **Aspose.HTML**, установленный через `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Если возникнут ошибки доступа, попробуйте добавить `--user` или использовать виртуальное окружение.
@@ -318,8 +314,3 @@ python convert_html_to_markdown.py
 - [Преобразовать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown в HTML Java — конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Преобразовать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

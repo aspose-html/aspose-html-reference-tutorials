@@ -23,10 +23,6 @@ title: 從 HTML 建立 MHTML 檔案 – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 MHTML 檔案 – 完整 Java 教學
 
 是否曾需要 **從本機網頁建立 MHTML 檔案**，卻不確定要呼叫哪個 API？你並不孤單。在許多企業內部網路中，將頁面封存為單一、獨立的檔案是必須的，而最簡單的方式就是 **以程式方式將 HTML 轉換為 MHTML**。
@@ -260,8 +256,3 @@ A: 函式庫可處理數百 MB 的檔案，但嵌入資源會增加記憶體使�
 現在你已掌握一套穩健、可投入生產環境的模式，能使用 Java **建立 MHTML 檔案**，不論來源是什麼 HTML。從載入、設定、儲存到驗證的完整流程，已支援 `.mhtml` 與 `.mht` 兩種副檔名，滿足 **convert html to mhtml**、**save html as mhtml** 與 **export html to mht** 等情境。
 
 接下來，你或許可以
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

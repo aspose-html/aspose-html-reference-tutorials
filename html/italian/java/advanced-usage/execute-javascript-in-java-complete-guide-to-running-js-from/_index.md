@@ -52,10 +52,6 @@ title: Esegui JavaScript in Java – Guida completa per eseguire JS da Java
 url: /it/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui JavaScript in Java – guida completa per eseguire JS da Java
 
 Eseguire JavaScript lato client all'interno di un'applicazione Java sembrava una camminata sul filo: uno script malfunzionante poteva bloccare la JVM o esporre vulnerabilità di sicurezza. Con la sandbox di Aspose.HTML ottieni un ambiente contenuto che limita il tempo di esecuzione, l'uso della memoria e l'accesso al file system. In questo tutorial imparerai a **caricare un file HTML in Java**, a **chiamare JavaScript da Java** in modo sicuro e a recuperare il risultato—tutto mantenendo il tuo server stabile e sicuro.
@@ -269,10 +265,3 @@ function add(a, b) { return a + b; }
 - [Crea Guida completa Java per Aspose Html Sandbox](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Come abilitare JavaScript in Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Abilita l'esecuzione di script in Java Guida completa Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

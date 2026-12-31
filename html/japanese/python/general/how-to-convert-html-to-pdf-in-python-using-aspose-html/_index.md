@@ -49,10 +49,6 @@ title: PythonでAspose.HTMLを使用してHTMLをPDFに変換する方法
 url: /ja/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で Aspose.HTML を使用して HTML を PDF に変換する方法
 
 HTML を **PDF に変換** したい場合、迅速かつ確実に実行できる手順をこのガイドで紹介します。最初の 2 文を読めば、開発環境を離れることなく **HTML ドキュメントを PDF に変換** するシンプルな手順が分かります。レポートサービスの構築や請求書自動生成など、ローカルの HTML ファイルさえあればどんなシナリオでも利用できます。
@@ -100,7 +96,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 ターミナルを開き、以下を実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *パッケージにはネイティブバイナリが同梱されているため、初回インストールには数秒かかることがあります。*  
@@ -179,7 +175,7 @@ Converter.convert(input_path, output_path, options)
 |------|------|------|
 | 画像が表示されない | 相対 `src` パスが作業フォルダ外を指している | 絶対パスを使用するか、アセットを HTML と同じディレクトリにコピー |
 | CSS スタイルが欠落 | 外部スタイルシートの URL がファイアウォールでブロックされている | スタイルシートをローカルにダウンロードし、相対パスで参照 |
-| Converter が `ImportError` を投げる | 現在の環境に Aspose.HTML がインストールされていない | アクティブな仮想環境内で `pip install aspose-html` を再実行 |
+| Converter が `ImportError` を投げる | 現在の環境に Aspose.HTML がインストールされていない | アクティブな仮想環境内で `pip install aspose-html-net` を再実行 |
 | PDF が予想より大きい | 埋め込みフォントがサブセット化されていない | 標準フォントのみ必要な場合は `options.embed_fonts = False` を設定 |
 
 **プロのコツ:** バッチで多数のファイルを変換する場合は、`try / except` ブロックで変換呼び出しをラップし、失敗をログに残して全体の処理が止まらないようにします。
@@ -211,8 +207,6 @@ for html_file in html_files:
 
 次は、**ヘッダー/フッター付きの HTML → PDF 変換**、**PDF をメール添付に埋め込む**、あるいは **Aspose.HTML の HTML‑to‑DOCX 機能** などの関連トピックを探求してください。さまざまな CSS レイアウトや大規模テーブル、動的チャートで実験し、コンバータが多様なコンテンツでどれだけ忠実に再現できるかを確認しましょう。Happy coding!  
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf.png){alt="HTML を PDF に変換する例"}
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -220,8 +214,3 @@ for html_file in html_files:
 - [Aspose.HTML で HTML を PDF に変換 – 完全操作ガイド](/html/english/)
 - [Java で HTML を PDF に変換 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET で Aspose.HTML を使って HTML を PDF に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Získání vypočteného stylu v Javě – kompletní programovací prův
 url: /cs/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání vypočteného stylu v Javě – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **získat vypočtený styl java** pro konkrétní prvek při parsování HTML v Java aplikaci? Nejste sami — mnoho vývojářů narazí na tento problém, když se snaží přečíst konečné hodnoty CSS, které by prohlížeč použil. V tomto tutoriálu vás provedeme načtením HTML dokumentu java, získáním prvku podle id java a nakonec získáním vypočtené barvy pozadí pomocí Aspose.HTML. Na konci budete mít připravený spustitelný program a pevné pochopení, proč je každý krok důležitý.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Zpracování událostí načítání dokumentu v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Uložení HTML dokumentu v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

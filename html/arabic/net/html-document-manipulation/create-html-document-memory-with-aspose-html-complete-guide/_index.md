@@ -29,10 +29,6 @@ title: إنشاء ذاكرة مستند HTML باستخدام Aspose.HTML – د
 url: /ar/net/html-document-manipulation/create-html-document-memory-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ذاكرة مستند HTML باستخدام Aspose.HTML – دليل كامل
 
 هل تساءلت يومًا كيف **تنشئ ذاكرة مستند HTML** في C# دون الحاجة إلى نظام الملفات؟ لست وحدك. يحتاج العديد من المطورين إلى توليد HTML في الوقت الحقيقي، تعديل الموارد، ثم إرسال كل شيء كتيار — مثالي لواجهات برمجة التطبيقات على الويب، محتويات البريد الإلكتروني، أو خطوط معالجة في الذاكرة.  
@@ -197,8 +193,3 @@ Generated HTML:
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

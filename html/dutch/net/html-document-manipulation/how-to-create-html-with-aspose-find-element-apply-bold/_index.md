@@ -22,10 +22,6 @@ title: Hoe HTML maken met Aspose – element vinden, vet maken
 url: /nl/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe maak je html met Aspose – Complete Stapsgewijze Gids
 
 Heb je ooit **hoe maak je html** nodig gehad met een bibliotheek die de vuile details voor je afhandelt? Je bent niet de enige. In deze tutorial lopen we door hoe je een element op id vindt en **hoe je vet** opmaak toepast met de Aspose.HTML voor .NET API, zodat je schone, gestylede pagina’s kunt genereren zonder te worstelen met string‑concatenatie.
@@ -175,8 +171,3 @@ We hebben **hoe je html maakt** met Aspose vanaf nul behandeld, **hoe je element
 Voel je vrij om te experimenteren—vervang de tekst, wijzig de stijl, of koppel meerdere `Style`‑eigenschappen. De Aspose.HTML API is ontworpen om intuïtief te zijn, en met de patronen in deze gids kun je programmatic HTML genereren op een geavanceerd niveau.
 
 Heb je vragen over **hoe je Aspose gebruikt** voor meer geavanceerde scenario's? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

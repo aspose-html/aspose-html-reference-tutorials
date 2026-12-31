@@ -24,10 +24,6 @@ title: PDF létrehozása HTML-ből egyedi oldalmérettel és beágyazott betűt�
 url: /hu/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása HTML-ből egyedi oldalmérettel és beágyazott betűtípusokkal
 
 Valaha is szükséged volt **PDF létrehozására HTML-ből**, de a stílusozásnál elakadtál? Nem vagy egyedül. Akár egy marketing landing oldalt szeretnél nyomtatható brosúrává alakítani, akár egy webalkalmazásban generált számlákat archiválsz, valószínűleg egy olyan PDF-re vágysz, amely pontosan megfelel a márkád méreteinek, és minden betűtípust élesen jelenít meg.
@@ -193,8 +189,3 @@ Szeretnél tovább menni? Próbálj ki például:
 Mindegyik ezek közül ugyanarra az alapra épül, amelyet most felállítottunk, így könnyedén meg tudod valósítani őket problémamentesen.
 
 Boldog kódolást, és élvezd, ahogy a weboldalaid tökéletesen formázott PDF‑ekké válnak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

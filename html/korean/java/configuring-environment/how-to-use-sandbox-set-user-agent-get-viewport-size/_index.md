@@ -22,10 +22,6 @@ title: 샌드박스 사용 방법 – 사용자 에이전트 설정 및 뷰포�
 url: /ko/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 샌드박스 사용 방법 – 사용자 에이전트 설정 및 뷰포트 크기 가져오기
 
 Aspose.HTML for Java로 HTML을 렌더링할 때 **샌드박스를 어떻게 사용하는지** 궁금하셨나요? 특정 화면 크기를 시뮬레이션하려다 막히거나, 페이지가 모바일 브라우저에서 방문된 것처럼 동작하도록 사용자‑에이전트 문자열을 위조해야 할 수도 있습니다.  
@@ -201,8 +197,3 @@ Viewport: 1280×800
 물론입니다. DPI가 높을수록 하나의 CSS 픽셀이 더 많은 디바이스 픽셀에 매핑되어 고해상도 이미지가 더 선명하게 보입니다. 레티나 스타일 자산을 테스트한다면 `sandbox.setDeviceDpi(144)`를 시도해 보세요.
 
 ### How do I handle HTTPS certificates that are self
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

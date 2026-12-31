@@ -10,10 +10,6 @@ url: /hi/java/converting-epub-to-pdf/convert-epub-to-jpg/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java के साथ EPUB को JPG में बदलें
 
 इस चरण‑दर‑चरण गाइड में, आप **epub को jpg** इमेजेज़ में बदलने के लिए शक्तिशाली Aspose.HTML for Java लाइब्रेरी का उपयोग करना सीखेंगे। चाहे आप एक ई‑बुक व्यूअर बना रहे हों, डिजिटल लाइब्रेरी के लिए थंबनेल जेनरेट कर रहे हों, या पेज‑लेवल ग्राफ़िक्स निकालना चाहते हों, यह ट्यूटोरियल आपको प्रारंभिक आवश्यकताओं से लेकर अंतिम रूपांतरण कॉल तक पूरी प्रक्रिया दिखाता है।
@@ -97,23 +93,6 @@ Converter.convertEPUB(fileInputStream, options, "output.jpg");
 - **फ़ॉन्ट्स गायब हैं** – एम्बेडेड फ़ॉन्ट्स उपलब्ध हों यह सुनिश्चित करें; Aspose.HTML स्वचालित रूप से उन्हें एक्सट्रैक्ट करता है, लेकिन कस्टम फ़ॉन्ट्स को क्लासपाथ में जोड़ना पड़ सकता है।  
 - **गलत इमेज ओरिएंटेशन** – स्रोत EPUB की CSS जांचें; आवश्यकता पड़ने पर मानक Java इमेज लाइब्रेरीज़ से इमेज को रोटेट कर सकते हैं।
 
-## अक्सर पूछे जाने वाले प्रश्न (FAQs)
-
-### क्या Aspose.HTML for Java मुफ्त है?
-Aspose.HTML for Java एक कमर्शियल लाइब्रेरी है, लेकिन आप इसे एक [फ्री ट्रायल](https://releases.aspose.com/) के साथ एक्सप्लोर कर सकते हैं।
-
-### क्या मैं Aspose.HTML for Java से अन्य फ़ाइल फ़ॉर्मेट भी बदल सकता हूँ?
-हाँ, Aspose.HTML for Java विभिन्न फ़ॉर्मेट्स के रूपांतरण को सपोर्ट करता है, जिसमें HTML, EPUB और अधिक शामिल हैं।
-
-### मैं Aspose.HTML for Java के लिए अस्थायी लाइसेंस कैसे प्राप्त करूँ?
-आप अस्थायी लाइसेंस [यहाँ](https://purchase.aspose.com/temporary-license/) से प्राप्त कर सकते हैं।
-
-### क्या Aspose.HTML for Java के लिए व्यापक दस्तावेज़ीकरण उपलब्ध है?
-हाँ, आप विस्तृत दस्तावेज़ीकरण [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/) पर पा सकते हैं।
-
-### मैं Aspose.HTML for Java का पूर्ण लाइसेंस कहाँ खरीद सकता हूँ?
-आप पूर्ण लाइसेंस [यहाँ](https://purchase.aspose.com/buy) से खरीद सकते हैं।
-
 ## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
 
 **प्रश्न: क्या मैं प्रत्येक पेज के लिए कस्टम इमेज साइज निर्दिष्ट कर सकता हूँ?**  
@@ -128,6 +107,21 @@ Aspose.HTML for Java एक कमर्शियल लाइब्रेरी
 **प्रश्न: क्या API केवल चयनित पेजों को बदलने का समर्थन करता है?**  
 उत्तर: आप `options.setPageIndex(startIndex)` और `options.setPageCount(count)` सेट करके रूपांतरण को सीमित कर सकते हैं।
 
+**प्रश्न: क्या Aspose.HTML for Java मुफ्त है?**  
+उत्तर: Aspose.HTML for Java एक कमर्शियल लाइब्रेरी है, लेकिन आप इसे एक [फ्री ट्रायल](https://releases.aspose.com/) के साथ एक्सप्लोर कर सकते हैं।
+
+**प्रश्न: क्या मैं Aspose.HTML for Java से अन्य फ़ाइल फ़ॉर्मेट भी बदल सकता हूँ?**  
+उत्तर: हाँ, Aspose.HTML for Java विभिन्न फ़ॉर्मेट्स के रूपांतरण को सपोर्ट करता है, जिसमें HTML, EPUB और अधिक शामिल हैं।
+
+**प्रश्न: मैं Aspose.HTML for Java के लिए अस्थायी लाइसेंस कैसे प्राप्त करूँ?**  
+उत्तर: आप अस्थायी लाइसेंस [यहाँ](https://purchase.aspose.com/temporary-license/) से प्राप्त कर सकते हैं।
+
+**प्रश्न: क्या Aspose.HTML for Java के लिए व्यापक दस्तावेज़ीकरण उपलब्ध है?**  
+उत्तर: हाँ, आप विस्तृत दस्तावेज़ीकरण [Aspose.HTML for Java Documentation](https://reference.aspose.com/html/java/) पर पा सकते हैं।
+
+**प्रश्न: मैं Aspose.HTML for Java का पूर्ण लाइसेंस कहाँ खरीद सकता हूँ?**  
+उत्तर: आप पूर्ण लाइसेंस [यहाँ](https://purchase.aspose.com/buy) से खरीद सकते हैं।
+
 ---
 
 **निष्कर्ष**
@@ -141,10 +135,3 @@ Aspose.HTML for Java एक कमर्शियल लाइब्रेरी
 **अंतिम अपडेट:** 2026-03-24  
 **टेस्टेड विथ:** Aspose.HTML for Java 23.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

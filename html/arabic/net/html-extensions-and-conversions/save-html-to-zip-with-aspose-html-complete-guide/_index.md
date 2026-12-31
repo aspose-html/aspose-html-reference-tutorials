@@ -35,10 +35,6 @@ title: حفظ HTML إلى ZIP باستخدام Aspose.HTML – دليل كامل
 url: /ar/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ HTML إلى ZIP باستخدام Aspose.HTML – دليل كامل
 
 إذا كنت بحاجة إلى **save HTML to ZIP** بسرعة، يوضح لك هذا الدرس بالضبط كيفية القيام بذلك باستخدام Aspose.HTML لـ .NET. بحلول نهاية الجملتين الأوليين ستفهم كيف يتيح لك **custom resource handler** التحكم في مكان وضع كل مورد، مما يسمح لك **convert HTML to ZIP**، **save HTML as ZIP**، أو **create ZIP from HTML** ببضع أسطر من الشيفرة فقط.
@@ -235,8 +231,6 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 
 فيما يلي برنامج وحدة تحكم بملف واحد يمكنك نسخه، لصقه، وتشغيله. يتضمن جميع الأجزاء التي نوقشت أعلاه.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -244,8 +238,3 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

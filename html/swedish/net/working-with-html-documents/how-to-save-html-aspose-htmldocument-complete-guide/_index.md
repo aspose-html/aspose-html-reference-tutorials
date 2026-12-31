@@ -23,10 +23,6 @@ title: Hur man sparar HTML – Komplett guide för Aspose HTMLDocument
 url: /sv/net/working-with-html-documents/how-to-save-html-aspose-htmldocument-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar HTML – Komplett guide till Aspose HTMLDocument
 
 Har du någonsin undrat **hur man sparar html** från en live‑sida utan att manuellt hämta källkoden? Du är inte ensam—utvecklare behöver ofta arkivera en sida, bädda in den i ett e‑postmeddelande eller skicka den till en annan tjänst. I den här handledningen går vi igenom en ren, end‑to‑end‑lösning som **läser html från url**, använder en **custom resource handler**, och slutligen **fångar webbsidans resurser** i ett minnes‑ström.
@@ -305,8 +301,3 @@ Kör programmet, så ser du början av den fångade HTML‑koden skriven till ko
 ## Slutsats
 
 Du har nu ett robust, produktionsklart mönster för **hur man sparar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

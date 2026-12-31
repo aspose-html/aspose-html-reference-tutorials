@@ -65,10 +65,6 @@ title: Java ile SVG'yi AVIF'e Dönüştürün – Tam Adım Adım Rehber
 url: /tr/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG'yi AVIF'e Java ile Dönüştür – Tam Adım‑Adım Kılavuz
 
 Hiç **SVG'yi AVIF'e dönüştürmek** gerektiğinde ama hangi Java kütüphanesinin bu işi yapacağını bilemediğiniz oldu mu? Yalnız değilsiniz—birçok geliştirici, web'de net, modern görseller sunmaya çalışırken bu engelle karşılaşıyor. İyi haber? Aspose.HTML for Java ile bir SVG vektör grafiğini sadece birkaç satır kodla küçük bir AVIF dosyasına dönüştürebilirsiniz.
@@ -233,8 +229,6 @@ public class SvgToAvif {
 
 > **Not:** Sınıf her iki dönüşümü de sıralı olarak gerçekleştirir, aynı `logo.avif` dosyasını üzerine yazar. Gerçek bir senaryoda muhtemelen farklı dosya adlarına (ör. `logo_lossy.avif` ve `logo_lossless.avif`) yazarsınız.
 
-![svg'yi avif'e dönüştürme iş akışı diyagramı](https://example.com/convert-svg-to-avif.png "SVG kaynağından AVIF çıktısına dönüşüm sürecini gösteren diyagram")
-
 *Alt metin: “svg'yi avif'e dönüştürme iş akışı diyagramı, kaynak SVG, Aspose.HTML dönüşüm adımları ve AVIF çıktısını gösterir.”*
 
 ## Yaygın Sorular & Kenar Durumları
@@ -274,8 +268,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [svg to png java – Aspose.HTML for Java ile SVG'yi Görsele Dönüştür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML for Java ile SVG'yi XPS'e Nasıl Dönüştürülür](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [html'yi webp'ye Dönüştür – Aspose.HTML ile Tam Java Kılavuzu](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

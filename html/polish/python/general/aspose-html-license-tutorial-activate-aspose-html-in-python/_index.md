@@ -54,10 +54,8 @@ schemas:
   - answer: Yes. Aspose.HTML also offers `set_license_from_stream`. The pattern is
       similar—wrap your bytes in a `io.BytesIO` object.
     question: Can I set the license from a byte array instead of a file?
-  - answer: 'The library will fall back to a trial mode (if enabled) and throw a clear
-      `LicenseException`. That’s why the verification step is handy. ## ## Full Working
-      Example Putting everything together, here’s a self‑contained script you can
-      drop into any project: ```python import os from aspose.html import L'
+  - answer: The library will fall back to a trial mode (if enabled) and throw a clear
+      `LicenseException`. That’s why the verification step is handy.
     question: What if I forget to ship the license file?
   type: FAQPage
 tags:
@@ -67,10 +65,6 @@ tags:
 title: Samouczek licencji Aspose HTML – Aktywuj Aspose.HTML w Pythonie
 url: /pl/python/general/aspose-html-license-tutorial-activate-aspose-html-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Poradnik licencjonowania Aspose HTML – Aktywacja Aspose.HTML w Pythonie
 
@@ -94,7 +88,7 @@ Nie wymagana jest wcześniejsza znajomość API Aspose dla Pythona — wystarczy
 2. Pakiet **Aspose.HTML for Python via .NET** zainstalowany. Możesz go pobrać za pomocą:
 
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 
 3. Ważny **Aspose.HTML license file** (`license.lic`). Jeśli jeszcze go nie masz, zamów go w portalu Aspose.
@@ -258,8 +252,3 @@ Poniższe poradniki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Set Timeout in Aspose.HTML for Java Runtime Service](/html/english/java/configuring-environment/configure-runtime-service/)
 - [Create HTML File Java & Set Up Network Service (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

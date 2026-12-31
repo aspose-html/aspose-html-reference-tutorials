@@ -24,10 +24,6 @@ title: HTML renderelése PNG-be C#‑ban – Lépésről‑lépésre útmutató
 url: /hu/net/generate-jpg-and-png-images/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-be C#-ban – Teljes útmutató
 
 Szükséged volt már **HTML PNG-be renderelésére**, de nem tudtad, melyik könyvtár adja a pixel‑tökéletes eredményt? Nem vagy egyedül. Sok fejlesztő akad el, amikor **HTML-t PNG‑ként ment** e‑mailhez, jelentésekhez vagy bélyegképekhez, és elmosódott vagy helytelen méretű képeket kap.  
@@ -174,8 +170,3 @@ Most már egy komplett, production‑kész recepted van a **HTML PNG‑be render
 Kísérletezz nyugodtan: próbálj ki különböző méreteket, válts JPEG‑re web‑barát méretekhez, vagy dolgozz kötegelt módon egy HTML jelentés mappán. Ugyanez a minta használható HTML e‑mailek előnézeti képeinek, bélyegkép‑galériák vagy közösségi média assetek generálásához is.
 
 Ha tetszett ez a walkthrough, nézd meg a kapcsolódó témákat, például *hogyan konvertáljunk HTML‑t PDF‑re az Aspose.HTML‑el* vagy *képrenderelés teljesítményoptimalizálása .NET‑ben*. Jó kódolást, és legyenek a PNG‑id mindig pixel‑tökéletesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 在 Java 中获取元素显示值 – Aspose HTML 沙盒指南
 url: /zh/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中获取元素显示值 – Aspose HTML 沙箱指南
 
 有没有想过在模拟手机的情况下，从实时 HTML 页面获取 **元素显示值**？你并不孤单。在许多测试或自动化场景中，你需要知道导航栏是隐藏、显示还是被 CSS 媒体查询切换。本教程将逐步演示——使用 Aspose.HTML for Java 的沙箱功能加载 HTML 文档、配置类似移动设备的 User‑Agent、通过选择器查询元素，最后读取其计算样式。
@@ -214,8 +210,3 @@ public class CustomSandboxDemo {
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

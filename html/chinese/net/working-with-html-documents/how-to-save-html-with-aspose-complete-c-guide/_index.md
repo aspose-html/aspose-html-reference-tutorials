@@ -21,10 +21,6 @@ title: 如何使用 Aspose 保存 HTML – 完整 C# 指南
 url: /zh/net/working-with-html-documents/how-to-save-html-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 保存 HTML – 完整 C# 指南
 
 **How to save HTML** 是在需要归档网页、提供给其他服务或仅离线检查资源时的常见任务。是否曾想过如何从 URL 加载 HTML、使用 Aspose，并将 HTML 写入流而无需处理临时文件？在本教程中，我们将一步步演示一个实用的端到端解决方案，正好实现这些功能。
@@ -234,8 +230,6 @@ class Program
 
 ## 图片示例
 
-![保存 html 示例](https://example.com/placeholder-image.png)
-
 *Alt text:* **保存 html 示例** – 可视化包含 HTML + 资源的内存流。
 
 ---
@@ -243,8 +237,3 @@ class Program
 ## 总结
 
 我们刚刚演示了使用 Aspose 强大 API **how to save HTML** 的方法，涵盖了 **loading html from url** 的细节，解释了 **how to use Aspose** 进行资源处理，并展示了将 **write HTML to stream** 的简洁方式。该方法轻量、无需临时文件，可适配云函数、后台任务，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

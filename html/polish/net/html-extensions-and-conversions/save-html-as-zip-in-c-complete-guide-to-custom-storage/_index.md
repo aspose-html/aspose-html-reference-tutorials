@@ -53,10 +53,6 @@ title: Zapisz HTML jako ZIP w C# – Kompletny przewodnik po niestandardowym prz
 url: /pl/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML jako ZIP w C# – Kompletny przewodnik po niestandardowym magazynie
 
 Potrzebujesz **zapisz HTML jako ZIP** w aplikacji .NET? Nie jesteś jedyną osobą, która zmaga się z tym problemem. W tym samouczku przeprowadzimy Cię krok po kroku, jak **zapisz HTML jako ZIP** poprzez implementację małej klasy niestandardowego magazynu, podłączenie jej do potoku HTML‑to‑ZIP oraz użycie `MemoryStream` do obsługi w pamięci.
@@ -283,8 +279,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

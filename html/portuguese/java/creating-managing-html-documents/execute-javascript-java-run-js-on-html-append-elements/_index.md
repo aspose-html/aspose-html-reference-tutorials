@@ -23,10 +23,6 @@ title: Execute JavaScript Java – Execute JS em HTML e Anexe Elementos
 url: /pt/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Executar JavaScript Java – Executar JS em HTML e Anexar Elementos
 
 Já se perguntou como **executar JavaScript Java** sem abrir um navegador? Talvez você tenha um relatório HTML que precise ajustar rapidamente, ou simplesmente queira adicionar programaticamente uma tag `<p>` a partir do seu backend Java. A boa notícia é que você não precisa de um motor pesado como o Node.js—Aspose.HTML fornece um `ScriptEngine` leve que executa JavaScript diretamente em um `HTMLDocument`.  
@@ -199,8 +195,6 @@ Se você precisar de cálculos de layout CSS ou renderização real, ainda preci
 
 ## Visão Geral Visual
 
-![Diagrama de fluxo de Execute JavaScript Java](https://example.com/execute-js-java.png "Diagrama Execute JavaScript Java mostrando carregamento do documento → motor de script → modificação do DOM → saída")
-
 *Texto alternativo da imagem:* *diagrama execute javascript java ilustrando os passos para executar JavaScript em HTML e anexar um elemento ao body.*
 
 ## Conclusão
@@ -210,8 +204,3 @@ Acabamos de demonstrar como **execute JavaScript Java** código que **run javasc
 Se você está pronto para explorar mais, tente carregar uma URL remota, manipular classes CSS ou até mesmo avaliar um script externo completo. O mesmo padrão—load → bind → evaluate → verify—servirá bem para qualquer tarefa de automação centrada no DOM.  
 
 Tem mais perguntas sobre **run js from java** ou precisa de ajuda para escalar esta abordagem? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

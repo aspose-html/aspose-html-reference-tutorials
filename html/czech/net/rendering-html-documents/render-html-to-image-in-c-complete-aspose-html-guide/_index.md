@@ -68,10 +68,6 @@ title: Vykreslení HTML do obrázku v C# – Kompletní průvodce Aspose.HTML
 url: /cs/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderování HTML do obrázku v C# – Kompletní průvodce Aspose.HTML
 
 Už jste někdy potřebovali **renderovat HTML do obrázku**, ale nebyli jste si jisti, která knihovna vám poskytne pixel‑dokonalé výsledky? Nejste sami – mnoho vývojářů narazí na tento problém, když se snaží převést živou webovou stránku na PNG pro reporty, náhledy nebo e‑mailové ukázky.
@@ -201,8 +197,6 @@ Po spuštění programu najdete `rendered_page.png` ve složce `output`. Otevře
 
 ![Snímek obrazovky vygenerovaného PNG souboru zobrazujícího výstup procesu renderování HTML do obrázku](/images/rendered_page_example.png "příklad renderování html do obrázku")
 
-*(Alt text používá primární klíčové slovo pro SEO.)*
-
 ## Časté otázky a okrajové případy
 
 - **Co když stránka obsahuje JavaScript?**  
@@ -240,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose k renderování HTML do PNG – krok za krokem](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Jak renderovat HTML do PNG pomocí Aspose – kompletní průvodce](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Renderovat HTML jako PNG v .NET s Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

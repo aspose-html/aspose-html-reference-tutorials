@@ -26,10 +26,6 @@ title: Wie man HTML in C# speichert – Vollständige Anleitung zur Verwendung e
 url: /de/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in C# speichert – Komplett‑Anleitung mit einem benutzerdefinierten Resource‑Handler
 
 Haben Sie sich schon einmal gefragt, **wie man HTML** speichert, ohne das Dateisystem zu berühren? Vielleicht bauen Sie einen cloud‑nativen Service, der eine HTML‑Seite on‑the‑fly erzeugen, zippen oder direkt an einen Client zurücksenden muss. In diesem Fall ist ein rein speicherbasiertes Vorgehen genau das Richtige.  
@@ -259,8 +255,3 @@ Der Ansatz ist leichtgewichtig, testfreundlich und ideal für cloud‑first Arch
 - Das Ergebnis direkt als HTTP‑Antwort in ASP.NET Core streamen.
 
 Probieren Sie es aus, passen Sie den Handler an Ihre Bedürfnisse an und lassen Sie die In‑Memory‑Magie Ihre HTML‑Verarbeitung vereinfachen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

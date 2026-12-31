@@ -26,10 +26,6 @@ title: JavaScript uitvoeren in Java – Complete gids voor het toevoegen van ele
 url: /nl/java/advanced-usage/execute-javascript-in-java-complete-guide-to-appending-eleme/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaScript uitvoeren in Java – Complete gids voor het toevoegen van elementen aan de body
 
 Heb je ooit **JavaScript in Java** moeten uitvoeren maar wist je niet hoe je de twee werelden moet verbinden? Je bent niet de enige. Veel Java‑ontwikkelaars lopen tegen een muur wanneer ze **JavaScript DOM-manipulatie** willen doen zonder een volledige browser te starten. Het goede nieuws? Met Aspose.HTML kun je een script uitvoeren, **een element aan de body toevoegen**, en de gewijzigde markup opslaan — allemaal vanuit pure Java‑code.
@@ -202,8 +198,3 @@ Als je geïnteresseerd bent in **JavaScript vanuit Java uitvoeren** voor testen 
 ---
 
 *Happy coding! Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt of wilt delen hoe je dit voorbeeld hebt uitgebreid.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

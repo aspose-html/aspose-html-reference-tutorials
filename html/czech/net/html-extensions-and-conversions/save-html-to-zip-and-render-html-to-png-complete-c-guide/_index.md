@@ -24,10 +24,6 @@ title: Uložení HTML do ZIP a renderování HTML do PNG – kompletní průvodc
 url: /cs/net/html-extensions-and-conversions/save-html-to-zip-and-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte HTML do ZIP a renderujte HTML do PNG – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **save HTML to ZIP**, ale nebyli jste si jisti, jak udržet celý proces čistě v paměti a přitom získat úhledný archiv? Nejste v tom sami. Mnoho vývojářů narazí na tuto překážku, když se snaží zabalit web‑assety, aniž by se dvakrát dotkli disku.  
@@ -259,8 +255,3 @@ Pokud otevřete `output.zip`, uvidíte uvnitř `input.html`; otevření `output.
 | **Mohu přidat více HTML souborů do stejného ZIP?** | Ano. Stačí vytvořit další instance `HTMLDocument` a pro každou zavolat `Save(zipHandler)`. Každé volání vytvoří novou položku s původním názvem souboru dokumentu. |
 | **Co když moje HTML odkazuje na externí obrázky?** | Ujistěte se, že jsou obrázky dostupné pomocí relativních cest a že je před renderováním zkopírujete do zipu, nebo je vložíte jako base‑64 data URI. |
 | **Je třída `Font` multiplatformní?** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

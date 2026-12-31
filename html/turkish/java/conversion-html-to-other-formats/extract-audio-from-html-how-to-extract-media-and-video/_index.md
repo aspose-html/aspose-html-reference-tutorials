@@ -22,10 +22,6 @@ title: HTML'den ses çıkarma – Medya ve videoyu nasıl çıkarılır
 url: /tr/java/conversion-html-to-other-formats/extract-audio-from-html-how-to-extract-media-and-video/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Ses Çıkarma – Full‑Stack Medya Çıkarma Öğreticisi
 
 Hiç **HTML'den ses çıkarma** ihtiyacı duydunuz mu ama hangi kütüphanenin işi halledeceğinden emin değildiniz? Tek başınıza değilsiniz. Birçok geliştirici, bir web sayfası video ya da podcast gömülü olduğunda ve bu dosyaları çevrim dışı işlemek istediklerinde bir çıkmaza giriyor.
@@ -193,8 +189,3 @@ Bunların hepsi yukarıda gösterilen desenin basit uzantılarıdır.
 Sonraki adımlar? Tüm medya öğeleri üzerinden döngü kurmayı deneyin, farklı çıktı formatlarıyla oynayın ya da çıkarıcıyı daha büyük bir web‑tarama hattına entegre edin. Olanaklar, web kadar sınırsız.
 
 Sorularınız mı var ya da tuhaf bir kenar durumuyla mı karşılaştınız? Aşağıya yorum bırakın, mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Membaca CSS di Java – Ekstrak Gaya yang Dihitung Langkah demi Lang
 url: /id/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca CSS di Java – Ekstrak Gaya yang Dihitung Langkah-demi-Langkah
 
 Pernah bertanya-tanya **cara membaca CSS** dari file HTML saat Anda menulis kode Java? Mungkin Anda perlu mengambil warna latar belakang dari paragraf yang disorot atau Anda sedang membangun mesin tema yang menyesuaikan dengan gaya yang ditentukan pengguna. Singkatnya, Anda ingin **select element by class**, mengambil gaya yang dihitung, dan kemudian **extract CSS properties** untuk diproses lebih lanjut.  
@@ -225,8 +221,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi **extract css properties java** untu
 Punya pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar di bawah, dan selamat coding!
 
 ![Diagram showing how Java reads CSS, selects an element by class, and extracts computed style – how to read css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

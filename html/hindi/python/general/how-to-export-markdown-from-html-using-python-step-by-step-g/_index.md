@@ -54,10 +54,6 @@ title: Python का उपयोग करके HTML से मार्कड
 url: /hi/python/general/how-to-export-markdown-from-html-using-python-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से Markdown निर्यात कैसे करें Python का उपयोग करके – चरण‑दर‑चरण गाइड
 
 यदि आपको मौजूदा HTML पेज से **how to export markdown** निर्यात करने की आवश्यकता है, तो यह गाइड Python में तैयार‑से‑चलाने योग्य समाधान दिखाता है। चाहे आप एक स्थैतिक साइट का दस्तावेज़ बना रहे हों, ब्लॉग पोस्ट माइग्रेट कर रहे हों, या कंटेंट‑पाइपलाइन बना रहे हों, आप सीखेंगे कि HTML को markdown में कैसे बदलें, HTML को markdown के रूप में निर्यात करें, और अपने IDE को छोड़े बिना markdown file python style में लिखें।
@@ -242,8 +238,3 @@ batch_convert("YOUR_DIRECTORY")
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET में Aspose.HTML के साथ HTML को Markdown में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown को HTML में बदलें – Java गाइड PDF आउटपुट के साथ](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

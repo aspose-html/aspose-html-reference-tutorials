@@ -39,7 +39,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -49,10 +49,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: HTML에서 마크다운 만들기 – 전체 파이썬 가이드 (Aspose.HTML)
 url: /ko/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML에서 마크다운 만들기 – 전체 Python 가이드 (Aspose.HTML)
 
@@ -96,7 +91,7 @@ HTML을 **마크다운으로 만들** 필요했지만 어떤 라이브러리를 
 다음 pip 명령 하나로 라이브러리를 설치할 수 있습니다:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(강력히 권장) 안에서 작업한다면, 먼저 활성화하여 의존성을 깔끔하게 관리하세요.
@@ -262,7 +257,7 @@ python convert.py
 ## Frequently Asked Questions (FAQs)
 
 **Q: Does this work on Windows, macOS, and Linux?**  
-A: Yes. Aspose.HTML은 순수 Python이며 모든 주요 플랫폼용 네이티브 바이너리를 제공합니다. 올바른 wheel(`pip install aspose-html`이 자동 처리)을 사용하면 됩니다.
+A: Yes. Aspose.HTML은 순수 Python이며 모든 주요 플랫폼용 네이티브 바이너리를 제공합니다. 올바른 wheel(`pip install aspose-html-net`이 자동 처리)을 사용하면 됩니다.
 
 **Q: What if my HTML contains JavaScript that manipulates the DOM?**  
 A: Aspose.HTML은 정적 마크업만 파싱하고 스크립트를 실행하지 않습니다. 동적 콘텐츠가 필요하면 헤드리스 브라우저(예: Playwright)로 페이지를 렌더링한 뒤 결과 HTML을 변환기에 전달하세요.
@@ -311,8 +306,3 @@ A: 라이브러리는 수백 메가바이트 규모의 문서까지 처리할 �
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML for .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown을 HTML로 변환 (Java) – Aspose.HTML 사용](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

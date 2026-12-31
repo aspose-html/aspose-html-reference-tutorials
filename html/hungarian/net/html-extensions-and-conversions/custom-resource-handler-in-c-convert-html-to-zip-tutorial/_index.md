@@ -24,10 +24,6 @@ title: Egyéni erőforráskezelő C#-ban – HTML ZIP-be konvertálás útmutat�
 url: /hu/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi erőforráskezelő – HTML konvertálása ZIP-be C#‑ban
 
 Gondoltad már, hogyan **egyedi erőforráskezelő** segítségével alakíthatod át a nyers HTML‑t egy ZIP‑fájlba? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy HTML‑oldalt kell összecsomagolni az összes asset‑jével anélkül, hogy ideiglenes fájlokkal szennyezné a lemezt. A jó hír? Az Aspose.HTML‑del mindezt memóriában megteheted, és a trükk egy egyedi erőforráskezelőben rejlik.
@@ -235,10 +231,3 @@ Készen állsz a következő lépésre? Próbáld meg beágyazni a CSS‑t és a
 --- 
 
 *Az egyedi erőforráskezelő HTML‑t ZIP‑fájlba alakító folyamata.*
-
-![egyedi erőforráskezelő munkafolyama](https://example.com/placeholder-image.png "egyedi erőforráskezelő munkafolyama")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

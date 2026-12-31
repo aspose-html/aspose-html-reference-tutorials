@@ -30,10 +30,9 @@ schemas:
   - answer: Yes—just feed each URL into `requests.get(url, stream=True)` and write
       the content to a file. Remember to handle relative URLs with `urljoin`.
     question: Can I fetch the icons automatically?
-  - answer: 'Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
+  - answer: Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
       and pass the HTML string to BeautifulSoup. Just be mindful of robots.txt and
-      rate limits. --- ## Wrap‑Up We’ve covered **how to extract icons** from any
-      static HTML using Python, from reading the file to printing out each f'
+      rate limits.
     question: Does this work on remote pages?
   type: FAQPage
 tags:
@@ -44,10 +43,6 @@ tags:
 title: Cách trích xuất biểu tượng từ HTML bằng Python – Hướng dẫn toàn diện
 url: /vi/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Trích Xuất Icon từ HTML bằng Python – Hướng Dẫn Toàn Diện
 
@@ -66,8 +61,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua việc đọc một tệp HTML
 Không cần dịch vụ bên ngoài—chỉ cần thư viện chuẩn và gói **BeautifulSoup** phổ biến.
 
 ---
-
-![Ảnh chụp màn hình cho thấy script Python trích xuất icon – cách trích xuất icon](https://example.com/images/extract-icons-python.png "cách trích xuất icon")
 
 *Văn bản alt hình ảnh: "cách trích xuất icon bằng script Python"*
 
@@ -250,8 +243,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách Truy Vấn HTML trong Java – Hướng Dẫn Toàn Diện](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cách Chỉnh Sửa Cây Tài Liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Lưu Tài Liệu HTML vào Tệp trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

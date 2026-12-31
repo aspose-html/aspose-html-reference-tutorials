@@ -35,10 +35,6 @@ title: 'Java XPath 튜토리얼: HTML 파일에서 이미지 src 추출'
 url: /ko/java/creating-managing-html-documents/java-xpath-tutorial-extract-image-src-from-an-html-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java XPath 튜토리얼 – HTML 파일에서 이미지 src 추출
 
 **java xpath tutorial**가 필요하다면, 이 가이드는 HTML 파일을 읽고, HTML 문서를 로드한 뒤 XPath를 사용해 각 이미지의 `src` 속성을 추출하는 방법을 보여줍니다. 완전한 컴파일‑가능 프로그램을 확인하고, 각 단계가 왜 중요한지 이해하게 됩니다.
@@ -204,8 +200,3 @@ Happy coding!
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Iterate NodeList Java – Read HTML & Get Image src](/html/english/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/)
 - [How to Use XPath in Java – Read HTML and Extract Text](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

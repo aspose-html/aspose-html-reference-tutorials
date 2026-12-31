@@ -58,10 +58,6 @@ title: Cara memuat dokumen HTML dengan streaming di Python
 url: /id/python/general/how-to-load-html-document-with-streaming-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat dokumen html dengan streaming di Python
 
 Jika Anda perlu **memuat dokumen html** yang berukuran ratusan megabyte atau lebih, Anda akan segera menghadapi masalah penggunaan memori. Panduan ini menunjukkan solusi lengkap yang siap dijalankan menggunakan **HTML streaming** untuk menjaga konsumsi memori tetap rendah sekaligus memberi Anda akses penuh ke isi dokumen.
@@ -73,7 +69,7 @@ Anda akan belajar cara mengonfigurasi `HtmlSaveOptions`, mengaktifkan streaming,
 Sebelum memulai, pastikan Anda memiliki:
 
 * Python 3.8 atau yang lebih baru terpasang.  
-* Perpustakaan `aspose.html` (`pip install aspose-html`) – menyediakan `HTMLDocument` dan `HtmlSaveOptions`.  
+* Perpustakaan `aspose.html` (`pip install aspose-html-net`) – menyediakan `HTMLDocument` dan `HtmlSaveOptions`.  
 * Direktori yang berisi file HTML besar yang ingin Anda kerjakan (misalnya, `large.html`).
 
 Persyaratan ini minimal, sehingga Anda dapat fokus pada logika inti memuat dokumen HTML secara efisien.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Load HTML Document Java – Complete Guide with XPath & CSS](/html/english/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/)
 - [Load HTML Using URL in .NET with Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

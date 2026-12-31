@@ -23,10 +23,6 @@ title: Jak povolit JavaScript při převodu HTML na PDF v Javě
 url: /cs/java/conversion-html-to-other-formats/how-to-enable-javascript-when-converting-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit JavaScript při převodu HTML na PDF v Javě
 
 Už jste se někdy zamýšleli **jak povolit JavaScript** během převodu HTML → PDF? Možná jste se snažili vykreslit dashboard, ale grafy zůstaly prázdné, protože skripty na stránce se nikdy nespustily. To je častý problém – JavaScript je ve výchozím nastavení vypnutý z bezpečnostních důvodů, takže dynamický obsah se ztratí.  
@@ -148,8 +144,3 @@ Jste připraveni na další krok? Zkuste převod do jiných formátů, experimen
 ---
 
 ![jak povolit JavaScript při převodu Aspose HTML na PDF](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

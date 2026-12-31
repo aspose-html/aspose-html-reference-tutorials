@@ -55,10 +55,6 @@ title: Python में Aspose.HTML के साथ HTML प्रोसेस�
 url: /hi/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML के साथ HTML प्रोसेसिंग गहराई को सीमित करें
 
 यदि आपको **Python में HTML प्रोसेसिंग गहराई को सीमित** करने की आवश्यकता है, तो Aspose.HTML इसे करने का एक सरल तरीका प्रदान करता है। CSS और JavaScript हैंडलिंग की गहराई को नियंत्रित करने से गहराई‑से‑गहराई वाले रिसोर्स चेन द्वारा अतिरिक्त मेमोरी का उपभोग रोकता है, जो बड़े पेज या सर्वर‑साइड बैच जॉब्स के लिए आवश्यक है।
@@ -81,7 +77,7 @@ url: /hi/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 यह लाइब्रेरी PyPI के माध्यम से वितरित की जाती है। अपने टर्मिनल में निम्न कमांड चलाएँ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 इंस्टॉलेशन वर्तमान प्लेटफ़ॉर्म के लिए कोर नेटिव बाइनरीज़ को खींचता है, इसलिए अतिरिक्त सिस्टम पैकेज की आवश्यकता नहीं होती।
@@ -193,8 +189,3 @@ Happy coding, and keep your HTML pipelines lean!
 - [Memory Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

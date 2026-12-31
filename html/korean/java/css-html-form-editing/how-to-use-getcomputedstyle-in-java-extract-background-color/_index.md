@@ -23,10 +23,6 @@ title: Java에서 getComputedStyle 사용 방법 – 배경색 및 기타 CSS �
 url: /ko/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 getComputedStyle 사용 방법 – 배경색 및 기타 CSS 속성 추출
 
 브라우저가 요소에 적용하는 정확한 색상을 **getComputedStyle** 로 읽어본 적 있나요? 시각 회귀 테스트 스위트를 만들고 있든, PDF 내보내기를 위해 최종 폰트 크기를 가져와야 하든, 상황은 동일합니다: HTML 파일이 있고, 원시 스타일시트 규칙이 아니라 *계산된* CSS가 필요합니다.
@@ -277,8 +273,3 @@ Text color: #333
 - 전체 미디어 쿼리 처리를 위해 헤드리스 브라우저와 통합하기.
 
 실험해 보시고, 의견을 알려 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

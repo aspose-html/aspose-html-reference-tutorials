@@ -51,10 +51,6 @@ title: 如何使用沙箱進行 HTML 轉 PDF 轉換 – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 sandbox 進行 HTML‑to‑PDF 轉換 – 完整 Java 指南
 
 有沒有想過在需要將網頁轉成 PDF、又不想讓主應用程式暴露於危險腳本時，**如何使用 sandbox**？你並不孤單。許多開發者在嘗試**將 HTML 轉換為 PDF**時，會因惡意 JavaScript 或意外的網路呼叫而卡住。  
@@ -154,8 +150,6 @@ Conversion.convert(
 
 程式執行完畢後，你會在 `output` 資料夾中找到 `responsive.pdf`。使用任何 PDF 檢視器開啟，你應該會看到 `responsive.html` 在 1280 × 800 虛擬螢幕、DPI 倍數 2.0 下的完整版面。所有圖片、字型與 CSS 媒體查詢皆會遵循先前**設定的視口大小**與**自訂使用者代理**。
 
-![如何使用 sandbox 範例圖示](https://example.com/images/sandbox-diagram.png "如何使用 sandbox")
-
 *圖片替代文字：* 如何使用 sandbox – sandbox 工作流程圖
 
 ## 步驟 5 – 完整可執行範例
@@ -238,8 +232,3 @@ public class SandboxExample {
 - [如何使用 Aspose.HTML 為 HTML‑to‑PDF Java 設定字型](/html/english/java/configuring-environment/configure-fonts/)
 - [從 HTML 建立 PDF – 在 Aspose.HTML for Java 中設定使用者樣式表](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [如何使用 Aspose.HTML for Java 將 HTML 轉換為 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

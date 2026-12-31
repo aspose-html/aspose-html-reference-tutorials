@@ -48,10 +48,6 @@ title: Python ile derinlik sınırlamasıyla HTML nasıl ayrıştırılır
 url: /tr/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile derinlik sınırlaması kullanarak HTML nasıl ayrıştırılır
 
 Büyük bir rapordan **how to parse html** almanız gerektiğinde, ilk adım derin iç içeliği durduracak bir güvenlik ağıyla HTML belgesini yüklemektir. Bu öğreticide, bir HTML belgesini nasıl yükleyeceğinizi, maksimum işleme derinliğini nasıl ayarlayacağınızı ve kaynaklar birbirine referans verdiğinde **sonsuz yinelemeyi önleyeceğinizi** gösteriyoruz.
@@ -213,17 +209,10 @@ Bu konuları keşfetmek, **load html document** nesnelerini verimli bir şekilde
 
 Bu kılavuzu izleyerek **how to parse html** güvenle nasıl yapılır, **load html document** özel bir derinlik sınırıyla nasıl yüklenir ve herhangi bir rekürsif dolaşımda **prevent infinite recursion** nasıl sağlanır öğrenmiş oldunuz. Deseni kendi projelerinize uygulayın ve derinlik ayarını kaynak dosyalarınızın karmaşıklığına göre ayarlayın. İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [how to query html in Java – load HTML, CSS selector, and extract headings](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

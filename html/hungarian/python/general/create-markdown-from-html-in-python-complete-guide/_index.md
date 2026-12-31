@@ -55,10 +55,6 @@ title: Markdown készítése HTML‑ből Pythonban – Teljes útmutató
 url: /hu/python/general/create-markdown-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑ből Markdown készítése Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan lehet HTML-t** tiszta, olvasható Markdown‑dá alakítani anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár egy blog migrálásáról, egy statikus weboldal generátor építéséről, vagy csak egy gyors egyedi konverzióról van szó, a **HTML‑ből markdown készítése** egy hasznos képesség minden Python fejlesztő számára.
@@ -89,7 +85,7 @@ Ennyi. Ha valamelyik hiányzik, szánj egy pillanatot a Python telepítésére a
 A legegyszerűbb módja a **HTML‑ből markdown készítése** Pythonban, ha a `aspose.html` csomagot használod, amely egy megbízható `MarkdownSaveOptions` osztállyal érkezik. Futtasd a következő parancsot:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), először aktiváld azt; különben a csomag globálisan települ, és ütközhet más projektekhez.
@@ -227,7 +223,7 @@ Röviden, a bemutatott **convert html to markdown** munkafolyamat robusztus, kar
 
 ## Gyors összefoglaló
 
-- Telepítsd az `aspose-html`‑t (`pip install aspose-html`).  
+- Telepítsd az `aspose-html`‑t (`pip install aspose-html-net`).  
 - Töltsd be a HTML‑t a `HTMLDocument`‑del.  
 - Opcionálisan finomhangold a `MarkdownSaveOptions`‑t.  
 - Hívd meg a `Converter.convert_html`‑t, hogy `.md` fájlt kapj.  
@@ -254,8 +250,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [HTML konvertálása Markdown‑dá Aspose.HTML Java‑ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdown‑dá .NET‑ben Aspose.HTML használatával](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown HTML‑dé konvertálása Java‑ban – Aspose.HTML használatával](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

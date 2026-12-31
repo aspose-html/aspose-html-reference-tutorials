@@ -26,10 +26,6 @@ title: Hogyan kapjuk meg a CSS-t Java-ban – Számított stílus lekérése az 
 url: /hu/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapjunk CSS-t Java‑ban – Számított stílus lekérése az Aspose.HTML segítségével
 
 Valaha is elgondolkodtál **hogyan lehet CSS-t** lekérni egy HTML dokumentumból Java kód írása közben? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy olyan stílus attribútumot kell beolvasni, amelyet a böngésző motorja számított ki, különösen, ha az eredeti CSS egy külső stíluslapban található.  
@@ -268,8 +264,6 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 
 ## Vizuális összefoglaló
 
-![How to Get CSS in Java – diagram of loading HTML, accessing window, retrieving element, and extracting style](placeholder-image.png "How to Get CSS in Java")
-
 *Alt szöveg:* *How to Get CSS in Java – diagram, amely bemutatja a HTML betöltését, a window elérését, az elem lekérését és a stílus kinyerését.*
 
 ---
@@ -285,8 +279,3 @@ A következő lépések lehetnek:
 * **Integráció** ebbe a megközelítésbe egy nagyobb web‑scraping pipeline‑ba.
 
 Próbáld ki, törj bele, majd építsd újra – a gyakorlati tanulás a leggyorsabb út a mesteri szint eléréséhez. Ha bármilyen problémába ütközöl, hagyj kommentet lent; jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

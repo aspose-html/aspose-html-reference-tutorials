@@ -25,10 +25,6 @@ title: Jalankan JavaScript di Java – Jalankan JS dari HTML
 url: /id/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan JavaScript di Java – Menjalankan JS dari HTML
 
 Pernah bertanya-tanya bagaimana cara **menjalankan JavaScript di Java** tanpa membuka browser? Anda tidak sendirian. Banyak pengembang perlu menjalankan skrip kecil yang berada di dalam file HTML—mungkin untuk menghitung nilai, memvalidasi data, atau sekadar mengambil variabel ke dalam logika Java mereka.  
@@ -254,8 +250,3 @@ Jika Anda penasaran tentang langkah selanjutnya, coba:
 - Menggabungkan teknik ini dengan Selenium untuk pengujian UI headless di mana Anda perlu memeriksa nilai yang dihitung.
 
 Cobalah, ubah potongan kode, dan biarkan mesin JavaScript melakukan pekerjaan berat sementara kode Java Anda tetap bersih dan tipe‑aman. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Comment exécuter JavaScript dans Java avec CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment exécuter du javascript dans java avec CompletableFuture
 
@@ -153,7 +150,6 @@ Nous attachons maintenant un callback avec `thenAccept` pour imprimer le résult
 > **Pourquoi nous appelons `get()` :** Dans une vraie application, vous continueriez probablement le traitement ailleurs. Ici nous bloquons pour garder l’exemple autonome.
 
 ## Vue d’ensemble visuelle
-![Diagramme montrant comment exécuter du JavaScript de façon asynchrone avec CompletableFuture](https://example.com/diagram.png "Comment exécuter du JavaScript – Flux asynchrone")
 
 [Diagramme montrant comment exécuter du JavaScript de façon asynchrone avec CompletableFuture](https://example.com/diagram.png "Comment exécuter du JavaScript – Flux asynchrone")
 
@@ -231,11 +227,3 @@ R : Oui. Utilisez `scriptEngine.put("myObject", javaObject)` avant l'évaluati
 - [Comment exécuter du Javascript de façon asynchrone en utilisant Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Activer l'exécution de scripts en Java – Guide complet Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Exécuter du Javascript en Java – Guide complet pour exécuter du Js depuis](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: วิธีสร้างเอกสาร HTML และแก้ไ�
 url: /th/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร html และแก้ไขเนื้อหาใน Python
 
 หากคุณต้องการ **create html document** ตั้งแต่ต้นและเปลี่ยนแปลงองค์ประกอบของมันโดยโปรแกรมมิ่ง คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เห็นสคริปต์สั้น ๆ ที่สามารถรันได้ซึ่งสร้างไฟล์ เลือกย่อหน้าด้วย CSS selector ปรับข้อความ และเขียนผลลัพธ์กลับไปยังดิสก์
@@ -231,8 +227,3 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 - [สร้างเอกสาร HTML ด้วย Aspose.HTML – คู่มือขั้นตอนโดยละเอียด](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [วิธีแก้ไขโครงสร้างเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

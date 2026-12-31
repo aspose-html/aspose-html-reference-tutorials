@@ -37,10 +37,6 @@ title: Aspose.HTML के साथ HTML को ZIP में सहेजें
 url: /hi/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ HTML को ZIP में सहेजें – पूर्ण गाइड
 
 यदि आपको **HTML को ZIP में सहेजना** जल्दी से करना है, तो यह ट्यूटोरियल आपको Aspose.HTML for .NET के साथ यह बिल्कुल कैसे करना है दिखाता है। पहले दो वाक्यों के अंत तक आप समझ जाएंगे कि एक **custom resource handler** कैसे आपको प्रत्येक रिसोर्स के स्थान को नियंत्रित करने देता है, जिससे आप कुछ ही कोड लाइनों के साथ **HTML को ZIP में बदल सकते** हैं, **HTML को ZIP के रूप में सहेज सकते** हैं, या **HTML से ZIP बना सकते** हैं।
@@ -251,8 +247,6 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 
 नीचे एक सिंगल‑फ़ाइल कंसोल प्रोग्राम है जिसे आप कॉपी, पेस्ट और रन कर सकते हैं। इसमें ऊपर चर्चा किए गए सभी भाग शामिल हैं।
 
-
-
 ## अब आपको आगे क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं ताकि आप अतिरिक्त API फीचर्स में माहिर हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -260,8 +254,3 @@ using (ZipArchive archive = new ZipArchive(zipToOpen, ZipArchiveMode.Update))
 - [HTML को C# में सहेजने का तरीका – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में HTML को ज़िप करने का तरीका – HTML को ZIP में सहेजें](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML को ZIP के रूप में सहेजें – पूर्ण C# ट्यूटोरियल](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

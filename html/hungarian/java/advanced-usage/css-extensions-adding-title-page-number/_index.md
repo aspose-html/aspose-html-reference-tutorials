@@ -53,10 +53,6 @@ url: /hu/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re Java-ban: Oldalmargók beállítása az Aspose.HTML segítségével
 
 Ebben az útmutatóban megtudja, hogyan **konvertálhat HTML-t PDF-re Java‑stílusban** az Aspose.HTML for Java használatával, miközben megtanulja, hogyan állíthat be egyéni oldalmargókat, szúrhat be oldalszámokat, és adhat hozzá dokumentumcímet. Lépésről‑lépésre vezetünk végig, olyan útmutatást adva, amelyet beilleszthet a saját projektjébe, így néhány perc alatt professzionális kinézetű PDF-eket hozhat létre közvetlenül HTML‑ből.
@@ -210,15 +206,8 @@ Részletesebb útmutatásért tekintse meg a hivatalos [Aspose.HTML for Java dok
 **Tesztelve ezzel:** Aspose.HTML for Java 23.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Oldalszámok hozzáadása Aspose.HTML Java‑val – Haladó használat](/html/java/advanced-usage/)
 - [PDF oldalméret beállítása Aspose.HTML for Java‑val](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [HTML konvertálása PDF-re Java – Az Aspose.HTML for Java használatával](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

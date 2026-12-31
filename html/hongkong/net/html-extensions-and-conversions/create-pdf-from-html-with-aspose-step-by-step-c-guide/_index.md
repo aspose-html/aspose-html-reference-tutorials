@@ -22,10 +22,6 @@ title: 使用 Aspose 從 HTML 產生 PDF – C# 一步一步教學
 url: /zh-hant/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 從 HTML 建立 PDF – 步驟說明 C# 教學
 
 曾經需要**從 HTML 建立 PDF**，但不確定哪個函式庫能提供像素完美的結果嗎？你並不孤單。許多開發者在嘗試將網頁片段轉換為可列印文件時，常會遇到文字模糊或版面錯亂的問題。
@@ -146,8 +142,6 @@ Console.WriteLine($"PDF successfully created at: {outputPath}");
 
 ### 預期輸出
 
-![create pdf from html example output](https://example.com/images/pdf-output.png "create pdf from html example output")
-
 *此截圖顯示產生的 PDF，標題「Hello, Aspose!」因文字提示而呈現銳利。*
 
 ---
@@ -215,8 +209,3 @@ pdfRenderOptions.SecurityOptions = new PdfSecurityOptions
 接下來，你可以嘗試將簡易標記換成完整的網頁，實驗 CSS 分頁，或探索安全性選項以鎖定 PDF。所有這些步驟皆屬於 **convert HTML to PDF** 與 **how to use Aspose** 的應用範疇。
 
 如有任何問題，歡迎留下評論，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: HTML を PDF に変換 – Java におけるカスタムページサイ�
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換 – カスタムページサイズと余白（Java）
 
 Ever needed to **convert HTML to PDF** and wondered how to control the page dimensions? In this tutorial we’ll walk you through a complete, ready‑to‑run solution that shows how to **convert HTML to PDF** with a *custom PDF page size*, how to **set PDF margins**, and even how to **set PDF page width** using Aspose.HTML for Java.  
@@ -175,10 +171,6 @@ PDF created with custom layout at YOUR_DIRECTORY/output.pdf
 * コンテンツ周囲の均一な余白。  
 * `setMediaType("print")` により、印刷時と同様に CSS が適用されていること。
 
-![HTML を PDF に変換した例の出力](https://example.com/convert-html-to-pdf-output.png "HTML を PDF に変換した例の出力")
-
-*画像の alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ## よくあるエッジケースと対処方法
 
 | 問題 | 症状 | 対処法 |
@@ -230,8 +222,3 @@ public class PdfConversionAdvanced {
 ```
 
 このプログラムを実行すると、指定した正確な寸法と余白を持つ `output.pdf` が生成され、 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

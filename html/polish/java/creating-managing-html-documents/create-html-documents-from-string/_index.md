@@ -14,10 +14,6 @@ url: /pl/java/creating-managing-html-documents/create-html-documents-from-string
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz HTML z kodu przy użyciu Aspose.HTML dla Javy i zapisz
 
 ## Wprowadzenie
@@ -122,13 +118,6 @@ Teraz wiesz, jak **tworzyć HTML z kodu**, **generować HTML z łańcucha znakó
 
 ---
 
-**Last Updated:** 2026-04-08  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-04-08  
+**Testowano z:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  

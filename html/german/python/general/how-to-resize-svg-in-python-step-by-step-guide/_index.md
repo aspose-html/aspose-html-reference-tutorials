@@ -43,10 +43,6 @@ title: Wie man SVG in Python in der Größe ändert – Schritt‑für‑Schritt
 url: /de/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SVG in Python skaliert – Vollständiges Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man SVG ohne einen Grafik‑Editor verkleinert**? Vielleicht haben Sie ein Logo, das für ein Web‑Banner 200 px breit sein muss, oder Sie bereiten Dutzende von Icons für eine Mobile‑App vor. Die gute Nachricht: Das geht komplett in Python – ohne Photoshop, ohne Inkscape‑UI, nur ein paar Zeilen Code.
@@ -239,14 +235,8 @@ Haben Sie Fragen zu Verläufen, eingebetteten Schriften oder der Integration in 
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [SVG mit Aspose.HTML in .NET in ein Bild umwandeln](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [SVG mit Aspose.HTML in .NET in ein PDF umwandeln](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [SVG‑Dokument mit Aspose.HTML in .NET als PNG rendern](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

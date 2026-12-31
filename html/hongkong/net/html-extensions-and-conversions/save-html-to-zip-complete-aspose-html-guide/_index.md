@@ -46,10 +46,6 @@ title: 將 HTML 儲存為 ZIP – 完整 Aspose.Html 指南
 url: /zh-hant/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 HTML 儲存為 ZIP – 完整 Aspose.Html 指南
 
 是否曾需要 **save HTML to ZIP**（將 HTML 儲存為 ZIP），卻不確定該選擇哪個 API？您並不孤單。許多開發人員在嘗試將 HTML 頁面與其圖片、CSS 及腳本一起打包成單一壓縮檔時，常會卡關。好消息是？Aspose.Html 讓這件事變得輕而易舉，且只需一個小型自訂的 `ResourceHandler`，即可即時 **create zip archive stream**（建立 zip 壓縮檔串流）。
@@ -67,8 +63,6 @@ url: /zh-hant/net/html-extensions-and-conversions/save-html-to-zip-complete-aspo
 **Prerequisites** – 您需要 .NET 6+（或 .NET Framework 4.6+）、Aspose.Html for .NET 套件，以及基本的 C# 知識。無需其他第三方工具。
 
 ---
-
-![顯示將 HTML 儲存為 zip 流程的圖示](https://example.com/images/save-html-to-zip-diagram.png "save html to zip 範例圖示")
 
 ## 將 HTML 儲存為 ZIP – 步驟概覽
 
@@ -277,8 +271,3 @@ class Program
 - [如何在 C# 中壓縮 HTML – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [將 HTML 儲存為 ZIP – 完整 C# 教學](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [在 C# 中將 HTML 儲存為 ZIP – 完整記憶體內範例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

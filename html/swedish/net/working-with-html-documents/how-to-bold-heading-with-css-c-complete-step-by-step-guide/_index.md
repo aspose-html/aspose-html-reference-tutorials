@@ -24,10 +24,6 @@ title: Hur man gör rubriker fetstilta med CSS & C# – Komplett steg‑för‑s
 url: /sv/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man gör rubrik fet – Fullständig guide för CSS & C#
 
 Har du någonsin undrat **hur man gör rubrik fet** på en webbsida utan att gräva igenom oändliga dokument? Du är inte ensam. De flesta utvecklare stöter på detta problem när de behöver en snabb visuell justering, särskilt när de blandar HTML, CSS och lite C# för att driva UI:n.  
@@ -287,8 +283,3 @@ Fet och kursiv är visuella ledtrådar, inte semantiska. För skärmläsare bör
 ## Slutsats
 
 Vi har gått igenom allt du behöver veta om **hur man gör rubrik fet** och **hur man applicerar kursiv**, samt tricket att **applicera fet och kursiv** tillsammans och **sätta rubrikens teckensnittsvikt** programatiskt från C#. Genom att använda en liten HTML‑sida, en WinForms‑WebView2‑host och ett fåtal `ExecuteScriptAsync`‑anrop,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

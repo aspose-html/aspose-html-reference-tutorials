@@ -55,10 +55,6 @@ title: How to set PDF page size converting HTML to PDF in Java
 url: /java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set PDF page size converting HTML to PDF in Java
 
 Ever needed to **create PDF custom size** files from an HTML source but weren’t sure how to control the dimensions or image sharpness? You’re not alone—many developers hit this wall when the default A4 output looks wrong for their invoice templates or marketing flyers.  
@@ -189,9 +185,7 @@ Compile the class, execute it, and open `output.pdf`. You should see the HTML re
 - **Unexpected DPI** – Double‑check that you’re not overriding the resolution later in the pipeline (e.g., via a PDF post‑processor).  
 
 ## Visual reference
-Below is a quick screenshot of the generated PDF (A5 portrait). The alt text deliberately contains the primary keyword for SEO purposes.
-
-![Create PDF custom size example](https://example.com/images/create-pdf-custom-size.png "Create PDF custom size example")
+Below is a quick screenshot of the generated PDF (A5 portrait).
 
 ## Recap: what we achieved
 We **created a Java program that converts HTML to PDF**, explicitly **sets a custom page size**, and **increases the DPI** for sharper output. The solution is self‑contained, uses only Aspose.HTML, and can be dropped into any Maven‑based project.
@@ -233,11 +227,3 @@ A: A commercial Aspose.HTML license is required for production; a free evaluatio
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert Canvas to PDF with Aspose.HTML for Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

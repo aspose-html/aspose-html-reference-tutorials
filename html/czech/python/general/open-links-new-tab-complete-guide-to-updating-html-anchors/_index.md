@@ -45,10 +45,6 @@ title: Otevřít odkazy v novém panelu – Kompletní průvodce aktualizací HT
 url: /cs/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open Links New Tab – Kompletní průvodce aktualizací HTML odkazů
 
 Už jste někdy potřebovali **open links new tab** na statické HTML stránce, ale nevedeli ste, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na tento problém při úklidu starých stránek nebo při přidávání přístupových úprav. V tomto tutoriálu vás provedeme praktickým řešením, které **adds target blank**, **changes link target** a bezpečně **saves modified html** – vše pomocí několika řádků Pythonu.
@@ -264,8 +260,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

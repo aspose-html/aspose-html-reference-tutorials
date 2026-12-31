@@ -23,10 +23,6 @@ title: aspose html sang pdf trong Java – Thêm lề trang & PDF/A‑2b
 url: /vi/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf trong Java – Thêm lề trang & PDF/A‑2b
 
 Bạn đã bao giờ cần **aspose html to pdf** nhưng cũng phải đảm bảo tuân thủ PDF/A‑2b cấp lưu trữ và lề đồng nhất chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển đã gặp phải rào cản này khi chuyển nội dung web thành các tệp PDF ổn định lâu dài.  
@@ -188,15 +184,8 @@ Bây giờ bạn đã thành thạo **aspose html to pdf** với lề tùy chỉ
 
 Mỗi mục này dựa trên nền tảng chúng tôi vừa xây dựng, cho phép bạn cung cấp tài liệu mạnh mẽ, tuân thủ tiêu chuẩn từ bất kỳ ứng dụng Java nào.
 
-![ví dụ chuyển đổi aspose html sang pdf](https://example.com/images/aspose-html-to-pdf.png "ví dụ chuyển đổi aspose html sang pdf")
-
 *Ảnh chụp màn hình trên hiển thị một tệp PDF/A‑2b mẫu được tạo từ nguồn HTML, với lề 20 pt.*
 
 ### Tổng kết
 
 Chúng tôi đã hướng dẫn qua một giải pháp hoàn chỉnh, tự chứa cho **aspose html to pdf** trong Java, bao gồm **add page margins pdf**, **set pdf page margins**, và **convert html to pdfa**. Bây giờ bạn có một lớp có thể chạy, hiểu rõ tại sao mỗi cài đặt quan trọng, và một tập hợp các mẹo thực tiễn để duy trì mã của bạn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

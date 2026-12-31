@@ -25,10 +25,6 @@ title: Verkrijg berekende stijl Java – Haal achtergrondkleur uit HTML
 url: /nl/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Computed Style Java ophalen – Achtergrondkleur uit HTML extraheren
 
 Ever needed to **get computed style java** for a specific element but weren’t sure where to start? You’re not the only one—developers often hit a wall when trying to read the final CSS values that the browser would apply. In this tutorial we’ll walk through loading an HTML document java, locating the target element, and using Aspose.HTML to retrieve its computed style, including the elusive background color.
@@ -202,8 +198,6 @@ You can split the string on commas, trim the parentheses, and parse the numbers.
 
 ## Visual Reference
 
-![Get computed style java console output showing background color](https://example.com/images/get-computed-style-java.png "Get computed style java console output showing background color")
-
 *The screenshot above illustrates the console output when the background color is successfully extracted.*
 
 ---
@@ -219,8 +213,3 @@ Now that the basics are under your belt, consider extending the example:
 - Combine with Selenium for end‑to‑end UI testing where you verify visual properties.
 
 The sky’s the limit, and the pattern stays the same: load, locate, compute, extract. Happy coding, and may your CSS always resolve exactly as you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

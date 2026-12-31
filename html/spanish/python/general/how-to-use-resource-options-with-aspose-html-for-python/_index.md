@@ -66,10 +66,6 @@ title: Cómo usar opciones de recursos con Aspose.HTML para Python
 url: /es/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar opciones de recursos con Aspose.HTML para Python
 
 Si te preguntas **cómo usar** las opciones de manejo de recursos con Aspose.HTML para Python, este tutorial te brinda una solución completa y lista‑para‑ejecutar. Aprenderás a configurar `ResourceHandlingOptions`, limitar la profundidad máxima de manejo y cargar una página HTML grande sin agotar la memoria.
@@ -86,7 +82,7 @@ No se requieren herramientas externas más allá de la biblioteca Aspose.HTML pa
 ## Requisitos previos
 
 * Python 3.8 o posterior instalado.
-* Paquete Aspose.HTML para Python (`aspose-html`) instalado (`pip install aspose-html`).
+* Paquete Aspose.HTML para Python (`aspose-html`) instalado (`pip install aspose-html-net`).
 * Un archivo HTML de muestra (p. ej., `bigpage.html`) que contenga recursos anidados.
 * Familiaridad básica con la sintaxis de Python y la programación orientada a objetos.
 
@@ -242,8 +238,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Cómo guardar HTML en C# – Guía completa usando un controlador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cómo agregar un controlador con Aspose.HTML para Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Manejo de datos y gestión de flujos en Aspose.HTML para Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

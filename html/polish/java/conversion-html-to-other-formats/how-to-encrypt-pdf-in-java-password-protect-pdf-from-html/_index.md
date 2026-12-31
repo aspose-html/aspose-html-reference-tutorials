@@ -23,10 +23,6 @@ title: Jak zaszyfrować PDF w Javie – Zabezpiecz PDF hasłem z HTML
 url: /pl/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaszyfrować PDF w Javie – Ochrona PDF hasłem z HTML
 
 Zastanawiałeś się kiedyś **jak zaszyfrować PDF** bezpośrednio z kodu Java? Być może tworzysz portal internetowy, który pozwala użytkownikom pobierać raporty, ale musisz chronić te dokumenty przed wścibskimi oczami. Dobra wiadomość? Dzięki Aspose.HTML for Java możesz **zabezpieczyć PDF hasłem** podczas konwertowania stron HTML do PDF — bez dodatkowych narzędzi, bez ręcznych kroków.
@@ -171,8 +167,6 @@ Converter.convertDocument(
 
 ### Przegląd wizualny
 
-![diagram szyfrowania pdf](https://example.com/images/pdf-encryption.png "diagram szyfrowania pdf")
-
 *Diagram ilustruje przepływ: HTML → Converter → PdfSaveOptions (z szyfrowaniem) → Zaszyfrowany PDF.*
 
 ---
@@ -215,8 +209,3 @@ Zaczęliśmy od pytania **jak zaszyfrować PDF** podczas konwertowania HTML do P
 - **Zbadaj inne kombinacje uprawnień**: spróbuj wyłączyć drukowanie dla wysoce poufnych dokumentów.
 - **Przetwarzaj wsadowo wiele plików HTML**: otocz konwersję pętlą i wygeneruj archiwum zip zaszyfrowanych PDF‑ów.
 - **Połącz z podpisami cyfrowymi**: po szyfrowaniu użyj Aspose.PDF, aby dodać kryptograficzny podpis zapewniający nieodrzucalność
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML maken vanuit string in C# – Stapsgewijze handleiding
 url: /nl/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML maken vanuit string in C# – Stapsgewijze handleiding
 
 Heb je ooit moeten **HTML maken vanuit string** in een .NET-app en wist je niet waar te beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze dynamische pagina's, e-mailinhoud of PDF‑klaar markup on‑the‑fly willen genereren. Het goede nieuws? Met Aspose.HTML kun je een ruwe string omzetten in een volledig HTML‑document, precies bepalen hoe het wordt opgeslagen, en zelfs het resultaat rechtstreeks naar een memory stream sturen. In deze tutorial lopen we het volledige proces door—**hoe HTML op te slaan**, **HTML om te zetten naar stream**, en een **aangepaste resource‑handler** in te schakelen met `HtmlSaveOptions`.
@@ -42,8 +38,6 @@ Heb je ooit moeten **HTML maken vanuit string** in een .NET-app en wist je niet 
 - Visual Studio, Rider, of een andere editor naar keuze.
 
 Dat is alles. Geen extra services, geen externe bestanden, alleen code.
-
-![Diagram dat laat zien hoe HTML te maken vanuit string, op te slaan en naar een stream te sturen](placeholder-image.png "Diagram van HTML maken vanuit string")
 
 ## Stap 1 – Het project opzetten en Aspose.HTML installeren
 
@@ -217,8 +211,3 @@ Als je deze walkthrough leuk vond, probeer dan de `HTMLDocument`‑constructor t
 ### TL;DR
 
 Je weet nu hoe je **HTML maakt vanuit string** in C#, **hoe HTML op te slaan** kunt controleren, **HTML naar stream kunt omzetten**, en een **aangepaste resource handler** kunt aansluiten via `Aspose.HtmlSaving.HtmlSaveOptions`. De code is volledig uitvoerbaar, de uitleg behandelt zowel *wat* als *waarom*, en je hebt tips voor real‑world randgevallen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /hu/java/conversion-canvas-to-pdf/canvas-to-pdf/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF létrehozása vászonból az Aspose.HTML for Java segítségével
 
 Ebben az átfogó útmutatóban megtanulja, hogyan **hozzon létre PDF-et vászonból** az Aspose.HTML for Java segítségével. A vászon elem PDF-be konvertálása gyakori igény, amikor nyomtatható jelentéseket, számlákat vagy megosztható grafikákat kell előállítani közvetlenül a web‑alapú tartalomból. Az útmutató végére megérti, miért jó választás az Aspose.HTML a **java html to pdf conversion** feladatra, és egy azonnal futtatható kódmintát kap, amely egy HTML vászont magas minőségű PDF dokumentummá alakít. A **PDF létrehozása vászonból** képesség megbízható módot biztosít a dinamikus grafikák archiválására a böngésző‑oldali letöltésekre való támaszkodás nélkül.
@@ -127,13 +123,6 @@ Az Aspose.HTML for Java egyszerűvé teszi a **convert canvas to pdf** feladatot
 
 ---
 
-**Last Updated:** 2026-05-04  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-05-04  
+**Tesztelve:** Aspose.HTML for Java 24.10  
+**Szerző:** Aspose  

@@ -44,10 +44,6 @@ title: HTML 轉 PDF 教學 – 在 Java 中逐步將 HTML 轉換為 PDF
 url: /zh-hant/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf 教程 – 在 Java 中將 HTML 轉換為 PDF
 
 有沒有想過如何在不與命令列工具或瀏覽器技巧搏鬥的情況下將 html 轉換為 pdf？你並不是唯一有此疑問的人。在本 **html to pdf 教程** 中，我們將示範如何使用 Aspose.HTML for Java，以乾淨、程式化的方式將任何 HTML 檔案轉換成排版精美的 PDF。
@@ -73,8 +69,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert
 * 一個想要轉換的簡易 HTML 檔案（我們稱之為 `sample.html`）。  
 
 就這樣。無需 Docker、無需無頭 Chrome、無需 PDF‑box 雜耍。
-
-![生成的 PDF 截圖（來自 html to pdf 教程）](https://example.com/assets/html-to-pdf-result.png "html to pdf 教程結果預覽")
 
 ## Step 1 – Add Aspose.HTML to Your Project
 
@@ -256,8 +250,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 以下是最終的、完整的 Java 類別，已整合可選設定與授權啟用。將它貼到 IDE、調整路徑後執行——不需要其他檔案。
 
-
-
 ## What Should You Learn Next?
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並探索在實際專案中使用的其他實作方式。
@@ -265,8 +257,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 如何使用轉換器 – 在 Python 中將 HTML 轉換為 PDF/A
 url: /zh-hant/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用轉換器 – 在 Python 中將 HTML 轉換為 PDF/A
 
 有沒有想過 **如何使用轉換器** 把網頁轉成 PDF/A‑2b 檔案？你並不是唯一有此需求的人。許多開發者都需要一個可靠的方式來 **convert html to pdf**，無論是為了存檔、合規，或只是想分享頁面的靜態快照。在本教學中，我們會一步步說明完整流程、展示完整程式碼，並解釋每個部份的意義，讓你能夠 **save html as pdf** 而不會卡關。
@@ -243,8 +239,3 @@ Converter.convert(doc, pdf_options, "report_a2b.pdf")
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Html to markdown c# – przewodnik konwersji krok po kroku
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html do markdown c# – przewodnik konwersji krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **konwertować HTML do markdown**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy migrujesz blog, zasilasz generator statycznych stron, czy po prostu porządkujesz tekst, przekształcenie HTML w schludny markdown jest powszechnym problemem dla wielu programistów.  
@@ -347,10 +343,3 @@ Szczęśliwego kodowania i niech Twój markdown zawsze będzie czysty!
 - [Ładowanie dokumentów HTML z pliku w Aspose.HTML dla Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Markdown do HTML Java — konwersja z Aspose.HTML](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Kompletny przewodnik C konwersji HTML do Markdown](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

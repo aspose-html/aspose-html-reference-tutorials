@@ -49,10 +49,6 @@ title: วิธีเปิดใช้งานการสตรีมขณ�
 url: /th/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งานการสตรีมเมื่อต้องแปลง HTML เป็น PDF ด้วย Python
 
 หากคุณต้องการ **วิธีเปิดใช้งานการสตรีม** ระหว่างการแปลง HTML‑to‑PDF ขนาดใหญ่ คู่มือนี้จะแสดงขั้นตอนที่แน่นอน โดยการเปิดใช้งานการสตรีมคุณจะหลีกเลี่ยงการโหลดเอกสารทั้งหมดเข้าสู่หน่วยความจำ ซึ่งเป็นสิ่งสำคัญเมื่อคุณ แปลง HTML เป็น PDF สำหรับไฟล์ขนาดใหญ่
@@ -218,8 +214,3 @@ if __name__ == "__main__":
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [สร้าง Fixed Thread Pool สำหรับการแปลง HTML เป็น PDF แบบขนาน](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [วิธีเปิดใช้งาน JavaScript ใน Aspose HTML – โหลด HTML และดึงข้อความ](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

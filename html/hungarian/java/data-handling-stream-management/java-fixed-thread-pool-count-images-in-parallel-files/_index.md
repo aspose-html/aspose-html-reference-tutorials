@@ -23,10 +23,6 @@ title: 'Java rögzített szálkészlet: Képek számlálása párhuzamos fájlok
 url: /hu/java/data-handling-stream-management/java-fixed-thread-pool-count-images-in-parallel-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java fixed thread pool – Párhuzamos képek számlálása útmutató
 
 Gondolkodtál már azon, hogyan **java fixed thread pool**-ot használva vághatsz át tucatnyi HTML fájlon, és szerezhetsz gyors képszámlálást? Lehet, hogy egy könyvtárra bámultál, és azt gondoltad: „Tudnom kell, hány `<img>` címke van minden fájlban”, majd rájöttél, hogy egy egy‑szálas ciklus örökké tartana.
@@ -250,8 +246,3 @@ Most végigvettünk egy teljes, önálló példát, amely bemutatja, hogyan lehe
 Próbáld ki, állítsd be a szálak számát, és esetleg adj hozzá CSV exportot az eredményekhez. A határ csak a képzeleted, ha egy szilárd párhuzamossági alapot kombinálsz egy praktikus könyvtárral, mint az Aspose.HTML. Jó kódolást!
 
 ![java fixed thread pool diagram](image.png){alt="java fixed thread pool diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

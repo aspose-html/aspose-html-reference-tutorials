@@ -33,10 +33,6 @@ title: XPath với không gian tên trong Java – Hướng dẫn toàn diện �
 url: /vi/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath với Namespaces trong Java – Hướng Dẫn Toàn Diện về Việc Chọn Các Phần Tử SVG
 
 Bạn đã bao giờ tự hỏi làm thế nào để **xpath with namespaces** khi HTML của bạn chứa SVG nội tuyến chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như bảng điều khiển nhúng biểu đồ hoặc các trình thu thập dữ liệu web cần dữ liệu vector—việc chỉ truy vấn DOM là không đủ vì các phần tử SVG tồn tại trong một namespace XML riêng. Tin tốt là gì? Chỉ với vài dòng Java, bạn có thể đăng ký namespace SVG, chạy một biểu thức XPath, và lấy ra mọi `<svg:path>` bạn cần.
@@ -248,8 +244,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách chỉnh sửa cây tài liệu HTML trong Aspose.HTML cho Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Xử lý sự kiện tải tài liệu trong Aspose.HTML cho Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Lưu tài liệu SVG trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

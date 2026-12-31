@@ -23,10 +23,6 @@ title: วิธีฝังรูปภาพเมื่อแปลง MHTML 
 url: /th/java/conversion-html-to-other-formats/how-to-embed-images-when-converting-mhtml-to-pdf-aspose-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพเมื่อแปลง MHTML เป็น PDF – คู่มือ Aspose
 
 เคยสงสัย **วิธีฝังรูปภาพ** ระหว่างการแปลง MHTML‑to‑PDF และทำให้ไฟล์ที่ได้มีขนาดเบาไหม? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหาเมื่อ PDF ของพวกเขาใหญ่ขึ้นอย่างรวดเร็วเพราะทุกทรัพยากร—ฟอนต์, สคริปต์, แม้แต่ไอคอนขนาดเล็ก—ถูกฝังเข้าไป ข่าวดีคือ? ด้วย Aspose.HTML for Java คุณสามารถบอกให้ตัวแปลงฝัง **เฉพาะรูปภาพ** เท่านั้น ปล่อยให้ส่วนอื่นเป็นการอ้างอิงภายนอก การปรับแต่งเดียวนี้มักทำให้ขนาด PDF ลดลงอย่างมาก
@@ -193,8 +189,3 @@ Aspose.HTML ทำการสตรีมเนื้อหา ทำให้�
 ไม่ว่าคุณจะสร้างบริการรายงาน, pipeline แปลงอีเมลเป็น PDF, หรือแค่ทำความสะอาดหน้าเว็บที่เก็บไว้, การควบคุมสิ่งที่ถูกฝังเป็นตัวควบคุมสำคัญสำหรับประสิทธิภาพและต้นทุน ลองใช้ ปรับแต่งตัวเลือก แล้วให้ PDF ของคุณคงความบางที่สุดเท่าที่จะเป็นไปได้.
 
 *เขียนโค้ดให้สนุก!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

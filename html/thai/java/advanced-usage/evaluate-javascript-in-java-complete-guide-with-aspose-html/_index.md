@@ -21,10 +21,6 @@ title: ประเมิน JavaScript ใน Java – คู่มือฉบ
 url: /th/java/advanced-usage/evaluate-javascript-in-java-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ประเมิน JavaScript ใน Java – คู่มือฉบับสมบูรณ์กับ Aspose.HTML
 
 เคยต้องการ **evaluate JavaScript in Java** แต่ไม่แน่ใจว่า API ตัวไหนจะเชื่อมต่อได้? คุณไม่ได้อยู่คนเดียว; นักพัฒนา Java จำนวนมากเจออุปสรรคนี้เมื่อต้องการจัดการ HTML หรือรันตรรกะฝั่งไคลเอนต์บนเซิร์ฟเวอร์ ข่าวดีคือ Aspose.HTML มอบสคริปต์เอนจินที่ให้คุณ **run JavaScript from Java**, แก้ไข DOM, และเรียกฟังก์ชัน—ทั้งหมดโดยไม่ต้องใช้เบราว์เซอร์.
@@ -116,8 +112,6 @@ Aspose.HTML มาพร้อมกับ `ScriptEngine` ที่สอดค�
 > **สิ่งที่คาดว่าจะเกิดขึ้น:**  
 > หลังจาก `eval` ทำงาน, เอกสารในหน่วยความจำ `<body>` จะมี `<p>Hello</p>`. นิพจน์นั้นจึงอ่าน `document.body.textContent`, ซึ่งเอนจินจะคืนค่าเป็นสตริงให้ Java. นี้แสดงพลังของ **run JavaScript from Java** พร้อมความปลอดภัยต่อชนิด.
 
-![evaluate javascript in java example – แสดงคอนโซล Java พิมพ์ผลลัพธ์](https://example.com/images/eval-js-in-java.png)
-
 ## ความแปรผันทั่วไป & กรณีขอบ
 
 ### การจัดการโค้ดแบบอะซิงโครนัส
@@ -204,8 +198,3 @@ Body text: Hello
 ลองทดลองได้—เปลี่ยนฟังก์ชัน `add` เป็นสิ่งที่ซับซ้อนกว่า, หรือส่งสตริง JSON เข้าไปในสคริปต์และแปลงกลับใน Java. ความเป็นไปได้นั้นเปิดกว้างเท่ากับคอนโซลของเบราว์เซอร์, แต่มีความปลอดภัยและประสิทธิภาพของกระบวนการ Java ฝั่งเซิร์ฟเวอร์.
 
 มีคำถามหรือเจออุปสรรค? ทิ้งคอมเมนต์ไว้, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

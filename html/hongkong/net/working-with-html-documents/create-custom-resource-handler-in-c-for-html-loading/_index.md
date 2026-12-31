@@ -49,10 +49,6 @@ title: 在 C# 中建立自訂資源處理程式以載入 HTML
 url: /zh-hant/net/working-with-html-documents/create-custom-resource-handler-in-c-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立自訂資源處理程式以載入 HTML
 
 如果你需要 **create custom resource handler** 來處理 HTML 檔案，本指南將會一步一步說明。你將學會在載入 HTML 文件時攔截圖片、CSS 以及其他資產，使用 `HTMLLoadOptions` 與基於記憶體的串流。
@@ -291,8 +287,3 @@ All resources processed.
 - [在 C# 中從字串建立 HTML – 自訂資源處理程式指南](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C# 自訂資源處理程式 – 將 HTML 轉成 ZIP 教程](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [如何在 C# 中保存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

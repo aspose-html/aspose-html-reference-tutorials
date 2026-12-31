@@ -23,10 +23,6 @@ title: Jak dotazovat HTML pomocí Aspose.HTML – kompletní průvodce pro Javu
 url: /cs/java/creating-managing-html-documents/how-to-query-html-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak dotazovat html pomocí Aspose.HTML – Kompletní průvodce pro Java
 
 Už jste se někdy zamýšleli **jak dotazovat html**, když potřebujete získat konkrétní elementy ze stránky? Možná vytváříte scraper, testovací hák, nebo jen potřebujete ověřit značky obrázků v interním portálu. Z mé zkušenosti je nejjednodušší nechat robustní knihovnu udělat těžkou práci a **Aspose.HTML for Java** to splňuje naprosto výborně.  
@@ -176,8 +172,3 @@ Dále zkuste nahradit podmínku `alt='logo'` něčím složitějším — t�
 Pokud se vám tento průvodce hodil, sdílejte ho, zanechte komentář nebo prozkoumejte další témata Aspose.HTML, jako je úprava DOM nebo renderování do PDF. Šťastné dotazování!  
 
 ![jak dotazovat html příklad](/images/aspose-html-query.png "jak dotazovat html příklad")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

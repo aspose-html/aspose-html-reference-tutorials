@@ -46,10 +46,6 @@ title: HTML से PDF बनाएं – Aspose HTML से PDF का पू�
 url: /hi/python/general/create-pdf-from-html-complete-aspose-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाएं – पूर्ण Aspose HTML to PDF गाइड
 
 क्या आपको कभी **HTML से PDF बनाना** पड़ा है लेकिन आप नहीं जानते थे कि कौन सी लाइब्रेरी बिना लाखों डिपेंडेंसीज़ के काम करेगी? आप अकेले नहीं हैं। कई वेब‑ऐप परिदृश्यों में—जैसे इनवॉइस, रिपोर्ट, या स्थैतिक साइट स्नैपशॉट—आपको **HTML को PDF के रूप में सहेजना** तुरंत चाहिए, और Aspose का HTML कन्वर्टर इसे आसान बनाता है।
@@ -66,7 +62,7 @@ url: /hi/python/general/create-pdf-from-html-complete-aspose-html-to-pdf-guide/
 > Pro tip: यदि आप Windows पर हैं, तो पहले **pythonnet** पैकेज इंस्टॉल करें; यह Python और Aspose द्वारा उपयोग की जाने वाली .NET लाइब्रेरी के बीच पुल बनाता है।
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 अब जब प्री‑रिक्विज़िट्स दूर हो गए हैं, चलिए काम शुरू करते हैं।
@@ -270,8 +266,3 @@ python full_example.py
 - [HTML को PDF में बदलना Java – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java – सैंडबॉक्स के साथ PDF बनाना](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Aspose.HTML for Java – यूज़र स्टाइल शीट सेट करना](/html/english/java/configuring-environment/set-user-style-sheet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

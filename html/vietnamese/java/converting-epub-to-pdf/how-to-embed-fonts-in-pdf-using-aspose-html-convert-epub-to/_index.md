@@ -24,14 +24,6 @@ title: cách nhúng phông chữ vào PDF bằng Aspose HTML – hướng dẫn 
 url: /vi/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách nhúng phông chữ trong PDF bằng Aspose HTML – Hướng dẫn đầy đủ
 
 Bạn có bao giờ tự hỏi **cách nhúng phông chữ** trong một PDF mà không làm hỏng bố cục không? Bạn không phải là người duy nhất—các nhà phát triển thường xuyên hỏi điều này khi họ cần một PDF đáng tin cậy, sẵn sàng lưu trữ. Tin tốt là Aspose.HTML làm cho việc này trở nên bất ngờ dễ dàng, và bạn có thể thực hiện đồng thời khi **chuyển đổi epub sang pdf** trong một bước.
@@ -195,8 +187,3 @@ Chúng tôi đã trình bày **cách nhúng phông chữ** trong tài liệu PDF
 - Áp dụng cùng mẫu cho các tác vụ **aspose html conversion** khác.
 
 Sẵn sàng bước tiếp? Hãy thử chuyển đổi hàng loạt EPUB, thêm watermark tùy chỉnh, hoặc thử nghiệm với tuân thủ PDF/A‑2. API Aspose.HTML đủ linh hoạt để xử lý tất cả những điều này, và bạn hiện đã có một
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

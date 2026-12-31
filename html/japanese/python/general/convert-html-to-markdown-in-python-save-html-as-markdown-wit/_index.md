@@ -33,10 +33,6 @@ title: PythonでHTMLをMarkdownに変換 – Aspose.HTMLでHTMLをMarkdownとし
 url: /ja/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で HTML を Markdown に変換 – Aspose.HTML で HTML を Markdown として保存
 
 Python プロジェクトで **HTML を Markdown に変換** したい場合、このガイドはすぐに実行できるソリューションを示します。また、カスタムパーサーを書かずに **HTML を Markdown としてディスクに保存** する方法も学べます。例では公式の **Aspose.HTML for Python via .NET** ライブラリを使用しており、フル機能の Markdown フォーマッタと変換プロセスに対する細かな制御が可能です。
@@ -46,7 +42,7 @@ HTML を Markdown に変換するのは、リッチコンテンツを軽量で�
 ## 必要なもの
 
 - Python 3.8+（Aspose.HTML パッケージはサポートされているバージョンであれば動作します）
-- `aspose.html` ライブラリ（`pip install aspose-html` でインストール）
+- `aspose.html` ライブラリ（`pip install aspose-html-net` でインストール）
 - Python の関数とファイルパスに関する基本的な知識
 - （任意）依存関係を分離するための仮想環境
 
@@ -171,8 +167,3 @@ See [link](https://example.com)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown – Complete C# Guide](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

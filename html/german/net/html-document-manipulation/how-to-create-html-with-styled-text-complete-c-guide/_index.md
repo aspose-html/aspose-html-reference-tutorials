@@ -24,10 +24,6 @@ title: Wie man HTML mit formatiertem Text erstellt – Vollständiger C#‑Leitf
 url: /de/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML mit formatiertem Text erstellt – Vollständige C#‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man HTML** aus C# erstellt, ohne sich mit String‑Verkettungen herumzuschlagen? Sie sind nicht allein. In vielen Projekten muss man ein kleines Markup‑Snippet erzeugen – etwa einen E‑Mail‑Body oder einen dynamischen Bericht – und dabei das Styling sauber und wartbar halten. Die gute Nachricht? Mit Aspose.HTML können Sie das programmatisch erledigen, und Sie sehen genau, **wie man Schriftarten** anwendet, **Text fett kursiv formatiert** und **ein Paragraph‑Element hinzufügt**, ohne die IDE zu verlassen.
@@ -235,8 +231,3 @@ Probieren Sie es aus, ändern Sie die Schriftfamilie, experimentieren Sie mit an
 ![Screenshot of generated HTML displaying bold‑italic text – how to create html](/images/generated-html.png){alt="Screenshot von erzeugtem HTML, das fett‑kursiven Text zeigt – wie man HTML erstellt"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

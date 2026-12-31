@@ -73,10 +73,6 @@ title: Java'da HTML‑to‑PDF için PDF kağıt boyutu ve DPI ayarlama
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-guide-with-paper-size-dpi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Kağıt Boyutunu ve DPI'yi HTML‑to‑PDF'de Java için Ayarlama
 
 Java uygulamasında **HTML'yi PDF'ye dönüştürmeniz** ve sayfa boyutları ile görüntü keskinliği üzerinde hassas kontrol istiyorsanız, doğru yerdesiniz. Faturalama motoru, raporlama mikro‑servisi ya da bir web kontrol panelinin yazdırılabilir sürümünü oluşturuyor olun, PDF kağıt boyutunu ve DPI'yi ayarlamak, oluşturulan belgenin herhangi bir yazıcıda tam olarak istediğiniz gibi görünmesini sağlar.
@@ -251,9 +247,3 @@ Kodlamaktan keyif alın ve PDF'leriniz her zaman istediğiniz gibi render olsun!
 - [HTML'yi PDF'ye Dönüştür Java – Aspose.HTML'de Ortamı Yapılandırma](/html/java/configuring-environment/)
 - [HTML'yi PDF'ye Dönüştürme Java - Aspose.HTML ile Sayfa Kenar Boşluklarını Ayarlama](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanımı](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

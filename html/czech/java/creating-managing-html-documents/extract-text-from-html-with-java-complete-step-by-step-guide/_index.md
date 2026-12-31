@@ -22,10 +22,6 @@ title: Extrahování textu z HTML pomocí Javy – Kompletní průvodce krok za 
 url: /cs/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z HTML – Kompletní krok za krokem průvodce
 
 Už jste někdy potřebovali **extrahovat text z HTML**, ale nebyli jste si jisti, kterou API zvolit? Nejste v tom sami. Mnoho Java vývojářů se dívá na obrovský `<div>` a přemýšlí, jak získat jen čitelné slova, zejména když je dokument rozdělený na stránky.  
@@ -206,8 +202,3 @@ Nyní máte robustní, připravený na produkci způsob, jak **extrahovat text z
 Vyzkoušejte ho, upravte nastavení a nechte vykreslený text proudit do vašeho dalšího velkého projektu.  
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Mendapatkan Gaya di Java – Mengambil CSS yang Dihitung dengan Aspo
 url: /id/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Gaya di Java – Mengambil CSS yang Dihitung dengan Aspose.HTML
 
 Pernah bertanya-tanya **bagaimana cara mendapatkan gaya** dari elemen tertentu saat memproses HTML di Java? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan CSS yang tepat ter‑render—seperti warna latar belakang dari div yang disorot—tanpa harus membuka browser.  
@@ -211,8 +207,3 @@ Langkah selanjutnya? Coba ambil properti lain seperti `color`, `border-radius`, 
 Selamat coding, semoga ekstraksi CSS Anda selalu akurat! 
 
 ![How to get style in Java screenshot](/images/how-to-get-style-java.png "how to get style in Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

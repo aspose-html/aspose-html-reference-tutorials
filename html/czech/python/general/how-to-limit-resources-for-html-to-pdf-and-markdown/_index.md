@@ -35,10 +35,6 @@ title: Jak omezit zdroje pro převod HTML na PDF a Markdown
 url: /cs/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak omezit zdroje při převodu HTML na PDF a Markdown
 
 Pokud potřebujete **jak omezit zdroje** během rozsáhlého převodu HTML, tento průvodce vám ukáže kompletní řešení. Nastavením možností pro zpracování zdrojů zabráníte hlubokému stahování externích souborů, udržíte nízkou spotřebu paměti a přesto získáte přesný výstup ve formátu PDF i Markdown.
@@ -186,8 +182,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

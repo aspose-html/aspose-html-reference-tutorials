@@ -23,10 +23,6 @@ title: Generar salida HTML con Aspose.HTML – Guía completa de C#
 url: /es/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar salida HTML con Aspose.HTML – Guía completa en C#
 
 ¿Alguna vez te has preguntado cómo **generar salida HTML** a partir de una plantilla sin tocar el sistema de archivos? No eres el único. En muchos escenarios del lado del servidor necesitas el HTML como un flujo—quizás para comprimirlo, enviarlo por HTTP o incrustarlo en otro documento.  
@@ -236,8 +232,3 @@ Los siguientes pasos podrían incluir:
 * **Transmitir el resultado a un endpoint ASP.NET Core** para conversión a PDF en tiempo real.
 
 Pruébalos, y verás rápidamente cuán flexible es realmente el motor de renderizado de Aspose.HTML. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

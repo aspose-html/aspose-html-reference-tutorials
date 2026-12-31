@@ -23,10 +23,6 @@ title: Wie man Schriftarten programmgesteuert in C# kombiniert – Schritt‑fü
 url: /de/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten programmgesteuert in C# kombiniert
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten** in einer einzigen Zeile C#‑Code kombiniert? Vielleicht bauen Sie einen web‑basierten Editor, einen PDF‑Generator oder eine Spiel‑UI und benötigen Text, der gleichzeitig **fett** *und* *kursiv* ist. Die gute Nachricht ist, dass Sie nicht ein Dutzend separater Aufrufe schreiben müssen – ein kleiner bitweiser Trick reicht aus und Sie sind fertig.
@@ -227,8 +223,3 @@ Wir haben **wie man Schriftarten** in C# von Grund auf behandelt: ein `[Flags]`�
 Jetzt, wo Sie den Trick kennen, können Sie experimentieren – Unterstreichung, Durchstung oder sogar benutzerdefinierte Flags für Schatten‑ oder Prägeeffekte hinzufügen. Das Muster skaliert hervorragend und ermöglicht es Ihnen, Ihren UI‑Code sauber und ausdrucksstark zu halten.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn mit Ihren Teamkollegen oder geben Sie dem Repository, in dem Sie Ihre Grafik‑Utilities aufbewahren, einen Stern. Viel Spaß beim Coden, und möge Ihr Text immer genau so aussehen, wie Sie es sich vorstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

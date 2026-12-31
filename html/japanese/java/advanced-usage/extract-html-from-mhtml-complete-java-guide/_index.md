@@ -51,10 +51,6 @@ title: MHTML から HTML を抽出 – 完全な Java ガイド
 url: /ja/java/advanced-usage/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML から HTML を抽出 – 完全な Java ガイド
 
 MHTML から HTML を抽出したいと思ったことはありますか？しかし、どこから始めればよいか分からないこともあるでしょう。MHTML アーカイブはウェブページ、その CSS、スクリプト、画像を単一ファイルにまとめます—保存には便利ですが、個々の要素を取り出す際には面倒です。このチュートリアルでは、MHTML を抽出し、ファイルに変換し、さらに Aspose.HTML for Java を使用して MHTML から画像を取り出す方法を示します。
@@ -167,11 +163,9 @@ A: `.mhtml` ファイルを列挙する簡単なループを書き、各ファ�
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML for Java 23.10  
-**Author:** Aspose  
-
-
+**最終更新日:** 2026-08-22  
+**テスト環境:** Aspose.HTML for Java 23.10  
+**作者:** Aspose  
 
 ```java
 import com.aspose.html.converters.Converter;
@@ -222,11 +216,3 @@ Extraction complete! Check C:/myfiles/extracted
 - [Aspose.HTML for Java を使用した HTML から MHTML への変換方法](/html/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Aspose.HTML for Java を使用した HTML から PDF への変換方法（Java）](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML for Java を使用した HTML から XPS への変換](/html/java/conversion-html-to-other-formats/convert-html-to-xps/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Aangepaste resourcehandler in C# – Webpagina renderen naar afbeelding
 url: /nl/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Resource Handler in C# – Render Webpage to Image
 
 Heb je je ooit afgevraagd hoe je met een **custom resource handler** een perfecte screenshot van elke site kunt maken? Je bent niet de enige. Het programmatically vastleggen van een screenshot van een webpagina kan aanvoelen als het achtervolgen van een bewegend doelwit, vooral wanneer je de afbeeldingen en lettertypen precies wilt opslaan waar je ze nodig hebt.
@@ -74,8 +70,6 @@ In deze gids lopen we stap voor stap door het bouwen van een **custom resource h
 - Een output‑map waar de renderer bestanden kan plaatsen (voel je vrij om er handmatig één aan te maken of laat de code het doen)
 
 Dat is alles. Geen extra services, geen headless browsers, alleen pure .NET‑code.
-
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
 
 ## Stap 1: Bouw een **Custom Resource Handler**
 
@@ -243,8 +237,3 @@ Voel je vrij om een reactie achter te laten als je tegen een probleem aanloopt o
 - [Hoe HTML opslaan in C# – Complete gids met een Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML maken vanuit string in C# – Gids voor Custom Resource Handler](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Hoe HTML renderen als PNG – Complete C# gids](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Jak převést HTML na markdown ve stylu GitLab
 url: /cs/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na markdown ve stylu GitLab
 
 Pokud potřebujete **převést HTML na markdown**, tento návod vás provede kompletním řešením v Pythonu pomocí knihovny Aspose.HTML. Také ukážeme **jak extrahovat odkazy z HTML** a vygenerovat **markdown ve stylu GitLab** v jediném průchodu.
@@ -74,7 +70,7 @@ Na konci tohoto tutoriálu můžete spustit jednorázový skript, který vytvoř
 | Požadavek | Důvod |
 |-------------|--------|
 | Python ≥ 3.8 | Vyžadováno pro balíček Aspose.HTML pro Python. |
-| `aspose.html` package | Poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `Converter`. Instalujte pomocí `pip install aspose-html`. |
+| `aspose.html` package | Poskytuje `HTMLDocument`, `MarkdownSaveOptions` a `Converter`. Instalujte pomocí `pip install aspose-html-net`. |
 | An HTML source file (e.g., `article.html`) | Zdrojový soubor HTML (např. `article.html`) |
 | Write permission to the output directory | Oprávnění k zápisu do výstupního adresáře – skript vytvoří `article.md`. |
 
@@ -83,7 +79,7 @@ Na konci tohoto tutoriálu můžete spustit jednorázový skript, který vytvoř
 ## Instalace balíčku Aspose.HTML pro Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Balíček obsahuje nativní binární soubory pro Windows, macOS a Linux, takže nejsou potřeba žádné další systémové knihovny.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převést HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převést HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Převést markdown na html – Java průvodce s výstupem PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

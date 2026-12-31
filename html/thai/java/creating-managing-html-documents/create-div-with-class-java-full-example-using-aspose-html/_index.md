@@ -45,10 +45,6 @@ title: สร้าง div ด้วยคลาส java – ตัวอย่�
 url: /th/java/creating-managing-html-documents/create-div-with-class-java-full-example-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง div พร้อมคลาส java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแนวทาง **create div with class java** อย่างไรโดยไม่ต้องต่อสตริง? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างการ์ดแดชบอร์ด, วิดเจ็ตที่ใช้ซ้ำได้, หรือแค่ทดลองสร้าง HTML, Fluent API จาก Aspose.HTML ทำให้การทำงานรู้สึกเหมือนเดินเล่นในสวน.
@@ -266,8 +262,3 @@ private static Element buildCard(HTMLDocument doc, String title, String body) {
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

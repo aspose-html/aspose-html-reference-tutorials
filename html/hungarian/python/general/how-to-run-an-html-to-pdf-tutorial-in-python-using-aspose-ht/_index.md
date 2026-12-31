@@ -34,10 +34,6 @@ title: Hogyan futtassunk egy HTML‑PDF oktatóanyagot Pythonban az Aspose.HTML 
 url: /hu/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑PDF oktató Pythonban – gyors útmutató az Aspose.HTML‑el
 
 Ha **html to pdf tutorial**-ra van szükséged, ez a cikk végigvezet a teljes folyamaton. Megtanulod, hogyan **generate pdf from html** Python és az Aspose HTML konverter segítségével, anélkül, hogy elhagynád az IDE‑det.
@@ -59,7 +55,7 @@ Az első lépés a hivatalos Aspose.HTML csomag telepítése. Ez egy tisztán Py
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A fenti parancs futtatása hozzáadja az `aspose.html` modult a Python környezetedhez. A telepítés után importálhatod a `Converter` osztályt, amely az **aspose html converter** magja.
@@ -205,8 +201,3 @@ A következő oktatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [HTML PDF‑re konvertálása Java‑val – Az Aspose.HTML for Java használata](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF‑re konvertálása Aspose.HTML‑el – Teljes lépésről‑lépésre útmutató](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [HTML PDF‑re konvertálása Java‑val – Oldalmargók beállítása az Aspose.HTML‑el](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Java에서 aspose html to pdf – 페이지 여백 및 PDF/A‑2b 추가
 url: /ko/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf in Java – 페이지 여백 추가 및 PDF/A‑2b
 
 아카이브 등급의 PDF/A‑2b 준수와 균일한 여백을 보장하면서 **aspose html to pdf**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 웹 콘텐츠를 장기 보존 가능한 PDF로 변환할 때 바로 이 문제에 직면합니다.  
@@ -190,8 +186,6 @@ public class ConvertHtmlToPdfA {
 
 ---
 
-![aspose html to pdf conversion example](https://example.com/images/aspose-html-to-pdf.png "aspose html to pdf conversion example")
-
 *위 스크린샷은 HTML 소스에서 생성된 PDF/A‑2b 샘플 파일을 보여주며, 20 pt 여백이 포함되어 있습니다.*
 
 ---
@@ -199,8 +193,3 @@ public class ConvertHtmlToPdfA {
 ### Wrap‑Up
 
 우리는 Java에서 **aspose html to pdf**를 수행하고 **add page margins pdf**, **set pdf page margins**, **convert html to pdfa**를 모두 다루는 완전하고 독립적인 솔루션을 살펴보았습니다. 이제 실행 가능한 클래스와 각 설정이 왜 중요한지에 대한 명확한 이해, 그리고 코드를 유지 보수하기 위한 모범 사례 팁을 갖추었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

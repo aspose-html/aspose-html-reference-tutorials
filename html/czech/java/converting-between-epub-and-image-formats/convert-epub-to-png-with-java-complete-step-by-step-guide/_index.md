@@ -23,10 +23,6 @@ title: Převod EPUB na PNG v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/converting-between-epub-and-image-formats/convert-epub-to-png-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod EPUB na PNG – Kompletní Java tutoriál
 
 Už jste někdy potřebovali **convert EPUB to PNG**, ale nebyli jste si jisti, která knihovna vám to umožní jedním řádkem? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém, když se snaží převést e‑knihu na obrázek pro miniatury, náhledy nebo sdílení na sociálních sítích.  
@@ -248,8 +244,3 @@ Další kroky mohou zahrnovat:
 Neváhejte experimentovat s DPI, formáty obrázků nebo dávkovým zpracováním — tyto úpravy často udělají největší rozdíl v reálných projektech.
 
 Máte otázky nebo obtížný případ e‑knihy? Zanechte komentář a rád pomohu. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

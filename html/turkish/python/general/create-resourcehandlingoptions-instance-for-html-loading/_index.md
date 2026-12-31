@@ -31,10 +31,6 @@ title: HTML Yükleme için ResourceHandlingOptions Örneği Oluştur
 url: /tr/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Yükleme için ResourceHandlingOptions Örneği Oluşturma
 
 Büyük bir HTML sayfasının ayrıştırıcınızı bozmasını önlemek için **ResourceHandlingOptions örneği oluşturmanın** nasıl olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz—iç içe scriptler, çerçeveler veya eklemeler içeren büyük belgeler, basit bir kazıma işlemini bir kabusa dönüştürebilir.  
@@ -171,8 +167,3 @@ Bu rehberi faydalı bulduysanız, paylaşmaktan, depoya yıldız vermekten veya 
 - [C#'ta Dizeden HTML Oluşturma – Özel Kaynak İşleyici Kılavuzu](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [C#'ta HTML Kaydetme – Özel Kaynak İşleyici Kullanarak Tam Kılavuz](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [.NET'te Aspose.HTML ile Stream Provider Oluşturma](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

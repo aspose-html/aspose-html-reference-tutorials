@@ -23,10 +23,6 @@ title: Uložte HTML jako ZIP s vlastním správcem zdrojů – krok za krokem
 url: /cs/net/html-extensions-and-conversions/save-html-as-zip-with-a-custom-resource-handler-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # uložit html jako zip – Kompletní tutoriál
 
 Už jste někdy potřebovali **save html as zip**, abyste mohli odeslat celou stránku s jejími obrázky, CSS a skripty v jednom úhledném balíčku? Možná budujete crawler, který archivuje články, nebo prostě chcete rychlé tlačítko „download html as zip“ pro své uživatele. V každém případě se pravděpodobně ptáte, jak to udělat bez psaní milionu řádků kódu pro práci se soubory.
@@ -232,8 +228,3 @@ Neváhejte experimentovat — ukládejte streamy na disk, do cloudového úloži
 *Text alternativy obrázku:* **diagram workflow uložení html jako zip**
 
 Pokud se vám tento tutoriál líbil, zanechte komentář, sdílejte ho s kolegou nebo dejte hvězdičku repozitáři, kde uchováváte své utility skripty. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

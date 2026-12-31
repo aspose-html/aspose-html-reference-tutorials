@@ -71,10 +71,6 @@ url: /el/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση JSON σε Java κατά τη φόρτωση HTML – αυτοματοποίηση συμπλήρωσης φόρμας
 
 Στις σύγχρονες υπηρεσίες back‑end Java χρειάζεται συχνά να **αναλύσετε JSON σε Java** μετά από προγραμματιστική αλληλεπίδραση με μια ιστοσελίδα. Χρησιμοποιώντας το Aspose.HTML for Java μπορείτε να φορτώσετε ένα έγγραφο HTML, να συμπληρώσετε τα στοιχεία `<form>`, να υποβάλετε το αίτημα και, στη συνέχεια, **json parsing java** το JSON payload του διακομιστή — όλα χωρίς headless browser. Αυτό το tutorial σας οδηγεί βήμα‑βήμα, από τη φόρτωση της σελίδας μέχρι την εξαγωγή μιας απάντησης JSON, ώστε να ενσωματώσετε την αυτοματοποίηση φόρμας απευθείας στις εφαρμογές Java σας.
@@ -226,11 +222,3 @@ A: Για τεχνική υποστήριξη, επισκεφθείτε το φ�
 - [Φόρτωση εγγράφων HTML από URL στο Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Έλεγχος υποβολής φόρμας - Επεξεργασία και υποβολή HTML φόρμας με Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Διαχείριση συμβάντων φόρτωσης εγγράφου στο Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

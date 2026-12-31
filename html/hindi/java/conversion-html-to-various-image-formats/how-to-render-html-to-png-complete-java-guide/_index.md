@@ -24,10 +24,6 @@ title: HTML को PNG में रेंडर कैसे करें – �
 url: /hi/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में रेंडर कैसे करें – पूर्ण Java गाइड
 
 क्या आपने कभी सोचा है **HTML को कैसे रेंडर** करके बिना ब्राउज़र खोले इमेज फ़ाइल बनानी है? आप अकेले नहीं हैं—कई डेवलपर्स को रिपोर्ट, थंबनेल या PDF के लिए वेब पेज को PNG में बदलने का भरोसेमंद तरीका चाहिए। अच्छी खबर यह है कि Aspose.HTML इसे बहुत आसान बना देता है। इस ट्यूटोरियल में हम पूरी प्रक्रिया को देखेंगे, HTML दस्तावेज़ लोड करने से लेकर व्यूपोर्ट साइज और DPI सेट करने तक, और अंत में पेज को PNG इमेज में बदलने तक।
@@ -202,8 +198,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## Expected Result Screenshot
 
-![HTML रेंडर परिणाम](https://example.com/output-screenshot.png "रेंडर किए गए PNG फ़ाइल का स्क्रीनशॉट – HTML कैसे रेंडर करें")
-
 *ऊपर की इमेज एक साधारण HTML पेज को रेंडर करने पर मिलने वाले सामान्य आउटपुट को दर्शाती है।*
 
 ---
@@ -228,8 +222,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 - **Performance Tuning:** विभिन्न DPI मान और सैंडबॉक्स री‑यूज़ का प्रयोग करके बड़े‑पैमाने के जॉब्स को तेज़ करें।  
 
 यदि आपके कोई प्रश्न हैं—जैसे “अगर मेरा HTML JavaScript इस्तेमाल करता है तो क्या होगा?”—तो नीचे कमेंट करें। हैप्पी रेंडरिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

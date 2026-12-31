@@ -45,10 +45,6 @@ title: Muat Dokumen HTML Java – Panduan Lengkap dengan Query CSS & XPath
 url: /id/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Dokumen HTML Java – Panduan Lengkap dengan CSS & XPath Queries
 
 Pernah membutuhkan untuk **load HTML document java** tetapi tidak yakin API mana yang memberi Anda kekuatan CSS‑selector dan fleksibilitas XPath? Anda tidak sendirian. Dalam banyak proyek—scraper, pembuat laporan, atau validator konten sederhana—mendapatkan DOM yang dapat Anda query terasa seperti rintangan besar pertama.  
@@ -256,17 +252,10 @@ Jika Anda mengalami kendala atau memiliki ide untuk memperluas pola ini, tinggal
 
 ![Load HTML document Java example](/images/load-html-document-java.png "load html document java diagram")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

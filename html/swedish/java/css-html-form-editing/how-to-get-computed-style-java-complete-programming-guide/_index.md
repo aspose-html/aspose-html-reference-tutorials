@@ -55,10 +55,6 @@ title: Hur man får beräknad stil i Java – Komplett programmeringsguide
 url: /sv/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hämtar beräknad stil i Java – Komplett programmeringsguide
 
 Har du någonsin undrat **how to get computed style java** för ett element i en HTML‑fil? Du är inte ensam. Oavsett om du bygger en web‑scraper, ett testverktyg eller bara behöver verifiera CSS vid körning, kan det kännas som att leta efter en nål i en höstack att läsa den beräknade stilen från Java.
@@ -293,8 +289,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man lägger till CSS – Inline‑CSS till HTML‑dokument i Aspose.HTML för Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hur man redigerar CSS – Avancerad extern CSS‑redigering med Aspose.HTML för Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Skapa html-dokument java med intern CSS med hjälp av Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

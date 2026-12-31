@@ -22,10 +22,6 @@ title: HTML v jednom souboru – Uložte webovou stránku jako jeden HTML soubor
 url: /cs/net/html-extensions-and-conversions/single-file-html-save-a-web-page-as-one-html-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # single file html – Uložte webovou stránku jako jeden HTML soubor v C#
 
 Už jste někdy potřebovali **single file html**, který můžete vložit do e‑mailu nebo reportu, aniž byste museli dohánět externí zdroje? Nejste v tom sami. Většina prohlížečů rozděluje stránku na HTML, CSS, obrázky a fonty, což sdílení značně ztěžuje. Naštěstí s Aspose.Html můžete načíst stránku z URL, vložit (inline) veškeré CSS a obrázky a výsledek zapsat do jediného souboru – vše během několika řádků C#.
@@ -220,8 +216,3 @@ Tímto jsme pokryli základní workflow pro převod jakékoli dostupné stránky
 - Prozkoumejte možnosti Aspose.Html pro renderování do PDF nebo obrázku, pokud potřebujete archiv v jiném formátu.
 
 Šťastné programování a užijte si jednoduchost pravého **single file html**!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية تحويل HTML إلى صورة باستخدام C# – دلي
 url: /ar/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى صورة باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيفية تحويل HTML** إلى صورة bitmap دون الحاجة إلى محرك متصفح ثقيل؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى صورة PNG سريعة لمقتطف، أو صفحة كاملة، أو حتى مستند HTML مضغوط بملف ZIP. في هذا الدرس سنستعرض حلًا عمليًا ي **يُمكّن من التنعيم (antialiasing)**، ويسمح لك **بتحميل ملف HTML**، ويدعم **HTML من سلسلة نصية**، ويظهر لك كيفية تطبيق **نمط خط عريض**—كل ذلك باستخدام C# بسيط.
@@ -212,10 +208,3 @@ class Program
 ما الخطوات التالية؟ جرّب استبدال `WebFontStyle.Bold` بـ `Italic` أو عائلة خطوط مخصصة، جرب تركيبات مختلفة من `Width`/`Height`، أو دمج هذه العملية في نقطة نهاية ASP.NET Core تُعيد PNG حسب الطلب. السماء هي الحد.
 
 هل لديك المزيد من الأسئلة حول عرض HTML، أو حيل التنعيم، أو حزم ZIP؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!
-
-![مثال على كيفية تحويل html](image-placeholder.png "مثال على كيفية تحويل html – PNG مُعَرض مع التنعيم والنص العريض")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

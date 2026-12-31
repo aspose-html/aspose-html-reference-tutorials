@@ -35,10 +35,6 @@ title: HTML을 Markdown으로 변환하면서 기능을 활성화하는 방법
 url: /ko/python/general/how-to-enable-features-while-converting-html-to-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환하면서 기능 활성화하기
 
 변환 중에 **기능 활성화 방법**이 필요하다면, 이 가이드는 완전하고 실행 가능한 솔루션을 제공합니다. HTML을 Markdown으로 변환하는 방법, 어떤 Markdown 기능이 출력되는지 제어하는 방법, 그리고 HTML을 한 번에 Markdown으로 저장하는 방법을 정확히 확인할 수 있습니다.
@@ -209,8 +205,3 @@ Another paragraph follows without any images or tables.
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML로 변환하는 Java용 Markdown을 HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose HTML에서 JavaScript 활성화 방법 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

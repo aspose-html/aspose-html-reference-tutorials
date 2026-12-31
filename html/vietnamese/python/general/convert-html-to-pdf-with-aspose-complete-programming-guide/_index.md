@@ -54,10 +54,6 @@ title: Chuyển đổi HTML sang PDF với Aspose – Hướng dẫn lập trìn
 url: /vi/python/general/convert-html-to-pdf-with-aspose-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF với Aspose – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào **chuyển đổi HTML sang PDF** mà không mất các hình ảnh nhúng trong trang chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng công cụ báo cáo, trình tạo hoá đơn, hay chỉ cần một cách đáng tin cậy để lưu trữ nội dung web, khả năng biến HTML thành PDF sắc nét đồng thời lấy ra mọi hình ảnh là một vấn đề thực tế mà nhiều nhà phát triển phải đối mặt.
@@ -98,7 +94,7 @@ Mở terminal (hoặc PowerShell) và chạy:
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Giữ môi trường ảo tách biệt; nó ngăn chặn xung đột phiên bản khi bạn sau này thêm các thư viện PDF khác.
@@ -297,14 +293,8 @@ Chúc lập trình vui vẻ, và hy vọng PDF của bạn luôn hiển thị ho
 
 ![Ví dụ chuyển đổi HTML sang PDF](/images/convert-html-to-pdf.png "Chuyển đổi HTML sang PDF bằng Aspose")
 
-
 ## Các hướng dẫn liên quan
 
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách chuyển đổi HTML sang JPEG bằng Aspose.HTML cho Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Chuyển đổi HTML sang PDF với Aspose.HTML – Hướng dẫn thao tác đầy đủ](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

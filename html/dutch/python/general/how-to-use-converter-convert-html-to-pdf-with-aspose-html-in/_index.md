@@ -30,10 +30,6 @@ title: Hoe de converter te gebruiken – Converteer HTML naar PDF met Aspose.HTM
 url: /nl/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-html-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de Converter te gebruiken – HTML naar PDF converteren met Aspose.HTML in Python
 
 Heb je je ooit afgevraagd **how to use converter** om een enorme HTML‑pagina om te zetten in een strak PDF‑bestand? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer ze **convert html to pdf** moeten doen, maar niet weten welke API‑instellingen het proces snel en geheugen‑vriendelijk houden. In deze tutorial laat ik je precies zien **how to use converter** van Aspose.HTML voor Python, loop ik door het laden van een HTML‑document, het aanpassen van resource‑handling, en uiteindelijk het opslaan van een PDF. Aan het einde heb je een kant‑klaar script en een duidelijk begrip van waarom elke optie belangrijk is.
@@ -53,13 +49,13 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 * Python 3.8+ geïnstalleerd (de code gebruikt type hints maar werkt ook op eerdere 3.x‑versies).  
 * Een actieve Aspose.HTML for Python‑licentie (je kunt starten met een gratis trial).  
-* Het Aspose.HTML‑pakket geïnstalleerd via `pip install aspose-html`.  
+* Het Aspose.HTML‑pakket geïnstalleerd via `pip install aspose-html-net`.  
 * Een lokaal HTML‑bestand dat je wilt converteren (het voorbeeld gebruikt `huge_page.html`).  
 
 Als je het pakket nog niet hebt geïnstalleerd, voer dan uit:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Dat is alles – niets anders nodig.
@@ -180,8 +176,6 @@ Dit patroon schaalt goed voor geautomatiseerde rapport‑generatie‑pipelines.
 
 ## Image: How to Use Converter Diagram
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt‑tekst:* **how to use converter** – visuele stroom van het laden van HTML tot het opslaan van PDF.
 
 ## Common Questions Answered
@@ -224,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

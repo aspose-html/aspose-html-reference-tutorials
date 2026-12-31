@@ -28,10 +28,6 @@ title: C#でHTMLドキュメントを作成する – 完全プログラミン�
 url: /ja/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLドキュメントを作成 – 完全プログラミングガイド
 
 C#で **create html document** が必要だったことはありませんか？でもどこから始めればいいか分からない… あなたは一人ではありません。サーバーサイドでHTMLを操作しようとしたとき、多くの開発者が同じ壁にぶつかります。このガイドでは、**load html string** の方法、**get element by id** でノードを取得する手順、そして **set font style** や **modify paragraph style** を重厚なブラウザエンジンを使わずに行う方法を解説します。
@@ -266,8 +262,3 @@ What’s next? Try swapping the inline CSS for a
 - [C#で文字列からHTMLを作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [スタイル付きテキストでHTMLドキュメントを作成しPDFへエクスポート – 完全ガイド](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [HTMLからPDFを作成 – C#ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

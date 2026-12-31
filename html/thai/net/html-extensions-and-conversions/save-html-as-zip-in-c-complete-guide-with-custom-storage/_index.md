@@ -23,10 +23,6 @@ title: บันทึก HTML เป็น ZIP ใน C# – คู่มือ
 url: /th/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-with-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก HTML เป็น ZIP ใน C# – คู่มือฉบับสมบูรณ์พร้อมการจัดเก็บแบบกำหนดเอง
 
 เคยต้อง **บันทึก HTML เป็น ZIP** พร้อมกับเก็บรูปภาพ, สคริปต์, และสไตล์ชีตทั้งหมดไว้ในไฟล์เดียวกันหรือไม่? จากประสบการณ์ของผม วิธีที่ง่ายที่สุดบน .NET คือการใช้คุณสมบัติ ZIP ในตัวของ Aspose.HTML  
@@ -266,8 +262,3 @@ class Program
 พร้อมก้าวต่อไปหรือยัง? ลองใส่หน้าเว็บเต็มรูปแบบที่มีรูปภาพและสไตล์, หรือเชื่อมต่อ storage เข้ากับ Azure Blob Storage เพื่อข้ามระบบไฟล์ท้องถิ่นเลยก็ได้ ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณผสานความสามารถ ZIP ของ Aspose.HTML กับตรรกะการจัดเก็บของคุณเอง
 
 Happy coding, and may your archives always be tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

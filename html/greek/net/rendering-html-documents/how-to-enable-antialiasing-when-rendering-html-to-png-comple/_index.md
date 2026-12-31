@@ -32,10 +32,6 @@ title: Πώς να ενεργοποιήσετε την εξομάλυνση κα
 url: /el/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενεργοποιήσετε το Antialiasing Κατά τη Μετατροπή HTML σε PNG – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το antialiasing** στη διαδικασία HTML‑to‑PNG σας; Δεν είστε οι μόνοι. Όταν αποδίδετε μια σελίδα HTML ως εικόνα, οι γωνίες με σκαλοπάτια και το θολό κείμενο μπορούν να χαλούν μια διαφορετικά καλαίσθητη εμφάνιση. Τα καλά νέα; Με λίγες γραμμές κώδικα Aspose.HTML μπορείτε να εξομαλίνετε αυτές τις γραμμές, να βελτιώσετε την αναγνωσιμότητα και ακόμη να εφαρμόσετε στυλ γραμματοσειράς bold‑italic σε ένα βήμα.
@@ -236,7 +232,6 @@ namespace HtmlToPngDemo
 
 ![Rendered PNG showing antialiased heading and clear paragraph – how to enable antialiasing when rendering HTML to PNG](rendered-output.png "πώς να ενεργοποιήσετε το antialiasing όταν αποδίδετε HTML σε PNG")
 
-
 ## What Should You Learn Next?
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -244,8 +239,3 @@ namespace HtmlToPngDemo
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: วิธีสร้าง HTML ด้วย Aspose – ค้นหา�
 url: /th/net/html-document-manipulation/how-to-create-html-with-aspose-find-element-apply-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง html ด้วย Aspose – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **วิธีสร้าง html** ด้วยไลบรารีที่จัดการรายละเอียดยุ่งยากให้คุณหรือไม่? คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะพาคุณผ่านการค้นหา element ด้วย id และ **วิธีทำให้ข้อความเป็นตัวหนา** ด้วย Aspose.HTML for .NET API เพื่อให้คุณสร้างหน้าเว็บที่สะอาดและมีสไตล์โดยไม่ต้องต่อสตริงด้วยตนเอง
@@ -174,8 +170,3 @@ using (var ms = new MemoryStream())
 ลองเปลี่ยนข้อความ, ปรับสไตล์, หรือเชื่อมต่อหลายคุณสมบัติ `Style` กันดู Aspose.HTML API ถูกออกแบบให้ใช้งานง่าย และด้วยรูปแบบในคู่มือนี้คุณพร้อมแล้วที่จะสร้าง HTML ขั้นสูงโดยอัตโนมัติ
 
 มีคำถามเกี่ยวกับ **วิธีใช้ aspose** สำหรับสถานการณ์ที่ซับซ้อนมากขึ้นหรือไม่? แสดงความคิดเห็นได้เลย และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

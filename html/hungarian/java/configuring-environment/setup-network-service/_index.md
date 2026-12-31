@@ -16,10 +16,6 @@ url: /hu/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML fájl létrehozása Java-ban és Hálózati szolgáltatás beállítása (Aspose.HTML)
 
 ## Bevezetés
@@ -144,13 +140,6 @@ A: Nézd meg az Aspose.HTML for Java dokumentációt és a hivatalos GitHub mint
 
 ---
 
-**Last Updated:** 2026-04-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2026-04-23  
+**Tesztelve:** Aspose.HTML for Java 24.12 (latest)  
+**Szerző:** Aspose  

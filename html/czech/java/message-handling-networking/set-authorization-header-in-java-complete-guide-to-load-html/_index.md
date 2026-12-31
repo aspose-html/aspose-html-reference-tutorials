@@ -26,10 +26,6 @@ title: Nastavte autorizační hlavičku v Javě – Kompletní průvodce načít
 url: /cs/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení hlavičky Authorization – Načtení HTML z URL pomocí Aspose.HTML
 
 Už jste někdy potřebovali **nastavit hlavičku authorization** při načítání chráněné webové stránky v Javě? Možná stahujete report z interního API, nebo scrapujete dashboard, který může odemknout jen váš token služby. Dobrou zprávou je, že nemusíte skládát nízko‑úrovňový kód `HttpURLConnection`. S Aspose.HTML můžete připojit vlastní HTTP hlavičky—*včetně* důležité hlavičky `Authorization`—přímo k načítači dokumentu.
@@ -210,8 +206,3 @@ Nyní víte, jak **nastavit hlavičku authorization**, **nastavit hlavičku acce
 Dále můžete chtít **přidat HTTP hlavičky v Javě** pro POST požadavky, parsovat získaný DOM, nebo integrovat tento úryvek do většího web‑scraping frameworku. Ať už zvolíte cokoli, vzor zůstává stejný: vytvořte mapu hlaviček, připojte ji pomocí `HTMLDocumentLoadOptions` a nechte Aspose.HTML udělat těžkou práci.
 
 Šťastné programování a ať vaše HTTP volání vždy vrací data, která potřebujete!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

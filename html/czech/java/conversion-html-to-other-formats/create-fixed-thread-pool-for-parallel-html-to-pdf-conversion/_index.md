@@ -51,10 +51,6 @@ title: Přidání odstavce do HTML při konverzi PDF pomocí fixed thread pool
 url: /cs/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat odstavec do HTML ve fixním vláknovém fondu při konverzi PDF
 
 Pokud potřebujete **přidat odstavec do HTML** během konverze velké dávky stránek do PDF, **fixed thread pool** vám poskytne předvídatelný výkon a zabrání přetížení CPU. V tomto tutoriálu uvidíte, jak Java `ExecutorService` spolupracuje s Aspose.HTML k načtení každého HTML souboru, vložení značky `<p>` a uložení výsledku jako PDF — vše bez ztráty stability. Na konci budete mít připravený příklad, který škáluje s počtem logických jader na jakémkoli stroji.
@@ -78,8 +74,6 @@ Vložení elementu `<p>` poskytne každému vygenerovanému PDF jasný štítek 
 * Strategie pro **process multiple files concurrently** při zachování předvídatelné spotřeby paměti.  
 * Rychlý trik pro **add paragraph HTML** do každého dokumentu, abyste viděli transformaci.  
 * Přesné kroky k **save HTML as PDF** a vyčištění fondu.
-
-![Diagram vytvoření fixního vláknového fondu](https://example.com/fixed-thread-pool.png "Diagram vytvoření fixního vláknového fondu"){alt="Diagram vytvoření fixního vláknového fondu"}
 
 [Diagram vytvoření fixního vláknového fondu](https://example.com/fixed-thread-pool.png "Diagram vytvoření fixního vláknového fondu")
 
@@ -151,11 +145,6 @@ Pokud vám tento průvodce přišel užitečný, dejte mu hvězdičku, sdílejte
 **Poslední aktualizace:** 2026-11-05  
 **Testováno s:** Aspose.HTML 24.11 for Java  
 **Autor:** Aspose  
-
-
-
-
-
 
 ```java
 import java.util.concurrent.ExecutorService;
@@ -272,11 +261,3 @@ public class ParallelConversion {
 - [Převod HTML do PDF v Javě s paralelním fixním vláknovým fondem – průvodce](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [Java Thread Pool tutoriál – převod více HTML souborů do PDF](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Vytvoření fixního vláknového fondu pro dávkovou konverzi HTML do PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-batch-html-to-pdf-conversion/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

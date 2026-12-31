@@ -22,10 +22,6 @@ title: 加载 HTML 文档 aspose – 快速 Java 指南：获取页面标题
 url: /zh/java/creating-managing-html-documents/load-html-document-aspose-quick-java-guide-to-retrieve-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load html document aspose – Java 教程：页面标题检索
 
 是否曾经需要在 Java 应用中 **load html document aspose**，但不确定嵌入的脚本是否会运行？你并非唯一遇到这种情况的人。许多开发者在发现仅仅读取 HTML 文件并不会执行其中的 JavaScript，导致 DOM 处于未完成状态时，都会卡住。
@@ -198,8 +194,3 @@ System.out.println("Heading: " + heading);
 准备好下一步了吗？尝试加载一个从 API 拉取数据的页面，或使用 `document.querySelectorAll` 收集元素列表。相同的模式依然适用——加载、让 Aspose 执行、然后读取。
 
 祝编码愉快，如遇问题请随时留言。你的反馈有助于保持本指南的时效性和实用性，惠及整个社区！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

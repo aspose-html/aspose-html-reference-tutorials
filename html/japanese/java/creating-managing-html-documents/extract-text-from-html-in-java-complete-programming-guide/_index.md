@@ -19,10 +19,6 @@ title: JavaでHTMLからテキストを抽出する – 完全プログラミン
 url: /ja/java/creating-managing-html-documents/extract-text-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLからテキストを抽出する – 完全プログラミングガイド
 
 HTMLからテキストを**抽出**したことがありますか？しかし、どのライブラリがクリーンで信頼できる結果を提供するか分からないことはありませんか？あなたは一人ではありません—ほとんどのJava開発者は「extract text from html」でGoogle検索を始め、壊れやすい正規表現や重厚なブラウザと格闘することになります。  
@@ -213,8 +209,3 @@ Products containing "Pro":
 **HTML からテキストを抽出する** のは面倒な作業である必要はありません。Aspose.HTML で **load the HTML document Java** し、XPath を活用すれば、わずかなコードで保守性が高く、スケーラブルなソリューションが実現します。ぜひ試してみて、XPath を自分のマークアップに合わせて調整し、乱雑なウェブページをクリーンで使いやすいデータに変換してみてください。
 
 コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

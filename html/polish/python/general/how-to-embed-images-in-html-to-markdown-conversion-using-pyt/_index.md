@@ -59,10 +59,6 @@ title: Jak osadzić obrazy w konwersji HTML do Markdown przy użyciu Pythona
 url: /pl/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić obrazy przy konwersji HTML do Markdown przy użyciu Pythona
 
 Jeśli potrzebujesz **jak osadzić obrazy** podczas konwersji pliku HTML do Markdown, ten tutorial dostarcza kompletne, gotowe do uruchomienia rozwiązanie. Korzystając z Aspose.HTML for Python możesz konwertować HTML do Markdown, osadzać każdy obraz jako ciąg Base64 i zapisać wynik jednym wywołaniem.
@@ -71,12 +67,10 @@ Osadzanie obrazów jako Base64 eliminuje zależności od zewnętrznych plików, 
 
 > **Wymagania wstępne**  
 > • Python 3.8+ zainstalowany  
-> • pakiet `aspose.html` (`pip install aspose-html`)  
+> • pakiet `aspose.html` (`pip install aspose-html-net`)  
 > • lokalny plik HTML (`sample.html`) zawierający przynajmniej jeden znacznik `<img>`  
 
 Po zakończeniu tego przewodnika będziesz w stanie uruchomić skrypt, który wygeneruje `embedded_images.md`, plik Markdown z każdym obrazem już osadzonym jako Base64 data URI.
-
-![How to embed images in HTML to Markdown conversion using Python](https://example.com/placeholder-image.png){.align-center width=600 alt="Screenshot showing how to embed images in HTML to Markdown conversion using Python"}
 
 ## Jak osadzić obrazy przy konwersji HTML do Markdown
 
@@ -240,8 +234,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Save HTML as GIF with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

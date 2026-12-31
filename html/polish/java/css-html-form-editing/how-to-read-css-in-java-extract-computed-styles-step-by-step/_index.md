@@ -23,10 +23,6 @@ title: Jak odczytać CSS w Javie – wyodrębnianie obliczonych stylów krok po 
 url: /pl/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać CSS w Javie – wyodrębnić obliczone style krok po kroku
 
 Zastanawiałeś się kiedyś **jak odczytać CSS** z pliku HTML podczas pisania kodu w Javie? Być może musisz pobrać kolor tła wyróżnionego akapitu lub budujesz silnik tematyzacji, który dostosowuje się do stylów definiowanych przez użytkownika. Krótko mówiąc, chcesz **wybrać element po klasie**, pobrać jego obliczony styl i następnie **wyodrębnić właściwości CSS** do dalszego przetwarzania.  
@@ -224,8 +220,3 @@ Następnie możesz zgłębić **extract css properties java** w bardziej złożo
 Masz pytania lub chcesz podzielić się ciekawym przypadkiem użycia? zostaw komentarz poniżej i powodzenia w kodowaniu!
 
 ![Diagram pokazujący, jak Java odczytuje CSS, wybiera element po klasie i wyodrębnia obliczony styl – jak odczytać css](/images/css-extraction-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

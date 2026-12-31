@@ -23,10 +23,6 @@ title: Créer un TIFF multipage à partir de SVG en Java – Guide étape par é
 url: /fr/java/conversion-html-to-various-image-formats/create-multipage-tiff-from-svg-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un TIFF multipage à partir de SVG en Java – Guide étape par étape
 
 Vous avez déjà eu besoin de **créer un TIFF multipage** à partir d’un SVG mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce même obstacle lorsqu’ils ont besoin d’un document imprimable, sans perte, qui s’étend sur plusieurs pages. Dans ce guide, nous parcourrons une solution complète, prête à l’emploi, qui montre **comment convertir SVG en TIFF**, charger le document SVG en Java, et configurer la sortie afin que vous puissiez **créer des TIFF multipages** avec compression LZW.
@@ -161,8 +157,3 @@ Nous venons de vous montrer comment **créer un TIFF multipage** à partir d’u
 Prêt pour le prochain défi ? Essayez de convertir un dossier de SVG en un seul TIFF multipage, expérimentez avec différents schémas de compression, ou explorez la sortie PDF en remplaçant `TiffConversionOptions` par `PdfConversionOptions`. Les mêmes principes s’appliquent, vous serez donc à l’aise pour étendre ce modèle à d’autres formats.
 
 Des questions ou un cas SVG particulier qui pose problème ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Vytvořte PDF z HTML v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML v Javě – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **vytvořit PDF z HTML**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Mnoho vývojářů Java narazí na tento problém, když chtějí převést marketingovou vstupní stránku, šablonu faktury nebo dynamicky generovanou zprávu do tisknutelného PDF.  
@@ -247,11 +243,4 @@ Vyzkoušejte to, experimentujte s různými nastaveními stránky a nechte kniho
 
 ---
 
-![Diagram vytvoření PDF z HTML](https://example.com/images/create-pdf-from-html.png "Diagram ilustrující tok konverze HTML → PDF – create pdf from html")
-
 *Text alternativního obrázku: create pdf from html*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: HTML을 PDF로 변환 – Azure Blob에 PDF 저장 완전 가이드
 url: /ko/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 PDF로 변환 – Azure Blob에 PDF 저장 완전 가이드
 
 HTML을 **PDF로 변환**한 뒤 바로 Azure Blob 스토리지에 저장해야 했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서 파이프라인, 청구서 생성기, 정적 사이트 내보내기 등을 구현하면서 같은 문제에 직면합니다. 좋은 소식은? Aspose HTML Cloud를 사용하면 몇 줄의 Java 코드만으로 로컬 PDF 라이브러리 없이도 해결할 수 있습니다.
@@ -160,8 +156,6 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 * **여러 컨테이너** – `AzureBlobSource`와 `AzureBlobTarget`에 서로 다른 컨테이너 이름을 전달하면 한 컨테이너에서 읽고 다른 컨테이너에 쓸 수 있습니다.
 * **서버리스 배포** – 이 코드는 Azure Function에 적합합니다. 컨테이너 이름과 연결 문자열을 환경 변수로 노출하고, 새로운 HTML Blob이 생성될 때 트리거하도록 설정하면 됩니다.
 
-![convert html to pdf using Aspose and Azure Blob](https://example.com/images/convert-html-to-pdf-azure.png "Aspose와 Azure Blob을 사용한 HTML을 PDF로 변환")
-
 *Image alt text:* **Aspose와 Azure Blob을 사용한 HTML을 PDF로 변환**
 
 ---
@@ -173,8 +167,3 @@ System.out.println("PDF size: " + pdfBlob.getProperties().getBlobSize() + " byte
 다음 단계는? `PdfSaveOptions`를 `ImageSaveOptions`로 교체해 PNG를 생성해 보거나, Azure Event Grid 트리거와 연동해 새로운 HTML 파일이 업로드될 때마다 자동으로 변환되도록 해 보세요. 클라우드 스토리지와 온‑디맨드 변환을 결합하면 가능성은 무한합니다.
 
 행복한 코딩 되세요, 그리고 문제가 발생하면 언제든지 댓글로 알려 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Κλήση java από javascript – προσθήκη host object και
 url: /el/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλήση Java από JavaScript – προσθήκη αντικειμένου κεντρικού υπολογιστή και εκτέλεση JavaScript σε Java
 
 Έχετε χρειαστεί ποτέ να **call java from javascript** μέσα σε μια εφαρμογή Java; Ίσως να δημιουργείτε μια δυναμική μηχανή αναφορών HTML ή απλώς θέλετε να εκθέσετε έναν Java logger σε ένα script που ελέγχετε. Σε αυτό το tutorial θα δείτε ακριβώς πώς να προσθέσετε ένα αντικείμενο κεντρικού υπολογιστή, να εκτελέσετε JavaScript σε Java, και ακόμη **log from JavaScript** πίσω στο JVM—όλα με το Aspose.HTML.
@@ -323,10 +319,3 @@ javaLogger.log('Hello from JavaScript!');
 - [Ενεργοποίηση Εκτέλεσης Script σε Java – Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Εκτέλεση Javascript σε Java – Πλήρης Οδηγός για την Εκτέλεση Js Από](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
 - [Πώς να Απομονώσετε (Sandbox) Javascript – Πλήρης Οδηγός Aspose Html](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

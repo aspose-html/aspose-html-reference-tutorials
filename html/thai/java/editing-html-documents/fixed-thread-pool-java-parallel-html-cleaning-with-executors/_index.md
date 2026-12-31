@@ -60,10 +60,6 @@ title: Fixed thread pool java – การทำความสะอาด HTM
 url: /th/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixed thread pool java – การทำความสะอาด HTML แบบขนานด้วย ExecutorService
 
 เคยต้องการ **fixed thread pool java** เพื่อเร่งการประมวลผล HTML จำนวนมากหรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณมีไฟล์ HTML หลายสิบหรือแม้แต่หลายร้อยไฟล์ที่เต็มไปด้วยแท็ก `<script>` การทำงานแบบต่อเนื่องอาจรู้สึกเหมือนรอให้สีแห้ง  
@@ -309,23 +305,14 @@ All files cleaned successfully!
 
 ---
 
-![ภาพประกอบ Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "ภาพประกอบ Fixed thread pool java")
-
 [ภาพประกอบ Fixed thread pool java](https://example.com/fixed-thread-pool-java.png "ภาพประกอบ Fixed thread pool java")
 
 **อัปเดตล่าสุด:** 2026-06-24  
 **ทดสอบด้วย:** Aspose.HTML 24.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างเอกสาร HTML อย่างอะซิงโครนัสใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/create-html-documents-async/)
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML สำหรับ Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [วิธี Query Html ใน Java – คอร์สเต็ม](/html/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

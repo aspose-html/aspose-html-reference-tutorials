@@ -63,10 +63,6 @@ title: สร้าง sandbox สำหรับ HTML ใน Java – คู่
 url: /th/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง sandbox สำหรับ HTML ใน Java – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **create sandbox for HTML** ในแอปพลิเคชัน Java แต่ไม่แน่ใจว่าจะป้องกันสคริปต์อันตรายได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในแอป Java ที่เน้นเว็บสมัยใหม่ การโหลด HTML ของบุคคลที่สามโดยไม่มีการแยกส่วนที่เหมาะสมเป็นสูตรสำหรับปัญหา  
@@ -264,8 +260,3 @@ Document loaded with CSP enforcement.
 - [สร้าง PDF จาก HTML ด้วย Aspose.HTML สำหรับ Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [สร้างเอกสาร HTML ว่างใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [สร้างเอกสาร HTML จากสตริงใน Aspose.HTML สำหรับ Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

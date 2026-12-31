@@ -25,10 +25,6 @@ title: Tutorial HTML ke PDF – Mengonversi HTML ke PDF dengan Fixed Thread Pool
 url: /id/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial html ke pdf – Konversi Paralel dengan Java Fixed Thread Pool
 
 Pernah bertanya-tanya bagaimana cara mengonversi puluhan halaman HTML menjadi PDF secara batch tanpa membebani CPU Anda? Dalam sebuah **html to pdf tutorial** Anda akan segera menemukan bahwa loop naïf dapat menjadi mimpi buruk kinerja, terutama ketika setiap konversi menyentuh disk dan mesin Aspose.  
@@ -243,8 +239,3 @@ Dalam **html to pdf tutorial** ini kami menunjukkan cara bersih dan siap produks
 Sekarang Anda memiliki potongan kode yang dapat digunakan kembali, pemahaman tentang **aspose pdf save options**, dan peta jalan untuk menskalakan solusi ke batch yang lebih besar. Cobalah mengubah ukuran pool, menyesuaikan `PdfSaveOptions`, atau mengintegrasikan logika ke layanan web—tantangan generasi PDF berikutnya hanya beberapa baris lagi.
 
 *Selamat mengonversi, dan silakan bagikan penyesuaian Anda di kolom komentar!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

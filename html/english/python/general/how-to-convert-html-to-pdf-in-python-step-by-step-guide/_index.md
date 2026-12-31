@@ -56,10 +56,6 @@ title: How to Convert HTML to PDF in Python – Step‑by‑Step Guide
 url: /python/general/how-to-convert-html-to-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Convert HTML to PDF in Python – Complete Tutorial
 
 Ever wondered **how to convert html to pdf** without wrestling with a dozen command‑line tools? You're not the only one. Whether you're building a reporting engine, automating invoices, or just need a tidy PDF snapshot of a web page, turning HTML into PDF with Python can feel like searching for a needle in a haystack.
@@ -79,14 +75,12 @@ No prior experience with Aspose is required; just basic Python knowledge and an 
 
 ---
 
-![How to convert html to pdf in Python example](https://example.com/convert-html-pdf.png "How to convert html to pdf in Python")
-
 ## Step 1: Install Aspose.HTML for Python
 
 First up, you need the library itself. The package is called `aspose-html`. Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv .venv`) so the dependency stays isolated from your global site‑packages.
@@ -267,17 +261,10 @@ Ready for the next challenge? Try **generate pdf from html python** with dynamic
 
 Happy coding, and may your PDFs always look exactly as you intended!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

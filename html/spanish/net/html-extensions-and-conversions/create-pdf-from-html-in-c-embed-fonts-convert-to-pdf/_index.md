@@ -22,10 +22,6 @@ title: Crear PDF a partir de HTML en C# – Incrustar fuentes y convertir a PDF
 url: /es/net/html-extensions-and-conversions/create-pdf-from-html-in-c-embed-fonts-convert-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF a partir de HTML en C# – Incrustar fuentes y convertir a PDF
 
 ¿Alguna vez necesitaste **crear PDF a partir de HTML** pero no estabas seguro de cómo mantener tus fuentes personalizadas nítidas? No eres el único, muchos desarrolladores se encuentran con ese problema al pasar contenido web a un formato imprimible. La buena noticia es que Aspose.HTML lo hace sin complicaciones: puedes incrustar una fuente web, convertir HTML a PDF e incluso **guardar HTML como PDF** con solo unas pocas líneas de C#.
@@ -237,8 +233,3 @@ Si encuentras algún problema, verifica la ruta de la fuente y asegúrate de que
 <img src="assets/create-pdf-from-html-diagram.png" alt="Ejemplo de crear PDF a partir de HTML con fuente incrustada">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

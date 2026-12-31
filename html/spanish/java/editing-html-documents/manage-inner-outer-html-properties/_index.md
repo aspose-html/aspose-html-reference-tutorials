@@ -57,10 +57,6 @@ url: /es/java/editing-html-documents/manage-inner-outer-html-properties/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a cadena usando Aspose.HTML para Java
 
 ## Introducción
@@ -189,18 +185,11 @@ A: Use `document.save("output.pdf")` o `document.save("output.png")` para conver
 ## Conclusión
 Ha aprendido cómo **convertir HTML a cadena**, gestionar HTML interno con `setInnerHTML` y obtener HTML externo usando `getOuterHTML` en Aspose.HTML para Java. Estas capacidades le permiten crear contenido web dinámico, generar correos electrónicos o preprocesar HTML antes del almacenamiento, todo programáticamente y de manera eficiente. A continuación, explore las funciones de conversión de la biblioteca para transformar su HTML en PDFs, imágenes o incluso documentos Word con una sola llamada a la API.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Editar documentos HTML en Aspose.HTML para Java](/html/java/editing-html-documents/)
 - [Convertir HTML a PDF en Java Guía paso a paso con tamaño de página](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ---
 

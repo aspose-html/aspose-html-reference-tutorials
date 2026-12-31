@@ -23,10 +23,6 @@ title: Ställ in PDF‑sidstorlek med Aspose HTML till PDF i Java
 url: /sv/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # sätt pdf sidstorlek med Aspose HTML to PDF i Java
 
 Har du någonsin behövt **sätta pdf sidstorlek** när du omvandlar en webbsida till en utskrivbar PDF? Du är inte ensam. Många utvecklare stöter på problem när standard sidmått inte matchar deras rapportlayout, särskilt när de använder Aspose HTML to PDF.  
@@ -174,8 +170,3 @@ Prova dem när du har bemästrat grunderna. Möjligheterna är praktiskt taget o
 Vi har gått igenom en komplett, end‑to‑end‑lösning för **set pdf page size** medan vi utförde en **aspose html to pdf**‑konvertering i Java. Genom att konfigurera ett `ConversionContext`, aktivera JavaScript, välja *print*‑mediatyp och tillämpa komprimering kan du på ett pålitligt sätt **generera pdf från url** och hantera vanliga **convert html to pdf java**‑utmaningar.  
 
 Nu har du en solid grund—justera sidstorleken, byt ut käll‑URL:en, eller integrera koden i en större batch‑bearbetningspipeline. Lycka till med kodandet, och må dina PDF‑filer alltid renderas exakt som du tänkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

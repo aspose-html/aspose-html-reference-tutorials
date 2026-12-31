@@ -62,10 +62,6 @@ title: Aspose HTML'den PDF'ye Dönüşümde Kaynakları Nasıl Sınırlarsınız
 url: /tr/python/general/how-to-limit-resources-in-aspose-html-to-pdf-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML'den PDF Dönüşümünde Kaynakları Sınırlama
 
 Aspose ile HTML'yi PDF'ye dönüştürürken **kaynakları nasıl sınırlayacağınızı** hiç merak ettiniz mi? Yalnız değilsiniz—karmaşık bir sayfa sonsuz stil, script veya resim çekerken birçok geliştirici bir duvara çarpar ve dönüşüm ya takılır ya da belleği tüketir. İyi haber? Aspose'a bu dış varlıkları ne kadar derine kadar takip edeceğini tam olarak söyleyebilir, böylece süreci hızlı ve öngörülebilir tutabilirsiniz.
@@ -78,7 +74,7 @@ Bu öğreticide, **aspose html to pdf** dönüşümü gerçekleştirirken **kayn
 
 - Python 3.8+ yüklü (kod resmi Aspose.HTML for Python kütüphanesini kullanır).
 - Bir Aspose.HTML for Python lisansı veya geçerli bir değerlendirme anahtarı.
-- `aspose-html` paketi yüklü (`pip install aspose-html`).
+- `aspose-html` paketi yüklü (`pip install aspose-html-net`).
 - Dış CSS/JS/resimler referans eden bir örnek HTML dosyası (`complex_page.html`)—normalde derin kaynak yinelemesine neden olacak bir şey.
 
 Hepsi bu—ağır çerçeveler yok, Docker sihri yok. Sadece saf Python ve Aspose.
@@ -88,7 +84,7 @@ Hepsi bu—ağır çerçeveler yok, Docker sihri yok. Sadece saf Python ve Aspos
 İlk olarak, kütüphaneyi PyPI'dan alın. Bir terminal açın ve çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro ipucu:** Proje bağımlılıklarının düzenli kalması için sanal ortam (`python -m venv venv`) kullanın.
@@ -232,8 +228,6 @@ Bir sonraki adıma hazır mısınız? Bu tekniği **aspose html to pdf** özelli
 
 Hâlâ sorun çıkaran karmaşık bir HTML sayfanız mı var? Aşağıya yorum bırakın, birlikte sorun giderelim. İyi dönüşümler! 
 
-![Aspose HTML'den PDF dönüşümü sırasında kaynakları nasıl sınırlayacağını gösteren diyagram](https://example.com/limit-resources-diagram.png "kaynakları nasıl sınırlarsınız")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -241,8 +235,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.HTML'yi Kullanarak HTML‑to‑PDF Java için Yazı Tiplerini Nasıl Yapılandırılır](/html/english/java/configuring-environment/configure-fonts/)
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Java'da HTML'yi PDF'ye Dönüştürme – Sayfa Boyutu Ayarlarıyla Adım Adım Kılavuz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

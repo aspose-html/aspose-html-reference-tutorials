@@ -55,10 +55,6 @@ title: 'Jak eksportować linki: konwertuj HTML na Markdown przy użyciu Aspose.W
 url: /pl/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak eksportować linki: konwersja HTML do Markdown przy użyciu Aspose.Words
 
 Zastanawiałeś się kiedyś **how to export links** z strony HTML bez pisania własnego parsera? Nie jesteś sam. Wielu programistów potrzebuje przekształcić treść internetową w czysty Markdown, ale chcą tylko hiperłącza i tekst akapitów — nic więcej. W tym samouczku pokażemy dokładnie to, używając Aspose.Words dla Pythona. Po zakończeniu będziesz znał konwersję **html to markdown**, jak **extract links from html**, oraz pełny przepływ **convert document to markdown**.
@@ -259,8 +255,6 @@ Teraz, gdy opanowałeś konwersję **html to markdown** i **how to export links*
 
 Każdy z tych tematów podąża za podobnym schematem: załaduj, skonfiguruj opcje, konwertuj. Dokumentacja API Aspose.Words (https://docs.aspose.com/words/python-net/) jest doskonałym źródłem do dalszych zgłębień.
 
-![Diagram pokazujący, jak HTML jest ładowany, filtrowany pod kątem linków i akapitów oraz zapisywany jako Markdown – ilustrujący eksport linków](https://example.com/diagram.png "Diagram eksportowania linków z HTML do Markdown")
-
 *Tekst alternatywny obrazu:* **diagram eksportowania linków**
 
 ### TL;DR
@@ -276,8 +270,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertuj HTML do Markdown w Aspose.HTML dla Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Konwertuj HTML do Markdown w .NET z Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown do HTML Java — konwersja z Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

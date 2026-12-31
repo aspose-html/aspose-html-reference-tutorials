@@ -24,10 +24,6 @@ title: Mengonversi HTML ke PDF di C# dengan Aspose – Panduan Lengkap
 url: /id/net/html-extensions-and-conversions/convert-html-to-pdf-in-c-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF dalam C# dengan Aspose – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **convert HTML to PDF** tanpa berurusan dengan primitif PDF tingkat rendah? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka perlu *save HTML as PDF* untuk faktur, laporan, atau e‑book, dan mereka berakhir harus menciptakan kembali roda.  
@@ -186,8 +182,6 @@ class Program
 
 Menjalankan program ini mencetak konfirmasi ramah dan menghasilkan `output.pdf`. Buka PDF—perhatikan teks yang bersih, grafik yang halus, dan rendering font yang akurat. Itulah hasil dari pipeline **convert html to pdf** yang teroptimasi dengan baik.
 
-![contoh convert html to pdf menggunakan Aspose](https://example.com/convert-html-to-pdf.png "contoh convert html to pdf menggunakan Aspose")
-
 *(Teks alt gambar sengaja diatur menjadi “convert html to pdf example using Aspose” untuk memenuhi persyaratan SEO.)*
 
 ## Pertanyaan Umum & Hal-hal yang Perlu Diwaspadai
@@ -229,8 +223,3 @@ Semua ini dibangun di atas fondasi yang sama yang kami bahas, dan akan membantu 
 ### TL;DR
 
 Kami telah menelusuri contoh lengkap **convert html to pdf** menggunakan Aspose HTML dalam C#. Dengan memuat HTML, mengonfigurasi `PdfSaveOptions` (termasuk **how to set font**, anti‑aliasing gambar, dan hinting teks), dan akhirnya memanggil `Save`, Anda mendapatkan PDF berkualitas tinggi yang siap didistribusikan. Kode ini siap produksi, berfungsi di Windows, macOS, dan Linux, dan dapat menjadi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

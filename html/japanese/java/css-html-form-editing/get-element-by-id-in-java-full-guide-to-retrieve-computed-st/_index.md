@@ -21,10 +21,6 @@ title: JavaでIDで要素を取得する – 計算されたスタイルを取�
 url: /ja/java/css-html-form-editing/get-element-by-id-in-java-full-guide-to-retrieve-computed-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで要素をIDで取得 – 計算済みスタイル取得の完全ガイド
 
 Javaで **get element by id** が必要だったが、ブラウザが最終的にレンダリングする正確な CSS 値を取得する方法が分からなかったことはありませんか？ あなたは一人ではありません。多くのウェブ自動化や HTML 処理プロジェクトでは、ノードを見つけるだけでなく、レンダリングエンジンに *computed* 値を問い合わせることがコツです—特に動的 UI テストのために **retrieve background color java** スタイルを取得したい場合は特にです。
@@ -226,8 +222,3 @@ CSS を `background-color: rgba(255,0,0,0.3);` に変更すれば、出力もそ
 CSS を変更したり、ID を増やしたり、リモート HTML ページを解析したりして自由に実験してください。API は柔軟で、モダンな Java アプリケーションで遭遇するほとんどのシナリオに対応できます。
 
 Happy coding, and may your style queries always return the exact colors you expect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

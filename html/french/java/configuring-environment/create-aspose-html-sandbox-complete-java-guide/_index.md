@@ -49,10 +49,6 @@ title: Comment créer un sandbox Aspose java – guide complet
 url: /fr/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un bac à sable Aspose java – guide complet
 
 Vous avez déjà eu besoin de **créer un bac à sable Aspose HTML** mais vous n'étiez pas sûr de la façon d'isoler la page chargée de votre JVM principale ? Peut‑être que vous construisez un scraper web, un banc d'essai, ou que vous voulez simplement expérimenter avec des pages distantes sans risquer d'effets secondaires. Dans ce tutoriel, nous allons passer en revue exactement cela, et nous vous montrerons également **comment récupérer le titre de la page java** depuis l'intérieur du bac à sable.  
@@ -244,8 +240,6 @@ R : Vous pouvez personnaliser la chaîne `User-Agent` dans `SandboxOptions` ou
 **Q : Existe‑t‑il un moyen de capturer une capture d'écran de la page chargée ?**  
 R : Oui. Après le chargement du document, appelez `document.save("snapshot.png", SaveFormat.Png);` pour exporter une image PNG de la page rendue.
 
-
-
 **Dernière mise à jour :** 2026-09-03  
 **Testé avec :** Aspose.HTML for Java 23.1  
 **Auteur :** Aspose
@@ -255,11 +249,3 @@ R : Oui. Après le chargement du document, appelez `document.save("snapshot.pn
 - [Comment utiliser le bac à sable pour Html to Pdf Java – Guide étape par étape](/html/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 - [Créer un PDF à partir de HTML avec Aspose.HTML for Java – Bac à sable](/html/java/configuring-environment/implement-sandboxing/)
 - [Activer l'exécution de script en Java – Guide complet Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

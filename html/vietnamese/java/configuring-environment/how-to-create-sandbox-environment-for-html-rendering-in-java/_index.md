@@ -35,10 +35,6 @@ title: Cách tạo môi trường sandbox cho việc render HTML trong Java
 url: /vi/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo môi trường sandbox cho việc render HTML trong Java
 
 Nếu bạn cần **tạo môi trường sandbox** để render các trang web, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Khi hoàn thành, bạn sẽ có thể **đặt kích thước viewport**, tải bất kỳ tệp HTML cục bộ nào và giữ quá trình render được cô lập khỏi phần còn lại của ứng dụng.
@@ -197,8 +193,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Sử Dụng Sandbox – Đặt User Agent & Lấy Kích Thước Viewport](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Cách tạo sandbox Aspose java – hướng dẫn đầy đủ](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Cách Sử Dụng Sandbox cho HTML sang PDF Java – Hướng Dẫn Từng Bước](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

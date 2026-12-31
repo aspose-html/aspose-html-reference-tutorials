@@ -23,10 +23,6 @@ title: Vykreslit HTML do PNG v C# – Kompletní krok‑za‑krokem průvodce
 url: /cs/net/rendering-html-documents/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PNG v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **render HTML to PNG**, ale nebyli jste si jisti, kde začít v .NET projektu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když chtějí pixel‑dokonalý snímek webové stránky bez spuštění plného prohlížeče.  
@@ -247,8 +243,3 @@ Jste připraveni na další krok? Zkuste renderovat více stránek do jednoho v�
 Šťastné programování a ať jsou vaše snímky obrazovky vždy krystalicky čisté!  
 
 ![Náhled renderovaného PNG ukazující tučný‑kurzivní nadpis](/images/rendered-preview.png "příklad render html to png")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

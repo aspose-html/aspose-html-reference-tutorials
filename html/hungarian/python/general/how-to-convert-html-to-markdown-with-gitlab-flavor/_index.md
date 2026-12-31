@@ -55,10 +55,6 @@ title: Hogyan konvertáljunk HTML-t markdownra a GitLab változat szerint
 url: /hu/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML-t markdownra GitLab ízben
 
 Ha **HTML-t markdownra kell konvertálni**, ez az útmutató végigvezet egy teljes Python megoldáson az Aspose.HTML könyvtár használatával. Bemutatjuk azt is, hogy **hogyan lehet linkeket kinyerni a HTML-ből** és egy **GitLab‑ízes markdown** fájlt generálni egyetlen lépésben.
@@ -76,7 +72,7 @@ A tutorial végére egy egy‑soros szkriptet futtathatsz, amely egy **html‑r�
 | Követelmény | Indoklás |
 |-------------|----------|
 | Python ≥ 3.8 | A Aspose.HTML Python csomaghoz szükséges. |
-| `aspose.html` package | `aspose.html` csomag biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat. Telepítsd a `pip install aspose-html` paranccsal. |
+| `aspose.html` package | `aspose.html` csomag biztosítja a `HTMLDocument`, `MarkdownSaveOptions` és `Converter` osztályokat. Telepítsd a `pip install aspose-html-net` paranccsal. |
 | An HTML source file (e.g., `article.html`) | Az a HTML forrásfájl (pl. `article.html`), amelyet konvertálni szeretnél. |
 | Write permission to the output directory | Írási jogosultság a kimeneti könyvtárban, a szkript létrehozza a `article.md` fájlt. |
 
@@ -85,7 +81,7 @@ A tutorial végére egy egy‑soros szkriptet futtathatsz, amely egy **html‑r�
 ## Az Aspose.HTML Python csomag telepítése
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a natív binárisokat Windows, macOS és Linux számára, így nincs szükség további rendszerkönyvtárakra.
@@ -245,8 +241,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [HTML konvertálása Markdownra Aspose.HTML használatával Java-ban](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [HTML konvertálása Markdownra .NET-ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown konvertálása HTML-re – Java útmutató PDF kimenettel](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

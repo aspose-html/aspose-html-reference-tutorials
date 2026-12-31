@@ -15,10 +15,6 @@ url: /hi/java/creating-managing-html-documents/handle-document-load-events/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बाहरी HTML प्राप्त करें और Aspose.HTML for Java में लोड इवेंट्स को संभालें
 
 ## परिचय
@@ -124,10 +120,3 @@ System.out.println("outerHTML = " + document.getDocumentElement().getOuterHTML()
 **अंतिम अपडेट:** 2026-04-23  
 **परीक्षण किया गया:** Aspose.HTML for Java 24.11  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

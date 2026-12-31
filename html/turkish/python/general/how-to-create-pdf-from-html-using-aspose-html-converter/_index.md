@@ -54,10 +54,6 @@ title: Aspose HTML Dönüştürücü kullanarak HTML'den PDF nasıl oluşturulur
 url: /tr/python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Converter Kullanarak HTML'den PDF Oluşturma
 
 Eğer bir Python projesinde **HTML'den PDF oluşturmanız** gerekiyorsa, bu rehber tam süreci gösterir. HTML'yi PDF'ye nasıl dönüştüreceğinizi, HTML'yi PDF olarak nasıl kaydedeceğinizi ve Aspose HTML Converter kütüphanesiyle yaygın kenar durumlarını nasıl ele alacağınızı öğreneceksiniz.
@@ -79,7 +75,7 @@ Tek dış bağımlılık **Aspose.HTML for Python via .NET**'tir; bunu `pip` ile
 Aspose HTML Converter, `pythonnet` köprüsü aracılığıyla çalışan bir NuGet paketi olarak dağıtılır. `aspose.html` ve `pythonnet` paketlerini tek komutta kurun:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Bu komut kütüphaneyi indirir, .NET çalışma zamanını kaydeder ve `aspose.html` Python paketini kullanılabilir hâle getirir. İzin hataları alırsanız `--user` ekleyin veya komutu bir sanal ortamda çalıştırın.
@@ -201,7 +197,7 @@ Bu CSS'i HTML dosyanıza ekleyin, aynı dönüşüm adımlarını çalıştırı
 * **Uzman ipucu:** Betik zamanlanmış bir iş olarak çalıştırıldığında her zaman mutlak yollar kullanın. Çalışma dizini değiştiğinde göreli yollar kırılabilir.  
 * **Tuzak:** Özel bir ağda barındırılan dış kaynaklara (fontlar, resimler) referans veren bir HTML dosyasını dönüştürmeye çalışmak, betiğin ağ erişimi olmadığı sürece başarısız olur. Bu kaynakları önceden indirin veya veri URI'ları olarak gömün.  
 * **Uzman ipucu:** Büyük belgeler için `pdf_options.optimize_output = True` ayarını etkinleştirerek kaliteyi korurken dosya boyutunu azaltın.  
-* **Tuzak:** Eski bir Aspose HTML sürümü kullanmak render farklarına yol açabilir. Kütüphaneyi `pip install -U aspose.html` ile güncel tutun.
+* **Tuzak:** Eski bir Aspose HTML sürümü kullanmak render farklarına yol açabilir. Kütüphaneyi `pip install -U aspose-html-net` ile güncel tutun.
 
 ## Sonuç
 
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [HTML'yi PDF'ye Dönüştürme Java – Aspose.HTML for Java Kullanarak](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose Kullanımı – Java'da HTML'yi PDF'ye Toplu Dönüştürme](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

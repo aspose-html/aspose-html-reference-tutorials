@@ -57,10 +57,6 @@ title: Hogyan szerezhetjük meg a számított stílust Java‑ban – Teljes pro
 url: /hu/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapjuk meg a számított stílust Java‑ban – Teljes programozási útmutató
 
 Valaha is elgondolkodtál **hogyan kapjuk meg a számított stílust Java** egy HTML‑fájlban lévő elemhez? Nem vagy egyedül. Akár web‑kaparót, tesztelő eszközt építesz, vagy egyszerűen csak futásidőben szeretnéd ellenőrizni a CSS‑t, a számított stílus Java‑ból való kiolvasása olyan, mintha egy tűt keresnél egy szénakazalban.  
@@ -295,8 +291,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

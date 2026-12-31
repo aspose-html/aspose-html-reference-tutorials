@@ -52,10 +52,6 @@ title: Python'da Aspose Lisansını Nasıl Uygulamalısınız – Tam Adım Adı
 url: /tr/python/general/how-to-apply-aspose-license-in-python-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Aspose Lisansını Uygulama – Tam Adım‑Adım Kılavuz
 
 Python projesinde **Aspose lisansını nasıl uygulayacağınızı** merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz. Birçok geliştirici, bir Aspose API'sine yapılan ilk çağrı bir lisans istisnası fırlattığında bir duvara çarpar ve doğru adımları bildiğinizde çözüm şaşırtıcı derecede basittir.
@@ -79,7 +75,7 @@ Bunun tümü, geçerli bir Aspose.HTML lisans dosyanızın (`Aspose.HTML.Python.
 **Aspose lisansını** uygulamadan önce temel kütüphanenin mevcut olması gerekir. En kolay yol, .NET derlemelerini saran Aspose‑HTML tekerleğini `pip` ile kullanmaktır.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), önce onu etkinleştirin. Bu, bağımlılıklarınızı izole eder ve diğer projelerle sürüm çakışmalarını önler.
@@ -275,8 +271,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.HTML ile .NET’te Ölçülen Lisans Uygulama](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose ile HTML’yi PNG’ye Render Etme – Adım‑Adım Kılavuz](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose ile HTML’yi PNG’ye Render Etme – Tam Kılavuz](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

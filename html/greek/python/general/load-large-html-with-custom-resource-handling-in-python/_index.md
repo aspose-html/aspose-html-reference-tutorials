@@ -32,10 +32,6 @@ title: Φόρτωση μεγάλου HTML με προσαρμοσμένη δια
 url: /el/python/general/load-large-html-with-custom-resource-handling-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση μεγάλων HTML με προσαρμοσμένο χειρισμό πόρων σε Python
 
 Αν χρειάζεστε **φόρτωση μεγάλων HTML** αρχείων σε Python, αυτός ο οδηγός δείχνει πώς να το κάνετε με το Aspose.HTML. Χρησιμοποιώντας **προσαρμοσμένο χειρισμό πόρων** μπορείτε να περιορίσετε το βάθος των ένθετων πόρων, να διατηρήσετε την κατανάλωση μνήμης προβλέψιμη και να αποφύγετε την ατέρμονη επανάληψη όταν μια σελίδα αναφέρεται σε πολλά εξωτερικά στοιχεία.
@@ -55,7 +51,7 @@ url: /el/python/general/load-large-html-with-custom-resource-handling-in-python/
 
 * Εγκατεστημένο Python 3.8 ή νεότερο.
 * Ένα ενεργό license του Aspose.HTML for Python (ή δωρεάν δοκιμή).
-* Το πακέτο `aspose.html` εγκατεστημένο μέσω `pip install aspose-html`.
+* Το πακέτο `aspose.html` εγκατεστημένο μέσω `pip install aspose-html-net`.
 * Ένα μεγάλο αρχείο HTML (π.χ., `big.html`) που θέλετε να δοκιμάσετε.
 
 Δεν απαιτούνται επιπλέον βιβλιοθήκες τρίτων.
@@ -231,8 +227,3 @@ print(f"Processed HTML saved to {output_path}")
 - [Προσαρμοσμένος Διαχειριστής Πόρων στο Aspose HTML – Οδηγός Αποθήκευσης σε Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Πώς να Συμπιέσετε HTML σε C# – Φόρτωση HTML & Χρήση Προσαρμοσμένου Διαχειριστή](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/)
 - [Φόρτωση HTML Χρησιμοποιώντας URL σε .NET με Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

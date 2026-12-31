@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML ด้วยขนาดหน้า�
 url: /th/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ด้วยขนาดหน้าที่กำหนดเองและฝังฟอนต์
 
 เคยต้องการ **create PDF from HTML** แต่รู้สึกติดขัดที่ขั้นตอนการจัดรูปแบบหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะเปลี่ยนหน้า Landing Page ทางการตลาดให้เป็นโบรชัวร์ที่พิมพ์ได้หรือเก็บบิลใบแจ้งหนี้ที่สร้างจากเว็บแอป คุณอาจต้องการ PDF ที่ตรงกับขนาดที่แบรนด์ของคุณกำหนดและทำให้ฟอนต์ทุกตัวคมชัด  
@@ -191,8 +187,3 @@ Aspose.HTML ปฏิบัติตามกฎเดียวกับเบ�
 แต่ละอย่างนั้นสร้างบนพื้นฐานเดียวกันที่เราได้อธิบายไว้ คุณจึงพร้อมรับมือกับมันได้โดยไม่มีอุปสรรค.  
 
 ขอให้สนุกกับการเขียนโค้ด และเพลิดเพลินกับการแปลงหน้าเว็บของคุณเป็น PDF ที่สไตล์สมบูรณ์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

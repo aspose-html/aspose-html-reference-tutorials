@@ -36,10 +36,6 @@ title: Cách giới hạn tài nguyên cho HTML sang PDF và Markdown
 url: /vi/python/general/how-to-limit-resources-for-html-to-pdf-and-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn tài nguyên cho HTML sang PDF và Markdown
 
 Nếu bạn cần **cách giới hạn tài nguyên** trong quá trình chuyển đổi HTML quy mô lớn, hướng dẫn này sẽ cho bạn giải pháp hoàn chỉnh. Bằng cách cấu hình các tùy chọn xử lý tài nguyên, bạn ngăn chặn việc truy xuất sâu vào các tài nguyên bên ngoài, giữ mức sử dụng bộ nhớ thấp và vẫn nhận được kết quả PDF và Markdown chính xác.
@@ -187,8 +183,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cách sử dụng Aspose.HTML để cấu hình phông chữ cho HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Cách chuyển đổi HTML sang MHTML với Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

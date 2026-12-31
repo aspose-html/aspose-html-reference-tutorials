@@ -46,10 +46,6 @@ title: HTML'den markdown oluştur – Tam Python Rehberi
 url: /tr/python/general/create-markdown-from-html-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den Markdown Oluşturma – Tam Python Rehberi
 
 Hiç **HTML'den markdown oluşturmayı** düşündünüz mü ve saçlarınızı yolmak zorunda kaldınız mı? Tek başınıza değilsiniz. Bir blogu kazıyor, e‑postalar alıyor ya da sadece belgeleri düzenli tutmaya çalışıyor olun, HTML'yi temiz Markdown'a dönüştürmek bir tavşan kovalamak gibi hissettirebilir.
@@ -308,8 +304,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

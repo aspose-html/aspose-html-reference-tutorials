@@ -48,10 +48,6 @@ title: java load html file – select element by class – Panduan Lengkap Cara�
 url: /id/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java load html file – select element by class – Panduan Lengkap
 
 Jika Anda pernah perlu **java load html file** dan kemudian memilih elemen tertentu berdasarkan kelas CSS‑nya, Anda berada di tempat yang tepat. Baik Anda sedang membangun scraper web, pengujian UI otomatis, atau alat analisis konten, Aspose.HTML memungkinkan Anda melakukan tugas‑tugas ini dengan hanya beberapa baris Java. Dalam panduan ini kami akan menjelaskan cara memuat dokumen HTML, melakukan query pada DOM, mengambil style yang dihitung, dan membaca properti CSS apa pun yang Anda butuhkan—seperti `font-size` atau `color`. Pada akhir panduan Anda akan memiliki contoh yang berdiri sendiri, siap disalin‑tempel, yang dapat dijalankan pada Java 17+.
@@ -277,21 +273,12 @@ Anda baru saja belajar cara **java load html file**, memilih elemen berdasarkan 
 
 ---
 
-![Diagram menunjukkan alur: load HTML → query selector → get computed style → read CSS property (select element by class)](image-placeholder.png "diagram alur select element by class")
-
-{{< blocks/products/products-backtop-button >}}
-
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML 23.12 (latest as of Jan 2026)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-09  
+**Diuji Dengan:** Aspose.HTML 23.12 (latest as of Jan 2026)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Pilih Elemen Berdasarkan Kelas di Java Panduan Lengkap](/html/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [Muat Dokumen HTML dari Stream dengan Aspose.HTML untuk Java](/html/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Simpan Dokumen HTML ke File dalam Aspose.HTML untuk Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

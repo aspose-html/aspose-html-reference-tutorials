@@ -70,10 +70,6 @@ url: /zh-hant/java/converting-between-epub-and-image-formats/convert-epub-to-ima
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 EPUB 轉換為圖像（自訂頁面尺寸）
 
 在現代數位出版中，能將 EPUB 檔案轉換為高品質圖像，可提供縮圖、預覽和行銷素材的彈性。**Aspose.HTML for Java** 讓此轉換變得簡單，且您可以透過設定自訂頁面尺寸圖像來精確控制輸出。本教學將帶您完整步驟——從環境設定到產生最終的 JPEG 或 PNG——同時說明每個設定的原因。
@@ -212,10 +208,3 @@ A: 此程式庫支援 Java 1.7 及以上版本，涵蓋廣泛的開發環境�
 - [如何使用 Aspose.HTML for Java 將 EPUB 頁面轉換為圖像](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [將 EPUB 轉換為 BMP 及其他圖像 – Aspose.HTML Java](/html/java/converting-between-epub-and-image-formats/)
 - [設定 EPUB 轉圖像的圖像背景顏色](/html/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

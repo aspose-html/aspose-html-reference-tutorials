@@ -24,10 +24,6 @@ title: Hogyan használjuk a querySelectorAll-t Java-ban – Osztály szerinti sz
 url: /hu/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a querySelectorAll-t Java-ban – Szűrés osztály szerint
 
 A querySelectorAll Java-ban való használata kulcsfontosságú, amikor egy HTML dokumentumból kell konkrét elemeket kinyerni. Ebben az útmutatóban osztály szerint szűrjük az elemeket, olvassuk ki az attribútum értékeket, és iterálunk egy NodeList-en, hogy a katalógus oldalról termékárakat nyerjünk ki.
@@ -42,8 +38,6 @@ Az alábbiakban egy teljes, futtatható programot kapsz, amely:
 * **Iterálja az eredményül kapott NodeList-et** (`iterate nodelist java`).
 
 Nem szükséges előzetes tapasztalat az Aspose.HTML-lel – elegendő egy alap Java környezet és egy HTML fájl a teszteléshez.
-
-![querySelectorAll Java használata példa](https://example.com/images/queryselectorall-java.png "querySelectorAll Java használata")
 
 ---
 
@@ -213,8 +207,3 @@ Mentsd el a fájlt, fordítsd le, és futtasd – figyeld, ahogy az árak kiír�
 | *A `querySelectorAll` kis‑nagybetű érzékeny?* | Igen – a CSS selectort a HTML5-ben az osztály- és attribútumneveket kis‑nagybetű érzékenyen kezeli. |
 | *Hogyan kezeljek egy hatalmas HTML fájlt?* | Az Aspose.HTML streameli a dokumentumot, de korlátozhatod a selectort egy alfa‑fára is (`someElement.querySelectorAll(...)`). |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

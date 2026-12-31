@@ -26,10 +26,6 @@ title: HTML'den EPUB Oluşturma – eKitapları Oluşturmak ve Kaydetmek için T
 url: /tr/java/conversion-html-to-other-formats/create-epub-from-html-full-java-guide-to-build-and-save-eboo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den EPUB Oluşturma – Tam Java Öğreticisi
 
 Ever needed to **create EPUB from HTML** but weren’t sure which library to pick? You're not the only one—many developers hit that wall when turning web content into e‑books. The good news is that with Aspose.HTML for Java you can convert HTML to EPUB, sprinkle in a cover image EPUB, and finally **save EPUB file** with just a few lines of code.
@@ -86,8 +82,6 @@ Styling makes or breaks the reading experience. You can **add cover image epub**
 The cover image will be used by most e‑readers as the book thumbnail. Make sure it’s at least 1400 × 2100 pixels for optimal display.
 
 ![Örnek eKitabın Kapak Görseli – HTML'den EPUB Oluşturma](/images/epub-cover.png "HTML'den EPUB Oluşturma öğreticisi için kapak görseli")
-
-*Image alt text includes the primary keyword to help SEO.*
 
 ## Step 4 – Set Metadata (Title, Author, Language)
 
@@ -192,8 +186,3 @@ Now you can automate e‑book generation for documentation, tutorials, or even m
 - Combine this approach with a CI/CD pipeline so every release automatically ships an updated EPUB.
 
 Feel free to tweak the code, swap in your own assets, and let your imagination run wild. Happy e‑book building!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

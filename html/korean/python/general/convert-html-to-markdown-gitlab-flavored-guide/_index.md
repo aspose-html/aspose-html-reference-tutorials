@@ -31,10 +31,6 @@ title: HTML을 Markdown으로 변환 – GitLab 맞춤 가이드
 url: /ko/python/general/convert-html-to-markdown-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML을 Markdown으로 변환 – GitLab 플레버 가이드
 
 머리를 싸매지 않고 **HTML을 Markdown으로 변환**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 문서 사이트를 GitLab으로 마이그레이션하든, 웹 페이지의 깔끔한 텍스트 버전이 필요하든, HTML을 Markdown으로 바꾸는 일은 마치 조각이 빠진 퍼즐을 푸는 것처럼 느껴질 수 있습니다.
@@ -193,8 +189,3 @@ Happy coding!
 - [Aspose.HTML for Java에서 HTML을 Markdown으로 변환](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML를 사용한 .NET에서 HTML을 Markdown으로 변환](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Aspose.HTML로 변환](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

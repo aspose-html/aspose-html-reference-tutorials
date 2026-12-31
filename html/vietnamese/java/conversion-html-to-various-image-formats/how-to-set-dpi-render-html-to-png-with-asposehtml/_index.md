@@ -23,10 +23,6 @@ title: cách thiết lập dpi – Render HTML sang PNG với AsposeHTML
 url: /vi/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thiết lập dpi – Render HTML thành PNG với AsposeHTML
 
 Bạn đã bao giờ tự hỏi **cách thiết lập dpi** cho một hình ảnh kiểu screenshot được tạo ra từ một trang web chưa? Có thể bạn cần một PNG 300 DPI cho việc in ấn, hoặc một thumbnail độ phân giải thấp cho ứng dụng di động. Trong cả hai trường hợp, bí quyết là chỉ định DPI logic bạn muốn cho engine render, sau đó để nó thực hiện phần còn lại.  
@@ -34,8 +30,6 @@ Bạn đã bao giờ tự hỏi **cách thiết lập dpi** cho một hình ản
 Trong tutorial này, chúng ta sẽ lấy một URL trực tiếp, render nó thành file PNG, **đặt kích thước viewport**, điều chỉnh DPI, và cuối cùng **lưu HTML dưới dạng PNG**—tất cả bằng Aspose.HTML cho Java. Không cần trình duyệt bên ngoài, không cần công cụ dòng lệnh rắc rối—chỉ cần đoạn mã Java sạch bạn có thể đưa vào bất kỳ dự án Maven hoặc Gradle nào.
 
 > **Mẹo chuyên nghiệp:** Nếu bạn chỉ cần một thumbnail nhanh, bạn có thể giữ DPI ở 96 DPI (mặc định cho hầu hết màn hình). Đối với tài sản sẵn sàng in, hãy tăng lên 300 DPI hoặc cao hơn.
-
-![ví dụ cách thiết lập dpi](https://example.com/images/how-to-set-dpi.png "ví dụ cách thiết lập dpi")
 
 ## Những gì bạn cần
 
@@ -218,8 +212,3 @@ Chúng ta đã đi qua **cách thiết lập dpi** khi **render HTML thành PNG*
 Từ đây bạn có thể thử nghiệm với các giá trị DPI khác nhau, viewport lớn hơn, hoặc thậm chí xử lý hàng loạt danh sách URL. Muốn chuyển đổi toàn bộ website thành các thumbnail PNG? Chỉ cần lặp qua mảng URL và tái sử dụng cùng một cấu hình sandbox.
 
 Chúc bạn render thành công, và hy vọng các screenshot luôn đạt độ pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

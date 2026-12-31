@@ -31,10 +31,6 @@ title: 如何在 Python 中创建 SVG 文档——一步步指南
 url: /zh/python/general/how-to-create-svg-document-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中创建 SVG 文档 – 逐步指南
 
 如果您需要以编程方式 **create SVG document**，本教程将向您展示具体步骤。您将获得一个完整、可运行的示例，创建一个简单的矢量图形，导出 SVG 图像，并将 SVG 文件保存到磁盘。
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG – Complete Guide Using Aspose HTML Converter](/html/english/java/conversion-html-to-other-formats/how-to-convert-svg-complete-guide-using-aspose-html-converte/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

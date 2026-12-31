@@ -44,10 +44,6 @@ title: تحويل HTML إلى EPUB باستخدام بايثون – دليل ش
 url: /ar/python/general/convert-html-to-epub-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى EPUB في بايثون – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا كيف **تحويل HTML إلى EPUB** دون أن تشد شعرك؟ لست وحدك—المطورون بحاجة مستمرة إلى تحويل صفحات الويب إلى كتب إلكترونية للقراءة دون اتصال، والقيام بذلك في بايثون سهل بشكل مفاجئ. في هذا الدرس سنستعرض تحميل ملف HTML في بايثون، تحويل هذا الـHTML إلى EPUB، وحتى تحويل نفس المصدر إلى MHTML لأرشفة صديقة للبريد الإلكتروني.
@@ -55,8 +51,6 @@ url: /ar/python/general/convert-html-to-epub-in-python-complete-step-by-step-gui
 بنهاية الدليل ستحصل على سكريبت جاهز للتنفيذ يأخذ ملف `sample.html` واحدًا ويولد كلًا من `sample.epub` و `sample.mhtml`. لا أسرار، فقط كود واضح وتفسيرات.
 
 ---
-
-![Conversion pipeline diagram](https://example.com/images/convert-html-epub.png "Diagram showing convert html to epub workflow")
 
 ## ما ستبنيه
 
@@ -288,8 +282,6 @@ if __name__ == "__main__":
 
 فيما يلي السكريبت الكامل الجاهز للتنفيذ الذي يجمع كل شيء. احفظه باسم `convert_html.py` واستبدل `YOUR_DIRECTORY` بالمسار الذي يحتوي على `sample.html` الخاص بك.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -297,8 +289,3 @@ if __name__ == "__main__":
 - [How to Convert HTML to MHTML with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/converting-epub-to-pdf/convert-epub-to-pdf/)
 - [How to Convert EPUB to Images with Aspose.HTML for Java](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

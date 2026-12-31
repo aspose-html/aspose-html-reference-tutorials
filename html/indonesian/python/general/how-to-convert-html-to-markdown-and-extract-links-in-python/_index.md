@@ -51,10 +51,6 @@ title: Cara mengonversi HTML ke Markdown dan mengekstrak tautan di Python
 url: /id/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi HTML ke Markdown dan mengekstrak tautan di Python
 
 Jika Anda perlu **mengonversi HTML ke Markdown**, tutorial ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat cara mengekstrak tautan dari HTML, memilih formatter Markdown bergaya GitLab, dan menyimpan hasilnya hanya dengan beberapa baris kode.
@@ -70,7 +66,7 @@ Panduan ini mencakup semua yang Anda perlukan: paket yang dibutuhkan, memuat HTM
 Anda dapat menginstal perpustakaan dengan:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual untuk menjaga ketergantungan terisolasi.
@@ -239,8 +235,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Konversi HTML ke Markdown Python – mengekstrak tautan & paragraf](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [Konversi HTML ke Markdown di Python – Panduan Bergaya GitLab](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [Konversi HTML ke Markdown dengan Python – Panduan Lengkap](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

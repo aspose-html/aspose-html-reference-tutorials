@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -63,10 +63,6 @@ title: แปลง HTML เป็น JPEG และบันทึก Memory St
 url: /th/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # แปลง HTML เป็น JPEG และบันทึก Memory Stream ไปยังไฟล์โดยใช้ Aspose.HTML สำหรับ Java
 
@@ -144,8 +140,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### ขั้นตอนที่ 5: เขียน Stream ไปยังไฟล์จริง
 สุดท้าย, ใช้ `FileOutputStream` ร่วมกับ `Files.copy` เพื่อบันทึกไบต์ JPEG ไปยังดิสก์เป็น `output.jpg` ขั้นตอนนี้เป็นจุดเดียวที่ระบบไฟล์ถูกใช้งาน
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## ปัญหาทั่วไปและวิธีแก้
 - **ข้อผิดพลาด Out‑Of‑Memory กับ HTML ขนาดใหญ่** – เพิ่ม heap ของ JVM (`-Xmx2g`) หรือเปลี่ยนเป็นการเอาต์พุตโดยตรงไปไฟล์ด้วย `FileStreamProvider`.  
 - **ฟอนต์หรือ CSS หาย** – ตรวจสอบให้แน่ใจว่าไฟล์ฟอนต์เข้าถึงได้ใน classpath หรือระบุ `ResourceResolver` ที่กำหนดเอง.  
@@ -177,18 +171,11 @@ A: ดาวน์โหลดรุ่นทดลองจาก [website](htt
 **ทดสอบด้วย:** Aspose.HTML 23.12 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การจัดการข้อมูลและสตรีมใน Aspose.HTML สำหรับ Java](/html/java/data-handling-stream-management/)
 - [แปลง HTML เป็น PNG ด้วย Aspose.HTML Message Handlers ใน Java](/html/java/configuring-environment/use-message-handlers/)
 - [บันทึก HTML Document ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

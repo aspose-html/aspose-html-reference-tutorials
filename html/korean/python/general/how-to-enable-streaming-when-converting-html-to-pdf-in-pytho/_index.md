@@ -50,10 +50,6 @@ title: Python에서 HTML을 PDF로 변환할 때 스트리밍을 활성화하는
 url: /ko/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 PDF로 변환할 때 스트리밍을 활성화하는 방법
 
 대용량 HTML‑to‑PDF 변환 중에 **스트리밍을 활성화하는 방법**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 스트리밍을 활성화하면 전체 문서를 메모리에 로드하는 것을 피할 수 있어, 큰 파일을 HTML에서 PDF로 변환할 때 필수적입니다.
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 - [Java에서 Aspose.HTML을 사용하여 HTML을 PDF로 변환하는 방법](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [병렬 HTML to PDF 변환을 위한 고정 스레드 풀 생성](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Aspose HTML에서 JavaScript 활성화 – HTML 로드 및 텍스트 가져오기](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

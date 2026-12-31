@@ -50,10 +50,6 @@ title: Cómo guardar HTML como Markdown con Aspose.HTML para Python
 url: /es/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML como Markdown con Aspose.HTML para Python
 
 Si necesitas **guardar HTML como Markdown** en un proyecto Python, esta guía te lleva a través del proceso completo. Al final del tutorial podrás **convertir HTML a Markdown** usando la biblioteca Aspose.HTML sin salir del intérprete.
@@ -67,7 +63,7 @@ El ejemplo a continuación muestra un flujo de trabajo mínimo y listo para prod
 - El paquete `aspose-html` instalado mediante `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo:** Instala el paquete en un entorno virtual para evitar conflictos de versiones con otros proyectos.
@@ -254,8 +250,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown a HTML Java - Convertir con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak otevřít odkazy v nové kartě pomocí Javy
 url: /cs/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak otevřít odkazy v novém panelu v Javě
 
 Pokud potřebujete **otevřít odkazy v novém panelu** ze statického HTML souboru, tento návod vám přesně ukáže, jak na to. Naučíte se **parsovat HTML v Javě**, **najít externí odkazy**, **přidat target blank** a **uložit upravené HTML** aniž byste opustili své IDE.
@@ -224,8 +220,3 @@ Následující tutoriály se věnují úzce souvisejícím tématům, která sta
 - [Jak používat CSS v Javě – načíst HTML, spočítat odkazy a vyhodnotit XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Jak parsovat HTML v Javě – extrahovat text z HTML článků](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Vytvořit nový HTML prvek v Javě – kompletní průvodce Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

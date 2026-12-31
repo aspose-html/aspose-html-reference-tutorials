@@ -28,10 +28,6 @@ title: วิธีเปิดใช้งานการสตรีมมิ�
 url: /th/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งานการสตรีมใน Aspose HTML สำหรับ Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งานการสตรีม** เมื่อทำงานกับไฟล์ HTML ขนาดใหญ่ใน Python หรือไม่? ในหลายโครงการจริง ๆ คุณจะเจอขีดจำกัดของหน่วยความจำทันทีที่พยายามโหลดหรือบันทึกหน้าเว็บที่มีขนาดใหญ่ และนั่นคือจุดที่การสตรีมเข้ามาช่วยเหลือ  
@@ -41,19 +37,17 @@ url: /th/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ (แนะนำให้ใช้รุ่นล่าสุดของซีรีส์ 3.x)  
-- แพคเกจ `aspose.html` ติดตั้งแล้ว (`pip install aspose-html`)  
+- แพคเกจ `aspose.html` ติดตั้งแล้ว (`pip install aspose-html-net`)  
 - พื้นที่ดิสก์ที่เพียงพอสำหรับไฟล์อินพุตและเอาต์พุต  
 
 หากคุณมีทั้งหมดนี้แล้ว, ไปต่อกันเลย.
-
-![แผนภาพแสดงกระบวนการสตรีม – วิธีเปิดใช้งานการสตรีมใน Aspose HTML ตัวอย่าง Python](https://example.com/placeholder.png "วิธีเปิดใช้งานการสตรีมใน Aspose HTML ตัวอย่าง Python")
 
 ## ขั้นตอนที่ 1: ติดตั้งและนำเข้า Aspose.HTML
 
 ก่อนที่โค้ดใดจะทำงาน คุณต้องมีไลบรารีนี้ เปิดเทอร์มินัลและพิมพ์:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 จากนั้นนำเข้าคลาสที่เราจะใช้:
@@ -159,8 +153,3 @@ save_opts.resource_handling_options = resource_opts
 - [บันทึกเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-document/)
 - [บันทึกเอกสาร HTML ไปยังไฟล์ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [วิธีแก้ไขโครงสร้างต้นไม้ของเอกสาร HTML ใน Aspose.HTML สำหรับ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 从HTML创建PNG – 完整的C#渲染指南
 url: /zh/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PNG – 完整 C# 渲染指南  
 
 是否曾经需要**从 HTML 创建 PNG**却不确定该选哪个库？你并不孤单。许多开发者在想要为报告、邮件或缩略图获取网页的像素级快照时，都会遇到同样的难题。  
@@ -240,8 +236,3 @@ Aspose.Html 会根据文档的基路径自动解析相对 URL。对于远程资�
 * 在渲染后添加水印或叠加层。  
 
 动手试试，调整选项，让库为你完成繁重的工作。如果遇到任何奇怪的情况，欢迎留言——祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

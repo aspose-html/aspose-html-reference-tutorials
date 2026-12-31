@@ -46,10 +46,6 @@ title: Поиск элемента по id в Python — Полное рук
 url: /ru/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # find element by id in Python – Complete HTML Modification Guide
 
 Когда‑нибудь нужно было **find element by id** в HTML‑файле и мгновенно обновить заголовок страницы? Вы не одиноки. Будь то автоматизация миграции статического сайта или правка шаблона перед деплоем, возможность **change html title** программно экономит часы ручного копирования‑вставки.
@@ -266,19 +262,10 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 Есть интересный вариант реализации? Оставьте комментарий ниже, и happy coding!  
 
-![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
-
-
 ## What Should You Learn Next?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

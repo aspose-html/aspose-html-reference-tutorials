@@ -57,10 +57,6 @@ title: Αποθήκευση HTML σε ZIP με το Aspose – Πλήρης Οδ
 url: /el/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση HTML σε ZIP με Aspose – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε HTML σε ZIP** χωρίς να γράψετε πολύ κώδικα; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να συσσωρεύσουν μια σελίδα HTML μαζί με όλα τα συνδεδεμένα της στοιχεία—εικόνες, PDF, CSS—ώστε να μπορούν να στείλουν ένα ενιαίο αρχείο ή να το περάσουν σε άλλη υπηρεσία.  
@@ -257,7 +253,7 @@ class Program
         {
             ImageFormat = ImageFormat.Png,
             Resolution =
-
+```
 
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική Σας
 
@@ -266,8 +262,3 @@ class Program
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

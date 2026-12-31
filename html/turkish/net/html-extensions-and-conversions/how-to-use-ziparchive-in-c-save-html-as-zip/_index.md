@@ -22,10 +22,6 @@ title: C#'de ZipArchive Nasıl Kullanılır – HTML'yi ZIP Olarak Kaydet
 url: /tr/net/html-extensions-and-conversions/how-to-use-ziparchive-in-c-save-html-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta ZipArchive Nasıl Kullanılır – HTML'yi ZIP Olarak Kaydet
 
 HTML sayfasını resimler, CSS ve fontlarla birlikte göndermeniz gerektiğinde C#'ta ZipArchive'i nasıl kullanacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok web‑to‑desktop senaryosunda bir sayfayı taşımak için en kolay yol, her şeyi bir ZIP dosyasına paketlemektir.  
@@ -246,8 +242,3 @@ class Program
 
 Artık bu deseni web‑to‑desktop dışa aktarıcılarına, çevrim dışı dokümantasyon oluşturucularına veya bir HTML sayfasını varlıklarıyla birlikte paketlemenin gerektiği herhangi bir senaryoya entegre edebilirsiniz.  
 Daha ileri gitmek ister misiniz? Birden fazla HTML sayfasını tek bir arşive sıkıştırmayı deneyin veya tüm girdileri listeleyen bir manifest dosyası ekleyin. Ayrıca şifrelemeyi de keşfedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

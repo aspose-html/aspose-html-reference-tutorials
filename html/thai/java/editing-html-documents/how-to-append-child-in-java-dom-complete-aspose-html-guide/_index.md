@@ -23,10 +23,6 @@ title: วิธีเพิ่มโหนดลูกใน Java DOM – ค�
 url: /th/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Child ใน Java DOM – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเพิ่ม child** เข้าไปในเอกสาร HTML ด้วย Java หรือไม่? บางครั้งคุณอาจมองหน้าเว็บแบบคงที่แล้วคิดว่า “ต้องการแทรก `<div>` ใหม่โดยไม่ต้องเขียนไฟล์ใหม่ทั้งหมด” คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะเดินผ่านสถานการณ์จริงที่เราจะ **เพิ่ม div element**, แก้ไขเนื้อหาด้วย **set inner html**, กำหนด **set element class**, และแม้กระทั่ง **remove element by id** เมื่อไม่ต้องการอีกต่อไป
@@ -166,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## ภาพรวมแบบภาพ
 
-![how to append child example](https://example.com/append-child-diagram.png "Diagram showing how a new div is appended to the body and replaces an old element"){: alt="how to append child example"}
-
 ภาพด้านบนเชื่อมโยงแต่ละส่วนของโค้ดกับ DOM tree ที่ได้ผลลัพธ์ ทำให้เห็นได้ชัดเจนว่าโหนดใดถูกแทรก, แทนที่ หรือ ลบออก
 
 ## คำถามที่พบบ่อย & กรณีขอบ
@@ -205,8 +199,3 @@ public class DomManipulationTutorial {
 ---
 
 ขอให้สนุกกับการเขียนโค้ด! หากเจอปัญหาใด ๆ หรืออยากแชร์การปรับแต่งตัวอย่างของคุณในโปรเจกต์ของคุณ โปรดแสดงความคิดเห็นได้เลย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

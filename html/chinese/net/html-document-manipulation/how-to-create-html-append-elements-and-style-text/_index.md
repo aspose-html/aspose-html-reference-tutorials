@@ -21,10 +21,6 @@ title: 如何创建HTML——追加元素并为文本设置样式
 url: /zh/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 HTML – 追加元素并设置文本样式
 
 是否曾经想过 **how to create HTML**（如何创建 HTML）从 C# 而不使用字符串构建器？你并不是唯一有此疑问的人。在许多网页自动化或电子邮件生成的场景中，你需要一种干净的、基于 DOM 的方法，能够将元素追加到 body，设置样式，并保持全部类型安全。  
@@ -217,8 +213,3 @@ class Program
 - **导出选项:** 将 `HTMLDocument` 直接传递给 Aspose.PDF 或 Aspose.Words，以生成 PDF 或 DOCX 文件，无需中间字符串。
 
 随意实验、打破再修复——这是在 C# 中内化 DOM 编程的最快方式。有什么问题或不同的使用场景？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

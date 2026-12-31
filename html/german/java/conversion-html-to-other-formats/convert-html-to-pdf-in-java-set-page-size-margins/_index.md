@@ -24,10 +24,6 @@ title: HTML in PDF in Java konvertieren – Seitengröße und Ränder festlegen
 url: /de/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PDF in Java konvertieren – Seitengröße & Ränder festlegen
 
 Möchten Sie **HTML in PDF in Java** konvertieren? Haben Sie Probleme beim **Festlegen der PDF‑Seitengröße** oder beim **Hinzufügen von PDF‑Rändern**? Sie sind nicht allein. In vielen Projekten muss das endgültige PDF dem Corporate Branding entsprechen, und das bedeutet präzise Seitenmaße und saubere Ränder.  
@@ -190,8 +186,3 @@ Aspose.HTML ermöglicht das Einfügen von HTML‑Snippets, die als Kopf‑ oder 
 ## Tipps für produktionsreife Code
 
 - **Lizenzieren Sie die Bibliothek** – die kostenlose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: 'Hoe html naar pdf java-conversie werkt: stel pdf-paginaformaat in'
 url: /nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren in Java – volledige gids
 
 Als je snel **html to pdf java** nodig hebt en volledige controle wilt over het resulterende document, ben je hier op het juiste adres. In deze tutorial zie je hoe Aspose.HTML for Java je in staat stelt de PDF‑paginaformaat in te stellen, aangepaste lettertypen in te sluiten, de DPI op 300 dpi te verhogen en zelfs wachtwoordbeveiliging toe te voegen — allemaal met slechts een paar regels code. Aan het einde heb je een herbruikbare snippet die in elke Maven‑ of Gradle‑build past, en begrijp je het “waarom” achter elke instelling zodat je het kunt aanpassen aan real‑world projecten.
@@ -257,7 +253,6 @@ Herbruik een enkele `PdfSaveOptions`‑instantie om onnodige objectcreatie te ve
 
 ## Visuele samenvatting
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 [convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf")
 
 *Afbeelding toont een zij‑aan‑zij weergave van de originele HTML en de gegenereerde PDF.*
@@ -286,18 +281,12 @@ Happy coding, en moge je PDF’s altijd exact renderen zoals je voor ogen hebt!
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-19  
+**Getest met:** Aspose.HTML for Java 23.12  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/java/configuring-environment/)
 - [Set Pdf Page Size With Aspose Html Full Java Guide](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Add page numbers with Aspose.HTML Java – Advanced Usage](/html/java/advanced-usage/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

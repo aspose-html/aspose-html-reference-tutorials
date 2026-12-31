@@ -23,10 +23,6 @@ title: إنشاء مستند HTML C# – دليل خطوة بخطوة
 url: /ar/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند HTML C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء مستند HTML C#** من الصفر ثم تعديل مظهر فقرة واحدة؟ لست وحدك. في العديد من مشاريع أتمتة الويب ستقوم بإنشاء ملف HTML، وتبحث عن عنصر باستخدام الـ ID الخاص به، ثم تطبق بعض الأنماط—غالباً عريض + مائل—دون الحاجة إلى فتح المتصفح.  
@@ -182,8 +178,3 @@ System.IO.File.WriteAllText("output.html", result);
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال `WebFontStyle` بتعدادات أخرى مثل `Underline` أو اجمع عدة أنماط يدويًا. أو جرّب تحميل ملف HTML خارجي وتطبيق التقنية نفسها على مئات العناصر. السماء هي الحد، والآن لديك أساس قوي للبناء عليه.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

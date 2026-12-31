@@ -97,10 +97,6 @@ url: /cs/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odeslání HTML formuláře v Javě – úprava, odeslání a kontrola odeslání formuláře s Aspose.HTML pro Java
 
 ## Úvod
@@ -271,19 +267,12 @@ A: `result.isSuccess()` vrátí `false`; můžete získat HTTP stavový kód pom
 
 ---
 
-**Last Updated:** 2026-06-09  
-**Tested With:** Aspose.HTML pro Java 24.10 (nejnovější v době psaní)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-09  
+**Testováno s:** Aspose.HTML pro Java 24.10 (nejnovější v době psaní)  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Kontrola odeslání formuláře – úprava a odeslání HTML formuláře s Aspose.HTML pro Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Automatizace vyplňování HTML formulářů s Aspose.HTML pro Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Úprava CSS a HTML formulářů s Aspose.HTML pro Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

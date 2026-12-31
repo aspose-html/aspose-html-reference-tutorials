@@ -26,10 +26,6 @@ title: Comment utiliser Sandbox – définir l'agent utilisateur et obtenir la t
 url: /fr/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser le bac à sable – Définir l'agent utilisateur et obtenir la taille du viewport
 
 Vous vous êtes déjà demandé **comment utiliser le bac à sable** lors du rendu HTML avec Aspose.HTML for Java ? Peut‑être avez‑vous rencontré des difficultés pour simuler une taille d’écran précise ou devez‑vous usurper une chaîne d’agent‑utilisateur afin que la page se comporte comme si elle était visitée depuis un navigateur mobile.  
@@ -205,8 +201,3 @@ Oui. Chaque instance de `DocumentSandbox` est indépendante, vous pouvez donc cr
 Absolument. Un DPI plus élevé fait que chaque pixel CSS correspond à plusieurs pixels d’appareil, ce qui peut rendre les images haute résolution plus nettes. Si vous testez des ressources de type retina, essayez `sandbox.setDeviceDpi(144)`.
 
 ### Comment gérer les certificats HTTPS auto‑signés ?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

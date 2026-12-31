@@ -22,10 +22,6 @@ title: C#로 PDF 문서 만들기 – Aspose를 사용한 HTML을 PDF로 변환
 url: /ko/net/rendering-html-documents/create-pdf-document-c-render-html-to-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 만들기 C# – Aspose로 HTML을 PDF로 렌더링
 
 동적인 HTML 문자열에서 **create PDF document C#**을(를) 만들고 싶었지만 Linux에서 텍스트가 흐릿하게 보이는 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 좋은 소식은 Aspose HTML을 사용하면 **render HTML to PDF**가 매우 쉬워지고, 몇 가지 추가 옵션을 통해 헤드리스 서버에서도 날카로운 글리프를 얻을 수 있다는 것입니다.
@@ -223,8 +219,3 @@ return File(pdfBytes, "application/pdf", "report.pdf");
 - 이 변환을 백그라운드 작업 큐(예: Hangfire)와 결합해 필요 시 PDF를 생성하세요.
 
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

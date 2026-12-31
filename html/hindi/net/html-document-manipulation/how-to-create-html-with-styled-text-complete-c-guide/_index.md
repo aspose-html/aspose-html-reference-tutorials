@@ -24,10 +24,6 @@ title: स्टाइल किए गए टेक्स्ट के सा�
 url: /hi/net/html-document-manipulation/how-to-create-html-with-styled-text-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्टाइल्ड टेक्स्ट के साथ HTML कैसे बनाएं – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **HTML कैसे बनाएं** C# से बिना स्ट्रिंग कंकैटनेशन के झंझट के? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में आपको मार्कअप का छोटा स्निपेट जनरेट करना पड़ता है—शायद एक ईमेल बॉडी या डायनेमिक रिपोर्ट—और साथ ही स्टाइलिंग को साफ़ और मेंटेनेबल रखना होता है। अच्छी खबर? Aspose.HTML के साथ आप इसे प्रोग्रामेटिकली कर सकते हैं, और आप बिल्कुल देखेंगे **फ़ॉन्ट कैसे लागू करें** सेटिंग्स, **टेक्स्ट को बोल्ड इटैलिक स्टाइल करें**, और **पैराग्राफ एलिमेंट जोड़ें** बिना अपने IDE छोड़े।
@@ -207,8 +203,3 @@ A: आप `paragraph.ClassName = "myClass"` सेट कर सकते है
 इसे आज़माएँ, फ़ॉन्ट फ़ैमिली को बदलें, अन्य `WebFontStyle` फ्लैग्स के साथ प्रयोग करें, और देखें कि आप शुद्ध C# कोड से कितनी जल्दी पॉलिश्ड HTML बना सकते हैं। Happy coding!
 
 ![जनरेटेड HTML का स्क्रीनशॉट जिसमें बोल्ड‑इटैलिक टेक्स्ट दिख रहा है – HTML कैसे बनाएं](/images/generated-html.png){alt="HTML कैसे बनाएं स्क्रीनशॉट"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

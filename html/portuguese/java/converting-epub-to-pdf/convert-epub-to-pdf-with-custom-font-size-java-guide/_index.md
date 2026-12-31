@@ -24,10 +24,6 @@ title: Converter EPUB para PDF com Tamanho de Fonte Personalizado – Guia Java
 url: /pt/java/converting-epub-to-pdf/convert-epub-to-pdf-with-custom-font-size-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter EPUB para PDF com Tamanho de Fonte Personalizado – Guia Java
 
 Já precisou **convert epub to pdf** mas o PDF resultante fica minúsculo na tela? É uma reclamação comum—os EPUBs costumam vir com fontes padrão diminutas, e as bibliotecas de conversão simplesmente preservam isso. A boa notícia é que você pode intervir antes que a conversão aconteça, injetar uma regra CSS e forçar um tamanho de fonte base maior. Neste guia vamos percorrer os passos exatos, mostrar o código Java completo e explicar *por que* cada parte importa, para que você termine com um PDF realmente legível.
@@ -177,8 +173,6 @@ A: Envolva o código em um loop, altere os caminhos de entrada/saída a cada ite
 
 ## 🎨 Visão Geral Visual
 
-![Converter EPUB para PDF com tamanho de fonte base maior – ilustração Java](https://example.com/convert-epub-to-pdf-diagram.png "converter epub para pdf")
-
 *O diagrama mostra o fluxo: carregar EPUB → injetar CSS → converter → PDF com fonte aumentada.*
 
 ---
@@ -199,8 +193,3 @@ Experimente diferentes valores de `font-size`, combine ajustes de `line-height` 
 Acabamos de mostrar uma maneira limpa e completa de **convert epub to pdf** enquanto controla a aparência visual através do CSS. Carregando o EPUB como um `HTMLDocument`, injetando um elemento `<style>` para **set base font size**, e então chamando `Converter.convertEpubToPdf`, você obtém um PDF que respeita suas preferências tipográficas. O padrão é reutilizável, funciona com qualquer versão suportada pelo Aspose.HTML e pode ser estendido para cobrir margens, cores ou até marcas d'água.
 
 Experimente com sua própria coleção de EPUBs, ajuste o `font-size` até que fique adequado, e então avance para estilizações mais avançadas. Boa codificação, e que seus PDFs estejam sempre legíveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

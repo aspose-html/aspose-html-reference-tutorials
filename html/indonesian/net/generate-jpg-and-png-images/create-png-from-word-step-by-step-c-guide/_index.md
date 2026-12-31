@@ -23,10 +23,6 @@ title: Buat PNG dari Word – Panduan C# Langkah demi Langkah
 url: /id/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PNG dari Word – Tutorial Lengkap C#
 
 Pernah perlu **membuat PNG dari Word** tapi tidak yakin API mana yang harus dipilih? Anda bukan satu‑satunya—banyak pengembang mengalami hal ini ketika mereka membutuhkan thumbnail untuk pratinjau dokumen atau gambar cepat untuk email.  
@@ -205,8 +201,3 @@ Siap untuk tantangan berikutnya? Coba proses batch folder berisi file `.docx`, a
 Selamat coding, semoga PNG Anda selalu tajam! 
 
 ![create png from word example](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

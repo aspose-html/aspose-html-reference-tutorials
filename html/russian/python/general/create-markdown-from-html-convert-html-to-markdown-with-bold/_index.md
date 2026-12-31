@@ -50,10 +50,6 @@ title: Создать Markdown из HTML – Преобразовать HTML �
 url: /ru/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Markdown из HTML – Краткое руководство по преобразованию HTML в Markdown
 
 Нужно быстро **create markdown from html**? В этом руководстве вы узнаете, как **convert html to markdown**, сохраняя жирный текст, ссылки и структуру списков. Независимо от того, создаёте ли вы генератор статических сайтов или просто требуется одноразовое преобразование, приведённые ниже шаги помогут вам без лишних хлопот.
@@ -67,8 +63,6 @@ url: /ru/python/general/create-markdown-from-html-convert-html-to-markdown-with-
 - Базовое понимание HTML‑тегов (списки, `<strong>`, `<a>`)
 
 Вот и всё — никаких дополнительных сервисов, никаких заморочек с командной строкой. Готовы? Погрузимся.
-
-![Создание markdown из html workflow](image-placeholder.png "Диаграмма, показывающая процесс создания markdown из html")
 
 ## Шаг 1: Создание HTML‑документа из строки
 
@@ -255,8 +249,3 @@ print(f"✅ Markdown successfully created at: {output_path}")
 - [Преобразовать HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Преобразовать HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown в HTML Java — Преобразовать с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

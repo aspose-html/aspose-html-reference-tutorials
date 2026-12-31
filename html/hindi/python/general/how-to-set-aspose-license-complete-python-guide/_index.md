@@ -54,10 +54,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -69,10 +68,6 @@ title: Aspose लाइसेंस कैसे सेट करें – प�
 url: /hi/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose लाइसेंस कैसे सेट करें – पूर्ण Python गाइड
 
 क्या आपने कभी सोचा है कि अपने Python प्रोजेक्ट के लिए **Aspose लाइसेंस कैसे सेट करें** बिना मूल्यांकन सीमाओं को छुए? आप अकेले नहीं हैं। कई डेवलपर्स पहली मूल्यांकन संदेश दिखने पर रुक जाते हैं, और सही कदम जानने पर समाधान वास्तव में बहुत सरल है।
@@ -81,7 +76,7 @@ url: /hi/python/general/how-to-set-aspose-license-complete-python-guide/
 
 ## आवश्यकताएँ
 
-- **Aspose.HTML for Python via .NET** स्थापित (`pip install aspose-html`)।
+- **Aspose.HTML for Python via .NET** स्थापित (`pip install aspose-html-net`)।
 - एक वैध **Aspose.HTML .NET लाइसेंस फ़ाइल** (`Aspose.HTML.Python.via.NET.lic`)।
 - पैकेज के साथ संगत .NET रनटाइम (आमतौर पर Windows, macOS, या Linux पर .NET 6+)।
 - बुनियादी Python ज्ञान और अपनी पसंद का IDE या एडिटर।
@@ -196,8 +191,3 @@ A: प्रत्येक प्रोडक्ट अपना एनवा�
 - [Aspose.HTML के साथ .NET में मीटरड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [HTML को PNG में रेंडर करने के लिए Aspose का उपयोग कैसे करें – स्टेप‑बाय‑स्टेप गाइड](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML के लिए Java रनटाइम सर्विस में टाइमआउट कैसे सेट करें](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

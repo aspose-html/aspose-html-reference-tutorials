@@ -26,17 +26,11 @@ title: HTML in Java abfragen – Bild‑URLs extrahieren
 url: /de/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in Java abfragt – Bild‑URLs extrahieren
 
 Haben Sie sich schon einmal gefragt, **wie man HTML** in Java abfragt, um jedes Bild auf einer Seite herauszuholen? Sie sind nicht allein – Entwickler müssen ständig HTML‑Dateien lesen, Bilder scrapen und dann etwas Nützliches mit den URLs machen. In diesem Tutorial gehen wir Schritt für Schritt durch ein praktisches Beispiel, das genau **zeigt, wie man HTML abfragt**, eine HTML‑Datei Java‑weise liest und Bild‑URLs Java‑weise erhält.
 
 Wir verwenden Aspose.HTML für Java, aber die Konzepte – XPath, CSS‑Selektoren und das Durchlaufen einer `NodeList` – gelten für jede DOM‑Bibliothek. Am Ende dieses Leitfadens sind Sie sicher im **Extrahieren von Bildern**, wissen, **wie man über NodeList Java iteriert**, und haben einen einsatzbereiten Code‑Snippet, den Sie in Ihr Projekt übernehmen können.
-
-![How to query HTML in Java example](https://example.com/placeholder.png "How to query HTML in Java")
 
 ---
 
@@ -187,8 +181,3 @@ In diesem Leitfaden haben wir **gezeigt, wie man HTML** in Java von Anfang bis E
 Passen Sie den Code gern an Ihre eigenen Scraping‑Bedürfnisse an – sei es das Auslesen anderer Attribute, das Verarbeiten von `<a>`‑Tags oder das Weiterleiten der URLs an einen Downloader. Das Muster bleibt gleich: laden, abfragen, iterieren und handeln.
 
 Haben Sie Fragen oder möchten Sie einen coolen Anwendungsfall teilen? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

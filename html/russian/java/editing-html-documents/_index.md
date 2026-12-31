@@ -7,10 +7,6 @@ weight: 28
 url: /ru/java/editing-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактирование HTML-документов в Aspose.HTML для Java
 
 ## Введение
@@ -91,10 +87,3 @@ url: /ru/java/editing-html-documents/
 
 ### [Как открыть ссылки в новой вкладке с помощью Java](./how-to-open-links-in-a-new-tab-with-java/)
 Узнайте, как открывать ссылки в новой вкладке, разбирая HTML на Java, находя внешние ссылки и добавляя target="_blank".
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: SVGドキュメントの作成 – 埋め込み、保存、抽出の完�
 url: /ja/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG ドキュメントの作成 – 埋め込み、保存、抽出の完全ガイド
 
 グラフィックエディタを開かずに **SVG ドキュメントをプログラムで作成** したいと思ったことはありませんか？ あなたは一人ではありません。Web アプリ用の動的ロゴやレポート用の簡易チャートが必要なとき、オンザフライで SVG を生成すれば手作業の時間を何時間も節約できます。このチュートリアルでは、SVG ドキュメントの作成、HTML ページへの埋め込み、SVG ファイルの保存、そして最終的に SVG を抽出する手順をすべて Aspose.HTML for Python を使って解説します。
@@ -59,7 +55,7 @@ url: /ja/python/general/create-svg-document-full-guide-to-embedding-saving-extra
 ## 前提条件
 
 - Python 3.8+ がインストール済み  
-- `aspose.html` パッケージ (`pip install aspose-html`)  
+- `aspose.html` パッケージ (`pip install aspose-html-net`)  
 - SVG マークアップの基本的な知識（矩形だけでも開始できます）  
 - 生成されたファイルを保存する空フォルダー（コード中の `YOUR_DIRECTORY` を置き換えて使用）
 
@@ -280,8 +276,3 @@ Happy vector coding!
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

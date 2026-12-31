@@ -25,10 +25,6 @@ title: HTML कैसे बनाएं और CSS स्टाइल एलि
 url: /hi/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML कैसे बनाएं और CSS Style Element जोड़ें – पूर्ण C# ट्यूटोरियल
 
 C# में Aspose.Html का उपयोग करके HTML बनाना एक सामान्य कार्य है जब आपको वेब पेज तुरंत जेनरेट करने होते हैं। इस ट्यूटोरियल में आप देखेंगे **कैसे CSS style element जोड़ें**, **कैसे CSS संशोधित करें**, और **फ़ॉन्ट स्टाइल लागू करें** प्रोग्रामेटिकली—बिना किसी फिजिकल फ़ाइल को छुए।
@@ -222,8 +218,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? `WebFontStyle.BoldItalic` को `WebFontStyle.Normal` से बदलें और देखें पेज कैसे बदलता है, या अतिरिक्त सेलेक्टर जैसे `.subtitle` के साथ प्रयोग करें। आप यूज़र प्रेफ़रेंसेज़ के आधार पर पूरी स्टाइलशीट डायनामिकली जेनरेट कर सकते हैं, फिर उसी `CreateElement("style")` पैटर्न से अटैच कर सकते हैं।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे अपने टीममेट्स के साथ शेयर करें, अपने खुद के ट्वीक के साथ कमेंट डालें, या **how to modify css at runtime** और **how to add css style element** जैसे संबंधित टॉपिक्स को एक्सप्लोर करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

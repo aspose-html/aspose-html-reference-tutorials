@@ -52,10 +52,8 @@ schemas:
   - answer: Wrap the conversion call in a loop, reusing the same `TemplateData` if
       the XML is identical, or create separate `TemplateData` instances for each source.
     question: Can I convert multiple templates in a batch?
-  - answer: 'After the **convert html template** step, feed the resulting HTML into
+  - answer: After the **convert html template** step, feed the resulting HTML into
       a PDF converter (e.g., `HtmlToPdfConverter`)—the same data source can be reused.
-      ## Conclusion You now know how to **convert html template** by loading an XML
-      data source, configuring conversion options, and executing a reliable '
     question: What if I need to generate PDF instead of HTML?
   type: FAQPage
 tags:
@@ -65,10 +63,6 @@ tags:
 title: HTML‑Vorlage konvertieren – Schritt‑für‑Schritt‑Anleitung für Java‑Entwickler
 url: /de/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML‑Template konvertieren – vollständiger Leitfaden für Java‑Entwickler
 
@@ -281,17 +275,10 @@ Als Nächstes könnten Sie erkunden:
 
 Experimentieren Sie mit verschiedenen Templates, größeren Datensätzen und alternativen Ausgabeformaten – Ihre neuen Fähigkeiten werden jedes Szenario vereinfachen, in dem statisches HTML dynamischen Inhalt benötigt.
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man HTML zu PDF in Java konvertiert – mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Wie man HTML zu MHTML mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [HTML zu String konvertieren mit Aspose.HTML für Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

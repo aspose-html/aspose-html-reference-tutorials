@@ -23,10 +23,6 @@ title: 将HTML渲染为PDF并压缩 – 完整C#指南
 url: /zh/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 渲染为 PDF 并压缩 – 完整 C# 指南
 
 是否曾经需要在运行时 **render HTML to PDF** 并将文件作为单个压缩包发送给客户端？也许你正在构建一个报告服务，它抓取实时网页，将其转换为 PDF，并将结果存储在 zip 中以便轻松下载。在本教程中，我们将一步步演示——将远程网页渲染为 PDF，然后 **compressing the PDF in a zip**，且不涉及磁盘操作。
@@ -225,8 +221,3 @@ class Program
 ## 总结
 
 我们已经演示了如何 **render HTML to PDF**、**convert URL to PDF**、**generate PDF from website**，以及最终 **zip PDF file**——全部在干净的内存工作流中完成。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

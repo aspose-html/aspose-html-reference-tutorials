@@ -23,10 +23,6 @@ title: Chuyển đổi Word sang Hình ảnh trong C# – Hướng dẫn đầy 
 url: /vi/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Word sang Image trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **chuyển đổi Word sang hình ảnh** nhưng không chắc nên gọi API nào? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn khi muốn tạo thumbnail cho bản xem trước tài liệu. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể render một trang DOCX thành PNG sắc nét, bật glyph hinting để chữ rõ ràng hơn, và áp dụng antialiasing để làm mịn các cạnh. Bài hướng dẫn này sẽ chỉ cho bạn *cách render docx*, *cách sử dụng hinting*, và *cách áp dụng antialiasing cho image* để bạn có thể *export word page png* một cách trơn tru.
@@ -200,8 +196,3 @@ Bạn vừa học được cách **convert Word to image** trong C# một cách 
 Hãy thử áp dụng trong dự án tiếp theo — dù bạn đang xây dựng hệ thống quản lý tài liệu, dịch vụ preview, hay bảng điều khiển báo cáo, mẫu này sẽ tiết kiệm cho bạn vô số giờ công UI. Có câu hỏi hoặc muốn chia sẻ cách bạn tùy biến pipeline? Để lại bình luận bên dưới; mình sẵn sàng trợ.
 
 Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

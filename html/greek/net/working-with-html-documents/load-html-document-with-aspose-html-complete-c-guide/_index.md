@@ -24,10 +24,6 @@ title: Φόρτωση εγγράφου HTML με το Aspose.HTML – Πλήρη
 url: /el/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση εγγράφου HTML με Aspose.HTML – Πλήρης οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **φορτώσετε έγγραφο HTML** σε μια εφαρμογή .NET αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε κάθε πόρο—CSS, εικόνες, ακόμη και ενσωματωμένες γραμματοσειρές—ακριβώς εκεί που τα χρειάζεστε; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε από τη φόρτωση ενός εγγράφου HTML, τη χρήση ενός **custom resource handler**, την ενσωμάτωση γραμματοσειρών, την επαναφορά ενός memory stream, και τελικά την κλήση του **aspose html save** ώστε η έξοδος να είναι έτοιμη για περαιτέρω χρήση.
@@ -221,8 +217,3 @@ namespace AsposeHtmlDemo
 - **Εφαρμόστε ένα επίπεδο caching** για συχνά προσπελαζόμενους πόρους, μειώνοντας το I/O σε επόμενες αποθηκεύσεις.
 
 Μη διστάσετε να πειραματιστείτε, να σπάσετε πράγματα, και μετά να επιστρέψετε σε αυτόν τον οδηγό για μια γρήγορη επανάληψη. Καλή προγραμματιστική, και εύχομαι το HTML σας πάντα να αποδίδει ακριβώς όπως το θέλετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

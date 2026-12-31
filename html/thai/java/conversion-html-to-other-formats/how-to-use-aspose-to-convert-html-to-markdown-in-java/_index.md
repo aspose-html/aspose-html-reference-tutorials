@@ -22,10 +22,6 @@ title: วิธีใช้ Aspose เพื่อแปลง HTML เป็�
 url: /th/java/conversion-html-to-other-formats/how-to-use-aspose-to-convert-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose แปลง HTML เป็น Markdown ใน Java
 
 เคยสงสัย **how to use Aspose** สำหรับการแปลง HTML‑to‑Markdown อย่างรวดเร็วหรือไม่? บางทีคุณอาจกำลังจัดการเอกสาร, static site generators, หรือแค่ต้องการเวอร์ชัน markdown ที่สะอาดของหน้าเว็บที่มีอยู่ ไม่ว่ากรณีใด คุณมาถูกที่แล้ว ในบทเรียนนี้เราจะเดินผ่านกระบวนการทั้งหมด—ไม่มีการอ้างอิงที่คลุมเครือ, มีโค้ดที่ทำงานได้จริงที่คุณสามารถนำไปใช้ในโปรเจกต์ของคุณได้ทันที
@@ -162,10 +158,6 @@ Markdown เองไม่มี CSS, แต่ Aspose สามารถฝั
 
 ## ภาพรวมเชิงภาพ
 
-![how to use aspose conversion flow diagram](https://example.com/images/aspose-html-to-md.png "how to use aspose conversion flow")
-
-*ข้อความ alt ของภาพมีคีย์เวิร์ดหลัก, ตรงตามข้อกำหนด SEO.*
-
 ## เคล็ดลับระดับมืออาชีพสำหรับประสบการณ์ที่ราบรื่น
 
 - **Version lock** – กำหนดเวอร์ชัน Aspose ใน `pom.xml` หรือ `build.gradle` การอัปเกรดโดยไม่ทดสอบอาจทำให้ผลลัพธ์ markdown เปลี่ยนแปลงเล็กน้อย
@@ -191,8 +183,3 @@ A: ตัวแปลงทำงานกับแหล่งข้อมู�
 ขั้นตอนต่อไป? ลองแปลงโฟลเดอร์เอกสารทั้งหมด, ทดลองใช้ `ConversionFormat.MARKDOWN_WITH_HTML`, หรือรวมการแปลงเข้าไปใน pipeline CI เพื่อให้ไฟล์ README ของคุณสอดคล้องกับ HTML ต้นฉบับ ความเป็นไปได้มีมากมาย และด้วย Aspose คุณจะได้เครื่องยนต์ที่เชื่อถือได้อยู่เบื้องหลัง
 
 Happy coding, and may your markdown be ever clean!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

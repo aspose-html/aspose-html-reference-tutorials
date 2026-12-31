@@ -25,10 +25,6 @@ title: Jak spakować HTML w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML do ZIP w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **how to zip HTML** bezpośrednio w swojej aplikacji C# bez używania zewnętrznych narzędzi kompresujących? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą spakować plik HTML wraz z jego zasobami (CSS, obrazy, skrypty) do jednego archiwum w celu łatwego przenoszenia.  
@@ -236,8 +232,3 @@ Omówiliśmy **how to zip HTML** w C# od początku do końca, pokazując jak **s
 Teraz możesz zintegrować ten wzorzec z API webowymi, narzędziami desktopowymi lub pipeline’ami budującymi, które automatycznie pakują dokumentację do użytku offline. Chcesz pójść dalej? Spróbuj dodać szyfrowanie do ZIP lub połączyć wiele stron HTML w jedno archiwum e‑booka.
 
 Masz więcej pytań dotyczących spakowywania HTML, obsługi przypadków brzegowych lub integracji z innymi bibliotekami .NET? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

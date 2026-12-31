@@ -23,10 +23,6 @@ title: 프로그래밍으로 글꼴 스타일 적용 – 빠른 C# 가이드
 url: /ko/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그램matically 폰트 스타일 적용하기 – 빠른 C# 가이드
 
 UI 요소에 **폰트 스타일을 적용**해야 하는데 어디서부터 시작해야 할지 막막했나요? 당신만 그런 것이 아닙니다—동적 텍스트 포맷팅을 처음 다룰 때 대부분의 개발자가 이 문제에 부딪힙니다. 좋은 소식은? 몇 분만 투자하면 레이블의 외관을 바꾸고, 텍스트의 밑줄을 제거하며, 굵은 텍스트를 프로그래밍 방식으로 설정하는 방법을 정확히 알 수 있습니다.
@@ -230,10 +226,3 @@ namespace FontStyleDemo
 이 **텍스트 포맷팅 튜토리얼**이 도움이 되었다면 댓글을 남기거나 직접 변형한 예제를 공유해 주세요. 즐거운 코딩 되시고, UI가 언제나 원하는 대로 보이길 바랍니다!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

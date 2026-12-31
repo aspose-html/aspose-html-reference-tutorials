@@ -24,10 +24,6 @@ title: Cách nhúng phông chữ khi chuyển EPUB sang PDF – Hướng dẫn J
 url: /vi/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi chuyển EPUB sang PDF – Hướng dẫn Java
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** khi cần chuyển một tệp EPUB thành một PDF hoàn chỉnh chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi PDF kết quả trông giống như một mớ hỗn độn phông chữ hệ thống mặc định thay vì kiểu chữ đẹp mắt của cuốn sách điện tử gốc.  
@@ -184,8 +180,6 @@ Chạy chương trình sẽ in ra một dòng xác nhận và tạo `output.pdf`
 
 ## Tóm tắt bằng hình ảnh
 
-![Sơ đồ minh họa cách nhúng phông chữ trong quá trình chuyển EPUB sang PDF](https://example.com/diagram-embed-fonts.png "Cách nhúng phông chữ")
-
 *Hình ảnh trên cho thấy quy trình: EPUB → HTMLDocument → PdfSaveOptions (nhúng phông chữ + lề) → Converter → PDF.*
 
 ## Kết luận
@@ -199,8 +193,3 @@ Tiếp theo, bạn có thể muốn khám phá:
 - Thử nghiệm các giá trị lề khác nhau để phù hợp với kích thước trang cụ thể (`set pdf margins` cho máy in mục tiêu).  
 
 Bạn tự do chỉnh sửa mã, thử các phông chữ khác, hoặc kết hợp với các tính năng Aspose khác như mã hóa PDF. Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn giữ được kiểu chữ hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

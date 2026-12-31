@@ -7,12 +7,7 @@ weight: 24
 url: /vi/net/advanced-features/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính năng nâng cao
-
 
 Bạn đã sẵn sàng để khai thác toàn bộ tiềm năng của Aspose.HTML cho .NET chưa? Trong bài viết này, chúng tôi sẽ đưa bạn vào hành trình khám phá các tính năng và khả năng nâng cao của Aspose.HTML, cung cấp cho bạn các hướng dẫn chuyên sâu để nâng cao trình độ của bạn.
 
@@ -67,13 +62,6 @@ Hướng dẫn chi tiết cách tạo phông chữ in đậm và nghiêng trong 
 ### [Lưu HTML dưới dạng ZIP với trình xử lý tài nguyên tùy chỉnh trong C#](./save-html-as-zip-with-a-custom-resource-handler-in-c/)
 Hướng dẫn cách lưu tài liệu HTML thành tệp ZIP và sử dụng trình xử lý tài nguyên tùy chỉnh trong C# bằng Aspose.HTML.
 
-
 ## Phần kết luận
 
 Aspose.HTML cho .NET mở ra cánh cửa đến một thế giới khả năng khi làm việc với các tài liệu HTML trong các ứng dụng .NET của bạn. Các hướng dẫn tính năng nâng cao này sẽ trang bị cho bạn kiến thức và kỹ năng cần thiết để khai thác toàn bộ tiềm năng của Aspose.HTML. Nâng cao các dự án phát triển của bạn, tiết kiệm thời gian và tạo ra các giải pháp đáng chú ý với Aspose.HTML cho .NET. Bắt đầu với các hướng dẫn của chúng tôi ngay hôm nay và đưa phát triển web của bạn lên một tầm cao mới.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

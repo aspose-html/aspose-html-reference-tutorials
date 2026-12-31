@@ -23,10 +23,6 @@ title: Получить HTML‑заголовок в Java – отобразит
 url: /ru/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить HTML Title Java – рендеринг страницы в Sandbox с шириной экрана
 
 Когда‑нибудь вам нужно было **get HTML title java**, но вы не знали, как избежать сетевых сюрпризов или непостоянного рендеринга? Вы не одиноки. Во многих проектах автоматизации заголовок страницы — первая получаемая информация, однако извлечь его надёжно может быть проблемой, особенно когда страница зависит от конкретного размера области просмотра.
@@ -170,10 +166,3 @@ Selenium управляет реальным браузером, что тяже
 Мы показали, как надёжно **get HTML title java**, создав песочницу, которая **set screen width java**, загрузив удалённую страницу и затем **extract page title java** одним вызовом метода. Пример полностью готов, работает «из коробки» и демонстрирует, почему контроль над viewport важен для детерминированных результатов.
 
 Попробуйте, измените размеры экрана и посмотрите, как меняются заголовки в разных точках останова. Когда будете уверены, расширьте шаблон для извлечения meta‑описаний, Open Graph‑тегов или даже полных фрагментов DOM. Приятного кодинга, и пусть ваши заголовки всегда будут точными! 
-
-![Пример вывода Get HTML title Java](https://example.com/images/get-html-title-java.png "Get HTML title Java – вывод консоли с извлечённым заголовком")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML-dokumentum létrehozása Java-val – JSON lekérése és tartalom g
 url: /hu/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása – Teljes Java útmutató
 
 Valaha szükséged volt **HTML dokumentum létrehozása** menet közben, de nem tudtad, hogyan húzd be a távoli adatokat? Nem vagy egyedül. Sok projektben JSON-t szeretnél lekérni JavaScript‑el, az eredményt beilleszteni egy oldalba, majd a végső markup‑ot statikus fájlként menteni. Ez az útmutató pontosan megmutatja, hogyan csináld az Aspose.HTML for Java használatával.
@@ -220,8 +216,3 @@ Most már tudod, hogyan **hozz létre HTML dokumentumot** programozottan Java‑
 Ezután próbáld meg kibővíteni a scriptet, hogy egy objektumok tömbjén iteráljon, CSS‑stílusokat adjon hozzá, vagy több oldalt írjon ugyanazzal a technikával. A `fetch` URL‑t is kicserélheted a saját API‑odra, hogy a dinamikus adatokat statikus pillanatképekké alakítsd – tökéletes SEO‑barát előrendereléshez.
 
 Boldog kódolást, és nyugodtan oszd meg kísérleteidet a hozzászólásokban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

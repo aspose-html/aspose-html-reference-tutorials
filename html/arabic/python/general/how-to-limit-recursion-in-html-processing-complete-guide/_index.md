@@ -54,10 +54,6 @@ title: كيفية تحديد حد التكرار في معالجة HTML – دل
 url: /ar/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقييد التكرار في معالجة HTML – دليل كامل
 
 هل تساءلت يومًا **كيف تقييد التكرار** عندما تقوم بتحليل ملف HTML ضخم؟ من المحتمل أنك صادفت خطأ تجاوز المكدس أو أن سكريبتك يتوقف إلى الأبد لأن موردًا ما يستمر في جلب موارد أخرى. باختصار، عمق التكرار غير المتحكم فيه يمكن أن يحول عملية تحويل بسيطة إلى كابوس.  
@@ -89,7 +85,7 @@ url: /ar/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | A large HTML file (`big_document.html`) you want to clean | يوضح حد التكرار عمليًا |
 | Write permissions to the output folder | مطلوب لـ `doc.save(...)` |
 
-إذا كان أي من هذه مفقودًا، قم بتثبيت المكتبة باستخدام `pip install aspose.html` (أو الحزمة المناسبة) وستكون جاهزًا للانطلاق.
+إذا كان أي من هذه مفقودًا، قم بتثبيت المكتبة باستخدام `pip install aspose-html-net` (أو الحزمة المناسبة) وستكون جاهزًا للانطلاق.
 
 ---
 
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 
 - [كيفية ضغط HTML في C# – حفظ HTML إلى ملف Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [كيفية تحويل HTML إلى PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

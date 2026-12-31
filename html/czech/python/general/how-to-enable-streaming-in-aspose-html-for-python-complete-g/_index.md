@@ -29,10 +29,6 @@ title: Jak povolit streamování v Aspose HTML pro Python – kompletní průvod
 url: /cs/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit streamování v Aspose HTML pro Python – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak povolit streamování** při práci s velkými HTML soubory v Pythonu? V mnoha reálných projektech narazíte na limity paměti ve chvíli, kdy se pokusíte načíst nebo uložit objemnou stránku, a právě zde přichází streamování, aby vám zachránilo den.  
@@ -42,19 +38,17 @@ V tomto tutoriálu projdeme přesné kroky, jak **načíst HTML dokument v Pytho
 ## Požadavky
 
 - Python 3.8+ (preferovaná je nejnovější verze 3.x)  
-- balíček `aspose.html` nainstalovaný (`pip install aspose-html`)  
+- balíček `aspose.html` nainstalovaný (`pip install aspose-html-net`)  
 - Dostatek volného místa na disku pro vstupní a výstupní soubory  
 
 Pokud máte vše připravené, pojďme na to.
-
-![Diagram ukazující workflow streamování – jak povolit streamování v Aspose HTML Python příklad](https://example.com/placeholder.png "jak povolit streamování v Aspose HTML Python příklad")
 
 ## Krok 1: Instalace a import Aspose.HTML
 
 Než spustíte jakýkoli kód, potřebujete knihovnu. Otevřete terminál a zadejte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pak importujte třídy, které budeme používat:
@@ -160,8 +154,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit HTML dokument v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

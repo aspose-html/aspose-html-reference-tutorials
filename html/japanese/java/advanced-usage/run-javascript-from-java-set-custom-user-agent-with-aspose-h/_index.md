@@ -20,10 +20,6 @@ title: JavaからJavaScriptを実行 – Aspose.HTMLでカスタムユーザー�
 url: /ja/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java から JavaScript を実行 – Aspose.HTML でカスタム User-Agent を設定
 
 実際に本物のブラウザになりすまして **Java から JavaScript を実行** したことはありますか？未知のエージェントをブロックするサイトをスクレイピングしているかもしれませんし、Chrome を開かずにスクリプトをテストしたいだけかもしれません。このチュートリアルではその方法を正確に示し、さらに **ユーザーエージェントの設定方法** についても解説し、リモートサーバーが通常のデスクトップブラウザからのアクセスだと認識するようにします。
@@ -234,8 +230,6 @@ public class JsEngineFullDemo {
 
 ## ## 画像イラスト
 
-![Java から JavaScript を実行 カスタム User-Agent の例](https://example.com/images/run-js-from-java.png "Java から JavaScript を実行 カスタム User-Agent の例")
-
 *この図はフローを示しています: Java → Aspose.HTML `Window` → JavaScript 実行 → 結果*
 
 ---
@@ -254,8 +248,3 @@ public class JsEngineFullDemo {
 ## ## 結論
 
 ここまでで、**Java から JavaScript を実行**し、カスタムユーザーエージェントを設定し、**ウィンドウ設定を完全に構成**して **ブラウザ java の動作をシミュレート**する完全な実行例を紹介しました。このアプローチは軽量です
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

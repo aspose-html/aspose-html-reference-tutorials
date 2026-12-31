@@ -22,10 +22,6 @@ title: Tạo PDF từ HTML trong C# – Hướng dẫn chi tiết từng bước
 url: /vi/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ HTML trong C# – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create PDF from HTML** mà không phải vật lộn với các công cụ bên thứ ba lộn xộn chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng hệ thống lập hoá đơn, bảng điều khiển báo cáo, hay một trình tạo trang tĩnh, việc chuyển HTML thành PDF chất lượng là nhu cầu phổ biến. Trong tutorial này, chúng ta sẽ đi qua một giải pháp sạch sẽ, chất lượng cao để **convert html to pdf** bằng cách sử dụng Aspose.HTML cho .NET.
@@ -131,8 +127,6 @@ Mở tệp trong bất kỳ trình xem PDF nào — Adobe Reader, Foxit, hoặc 
 
 ## Tổng Quan Hình Ảnh
 
-![Diagram showing create pdf from html workflow – load HTML, configure rendering, save as PDF](https://example.com/images/pdf-from-html-workflow.png)
-
 *Alt text:* **create pdf from html workflow diagram**
 
 ## Kết Luận
@@ -149,8 +143,3 @@ Chúng ta vừa đi qua một ví dụ hoàn chỉnh, sẵn sàng cho môi trư�
 Hãy thoải mái thử nghiệm các tùy chọn render; một thay đổi nhỏ có thể tạo ra sự khác biệt lớn về hình ảnh. Nếu gặp khó khăn, để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose.HTML để tìm hiểu sâu hơn.
 
 Chúc lập trình vui vẻ, và tận hưởng những PDF sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

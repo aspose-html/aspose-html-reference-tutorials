@@ -22,10 +22,6 @@ title: Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 완전 �
 url: /ko/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose로 HTML을 PNG로 렌더링하는 방법 – 완전 가이드
 
 HTML을 바로 선명한 PNG 파일로 렌더링하는 방법을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이메일, 보고서, 썸네일 등에 웹 페이지의 픽셀‑완벽 스냅샷이 필요할 때 난관에 부딪힙니다. 좋은 소식은? Aspose.HTML를 사용하면 **convert html to png**, render html as image, 그리고 **how to improve png** 품질을 조정할 수 있습니다—모두 C# 몇 줄로 가능합니다.
@@ -198,8 +194,3 @@ Aspose.HTML를 사용해 **how to render html**을 고품질 PNG로 변환하는
 즐거운 렌더링 되시길, 여러분의 PNG가 언제나 픽셀‑완벽하길 바랍니다!
 
 ![HTML을 PNG로 렌더링하는 예시](/images/render-html-to-png.png "HTML을 PNG로 렌더링하는 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

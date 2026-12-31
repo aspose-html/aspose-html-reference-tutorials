@@ -24,10 +24,6 @@ title: Wie man DPI einstellt – HTML zu PNG rendern mit AsposeHTML
 url: /de/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DPI festlegt – HTML zu PNG rendern mit AsposeHTML
 
 Haben Sie sich jemals gefragt, **wie man DPI** für ein screenshot‑ähnliches Bild, das aus einer Webseite erzeugt wird, festlegt? Vielleicht benötigen Sie ein 300 DPI PNG für den Druck oder ein niedrigauflösendes Thumbnail für eine mobile App. In beiden Fällen besteht der Trick darin, der Rendering‑Engine das gewünschte logische DPI mitzuteilen und sie dann die schwere Arbeit erledigen zu lassen.  
@@ -35,8 +31,6 @@ Haben Sie sich jemals gefragt, **wie man DPI** für ein screenshot‑ähnliches 
 In diesem Tutorial nehmen wir eine Live‑URL, rendern sie zu einer PNG‑Datei, **setzen die Viewport‑Größe**, passen das DPI an und speichern schließlich **HTML als PNG** – alles mit Aspose.HTML für Java. Keine externen Browser, keine unübersichtlichen Befehlszeilentools – nur sauberer Java‑Code, den Sie in jedes Maven‑ oder Gradle‑Projekt einbinden können.
 
 > **Pro‑Tipp:** Wenn Sie nur ein schnelles Thumbnail benötigen, können Sie das DPI bei 96 DPI belassen (der Standard für die meisten Bildschirme). Für druckfertige Assets erhöhen Sie es auf 300 DPI oder mehr.
-
-![Beispiel für DPI-Einstellung](https://example.com/images/how-to-set-dpi.png "Beispiel für DPI-Einstellung")
 
 ## Was Sie benötigen
 
@@ -219,8 +213,3 @@ Wir haben gezeigt, **wie man DPI festlegt**, wenn Sie **HTML zu PNG rendern**, d
 Ab hier können Sie mit verschiedenen DPI‑Werten, größeren Viewports oder sogar einer Batch‑Verarbeitung einer URL‑Liste experimentieren. Möchten Sie eine komplette Website in PNG‑Thumbnails umwandeln? Durchlaufen Sie einfach ein Array von URLs und verwenden Sie dieselbe Sandbox‑Konfiguration erneut.
 
 Viel Spaß beim Rendern, und möge Ihr Screenshot immer pixel‑perfekt sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: How to load HTML in Python with Aspose.HTML – step‑by‑step guide
 url: /python/general/how-to-load-html-in-python-with-aspose-html-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to load HTML in Python with Aspose.HTML – step‑by‑step guide
 
 If you’re looking for **how to load html** in a Python project, you’ve come to the right place. This tutorial shows you how to read an HTML file python, create an HTML document, and convert an HTML string into a usable object with Aspose.HTML. By the end you’ll have a fully functional script that can handle local files and raw markup without extra dependencies.
@@ -65,7 +61,7 @@ Working with HTML in Python often means juggling multiple libraries or writing c
 Before you start, ensure you have:
 
 * Python 3.8 or newer installed.
-* `aspose.html` package (install via `pip install aspose-html`).
+* `aspose.html` package (install via `pip install aspose-html-net`).
 * A sample HTML file (e.g., `index.html`) in a known directory.
 * Basic familiarity with Python’s import system.
 
@@ -77,7 +73,7 @@ The first thing you need to do is make the Aspose.HTML classes available in your
 
 ```python
 # Install the package (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the core class that represents an HTML document
 from aspose.html import HTMLDocument
@@ -263,17 +259,10 @@ With these building blocks you can automate HTML processing pipelines, generate 
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

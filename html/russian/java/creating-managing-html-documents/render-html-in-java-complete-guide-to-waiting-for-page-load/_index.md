@@ -24,10 +24,6 @@ title: Отображение HTML в Java – Полное руководст�
 url: /ru/java/creating-managing-html-documents/render-html-in-java-complete-guide-to-waiting-for-page-load/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML in Java – Complete Guide
 
 Когда‑то вам нужно было **render HTML in Java**, но страница грузилась бесконечно из‑за async‑скриптов? Вы не одиноки в этой проблеме. Современные сайты полагаются на `async/await`, fetch‑запросы и клиент‑сайд шаблоны, поэтому обычный `HttpURLConnection` даёт лишь «скелет», а не окончательный DOM, который действительно важен.
@@ -163,8 +159,3 @@ System.out.println("Background color: " + bgColor);
 Экспериментируйте с разными селекторами, делайте скриншоты (`htmlDoc.save("page.png")`) или даже внедряйте собственный JavaScript перед вызовом `waitForLoad()`. Возможности безграничны, как и сам веб.
 
 Есть вопросы или столкнулись с странным багом? Оставляйте комментарий ниже, будем разбираться вместе. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

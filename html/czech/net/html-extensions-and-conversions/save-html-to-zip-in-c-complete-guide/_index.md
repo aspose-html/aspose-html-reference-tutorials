@@ -23,10 +23,6 @@ title: Uložení HTML do ZIP v C# – kompletní průvodce
 url: /cs/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení HTML do ZIP – Kompletní průvodce
 
 Už jste někdy potřebovali **uložit HTML do ZIP**, ale nebyli jste si jisti, které třídy použít? Nejste v tom sami. V mnoha projektech web‑automatizace skončíte s HTML souborem plus obrázky, CSS a skripty, které musí cestovat společně. Dobrou zprávou je, že s několika řádky C# můžete streamovat každý zdroj přímo do ZIP souboru – bez dočasných složek.
@@ -236,8 +232,3 @@ Právě jsme ukázali, jak **uložit HTML do ZIP** v C# tím, že jsme napojili 
 Od sem můžete pokračovat:
 
 - Prozkoumat streamování velkých
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

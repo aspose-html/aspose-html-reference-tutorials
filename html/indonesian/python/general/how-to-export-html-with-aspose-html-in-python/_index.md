@@ -46,10 +46,6 @@ title: Cara mengekspor HTML dengan Aspose.HTML di Python
 url: /id/python/general/how-to-export-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor html – Panduan Python Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengekspor html** dari sebuah halaman web menjadi PDF yang rapi, PNG yang tajam, atau bahkan Markdown teks biasa? Anda tidak sendirian. Dalam banyak proyek, kebutuhan untuk mengubah laporan HTML dinamis menjadi dokumen yang dapat dibagikan muncul lebih cepat daripada Anda dapat mengucapkan “render”. Untungnya, perpustakaan Aspose.HTML untuk Python membuat ini menjadi sangat mudah.
@@ -72,7 +68,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 Hal pertama yang harus dilakukan—mari pasang perpustakaan di mesin Anda.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Sekarang impor kelas `Converter` dalam skrip Anda.
@@ -229,8 +225,6 @@ Di bawah ini adalah visual cepat pratinjau PDF (file Anda yang sebenarnya akan t
 
 ![contoh output cara mengekspor html](image.png "pratinjau cara mengekspor html")
 
-*Alt text mencakup kata kunci utama untuk kepatuhan SEO.*
-
 ## Pertanyaan Umum & Hal-hal yang Perlu Diwaspadai
 
 | Pertanyaan | Jawaban |
@@ -265,8 +259,3 @@ Cobalah, sesuaikan opsi agar cocok dengan kebutuhan proyek Anda, dan Anda akan m
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Konversi HTML ke PDF dengan Aspose.HTML – Panduan Manipulasi Lengkap](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

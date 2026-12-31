@@ -30,10 +30,6 @@ title: Hogyan használjuk az Executor-t Java-ban – Fix szálkészlet útmutat�
 url: /hu/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Executor-t Java-ban – Fix szálkészlet útmutató
 
 Gondoltad már valaha, **hogyan használjuk az executor-t**, hogy egyszerre sok feladatot futtassunk anélkül, hogy a memóriát felrobbantanánk? Nem vagy egyedül. Sok valós alkalmazásban egy mappában lévő HTML fájlokat kell bejárni, kinyerni a body szöveget, és ezt gyorsan megtenni – éppen ezt a szituációt oldja meg ez a tutorial.
@@ -262,8 +258,3 @@ Boldog kódolást, és legyenek a szálaid mindig élőek (amíg le nem állíto
 - [Fixed thread pool java – Párhuzamos HTML tisztítás ExecutorService-szel](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [HTML lekérdezése Java-ban – Teljes tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Aspose.HTML használata Java-hoz – HTML5 Canvas renderelés mestersége](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

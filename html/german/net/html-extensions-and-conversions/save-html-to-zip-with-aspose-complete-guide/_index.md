@@ -56,10 +56,6 @@ title: HTML in ZIP mit Aspose speichern – Komplettanleitung
 url: /de/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mit Aspose in ZIP speichern – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **HTML in ZIP speichert**, ohne einen Haufen Boilerplate‑Code zu schreiben? Sie sind nicht allein. Viele Entwickler müssen eine HTML‑Seite zusammen mit all ihren verknüpften Assets – Bilder, PDFs, CSS – bündeln, um ein einzelnes Archiv zu versenden oder es an einen anderen Dienst zu übergeben.  
@@ -257,6 +253,7 @@ class Program
         {
             ImageFormat = ImageFormat.Png,
             Resolution =
+```
 
 ## Was sollten Sie als Nächstes lernen?
 
@@ -265,8 +262,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML als ZIP speichern – Komplettes C#‑Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [HTML in ZIP in C# – Komplettes In‑Memory‑Beispiel](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Wie man HTML in C# zippt – HTML in ZIP speichern](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

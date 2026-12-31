@@ -67,10 +67,6 @@ title: Erstellen eines In‑Memory‑HTML‑Dokuments mit Aspose.HTML – Komple
 url: /de/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In‑Memory‑HTML‑Dokument mit Aspose.HTML – Vollständige Anleitung
 
 Haben Sie jemals ein **In‑Memory‑HTML‑Dokument** erstellen müssen, wollten aber nicht Ihre Festplatte mit temporären Dateien verschmutzen? Sie sind nicht allein. Egal, ob Sie eine E‑Mail‑Template‑Engine, einen PDF‑Konverter oder einen Headless‑Browser bauen, die Verarbeitung von HTML ausschließlich im Speicher hält die Dinge schnell und ordentlich. In diesem Leitfaden gehen wir die genauen Schritte durch, um ein **In‑Memory‑HTML‑Dokument** mit Aspose.HTML für .NET zu **erstellen** und anschließend **HTML in einen Stream zu konvertieren**, sodass Sie es direkt an eine andere API übergeben können – ohne Dateiein‑/ausgabe.
@@ -203,8 +199,6 @@ Durch das Prüfen von `resource.Type` können Sie entscheiden, für HTML einen `
 
 Unten finden Sie ein eigenständiges Programm, das Sie in eine Konsolen‑App kopieren können. Es erstellt ein In‑Memory‑HTML‑Dokument, konvertiert es in einen Stream und gibt das Ergebnis in der Konsole aus.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -212,8 +206,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Memory‑Stream‑Provider in .NET mit Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [Stream‑Provider in .NET mit Aspose.HTML erstellen](/html/english/net/advanced-features/create-stream-provider/)
 - [HTML‑Dokument mit formatiertem Text erstellen und nach PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

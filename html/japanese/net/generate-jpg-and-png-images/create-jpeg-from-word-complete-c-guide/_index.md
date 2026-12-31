@@ -58,10 +58,6 @@ title: WordからJPEGを作成 – 完全なC#ガイド
 url: /ja/net/generate-jpg-and-png-images/create-jpeg-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word から JPEG を作成 – 完全な C# ガイド
 
 Word から **JPEG を作成** したいと思ったことはありませんか？どの API を選べば良いか分からずに悩んだことがある開発者は多いです。ウェブサイトに文書プレビューを埋め込みたい、メールキャンペーン用にサムネイルを生成したい、というケースでこの問題に直面します。  
@@ -282,8 +278,3 @@ var document = new Document("protected.docx", loadOptions);
 - [docx を png に変換 – zip アーカイブ作成 C# チュートリアル](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [DOCX を PNG/JPG に変換する際のアンチエイリアシング有効化方法](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Aspose.HTML を使用した .NET での HTML から JPEG への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

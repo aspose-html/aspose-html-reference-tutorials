@@ -46,10 +46,6 @@ title: Hur man exporterar HTML med Aspose.HTML i Python
 url: /sv/python/general/how-to-export-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så exporterar du html – Komplett Python‑guide
 
 Har du någonsin undrat **hur man exporterar html** från en webbsida till en prydlig PDF, en skarp PNG eller till och med ren‑text Markdown? Du är inte ensam. I många projekt dyker behovet av att omvandla en dynamisk HTML‑rapport till ett delbart dokument upp snabbare än du hinner säga “render”. Lyckligtvis gör Aspose.HTML‑biblioteket för Python detta till en barnlek.
@@ -70,7 +66,7 @@ I den här handledningen går vi igenom de exakta stegen för att **convert html
 Först och främst—låt oss få biblioteket på din maskin.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Importera nu `Converter`‑klassen i ditt skript.
@@ -227,8 +223,6 @@ Nedan är en snabb visuell av PDF‑förhandsgranskningen (din faktiska fil komm
 
 ![exempel på export av html](image.png "förhandsgranskning av export av html")
 
-*Alt‑texten innehåller det primära nyckelordet för SEO‑efterlevnad.*
-
 ## Vanliga frågor & fallgropar
 
 | Fråga | Svar |
@@ -263,8 +257,3 @@ Kör en testkörning, justera alternativen för att passa ditt projekts behov, s
 - [Hur man konverterar HTML till PDF Java – Använd Aspose.HTML för Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hur man använder Aspose för att rendera HTML till PNG – Steg‑för‑steg‑guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Konvertera HTML till PDF med Aspose.HTML – Fullständig manipuleringsguide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

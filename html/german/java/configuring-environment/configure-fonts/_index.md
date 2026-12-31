@@ -15,10 +15,6 @@ url: /de/java/configuring-environment/configure-fonts/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten für HTML‑to‑PDF Java mit Aspose.HTML
 
 ## Einführung
@@ -195,10 +191,3 @@ A: Die temporäre Lizenz hebt das 10‑Seiten‑Limit und das Wasserzeichen auf,
 **Zuletzt aktualisiert:** 2026-04-05  
 **Getestet mit:** Aspose.HTML für Java 24.12 (zum Zeitpunkt der Erstellung die neueste Version)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

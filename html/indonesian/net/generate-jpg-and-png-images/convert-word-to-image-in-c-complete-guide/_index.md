@@ -23,10 +23,6 @@ title: Mengonversi Word ke Gambar di C# – Panduan Lengkap
 url: /id/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Word ke Gambar dalam C# – Panduan Lengkap
 
 Pernahkah Anda perlu **convert Word to image** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian; banyak pengembang mengalami kendala ini saat mencoba menghasilkan thumbnail untuk pratinjau dokumen. Kabar baik? Dengan beberapa baris C# Anda dapat merender halaman DOCX menjadi PNG yang tajam, mengaktifkan glyph hinting untuk teks yang lebih jelas, dan menerapkan antialiasing untuk menghaluskan tepi. Tutorial ini menunjukkan secara tepat *how to render docx* file, *how to use hinting*, dan *apply antialiasing to image* sehingga Anda dapat *export word page png* tanpa masalah.
@@ -196,8 +192,3 @@ Anda baru saja mempelajari cara lengkap dan siap produksi untuk **convert Word t
 Cobalah dalam proyek Anda berikutnya—apakah Anda membangun sistem manajemen dokumen, layanan preview, atau dashboard pelaporan, pola ini akan menghemat waktu berjam-jam dalam pekerjaan UI. Ada pertanyaan atau ingin berbagi bagaimana Anda menyesuaikan pipeline? Tinggalkan komentar di bawah; saya senang membantu.
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

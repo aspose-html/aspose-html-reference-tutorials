@@ -7,12 +7,7 @@ weight: 21
 url: /de/net/html-document-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation von HTML-Dokumenten
-
 
 Sind Sie bereit, das volle Potenzial der HTML-Dokumentenbearbeitung im .NET-Framework auszuschöpfen? Mit Aspose.HTML für .NET können Sie HTML-Dokumente wie nie zuvor transformieren, verbessern und bearbeiten. Dieser Artikel nimmt Sie mit auf eine Reise durch unsere umfassende Tutorial-Liste und stattet Sie mit dem Wissen und den Tools aus, die Sie benötigen, um die HTML-Dokumentenbearbeitung mühelos zu meistern.
 
@@ -109,10 +104,3 @@ Erfahren Sie, wie Sie in C# fette und kursive Schriftarten erstellen und anwende
 Erfahren Sie, wie Sie HTML-Dokumente vollständig im Speicher erstellen und verwalten, ohne Dateisystem, mit Aspose.HTML.
 ### [HTML-Dokument in C# erstellen – Vollständiger Programmierleitfaden](./create-html-document-in-c-complete-programming-guide/)
 Erfahren Sie, wie Sie in C# ein HTML-Dokument von Grund auf erstellen und anpassen – Schritt‑für‑Schritt‑Anleitung mit Beispielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

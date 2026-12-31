@@ -23,10 +23,6 @@ title: تحميل مستند HTML باستخدام Aspose.HTML – دليل C# �
 url: /ar/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستند HTML باستخدام Aspose.HTML – دليل C# كامل
 
 هل احتجت يومًا إلى **load HTML document** في تطبيق .NET لكن لم تكن متأكدًا من كيفية الاحتفاظ بكل مورد — CSS، الصور، وحتى الخطوط المدمجة — في المكان الذي تحتاجه؟ لست وحدك. في هذا الدرس سنستعرض تحميل مستند HTML، باستخدام **custom resource handler**، دمج الخطوط، إعادة تموضع تدفق الذاكرة، وأخيرًا استدعاء **aspose html save** بحيث يكون الناتج جاهزًا للاستخدام لاحقًا.
@@ -220,8 +216,3 @@ namespace AsposeHtmlDemo
 - **نفّذ طبقة تخزين مؤقت** للموارد التي يتم الوصول إليها بشكل متكرر، مما يقلل من عمليات الإدخال/الإخراج في عمليات الحفظ اللاحقة.
 
 لا تتردد في التجربة، وكسر الأشياء، ثم العودة إلى هذا الدليل لتحديث سريع. برمجة سعيدة، ولتُظهر HTML دائمًا كما تريد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

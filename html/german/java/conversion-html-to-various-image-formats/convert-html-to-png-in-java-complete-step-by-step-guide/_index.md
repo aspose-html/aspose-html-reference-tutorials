@@ -24,10 +24,6 @@ title: HTML in PNG mit Java konvertieren – Vollständige Schritt‑für‑Schr
 url: /de/java/conversion-html-to-various-image-formats/convert-html-to-png-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML in PNG konvertieren – Komplettes Java‑Tutorial
 
 Haben Sie jemals **HTML in PNG konvertieren** müssen, waren sich aber nicht sicher, welche Bibliothek pixelgenaue Ergebnisse liefert? Sie sind nicht allein. Viele Entwickler kämpfen damit, eine Webseite in ein Bild zu rendern, das exakt so aussieht wie im Browser – besonders wenn externe Ressourcen wie Schriftarten oder Werbung das Ergebnis verfälschen können.
@@ -191,10 +187,3 @@ Wir haben alles behandelt, was Sie benötigen, um **HTML in PNG zu konvertieren*
 Als Nächstes können Sie **Webseiten in ein Bild rendern** in anderen Formaten (JPEG, BMP) erkunden, indem Sie die `setFormat`‑Eigenschaft von `ImageConversionOptions` ändern, oder Sie tauchen in die PDF‑Erstellung mit derselben Bibliothek ein. So oder so haben Sie jetzt eine solide Grundlage für die programmatische Bilddarstellung in Java.
 
 Viel Spaß beim Coden und fühlen Sie sich frei zu experimentieren – manchmal ergeben sich die besten Ergebnisse durch Anpassen der Sandbox‑Dimensionen oder der DPI‑Einstellung. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar; ich helfe gern!
-
-![Beispiel für HTML‑zu‑PNG‑Konvertierung](https://example.com/placeholder-image.png "Ergebnis der HTML‑zu‑PNG‑Konvertierung")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Félkövér dőlt betűtípus létrehozása C#‑ban – lépésről‑l�
 url: /hu/net/advanced-features/create-bold-italic-font-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Félkövér dőlt betűkészlet létrehozása C#‑ban – lépésről‑lépésre útmutató
 
 Ha **félkövér dőlt betűt** kell létrehoznod C#‑ban, ez az útmutató pontosan megmutatja, hogyan teheted meg. Egy teljes, futtatható példát is láthatsz, amely bemutatja, hogyan **hozz létre betűtípust C#‑ban** a szabványos .NET `Font` osztály használatával.
@@ -253,8 +249,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan kombinálj betűtípusokat programozott módon C#‑ban – Lépésről‑lépésre útmutató](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [HTML dokumentum létrehozása formázott szöveggel és exportálás PDF‑be – Teljes útmutató](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [docx konvertálása png‑re – zip archívum létrehozása C# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

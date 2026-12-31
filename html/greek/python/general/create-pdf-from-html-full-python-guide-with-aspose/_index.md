@@ -31,10 +31,6 @@ title: Δημιουργία PDF από HTML – Πλήρης Οδηγός Python
 url: /el/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML – Πλήρης Οδηγός Python με Aspose
 
 Η δημιουργία PDF από HTML είναι μια κοινή ανάγκη όποτε έχετε περιεχόμενο μορφοποιημένο ως ιστότοπο που πρέπει να γίνει εκτυπώσιμο έγγραφο. Είτε εργάζεστε με τοπικό αρχείο HTML, μια ακατέργαστη συμβολοσειρά HTML, ή ακόμη και μια απομακρυσμένη σελίδα, το **Aspose.HTML for Python** σας παρέχει έναν αξιόπιστο τρόπο να **αποθηκεύσετε HTML ως PDF** χωρίς να παλεύετε με headless browsers.
@@ -45,7 +41,7 @@ url: /el/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 
 - Python 3.8+ (ο κώδικας λειτουργεί επίσης σε 3.10 και νεότερες εκδόσεις)  
 - Ένα ενεργό license του Aspose.HTML for Python ή ένα δωρεάν κλειδί αξιολόγησης  
-- `pip install aspose-html` για λήψη της βιβλιοθήκης από το PyPI  
+- `pip install aspose-html-net` για λήψη της βιβλιοθήκης από το PyPI  
 - Είτε ένα τοπικό αρχείο HTML, μια συμβολοσειρά HTML, είτε ένα URL που θέλετε να μετατρέψετε  
 
 Αυτό είναι όλο—χωρίς βαρύ browsers, χωρίς Selenium, μόνο καθαρό Python.
@@ -55,7 +51,7 @@ url: /el/python/general/create-pdf-from-html-full-python-guide-with-aspose/
 Πριν μπορέσουμε να **create pdf from html**, η βιβλιοθήκη πρέπει να εγκατασταθεί και να εισαχθεί. Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Αν έχετε αρχείο άδειας, τοποθετήστε το κάπου προσβάσιμο (π.χ., στη ρίζα του έργου) και φορτώστε το νωρίς:
@@ -229,8 +225,3 @@ verify_pdf("monthly_report.pdf")
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

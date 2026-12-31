@@ -68,10 +68,6 @@ url: /zh/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在加载 HTML 时进行 JSON 解析 Java – 自动化表单填写
 
 ## 快速答案
@@ -219,11 +215,3 @@ if (result.isSuccess()) {
 - [在 Aspose.HTML for Java 中从 URL 加载 HTML 文档](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [检查表单提交 - 使用 Aspose.HTML for Java 的 HTML 表单编辑与提交](/html/java/css-html-form-editing/html-form-editing/)
 - [在 Aspose.HTML for Java 中处理文档加载事件](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

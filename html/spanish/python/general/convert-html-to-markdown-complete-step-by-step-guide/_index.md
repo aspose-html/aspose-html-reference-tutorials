@@ -49,10 +49,6 @@ title: Convertir HTML a Markdown – Guía completa paso a paso
 url: /es/python/general/convert-html-to-markdown-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML a Markdown – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **convertir HTML a Markdown** sin volverte loco? No eres el único. Ya sea que estés migrando un blog, documentando una API, o simplemente necesites una versión de texto limpio de una página web, convertir HTML a Markdown puede ahorrarte horas de ajustes manuales.
@@ -65,7 +61,7 @@ En este tutorial recorreremos una solución práctica que te permite **exportar 
 - **Aspose.HTML for Python via .NET** (o cualquier biblioteca que proporcione `HTMLDocument`, `MarkdownSaveOptions` y `Converter`). Puedes instalarlo con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 - Un **archivo HTML de muestra** (`input.html`) colocado en una carpeta que controles. El archivo puede ser tan simple como una única etiqueta `<h1>` o tan complejo como una página completa con tablas e imágenes.
@@ -248,16 +244,8 @@ Si estás listo para dar el siguiente paso, considera:
 
 ¡Feliz conversión, y no dudes en dejar un comentario si encuentras algún problema! 
 
-![ejemplo de salida de conversión de html a markdown](https://example.com/images/convert-html-to-markdown.png "ejemplo de salida de conversión de html a markdown")
-
-
 ## Tutoriales relacionados
 
 - [Markdown a HTML Java - Convertir con Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

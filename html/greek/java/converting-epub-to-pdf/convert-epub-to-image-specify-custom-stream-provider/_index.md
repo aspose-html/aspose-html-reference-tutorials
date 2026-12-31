@@ -65,10 +65,6 @@ url: /el/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Εικόνων από EPUB – Προσδιορισμός Προσαρμοσμένου Παρόχου Ροής για τη Μετατροπή EPUB σε Εικόνα
 
 Σε αυτό το tutorial θα μάθετε **πώς να εξάγετε εικόνες από αρχεία EPUB** χρησιμοποιώντας **Aspose.HTML for Java** με έναν προσαρμοσμένο πάροχο ροής. Είτε δημιουργείτε μια υπηρεσία προεπισκόπησης ebook βασισμένη στο cloud είτε χρειάζεστε να δημιουργήσετε μικρογραφίες για μια ψηφιακή βιβλιοθήκη, η προσέγγιση που παρουσιάζεται εδώ σας δίνει πλήρη έλεγχο της εξόδου εικόνας χωρίς να αγγίζετε το σύστημα αρχείων.
@@ -206,14 +202,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Μετατροπή EPUB σε Εικόνα Χρησιμοποιώντας Aspose.HTML for Java – Ορισμός Προσαρμοσμένου Μεγέθους Σελίδας](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Πώς να Μετατρέψετε EPUB σε Εικόνες με Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB σε PDF – Προσδιορισμός Προσαρμοσμένου Παρόχου Ροής](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

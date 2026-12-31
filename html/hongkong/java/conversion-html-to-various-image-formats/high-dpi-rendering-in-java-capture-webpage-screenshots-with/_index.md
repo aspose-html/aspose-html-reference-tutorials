@@ -21,10 +21,6 @@ title: Java 中的高 DPI 渲染 – 使用自訂使用者代理擷取網頁截�
 url: /zh-hant/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高 DPI 呈現 – 在 Java 中擷取網頁螢幕截圖
 
 是否曾需要 **高 DPI 呈現** 來截取網頁畫面，但不確定如何在 Java 中模擬 Retina 顯示器？你並不孤單。許多開發者在將 HTML 轉換為影像時，於高解析度螢幕上看到模糊的輸出，常常卡關。
@@ -228,10 +224,3 @@ A: 比例越高，像素數量成倍增加。例如 2× DPI 的影像大小大�
 歡迎自行實驗——更換 URL、調整 DPI，或改變輸出格式。相同的模式亦可用於產生縮圖、建立 PDF，甚至將影像餵入機器學習管線。
 
 有其他問題嗎？歡迎留言，祝開發順利！
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,11 +65,6 @@ title: Конвертировать html в png – Руководство по 
 url: /ru/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация html в png – Руководство по пакетному преобразованию
 
 Ever needed to **convert html to png** but only had a handful of files lying around? You’re not the only one—developers often face the same dilemma when building thumbnails, email previews, or automated reports. The good news is that with a few lines of Java and the Aspose.HTML library you can **save html as png** in bulk, no manual clicking required.
@@ -77,8 +72,6 @@ Ever needed to **convert html to png** but only had a handful of files lying aro
 In this tutorial we’ll walk through a complete, ready‑to‑run solution that **how to batch convert** dozens of pages in seconds. By the end you’ll know how to **convert multiple html files**, where the PNGs end up, and what to tweak if your pages contain external assets. No fluff, just the practical steps you can copy‑paste into your own project.
 
 ---
-
-![Диаграмма, показывающая поток от папки HTML → пакетного конвертера Java → папки вывода PNG (convert html to png)](https://example.com/convert-html-to-png-flow.png "поток convert html to png")
 
 *Текст alt изображения: диаграмма, иллюстрирующая, как convert html to png с помощью пакетного процесса Java.*
 
@@ -297,10 +290,3 @@ A: Официальная документация API Aspose.HTML for Java до
 - [Руководство по пакетной конвертации Html в Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Полное руководство по конвертации Html в Webp на Java с Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Руководство по конвертации Html в Pdf в Java с параллельным фиксированным пулом потоков](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

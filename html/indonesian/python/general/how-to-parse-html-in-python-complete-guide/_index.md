@@ -52,10 +52,6 @@ title: Cara Mengurai HTML di Python – Panduan Lengkap
 url: /id/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Parse HTML in Python – Complete Guide
 
 Pernah bertanya‑tanya **bagaimana cara mem‑parse HTML** dalam skrip Python tanpa harus meng‑import browser yang berat? Anda tidak sendirian. Kebanyakan dari kita hanya perlu **memuat file HTML**, mengambil beberapa judul artikel, dan mungkin mengambil satu atau dua tautan unduhan. Dalam tutorial ini saya akan menunjukkan hal itu—menggunakan pustaka kecil, selector CSS, dan contoh XPath contains untuk **mengambil nilai atribut href**.
@@ -232,8 +228,6 @@ Menjalankan skrip menghasilkan output yang sama seperti sebelumnya, tetapi kini 
 
 ![Diagram alur cara mem‑parse HTML yang menunjukkan memuat file → CSS selector → XPath contains → mengambil atribut href](how-to-parse-html-flow.png "Diagram alur cara mem‑parse HTML")
 
-*Alt text mencakup kata kunci utama untuk memenuhi SEO.*
-
 ---
 
 ## Conclusion
@@ -253,8 +247,3 @@ Selamat mem‑parse, dan ingat—setelah Anda menguasai dasar‑dasarnya, seluru
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

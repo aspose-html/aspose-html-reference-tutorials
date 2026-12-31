@@ -24,10 +24,6 @@ title: HTML konvertálása MHTML-re az Aspose.HTML segítségével – Teljes Ja
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-mhtml-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása MHTML-re az Aspose.HTML‑el – Teljes Java útmutató
 
 Valaha is szükséged volt **HTML MHTML-re konvertálására**, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor egy weboldal egyetlen fájlban való archiválására van szükség offline megtekintéshez vagy e‑mailbe ágyazáshoz. A jó hír? Az Aspose.HTML‑el néhány sor kóddal megoldható, és ez a tutorial pontosan megmutatja, **hogyan konvertáljunk HTML‑t** menet közben.
@@ -142,8 +138,6 @@ public class HtmlToMhtml {
 
 > **Várható kimenet:** A program futtatása után megtalálod a `sample.mhtml` fájlt az `output` mappában. Ha egy böngészőben (Chrome, Edge vagy Firefox) megnyitod, pontosan úgy jeleníti meg az eredeti oldalt, ahogy a HTML mentésekor láttad.
 
-![HTML MHTML konvertálási példadiagram](https://example.com/convert-html-to-mhtml-diagram.png "Diagram, amely bemutatja az HTML fájlból az MHTML kimenetbe folyó áramlást")
-
 ---
 
 ## Hogyan konvertáljunk HTML‑t – A környezet előkészítése
@@ -195,8 +189,3 @@ Most már egy teljes, éles környezetben is használható recepted van az **HTM
 Mi a következő? Próbálj meg egy dinamikus oldalt konvertálni, amely AJAX‑on keresztül húz adatokat – először szerezd be a renderelt HTML‑t, majd add át ugyanannak a konvertálónak. Vagy fedezz fel más formátumokat, például PDF‑et vagy PNG‑t, a `ConversionFormat.MHTML` helyett `ConversionFormat.PDF` használatával. A lehetőségek végtelenek, és ugyanaz a maglogika jól fog szolgálni.
 
 Van kérdésed, vagy találtál egy okos trükköt? Írj egy megjegyzést alább, oszd meg a tapasztalataidat, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

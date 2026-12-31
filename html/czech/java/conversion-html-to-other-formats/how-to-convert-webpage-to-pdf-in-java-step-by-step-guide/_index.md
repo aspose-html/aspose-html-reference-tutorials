@@ -25,10 +25,6 @@ title: Jak převést webovou stránku na PDF v Javě – krok za krokem průvodc
 url: /cs/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést webovou stránku na PDF v Javě – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak převést webovou stránku na pdf** bez boje s externími službami nebo manipulací s headless prohlížeči? Nejste v tom sami. V mnoha projektech—ať už vytváříte reporting engine, generátor faktur nebo jednoduché tlačítko „stáhnout jako PDF“—budete potřebovat převést HTML stránku na přenosný PDF soubor.
@@ -60,8 +56,6 @@ Dobrou zprávou je, že Aspose.HTML pro Javu dělá celý proces hračkou. V tom
 ```
 
 ---
-
-![Jak převést webovou stránku na pdf příklad](https://example.com/images/convert-webpage-to-pdf.png "Ilustrace převodu webové stránky na PDF pomocí Aspose.HTML v Javě")
 
 ## Krok 1 – Nastavení vykreslovacího sandboxu (Primární klíčové slovo v akci)
 
@@ -231,8 +225,3 @@ Všechny tyto rozšíření staví na stejném základním vzoru, který jsme pr
 Ukázali jsme kompletní, připravený na produkci přístup k **jak převést webovou stránku na pdf** v Javě pomocí sandboxového vykreslovacího enginu Aspose.HTML. Tutoriál pokryl proč a jak každého kroku, poskytl celý spustitelný příklad a zdůraznil praktické tipy pro **save pdf file java**, **generate pdf from url java**, **convert html to pdf java** a **convert html document to pdf**. Vyzkoušejte to, upravte nastavení sandboxu tak, aby odpovídalo vašim cílovým zařízením, a během minut budete mít spolehlivý pipeline pro generování PDF.
 
 Neváhejte zanechat komentář, pokud narazíte na potíže nebo máte nápady na další vylepšení. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как программно создавать HTML — полное ру
 url: /ru/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как программно создавать HTML – полное руководство
 
 Если вам нужно **как создать html** с нуля, этот учебник покажет именно это. Вы также узнаете **как добавить body**, **как вставить абзац**, **как задать текст** и **как добавить дочерний** элемент с помощью стандартной библиотеки Python. К концу руководства у вас будет полностью сформированный HTML‑документ, который можно сохранить на диск или встроить в веб‑ответ.
@@ -191,17 +187,10 @@ if __name__ == '__main__':
 
 Счастливого кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

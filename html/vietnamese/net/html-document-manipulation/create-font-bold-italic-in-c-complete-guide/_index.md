@@ -29,10 +29,6 @@ title: Tạo Font Đậm Nghiêng trong C# – Hướng Dẫn Toàn Diện
 url: /vi/net/html-document-manipulation/create-font-bold-italic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Font Đậm Nghiêng trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo font đậm nghiêng** trong một dự án render HTML bằng C# nhưng không chắc API nào cần gọi? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi mới bắt đầu làm việc với Aspose.Html. Tin tốt là bạn có thể **tạo font đậm nghiêng** chỉ trong hai dòng mã, và bạn cũng sẽ học cách **áp dụng nhiều kiểu font** và **đặt họ kích thước font** trong quá trình thực hiện.
@@ -175,8 +171,6 @@ Tiếp theo bạn có thể thử đổi họ `Font`, khám phá `WebFontStyle.U
 
 Hãy tự do chỉnh sửa ví dụ, tích hợp vào pipeline tạo web lớn hơn, hoặc chia sẻ các tùy chỉnh của bạn trong phần bình luận. Chúc lập trình vui!
 
-![Screenshot showing the bold‑italic Arial text created by the tutorial – create font bold italic example](https://example.com/images/create-font-bold-italic.png "create font bold italic example")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -184,8 +178,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Kết Hợp Font Theo Chương Trình trong C# – Hướng Dẫn Từng Bước](/html/indonesian/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Cách Nhúng Font Khi Chuyển Đổi EPUB sang PDF trong Java](/html/indonesian/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

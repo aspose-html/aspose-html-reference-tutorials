@@ -68,10 +68,6 @@ title: Come leggere CSS in Java – Guida completa ad Aspose.HTML
 url: /it/java/css-html-form-editing/how-to-read-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere CSS in Java – Guida completa ad Aspose.HTML
 
 Ti sei mai chiesto **come leggere CSS** da un file HTML mentre scrivi codice Java? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono ispezionare gli stili in modo programmatico, soprattutto se lavorano con pagine legacy o generano PDF dinamici.  
@@ -85,8 +81,6 @@ In questa guida vedremo come caricare un documento HTML in Java, utilizzare un q
 - Un semplice file HTML (lo chiameremo `sample.html`) che contiene almeno un elemento con una classe o un id che vuoi ispezionare.  
 
 È tutto—nessun browser pesante, nessun Selenium, solo puro Java.
-
-![Screenshot che mostra un IDE Java che carica un file HTML – come leggere CSS](https://example.com/images/java-read-css.png "esempio di come leggere CSS in Java")
 
 ## Come leggere CSS in Java – Passo‑per‑passo
 
@@ -233,8 +227,3 @@ Ciascuna di queste estensioni si basa sugli stessi concetti fondamentali che abb
 - [Come aggiungere CSS – CSS inline ai documenti HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Come modificare CSS - Modifica avanzata di CSS esterno con Aspose.HTML per Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Come interrogare HTML in Java – Tutorial completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

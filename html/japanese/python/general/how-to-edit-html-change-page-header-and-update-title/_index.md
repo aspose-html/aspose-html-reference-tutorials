@@ -41,10 +41,6 @@ title: HTMLの編集方法 – ページヘッダーの変更とタイトルの�
 url: /ja/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を編集する方法 – ページヘッダーの変更とタイトルの更新
 
 重いエディタを開かずに **HTML を編集する方法** を考えたことはありませんか？ページヘッダーをプログラムで変更したり、HTML のタイトルを更新したり、何十ものファイルでテキストの一部を置き換えたりしたいかもしれません。良いニュースは、数行の Python でそれが可能で、**HTML を編集する方法** を信頼性が高く保守しやすい形で実際に確認できます。
@@ -284,7 +280,6 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -292,8 +287,3 @@ python edit_html.py page.html page_updated.html --header "Updated title" --title
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

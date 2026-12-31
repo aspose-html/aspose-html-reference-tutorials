@@ -24,10 +24,6 @@ title: HTML को इमेज के रूप में रेंडर क�
 url: /hi/net/rendering-html-documents/render-html-as-image-complete-guide-to-convert-html-to-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को इमेज के रूप में रेंडर करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **render HTML as image** करने की ज़रूरत पड़ी, लेकिन सही लाइब्रेरी चुनने में दुविधा हुई? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब वे वेब‑पेज के स्निपेट को ई‑मेल थंबनेल, PDF या रिपोर्टिंग डैशबोर्ड के लिए JPEG में बदलना चाहते हैं। अच्छी खबर? Aspose.HTML के साथ आप सिर्फ कुछ ही C# लाइनों में **render HTML as image** कर सकते हैं, और साथ ही **convert HTML to JPEG**, **save HTML as JPG**, और **generate image from HTML document** कैसे किया जाए, यह भी सीखेंगे, बिना अपने IDE से बाहर निकले।
@@ -214,8 +210,3 @@ using (FileStream fs = new FileStream(outputPath, FileMode.Create))
 अगला कदम? आउटपुट फ़ॉर्मेट को PNG में बदलें, विभिन्न DPI सेटिंग्स के साथ प्रयोग करें, या कोड को ASP.NET Core एंडपॉइंट में इंटीग्रेट करें ताकि आपका वेब ऐप ऑन‑द‑फ़्लाई JPEG प्रीव्यू रिटर्न कर सके। संभावनाएँ अनंत हैं, और अब आपके पास वह ज्ञान है जिससे आप तुरंत काम शुरू कर सकते हैं।
 
 Happy coding, and may your images always render sharply!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

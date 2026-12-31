@@ -20,10 +20,6 @@ title: Java 多執行緒教學：使用固定執行緒池平行執行任務
 url: /zh-hant/java/advanced-usage/java-multithreading-tutorial-run-tasks-parallel-with-fixed-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java 多執行緒教學 – 簡易平行執行
 
 有沒有想過如何在 Java 中 **run tasks parallel**，卻不被低階執行緒管理搞得焦頭爛額？在本 **java multithreading tutorial** 中，我們將一步步帶你完成：使用 **fixed thread pool java**、印出每個執行緒的名稱，並在工作完成後乾淨地 **shutdown executorservice**。
@@ -35,8 +31,6 @@ url: /zh-hant/java/advanced-usage/java-multithreading-tutorial-run-tasks-paralle
 > **Prerequisites**: Java 8+（`java.util.concurrent` 套件多年來已相當穩定）、IDE 或簡單的 `javac`/`java` 命令列，以及對 OOP 的基本認識。除你已擁有的 Aspose HTML for Java jar 外，無需其他額外函式庫。
 
 ---
-
-![java multithreading tutorial diagram showing a thread pool feeding tasks](https://example.com/images/java-multithreading-tutorial.png "java multithreading tutorial diagram")
 
 ## java 多執行緒教學 – 設定固定執行緒池
 
@@ -136,8 +130,3 @@ pool-1-thread-4 – Example D
 接下來可以嘗試將 `HTMLDocument` 換成自己的 HTTP 客戶端、實驗不同的池大小，或整合 `CompletionService` 以在任務完成時即時收集結果。若需要更進階的背壓處理，也可以探索 `java.util.concurrent.Flow` 來實作反應式串流。
 
 祝程式開發順利，記得：只要選對執行緒池策略，並行處理就會變成 *piece of cake*，而不是 bug 的根源。如有任何問題，歡迎留下評論——我隨時樂於與你聊聊 Java 並行程式設計！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: PythonでHTMLを読み込む方法 – ステップバイステップガ�
 url: /ja/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で HTML を読み込む方法 – 完全チュートリアル
 
 Python スクリプトで **HTML を読み込む** 方法で、髪の毛をむしりたくなることはありませんか？ あなただけではありません。ニュースサイトをスクレイピングしたり、ローカルレポートを処理したり、メールテンプレートから見出しを取得したりする場合、HTML の読み込み技術はすべての開発者にとって必須のスキルです。
@@ -202,8 +198,6 @@ HTML 仕様では ID は一意であるべきですが、実務では例外も�
 
 ## ビジュアルサマリー
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Alt text:* how to load html example – ファイル読み込みからテキスト抽出までの流れを示す図
 
 ## まとめ
@@ -228,8 +222,3 @@ Happy coding! 問題があったり、面白いユースケースを共有した
 - [ファイルから HTML ドキュメントを読み込む – Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Java で HTML をクエリする方法 – 完全チュートリアル](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Java 用 Aspose.HTML で HTML を編集する方法](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

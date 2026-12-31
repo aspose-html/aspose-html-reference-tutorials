@@ -23,12 +23,6 @@ title: Ztučte a kurzivujte text v C# – Rychlý průvodce stylováním HTML
 url: /cs/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ztučte a kurzívu text v C# – Rychlý průvodce stylováním HTML
 
 Už jste někdy potřebovali **ztučit a kurzívu text** v HTML souboru z C# aplikace? Nejste sami; je to častý požadavek při generování reportů, e‑mailů nebo dynamických webových útržků. Dobrá zpráva? Můžete to dosáhnout během několika řádků pomocí Aspose.HTML.
@@ -225,8 +219,3 @@ Od tady můžete experimentovat s dalšími možnostmi stylování, zpracovávat
 Máte další otázky ohledně manipulace s HTML v C#? Neváhejte prozkoumat související témata jako *load html document c#*, *use GetElementsByTagName* nebo *set font style programmatically* pro podrobnější pohled. Šťastné kódování!
 
 ![příklad ztučněného a kurzívního textu](image.png "Snímek obrazovky ukazující odstavec zobrazený tučně a kurzívou po aplikaci stylu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

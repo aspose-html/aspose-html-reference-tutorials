@@ -22,10 +22,6 @@ title: जावा से जावास्क्रिप्ट चलाए�
 url: /hi/java/advanced-usage/run-javascript-from-java-set-custom-user-agent-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java से JavaScript चलाएँ – Aspose.HTML के साथ कस्टम यूज़र‑एजेंट सेट करें
 
 क्या आपको कभी **Java से JavaScript चलाने** की ज़रूरत पड़ी है जबकि आप एक वास्तविक ब्राउज़र होने का दिखावा कर रहे हों? शायद आप ऐसी साइट को स्क्रैप कर रहे हैं जो अज्ञात एजेंट्स को ब्लॉक करती है, या आप सिर्फ़ Chrome खोले बिना स्क्रिप्ट का परीक्षण करना चाहते हैं। इस ट्यूटोरियल में हम आपको ठीक‑ठीक दिखाएंगे कि यह कैसे किया जाए, और साथ ही **यूज़र‑एजेंट कैसे सेट करें** यह भी बताएँगे ताकि रिमोट सर्वर को लगे कि वह एक सामान्य डेस्कटॉप ब्राउज़र के साथ संवाद कर रहा है।
@@ -234,8 +230,6 @@ public class JsEngineFullDemo {
 
 ## ## चित्रात्मक उदाहरण
 
-![Java से JavaScript चलाने का कस्टम यूज़र‑एजेंट उदाहरण](https://example.com/images/run-js-from-java.png "Java से JavaScript चलाने का कस्टम यूज़र‑एजेंट उदाहरण")
-
 *डायग्राम प्रवाह दिखाता है: Java → Aspose.HTML `Window` → JavaScript निष्पादन → परिणाम.*
 
 ---
@@ -254,8 +248,3 @@ public class JsEngineFullDemo {
 ## ## निष्कर्ष
 
 हमने एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से दिखाया है कि कैसे **Java से JavaScript चलाएँ**, कस्टम यूज़र‑एजेंट सेट करें, और पूरी तरह से **विंडो सेटिंग्स कॉन्फ़िगर** करके **ब्राउज़र java** व्यवहार को सिमुलेट करें। यह तरीका हल्का है
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /hu/java/configuring-environment/use-message-handlers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML → PNG átalakítás Aspose.HTML üzenetkezelőkkel Java-ban
 
 ## Bevezetés a HTML → PNG átalakításba
@@ -159,10 +155,3 @@ A: A kód az Aspose.HTML for Java 22.10 és újabb verziókkal működik.
 **Legutóbb frissítve:** 2026-05-04  
 **Tesztelve a következővel:** Aspose.HTML for Java 24.11  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

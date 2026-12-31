@@ -7,12 +7,7 @@ weight: 15
 url: /ru/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание зашифрованного PDF-файла с помощью PdfDevice в .NET с помощью Aspose.HTML
-
 
 В быстро меняющемся мире веб-разработки необходимость динамического преобразования HTML в PDF стала обычным требованием. Если вы хотите создавать отчеты, счета-фактуры или просто архивировать веб-контент, Aspose.HTML для .NET — это мощный инструмент, который может упростить этот процесс. В этом руководстве мы проведем вас через шаги для достижения динамического преобразования HTML в PDF с помощью Aspose.HTML для .NET.
 
@@ -104,9 +99,3 @@ A4: Да, вы можете изучить Aspose.HTML для .NET с беспл
 ### В5. Где я могу получить помощь и поддержку?
 
  A5: Если у вас есть вопросы или проблемы, вы можете посетить форумы Aspose для поддержки и обсуждений:[Поддерживать](https://forum.aspose.com/).
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

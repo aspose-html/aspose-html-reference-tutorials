@@ -50,10 +50,6 @@ title: تحويل HTML إلى DOCX في بايثون – تصدير HTML كـ PN
 url: /ar/python/general/convert-html-to-docx-in-python-export-html-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى DOCX في بايثون – تصدير HTML كـ PNG
 
 هل احتجت يوماً إلى **تحويل html إلى docx** لكن لم تعرف كيف تفعل ذلك في بايثون؟ لست وحدك—العديد من المطورين يرغبون أيضاً في **تصدير html كـ png** للحصول على صور مصغرة سريعة أو معاينات بريد إلكتروني. في هذا الدرس سنستعرض الحل الكامل القابل للتنفيذ باستخدام Aspose.HTML، بدءاً من تثبيت المكتبة وحتى معالجة الحالات الخاصة مثل الصور المفقودة أو الملفات الكبيرة.
@@ -76,7 +72,7 @@ url: /ar/python/general/convert-html-to-docx-in-python-export-html-as-png/
 أولاً، قم بتثبيت الحزمة من PyPI. افتح الطرفية (أو موجه الأوامر) وشغّل:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لعزل الاعتمادات. هذا يمنع تعارض الإصدارات مع مشاريع أخرى.
@@ -190,8 +186,6 @@ Converter.convert(doc, "YOUR_DIRECTORY/high_res_report.png", options)
 
 يمكنك دمج أي من هذه الخيارات في استدعاء واحد:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -199,8 +193,3 @@ Converter.convert(doc, "YOUR_DIRECTORY/high_res_report.png", options)
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

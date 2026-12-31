@@ -28,10 +28,6 @@ title: 从 URL 加载 HTML 并获取网站图标 – 完整指南
 url: /zh/python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 URL 加载 HTML 并获取网站图标 – 完整指南
 
 是否曾经需要 **从 URL 加载 HTML** 只为获取网站的微小图标？你并不孤单。无论你是在构建书签管理器、SEO 仪表盘，还是仅仅一个个人爱好项目，获取网站图标都是一个小而关键的环节。
@@ -201,8 +197,3 @@ for site in domains:
 - [在 Aspose.HTML for Java 中从文件加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [在 Aspose.HTML for Java 中从流加载 HTML 文档](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [在 Aspose.HTML for Java 中处理文档加载事件](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

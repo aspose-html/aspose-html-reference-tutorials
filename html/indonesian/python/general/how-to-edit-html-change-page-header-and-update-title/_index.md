@@ -45,10 +45,6 @@ title: Cara Mengedit HTML – Mengubah Header Halaman dan Memperbarui Judul
 url: /id/python/general/how-to-edit-html-change-page-header-and-update-title/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengedit HTML – Mengubah Header Halaman dan Memperbarui Judul
 
 Pernah bertanya‑tanya **cara mengedit HTML** tanpa membuka editor yang berat? Mungkin Anda perlu mengubah header halaman secara programatis, memperbarui judul HTML, atau hanya mengganti sepotong teks di puluhan file. Kabar baiknya? Beberapa baris Python dapat melakukannya untuk Anda, dan Anda akan melihat **cara mengedit HTML** secara andal dan mudah dipelihara.
@@ -288,17 +284,10 @@ Cobalah, sesuaikan parameternya, dan biarkan otomatisasi melakukan pekerjaan ber
 
 ![Diagram showing the edit‑HTML workflow – how to edit HTML by loading, finding element by id, changing page header, updating title, and saving](workflow-diagram.png "How to edit HTML workflow diagram
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

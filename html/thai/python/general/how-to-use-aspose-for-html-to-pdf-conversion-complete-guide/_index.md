@@ -58,17 +58,11 @@ title: วิธีใช้ Aspose สำหรับการแปลง HTML
 url: /th/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose สำหรับการแปลง HTML เป็น PDF – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to use Aspose** หรือไม่เมื่อคุณต้องการแปลงรายงาน HTML ขนาดใหญ่ให้เป็น PDF ที่เรียบหรู? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายาม **convert HTML to PDF** โดยไม่ทำให้หน่วยความจำพุ่งสูงขึ้น โดยเฉพาะเมื่อไฟล์ต้นทางมีขนาดหลายเมกะไบต์  
 
 ในบทแนะนำนี้ เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่แสดงให้เห็นอย่างชัดเจน **how to use Aspose** เพื่อ **save HTML as PDF**, เปิดการสตรีมมิ่ง, และตรวจสอบว่าผลลัพธ์ดูถูกต้องหรือไม่ สุดท้ายคุณจะได้โค้ดส่วนนำกลับใช้ได้ซึ่งสามารถนำไปใส่ในโปรเจกต์ Python ใดก็ได้
-
-![how to use aspose conversion flow](placeholder-image.png)
 
 ## สิ่งที่คู่มือนี้ครอบคลุม
 
@@ -85,7 +79,7 @@ url: /th/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose.HTML มี wheel ที่รองรับ Python 3.8 ขึ้นไป |
-| `aspose.html` package (`pip install aspose-html`) | ไลบรารีหลักที่ทำงานหนัก |
+| `aspose.html` package (`pip install aspose-html-net`) | ไลบรารีหลักที่ทำงานหนัก |
 | A valid HTML file (`huge_report.html`) | ไฟล์ต้นทางที่คุณจะทำการแปลง |
 | Write permission to the output folder | จำเป็นสำหรับ **save HTML as PDF** |
 
@@ -96,7 +90,7 @@ url: /th/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 เริ่มต้นกันก่อน คุณต้องมีไลบรารีนี้ในสภาพแวดล้อมเสมือนของคุณ เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 เมื่อติดตั้งเสร็จแล้ว ให้นำเข้าคลาสที่คุณจะใช้งาน:
@@ -279,8 +273,3 @@ options.pdf_security.user_password = "user456"
 - [วิธีแปลง HTML เป็น PDF Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีใช้ Aspose.HTML เพื่อกำหนดค่า Fonts สำหรับ HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [แปลง HTML เป็น PDF – การดำเนินการ Web Request ใน Aspose.HTML สำหรับ Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

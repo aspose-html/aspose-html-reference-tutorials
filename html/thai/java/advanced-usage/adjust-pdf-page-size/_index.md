@@ -56,10 +56,6 @@ url: /th/java/advanced-usage/adjust-pdf-page-size/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับขนาดหน้า pdf ด้วย Aspose.HTML สำหรับ Java
 
 การสร้าง PDF จาก HTML เป็นความต้องการที่พบบ่อยสำหรับใบแจ้งหนี้, รายงาน, e‑books, และเอกสารตามข้อกำหนด เมื่อคุณ **ปรับขนาดหน้า pdf** คุณจะรับประกันว่า PDF สุดท้ายตรงกับการจัดวางที่คุณออกแบบใน HTML, ป้องกันเนื้อหาที่ถูกตัดหรือพื้นที่ว่างที่ไม่ต้องการ ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีแปลง HTML เป็น PDF, ตั้งค่าขนาด pdf ที่กำหนดเอง, และควบคุมว่าหน้าจะขยายอัตโนมัติเพื่อให้พอดีกับองค์ประกอบที่กว้างที่สุดหรือไม่ เราจะเดินผ่านตัวอย่างเต็มรูปแบบที่ทำได้จริงโดยใช้ Aspose.HTML สำหรับ Java, เพื่อให้คุณสามารถเปลี่ยนขนาดหน้า PDF ได้อย่างมั่นใจในโครงการของคุณ
@@ -235,10 +231,3 @@ A: แน่นอน – ดาวน์โหลดรุ่นทดลอง
 - [ตั้งค่าขนาดหน้า Pdf ด้วย Aspose Html คู่มือเต็ม Java](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [แปลง Html เป็น Pdf ใน Java ตั้งค่าขนาดหน้า Pdf ความละเอียดและ](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [แปลง HTML เป็น XPS และปรับขนาดหน้า XPS ด้วย Aspose.HTML for Java](/html/java/advanced-usage/adjust-xps-page-size/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

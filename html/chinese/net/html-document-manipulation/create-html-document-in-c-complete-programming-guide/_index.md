@@ -28,10 +28,6 @@ title: 在 C# 中创建 HTML 文档 – 完整编程指南
 url: /zh/net/html-document-manipulation/create-html-document-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 HTML 文档 – 完整编程指南
 
 是否曾经需要 **创建 html 文档** 于 C#，却不知从何入手？你并不孤单；许多开发者在第一次尝试在服务器端操作 HTML 时都会遇到这个难题。在本指南中，我们将演示如何 **加载 html 字符串**、使用 **get element by id** 定位节点，然后 **设置字体样式** 或 **修改段落样式**，而无需引入笨重的浏览器引擎。
@@ -266,8 +262,3 @@ class Program
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Styled Text and Export to PDF – Full Guide](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
 - [Create PDF from HTML – C# Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

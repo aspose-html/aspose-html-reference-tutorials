@@ -22,10 +22,6 @@ title: C#로 HTML을 압축하는 방법 – 커스텀 리소스 핸들러 튜�
 url: /ko/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 ZIP으로 압축하는 방법 – 커스텀 리소스 핸들러 튜토리얼
 
 .NET 애플리케이션에서 파일 시스템을 건드리지 않고 **HTML을 직접 ZIP으로 압축**하는 방법이 궁금하신가요? 혼자가 아닙니다. 많은 개발자들이 HTML 문서와 그 리소스(이미지, CSS, 스크립트)를 하나의 ZIP 파일로 패키징해 손쉽게 전송하거나 저장하려고 합니다.  
@@ -232,8 +228,3 @@ A: 각 페이지마다 별도 `HTMLDocument`를 만들고 동일 `MemoryZipHandl
 다음 단계는? 핸들러에 `System.IO.Compression.GZipStream`을 적용해 압축률을 높이거나, ASP.NET Core 컨트롤러에 통합해 브라우저에 바로 ZIP을 반환해 보세요. 가능성은 무한하며, 이제 그 기반을 갖추었습니다.
 
 행복한 코딩 되세요! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

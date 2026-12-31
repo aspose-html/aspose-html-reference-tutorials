@@ -66,10 +66,6 @@ title: HTML konvertálása PDF-re Pythonban az Aspose HTML Converter használat�
 url: /hu/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Pythonban az Aspose HTML Converter segítségével
 
 Ha gyorsan **HTML‑t PDF‑re szeretnél konvertálni**, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.HTML Python könyvtárral. Akár egy web‑szolgáltatást építesz, amely a felhasználók által beküldött oldalakat nyomtatható PDF‑ekké alakítja, akár jelentéskészítést automatizálsz, az alábbi lépések egy teljes, azonnal futtatható megoldást nyújtanak.
@@ -84,7 +80,7 @@ Az HTML mellett az Aspose.HTML e‑könyv formátumokat is kezel, így megmutatj
 * Minta HTML vagy EPUB fájlok, amelyeket konvertálni szeretnél.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Telepítsd a csomagot egy virtuális környezetben, hogy a függőségek elkülönüljenek.
@@ -150,8 +146,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 ### Várt kimenet
 
 A szkript futtatása után az `output.pdf` hűséges ábrázolást tartalmaz majd az `input.html`‑ről. Nyisd meg bármely PDF‑nézővel, hogy ellenőrizd, a betűtípusok, képek és oldaltörések megegyeznek-e az eredeti weboldallal.
-
-![Konverziós diagram](https://example.com/conversion-diagram.png "Diagram, amely bemutatja a HTML és EPUB fájlok PDF‑re konvertálását az Aspose HTML Converter használatával")
 
 *(Kép alternatív szövege: Diagram, amely bemutatja a HTML és EPUB fájlok PDF‑re konvertálását az Aspose HTML Converter használatával)*
 
@@ -334,8 +328,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [HTML PDF-re konvertálása Aspose.HTML‑el – Teljes manipulációs útmutató](/html/english/)
 - [EPUB PDF-re konvertálása .NET‑ben az Aspose.HTML‑el](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

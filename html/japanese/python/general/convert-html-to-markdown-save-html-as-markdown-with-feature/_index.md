@@ -47,10 +47,6 @@ title: HTML を Markdown に変換 – 機能フィルタリングで HTML を M
 url: /ja/python/general/convert-html-to-markdown-save-html-as-markdown-with-feature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – フィルタリング機能で HTML を Markdown として保存
 
 HTML を **Markdown に変換** したいけど、不要なタグまで取り込んでしまうのは嫌、と思ったことはありませんか？ あなただけではありません。多くの開発者が、静的サイトジェネレータやドキュメントパイプライン、あるいは手早いメモ取りのために、ページのクリーンで軽量な Markdown バージョンを必要としています。朗報です！数行のコードで **HTML を Markdown として保存** でき、必要な要素だけを選んで抽出できます。
@@ -62,7 +58,7 @@ HTML を **Markdown に変換** したいけど、不要なタグまで取り込
 始める前に以下を用意してください：
 
 - Python 3.9 以上（例では Aspose.HTML for Python ライブラリを使用していますが、同様の API であればどれでも構いません）
-- `aspose.html` パッケージ（`pip install aspose-html`）
+- `aspose.html` パッケージ（`pip install aspose-html-net`）
 - サンプル HTML ファイル（ここでは `sample.html` と呼びます）を参照できるフォルダーに配置
 - お好みのテキストエディタまたは IDE
 
@@ -231,8 +227,3 @@ batch_convert("YOUR_DIRECTORY/html_files", "YOUR_DIRECTORY/markdown_output")
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

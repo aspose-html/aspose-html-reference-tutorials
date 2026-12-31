@@ -7,12 +7,7 @@ weight: 12
 url: /pl/net/canvas-and-image-manipulation/convert-svg-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj SVG do PDF w .NET za pomocą Aspose.HTML
-
 
 W świecie rozwoju sieci i przetwarzania dokumentów, potrzeba konwersji plików Scalable Vector Graphics (SVG) do Portable Document Format (PDF) jest powszechnym wymogiem. Dzięki mocy Aspose.HTML dla .NET, zadanie to staje się nie tylko osiągalne, ale również wydajne. W tym samouczku przeprowadzimy Cię przez proces konwersji SVG do PDF przy użyciu Aspose.HTML dla .NET. 
 
@@ -106,9 +101,3 @@ O3: Tak, możesz dostosować ustawienia konwersji PDF, w tym jakość obrazu, ro
 ### P5: Czy istnieją inne formaty, które mogę konwertować za pomocą Aspose.HTML na platformę .NET?
 
 A5: Tak, Aspose.HTML dla .NET obsługuje wiele formatów dokumentów, w tym HTML, SVG i inne. Sprawdź dokumentację, aby uzyskać więcej szczegółów.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

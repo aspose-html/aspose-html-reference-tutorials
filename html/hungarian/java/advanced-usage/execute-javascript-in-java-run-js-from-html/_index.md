@@ -26,10 +26,6 @@ title: Java-ban JavaScript végrehajtása – JS futtatása HTML‑ből
 url: /hu/java/advanced-usage/execute-javascript-in-java-run-js-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban JavaScript futtatása – JS futtatása HTML-ből
 
 Gondolkodtál már azon, hogyan **futtathatsz JavaScriptet Java-ban** böngésző indítása nélkül? Nem vagy egyedül. Sok fejlesztőnek kell egy apró szkriptet futtatnia, amely egy HTML-fájlban él—lehet, hogy egy értéket számol ki, adatot ellenőriz, vagy egyszerűen egy változót hoz be a Java logikájába.
@@ -255,8 +251,3 @@ Ha kíváncsi vagy a következő lépésekre, próbáld ki:
 - A technika kombinálása a Seleniummal fej nélküli UI teszteléshez, ahol a kiszámított értékeket kell ellenőrizni.
 
 Próbáld ki, finomítsd a kódrészleteket, és hagyd, hogy a JavaScript motor végezze a nehéz munkát, miközben a Java kódod tiszta és típus‑biztos marad. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

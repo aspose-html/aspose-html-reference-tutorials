@@ -34,10 +34,6 @@ title: วิธีสร้าง HTML ด้วยโปรแกรม – �
 url: /th/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง HTML อย่างโปรแกรมเมติก – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีสร้าง html** ตั้งแต่เริ่มต้น บทแนะนำนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้ค้นพบ **วิธีเพิ่ม body**, **วิธีแทรก paragraph**, **วิธีตั้งค่า text**, และ **วิธีเพิ่ม child** ด้วยไลบรารีมาตรฐานของ Python. เมื่อจบคู่มือคุณจะมีเอกสาร HTML ที่สมบูรณ์พร้อมบันทึกลงดิสก์หรือฝังใน response ของเว็บได้
@@ -196,8 +192,3 @@ Happy coding!
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

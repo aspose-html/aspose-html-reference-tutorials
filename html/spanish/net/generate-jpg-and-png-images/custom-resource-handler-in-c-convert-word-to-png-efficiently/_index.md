@@ -49,10 +49,6 @@ title: Manejador de recursos personalizado en C# – Convertir Word a PNG de man
 url: /es/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlador de Recursos Personalizado – Convertir Word a PNG con Fuente en Negrita y Sugerencias de Fuente
 
 ¿Alguna vez te has preguntado cómo **personalizar el controlador de recursos** para pasar de un archivo .docx directamente a una imagen PNG nítida? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan un control granular sobre cómo se transmiten y renderizan los documentos Word, especialmente cuando quieren **establecer fuente en negrita** o habilitar **sugerencias de fuente** para un texto más definido.
@@ -308,14 +304,8 @@ class MemoryDocumentHandler : ResourceHandler
 
 ## ¿Qué Deberías Aprender a Continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

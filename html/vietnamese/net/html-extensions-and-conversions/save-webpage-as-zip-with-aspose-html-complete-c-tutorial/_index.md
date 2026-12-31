@@ -25,10 +25,6 @@ title: Lưu trang web dưới dạng ZIP với Aspose.HTML – Hướng dẫn C#
 url: /vi/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Trang Web dưới dạng ZIP với Aspose.HTML – Hướng Dẫn C# Đầy Đủ
 
 Bạn cần **lưu trang web dưới dạng zip** để lưu trữ offline, kiểm thử tự động, hoặc chỉ để gửi một bản sao của một trang? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách **chuyển đổi URL thành zip**, **xuất HTML thành zip**, và thậm chí **tải trang web dưới dạng zip** chỉ với một vài dòng C# sạch sẽ.  
@@ -211,8 +207,3 @@ A: `ZipArchive` tích hợp không hỗ trợ mã hóa. Trong trường hợp n�
 
 - **Tái sử dụng `ZipHandler`** khi xử lý nhiều trang trong một batch; chỉ cần đặt lại `MemoryStream` nền giữa các lần chạy.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

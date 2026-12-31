@@ -15,10 +15,6 @@ url: /vi/java/creating-managing-html-documents/advanced-file-loading-html-docume
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf java – Tải tệp nâng cao cho tài liệu HTML trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -120,13 +116,6 @@ Có, nhưng phiên bản miễn phí có một số hạn chế. Để mở khó
 
 ---
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Cập nhật lần cuối:** 2026-04-12  
+**Kiểm tra với:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**Tác giả:** Aspose  

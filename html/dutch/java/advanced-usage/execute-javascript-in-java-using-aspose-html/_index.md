@@ -52,10 +52,6 @@ title: javascript uitvoeren in Java met Aspose.HTML
 url: /nl/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript uitvoeren in java – Complete stap‑voor‑stap gids
 
 Heb je ooit **javascript uitvoeren in java** moeten doen, maar wist je niet hoe je een script dat in een HTML‑string staat, moet starten? Je bent niet de enige. Veel Java‑ontwikkelaars lopen tegen dit probleem aan wanneer ze webpagina’s automatiseren, dynamische inhoud scrapen of client‑side logica testen zonder een browser.  
@@ -212,14 +208,8 @@ Al deze uitbreidingen bouwen voort op het kernpatroon dat we hebben behandeld: *
 
 Probeer het in je volgende Java‑project—geen Selenium, geen Chrome, alleen pure Java en een paar regels code. Veel plezier met coderen!
 
-
 ## What Should You Learn Next?
 
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

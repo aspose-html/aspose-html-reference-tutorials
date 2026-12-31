@@ -65,10 +65,6 @@ title: Jak používat možnosti zdrojů s Aspose.HTML pro Python
 url: /cs/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat možnosti zdrojů s Aspose.HTML pro Python
 
 Pokud se zajímáte **jak používat zdroje** s Aspose.HTML pro Python, tento tutoriál vám poskytne kompletní, připravené řešení. Naučíte se, jak nakonfigurovat `ResourceHandlingOptions`, omezit maximální hloubku zpracování a načíst velkou HTML stránku, aniž byste vyčerpali paměť.
@@ -85,7 +81,7 @@ Zpracování složitých webových stránek často zahrnuje mnoho vnořených zd
 ## Požadavky
 
 * Python 3.8 nebo novější nainstalovaný.
-* Balíček Aspose.HTML pro Python (`aspose-html`) nainstalovaný (`pip install aspose-html`).
+* Balíček Aspose.HTML pro Python (`aspose-html`) nainstalovaný (`pip install aspose-html-net`).
 * Ukázkový HTML soubor (např. `bigpage.html`) obsahující vnořené zdroje.
 * Základní znalost syntaxe Pythonu a objektově orientovaného programování.
 
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak přidat handler s Aspose.HTML pro Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Zpracování dat a správa streamů v Aspose.HTML pro Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

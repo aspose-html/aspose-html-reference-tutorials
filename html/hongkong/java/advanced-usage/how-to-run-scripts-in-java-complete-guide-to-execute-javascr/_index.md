@@ -68,10 +68,6 @@ title: 如何執行腳本 – 執行 JavaScript 並提取資料
 url: /zh-hant/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何執行腳本 – 執行 JavaScript 並擷取資料
 
 If you need to **如何執行腳本** that are embedded in an HTML page from a plain Java application, you’ve come to the right place. Many web‑scraping or automation scenarios fail because the data only appears after the page’s JavaScript has executed. In this tutorial you’ll learn a complete, production‑ready way to **執行腳本**, then **透過 id 取得元素**, and finally **擷取內部文字** using Aspose.HTML for Java. We’ll also touch on **如何在其他環境執行 javascript** and why **在 java 中執行 javascript** can be a game‑changer for headless automation.
@@ -344,11 +340,3 @@ A: 將 `.lic` 檔案放在 classpath 上，或在使用任何 API 前呼叫 `Lic
 - [在 Java 中啟用腳本執行完整 Aspose Html 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [在 Java 中執行 Javascript 完整 Aspose Html 指南](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [在 Html 中使用 Aspose Html for Java 執行 Javascript 完整指南](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

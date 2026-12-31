@@ -36,10 +36,6 @@ title: How to convert HTML file to PDF in Python with Aspose.HTML
 url: /python/general/how-to-convert-html-file-to-pdf-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert HTML file to PDF in Python with Aspose.HTML
 
 If you need to **how to convert html file to pdf** quickly, this tutorial shows the exact steps you can run today. You’ll see a minimal script that reads an HTML file and produces a PDF, plus optional techniques for converting a live webpage.
@@ -57,7 +53,7 @@ The conversion is handled by the `Aspose.HTML` library, which parses HTML, appli
 Open a terminal and run:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 The package contains the `Converter` class we’ll use later. Installation takes only a few seconds and does not require a separate runtime.
@@ -175,17 +171,10 @@ Exploring these areas will deepen your ability to **generate pdf from html pytho
 
 You now know **how to convert html file to pdf** in Python using Aspose.HTML, how to **convert webpage to pdf python**, and how to **save html as pdf python** with reliable error handling. The complete script above can be copied into your project, adapted for batch jobs, or embedded in a web service. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

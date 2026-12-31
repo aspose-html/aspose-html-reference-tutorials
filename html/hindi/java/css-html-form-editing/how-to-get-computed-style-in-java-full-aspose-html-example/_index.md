@@ -25,10 +25,6 @@ title: जावा में गणना किया गया स्टा�
 url: /hi/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Computed Style कैसे प्राप्त करें – पूर्ण Aspose.HTML उदाहरण
 
 क्या आपने कभी सोचा है कि **how to get computed style** किसी तत्व का सर्वर साइड पर HTML पार्स करते समय कैसे प्राप्त किया जाए? आप अकेले नहीं हैं—कई जावा डेवलपर्स इस समस्या का सामना करते हैं जब उन्हें अंतिम, ब्राउज़र‑गणना किए गए CSS मानों की आवश्यकता होती है (जैसे स्क्रीन पर दिखने वाला सटीक `color`)।  
@@ -189,8 +185,3 @@ license.setLicense("Aspose.Total.Java.lic");
 * अधिक जटिल क्वेरीज़ के लिए **DOM traversal** मेथड्स (`children`, `parentElement`) का अन्वेषण करें।  
 
 कोई प्रश्न या जटिल stylesheet है जिसे आप नहीं समझ पा रहे? नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

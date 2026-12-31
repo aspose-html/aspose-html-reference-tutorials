@@ -31,10 +31,6 @@ title: 如何在 Python 中创建 SVG 文档并将其导出为图像
 url: /zh/python/general/how-to-create-svg-document-and-export-it-as-an-image-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中创建 SVG 文档并导出为图像
 
 如果你需要 **创建 SVG 文档**（programmatically），本教程将手把手教你使用 Python 完成。你将看到一个完整的脚本，构建一个简单的圆形，将 SVG 保存到文件，并生成可在任何地方嵌入的可导出 SVG 图像。
@@ -198,7 +194,6 @@ print("PNG version saved as circle.png")
 
 接下来，探索更多 **SVG Python 教程** 主题，如绘制路径、应用渐变以及为元素添加动画。将这些技术融入你的 Python 应用，即可直接生成动态、数据驱动的矢量图形。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步提升。每个资源都提供完整的可运行代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中尝试不同实现方式。
@@ -206,8 +201,3 @@ print("PNG version saved as circle.png")
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

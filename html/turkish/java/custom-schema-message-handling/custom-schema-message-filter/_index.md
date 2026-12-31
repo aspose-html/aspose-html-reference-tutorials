@@ -58,10 +58,6 @@ url: /tr/java/custom-schema-message-handling/custom-schema-message-filter/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Şema Filtresi (Java) Kullanarak HTML Nasıl Filtrelenir
 
 ## Giriş
@@ -192,7 +188,7 @@ C: Topluluk ve geliştirici desteği için [Aspose destek forumu](https://forum.
 
 ---
 
-**Last Updated:** 2026-06-09  
+**Son Güncelleme:** 2026-06-09  
 **Test Edildi:** Aspose.HTML for Java 24.11 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose
 
@@ -201,11 +197,3 @@ C: Topluluk ve geliştirici desteği için [Aspose destek forumu](https://forum.
 - [Aspose.HTML for Java'da Özel Şema Filtresi ve Mesaj İşleme](/html/java/custom-schema-message-handling/)
 - [Aspose.HTML for Java ile Özel Şema İşleyicisi Nasıl Oluşturulur](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java'da Mesaj İşleme ve Ağ](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

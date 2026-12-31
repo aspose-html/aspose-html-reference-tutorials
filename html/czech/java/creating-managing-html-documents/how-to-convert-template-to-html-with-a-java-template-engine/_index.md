@@ -46,10 +46,6 @@ title: Jak převést šablonu na HTML pomocí Java šablonového enginu
 url: /cs/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést šablonu na HTML pomocí Java šablonového enginu
 
 Pokud potřebujete **how to convert template** na připravenou HTML stránku, tento průvodce poskytuje kompletní řešení. Uvidíte, jak **generate HTML from template** soubory, povolit smyčkování pomocí **how to use foreach**, a projdete **java template engine example**, který funguje s XML nebo JSON zdroji dat.
@@ -215,8 +211,6 @@ Vygenerovaný `result.html` bude:
 
 Níže je samostatná Java třída, která spojuje všechny kroky. Uložte ji jako `TemplateConverter.java` a spusťte z vašeho IDE nebo z příkazové řádky.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -224,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

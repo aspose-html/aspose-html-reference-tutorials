@@ -20,10 +20,6 @@ title: 在 C# 中将 HTML 渲染为图像 – 完整的逐步指南
 url: /zh/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 渲染为图像 – 完整 C# 教程
 
 是否曾经需要 **将 HTML 渲染为图像**，却不确定该选哪个库？你并不孤单。在许多网页自动化或报表场景中，你会得到一个实时页面，想要将其存档为 PNG、JPEG，甚至 BMP。好消息是 Aspose.HTML 能让这变得轻而易举，只需几行代码即可 **将网页转换为 PNG**。
@@ -276,8 +272,3 @@ foreach (var url in urls)
 ---
 
 ![渲染页面的截图，展示 render html to image 的结果](/images/render-html-to-image-example.png "render html to image 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

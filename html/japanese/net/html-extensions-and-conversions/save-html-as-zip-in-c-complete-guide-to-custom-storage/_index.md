@@ -49,10 +49,6 @@ title: C#でHTMLをZIPとして保存 – カスタムストレージ完全ガ�
 url: /ja/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を ZIP として保存 – カスタムストレージ完全ガイド
 
 .NET アプリケーションで **HTML を ZIP として保存** する必要がありますか？ 同じ問題に取り組んでいるのはあなただけではありません。このチュートリアルでは、**HTML を ZIP として保存** する方法を、軽量のカスタムストレージクラスを実装し、HTML‑to‑ZIP パイプラインに接続し、`MemoryStream` を使用したインメモリ処理で詳しく解説します。
@@ -279,8 +275,3 @@ class Program
 - [C# で HTML を ZIP に保存 – 完全インメモリ例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# で HTML を ZIP にする方法 – HTML を ZIP に保存](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

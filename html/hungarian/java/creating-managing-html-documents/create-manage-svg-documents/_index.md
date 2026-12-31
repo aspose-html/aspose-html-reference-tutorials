@@ -16,10 +16,6 @@ url: /hu/java/creating-managing-html-documents/create-manage-svg-documents/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre SVG dokumentumokat az Aspose.HTML for Java segítségével
 
 A Scalable Vector Graphics (SVG) tiszta, felbontás‑független grafikákat biztosít, amelyek bármilyen eszközön méretezhetők. Ebben az útmutatóban megtanulja, hogyan hozhat létre **SVG** képeket programozottan az Aspose.HTML for Java használatával, hogyan állíthatja be az SVG kitöltőszínt, hogyan generálhat dinamikusan alakzatokat, és végül hogyan exportálhatja az SVG dokumentumot fájlként. Akár jelentéskészítő eszközt, diagramkönyvtárat épít, vagy csak gyorsan szüksége van vektorgrafikára, ez az útmutató minden lépést bemutat.
@@ -135,10 +131,3 @@ Támogatást a [Aspose fórum](https://forum.aspose.com/c/html/29) oldalon talá
 **Legutóbb frissítve:** 2026-04-12  
 **Tesztelve ezzel:** Aspose.HTML for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

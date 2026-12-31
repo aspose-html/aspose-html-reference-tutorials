@@ -57,10 +57,6 @@ title: Πώς να αποθηκεύσετε αρχεία SVG από μια σε�
 url: /el/python/general/how-to-save-svg-files-from-an-html-page-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε αρχεία SVG από μια σελίδα HTML – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **how to save svg** από μια ιστοσελίδα, αυτό το οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να μετατρέπετε HTML σε SVG, να εξάγετε SVG από HTML, και να εξάγετε SVG από μια ιστοσελίδα χρησιμοποιώντας ένα μικρό πρόγραμμα Python.
@@ -252,8 +248,3 @@ if __name__ == "__main__":
 - [Αποθήκευση εγγράφου SVG στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg σε png java – Μετατροπή SVG σε εικόνα με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Πώς να μετατρέψετε SVG σε XPS με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

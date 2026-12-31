@@ -38,10 +38,6 @@ title: Cách chuyển đổi HTML sang Markdown trong Python và trích xuất l
 url: /vi/python/general/how-to-convert-html-to-markdown-in-python-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi HTML sang Markdown trong Python và trích xuất liên kết và đoạn văn
 
 Nếu bạn cần **convert HTML to markdown** trong Python, hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Dù bạn đang xây dựng một trình tạo trang tĩnh hoặc thu thập tài liệu, bạn sẽ học cách trích xuất liên kết từ HTML, trích xuất đoạn văn từ HTML, và lưu HTML dưới dạng markdown với kiểm soát chính xác đầu ra. Bạn sẽ hoàn thành hướng dẫn với một script hoàn chỉnh đọc một tệp HTML, chọn chỉ những phần tử bạn quan tâm, và ghi một tệp Markdown chỉ chứa những phần tử đó. Không cần công cụ CLI bên ngoài—tất cả chạy bằng Python thuần sử dụng thư viện Aspose.HTML.
@@ -50,13 +46,13 @@ Nếu bạn cần **convert HTML to markdown** trong Python, hướng dẫn này
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.  
 * Một giấy phép Aspose.HTML for Python đang hoạt động (bản dùng thử miễn phí hoạt động cho việc đánh giá).  
-* `pip install aspose-html` để cài đặt SDK.  
+* `pip install aspose-html-net` để cài đặt SDK.  
 * Một tệp HTML mẫu (`sample.html`) nằm trong thư mục bạn có thể tham chiếu.  
 
 Nếu bạn chưa cài đặt SDK, hãy chạy:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## Bước 1: Tải tài liệu HTML bạn muốn chuyển đổi
@@ -205,8 +201,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

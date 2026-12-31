@@ -24,10 +24,6 @@ title: Vytvořte HTML dokument se stylovaným textem a exportujte do PDF – kom
 url: /cs/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření HTML dokumentu se stylovaným textem a export do PDF
 
 Už jste někdy potřebovali **vytvořit HTML dokument** za běhu a převést jej do PDF, aniž byste opustili svůj C# kód? Možná budujete reporting engine, generátor faktur nebo jen rychlý náhled pro uživatele. Dobrá zpráva je, že to můžete udělat v několika řádcích pomocí Aspose.HTML a získáte plnou kontrolu nad rodinou písma, velikostí písma a dokonce i tučným‑kurzivním stylováním.
@@ -188,8 +184,3 @@ Probrali jsme, jak **vytvořit HTML dokument** v C#, **nastavit rodinu písma**,
 - Prozkoumejte PDF/A kompatibilitu, pokud potřebujete archivní úroveň dokumentů.  
 
 Klidně upravujte písmo, velikost nebo barvy – neexistuje žádný limit, co můžete programově generovat. Šťastné kódování a ať se vaše PDF vždy vykreslí přesně tak, jak si představujete!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: تحويل HTML إلى Markdown باستخدام بايثون – حفظ 
 url: /ar/python/general/convert-html-to-markdown-python-save-markdown-file-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى Markdown باستخدام Python – دليل شامل
 
 هل تساءلت يومًا **كيف تحول html إلى markdown python** دون أن تشعر بالإحباط؟ لست وحدك. يحتاج العديد من المطورين إلى أخذ جزء من HTML — ربما تدوينة مدونة، قالب بريد إلكتروني، أو صفحة تم استخراجها — وتحويله إلى Markdown نظيف لتوليد المواقع الثابتة أو خطوط أنابيب التوثيق.  
@@ -60,7 +56,7 @@ url: /ar/python/general/convert-html-to-markdown-python-save-markdown-file-with-
 قبل أن نبدأ، تأكد من وجود ما يلي:
 
 * Python 3.8 أو أحدث مثبت.
-* حزمة `aspose-html` (`pip install aspose-html`) – هذه هي المكتبة التي تقوم بالعمل الفعلي.
+* حزمة `aspose-html` (`pip install aspose-html-net`) – هذه هي المكتبة التي تقوم بالعمل الفعلي.
 * مجلد قابل للكتابة حيث سيُحفظ ملف الـ Markdown الناتج (سنسميه `YOUR_DIRECTORY`).
 
 إذا كان لديك كل ذلك، عظيم—لننتقل إلى الخطوة التالية.
@@ -137,8 +133,6 @@ This is **bold** text.
 هذا هو النتيجة الكلاسيكية لـ **convert html to markdown python** باستخدام Aspose.HTML.
 
 ---
-
-![Diagram showing the flow from HTML input to Markdown output – convert html to markdown python](https://example.com/convert-html-to-markdown-python.png "convert html to markdown python example")
 
 *التوضيح أعلاه يُظهر خط أنابيب التحويل.*
 
@@ -261,8 +255,3 @@ python convert_html_to_markdown.py
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown إلى HTML في Java - التحويل باستخدام Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

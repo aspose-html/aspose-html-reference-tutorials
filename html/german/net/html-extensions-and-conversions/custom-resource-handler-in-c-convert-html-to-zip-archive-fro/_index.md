@@ -26,12 +26,6 @@ title: Benutzerdefinierter Ressourcen‑Handler in C# – HTML aus dem Speicher 
 url: /de/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierter Ressourcen-Handler – HTML in ZIP-Archiv aus dem Speicher konvertieren
 
 Haben Sie jemals einen **custom resource handler** benötigt, um jedes Bild, jede CSS‑Datei oder jedes Skript, das eine HTML‑Seite lädt, zu erfassen und dann alles zu zippen, ohne die Festplatte zu berühren? Sie sind nicht der Einzige. In vielen Web‑Automatisierungs‑ oder E‑Mail‑Template‑Szenarien möchte man die gesamte Seite als ein einziges, portables Paket bündeln und alles lieber im RAM für Geschwindigkeit und Sicherheit behalten.
@@ -266,8 +260,3 @@ Probieren Sie es aus – ersetzen Sie `YOUR_DIRECTORY/input.html` durch eine bel
 ---
 
 *Bereit, das nächste Level zu erreichen?* Als Nächstes erkunden Sie, wie Sie **convert HTML to PDF** mit Aspose.HTML durchführen, oder experimentieren Sie mit der Verschlüsselung des ZIPs für zusätzliche Sicherheit. Der Himmel ist die Grenze, wenn Sie In‑Memory‑Streaming in C# beherrschen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

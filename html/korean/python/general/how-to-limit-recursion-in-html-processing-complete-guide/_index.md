@@ -54,10 +54,6 @@ title: HTML 처리에서 재귀를 제한하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 처리에서 재귀 제한 방법 – 완전 가이드
 
 대용량 HTML 파일을 파싱할 때 **재귀를 제한하는 방법**을 궁금해 본 적 있나요? 스택‑오버플로 오류가 발생했거나 리소스가 계속 다른 리소스를 끌어와 스크립트가 영원히 멈추는 경우가 많습니다. 요컨대, 제어되지 않은 재귀 깊이는 간단한 변환을 악몽으로 만들 수 있습니다.  
@@ -89,7 +85,7 @@ url: /ko/python/general/how-to-limit-recursion-in-html-processing-complete-guide
 | 정리하려는 대형 HTML 파일 (`big_document.html`) | 재귀 제한이 실제로 작동하는 모습을 보여줍니다 |
 | 출력 폴더에 대한 쓰기 권한 | `doc.save(...)`에 필요 |
 
-위 항목 중 하나라도 누락되었다면 `pip install aspose.html`(또는 해당 패키지)으로 라이브러리를 설치하고 진행하세요.
+위 항목 중 하나라도 누락되었다면 `pip install aspose-html-net`(또는 해당 패키지)으로 라이브러리를 설치하고 진행하세요.
 
 ---
 
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

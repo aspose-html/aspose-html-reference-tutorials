@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "CompletableFuture ile java'da javascript nasıl çalıştırılır"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java'da CompletableFuture ile javascript nasıl çalıştırılır
 
@@ -153,7 +150,6 @@ Senkron `evaluate` metodunun yerine `evaluateAsync` çağırıyoruz. Bu, JavaScr
 > **Neden `get()` çağırıyoruz:** Gerçek bir uygulamada muhtemelen başka bir yerde işlemeye devam edersiniz. Burada örneği kendi içinde tutmak için blokluyoruz.
 
 ## Görsel genel bakış
-![JavaScript'i CompletableFuture ile asenkron çalıştırmayı gösteren diyagram](https://example.com/diagram.png "JavaScript'i Çalıştırma – Asenkron Akış")
 
 [JavaScript'i CompletableFuture ile asenkron çalıştırmayı gösteren diyagram](https://example.com/diagram.png "JavaScript'i Çalıştırma – Asenkron Akış")
 
@@ -223,20 +219,12 @@ C: Evet. Değerlendirmeden önce `scriptEngine.put("myObject", javaObject)` kull
 
 ---
 
-**Last updated:** 2026-09-24  
-**Tested with:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-24  
+**Test Edilen Versiyon:** Aspose.HTML for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [JavaScript'i CompletableFuture Kullanarak Asenkron Çalıştırma](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Java'da Betik Çalıştırmayı Etkinleştirme – Tam Aspose HTML Rehberi](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Java'da JavaScript Çalıştırma – Tam Kılavuz](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

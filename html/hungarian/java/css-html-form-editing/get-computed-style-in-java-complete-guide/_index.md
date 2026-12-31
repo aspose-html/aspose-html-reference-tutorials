@@ -25,10 +25,6 @@ title: A számított stílus lekérése Java-ban – Teljes útmutató
 url: /hu/java/css-html-form-editing/get-computed-style-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java‑ban a számított stílus lekérése – Teljes útmutató
 
 Valaha is szükséged volt **get computed style** egy elemre, de nem tudtad, melyik API‑t kell hívni? Nem vagy egyedül – sok Java fejlesztő szembesül ezzel a problémával dinamikus HTML‑lel dolgozva.  
@@ -209,8 +205,3 @@ A következő lépések lehetnek:
 Nyugodtan kísérletezz – cseréld le a selectort, módosítsd a CSS‑t, vagy integráld az eredményt egy nagyobb feldolgozási csővezetékbe. Az API elég rugalmas ahhoz, hogy gyors szkriptekhez vagy teljes körű alkalmazásokhoz egyaránt használható legyen.
 
 Boldog kódolást, és legyenek a stílusaid mindig helyesen számítva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

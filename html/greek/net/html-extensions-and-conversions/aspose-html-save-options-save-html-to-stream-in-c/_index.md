@@ -24,10 +24,6 @@ title: 'Επιλογές αποθήκευσης Aspose HTML: Αποθήκευσ�
 url: /el/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: Αποθήκευση HTML σε Stream σε C#
 
 Χρειάζεστε ποτέ **Aspose HTML Save Options** για να πάρετε ένα παραγόμενο έγγραφο HTML χωρίς να αγγίξετε το σύστημα αρχείων; Δεν είστε οι μόνοι. Σε πολλές εφαρμογές που επικεντρώνονται στο web θέλουμε να κρατάμε τα πάντα στη μνήμη — είτε για μονάδες δοκιμών, αποστολή του markup μέσω δικτύου, είτε απλώς για αποφυγή προσωρινών αρχείων.  
@@ -227,8 +223,3 @@ class Program
 Τι έπεται; Δοκιμάστε να επεκτείνετε τον handler για να καταγράψετε αρχεία CSS, ή να διοχετεύσετε τη συμβολοσειρά απευθείας σε HTTP response για ένα web API. Μπορείτε επίσης να πειραματιστείτε με `PdfSaveOptions` για δημιουργία PDF από το ίδιο έγγραφο στη μνήμη — το Aspose κάνει αυτή τη μετάβαση τριγύρω.
 
 Έχετε ερωτήσεις ή μια ιδιότυπη περίπτωση χρήσης; Αφήστε ένα σχόλιο, και καλή προγραμματιστική! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

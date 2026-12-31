@@ -61,10 +61,6 @@ url: /el/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε το aspose: Προηγμένες Τεχνικές Επέκτασης CSS με Aspose.HTML για Java
 
 ## Εισαγωγή
@@ -95,10 +91,8 @@ Aspose.HTML for Java είναι μια βιβλιοθήκη υψηλής από�
 
 Η κλάση `Configuration` είναι το κεντρικό αντικείμενο του Aspose.HTML που αποθηκεύει ρυθμίσεις απόδοσης όπως η φόρτωση πόρων και η ενσωμάτωση CSS.  
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## Βήμα 1: Ρύθμιση της Configuration
@@ -108,11 +102,9 @@ import com.aspose.html.HTMLDocument;
 
 Η Configuration είναι το κεντρικό αντικείμενο που κρατά τις επιλογές απόδοσης όπως η ενεργοποίηση JavaScript και CSS.  
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## Βήμα 2: Πρόσβαση στην Υπηρεσία User Agent
@@ -122,11 +114,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent είναι η υπηρεσία που ελέγχει τη φόρτωση πόρων και επιτρέπει την ενσωμάτωση προσαρμοσμένων φύλλων στυλ.  
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## Βήμα 3: Ορισμός Προσαρμοσμένου CSS για Περιθώρια Σελίδας
@@ -134,7 +124,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 Η συμβολοσειρά CSS περνάει στο `setUserStyleSheet`, εξασφαλίζοντας ότι οι κανόνες εφαρμόζονται πριν την απόδοση του εγγράφου.  
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -155,18 +144,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## Βήμα 4: Αρχικοποίηση του HTML Document
 **Direct answer:** Δημιουργήστε ένα `HTMLDocument` με ένα απλό απόσπασμα HTML και τη προετοιμασμένη `Configuration`; αυτό συνδέει το προσαρμοσμένο CSS με το περιεχόμενο του εγγράφου.  
 
 `HTMLDocument` αντιπροσωπεύει ένα μοναδικό αρχείο HTML στη μνήμη· αναλύει το markup, εφαρμόζει το ενσωματωμένο φύλλο στυλ και προετοιμάζει το DOM για απόδοση.  
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## Βήμα 5: Ρύθμιση της Συσκευής Εξόδου
@@ -174,11 +160,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 Η συσκευή αφαιρεί την πολυπλοκότητα του μορφότυπου εξόδου, διαχειριζόμενη την σελιδοποίηση, την ενσωμάτωση γραμματοσειρών και την ραστεροποίηση εικόνων αυτόματα.  
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## Βήμα 6: Απόδοση του Εγγράφου
@@ -186,11 +170,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` μεταβιβάζει τις αποδομένες σελίδες απευθείας στη συσκευή, ελαχιστοποιώντας τη χρήση μνήμης και εξασφαλίζοντας γρήγορη δημιουργία ακόμη και για μεγάλα έγγραφα.  
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## Συχνά Προβλήματα και Λύσεις
@@ -223,20 +205,12 @@ A: Όχι, μια μόνο άδεια Aspose.HTML καλύπτει όλες τι
 
 ---
 
-**Last Updated:** 2026-06-04  
-**Tested With:** Aspose.HTML for Java 23.9 (latest at time of writing)  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-04  
+**Δοκιμή με:** Aspose.HTML for Java 23.9 (latest at time of writing)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να Επεξεργαστείτε CSS - Προηγμένη Εξωτερική Επεξεργασία CSS με Aspose.HTML για Java](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [Δημιουργία εγγράφου html java με εσωτερικό CSS χρησιμοποιώντας Aspose.HTML](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [Δημιουργία PDF από HTML – Ορισμός User Style Sheet στο Aspose.HTML για Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

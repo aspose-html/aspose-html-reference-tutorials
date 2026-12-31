@@ -56,10 +56,6 @@ title: كيفية إنشاء مستند HTML وتعديل محتواه في با
 url: /ar/python/general/how-to-create-html-document-and-edit-its-content-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مستند html وتعديل محتواه في Python
 
 إذا كنت بحاجة إلى **create html document** من الصفر وتغيير عناصره برمجياً، يوضح لك هذا الدليل بالضبط كيفية ذلك. سترى سكريبت قصير قابل للتنفيذ ينشئ ملفًا، يختار فقرة باستخدام محدد CSS، يحدّث النص، ويكتب النتيجة مرة أخرى إلى القرص.
@@ -231,8 +227,3 @@ output_path = "/home/user/updated.html"  # Linux/macOS
 - [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة بخطوة](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
 - [كيفية تعديل شجرة مستند HTML في Aspose.HTML للـ Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [حفظ مستند HTML في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

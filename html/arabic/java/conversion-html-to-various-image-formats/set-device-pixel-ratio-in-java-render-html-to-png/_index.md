@@ -22,10 +22,6 @@ title: تعيين نسبة بكسل الجهاز في جافا – تحويل HT
 url: /ar/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نسبة بكسل الجهاز في جافا – تحويل HTML إلى PNG
 
 هل احتجت يوماً إلى **تعيين نسبة بكسل الجهاز** أثناء إنشاء لقطة شاشة لصفحة ويب في جافا؟ ربما تقوم بإنشاء خدمة معاينة للأجهزة المحمولة، أو تريد مجرد صورة مصغرة واضحة تبدو صحيحة على شاشة Retina. أياً كان السبب، فأنت في المكان الصحيح. في هذا الدرس سنستعرض عملية **تحويل html إلى png** بالكامل، وسترى بالضبط كيف **تحفظ صفحة الويب كملف png** باستخدام مكتبة Aspose.HTML.
@@ -206,8 +202,3 @@ public class MobileRenderTutorial {
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال URL بصفحة ديناميكية، جرب قيم مختلفة لـ `devicePixelRatio`، أو دمج هذا المقتطف في نقطة نهاية Spring Boot تُعيد PNG حسب الطلب. السماء هي الحد، ومع الأساسيات التي أُتقنت، ستجد أنه من السهل توسيع هذا الحل.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

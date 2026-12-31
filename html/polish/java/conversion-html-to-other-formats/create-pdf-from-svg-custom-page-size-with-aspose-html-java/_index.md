@@ -23,10 +23,6 @@ title: Utwórz PDF z SVG – Niestandardowy rozmiar strony z Aspose.HTML (Java)
 url: /pl/java/conversion-html-to-other-formats/create-pdf-from-svg-custom-page-size-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z SVG – Niestandardowy rozmiar strony z Aspose.HTML (Java)
 
 Potrzebujesz **tworzyć PDF z SVG** i kontrolować dokładne wymiary każdej strony? W tym przewodniku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który pokazuje **jak konwertować SVG** do PDF przy określaniu *custom PDF page size* i marginesów.  
@@ -159,8 +155,3 @@ Omówiliśmy wszystko, co potrzebujesz, aby **create PDF from SVG** z *custom pd
 Od tego momentu możesz eksperymentować z różnymi rozmiarami stron, osadzać czcionki lub łączyć wiele SVG w dokument wielostronicowy. Elastyczność Aspose.HTML sprawia, że te zadania są dziecinnie proste.
 
 Masz więcej pytań o **how to convert svg** pliki, albo chcesz poznać triki *custom pdf page size* dla układów poziomych? zostaw komentarz i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

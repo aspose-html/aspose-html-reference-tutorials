@@ -22,10 +22,6 @@ title: How to Combine Fonts Programmatically in C# – Step‑by‑Step Guide
 url: /net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Combine Fonts Programmatically in C#
 
 Ever wondered **how to combine fonts** in a single line of C# code? Maybe you’re building a web‑based editor, a PDF generator, or a game UI, and you need text that’s both **bold** *and* *italic* at the same time. The good news is that you don’t have to write a dozen separate calls—just a tiny bitwise trick and you’re set.
@@ -240,8 +236,3 @@ We’ve covered **how to combine fonts** in C# from the ground up: defining a `[
 Now that you know the trick, go ahead and experiment—add underline, strike‑through, or even custom flags for shadow or emboss effects. The pattern scales beautifully, letting you keep your UI code clean and expressive.
 
 If you found this guide helpful, consider sharing it with teammates or starring the repository where you keep your graphics utilities. Happy coding, and may your text always look exactly the way you envision!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

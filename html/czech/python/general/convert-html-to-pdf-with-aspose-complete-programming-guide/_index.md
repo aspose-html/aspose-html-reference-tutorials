@@ -53,10 +53,6 @@ title: Převod HTML do PDF pomocí Aspose – kompletní programovací průvodce
 url: /cs/python/general/convert-html-to-pdf-with-aspose-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF pomocí Aspose – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **převést HTML do PDF** bez ztráty obrázků vložených na stránce? Nejste v tom sami. Ať už vytváříte nástroj pro reportování, generátor faktur nebo jen potřebujete spolehlivý způsob, jak archivovat webový obsah, schopnost převést HTML do čistého PDF a zároveň získat každý obrázek je reálný problém, se kterým se potýká mnoho vývojářů.
@@ -97,7 +93,7 @@ Otevřete terminál (nebo PowerShell) a spusťte:
 ```bash
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Udržujte virtuální prostředí izolované; zabrání to konfliktům verzí, když později přidáte další PDF knihovny.
@@ -299,8 +295,3 @@ Další kroky? Zkuste přidat čísla stránek, vodoznaky nebo ochranu heslem do
 - [Jak převést HTML do PDF v Javě – pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Jak převést HTML do JPEG pomocí Aspose.HTML pro Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Převod HTML do PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

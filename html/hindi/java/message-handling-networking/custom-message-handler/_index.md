@@ -57,10 +57,6 @@ url: /hi/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML के साथ कस्टम हैंडलर जावा कैसे जोड़ें
 
 ## परिचय
@@ -179,9 +175,3 @@ A: आप Aspose समुदाय फ़ोरम पर सपोर्ट �
 - [Aspose.HTML के साथ .NET में URL का उपयोग करके HTML लोड करें](/html/net/html-document-manipulation/load-html-using-url/)
 - [Aspose.HTML के साथ .NET में पर्यावरण कॉन्फ़िगरेशन](/html/net/advanced-features/environment-configuration/)
 - [Aspose.HTML के साथ .NET में स्ट्रीम प्रोवाइडर बनाएं](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

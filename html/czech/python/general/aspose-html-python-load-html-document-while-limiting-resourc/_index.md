@@ -35,10 +35,6 @@ title: 'Aspose HTML Python: načíst HTML dokument při omezení zdrojů'
 url: /cs/python/general/aspose-html-python-load-html-document-while-limiting-resourc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Python: načtení HTML dokumentu při omezení zdrojů
 
 Pokud potřebujete **načíst HTML dokument pomocí Aspose HTML Python**, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte, jak nakonfigurovat knihovnu tak, aby vnořené zdroje přestaly po definované hloubce, což **zabrání nekonečné rekurzi**, když stránka opakovaně odkazuje na sebe.
@@ -58,7 +54,7 @@ Na konci článku budete schopni:
 
 | Požadavek | Jak splnit |
 |-----------|------------|
-| Aspose.HTML for Python package | `pip install aspose-html` |
+| Aspose.HTML for Python package | `pip install aspose-html-net` |
 | Valid license file (optional for evaluation) | Place `Aspose.Total.lic` in your project root or set the license programmatically. |
 | An HTML file to test | Save a simple `input.html` in a folder you can reference, e.g., `./samples/input.html`. |
 | Basic Python knowledge | This tutorial assumes you can run a script from the command line. |
@@ -160,8 +156,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Načíst HTML dokumenty ze souboru v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Načíst HTML dokumenty z URL v Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Načíst HTML dokumenty ze streamu s Aspose.HTML pro Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

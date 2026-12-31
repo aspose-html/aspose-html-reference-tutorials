@@ -26,10 +26,6 @@ title: Πώς να Προσθέσετε Παιδί στο Java DOM – Πλήρ�
 url: /el/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Παιδί σε Java DOM – Πλήρης Οδηγός Aspose.HTML
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε παιδί** κόμβους σε ένα έγγραφο HTML χρησιμοποιώντας Java; Ίσως έχετε κοιτάξει μια στατική σελίδα και σκεφτείτε, “Πρέπει να ενσωματώσω ένα νέο `<div>` χωρίς να ξαναγράψω ολόκληρο το αρχείο.” Λοιπόν, δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από ένα πραγματικό σενάριο όπου **προσθέτουμε στοιχείο div**, τροποποιούμε το περιεχόμενό του με **set inner html**, του δίνουμε μια **set element class**, και ακόμη **αφαιρούμε στοιχείο με id** όταν δεν χρειάζεται πια.
@@ -169,8 +165,6 @@ public class DomManipulationTutorial {
 
 ## Οπτική Επισκόπηση
 
-![παράδειγμα προσθήκης παιδιού](https://example.com/append-child-diagram.png "Διάγραμμα που δείχνει πώς ένα νέο div προστίθεται στο body και αντικαθιστά ένα παλιό στοιχείο"){: alt="παράδειγμα προσθήκης παιδιού"}
-
 Η παραπάνω εικονογράφηση αντιστοιχίζει κάθε τμήμα κώδικα στο τελικό δέντρο DOM, καθιστώντας πιο εύκολο να δείτε πού εισάγονται, αντικαθίστανται ή αφαιρούνται κόμβοι.
 
 ## Συχνές Ερωτήσεις & Ακραίες Περιπτώσεις
@@ -211,8 +205,3 @@ public class DomManipulationTutorial {
 ---
 
 Καλή κωδικοποίηση! Μη διστάσετε να αφήσετε σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα, ή να μοιραστείτε πώς προσαρμόσατε το παράδειγμα στα δικά σας έργα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

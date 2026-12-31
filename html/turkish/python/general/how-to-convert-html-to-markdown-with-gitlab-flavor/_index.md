@@ -55,10 +55,6 @@ title: HTML'yi GitLab tarzı markdown'a nasıl dönüştürürsünüz
 url: /tr/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi GitLab lezzetli markdown'a dönüştürme
 
 HTML'yi **markdown'a dönüştürmeniz** gerekiyorsa, bu kılavuz Aspose.HTML kütüphanesini kullanarak eksiksiz bir Python çözümünü adım adım gösterir. Ayrıca **HTML'den bağlantıları nasıl çıkaracağınızı** ve tek bir adımda **GitLab‑lezzetli markdown** dosyası oluşturmayı da göstereceğiz.
@@ -78,7 +74,7 @@ Başlamadan önce şunların olduğundan emin olun:
 | Gereksinim | Açıklama |
 |------------|----------|
 | Python ≥ 3.8 | Aspose.HTML Python paketinin gerektirdiği sürüm. |
-| `aspose.html` paketi | `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sınıflarını sağlar. `pip install aspose-html` ile kurun. |
+| `aspose.html` paketi | `HTMLDocument`, `MarkdownSaveOptions` ve `Converter` sınıflarını sağlar. `pip install aspose-html-net` ile kurun. |
 | Bir HTML kaynak dosyası (ör. `article.html`) | Dönüştürmek istediğiniz dosya. |
 | Çıktı dizinine yazma izni | Betik `article.md` dosyasını oluşturacak. |
 
@@ -87,7 +83,7 @@ Başlamadan önce şunların olduğundan emin olun:
 ## Aspose.HTML Python paketini kurun
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, Windows, macOS ve Linux için yerel ikili dosyaları içerdiğinden ek sistem kütüphanelerine ihtiyaç duymaz.
@@ -240,17 +236,10 @@ Eğer doğrulama başarısız olursa, `md_options.features` içinde `LINK` ve `P
 
 Artık **HTML'yi markdown'a dönüştürmeyi**, HTML'den bağlantıları çıkarmayı ve **GitLab‑lezzetli markdown** dosyasını kısa bir Python betiğiyle üretmeyi biliyorsunuz. Yaklaşım güvenilir, geçerli herhangi bir HTML kaynağıyla çalışır ve hangi öğelerin dışa aktarılacağını ince ayarlarla kontrol etmenizi sağlar. Betiği toplu dönüşümler, özel biçimlendirme veya dokümantasyon iş akışınıza entegrasyon için özgürce uyarlayın.
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

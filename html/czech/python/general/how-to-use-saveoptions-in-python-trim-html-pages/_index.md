@@ -31,10 +31,6 @@ title: Jak použít SaveOptions v Pythonu – Oříznout HTML stránky
 url: /cs/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat SaveOptions v Pythonu – Oříznutí HTML stránek
 
 Už jste se někdy zamýšleli **jak použít SaveOptions** ke zmenšení obrovského HTML souboru, aniž byste něco rozbili? Nejste v tom jediní. Když načtete stránku, která obsahuje desítky vnořených zdrojů – například CSS, JS nebo dokonce další HTML úryvky – může výstup nekontrolovatelně narůst.  
@@ -194,8 +190,6 @@ Spusťte skript, nasměrujte `INPUT` na libovolný komplexní HTML soubor a zís
 
 Níže je rychlý diagram, který ilustruje tok – od načtení dokumentu, přes zpracování zdrojů, až po uložení oříznutého výsledku.
 
-![příklad jak použít saveoptions](https://example.com/placeholder.png "Diagram ukazující, jak použít SaveOptions k oříznutí HTML stránek")
-
 *Alt text:* **příklad jak použít saveoptions** – ukazuje tříkrokový proces načítání, konfigurace a ukládání HTML dokumentu.
 
 ---
@@ -234,8 +228,3 @@ Vyzkoušejte to, experimentujte s různými hodnotami `max_handling_depth` a nec
 - [Jak uložit HTML v C# – Kompletní průvodce s vlastním správcem zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Jak renderovat HTML jako PNG – Kompletní průvodce v C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

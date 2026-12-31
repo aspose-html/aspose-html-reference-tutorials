@@ -26,10 +26,6 @@ title: Niestandardowy obsługiwacz zasobów w Aspose HTML – Przewodnik zapis
 url: /pl/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy Obsługujący Zasoby – Przechwytywanie Wyjścia HTML przy użyciu Aspose HTML
 
 Zdarzyło Ci się potrzebować **niestandardowego obsługującego zasoby**, aby przechwycić każdy plik, który Aspose HTML zapisuje podczas konwersji? Być może chciałeś przekierować HTML, obrazy lub CSS bezpośrednio do pamięci zamiast na dysk. To bardzo częsty scenariusz, gdy budujesz usługę web‑ową, która musi pozostać bezstanowa lub gdy po prostu chcesz **zapisać HTML do strumienia** w celu dalszego przetwarzania.
@@ -268,8 +264,3 @@ Następnie możesz zbadać:
 - **Strumieniowanie bezpośrednio do odpowiedzi HTTP** w ASP.NET Core w celu natychmiastowego pobrania.
 
 Spróbuj ich, a zobaczysz, jak potężny może być dopasowany **niestandardowy obsługujący zasoby** w rzeczywistych scenariuszach. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

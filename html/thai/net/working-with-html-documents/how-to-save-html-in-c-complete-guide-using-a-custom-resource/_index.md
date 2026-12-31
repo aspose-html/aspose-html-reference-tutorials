@@ -22,10 +22,6 @@ title: วิธีบันทึก HTML ใน C# – คู่มือค�
 url: /th/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML ใน C# – คู่มือฉบับสมบูรณ์โดยใช้ Custom Resource Handler
 
 เคยสงสัย **วิธีบันทึก HTML** โดยไม่ต้องสัมผัสระบบไฟล์หรือไม่? บางทีคุณอาจกำลังสร้างบริการคลาวด์‑เนทีฟที่ต้องสร้างหน้า HTML แบบไดนามิก, บีบอัดเป็น ZIP, หรือส่งกลับไปยังไคลเอนต์โดยตรง ในกรณีนั้น การทำงานแบบเก็บในหน่วยความจำเท่านั้นเป็นสิ่งที่คุณต้องการ  
@@ -253,8 +249,3 @@ class Program
 - การสตรีมผลลัพธ์โดยตรงไปยัง HTTP response ใน ASP.NET Core
 
 ลองใช้, ปรับแต่ง handler ให้ตรงกับความต้องการของคุณ, แล้วให้ “เวทมนตร์ในหน่วยความจำ” ทำให้กระบวนการประมวลผล HTML ของคุณง่ายขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

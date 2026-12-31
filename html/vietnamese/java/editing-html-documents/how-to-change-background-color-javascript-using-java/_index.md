@@ -37,10 +37,6 @@ title: Cách thay đổi màu nền JavaScript bằng Java
 url: /vi/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi màu nền javascript bằng Java
 
 Nếu bạn cần **change background color javascript** trong một tệp HTML hiện có, bạn có thể thực hiện hoàn toàn bằng Java mà không cần mở trình duyệt. Hướng dẫn này cho bạn cách **load html in java**, thực thi một đoạn JavaScript nhỏ, và sau đó **modify html with java** để nền của trang được cập nhật.  
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lấy Computed Style Java – Trích xuất màu nền từ HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [Cách tải HTML, đặt DPI thiết bị & đọc màu nền](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Tạo HTML từ JavaScript trong Java – Hướng dẫn chi tiết từng bước](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java'da XPath Nasıl Kullanılır – HTML Okuma ve Metin Çıkarma
 url: /tr/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da XPath Kullanımı – HTML Okuma ve Metin Çıkarma
 
 Java'da bir HTML dosyasını okumanız gerektiğinde **xpath nasıl kullanılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir web‑tarafından oluşturulan sayfadan başlıkları, başlık etiketlerini veya başka herhangi bir düğümü çekmeye çalışırken aynı engelle karşılaşıyor. İyi haber? Birkaç satır kodla DOM'u tarayıcıda yaptığınız gibi sorgulayabilir ve ihtiyacınız olan metni alabilirsiniz.
@@ -189,8 +185,3 @@ Java'da bir HTML dosyasını okumak, bir öğeyi seçmek ve metnini çıkarmak i
 Sonraki adımda, daha karmaşık sorgular için **xpath select element java**'yı keşfedebilir veya bu yaklaşımı **java extract element text** ile birden çok düğümden birleştirerek mini‑crawler oluşturabilirsiniz. Olasılıklar sonsuzdur ve az önce yazdığınız kod güvenilir bir yapı taşı olacaktır.  
 
 Nitelikleri, ad alanlarını veya performans ayarlarını ele alma konusunda sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

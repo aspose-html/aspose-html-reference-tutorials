@@ -55,10 +55,6 @@ title: Εξαγωγή Τίτλου Σελίδας με Java – Πλήρης Ο�
 url: /el/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Τίτλου Σελίδας με Java – Πλήρης Οδηγός Χρήσης Aspose.HTML
 
 Έχετε χρειαστεί ποτέ να **εξάγετε τον τίτλο της σελίδας** από έναν απομακρυσμένο ιστότοπο αλλά δεν θέλετε η εφαρμογή σας να κατεβάζει κάθε τυχαίο αρχείο CSS, script ή εικόνα; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αυτοματοποίησης—σκεφτείτε ελέγχους SEO ή παρακολούθηση περιεχομένου—μας ενδιαφέρει μόνο τα μεταδεδομένα μιας σελίδας, όχι η πλήρης οπτική απόδοση.  
@@ -242,8 +238,3 @@ String description = doc.querySelector("meta[name='description']").getAttribute(
 - [Φόρτωση Εγγράφων HTML από URL στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Διαχείριση Συμβάντων Φόρτωσης Εγγράφου στο Aspose.HTML για Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Δημιουργία sandbox για HTML σε Java – Οδηγός Βήμα‑Βήμα](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

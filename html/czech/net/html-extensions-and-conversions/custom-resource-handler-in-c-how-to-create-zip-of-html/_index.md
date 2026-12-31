@@ -59,10 +59,6 @@ title: Vlastní obsluha zdrojů v C# – Jak vytvořit ZIP z HTML
 url: /cs/net/html-extensions-and-conversions/custom-resource-handler-in-c-how-to-create-zip-of-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní manipulátor zdrojů v C# – Jak vytvořit ZIP soubor z HTML
 
 Už jste se někdy zamýšleli, jak vytvořit **custom resource handler**, který převádí HTML dokument do úhledného ZIP souboru? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když potřebují zabalit HTML stránku spolu s jejími CSS, obrázky a skripty pro offline použití. Dobrá zpráva? S Aspose.HTML to můžete udělat během několika řádků C# kódu – a získáte plnou kontrolu nad tím, kam se každý zdroj uloží.
@@ -303,8 +299,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit HTML v C# – Kompletní průvodce s použitím vlastního manipulátoru zdrojů](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Vytvořit HTML ze stringu v C# – Průvodce vlastním manipulátorem zdrojů](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Jak zkomprimovat HTML v C# – Uložit HTML do ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

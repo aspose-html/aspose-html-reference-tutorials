@@ -54,10 +54,6 @@ title: Abilita l'esecuzione di JavaScript in Aspose – Guida completa Java
 url: /it/java/advanced-usage/enable-javascript-execution-aspose-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilitare l'Esecuzione di JavaScript Aspose – Guida Completa per Java
 
 Abilitare l'esecuzione di JavaScript in Aspose è spesso il pezzo mancante quando devi renderizzare HTML dinamico in un ambiente Java. Hai difficoltà a far girare gli script lato client all'interno di **Aspose HTML for Java**? Non sei solo: molti sviluppatori incontrano questo ostacolo quando migrano flussi di lavoro web‑centrici verso servizi backend. In questo tutorial configureremo una **sandbox JavaScript**, caricheremo una pagina dinamica e estrarremo il markup finale dall'`HTMLDocument`. Alla fine avrai un esempio solido, eseguibile, che potrai inserire in qualsiasi progetto Maven o Gradle.
@@ -225,8 +221,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
 - [HTML5 och Canvas Rendering med Aspose.HTML för Java](/html/swedish/java/html5-canvas-rendering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

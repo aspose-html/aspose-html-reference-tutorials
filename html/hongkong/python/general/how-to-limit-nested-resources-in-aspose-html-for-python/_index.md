@@ -26,7 +26,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -48,10 +48,6 @@ title: 如何在 Aspose.HTML for Python 中限制嵌套資源
 url: /zh-hant/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Python 中限制嵌套資源
 
 如果您需要在使用 Aspose.HTML 載入 HTML 文件時 **限制嵌套資源**，本指南將向您展示具體做法。控制資源處理的深度同時也 **防止無限遞迴**，當頁面透過 CSS、腳本或圖片自我引用時。
@@ -68,7 +64,7 @@ url: /zh-hant/python/general/how-to-limit-nested-resources-in-aspose-html-for-py
 ### 先決條件
 
 * Python 3.8 或更新版本。
-* 已安裝 Aspose.HTML for Python（`pip install aspose-html`）。
+* 已安裝 Aspose.HTML for Python（`pip install aspose-html-net`）。
 * 本機 HTML 檔案，包含多層級的連結資源（例如 CSS → @import → 更多 CSS）。
 
 ---
@@ -231,8 +227,3 @@ options.resource_handling_event_handler = lambda sender, args: \
 - [Aspose HTML 自訂資源處理程式 – 儲存至串流指南](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [如何為 JavaScript 建立沙箱 – 完整 Aspose.HTML 指南](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [使用 Aspose.HTML 將 HTML 轉換為 PDF – 步驟說明指南](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

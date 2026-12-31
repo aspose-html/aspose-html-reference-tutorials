@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Cách chạy javascript trong java với CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách chạy javascript trong java với CompletableFuture
 
@@ -153,7 +150,6 @@ Bây giờ chúng ta gắn một callback với `thenAccept` để in kết qu�
 > **Tại sao chúng ta gọi `get()`:** Trong một ứng dụng thực tế, bạn có thể tiếp tục xử lý ở nơi khác. Ở đây chúng ta chặn để giữ ví dụ tự chứa.
 
 ## Tổng quan trực quan
-![Sơ đồ cho thấy cách chạy JavaScript bất đồng bộ với CompletableFuture](https://example.com/diagram.png "Cách chạy JavaScript – Luồng bất đồng bộ")
 
 [Sơ đồ cho thấy cách chạy JavaScript bất đồng bộ với CompletableFuture](https://example.com/diagram.png "Cách chạy JavaScript – Luồng bất đồng bộ")
 
@@ -230,10 +226,3 @@ A: Có. Sử dụng `scriptEngine.put("myObject", javaObject)` trước khi đá
 - [Cách chạy Javascript bất đồng bộ bằng Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Kích hoạt thực thi script trong Java – Hướng dẫn đầy đủ Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Thực thi Javascript trong Java – Hướng dẫn đầy đủ về chạy Js từ](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

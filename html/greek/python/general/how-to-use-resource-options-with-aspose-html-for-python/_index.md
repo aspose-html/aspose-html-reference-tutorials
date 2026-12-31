@@ -67,10 +67,6 @@ title: Πώς να χρησιμοποιήσετε τις επιλογές πόρ
 url: /el/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε επιλογές πόρων με Aspose.HTML για Python
 
 Αν αναρωτιέστε **πώς να χρησιμοποιήσετε πόρους** με Aspose.HTML για Python, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα μάθετε πώς να ρυθμίσετε το `ResourceHandlingOptions`, να περιορίσετε το μέγιστο βάθος διαχείρισης και να φορτώσετε μια μεγάλη σελίδα HTML χωρίς να εξαντλήσετε τη μνήμη.
@@ -87,7 +83,7 @@ url: /el/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## Προαπαιτούμενα
 
 * Εγκατεστημένο Python 3.8 ή νεότερο.
-* Πακέτο Aspose.HTML για Python (`aspose-html`) εγκατεστημένο (`pip install aspose-html`).
+* Πακέτο Aspose.HTML για Python (`aspose-html`) εγκατεστημένο (`pip install aspose-html-net`).
 * Ένα δείγμα αρχείου HTML (π.χ., `bigpage.html`) που περιέχει ένθετους πόρους.
 * Βασική εξοικείωση με τη σύνταξη της Python και τον αντικειμενοστραφή προγραμματισμό.
 
@@ -243,8 +239,3 @@ Document title: Sample Big Page
 - [Πώς να αποθηκεύσετε HTML σε C# – Πλήρης οδηγός με χρήση προσαρμοσμένου διαχειριστή πόρων](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Πώς να προσθέσετε διαχειριστή με Aspose.HTML για Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Διαχείριση δεδομένων και ροών σε Aspose.HTML για Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

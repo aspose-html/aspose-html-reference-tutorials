@@ -20,10 +20,6 @@ title: Cách lưu HTML bằng Aspose.Html – Hướng dẫn từng bước
 url: /vi/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu HTML với Aspose.Html – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách lưu html** từ một ứng dụng C# mà không làm rối mình chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo một trang một cách nhanh chóng — có thể là hoá đơn, báo cáo, hoặc mẫu email động — và sau đó ghi trang đó ra đĩa. Tin tốt là Aspose.Html làm cho toàn bộ quá trình trở nên bất ngờ dễ dàng.
@@ -217,10 +213,3 @@ Chúng tôi đã trình bày **cách lưu html** bằng Aspose.Html, bắt đầ
 Sẵn sàng thử nghiệm? Hãy thay đổi markup để bao gồm một khối CSS, hoặc chỉnh sửa trình xử lý để ghi tài nguyên vào một thư mục con tên `assets`. Tính linh hoạt của Aspose.Html cho phép bạn áp dụng cùng một logic cốt lõi cho mọi thứ từ mẫu email đến trình tạo báo cáo đầy đủ.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy nhấn thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các biến thể của bạn. Chúc lập trình vui vẻ!
-
-![Sơ đồ mô tả luồng từ chuỗi HTML → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (cách lưu html)](image-placeholder.png "sơ đồ luồng cách lưu html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

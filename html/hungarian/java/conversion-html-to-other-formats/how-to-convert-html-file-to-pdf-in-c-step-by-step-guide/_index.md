@@ -57,10 +57,6 @@ title: Hogyan konvertáljunk HTML fájlt PDF-re C#-ban – Lépésről‑lépés
 url: /hu/java/conversion-html-to-other-formats/how-to-convert-html-file-to-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk HTML fájlt PDF-re C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan konvertáljunk HTML fájlt PDF-re** C#‑ban anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár jelentéskészítő, számlagenerátor vagy statikus weboldal exportáló programot építesz, a HTML átalakítása egy kifinomult PDF‑re gyakori követelmény.
@@ -301,7 +297,7 @@ class Program
                 PreserveHyperlinks = true,
                 RenderPrintMedia = true,
                 BaseUri = new Uri(sourceFolder + Path.DirectorySeparatorChar),
-
+```
 
 ## Mit érdemes következőként megtanulni?
 
@@ -310,8 +306,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [EPUB konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [SVG konvertálása PDF‑re .NET‑ben az Aspose.HTML segítségével](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

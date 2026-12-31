@@ -56,10 +56,6 @@ title: Wie man den berechneten Stil in Java abruft – Vollständiger Programmie
 url: /de/java/css-html-form-editing/how-to-get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Computed Style Java abruft – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **how to get computed style java** für ein Element in einer HTML‑Datei zu erhalten? Sie sind nicht der Einzige. Egal, ob Sie einen Web‑Scraper, ein Testwerkzeug bauen oder einfach CSS zur Laufzeit überprüfen müssen, das Auslesen des berechneten Stils aus Java kann sich anfühlen, als würde man nach einer Nadel im Heuhaufen suchen.  
@@ -294,8 +290,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man CSS hinzufügt – Inline‑CSS zu HTML‑Dokumenten in Aspose.HTML für Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Wie man CSS bearbeitet – Fortgeschrittene externe CSS‑Bearbeitung mit Aspose.HTML für Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [HTML‑Dokument java mit internem CSS erstellen mit Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

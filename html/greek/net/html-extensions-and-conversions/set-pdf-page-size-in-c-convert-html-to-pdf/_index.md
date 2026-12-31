@@ -24,10 +24,6 @@ title: Ορισμός μεγέθους σελίδας PDF σε C# – Μετατ
 url: /el/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Μεγέθους Σελίδας PDF σε C# – Μετατροπή HTML σε PDF
 
 Έχετε ποτέ χρειαστεί να **ορίσετε το μέγεθος σελίδας PDF** ενώ *μετατρέπετε HTML σε PDF* και αναρωτηθήκατε γιατί το αποτέλεσμα φαίνεται εκτός κέντρου; Δεν είστε μόνοι. Σε αυτό το tutorial θα σας δείξουμε ακριβώς πώς να **ορίσετε το μέγεθος σελίδας PDF** χρησιμοποιώντας το Aspose.HTML, να αποθηκεύσετε HTML ως PDF, και ακόμη να δημιουργήσετε ένα PDF A4 με καθαρή υποδείξη κειμένου.
@@ -190,8 +186,3 @@ ConvertHtmlToPdf(
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε τις διαστάσεις A4 με ένα προσαρμοσμένο μέγεθος απόδειξης, πειραματιστείτε με διαφορετικές `TextOptions` (όπως `FontEmbeddingMode`), ή συνδέστε πολλά τμήματα HTML σε ένα πολυ-σελίδες PDF. Η βιβλιοθήκη είναι ευέλικτη — οπότε νιώστε ελεύθεροι να προωθήσετε τα όρια.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του αστέρι στο GitHub, μοιραστείτε τον με συναδέλφους, ή αφήστε ένα σχόλιο με τις δικές σας συμβουλές. Καλή προγραμματιστική δουλειά και απολαύστε τα τέλεια‑μεγέθη PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose HTML إلى PDF في Java – إضافة هوامش الصفحة �
 url: /ar/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-add-page-margins-pdf-a-2b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose html to pdf في Java – إضافة هوامش الصفحة & PDF/A‑2b
 
 هل احتجت يومًا إلى **aspose html to pdf** ولكن أيضًا كان عليك ضمان توافق PDF/A‑2b من الدرجة الأرشيفية وهوامش موحدة؟ لست وحدك. العديد من المطورين يواجهون هذه العقبة بالضبط عند تحويل محتوى الويب إلى ملفات PDF مستقرة على المدى الطويل.
@@ -186,15 +182,8 @@ public class ConvertHtmlToPdfA {
 
 كل من هذه يبني على الأساس الذي وضعناه، مما يتيح لك تقديم مستندات قوية ومتوافقة مع المعايير من أي تطبيق Java.
 
-![مثال تحويل aspose html إلى pdf](https://example.com/images/aspose-html-to-pdf.png "مثال تحويل aspose html إلى pdf")
-
 *اللقطة أعلاه تُظهر ملف PDF/A‑2b نموذجي تم إنشاؤه من مصدر HTML، مع هوامش 20 pt.*
 
 ### الخلاصة
 
 لقد استعرضنا حلًا كاملًا ومستقلاً لـ **aspose html to pdf** في Java، يغطي **add page margins pdf**، **set pdf page margins**، و **convert html to pdfa**. لديك الآن فئة قابلة للتنفيذ، وفهم واضح لماذا كل إعداد مهم، ومجموعة من نصائح الممارسات الأفضل للحفاظ على شفرتك
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Java에서 계산된 스타일 가져오기 – 전체 Aspose.HTML 예제
 url: /ko/java/css-html-form-editing/how-to-get-computed-style-in-java-full-aspose-html-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Computed Style 가져오는 방법 – 전체 Aspose.HTML 예제
 
 서버 측에서 HTML을 파싱할 때 요소의 **computed style**을 가져오는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—많은 Java 개발자들이 최종 브라우저가 계산한 CSS 값(예: 화면에 표시되는 정확한 `color`)이 필요할 때 이 문제에 부딪힙니다.  
@@ -191,8 +187,3 @@ Java 11 이상을 사용하고 있는지 확인하세요; 오래된 JDK는 호
 * **DOM traversal** 메서드(`children`, `parentElement`)를 탐색하여 더 복잡한 쿼리를 수행하세요.  
 
 질문이 있거나 해결하기 어려운 스타일시트가 있나요? 아래에 댓글을 남겨 주세요—코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

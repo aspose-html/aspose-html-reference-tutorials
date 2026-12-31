@@ -31,10 +31,6 @@ title: PythonでSVGドキュメントを作成し、画像としてエクスポ�
 url: /ja/python/general/how-to-create-svg-document-and-export-it-as-an-image-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGドキュメントを作成し画像としてエクスポートする方法
 
 プログラムで **SVGドキュメントを作成** したい場合、このチュートリアルで Python を使った具体的な手順を示します。シンプルな円を描画し、SVG をファイルに保存し、どこにでも埋め込めるエクスポート可能な SVG 画像を生成する完全なスクリプトをご覧いただけます。
@@ -205,8 +201,3 @@ Python で **SVGドキュメントを作成** し、**SVGをファイルに保�
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

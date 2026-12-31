@@ -63,10 +63,6 @@ title: Jak ograniczyć zagnieżdżone zasoby podczas przetwarzania HTML przy uż
 url: /pl/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ograniczyć zagnieżdżone zasoby podczas przetwarzania HTML przy użyciu Aspose.HTML dla Pythona
 
 Jeśli potrzebujesz **ograniczyć zagnieżdżone zasoby** podczas renderowania lub konwertowania HTML, ten przewodnik pokaże Ci dokładne kroki konfiguracyjne Aspose.HTML dla Pythona. Kontrolowanie głębokości obsługi zasobów zapobiega niekontrolowanej rekurencji, gdy strona zawiera wiele warstw odwołań do CSS, JavaScript lub obrazów.
@@ -99,7 +95,7 @@ Poniżej znajduje się kompletny, gotowy do uruchomienia przykład, który demon
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -239,8 +235,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

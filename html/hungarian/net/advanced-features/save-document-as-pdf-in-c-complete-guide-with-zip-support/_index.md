@@ -24,10 +24,6 @@ title: Dokumentum mentése PDF‑ként C#‑ban – Teljes útmutató ZIP támog
 url: /hu/net/advanced-features/save-document-as-pdf-in-c-complete-guide-with-zip-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # dokumentum mentése pdf‑ként C#‑ban – Teljes útmutató ZIP támogatással
 
 Valaha szükséged volt már **dokumentum mentése pdf‑ként** egy C# alkalmazásból, de nem tudtad, mely osztályokat kell összekapcsolni? Nem vagy egyedül – a fejlesztők gyakran kérdezik, hogyan lehet a memóriában lévő adatot megfelelő PDF‑fájlba alakítani, és néha közvetlenül egy ZIP‑archívumba helyezni.
@@ -298,8 +294,3 @@ namespace PdfZipDemo
 **Várt eredmény:**  
 - `output.pdf` egyetlen oldalt tartalmaz a köszöntő szöveggel.  
 - `output.zip` tartalmazza a `Report.pdf`‑t, amely ugyanazt a köszöntőt mutatja, de
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

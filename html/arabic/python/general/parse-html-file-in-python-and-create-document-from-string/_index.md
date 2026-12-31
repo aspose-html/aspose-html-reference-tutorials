@@ -54,10 +54,6 @@ title: تحليل ملف HTML في بايثون وإنشاء مستند من س�
 url: /ar/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل ملف HTML في بايثون وإنشاء مستند من سلسلة
 
 إذا كنت بحاجة إلى **parse HTML file in Python**، فإن هذا الدليل يوضح لك بالضبط كيفية قراءة ملف HTML محلي، تحميل مستند HTML من ملف، وكذلك **create HTML document from string**. سواءً كنت تقوم باستخلاص البيانات، اختبار القوالب، أو توليد محتوى ديناميكي، فإن الخطوات أدناه توفر لك حلاً كاملاً قابلاً للتنفيذ.
@@ -267,7 +263,7 @@ def main():
     # Create from a raw string
     html_str = "<html><head><title>Hello</title></head><body><h1>Hello</h1></body></html>"
     string_doc = HTMLDocument(html
-
+```
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
@@ -276,8 +272,3 @@ def main():
 - [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [إنشاء مستند HTML باستخدام Aspose.HTML – دليل خطوة‑بخطوة](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

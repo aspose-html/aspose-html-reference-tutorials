@@ -33,10 +33,10 @@ schemas:
   - answer: Yes, but it’s unnecessary. The first successful call registers the license
       globally; subsequent calls simply overwrite the existing registration.
     question: Can I use `set_license` multiple times in the same process?
-  - answer: 'Include the license file in the deployment package and reference it with
+  - answer: Include the license file in the deployment package and reference it with
       an absolute path derived from the function’s temporary directory (`/tmp` on
       Lambda). Ensure the runtime has write permissions if you extract the file at
-      startup. ## Next steps Now that you’ve mastered the **set_license method a'
+      startup.
     question: What if I’m deploying to Azure Functions or AWS Lambda?
   type: FAQPage
 tags:
@@ -46,10 +46,6 @@ tags:
 title: set_license मेथड aspose html – Python में Aspose.HTML को कैसे सक्रिय करें
 url: /hi/python/general/set-license-method-aspose-html-how-to-activate-aspose-html-i/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # set_license method aspose html – Python में Aspose.HTML को सक्रिय करें
 
@@ -82,7 +78,7 @@ brew install --cask dotnet-sdk   # macOS
 sudo apt-get install dotnet-sdk-6.0   # Ubuntu
 
 # Install the Python wrapper
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Why this step?* रैपर को .NET रनटाइम की जरूरत होती है; इसके बिना `License` क्लास को इंस्टैंशिएट नहीं किया जा सकता, और आपको `PlatformNotSupportedException` मिलेगा।
@@ -244,7 +240,6 @@ A: लाइसेंस फ़ाइल को डिप्लॉयमें�
 
 *अब आप जानते हैं कि set_license method aspose html को सही तरीके से कैसे कॉल करें, प्रत्येक चरण क्यों महत्वपूर्ण है, और सामान्य त्रुटियों को कैसे संभालें। इस ज्ञान को किसी भी Aspose.HTML‑संचालित Python प्रोजेक्ट में लागू करें और पूरी, बिना प्रतिबंध वाली कार्यक्षमता का आनंद लें।*
 
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -252,8 +247,3 @@ A: लाइसेंस फ़ाइल को डिप्लॉयमें�
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Tutorial dan Contoh Lengkap Aspose.HTML untuk .NET](/html/indonesian/net/)
 - [Tutorial completi ed esempi di Aspose.HTML per .NET](/html/italian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

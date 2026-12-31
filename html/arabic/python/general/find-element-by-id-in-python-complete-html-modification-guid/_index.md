@@ -46,10 +46,6 @@ title: العثور على العنصر بالمعرف في بايثون – د�
 url: /ar/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # find element by id in Python – دليل تعديل HTML كامل
 
 هل احتجت يومًا إلى **find element by id** في ملف HTML وتحديث عنوان الصفحة فورًا؟ لست وحدك. سواء كنت تقوم بأتمتة ترحيل موقع ثابت أو تعديل قالب قبل النشر، فإن القدرة على **change html title** برمجيًا توفر ساعات من النسخ واللصق اليدوي.
@@ -251,8 +247,6 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 
 هل لديك تعديل ترغب بمشاركته؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!  
 
-![سكريبت بايثون يجد عنصرًا بواسطة المعرف ويغير عنوان HTML](https://example.com/images/find-element-by-id.png "سكريبت بايثون يجد عنصرًا بواسطة المعرف ويغير عنوان HTML")
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -260,8 +254,3 @@ element = soup.find(class_="my-class")   # note the trailing underscore
 - [تحميل مستندات HTML من ملف في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [حفظ مستند HTML إلى ملف في Aspose.HTML للـ Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [تحميل ملفات متقدم لمستندات HTML في Aspose.HTML للـ Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

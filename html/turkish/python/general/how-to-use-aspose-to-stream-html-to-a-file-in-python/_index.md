@@ -49,10 +49,6 @@ title: Python'da Aspose kullanarak HTML'yi bir dosyaya akıtma
 url: /tr/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose'u Python'da HTML'yi bir dosyaya akış olarak kullanma
 
 Büyük HTML dosyalarıyla çalışırken **aspose nasıl kullanılır** sorusuna yanıt olarak, çıktıyı akış olarak işlemek en bellek‑verimli yaklaşımdır. Bu öğreticide HTML'yi bir dosyaya akış olarak nasıl kaydedeceğinizi, HTML akışını kaydedilmiş bir belgeye nasıl dönüştüreceğinizi ve tüm işaretlemenin RAM'e yüklenmesinden nasıl kaçınacağınızı göreceksiniz.
@@ -89,7 +85,7 @@ Her adım, aşağıdaki bölümlerde ayrıntılı olarak açıklanmıştır.
 Terminalinizde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket, ihtiyacınız olan `HTMLDocument` ve `SaveOptions` sınıflarını içerir. Kurulumdan sonra sürümü şu komutla doğrulayabilirsiniz:
@@ -196,8 +192,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose HTML for Python’da Akışı Nasıl Etkinleştirirsiniz – Tam Kılavuz](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [Aspose.HTML (Python) içinde SaveOptions Nasıl Kullanılır](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [Aspose.HTML Python’da Lisans Nasıl Yüklenir – Tam Adım‑Adım Kılavuz](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

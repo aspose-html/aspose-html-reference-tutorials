@@ -22,10 +22,6 @@ title: C#에서 HTML을 PDF로 만들기 – 전체 단계별 가이드
 url: /ko/net/html-extensions-and-conversions/create-pdf-from-html-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PDF로 만들기 – 전체 단계별 가이드
 
 C#에서 **HTML을 PDF로 만들** 필요가 있나요? 당신만 그런 것이 아닙니다—동적 웹 페이지를 인쇄 가능한 청구서, 보고서 또는 전자책으로 변환해야 할 때 많은 개발자들이 이 문제에 직면합니다. 좋은 소식은 Aspose.HTML을 사용하면 **HTML을 PDF로 변환**을 몇 줄의 코드만으로 할 수 있으며, 렌더링 옵션을 완전히 제어하면서 **HTML을 PDF로 저장**하는 방법도 배울 수 있습니다.
@@ -149,8 +145,6 @@ dotnet run
 
 모든 설정이 올바르게 연결되었다면 콘솔에 확인 메시지가 표시되고, 동일한 폴더에 새 **output.pdf** 파일이 생성됩니다.
 
-![Create PDF from HTML example](https://example.com/create-pdf-from-html.png "Create PDF from HTML in C#")
-
 *이미지 대체 텍스트: "create pdf from html example screenshot showing output.pdf file"*  
 
 > **Watch out:** `FileNotFoundException`이 발생하면 경로 구분자(`\` vs `/`)와 **YOUR_DIRECTORY**가 실제로 존재하는지 다시 확인하세요. 작업 디렉터리가 프로젝트 루트가 아닐 때 상대 경로는 까다로울 수 있습니다.
@@ -239,8 +233,3 @@ Aspose는 이러한 폰트를 PDF에 임베드하여, 어떤 머신에서 열어
 이 모든 기능은 지금까지 다진 기반 위에 쌓이므로, 어떤 PDF 생성 과제도 자신 있게 해결할 수 있을 것입니다.
 
 행복한 코딩 되시고, PDF가 언제나 의도한 대로 정확히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

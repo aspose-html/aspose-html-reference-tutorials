@@ -31,10 +31,6 @@ title: Cómo usar SaveOptions en Python – Recortar páginas HTML
 url: /es/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar SaveOptions en Python – Recortar páginas HTML
 
 ¿Alguna vez te has preguntado **cómo usar SaveOptions** para reducir un archivo HTML enorme sin romper nada? No eres el único. Cuando incluyes una página que contiene docenas de recursos anidados —piense en CSS, JS o incluso otros fragmentos HTML— tu salida puede crecer sin control.  
@@ -194,8 +190,6 @@ Ejecuta el script, apunta `INPUT` a cualquier archivo HTML complejo y obtendrás
 
 A continuación tienes un diagrama rápido que ilustra el flujo — desde cargar el documento, pasando por el manejo de recursos, hasta guardar el resultado recortado.
 
-![how to use saveoptions example](https://example.com/placeholder.png "Diagram showing how to use SaveOptions to trim HTML pages")
-
 *Texto alternativo:* **ejemplo de cómo usar saveoptions** – muestra el proceso de tres pasos de cargar, configurar y guardar un documento HTML.
 
 ---
@@ -234,8 +228,3 @@ Pruébalo, experimenta con diferentes valores de `max_handling_depth` y deja que
 - [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Cómo comprimir HTML en C# – Guardar HTML en Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

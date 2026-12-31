@@ -51,10 +51,6 @@ url: /hi/java/advanced-usage/css-extensions-adding-title-page-number/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PDF Java में परिवर्तित करने का तरीका: Aspose.HTML के साथ पेज मार्जिन सेट करें
 
 इस ट्यूटोरियल में आप Aspose.HTML for Java का उपयोग करके **HTML को PDF Java**‑स्टाइल में कैसे बदलें, साथ ही कस्टम पेज मार्जिन सेट करना, पेज नंबर डालना, और दस्तावेज़ शीर्षक जोड़ना सीखेंगे। हम स्पष्ट, चरण‑दर‑चरण मार्गदर्शन प्रदान करेंगे जिसे आप अपने प्रोजेक्ट में कॉपी कर सकते हैं, ताकि आप कुछ ही मिनटों में HTML से सीधे प्रोफेशनल‑लुकिंग PDFs बना सकें।
@@ -201,15 +197,8 @@ try {
 **परीक्षण किया गया:** Aspose.HTML for Java 23.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.HTML Java के साथ पेज नंबर जोड़ें – उन्नत उपयोग](/html/java/advanced-usage/)
 - [Aspose.HTML for Java के साथ PDF पेज आकार समायोजित करें](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [HTML को PDF Java में कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

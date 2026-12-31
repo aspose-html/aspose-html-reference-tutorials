@@ -52,10 +52,6 @@ title: Hogyan menthetjük el a HTML-t Markdown formátumban az Aspose.HTML for P
 url: /hu/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a HTML-t Markdown formátumban az Aspose.HTML for Python segítségével
 
 Ha **HTML-t szeretne Markdown‑ként menteni** egy Python projektben, ez az útmutató végigvezeti a teljes folyamaton. A tutorial végére képes lesz **HTML‑t Markdown‑ra konvertálni** az Aspose.HTML könyvtár segítségével anélkül, hogy elhagyná a Python interpretert.
@@ -71,7 +67,7 @@ Mielőtt elkezdené, győződjön meg róla, hogy rendelkezik a következőkkel:
 - A `aspose-html` csomag telepítve van a `pip`‑en keresztül.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tipp:** Telepítse a csomagot egy virtuális környezetbe, hogy elkerülje a verzióütközéseket más projektekben.
@@ -253,17 +249,10 @@ Fedezze fel a kapcsolódó témákat, például a **python html to markdown** k�
 
 ---
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

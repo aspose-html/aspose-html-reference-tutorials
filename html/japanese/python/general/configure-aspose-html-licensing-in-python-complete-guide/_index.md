@@ -43,10 +43,8 @@ schemas:
   - answer: Absolutely. As long as the .NET runtime is present and the **license file
       path** points to a readable location inside the container, the license is applied.
     question: Does the license work with Linux containers?
-  - answer: 'Just replace the `.lic` file and re‑run the `set_license` call. No code
-      changes required. ## Conclusion You’ve now mastered how to **configure Aspose
-      HTML licensing** in Python, from installing the package to verifying that the
-      **apply Aspose license** step succeeded. By handling the **license file '
+  - answer: Just replace the `.lic` file and re‑run the `set_license` call. No code
+      changes required.
     question: What if I need to switch between a trial and a full license?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: PythonでAspose HTMLのライセンスを設定する – 完全ガイド
 url: /ja/python/general/configure-aspose-html-licensing-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでAspose HTMLライセンスを設定する – 完全ガイド
 
@@ -85,7 +79,7 @@ Pythonプロジェクト（.NETランタイム上で動作）で **Aspose HTML �
 まず最初に、Python から基盤となる .NET ライブラリとやり取りできる公式の Aspose.HTML ラッパーが必要です。仮想環境内で以下のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **なぜ重要か:** このパッケージはネイティブな .NET アセンブリを自動的に取得するため、C# プロジェクトで使用するのと同じライセンス機構を Python から利用できます。
@@ -266,8 +260,3 @@ A: `.lic` ファイルを差し替えて `set_license` を再実行するだけ�
 - [Aspose.HTMLで.NETのメーターライセンスを適用する](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Asposeを使用してHTMLをPNGにレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML for .NET の完全チュートリアルとサンプル](/html/indonesian/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

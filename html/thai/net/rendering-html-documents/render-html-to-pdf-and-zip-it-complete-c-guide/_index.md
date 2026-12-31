@@ -23,10 +23,6 @@ title: แปลง HTML เป็น PDF แล้วบีบอัดเป�
 url: /th/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF and Zip It – Complete C# Guide
 
 เคยต้อง **render HTML to PDF** แบบทันทีแล้วส่งไฟล์ให้ลูกค้าเป็นไฟล์อาร์ไคฟ์เดียวกันหรือไม่? บางทีคุณอาจกำลังสร้างบริการรายงานที่ดึงหน้าเว็บสด แปลงเป็น PDF แล้วเก็บผลลัพธ์ไว้ใน zip เพื่อให้ดาวน์โหลดง่าย ในบทแนะนำนี้เราจะพาคุณทำตามขั้นตอนนั้น—render หน้าเว็บระยะไกลเป็น PDF แล้ว **บีบอัด PDF ลงใน zip** โดยไม่ต้องเขียนลงดิสก์เลย
@@ -225,8 +221,3 @@ class Program
 ## Wrapping Up
 
 เราได้แสดงวิธี **render HTML to PDF**, **convert URL to PDF**, **generate PDF from website**, และสุดท้าย **zip PDF file** — ทั้งหมดใน workflow ที่ทำงานแบบในหน่วยความจำเท่านั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

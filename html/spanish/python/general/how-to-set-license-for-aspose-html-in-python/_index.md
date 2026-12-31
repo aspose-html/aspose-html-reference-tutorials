@@ -59,10 +59,6 @@ title: Cómo establecer la licencia de Aspose.HTML en Python
 url: /es/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la licencia para Aspose.HTML en Python
 
 Si necesitas **cómo establecer la licencia** para Aspose.HTML al usar Python, esta guía te ofrece una solución completa y lista para ejecutar. Al seguir los pasos también **eliminarás la marca de agua de evaluación** que aparece en cada HTML o PDF generado.
@@ -82,7 +78,7 @@ Estos requisitos garantizan que el proceso de **aplicar licencia Aspose** pueda 
 La primera tarea es instalar la biblioteca oficial Aspose.HTML para Python. El paquete se distribuye como un contenedor basado en .NET, por lo que el comando de instalación descarga los binarios necesarios.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ejecutar este comando agrega el módulo `aspose.html` a tu entorno, haciendo que las clases de licenciamiento estén disponibles para importación.
@@ -184,7 +180,7 @@ Uniendo todas las piezas, aquí tienes un script completo que puedes copiar, peg
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -226,8 +222,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cómo guardar HTML con Aspose.Html – Guía completa en C#](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

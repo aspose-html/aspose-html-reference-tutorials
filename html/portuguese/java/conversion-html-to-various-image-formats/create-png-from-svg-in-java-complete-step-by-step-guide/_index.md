@@ -24,10 +24,6 @@ title: Criar PNG a partir de SVG em Java – Guia Completo Passo a Passo
 url: /pt/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie PNG a partir de SVG em Java – Guia Completo Passo a Passo
 
 Já precisou **criar PNG a partir de SVG** mas não sabia qual biblioteca manteria a transparência do vetor? Você não está sozinho. Em muitas pipelines web‑para‑desktop o logotipo em SVG precisa se tornar um PNG rasterizado para navegadores legados, newsletters por e‑mail ou relatórios PDF.  
@@ -186,8 +182,3 @@ Agora você tem uma receita sólida, de ponta a ponta, para **criar PNG a partir
 A seguir, você pode explorar tópicos relacionados como **svg to png java** em processamento em lote, incorporação do PNG em relatórios PDF, ou uso do Aspose.HTML para rasterizar SVGs em múltiplas resoluções para ativos web responsivos. O céu é o limite — experimente, meça o desempenho e integre o código em suas próprias pipelines.
 
 Tem alguma variação desse fluxo? Deixe um comentário, compartilhe sua experiência ou pergunte sobre um caso específico. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

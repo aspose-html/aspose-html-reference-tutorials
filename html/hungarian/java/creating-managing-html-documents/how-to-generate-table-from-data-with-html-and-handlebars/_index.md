@@ -53,10 +53,6 @@ title: Táblázat generálása adatokból HTML és Handlebars segítségével
 url: /hu/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk táblázatot adatokból HTML és Handlebars segítségével
 
 Ha egy weboldalon **táblázatot kell generálni adatokból**, ez a tutorial pontosan megmutatja, hogyan teheted. Egy egyszerű Handlebars ciklus segítségével **táblázatot tölthetsz fel JSON-ból**, **ismétlődő táblázatsorokat** hozhatsz létre, és egy teljesen **dinamikus HTML táblázatot** kapsz, amely frissül, amikor a forrás változik.
@@ -376,8 +372,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [HTML dokumentum létrehozása Java‑val – JSON lekérése és tartalom generálása](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Adatkezelés és adatfolyam-kezelés Aspose.HTML‑ben Java számára](/html/english/java/data-handling-stream-management/)
 - [HTML betöltése Java‑ban – Lépésről‑lépésre útmutató](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

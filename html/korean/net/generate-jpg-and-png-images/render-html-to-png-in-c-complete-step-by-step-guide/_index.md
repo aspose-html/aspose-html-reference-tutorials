@@ -22,10 +22,6 @@ title: C#에서 HTML을 PNG로 렌더링 – 완전한 단계별 가이드
 url: /ko/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 PNG로 렌더링 – 완전 단계별 가이드
 
 HTML을 PNG로 **렌더링**해야 하는데 어떤 라이브러리를 선택해야 할지 고민된 적 있나요? 혼자가 아닙니다— 썸네일, 이메일 미리보기, 혹은 웹 페이지에서 PDF를 생성하려는 많은 개발자들이 이 문제에 부딪히곤 합니다. 좋은 소식은 Aspose.HTML을 사용하면 몇 줄의 코드만으로 웹 페이지를 이미지로 변환할 수 있고, 배경 색상, 이미지 크기, 텍스트 렌더링을 세밀하게 제어할 수 있다는 점입니다.
@@ -149,8 +145,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 프로그램을 실행한 뒤 `output/page.png` 를 열어 보세요. `https://example.com` 페이지가 1024 × 768 픽셀 크기로, 흰색 배경이 적용된 정확한 스냅샷으로 표시됩니다. 이미지가 흐릿하게 보이면 차원 값을 늘리거나 `renderingOptions.DpiX`/`DpiY` 로 DPI를 높여 보세요.
 
-![render html to png example](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "render html to png output")
-
 *Alt text: render html to png output*
 
 ---
@@ -185,8 +179,3 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 직접 실행해 보세요: 차원 값을 조정하거나 다른 URL을 시도하고, JPEG로 출력해 보세요. 동일한 패턴을 사용하면 PDF, SVG, 혹은 다중 페이지 TIFF도 손쉽게 만들 수 있습니다—렌더러 클래스를 교체하기만 하면 됩니다.
 
 문제가 발생하거나 헤드리스 JavaScript 실행 같은 고급 시나리오를 탐색하고 싶다면 Aspose 공식 문서를 확인하거나 아래 댓글에 남겨 주세요. 즐거운 렌더링 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

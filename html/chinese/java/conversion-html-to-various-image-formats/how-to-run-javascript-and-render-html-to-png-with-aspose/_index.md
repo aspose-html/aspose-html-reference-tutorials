@@ -21,10 +21,6 @@ title: 如何使用 Aspose 运行 JavaScript 并将 HTML 渲染为 PNG
 url: /zh/java/conversion-html-to-various-image-formats/how-to-run-javascript-and-render-html-to-png-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 Java 中运行 JavaScript 并将 HTML 渲染为 PNG
 
 有没有想过 **如何在纯 Java 环境中运行 JavaScript** 而不打开浏览器？也许你需要在服务器上生成动态图形，或者只是想测试一段操作 DOM 的代码片段。在本教程中我们将完整演示这一过程，并且会展示使用 Aspose HTML for Java **将 HTML 渲染为 PNG**。完成后，你将拥有一个可运行的程序，它通过 JavaScript 注入一个 `<div>`，根据 ID 获取该元素，并将最终页面保存为 PNG 图像。
@@ -192,8 +188,3 @@ new java.io.File("output").mkdirs();
 | **`getElementById` returns null** | 脚本未执行或元素 ID 拼写错误 | 检查 JavaScript 字符串，确保完全是 `<div id=\"msg\">…</div>` |
 | **PNG is empty** | 文档在转换前未完全加载 | 调用 `htmlDoc.waitForLoad()`（若使用异步加载）或确保所有脚本在转换前执行完毕 |
 | **FileNotFoundException for template** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment convertir du HTML en PNG – Guide complet pour les développeurs
 url: /fr/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre du HTML en PNG – Guide complet pour les développeurs Java
 
 Vous vous êtes déjà demandé **how to render HTML** et obtenir un instantané PNG parfait sans ouvrir de navigateur ? Vous n'êtes pas le seul. De nombreux développeurs ont besoin de **capture webpage screenshot** pour des rapports, des e‑mails ou des tests automatisés, mais lancer une pile de navigateurs complète est excessif. Dans ce tutoriel, nous allons parcourir une solution concise, de bout en bout qui **converts HTML to PNG**, **saves HTML as PNG**, et finalement **generates image from HTML** en utilisant la bibliothèque Aspose.HTML.
@@ -154,10 +150,6 @@ public class JsExecution {
 
 L’exécution du programme produira un PNG qui ressemble approximativement à ceci :
 
-![How to render html example screenshot](https://example.com/assets/render-html-example.png "how to render html screenshot")
-
-*Texte alternatif de l’image : “how to render html example screenshot”* – notez que le mot‑clé principal apparaît dans l’attribut alt, satisfaisant le SEO pour les images.
-
 ## Variations courantes & cas limites
 
 ### Rendu de pages complexes
@@ -223,8 +215,3 @@ Nous venons de parcourir **how to render HTML** en image PNG à l’aide d’Asp
 Essayez, expérimentez avec différents balisages, et laissez la bibliothèque faire le gros du travail. Si vous rencontrez un obstacle, consultez la FAQ ci‑dessus ou plongez dans la documentation officielle d’Aspose — un monde d’options de rendu vous attend.
 
 Bon codage, et profitez de ces captures d’écran nettes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

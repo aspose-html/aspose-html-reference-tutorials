@@ -32,15 +32,7 @@ schemas:
       → `*italic*`. If you only want links and paragraphs, those lines will be stripped
       by our filter, but you can relax the filter to keep them.'
   - name: 3. Is the conversion Unicode‑safe?
-    text: ' ## Related Tutorials
-
-      - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-      - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-      - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+    text: Related Tutorials
   type: HowTo
 tags:
 - HTML
@@ -50,10 +42,6 @@ tags:
 title: Chuyển đổi HTML sang Markdown bằng Python – Thư viện HTML sang Markdown
 url: /vi/python/general/convert-html-to-markdown-with-python-html-to-markdown-lib/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # chuyển đổi html sang markdown – Hướng dẫn Python đầy đủ
 
@@ -253,8 +241,3 @@ Thêm một cờ `keep_tables` vào chữ ký hàm và đặt nó thành `True` 
 `markdownify` tự động chuyển `<strong>` → `**bold**` và `<em>` → `*italic*`. Nếu bạn chỉ muốn liên kết và đoạn văn, các dòng đó sẽ bị loại bỏ bởi bộ lọc của chúng tôi, nhưng bạn có thể nới lỏng bộ lọc để giữ chúng.
 
 ### 3. Is the conversion Unicode‑safe?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

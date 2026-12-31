@@ -11,10 +11,6 @@ url: /vi/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Timeout – Quản Lý Timeout Mạng trong Aspose.HTML cho Java
 
 ## Giới thiệu
@@ -131,10 +127,3 @@ Sau khi thực hiện các bước trên, bạn đã biết **cách đặt timeo
 **Cập nhật lần cuối:** 2026-02-23  
 **Đã kiểm tra với:** Aspose.HTML cho Java 23.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

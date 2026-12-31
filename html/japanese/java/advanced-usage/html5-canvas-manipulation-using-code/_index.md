@@ -15,10 +15,6 @@ url: /ja/java/advanced-usage/html5-canvas-manipulation-using-code/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java を使用した Canvas の PDF へのエクスポート
 
 このチュートリアルでは、Aspose.HTML for Java を使用して **export canvas as PDF** を行い、クライアント側の Canvas 描画を高品質な PDF ドキュメントに変換する方法を学びます。HTML5 の **Canvas** 要素は、開発者にブラウザ内で強力な描画領域を提供し、**Aspose.HTML for Java** はその Canvas コンテンツをサーバー側で **render HTML to PDF** できるようにします。空の HTML ドキュメントを作成し、Canvas を追加し、図形やテキストを描画し、グラデーションブラシを適用し、最終的に Canvas を PDF ファイルとしてエクスポートする手順を示します。最後まで実行すれば、数行の Java コードで **export canvas as PDF** ができるようになります。
@@ -182,10 +178,3 @@ A: はい、メモリストリームにレンダリングし、PDF バイト列�
 **最終更新日:** 2026-04-05  
 **テスト環境:** Aspose.HTML for Java 24.11（執筆時点での最新）  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

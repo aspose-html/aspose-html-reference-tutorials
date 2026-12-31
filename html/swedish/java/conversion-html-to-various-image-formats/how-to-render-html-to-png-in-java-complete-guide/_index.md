@@ -24,10 +24,6 @@ title: Hur du renderar HTML till PNG i Java – Komplett guide
 url: /sv/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man renderar HTML till PNG i Java – Komplett guide
 
 Har du någonsin undrat **hur man renderar HTML** direkt till en bildfil utan att öppna en webbläsare? Kanske behöver du en miniatyr för ett e‑postmeddelande, eller en snabb ögonblicksbild av en dynamisk rapport. Oavsett är problemet detsamma: du har någon markup, eventuellt med CSS Grid, och du vill ha en PNG som ser exakt ut som webbläsaren skulle rendera den.
@@ -143,8 +139,6 @@ Bakom kulisserna parsar Aspose.HTML markupen, bygger ett DOM‑träd, applicerar
 ## Steg 5: Verifiera resultatet (What to Expect)
 
 Kör programmet från din IDE eller via `java -cp ...` och titta på `output/cssGrid.png`. Du bör se en 400 × 200 px rektangel med två färgade celler märkta “A” och “B”, separerade av ett 10‑pixel gap, allt omgärdat av en mörk linje.
-
-![exempel på hur man renderar html till PNG](https://example.com/assets/cssGrid.png "Resultat av rendering av HTML till PNG med Aspose.HTML")
 
 *Alt text:* **exempel på hur man renderar html** som visar ett CSS Grid renderat som PNG.
 
@@ -266,8 +260,3 @@ Vi har gått igenom **hur man renderar HTML** till en PNG‑bild i Java med Aspo
 Redo för nästa utmaning? Prova att rendera ett flersidigt HTML‑dokument till en serie PNG‑filer, eller experimentera med PDF‑output genom att byta `SaveFormat.PNG` mot `SaveFormat.PDF`. Samma API gör det enkelt.
 
 Om du fann den här guiden hjälpsam, dela den, lämna en kommentar med ditt användningsfall, eller utforska Asposes andra HTML‑bearbetningsfunktioner som PDF‑konvertering och DOM‑manipulation. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

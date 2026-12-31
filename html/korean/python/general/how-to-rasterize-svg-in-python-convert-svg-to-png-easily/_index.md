@@ -54,10 +54,6 @@ title: Python에서 SVG를 래스터화하는 방법 – SVG를 PNG로 쉽게 �
 url: /ko/python/general/how-to-rasterize-svg-in-python-convert-svg-to-png-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG를 래스터화하기 – SVG를 PNG로 쉽게 변환
 
 웹‑앱, 보고서, 자동 빌드 등에서 **how to rasterize svg**가 필요하다면, 이 가이드는 바로 실행할 수 있는 솔루션을 제공합니다. 몇 줄의 Python만으로 **convert svg to png**하는 방법을 확인할 수 있으며, 결과는 즉시 저장하거나 제공할 수 있는 선명한 PNG입니다.
@@ -229,8 +225,3 @@ Running `python svg_to_png
 - [Python에서 SVG를 래스터화하는 방법 – 완전 가이드](/html/english/python/general/how-to-rasterize-svg-in-python-complete-guide/)
 - [Python에서 SVG를 PNG로 변환 – 고해상도 내보내기 가이드](/html/english/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/)
 - [Python에서 SVG 문서 만들기 – SVG를 PNG로 변환 가이드](/html/english/python/general/create-svg-document-in-python-convert-svg-to-png-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

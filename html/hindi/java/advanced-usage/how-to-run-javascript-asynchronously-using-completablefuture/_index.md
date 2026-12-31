@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Java में CompletableFuture के साथ JavaScript कैसे चलाएँ"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # जावा में CompletableFuture के साथ जावास्क्रिप्ट कैसे चलाएँ
 
@@ -151,7 +148,6 @@ public class JsAsyncDemo {
 > **हम `get()` क्यों कॉल करते हैं:** वास्तविक एप्लिकेशन में आप संभवतः कहीं और प्रोसेसिंग जारी रखेंगे। यहाँ हम उदाहरण को स्व-निहित रखने के लिए ब्लॉक करते हैं।
 
 ## दृश्य अवलोकन
-![जावास्क्रिप्ट को असिंक्रोनस रूप से CompletableFuture के साथ चलाने का आरेख](https://example.com/diagram.png "जावास्क्रिप्ट चलाने का तरीका – असिंक्रोनस फ्लो")
 
 [जावास्क्रिप्ट को असिंक्रोनस रूप से CompletableFuture के साथ चलाने का आरेख](https://example.com/diagram.png "जावास्क्रिप्ट चलाने का तरीका – असिंक्रोनस फ्लो")
 
@@ -228,10 +224,3 @@ JS result: Hello from async JS!
 - [CompletableFuture का उपयोग करके जावास्क्रिप्ट को असिंक्रोनस रूप से चलाने का तरीका](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [जावा में स्क्रिप्ट निष्पादन सक्षम करें – पूर्ण Aspose HTML गाइड](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [जावा में जावास्क्रिप्ट निष्पादित करें – JS चलाने की पूर्ण गाइड](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

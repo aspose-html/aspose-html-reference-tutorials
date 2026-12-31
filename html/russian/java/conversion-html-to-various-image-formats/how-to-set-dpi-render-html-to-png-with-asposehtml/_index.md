@@ -24,10 +24,6 @@ title: как задать dpi – преобразование HTML в PNG с 
 url: /ru/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как установить dpi – рендеринг HTML в PNG с AsposeHTML
 
 Когда‑нибудь задавались вопросом, **как установить dpi** для изображения, похожего на скриншот, сгенерированного из веб‑страницы? Возможно, вам нужен PNG с 300 DPI для печати или низкокачественная миниатюра для мобильного приложения. В любом случае, трюк заключается в том, чтобы сообщить движку рендеринга желаемый логический DPI, а затем позволить ему выполнить всю тяжелую работу.  
@@ -35,8 +31,6 @@ url: /ru/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 В этом руководстве мы возьмём живой URL, отрендерим его в файл PNG, **установим размер области просмотра**, скорректируем DPI и, наконец, **сохраним HTML как PNG** — всё это с помощью Aspose.HTML for Java. Никаких внешних браузеров, никаких громоздких инструментов командной строки — только чистый Java‑код, который можно добавить в любой проект Maven или Gradle.
 
 > **Совет:** Если вам нужна лишь быстрая миниатюра, можете оставить DPI на уровне 96 DPI (по умолчанию для большинства экранов). Для готовых к печати ресурсов увеличьте его до 300 DPI или выше.
-
-![пример установки dpi](https://example.com/images/how-to-set-dpi.png "пример установки dpi")
 
 ## Что понадобится
 
@@ -219,8 +213,3 @@ public class RenderHtmlToPng {
 Отсюда вы можете экспериментировать с различными значениями DPI, большими viewport или даже пакетно обрабатывать список URL‑ов. Хотите преобразовать весь сайт в PNG‑миниатюры? Просто пройдитесь по массиву URL‑ов и повторно используйте ту же конфигурацию sandbox.
 
 Удачного рендеринга, и пусть ваши скриншоты всегда будут пиксельно‑идеальными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

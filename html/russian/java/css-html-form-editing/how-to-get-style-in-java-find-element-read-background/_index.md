@@ -23,10 +23,6 @@ title: Как получить стиль в Java – найти элемент
 url: /ru/java/css-html-form-editing/how-to-get-style-in-java-find-element-read-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить стиль в Java – Полное руководство
 
 Когда‑то задавались вопросом **как получить стиль** DOM‑элемента, работая с Java? Возможно, вы пишете веб‑скрейпер, генератор PDF или просто хотите проверить внешний вид страницы. В этом случае вы попали по адресу. В этом руководстве мы покажем, **как получить стиль** с помощью Aspose.HTML: от загрузки HTML‑файла до чтения background‑color конкретного `<div>`.
@@ -190,8 +186,3 @@ java -cp ".:path/to/aspose-html.jar" ComputedStyleDemo
 - **Несколько CSS‑файлов** — Aspose.HTML автоматически загружает внешние таблицы стилей, указанные в тегах `<link>`. Просто убедитесь, что пути в `href` доступны из файловой системы или по URL.
 - **Inline vs. External** — Атрибуты `style` в строке имеют более высокий приоритет, но вычисленный стиль уже учитывает каскад, так что дополнительной логики не требуется.
 - **Обработка прозрачности** — Если the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

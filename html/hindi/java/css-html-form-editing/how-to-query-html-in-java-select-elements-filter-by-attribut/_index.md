@@ -25,10 +25,6 @@ title: जावा में HTML को क्वेरी कैसे कर
 url: /hi/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML को क्वेरी कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **HTML को क्वेरी कैसे करें** जब आपको स्थैतिक पेज से डेटा निकालना हो? शायद आप एक प्राइस‑मॉनिटरिंग टूल बना रहे हैं या कैटलॉग के लिए प्रोडक्ट लिस्टिंग स्क्रैप कर रहे हैं। किसी भी स्थिति में, आप जल्द ही पाएँगे कि सही नोड्स का चयन और उनका टेक्स्ट निकालना ही इस काम का मुख्य हिस्सा है।  
@@ -203,8 +199,3 @@ public class CssSelectorDemo {
 ![HTML क्वेरी उदाहरण](/images/query-html-example.png "HTML क्वेरी उदाहरण")
 
 *छवि में प्रोग्राम का कंसोल आउटपुट दिखाया गया है, जिसमें निकाले गए प्रोडक्ट टाइटल और प्राइस दर्शाए गए हैं।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

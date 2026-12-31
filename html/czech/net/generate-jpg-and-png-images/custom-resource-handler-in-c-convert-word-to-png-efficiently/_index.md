@@ -46,10 +46,6 @@ title: Vlastní handler zdrojů v C# – Efektivní převod Wordu do PNG
 url: /cs/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní manipulátor zdrojů – Převod Wordu na PNG s tučným písmem a hintováním fontů
 
 Už jste se někdy zamysleli, jak pomocí **custom resource handler** přejít od souboru .docx přímo k ostrému PNG obrázku? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují detailní kontrolu nad tím, jak jsou Word dokumenty streamovány a renderovány, zejména když chtějí **set bold font** nebo povolit **font hinting** pro ostřejší text.
@@ -290,8 +286,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

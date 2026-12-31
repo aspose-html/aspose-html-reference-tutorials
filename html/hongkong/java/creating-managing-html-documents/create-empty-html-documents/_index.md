@@ -12,10 +12,6 @@ url: /zh-hant/java/creating-managing-html-documents/create-empty-html-documents/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 建立空的 HTML Java
 
 ## 簡介
@@ -98,10 +94,3 @@ Aspose.HTML 提供免費試用，但若需長期使用則必須購買授權。�
 **最後更新：** 2026-04-03  
 **測試環境：** Aspose.HTML for Java 23.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

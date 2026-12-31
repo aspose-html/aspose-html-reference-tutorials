@@ -57,10 +57,6 @@ title: Hogyan korlátozzuk a rekurziót HTML feldolgozás során – Teljes útm
 url: /hu/python/general/how-to-limit-recursion-in-html-processing-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk a rekurziót HTML feldolgozás során – Teljes útmutató
 
 Gondolkodtál már **hogyan korlátozzuk a rekurziót**, amikor egy hatalmas HTML fájlt dolgozol fel? Valószínűleg már találkoztál stack‑overflow hibával, vagy a scripted örökké lefagy, mert egy erőforrás egyre több erőforrást hív be. Röviden, egy ellenőrizetlen rekurziómélység egyszerű átalakítást rémálommá változtathat.  
@@ -94,7 +90,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következők rendelkezésre 
 | Egy nagy HTML fájl (`big_document.html`), amelyet tisztítani szeretnél | Bemutatja a rekurziókorlát működését |
 | Írási jogosultság a kimeneti mappához | Szükséges a `doc.save(...)` híváshoz |
 
-Ha valamelyik hiányzik, telepítsd a könyvtárat a `pip install aspose.html` (vagy a megfelelő csomagot) paranccsal, és már indulhatsz is.
+Ha valamelyik hiányzik, telepítsd a könyvtárat a `pip install aspose-html-net` (vagy a megfelelő csomagot) paranccsal, és már indulhatsz is.
 
 ---
 
@@ -249,15 +245,9 @@ Nyugodtan kísérletezz különböző mélységértékekkel, kombináld a limite
 
 Van még kérdésed a rekurziókorlátokkal, erőforrás‑kezeléssel vagy alternatív könyvtárakkal kapcsolatban? Hagyd meg a megjegyzést, és folytassuk a beszélgetést. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd, illetve alternatív megvalósítási megközelítéseket fedezhess fel.
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: แปลง HTML เป็น Markdown ด้วย Aspose Converter ใ
 url: /th/python/general/convert-html-to-markdown-with-aspose-converter-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown ด้วย Aspose Converter ใน Python
 
 หากคุณต้องการ **แปลง HTML เป็น Markdown** บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์พร้อมใช้งานโดยใช้ Aspose HTML Converter สำหรับ Python คุณจะได้เห็นวิธีส่งออก HTML เป็น Markdown ปรับแต่งการตั้งค่าการแปลงให้ละเอียด และ **บันทึกไฟล์ markdown** โดยไม่เหลือขั้นตอนใดที่ค้างอยู่
@@ -57,7 +53,7 @@ url: /th/python/general/convert-html-to-markdown-with-aspose-converter-in-python
 Aspose HTML Converter แจกจ่ายผ่าน PyPI ให้รันคำสั่งต่อไปนี้ในเทอร์มินัลหรือคอมมานด์พรอมต์ของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 คำสั่งนี้จะติดตั้งแพคเกจ `aspose.html` ซึ่งให้คลาส `Converter`, `HTMLDocument`, `MarkdownSaveOptions`, และ `ResourceHandlingOptions` ที่จำเป็นสำหรับสคริปต์ **markdown conversion python**
@@ -135,8 +131,6 @@ print(f"Conversion finished. Markdown saved to {output_path}")
 
 ด้านล่างเป็นสคริปต์แบบอิสระที่คุณสามารถคัดลอก, วาง, และรันได้ รวมถึงการจัดการข้อผิดพลาดและคอมเมนต์ที่อธิบายแต่ละขั้นตอน
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
@@ -144,8 +138,3 @@ print(f"Conversion finished. Markdown saved to {output_path}")
 - [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ด้วย .NET และ Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

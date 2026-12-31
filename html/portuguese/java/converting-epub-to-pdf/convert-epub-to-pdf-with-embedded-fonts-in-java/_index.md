@@ -24,10 +24,6 @@ title: Converter EPUB para PDF com fontes incorporadas em Java
 url: /pt/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter EPUB para PDF com Fontes Incorporadas em Java
 
 Já precisou **converter EPUB para PDF** mas temia que o arquivo resultante perdesse sua tipografia bonita? Você não está sozinho. Muitos desenvolvedores se deparam com esse problema quando o PDF recorre a fontes genéricas, arruinando a experiência de leitura.  
@@ -44,8 +40,6 @@ Ao final deste guia você terá um programa Java pronto‑para‑executar que re
 - Uma IDE decente (IntelliJ IDEA, Eclipse ou até VS Code).  
 
 É só isso. Se já tem um projeto Maven ou Gradle, basta adicionar a dependência Aspose.HTML e está pronto para usar.
-
-![converter epub para pdf com fontes incorporadas](image-placeholder.png "Ilustração da conversão de um arquivo EPUB para PDF com fontes incorporadas")
 
 ## Etapa 1: Configurar seu projeto e adicionar Aspose.HTML
 
@@ -202,8 +196,3 @@ Experimente as opções acima e você rapidamente se sentirá confortável com o
 Percorremos um exemplo completo e executável que **converte epub para pdf** enquanto **incorpora fontes no pdf**, **como incorporar fontes pdf**, **subconjunto de fontes em pdf**, e **habilita incorporação de fontes pdf** — tudo com apenas algumas linhas de código Java. A lição principal? Ative `setEmbedFonts` e `setSubsetFonts` para preservar a tipografia e manter os tamanhos de arquivo sob controle.  
 
 Teste com seus próprios EPUBs, ajuste as opções de conversão e você terá um pipeline robusto para entregar PDFs belamente renderizados toda vez. Tem dúvidas ou um EPUB complicado que se recusa a cooperar? Deixe um comentário abaixo — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

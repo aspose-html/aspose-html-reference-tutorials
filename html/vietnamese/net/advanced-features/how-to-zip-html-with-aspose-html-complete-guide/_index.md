@@ -23,10 +23,6 @@ title: Cách Nén HTML thành ZIP với Aspose HTML – Hướng Dẫn Toàn Di�
 url: /vi/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML thành ZIP với Aspose HTML – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **nén HTML** cùng với mọi hình ảnh, tệp CSS và script mà nó tham chiếu chưa? Có thể bạn đang xây dựng một gói tải xuống cho hệ thống trợ giúp offline, hoặc bạn chỉ muốn đóng gói một trang tĩnh thành một tệp duy nhất. Dù sao, việc học **cách nén HTML** là một kỹ năng hữu ích trong bộ công cụ của lập trình viên .NET.
@@ -245,8 +241,3 @@ Chúng ta vừa minh họa **cách nén HTML** bằng Aspose.HTML, một **custo
 Giờ bạn có thể tự tin tạo các gói zip cho site tĩnh, xuất bundle tài liệu, hoặc tự động sao lưu offline—tất cả chỉ với vài dòng C#.
 
 Có cách tiếp cận nào bạn muốn chia sẻ? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

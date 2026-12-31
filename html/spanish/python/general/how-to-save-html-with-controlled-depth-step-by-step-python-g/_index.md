@@ -29,10 +29,6 @@ title: Cómo guardar HTML con profundidad controlada – Guía paso a paso de Py
 url: /es/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML con profundidad controlada – Guía paso a paso en Python
 
 Guardar HTML puede resultar complicado cuando estás lidiando con páginas masivas que cargan docenas de imágenes, scripts y hojas de estilo. En este tutorial te guiaremos a través de la carga de un documento HTML, la configuración del manejo de recursos y **cómo limitar la profundidad** para que el proceso nunca se convierta en una recursión infinita.
@@ -51,7 +47,7 @@ Sin trucos, solo código claro que puedes copiar‑pegar y ejecutar hoy.
 ### Requisitos previos
 
 * Python 3.8 o superior.  
-* El paquete `aspose.html` (instálalo con `pip install aspose-html`).  
+* El paquete `aspose.html` (instálalo con `pip install aspose-html-net`).  
 * Un archivo HTML de ejemplo (`bigpage.html`) colocado en una carpeta donde puedas escribir.  
 
 Si te falta alguno de estos, instálalo ahora—de lo contrario los fragmentos de código no se ejecutarán.
@@ -63,7 +59,7 @@ Si te falta alguno de estos, instálalo ahora—de lo contrario los fragmentos d
 Antes de que podamos **cargar documento html**, necesitamos las herramientas adecuadas. La biblioteca Aspose.HTML para Python nos brinda una API limpia tanto para cargar como para guardar.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Guardar documento HTML en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Guardar documento HTML a archivo en Aspose.HTML para Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Cómo editar el árbol de documentos HTML en Aspose.HTML para Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

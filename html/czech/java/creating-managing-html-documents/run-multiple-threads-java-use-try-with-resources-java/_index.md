@@ -23,10 +23,6 @@ title: spustit více vláken v Javě – použít try‑with‑resources v Javě
 url: /cs/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spouštění více vláken java – použití try‑with‑resources java
 
 Už jste se někdy zamýšleli, jak **spouštět více vláken java** bez toho, aby si navzájem překážely? Nejste v tom sami – většina vývojářů narazí na stejný problém, když se snaží sdílet mutovatelný objekt mezi vlákny. Dobrá zpráva? Existuje čistý, moderní způsob, jak to udělat, a začíná to příkazem `try‑with‑resources`.
@@ -251,8 +247,3 @@ Odtud můžete dál:
 - Přidat propracovanější zpracování chyb nebo retry logiku pro nespolehlivé I/O.
 
 Vyzkoušejte to, upravte počet pracovníků a sledujte, jak výstup v konzoli zůstává uspořádaný – žádné
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

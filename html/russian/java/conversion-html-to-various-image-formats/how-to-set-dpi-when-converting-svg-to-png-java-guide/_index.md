@@ -23,10 +23,6 @@ title: Как установить DPI при конвертации SVG в PNG 
 url: /ru/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить DPI при конвертации SVG в PNG – Руководство для Java
 
 Когда‑нибудь задавались вопросом **как установить DPI** при конвертации SVG‑в‑PNG и получить чёткое, готовое к печати изображение? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда экспортированный PNG выглядит размытым, потому что DPI по умолчанию (обычно 96) просто недостаточно для профессионального вывода.
@@ -101,8 +97,6 @@ public class SvgHighRes {
 > **Почему 300 dpi?** Это де‑факто стандарт для профессиональной печати. Если нужен веб‑изображение, достаточно 72 dpi, но для листовок или брошюр лучше минимум 300 dpi.
 
 ### Предпросмотр изображения
-
-![How to set DPI when converting SVG to PNG](https://example.com/placeholder.png "How to set DPI when converting SVG to PNG")
 
 *На изображении выше показана разница между PNG с низким DPI (слева) и выводом с 300 dpi (справа).*
 
@@ -207,8 +201,3 @@ A: Да. Используйте `Converter.convertSvgToJpeg` или `Converter.c
 Что дальше? Попробуйте заменить значение 300 dpi на 600 dpi, поэкспериментируйте с пакетной обработкой или изучите другие растровые форматы. Принципы остаются теми же — просто меняйте метод вывода, и всё готово.
 
 Есть сложный SVG или вопрос по производительности? Оставляйте комментарий, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

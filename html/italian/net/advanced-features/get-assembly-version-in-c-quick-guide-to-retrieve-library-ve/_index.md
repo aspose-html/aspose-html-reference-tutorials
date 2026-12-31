@@ -25,10 +25,6 @@ title: Ottieni la versione dell'assembly in C# – Guida rapida per recuperare l
 url: /it/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la versione dell'assembly in C# – Guida rapida
 
 Hai mai avuto bisogno di **ottenere la versione dell'assembly** di una DLL di terze parti ma non sapevi da dove cominciare? Non sei solo; molti sviluppatori si trovano di fronte a questo ostacolo durante il debug o la registrazione dei dettagli delle librerie. La buona notizia è che .NET fornisce una pulita API di reflection che ti consente di **come ottenere la versione** senza dover aggiungere pacchetti extra.
@@ -216,8 +212,6 @@ Ora hai a disposizione un'utilità per **recuperare la versione della libreria**
 
 ![Diagramma che mostra i passaggi per ottenere la versione dell'assembly in C#](/images/get-assembly-version-diagram.png){: .align-center alt="Flusso di lavoro per ottenere la versione dell'assembly"}
 
-*Il testo alternativo dell'immagine contiene la parola chiave principale, soddisfacendo la SEO.*
-
 ## Conclusione
 
 Abbiamo coperto tutto ciò di cui hai bisogno per **ottenere la versione dell'assembly** in C# — dal recuperare l'assembly tramite un tipo noto, estrarre la `Version` e, facoltativamente, mostrare la versione del file per un output di **visualizzare la versione della libreria** più curato. Hai anche imparato a gestire scenari in cui hai solo un percorso file, a leggere la versione del tuo eseguibile e a incapsulare la logica in un helper riutilizzabile.
@@ -225,8 +219,3 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **ottenere la versione dell'as
 Con questi snippet, ora puoi rispondere con sicurezza a “**come ottenere la versione**” per qualsiasi libreria .NET, sia che si tratti di Aspose.HTML, Newtonsoft.Json o di un plugin personalizzato che hai creato. Prossimi passi? Prova a registrare la versione all'avvio dell'applicazione, o crea una piccola pagina di diagnostica che elenchi tutti gli assembly caricati e le loro versioni — ottimo per ticket di supporto e audit di conformità.
 
 Buon coding, e ricorda: una rapida chiamata di reflection è spesso tutto ciò di cui hai bisogno per **recuperare la versione della libreria** e mantenere il tuo software trasparente. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

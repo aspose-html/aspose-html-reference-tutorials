@@ -61,10 +61,6 @@ title: Mengonversi HTML ke Markdown dengan Python – Panduan Lengkap
 url: /id/python/general/convert-html-to-markdown-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Markdown di Python – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana **mengonversi HTML ke Markdown** tanpa kehilangan gambar atau styling? Anda tidak sendirian. Baik Anda memigrasi blog, menghasilkan dokumentasi, atau hanya membutuhkan versi Markdown bersih dari sebuah halaman web, melakukan konversi dengan tepat sangat penting.  
@@ -94,7 +90,7 @@ Langkah pertama. Kita membutuhkan pustaka Aspose.HTML yang menjadi mesin konvers
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tips profesional:** Simpan dependensi Anda dalam file `requirements.txt` sehingga Anda dapat mereplikasi lingkungan nanti:
@@ -250,17 +246,10 @@ Silakan sesuaikan opsi—matikan penyematan gambar untuk file yang sangat besar,
 
 Punya pertanyaan atau menemukan kasus tepi? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

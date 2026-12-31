@@ -51,10 +51,6 @@ title: Cara membatasi sumber daya dalam Aspose HTML ke PDF (Python)
 url: /id/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membatasi sumber daya dalam Aspose HTML ke PDF (Python)
 
 Pernah bertanya-tanya **bagaimana cara membatasi sumber daya** saat mengubah halaman web yang luas menjadi PDF yang rapi? Anda tidak sendirian—banyak pengembang mengalami hambatan ketika CSS eksternal, gambar, atau skrip menurun lebih dalam dari yang diharapkan, menyebabkan ukuran file membengkak atau bahkan menyebabkan kegagalan konversi.  
@@ -78,7 +74,7 @@ Dalam panduan ini kami akan menelusuri contoh lengkap yang dapat dijalankan yang
 Langkah pertama. Jika Anda belum melakukannya, unduh paket dari PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tips pro:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga ketergantungan terisolasi. Ini mencegah bentrok versi, terutama jika Anda menangani beberapa library PDF.
@@ -259,8 +255,6 @@ Siap untuk langkah selanjutnya? Cobalah bereksperimen dengan nilai kedalaman yan
 
 Ada pertanyaan atau situs rumit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!  
 
-![Diagram illustrating how to limit resources in Aspose HTML to PDF conversion](image-placeholder.png)
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -268,8 +262,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

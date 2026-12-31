@@ -22,10 +22,6 @@ title: الحصول على إصدار التجميع في C# – دليل سري
 url: /ar/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على نسخة التجميع في C# – دليل سريع
 
 هل احتجت يومًا إلى **get assembly version** لمكتبة DLL من طرف ثالث لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عند تصحيح الأخطاء أو تسجيل تفاصيل المكتبة. الخبر السار هو أن .NET يأتي مع واجهة برمجة تطبيقات انعكاس مرتبة تسمح لك **how to get version** دون الحاجة إلى حزم إضافية.
@@ -238,8 +234,3 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 مسلحًا بهذه المقاطع، يمكنك الآن الإجابة بثقة على سؤال “**how to get version**” لأي مكتبة .NET، سواء كانت Aspose.HTML، Newtonsoft.Json، أو إضافة مخصصة بنيتها بنفسك. الخطوات التالية؟ جرّب تسجيل النسخة عند بدء التطبيق، أو أنشئ صفحة تشخيصية صغيرة تُظهر جميع التجميعات المحملة وإصداراتها—مفيد لتذاكر الدعم وتدقيق الامتثال.
 
 برمجة سعيدة، وتذكر: نداء انعكاس سريع غالبًا ما يكون كل ما تحتاجه لت **retrieve library version** والحفاظ على شفافية برنامجك. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

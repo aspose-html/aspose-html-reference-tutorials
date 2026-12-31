@@ -21,10 +21,6 @@ title: 在 C# 中将文本设为粗斜体 – HTML 样式快速指南
 url: /zh/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将文本加粗斜体 – HTML 样式快速指南
 
 是否曾需要在 C# 应用程序中对 HTML 文件中的 **文本加粗斜体**？你并不孤单；在生成报告、电子邮件或动态网页片段时，这是一项常见需求。好消息是？只需几行代码即可使用 Aspose.HTML 实现。
@@ -225,8 +221,3 @@ firstParagraph.Style.TextDecoration = TextDecoration.Underline;
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何將 HTML 渲染成 PNG – 完整 Java 指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 HTML 渲染為 PNG – 完整 Java 指南
 
 有沒有想過 **如何將 HTML 渲染** 成為圖像檔案而不需要啟動瀏覽器？你並不孤單——許多開發者需要一個可靠的方式，將網頁轉成 PNG 用於報告、縮圖或 PDF。好消息是 Aspose.HTML 讓這件事變得輕而易舉。在本教學中，我們將逐步說明完整流程，從載入 HTML 文件、設定視口大小與 DPI，到最終將頁面轉換為 PNG 圖片。
@@ -212,8 +208,6 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 
 ## 預期結果截圖
 
-![如何渲染 html 結果](https://example.com/output-screenshot.png "渲染 PNG 檔案的螢幕截圖 – how to render html")
-
 *上圖顯示了渲染簡單 HTML 頁面時的典型輸出。*
 
 ---
@@ -249,8 +243,3 @@ java -cp ".:path/to/aspose-html.jar" SandboxRenderExample
 - **效能調校：** 嘗試不同的 DPI 設定與沙盒重用，以加速大規模工作。
 
 如果你有任何問題——例如「如果我的 HTML 使用了 JavaScript 會怎樣？」——歡迎在下方留言。祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

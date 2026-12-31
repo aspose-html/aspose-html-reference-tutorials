@@ -23,10 +23,6 @@ title: Hoe PDF te versleutelen in Java – PDF met wachtwoord beveiligen vanuit 
 url: /nl/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te versleutelen in Java – PDF beveiligen met wachtwoord vanuit HTML
 
 Heb je je ooit afgevraagd **hoe je PDF**-bestanden direct vanuit je Java-code kunt versleutelen? Misschien bouw je een webportaal dat gebruikers rapporten laat downloaden, maar moet je die documenten veilig houden voor nieuwsgierige blikken. Het goede nieuws? Met Aspose.HTML for Java kun je **PDF-bestanden beveiligen met een wachtwoord** terwijl je HTML-pagina's naar PDF converteert—geen extra tools, geen handmatige stappen.
@@ -171,8 +167,6 @@ Converter.convertDocument(
 
 ### Visueel overzicht
 
-![diagram hoe pdf te versleutelen](https://example.com/images/pdf-encryption.png "diagram hoe pdf te versleutelen")
-
 *Het diagram illustreert de stroom: HTML → Converter → PdfSaveOptions (met encryptie) → Versleutelde PDF.*
 
 ---
@@ -215,8 +209,3 @@ We begonnen met de vraag **hoe je PDF kunt versleutelen** terwijl je HTML naar P
 - **Explore other permission combos**: try disabling printing for highly confidential documents.  
 - **Batch‑process multiple HTML files**: wrap the conversion in a loop and generate a zip of encrypted PDFs.  
 - **Combine with digital signatures**: after encryption, use Aspose.PDF to add a cryptographic signature for non‑repudiation
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

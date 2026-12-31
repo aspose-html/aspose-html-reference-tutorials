@@ -24,10 +24,6 @@ title: 如何在 Java 中将网页转换为 PDF – 步骤指南
 url: /zh/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中将网页转换为 PDF – 完整教程
 
 是否曾经想过 **如何将网页转换为 PDF**，而不必依赖外部服务或摆弄无头浏览器？你并不孤单。无论是构建报表引擎、发票生成器，还是一个简单的“下载为 PDF”按钮，在许多项目中你都会遇到将 HTML 页面转为可移植 PDF 文件的需求。
@@ -59,8 +55,6 @@ url: /zh/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-
 ```
 
 ---
-
-![如何将网页转换为 PDF 示例](https://example.com/images/convert-webpage-to-pdf.png "使用 Aspose.HTML 在 Java 中将网页转换为 PDF 的示意图")
 
 ## 第一步 – 设置渲染沙箱（核心关键词实践）
 
@@ -232,8 +226,3 @@ Verification passed – page count: 3
 我们演示了使用 Aspose.HTML 沙箱渲染引擎在 Java 中 **how to convert webpage to pdf** 的完整、可投入生产的方案。教程涵盖了每一步的原因与实现，提供了完整可运行的示例，并给出实用技巧，帮助你掌握 **save pdf file java**、**generate pdf from url java**、**convert html to pdf java** 与 **convert html document to pdf**。试一试，调整沙箱设置以匹配目标设备，你将在几分钟内拥有可靠的 PDF 生成流水线。
 
 如果遇到问题或有进一步的改进想法，欢迎留言交流。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

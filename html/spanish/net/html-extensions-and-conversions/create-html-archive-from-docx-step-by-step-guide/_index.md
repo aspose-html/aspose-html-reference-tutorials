@@ -23,10 +23,6 @@ title: Crear archivo HTML a partir de DOCX – Guía paso a paso
 url: /es/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear archivo HTML desde DOCX – Tutorial completo en C#
 
 ¿Alguna vez necesitaste **crear archivo HTML desde DOCX** pero no estabas seguro de cómo empaquetar los archivos resultantes en un solo paquete? No eres el único. Ya sea que estés construyendo una función de vista previa web o exportando documentos para uso sin conexión, convertir un archivo Word en un ZIP HTML autocontenido es un requisito común.  
@@ -182,8 +178,6 @@ styles.css   (auto‑generated stylesheet)
 
 Abre `document.html` en cualquier navegador y verás una réplica visual fiel de `input.docx`. Sin imágenes faltantes, sin enlaces rotos – el archivo es realmente autocontenido.
 
-![Diagrama que ilustra cómo crear un archivo HTML desde DOCX y generar un archivo ZIP a partir de un documento Word](https://example.com/diagram-create-html-archive-from-docx.png "Create HTML archive from DOCX flow diagram")
-
 *Texto alternativo de la imagen: "Diagrama que ilustra cómo crear un archivo HTML desde DOCX y generar un archivo ZIP a partir de un documento Word."*
 
 ---
@@ -195,8 +189,3 @@ Acabamos de cubrir el proceso completo para **crear archivo HTML desde DOCX** y 
 Ahora puedes incrustar este fragmento en aplicaciones más grandes — APIs web, servicios en segundo plano o incluso herramientas de escritorio. A continuación, prueba a experimentar con CSS personalizado, incrustar fuentes o añadir un manifiesto JSON para integraciones más ricas.
 
 Si encuentras algún problema o tienes ideas para extensiones, deja un comentario abajo. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

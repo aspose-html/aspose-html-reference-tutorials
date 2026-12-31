@@ -24,10 +24,6 @@ title: HTML mentése C#‑ban – Teljes lépésről‑lépésre útmutató
 url: /hu/net/working-with-html-documents/how-to-save-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk HTML-t C#‑ban – Teljes lépés‑ről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan menthetünk html**‑t egy `HTMLDocument`‑ből anélkül, hogy a fájlrendszert érintenénk? Lehet, hogy egy web‑szolgáltatást építesz, amelynek a generált markup‑ot válaszként kell visszaadnia, vagy egyszerűen csak memóriában szeretnéd tartani a teszteléshez. Bármelyik esetben a megfelelő helyen vagy.
@@ -239,8 +235,3 @@ Kísérletezz nyugodtan: cseréld le a HTML stringet egy Razor nézetre, csatlak
 Van még olyan szituáció, ami érdekel? Írj egy megjegyzést, és jó kódolást kívánunk! 
 
 ![How to save HTML example](/images/save-html.png "how to save html illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

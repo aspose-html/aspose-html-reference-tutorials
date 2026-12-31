@@ -56,10 +56,6 @@ title: Python में GitLab‑स्वादित आउटपुट के
 url: /hi/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Markdown with GitLab‑flavored output in Python
 
 यदि आपको **HTML को markdown में जल्दी बदलना** है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। चाहे आप बड़े स्थैतिक साइट का दस्तावेज़ीकरण कर रहे हों या एकल लेख निर्यात कर रहे हों, नीचे दिया गया उदाहरण विशाल पृष्ठों को संभालता है, GitLab‑flavored markdown सिंटैक्स लागू करता है, और एक ही कॉल से परिणाम सहेजता है।
@@ -69,7 +65,7 @@ url: /hi/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-
 ## What you’ll need
 
 - Python 3.9 या नया  
-- `aspose-html` पैकेज (`pip install aspose-html`)  
+- `aspose-html` पैकेज (`pip install aspose-html-net`)  
 - एक स्थानीय HTML फ़ाइल (जैसे, `large_page.html`) जिसे आप बदलना चाहते हैं  
 
 कोई अतिरिक्त बिल्ड टूल या बाहरी कनवर्टर आवश्यक नहीं है।
@@ -238,8 +234,3 @@ if __name__ == "__main__":
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

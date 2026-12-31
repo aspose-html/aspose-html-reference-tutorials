@@ -21,10 +21,6 @@ title: HTML をメモリ上で PNG と ZIP に変換 – 完全 C# ガイド
 url: /ja/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PNG and ZIP in Memory – Complete C# Guide
 
 HTML をその場で **PNG にレンダリング** し、ソースとアセットを一緒にパッケージ化したいことはありませんか？サムネイルサービス、メールプレビュー生成ツール、自己完結型 HTML パッケージを配布するレポートツールなど、シナリオはさまざまです。どのケースでも共通する課題は、マークアップ文字列があり、スタイルを適用し、ラスタ画像が必要で、ファイルシステムに触れずに ZIP にまとめたい、ということです。
@@ -226,8 +222,3 @@ class Program
 **render html to png** のワークフローを、**create zip in memory**、**load html from string**、**add bold style html**、**save html as zip** と同時に実装する方法を解説しました。コードは自己完結型で、Aspose.HTML と .NET 標準ライブラリだけを使用し、ラスタ出力とアーカイブ出力の両方を示しています。
 
 次のステップは？ PNG を JPEG に変えてみる、CSS トランスフォームを試す、ZIP を HTTP レスポンスに直接ストリームしてダウンロードエンドポイントを作る、あるいは同一アーカイブに複数の HTML ページを埋め込む—`Document` オブジェクトを追加で作成し、同じ `resourceHandler` で `doc.Save` すれば実現できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

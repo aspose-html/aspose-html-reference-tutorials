@@ -30,10 +30,6 @@ title: تحويل HTML إلى PDF في جافا – دليل التحويل ال
 url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل HTML إلى PDF في Java – دليل التحويل المتوازي للدفعات
 
 هل احتجت يومًا إلى **تحويل HTML إلى PDF** وشعرت أن العملية بطيئة جدًا عند التعامل مع العشرات من الملفات؟ لست وحدك. في العديد من مشاريع المؤسسات، يمكن أن يصبح تحويل مجموعة من صفحات الويب إلى مستندات قابلة للطباعة عنق زجاجة—خاصة عندما يتم التحويل على خيط واحد.
@@ -51,8 +47,6 @@ url: /ar/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 لا تحتاج إلى أدوات بناء خارجية بخلاف ملف JAR الخاص بـ Aspose.HTML for Java، وتعمل الشيفرة على أي بيئة JDK 8+.
 
 ---
-
-![convert html to pdf illustration](placeholder-image.jpg){alt="مثال تحويل HTML إلى PDF"}
 
 ## الخطوة 1: إنشاء مجموعة ثابتة الحجم من الخيوط (fixed thread pool java)
 
@@ -221,8 +215,3 @@ All conversions completed successfully.
 - [تحويل HTML إلى PDF في Java – إعداد البيئة في Aspose.HTML](/html/english/java/configuring-environment/)
 - [كيفية تحويل HTML إلى PDF في Java - ضبط هوامش الصفحة باستخدام Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [fixed thread pool java – تنظيف HTML متوازي باستخدام ExecutorService](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

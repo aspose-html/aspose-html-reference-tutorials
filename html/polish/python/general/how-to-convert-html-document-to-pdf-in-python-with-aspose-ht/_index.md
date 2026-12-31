@@ -51,10 +51,6 @@ title: Jak przekonwertować dokument HTML na PDF w Pythonie przy użyciu Aspose.
 url: /pl/python/general/how-to-convert-html-document-to-pdf-in-python-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skonwertować dokument HTML do PDF w Pythonie przy użyciu Aspose.HTML
 
 Jeśli potrzebujesz **konwertować dokument HTML do PDF** w backendzie Python, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się, jak **zapisać HTML jako PDF w stylu Python**, obsługiwać pliki lokalne i weryfikować wygenerowany wynik.
@@ -77,7 +73,7 @@ Nie są wymagane dodatkowe zależności systemowe, ponieważ biblioteka zawiera 
 Aspose.HTML for Python jest dystrybuowany jako wheel, który opakowuje środowisko .NET. Zainstaluj go przy pomocy `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Polecenie pobiera najnowszą stabilną wersję, obsługującą PDF, PNG, JPEG i inne formaty wyjściowe. Po instalacji możesz importować bibliotekę w dowolnym skrypcie Pythona.
@@ -142,7 +138,7 @@ Poniżej znajduje się kompletny, gotowy do uruchomienia program. Zapisz go jako
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter
@@ -238,8 +234,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
 - [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

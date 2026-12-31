@@ -54,10 +54,6 @@ title: Python ile HTML'yi Markdown'a nasıl dışa aktarılır
 url: /tr/python/general/how-to-export-html-to-markdown-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Markdown'e Python ile Nasıl Dışa Aktarılır
 
 Eğer temiz bir Markdown dosyasına **how to export html** ihtiyacınız varsa, bu rehber size hazır‑çalıştır bir çözüm gösterir. Eğitim sonunda HTML markdown'ı dönüştürebilecek, **include links markdown** ekleyebilecek ve **markdown conversion python** inceliklerini editörünüzden çıkmadan anlayacaksınız.
@@ -253,8 +249,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından 
 - [Java için Aspose.HTML'de HTML'yi Markdown'e Dönüştürme](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET'te Aspose.HTML ile HTML'yi Markdown'e Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [HTML'yi Markdown'e Dönüştürme – Tam C# Kılavuzu](/html/english/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

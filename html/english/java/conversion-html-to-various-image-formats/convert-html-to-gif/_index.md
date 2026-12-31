@@ -62,10 +62,6 @@ schemas:
     answer: You can request a temporary license from the official site [Aspose.HTML temporary license request page](https://purchase.aspose.com/temporary-license/).
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML as GIF with Aspose.HTML for Java
 
 If you’re wondering **how to save HTML as GIF** in a Java application, you’ve come to the right place. In this tutorial we’ll walk through everything you need—from setting up the environment to writing just a few lines of code that turn any HTML page into a lightweight GIF animation. By the end, you’ll understand not only the mechanics of the conversion but also why Aspose.HTML is a solid choice for production‑grade projects. The Aspose.HTML API makes it straightforward to **save HTML as GIF** with minimal effort.
@@ -194,10 +190,3 @@ import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.rendering.image.ImageFormat;
 import com.aspose.html.converters.Converter;
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

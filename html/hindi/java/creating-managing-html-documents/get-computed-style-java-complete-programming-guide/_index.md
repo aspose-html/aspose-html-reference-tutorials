@@ -44,10 +44,6 @@ title: जावा में कंप्यूटेड स्टाइल प
 url: /hi/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Computed Style Java – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आप कभी सोचते हैं कि **get computed style java** किसी विशिष्ट तत्व के लिए Java एप्लिकेशन में HTML को पार्स करते समय कैसे प्राप्त करें? आप अकेले नहीं हैं—बहुत से डेवलपर्स इस समस्या का सामना करते हैं जब वे ब्राउज़र द्वारा लागू अंतिम CSS मान पढ़ने की कोशिश करते हैं। इस ट्यूटोरियल में हम एक HTML दस्तावेज़ java लोड करने, id java द्वारा एक तत्व पुनः प्राप्त करने, और अंत में Aspose.HTML का उपयोग करके गणना किया गया background‑color निकालने की प्रक्रिया देखेंगे। अंत तक आपके पास चलाने योग्य प्रोग्राम होगा और प्रत्येक चरण के महत्व की स्पष्ट समझ होगी।
@@ -232,8 +228,3 @@ public class ComputedStyleExample {
 - [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for Java में दस्तावेज़ लोड इवेंट्स को संभालें](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ को सहेजें](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

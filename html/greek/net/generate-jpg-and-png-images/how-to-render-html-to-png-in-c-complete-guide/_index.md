@@ -24,10 +24,6 @@ title: Πώς να αποδώσετε HTML σε PNG σε C# – Πλήρης Ο�
 url: /el/net/generate-jpg-and-png-images/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετατρέψετε HTML σε PNG σε C# – Πλήρης Οδηγός
 
 **How to render html** είναι συχνή ερώτηση κάθε φορά που ένας προγραμματιστής χρειάζεται μια στατική εικόνα μιας ιστοσελίδας. Σε αυτό το tutorial θα δούμε πώς να **render html** σε αρχείο PNG χρησιμοποιώντας τη βιβλιοθήκη Aspose.Html, και θα ανακαλύψετε επίσης πώς να **convert html to image**, **set output image size**, και να διαχειριστείτε το text hinting για πιο καθαρά αποτελέσματα.  
@@ -206,8 +202,3 @@ class RenderWithNewOptions
 Καλό κώδικα, και απολαύστε τη μετατροπή του HTML σε καθαρές εικόνες!  
 
 ![Παράδειγμα εξόδου render html](output.png "παράδειγμα εξόδου render html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธี query HTML ใน Java – โหลด HTML, ตัวเ�
 url: /th/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการ query html ใน Java – คำแนะนำเต็มรูปแบบ
 
 เคยสงสัย **วิธีการ query html** จากไฟล์ในเครื่องโดยใช้ Java ธรรมดาหรือไม่? บางทีคุณอาจกำลังสร้าง price‑watcher, ตัวดึงข้อมูลเนื้อหา, หรือแค่ต้องการดึงหัวข้อบทจาก e‑book ประสบการณ์ของผมพบว่าปัญหาที่ใหญ่ที่สุดไม่ได้อยู่ที่ไลบรารี—แต่เป็นการหาวิธีผสมผสานการโหลด, การเลือก, และการสกัดข้อมูลให้ได้โดยไม่ต้องหัวเสีย  
@@ -180,10 +176,6 @@ Heading 2: Chapter 2 – Getting Started
 
 ## โบนัส: ภาพรวมเชิงภาพ (Image)
 
-![แผนภาพวิธี query html แสดงขั้นตอน load → CSS selector → การสกัดด้วย XPath](https://example.com/images/query-html-diagram.png "แผนภาพวิธี query html แสดงขั้นตอน load → CSS selector → การสกัดด้วย XPath")
-
-*ข้อความแทนภาพ (Alt text) มีคีย์เวิร์ดหลักเพื่อสนับสนุน SEO สำหรับรูปภาพ*
-
 ---
 
 ## สรุป
@@ -199,8 +191,3 @@ Heading 2: Chapter 2 – Getting Started
 * **รวมกับ Selenium** สำหรับหน้าเว็บที่ต้องรัน JavaScript
 
 ขอให้เขียนโค้ดสนุกและขอให้ query HTML ของคุณได้ผลลัพธ์ที่ต้องการเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

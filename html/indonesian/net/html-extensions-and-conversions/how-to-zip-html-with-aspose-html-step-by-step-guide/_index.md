@@ -24,10 +24,6 @@ title: Cara Mengompres HTML dengan Aspose.HTML – Panduan Langkah demi Langkah
 url: /id/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengompres HTML menjadi ZIP dengan Aspose.HTML – Panduan Langkah‑demi‑Langkah
 
 Pernah bertanya‑tanya **cara mengompres HTML** tanpa harus menggunakan alat baris perintah atau menulis sekumpulan kode boiler‑plate? Anda tidak sendirian. Banyak pengembang perlu mengemas sebuah halaman HTML bersama gambar, CSS, dan skripnya sehingga dapat dikirim sebagai satu arsip—bayangkan paket halaman web portabel yang dapat Anda email atau simpan di cloud.
@@ -157,8 +153,6 @@ Saat blok ini selesai, `output.zip` akan berisi:
 - `sample.html` (dokumen utama)  
 - Semua gambar, file CSS, file JavaScript, dll. yang direferensikan, dengan hierarki folder tetap terjaga.
 
-![how to zip html example](https://example.com/placeholder.png "how to zip html example")
-
 *Gambar di atas menggambarkan struktur folder di dalam ZIP yang dihasilkan.*
 
 ---
@@ -202,8 +196,3 @@ Jika ada sumber daya yang hilang, pastikan HTML asli menggunakan jalur relatif y
 | **Nama file Unicode rusak** | Karakter non‑ASCII tidak ter‑encode dengan benar. | Pastikan proyek menggunakan UTF‑8 dan atur `entry.NameEncoding = Encoding.UTF8`. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

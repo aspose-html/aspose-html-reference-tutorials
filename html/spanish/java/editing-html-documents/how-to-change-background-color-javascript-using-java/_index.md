@@ -37,10 +37,6 @@ title: Cómo cambiar el color de fondo en JavaScript usando Java
 url: /es/java/editing-html-documents/how-to-change-background-color-javascript-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cambiar el color de fondo con JavaScript usando Java
 
 Si necesitas **cambiar el color de fondo con javascript** en un archivo HTML existente, puedes hacerlo completamente desde Java sin abrir un navegador. Este tutorial te muestra cómo **cargar html en java**, ejecutar un pequeño fragmento de JavaScript y luego **modificar html con java** para que el fondo de la página se actualice.  
@@ -239,8 +235,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Obtener estilo computado Java – Extraer color de fondo de HTML](/html/english/java/css-html-form-editing/get-computed-style-java-extract-background-color-from-html/)
 - [Cómo cargar HTML, establecer DPI del dispositivo y leer color de fondo](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [Generar HTML desde JavaScript en Java – Guía completa paso a paso](/html/english/java/creating-managing-html-documents/generate-html-from-javascript-in-java-complete-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

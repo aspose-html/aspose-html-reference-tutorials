@@ -24,10 +24,6 @@ title: Cara Menggunakan Sandbox untuk Mengambil Tangkapan Layar Halaman Web
 url: /id/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Sandbox untuk Mengambil Tangkapan Layar Halaman Web
 
 Cara menggunakan sandbox untuk mengambil tangkapan layar halaman web adalah kebutuhan yang sering muncul ketika Anda memerlukan pratinjau pixel‑perfect dari sebuah halaman responsif. Dalam panduan ini kami juga akan menunjukkan cara **menyimpan HTML sebagai PNG** menggunakan Aspose.HTML for Java, mencakup semua hal mulai dari *html to image conversion* hingga *html to png conversion* dalam satu contoh yang dapat direproduksi.
@@ -197,8 +193,3 @@ Anda kini tahu **cara menggunakan sandbox** untuk mengambil tangkapan layar hala
 Apa selanjutnya? Coba ganti output PNG dengan PDF, bereksperimen dengan rasio piksel perangkat yang berbeda untuk meniru tampilan Retina, atau otomatisasi pemrosesan batch puluhan URL. Teknik sandbox yang sama juga dapat dipakai kembali untuk **html to png conversion** dalam pipeline CI, pengujian regresi visual, atau menghasilkan thumbnail untuk sistem manajemen konten.
 
 Silakan tinggalkan komentar jika Anda mengalami kendala, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 将 HTML 渲染为 PDF – 逐步指南
 url: /zh/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 将 HTML 渲染为 PDF – 完整编程教程
 
 有没有想过如何在不与无头浏览器或不可靠的第三方服务搏斗的情况下 **render HTML to PDF**？你并不孤单。许多开发者在需要一种可靠的方式将带样式的 HTML 转换为清晰的 PDF 时会遇到瓶颈，尤其是当输出必须与网页完全一致时。  
@@ -174,8 +170,6 @@ class FontStyleDemo
 
 运行程序后，会在桌面生成名为 `styled.pdf` 的文件。打开后应显示单页，文本为 **Hello, Aspose.HTML!**，使用 24 px 斜体 Arial——正是 CSS 所指定的样式。
 
-![render html to pdf example](https://example.com/render-html-to-pdf.png "Screenshot of the generated PDF – render html to pdf")
-
 ## 常见问题与边缘情况
 
 ### 我可以使用外部字体吗？
@@ -214,8 +208,3 @@ htmlDoc.Save(outputPath, options);
 尽情尝试、故意出错再修复——这才是真正掌握 PDF 生成的方式。如果遇到问题，欢迎留言或查阅 Aspose.HTML 文档获取更深入的 API 细节。
 
 **祝编码愉快，享受将 HTML 转换为精美 PDF 的过程！**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

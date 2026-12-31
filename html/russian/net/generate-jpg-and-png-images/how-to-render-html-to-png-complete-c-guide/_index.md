@@ -24,10 +24,6 @@ title: Как отрендерить HTML в PNG – Полное руковод
 url: /ru/net/generate-jpg-and-png-images/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отрендерить HTML в PNG – Полное руководство на C# 
 
 Ever wondered **how to render html** into a picture file without opening a browser? You’re not the only one—developers constantly need to *convert html to png* for email thumbnails, PDF previews, or automated testing. The good news? With Aspose.Html you can **render HTML to PNG** in a few lines of code, and you’ll also learn how to *render html as image* for other formats later on.
@@ -195,8 +191,3 @@ A: Да. Рендерите каждую страницу отдельно, а �
 Готовы к следующему шагу? Поэкспериментируйте с разными комбинациями `Width`/`Height`, добавьте прозрачный фон или оберните логику в веб‑API, чтобы другие приложения могли запрашивать скриншоты по требованию. Возможности безграничны, и у вас есть прочная основа для дальнейшего развития.
 
 Счастливого кодинга! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

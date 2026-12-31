@@ -66,10 +66,6 @@ title: 在 C# 中將 HTML 渲染為圖片 – 完整 Aspose.HTML 指南
 url: /zh-hant/net/rendering-html-documents/render-html-to-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 渲染為圖像 – 完整 Aspose.HTML 指南
 
 是否曾需要 **render HTML to image**，卻不確定哪個函式庫能提供像素完美的結果？您並不孤單——許多開發者在嘗試將即時網頁轉成 PNG 用於報告、縮圖或電子郵件預覽時，都會碰到這個問題。
@@ -199,8 +195,6 @@ htmlDoc.RenderTo(imageDevice);
 
 ![渲染 PNG 檔案的截圖，顯示 render html to image 流程的輸出](/images/rendered_page_example.png "render html to image 範例")
 
-*(Alt text uses the primary keyword for SEO.)*
-
 ## Common Questions & Edge Cases
 
 - **如果頁面包含 JavaScript 會怎樣？**  
@@ -238,8 +232,3 @@ htmlDoc.RenderTo(imageDevice);
 - [如何使用 Aspose 將 HTML 渲染為 PNG – 步驟說明指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [如何使用 Aspose 完整渲染 HTML 為 PNG – 完整指南](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [在 .NET 中使用 Aspose.HTML 將 HTML 渲染為 PNG](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

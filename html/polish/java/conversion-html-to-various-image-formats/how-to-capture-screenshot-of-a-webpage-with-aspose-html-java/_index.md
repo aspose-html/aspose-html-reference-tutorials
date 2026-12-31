@@ -25,10 +25,6 @@ title: Jak zrobić zrzut ekranu strony internetowej przy użyciu Aspose HTML –
 url: /pl/java/conversion-html-to-various-image-formats/how-to-capture-screenshot-of-a-webpage-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zrobić zrzut ekranu strony internetowej przy użyciu Aspose HTML – przewodnik Java
 
 Zastanawiałeś się kiedyś **jak zrobić zrzut ekranu** dynamicznej strony internetowej bez otwierania przeglądarki? Nie jesteś sam. W wielu projektach — testowanie, monitorowanie lub archiwizacja treści — potrzebny jest niezawodny sposób na przekształcenie HTML‑a w plik bitmapowy. Dobra wiadomość? Aspose.HTML for Java sprawia, że to dziecinnie proste.
@@ -161,10 +157,3 @@ Masz teraz solidne, kompleksowe rozwiązanie **jak zrobić zrzut ekranu** dowoln
 Śmiało eksperymentuj: zmień DPI dla zasobów w jakości druku, zamień PNG na JPEG, jeśli liczy się rozmiar pliku, lub zintegrować ten kod z pipeline’em CI dla automatycznych testów regresji UI.  
 
 Masz pytania o **jak konwertować html** w innych środowiskach, albo potrzebujesz pomocy z trikami uwierzytelniania? Zostaw komentarz poniżej i powodzenia w kodowaniu!  
-
-![jak zrobić zrzut ekranu strony internetowej przy użyciu Aspose HTML Java](https://example.com/assets/screenshot-demo.png "jak zrobić zrzut ekranu strony internetowej przy użyciu Aspose HTML Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

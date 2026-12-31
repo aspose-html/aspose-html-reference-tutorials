@@ -29,10 +29,6 @@ title: C# में कस्टम रिसोर्स हैंडलर –
 url: /hi/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम रिसोर्स हैंडलर – HTML को स्ट्रीम में बदलें
 
 क्या आपने कभी सोचा है कि **custom resource handler** का उपयोग करके HTML रूपांतरण को मेमोरी में रखते हुए कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को एक बाधा का सामना करना पड़ता है जब उन्हें *convert HTML to stream* फ़ाइल सिस्टम को छुए बिना करना पड़ता है, विशेष रूप से क्लाउड‑नेटिव या सैंडबॉक्स्ड वातावरण में।
@@ -253,8 +249,3 @@ HTML saved to MemoryStream and written to output.html
 - [C# में HTML कैसे सेव करें – कस्टम रिसोर्स हैंडलर का उपयोग करके पूर्ण गाइड](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# में स्ट्रिंग से HTML बनाएं – कस्टम रिसोर्स हैंडलर गाइड](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

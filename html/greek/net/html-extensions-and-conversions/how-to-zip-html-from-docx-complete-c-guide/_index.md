@@ -26,10 +26,6 @@ title: Πώς να συμπιέσετε HTML από DOCX – Πλήρης οδη
 url: /el/net/html-extensions-and-conversions/how-to-zip-html-from-docx-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συμπιέσετε HTML από DOCX – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να συμπιέσετε html** που δημιουργείτε από ένα έγγραφο Word; Ίσως χρειάζεστε ένα ενιαίο αρχείο για αποστολή σε πελάτη ή αποθήκευση στο cloud, και δεν θέλετε έναν φάκελο γεμάτο ξεχωριστά αρχεία. Σε αυτό το tutorial θα περάσουμε από τη μετατροπή ενός .docx σε HTML, τη συσσωμάτωση του αποτελέσματος σε αρχείο ZIP, και στη συνέχεια τη δημιουργία μιας εικόνας PNG του ίδιου εγγράφου με προσαρμοσμένο μέγεθος και έντονο κείμενο. Καθ' όλη τη διάρκεια θα καλύψουμε επίσης *convert docx to html*, *set image size*, *export word to png* και *how to set bold font*—όλα σε ένα ενιαίο παράδειγμα.
@@ -289,8 +285,3 @@ htmlSaveOptions.ZipCompressionLevel = CompressionLevel.BestCompression;
 | `OutOfMemoryException` κατά την απόδοση PNG | Πολύ μεγάλο έγγραφο ή τεράστιες διαστάσεις εικόνας | Μειώστε `Width`/`Height` ή αποδώστε τις σελίδες ξεχωριστά (`ImageRenderer.Render(pageIndex)`). |
 | Το ZIP περιέχει κενό φάκελο `document_files` | Ο `MyResourceHandler` επέστρεψε διαφορετικό όνομα αρχείου ή έριξε εξαίρεση | Βεβαιωθείτε ότι το `ResourceSaving` δεν ακυρώνει την αποθήκευση (`args.Cancel = false`). |
 | Το κείμενο δεν είναι έντονο στο PNG | `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

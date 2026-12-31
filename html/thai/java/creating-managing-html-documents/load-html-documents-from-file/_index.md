@@ -15,10 +15,6 @@ url: /th/java/creating-managing-html-documents/load-html-documents-from-file/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลดไฟล์ HTML ใน Java ด้วย Aspose.HTML
 
 ## บทนำ
@@ -103,31 +99,23 @@ Aspose.HTML for Java เป็นไลบรารีที่ทรงพล�
 ### ฉันจะซื้อไลเซนส์สำหรับ Aspose.HTML ได้อย่างไร?  
 คุณสามารถซื้อไลเซนส์ได้จาก [หน้าซื้อ Aspose](https://purchase.aspose.com/buy).
 
-## คำถามที่พบบ่อยอย่างละเอียด
-**Q: ฉันสามารถโหลดสตริง HTML แทนไฟล์ได้หรือไม่?**  
-A: ใช่, คุณสามารถสร้างอ็อบเจ็กต์ `HTMLDocument` ด้วย `String` หรือ `InputStream` ที่มี markup ของ HTML.
+### ฉันสามารถโหลดสตริง HTML แทนไฟล์ได้หรือไม่?
+ใช่, คุณสามารถสร้างอ็อบเจ็กต์ `HTMLDocument` ด้วย `String` หรือ `InputStream` ที่มี markup ของ HTML.
 
-**Q: Aspose.HTML รองรับการทำงานของ CSS และ JavaScript หรือไม่?**  
-A: มันทำการพาร์เซ CSS อย่างเต็มที่สำหรับการคำนวณเลย์เอาต์, แต่ไม่ทำการรัน JavaScript. ใช้เบราว์เซอร์แบบ headless หากต้องการให้สคริปต์ทำงาน.
+### Aspose.HTML รองรับการทำงานของ CSS และ JavaScript หรือไม่?
+มันทำการพาร์เซ CSS อย่างเต็มที่สำหรับการคำนวณเลย์เอาต์, แต่ไม่ทำการรัน JavaScript. ใช้เบราว์เซอร์แบบ headless หากต้องการให้สคริปต์ทำงาน.
 
-**Q: ฉันจะเปลี่ยน HTML ที่โหลดเป็น PDF ได้อย่างไร?**  
-A: หลังจากโหลดแล้ว, ใช้ `com.aspose.html.rendering.pdf.PdfSaveOptions` ร่วมกับเมธอด `document.save()` เพื่อสร้างไฟล์ PDF.
+### ฉันจะเปลี่ยน HTML ที่โหลดเป็น PDF ได้อย่างไร?
+หลังจากโหลดแล้ว, ใช้ `com.aspose.html.rendering.pdf.PdfSaveOptions` ร่วมกับเมธอด `document.save()` เพื่อสร้างไฟล์ PDF.
 
-**Q: สามารถแก้ไข DOM หลังจากโหลดได้หรือไม่?**  
-A: แน่นอน. คุณสามารถใช้เมธอด DOM มาตรฐานเช่น `getElementById`, `createElement`, และ `appendChild` บนวัตถุ `HTMLDocument`.
+### สามารถแก้ไข DOM หลังจากโหลดได้หรือไม่?
+แน่นอน. คุณสามารถใช้เมธอด DOM มาตรฐานเช่น `getElementById`, `createElement`, และ `appendChild` บนวัตถุ `HTMLDocument`.
 
-**Q: มีข้อควรพิจารณาด้านหน่วยความจำสำหรับไฟล์ HTML ขนาดใหญ่อย่างไร?**  
-A: สำหรับไฟล์ขนาดใหญ่มาก, ควรพิจารณาโหลดเอกสารในโหมดสตรีมมิ่งหรือเพิ่มขนาด heap ของ JVM.
+### มีข้อควรพิจารณาด้านหน่วยความจำสำหรับไฟล์ HTML ขนาดใหญ่อย่างไร?
+สำหรับไฟล์ขนาดใหญ่มาก, ควรพิจารณาโหลดเอกสารในโหมดสตรีมมิ่งหรือเพิ่มขนาด heap ของ JVM.
 
 ---
 
 **อัปเดตล่าสุด:** 2026-05-04  
 **ทดสอบด้วย:** Aspose.HTML for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

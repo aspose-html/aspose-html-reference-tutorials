@@ -25,10 +25,6 @@ title: C# ile HTML'yi ZIP olarak kaydet – Özel Depolama ile Tam Rehber
 url: /tr/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-with-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP Olarak Kaydetme – C# ile Tam Kılavuz ve Özel Depolama
 
 Her zaman **HTML'yi ZIP olarak kaydetmek** ve tüm resimleri, betikleri ve stil sayfalarını bir arada tutmak ister misiniz? Deneyimlerime göre .NET üzerinde en kolay yol, Aspose.HTML’in yerleşik ZIP desteğine dayanmak.  
@@ -260,8 +256,3 @@ Artık C#'ta bir **özel depolama** sınıfı kullanarak **HTML'yi ZIP olarak ka
 Bir sonraki adıma hazır mısınız? Görseller ve stiller içeren tam bir web sayfasını deneyin ya da depolamayı Azure Blob Storage'a bağlayarak yerel dosya sistemini tamamen atlayın. Aspose.HTML’in ZIP yeteneklerini kendi depolama mantığınızla birleştirdiğinizde sınır yoktur.
 
 Kodlamaktan keyif alın, ve arşivleriniz her zaman düzenli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

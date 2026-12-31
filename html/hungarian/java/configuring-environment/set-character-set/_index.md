@@ -14,10 +14,6 @@ url: /hu/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a karakterkészletet Java-ban az Aspose.HTML segítségével
 
 ## Bevezetés
@@ -161,10 +157,3 @@ Most már tudod, hogyan **how to set charset in java** az Aspose.HTML segítség
 **Utolsó frissítés:** 2026-04-05  
 **Tesztelt verzió:** Aspose.HTML for Java 24.12 (latest at time of writing)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

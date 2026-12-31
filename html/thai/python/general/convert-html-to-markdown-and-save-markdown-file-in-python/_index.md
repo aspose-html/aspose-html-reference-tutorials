@@ -56,10 +56,6 @@ title: Convert HTML to Markdown and save markdown file in Python
 url: /th/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown และบันทึกไฟล์ markdown ด้วย Python
 
 หากคุณต้องการ **แปลง HTML เป็น markdown** คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นขั้นตอนการเปิดใช้งานการจัดการทรัพยากรภายนอกและวิธี **บันทึกไฟล์ markdown** โดยไม่ต้องออกจากสภาพแวดล้อม Python ไม่ว่าคุณจะย้ายบล็อก, สร้างเอกสาร, หรือสร้าง pipeline สำหรับ static‑site ขั้นตอนต่อไปนี้ครอบคลุมกระบวนการ **html to markdown python** ทั้งหมด
@@ -80,7 +76,7 @@ url: /th/python/general/convert-html-to-markdown-and-save-markdown-file-in-pytho
 ก่อนเริ่มทำให้แน่ใจว่าคุณมี:
 
 * Python 3.8 หรือใหม่กว่า  
-* การเชื่อมต่ออินเทอร์เน็ตเพื่อดาวน์โหลดแพคเกจ Aspose.HTML (`pip install aspose-html`)  
+* การเชื่อมต่ออินเทอร์เน็ตเพื่อดาวน์โหลดแพคเกจ Aspose.HTML (`pip install aspose-html-net`)  
 * ไฟล์ HTML ที่ต้องการแปลง (เช่น `sample.html`)  
 
 หากคุณวางแผนจะประมวลผลหลายไฟล์ ควรห่อโค้ดไว้ในฟังก์ชันหรือสคริปต์ CLI—บทเรียนนี้เน้นการแปลงไฟล์เดียวเพื่อความชัดเจน
@@ -92,7 +88,7 @@ url: /th/python/general/convert-html-to-markdown-and-save-markdown-file-in-pytho
 API การแปลงอยู่ในแพคเกจ `aspose.html` ติดตั้งครั้งเดียวแล้วนำเข้าคลาสที่คุณจะใช้
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -208,8 +204,3 @@ Happy coding!
 - [Convert HTML to Markdown – Step‑by‑Step Python Guide](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [Convert HTML to Markdown with Python – Complete Guide](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [Convert HTML to Markdown in Python – save HTML as Markdown with Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

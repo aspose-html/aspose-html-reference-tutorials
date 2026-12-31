@@ -29,10 +29,6 @@ title: Extraer CSS de HTML en Java – Guía completa de programación
 url: /es/java/css-html-form-editing/extract-css-from-html-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer CSS de HTML en Java – Guía de Programación Completa
 
 ¿Alguna vez te has preguntado cómo **extraer CSS de HTML** cuando estás construyendo un scraper basado en Java o una herramienta de pruebas de UI? No estás solo—muchos desarrolladores se topan con el problema al intentar leer estilos computados sin un navegador. ¿La buena noticia? Con Aspose.HTML for Java puedes cargar un archivo HTML, ejecutar una consulta **query selector Java**, y obtener instantáneamente valores de **get computed style Java**. En este tutorial recorreremos todo el proceso, desde analizar el documento hasta imprimir una sola propiedad CSS.
@@ -210,8 +206,3 @@ Acabamos de recorrer un ejemplo completo, de extremo a extremo, de cómo **extra
 - [Cómo Consultar HTML en Java – Tutorial Completo](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cómo Añadir CSS – CSS Inline a Documentos HTML en Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Cómo Editar CSS - Edición Avanzada de CSS Externo con Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何使用 Aspose.HTML 压缩 HTML – 步骤指南
 url: /zh/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 将 HTML 压缩为 ZIP – 步骤指南
 
 有没有想过 **如何压缩 HTML** 文件而不必使用命令行工具或编写大量样板代码？你并不孤单。许多开发者需要将 HTML 页面连同其图片、CSS 和脚本打包，以便作为单个归档文件发布——想象一下可以通过电子邮件发送或存储在云端的可移植网页包。
@@ -155,8 +151,6 @@ using (var zipHandler = new ZipHandler(zipFileStream))
 - `sample.html`（主文档）
 - 所有引用的图片、CSS 文件、JavaScript 文件等，保持原有文件夹层级。
 
-![如何压缩 HTML 示例](https://example.com/placeholder.png "如何压缩 HTML 示例")
-
 *上图展示了生成的 ZIP 内部文件夹结构。*
 
 ---
@@ -200,8 +194,3 @@ Files inside the generated ZIP:
 | **Unicode 文件名出错** | 非 ASCII 字符未正确编码。 | 确保项目使用 UTF-8，并设置 `entry.NameEncoding = Encoding.UTF8`。 |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

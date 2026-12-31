@@ -48,10 +48,6 @@ title: Vytvořte Markdown z HTML – Převod HTML na Markdown s tučným textem 
 url: /cs/python/general/create-markdown-from-html-convert-html-to-markdown-with-bold/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Markdownu z HTML – Rychlý průvodce převodem HTML na Markdown
 
 Potřebujete rychle **vytvořit markdown z html**? V tomto tutoriálu se naučíte, jak **převést html na markdown** při zachování tučného textu, odkazů a struktury seznamů. Ať už budujete generátor statických stránek nebo potřebujete jen jednorázový převod, níže uvedené kroky vás tam dostanou bez zbytečného úsilí.
@@ -65,8 +61,6 @@ Provedeme kompletní, spustitelný příklad pomocí knihovny Aspose.Words pro P
 - Základní povědomí o HTML značkách (seznamy, `<strong>`, `<a>`)
 
 To je vše – žádné další služby, žádné složité příkazy v terminálu. Připravení? Ponořme se do toho.
-
-![Vytvoření markdownu z html workflow](image-placeholder.png "Diagram ukazující vytvoření markdownu z html workflow")
 
 ## Krok 1: Vytvoření HTML dokumentu ze řetězce
 
@@ -253,8 +247,3 @@ Máte další otázky ohledně převodu složitých HTML struktur? Zanechte kome
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

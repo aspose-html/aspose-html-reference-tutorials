@@ -24,10 +24,6 @@ title: HTML-document maken met C# – Stapsgewijze handleiding
 url: /nl/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document maken met C# – Stapsgewijze handleiding
 
 Heb je ooit **een HTML-document in C#** vanaf nul moeten maken en daarna het uiterlijk van één alinea moeten aanpassen? Je bent niet de enige. In veel web‑automatiseringsprojecten maak je een HTML‑bestand, zoek je een tag op basis van zijn ID, en pas je vervolgens wat opmaak toe—vaak vet + cursief—zonder ooit een browser te openen.  
@@ -183,8 +179,3 @@ We hebben zojuist **een HTML-document in C#** gemaakt, **element op ID opgehaald
 Klaar voor de volgende stap? Probeer `WebFontStyle` te vervangen door andere enums zoals `Underline` of combineer meerdere stijlen handmatig. Of experimenteer met het laden van een extern HTML‑bestand en pas dezelfde techniek toe op honderden elementen. De mogelijkheden zijn eindeloos, en nu heb je een solide basis om op voort te bouwen.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

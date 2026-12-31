@@ -23,10 +23,6 @@ title: معالج الموارد المخصص في C# – دليل تحويل HT
 url: /ar/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالج الموارد المخصص – تحويل HTML إلى ZIP في C#
 
 هل تساءلت يومًا كيف يمكنك **custom resource handler** من HTML الخام مباشرةً إلى ملف ZIP؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تجميع صفحة HTML مع مواردها دون إغراق القرص بملفات مؤقتة. الخبر السار؟ مع Aspose.HTML يمكنك القيام بكل ذلك في الذاكرة، والحيلة تكمن في معالج موارد مخصص.
@@ -222,10 +218,3 @@ public class HtmlZipController : ControllerBase
 --- 
 
 *صورة توضح تدفق معالج الموارد المخصص الذي يحول HTML إلى ملف ZIP.*
-
-![تدفق معالج الموارد المخصص](https://example.com/placeholder-image.png "تدفق معالج الموارد المخصص")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

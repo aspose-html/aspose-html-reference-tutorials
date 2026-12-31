@@ -51,10 +51,6 @@ title: Python में Aspose HTML लाइसेंसिंग ट्यू�
 url: /hi/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose HTML लाइसेंसिंग ट्यूटोरियल कैसे पूरा करें
 
 यदि आप एक **aspose html licensing tutorial** की तलाश में हैं, तो यह गाइड आपको Python वातावरण में Aspose.HTML की पूरी शक्ति को अनलॉक करने के लिए आवश्यक हर चरण के माध्यम से ले जाता है। आप सीखेंगे कि सही क्लास को कैसे इम्पोर्ट करें, अपने **Aspose.HTML .NET license file** की ओर कैसे संकेत करें, और यह सत्यापित करें कि लाइब्रेरी सही ढंग से लाइसेंस्ड है।
@@ -75,7 +71,7 @@ url: /hi/python/general/how-to-complete-the-aspose-html-licensing-tutorial-in-py
 पहला चरण है Aspose.HTML लाइब्रेरी को अपने Python वातावरण में जोड़ना। .NET असेंबलियों को रैप करने वाले पैकेज को स्थापित करने के लिए `pip` का उपयोग करें:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 `aspose-html` पैकेज में **Aspose.HTML Python license** क्लासेस होते हैं और यह आवश्यक .NET रनटाइम को स्वचालित रूप से लोड करता है। स्थापना के बाद आप अतिरिक्त कॉन्फ़िगरेशन के बिना लाइब्रेरी को इम्पोर्ट कर सकते हैं।
@@ -201,8 +197,3 @@ print("License active:", lic.is_license_set)  # Should output True
 - [Aspose.HTML के साथ .NET में मीटर्ड लाइसेंस लागू करें](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML के साथ .NET में HTML टेम्प्लेट्स का उपयोग](/html/english/net/advanced-features/using-html-templates/)
 - [Aspose.HTML के साथ .NET में रिमोट सर्वर से HTML लोड करना](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Javaで非同期JavaScriptを実行する – 完全ステップバイス
 url: /ja/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で非同期 JavaScript を実行する – 完全ステップバイステップガイド
 
 Java アプリケーションから **非同期 JavaScript を実行** したいけど、どこから始めればいいか分からないことはありませんか？サーバーサイドの Java とクライアントサイドのスクリプトを橋渡ししようとすると、多くの開発者が同じ壁にぶつかります。朗報です。Aspose.HTML を使えば、フル機能の `fetch` 呼び出しを実行し、ローカルの JSON ファイルを読み取り、その結果を Java コードに戻すことができます—ブラウザは不要です。
@@ -212,8 +208,6 @@ public class JsExecution {
 
 ## ビジュアル概要  
 
-![非同期 JavaScript 実行結果スクリーンショット](https://example.com/placeholder.png "非同期 JavaScript コンソール出力")
-
 *画像代替テキスト:* **非同期 JavaScript** のコンソール出力で取得したタイトルが表示されています。
 
 ---
@@ -231,8 +225,3 @@ public class JsExecution {
 これらの拡張もすべて、HTML のロード、JSON の取得、JavaScript fetch の実行というコア概念に基づいているので、すでに土台は整っています。
 
 質問や問題があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

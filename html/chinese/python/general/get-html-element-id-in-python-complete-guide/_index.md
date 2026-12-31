@@ -56,10 +56,6 @@ title: 在 Python 中获取 HTML 元素 ID – 完整指南
 url: /zh/python/general/get-html-element-id-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中获取 HTML 元素 ID – 完整指南
 
 是否曾经需要 **在 Python 中获取 HTML 元素 ID**，但不确定如何将原始字节加载为文档？在本教程中，我们将展示如何 **将字节转换为 HTML**、**通过 ID 检索元素**，以及使用 Aspose.HTML 库 **显示 HTML 元素**。
@@ -74,7 +70,7 @@ url: /zh/python/general/get-html-element-id-in-python-complete-guide/
 
 **先决条件**  
 - 已在机器上安装 Python 3.8+。  
-- 已安装 `aspose-html` 包（通过 `pip install aspose-html` 安装）。  
+- 已安装 `aspose-html` 包（通过 `pip install aspose-html-net` 安装）。  
 - 对 HTML 结构有基本了解——只需了解标签和 ID。
 
 只要你能使用终端并运行 `pip`，就可以开始了。让我们深入探索。
@@ -252,8 +248,3 @@ elements = [document.get_element_by_id(i) for i in ids if document.get_element_b
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

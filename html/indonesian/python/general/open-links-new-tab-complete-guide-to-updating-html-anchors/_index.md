@@ -47,10 +47,6 @@ title: Buka Tautan di Tab Baru – Panduan Lengkap Memperbarui Anchor HTML
 url: /id/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buka Tautan di Tab Baru – Panduan Lengkap untuk Memperbarui Anchor HTML
 
 Pernahkah Anda perlu **open links new tab** pada halaman HTML statis tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang mengalami masalah ini saat membersihkan situs warisan atau menambahkan penyesuaian aksesibilitas. Dalam tutorial ini kami akan menjelaskan solusi praktis yang **adds target blank**, **changes link target**, dan dengan aman **saves modified html**—semua dengan beberapa baris Python.
@@ -266,8 +262,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Cara Menambahkan CSS – Inline CSS ke Dokumen HTML dalam Aspose.HTML untuk Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

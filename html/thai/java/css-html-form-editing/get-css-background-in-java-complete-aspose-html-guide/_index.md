@@ -31,10 +31,6 @@ title: รับพื้นหลัง CSS ใน Java – คู่มือ 
 url: /th/java/css-html-form-editing/get-css-background-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่า CSS Background ใน Java – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยต้อง **get CSS background** ขององค์ประกอบใด ๆ ขณะประมวลผล HTML ฝั่งเซิร์ฟเวอร์หรือไม่? บางทีคุณอาจกำลังสร้าง PDF generator, web‑scraper, หรือแค่ต้องการตรวจสอบสไตล์ ใน Java ไลบรารี Aspose.HTML ทำให้เรื่องนี้ง่ายดายมาก ในบทแนะนำนี้เราจะ **load HTML document Java**, ดึงค่า computed style, และ **retrieve background color** รวมถึง **retrieve font size**—ทั้งหมดในไม่กี่บรรทัด
@@ -264,7 +260,6 @@ Font size (computed): 18px
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ ทุกแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มและคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -272,8 +267,3 @@ Font size (computed): 18px
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

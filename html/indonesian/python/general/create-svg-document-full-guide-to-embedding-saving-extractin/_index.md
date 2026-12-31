@@ -50,10 +50,6 @@ title: Buat Dokumen SVG – Panduan Lengkap untuk Menyematkan, Menyimpan & Menge
 url: /id/python/general/create-svg-document-full-guide-to-embedding-saving-extractin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen SVG – Panduan Lengkap untuk Menyematkan, Menyimpan & Mengekstrak SVG
 
 Pernah bertanya-tanya bagaimana cara **create SVG document** secara programatis tanpa membuka editor grafis? Anda tidak sendirian. Baik Anda membutuhkan logo dinamis untuk aplikasi web atau diagram cepat untuk laporan, menghasilkan SVG secara langsung dapat menghemat berjam‑jam kerja manual. Dalam tutorial ini kami akan memandu Anda membuat dokumen SVG, menyematkan SVG tersebut ke dalam halaman HTML, menyimpan file SVG, dan akhirnya mengekstrak SVG kembali—semuanya menggunakan Aspose.HTML untuk Python.
@@ -63,7 +59,7 @@ Kami juga akan membahas *mengapa* setiap langkah dilakukan sehingga Anda dapat m
 ## Prasyarat
 
 - Python 3.8+ terpasang  
-- paket `aspose.html` (`pip install aspose-html`)  
+- paket `aspose.html` (`pip install aspose-html-net`)  
 - Familiaritas dasar dengan markup SVG (sebuah persegi panjang sudah cukup untuk memulai)  
 - Folder kosong tempat file yang dihasilkan akan disimpan (ganti `YOUR_DIRECTORY` dalam kode)
 
@@ -277,17 +273,10 @@ Silakan bereksperimen—SVG adalah XML, jadi batasannya hanya imajinasi Anda. Ji
 
 Selamat coding vektor!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

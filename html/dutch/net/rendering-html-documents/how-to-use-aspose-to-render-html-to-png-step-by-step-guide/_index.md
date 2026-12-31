@@ -25,10 +25,6 @@ title: Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze han
 url: /nl/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose te gebruiken – HTML renderen naar PNG in C#
 
 Heb je je ooit afgevraagd **hoe je Aspose** kunt gebruiken om een klein HTML‑fragment om te zetten in een scherp PNG‑bestand? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *HTML naar PNG moeten renderen* op een Linux‑server of binnen een CI‑pipeline, en ze eindigen met het wiel opnieuw uitvinden.
@@ -45,8 +41,6 @@ Het goede nieuws is dat Aspose.HTML het hele proces een eitje maakt. In deze tut
 - Het NuGet‑pakket `Aspose.Html` (we installeren het in de eerste stap)
 
 Dat is alles—geen externe browsers, geen zware renderengines. Klaar? Laten we erin duiken.
-
-![voorbeeld van aspose rendering](https://example.com/placeholder.png "voorbeeld van aspose rendering")
 
 ## Stap 1 – Installeer het Aspose.HTML NuGet‑pakket
 
@@ -194,8 +188,3 @@ Je hebt zojuist **hoe je Aspose** kunt gebruiken om **HTML naar PNG te renderen*
 - Render naar een `Bitmap` en sla op als PNG (of elk ander formaat dat je nodig hebt).
 
 Vanaf hier kun je experimenteren met hogere DPI‑instellingen, multi‑page rendering, of zelfs de PNG doorsturen naar een PDF‑generator voor volledige document‑workflows. De flexibiliteit van Aspose.HTML betekent dat de mogelijkheden eindeloos zijn—of je nu een thumbnail‑service, een rapportgenerator, of een headless screenshot‑tool bouwt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Konvertera EPUB till PDF med inbäddade typsnitt i Java
 url: /sv/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera EPUB till PDF med inbäddade teckensnitt i Java
 
 Har du någonsin behövt **konvertera EPUB till PDF** men oroat dig för att den resulterande filen skulle förlora sin vackra typografi? Du är inte ensam. Många utvecklare stöter på detta problem när PDF-filen faller tillbaka på generiska teckensnitt, vilket förstör läsupplevelsen.  
@@ -44,8 +40,6 @@ När du har gått igenom guiden har du ett färdigt Java‑program som tar en EP
 - En bra IDE (IntelliJ IDEA, Eclipse eller till och med VS Code).  
 
 Det är allt. Om du redan har ett Maven‑ eller Gradle‑projekt, lägg bara till Aspose.HTML‑beroendet så är du redo att köra.
-
-![konvertera epub till pdf med inbäddade teckensnitt](image-placeholder.png "Illustration av att konvertera en EPUB‑fil till en PDF med inbäddade teckensnitt")
 
 ## Steg 1: Ställ in ditt projekt och lägg till Aspose.HTML
 
@@ -200,8 +194,3 @@ Experimentera med alternativen ovan, så blir du snabbt bekväm med teckensnitts
 Vi har gått igenom ett komplett, körbart exempel som **konverterar epub till pdf** samtidigt som **teckensnitt bäddas in i pdf**, **hur man bäddar in teckensnitt i pdf**, **subsetter teckensnitt i pdf**, och **aktiverar teckensnitts‑inbäddning i pdf**—allt med bara ett fåtal rader Java‑kod. Huvudpoängen? Aktivera `setEmbedFonts` och `setSubsetFonts` för att bevara typografin och hålla filstorlekarna rimliga.  
 
 Prova det med dina egna EPUB‑filer, justera konverteringsalternativen, så har du en robust pipeline för att leverera vackert renderade PDF‑filer varje gång. Har du frågor eller en knepig EPUB som vägrar samarbeta? Lämna en kommentar nedan—lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

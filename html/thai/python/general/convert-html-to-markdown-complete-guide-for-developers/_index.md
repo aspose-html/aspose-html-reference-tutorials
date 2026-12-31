@@ -45,10 +45,6 @@ title: แปลง HTML เป็น Markdown – คู่มือฉบั�
 url: /th/python/general/convert-html-to-markdown-complete-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown – คู่มือฉบับเต็มสำหรับนักพัฒนา
 
 เคยสงสัย **วิธีแปลง HTML เป็น Markdown** โดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องได้ไฟล์ Markdown ที่สะอาดจากหน้า HTML ที่รก, และเทคนิคคัดลอก‑วางทั่วไปก็ไม่ได้ผล  
@@ -71,7 +67,7 @@ url: /th/python/general/convert-html-to-markdown-complete-guide-for-developers/
 1. **Python 3.8+** ติดตั้งแล้ว (ไลบรารีทำงานกับอินเทอร์พรีเตอร์สมัยใหม่ทั้งหมด)
 2. **Aspose.HTML for Python via .NET** ติดตั้งแล้ว คุณสามารถติดตั้งได้ด้วย:
    ```bash
-   pip install aspose-html
+   pip install aspose-html-net
    ```
 3. ไฟล์ HTML อินพุต (เช่น `input.html`) ที่วางไว้ในโฟลเดอร์ที่คุณสามารถอ้างอิงได้
 
@@ -261,8 +257,3 @@ python convert_html_to_md.py
 - [แปลง HTML เป็น Markdown ใน Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

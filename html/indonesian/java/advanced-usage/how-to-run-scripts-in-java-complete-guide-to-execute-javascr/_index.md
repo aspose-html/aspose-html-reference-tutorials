@@ -71,10 +71,6 @@ title: Cara menjalankan skrip – mengeksekusi JavaScript & mengekstrak data
 url: /id/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menjalankan skrip – mengeksekusi JavaScript & mengekstrak data
 
 Jika Anda perlu **cara menjalankan skrip** yang tertanam dalam halaman HTML dari aplikasi Java biasa, Anda berada di tempat yang tepat. Banyak skenario web‑scraping atau otomatisasi gagal karena data hanya muncul setelah JavaScript halaman dijalankan. Dalam tutorial ini Anda akan mempelajari cara lengkap dan siap produksi untuk **menjalankan skrip**, kemudian **mengambil elemen berdasarkan id**, dan akhirnya **mengekstrak teks dalam** menggunakan Aspose.HTML untuk Java. Kami juga akan membahas **cara mengeksekusi javascript** di lingkungan lain dan mengapa **menjalankan javascript di java** dapat menjadi pengubah permainan untuk otomatisasi tanpa tampilan.
@@ -344,11 +340,3 @@ Anda kini memiliki resep lengkap yang solid untuk **cara menjalankan skrip**, me
 - [Aktifkan Eksekusi Skrip di Java Panduan Lengkap Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Eksekusi Javascript di Java Panduan Lengkap Aspose Html](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [Jalankan Javascript di Html dengan Aspose Html untuk Java Panduan Lengkap](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

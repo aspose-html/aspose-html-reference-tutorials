@@ -22,10 +22,6 @@ title: Como carregar HTML em Java – Guia passo a passo
 url: /pt/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Carregar HTML em Java – Guia Completo de Programação
 
 Já se perguntou **como carregar HTML** em uma aplicação Java sem ficar de cabelo em pé? Você não está sozinho. A maioria dos desenvolvedores bate em um obstáculo quando precisam ler uma página estática, extrair alguns links ou contar quantas imagens estão presentes. A boa notícia? Com Aspose.HTML você pode fazer tudo isso — e muito mais — em apenas algumas linhas.
@@ -39,8 +35,6 @@ Neste tutorial vamos percorrer o carregamento de um arquivo HTML, a seleção de
 - Um arquivo HTML de exemplo (`sample.html`) colocado em uma pasta que você pode referenciar, por exemplo `C:/myproject/resources/`.
 
 Se você está confortável com uma IDE básica como IntelliJ IDEA ou Eclipse, está pronto. Caso contrário, uma simples linha de comando `javac`/`java` será suficiente.
-
-![exemplo de como carregar html](placeholder.png){alt="como carregar html"}
 
 ## Como Carregar HTML e Acessar Seu Conteúdo
 
@@ -198,8 +192,3 @@ Cobremos **como carregar HTML** com Aspose.HTML, demonstramos **seleção de ele
 Pronto para o próximo passo? Tente adicionar uma rotina que reescreva cada atributo `src` para apontar para um CDN, ou crie um pequeno gerador de mapa do site que percorra o DOM em profundidade. O céu é o limite depois que você dominar o básico.
 
 Se você achou este guia útil, compartilhe, deixe um comentário com seu próprio caso de uso, ou explore outros recursos de manipulação de HTML da Aspose, como conversão para PDF ou geração de capturas de tela. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

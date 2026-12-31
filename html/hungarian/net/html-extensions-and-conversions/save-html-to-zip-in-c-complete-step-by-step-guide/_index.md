@@ -25,10 +25,6 @@ title: HTML mentése ZIP-be C#-ban – Teljes lépésről‑lépésre útmutató
 url: /hu/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be C#‑ban – Teljes lépés‑ről‑lépésre útmutató
 
 Szükséged volt már **HTML ZIP‑be mentésére**, de nem tudtad, mely osztályokkal kell dolgozni? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a falba, amikor egyetlen archívumot szeretne, amely egy HTML‑oldalt tartalmaz minden képpel, CSS‑szel vagy szkripttel, amelyre hivatkozik.  
@@ -270,8 +266,3 @@ Ne feledd, hogy minden HTML fájlnak egyedi nevet kell adni a zip‑ben (`info.F
 ---
 
 ## Összegzés
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

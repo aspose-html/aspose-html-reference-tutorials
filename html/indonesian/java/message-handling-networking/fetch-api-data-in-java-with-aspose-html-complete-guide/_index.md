@@ -47,10 +47,6 @@ title: Mengambil data API di Java dengan Aspose.HTML - Panduan Lengkap
 url: /id/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # fetch api data in Java dengan Aspose.HTML – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **fetch api data** di Java tanpa meninggalkan kenyamanan IDE Anda? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka perlu memanggil layanan remote dari halaman HTML yang dirender oleh Aspose.HTML dan kemudian menarik hasilnya kembali ke Java.  
@@ -106,8 +102,6 @@ Pertama, buat file HTML minimal yang akan menampung fungsi async. Anda tidak mem
 ```
 
 Simpan file ini di lokasi yang dapat dijangkau, misalnya `C:/temp/async-page.html`. Path tersebut akan digunakan dalam kode Java.
-
-![contoh fetch api data](https://example.com/fetch-api-data.png "contoh fetch api data")
 
 *Teks alt gambar: contoh fetch api data yang menampilkan output konsol bintang GitHub.*
 
@@ -273,8 +267,3 @@ Setiap hal ini dibangun di atas ide inti yang sama: **execute async javascript**
 - [Cara Menjalankan JavaScript di Java – Panduan Lengkap](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Tambahkan Elemen ke Body dengan Aspose.HTML untuk Java menggunakan DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Cara Mengatur Timeout – Mengelola Network Timeout di Aspose.HTML untuk Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

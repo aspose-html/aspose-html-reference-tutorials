@@ -25,10 +25,6 @@ title: Wie man HTML in Java abfragt – HTML laden, CSS-Selektor verwenden und �
 url: /de/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in Java abfragt – Voll‑Featured Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man HTML** aus einer lokalen Datei mit reinem Java abfragt? Vielleicht bauen Sie einen Preis‑Watcher, einen Content‑Scraper oder müssen einfach Kapitel­überschriften aus einem E‑Book holen. Meiner Erfahrung nach ist das größte Hindernis nicht die Bibliothek – sondern die richtige Kombination aus Laden, Auswählen und Extrahieren von Daten zu finden, ohne sich die Haare zu raufen.  
@@ -182,8 +178,6 @@ Falls die Zähler null sind, überprüfen Sie Ihre Selektor‑Syntax und den tat
 
 ## Bonus: Visueller Überblick (Bild)
 
-![Diagramm, wie man HTML abfragt, zeigt Laden → CSS‑Selektor → XPath‑Extraktion](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
 *Alt‑Text enthält das Haupt‑Keyword und erfüllt damit SEO‑Anforderungen für Bilder.*
 
 ---
@@ -201,8 +195,3 @@ Wenn Ihnen dieser Leitfaden gefallen hat, gehen Sie zu den nächsten Schritten:
 * **Combine with Selenium** für dynamische Seiten, die JavaScript‑Ausführung benötigen.
 
 Viel Spaß beim Coden und möge Ihre HTML‑Abfrage stets die gewünschten Daten liefern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

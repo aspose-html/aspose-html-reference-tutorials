@@ -53,10 +53,6 @@ title: PDF aus HTML in C# erstellen – Vollständiger Programmierleitfaden
 url: /de/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus HTML in C# erstellen – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, wie man **PDF aus HTML erstellt** ohne sich mit einem Dutzend Befehlszeilentools herumzuschlagen? Sie sind nicht allein. Die meisten Entwickler stoßen auf dieses Problem, wenn sie eine dynamische Webseite in einen druckbaren Bericht, eine Rechnung oder eine herunterladbare Broschüre umwandeln müssen.
@@ -229,8 +225,6 @@ In C# können Sie das HTML auch in Abschnitte aufteilen und `AddPdfPages` wieder
 
 Nach dem Ausführen des Beispiels öffnen Sie `output.pdf` mit einem beliebigen PDF‑Betrachter. Sie sollten eine getreue Darstellung von `input.html` sehen – Überschriften, Absätze und Bilder (falls vorhanden) werden alle auf A4‑Seiten angeordnet. Die Dateigröße liegt typischerweise zwischen 50 KB für reinen Text und einigen hundert Kilobyte für bildlastige Seiten.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Der Screenshot oben zeigt eine einfache HTML‑Seite, die in ein sauberes PDF umgewandelt wurde.*
 
 ## Rückblick & Weiteres
@@ -242,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [PDF aus HTML erstellen – C# Schritt‑für‑Schritt‑Anleitung](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [HTML zu PDF konvertieren in .NET mit Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML‑Dokument mit formatiertem Text erstellen und als PDF exportieren – Vollständige Anleitung](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: NodeList in Java iterieren – HTML lesen & Bild‑src abrufen
 url: /de/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate NodeList Java – HTML lesen & Bild‑src erhalten
 
 Haben Sie jemals **iterate nodelist java** benötigt, um Bild‑URLs aus einer HTML‑Seite zu extrahieren? Sie sind nicht der Einzige – viele Java‑Entwickler stoßen auf genau dieses Problem, wenn sie Web‑Inhalte scrapen oder verarbeiten wollen. Die gute Nachricht? Mit ein paar Zeilen Aspose.HTML‑Code können Sie ein HTML‑Dokument laden, parsen und jedes `<img>` `src`‑Attribut im Handumdrehen extrahieren.
@@ -52,8 +48,6 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess: von den Grundlage
 - Eine IDE oder ein Texteditor – IntelliJ IDEA, VS Code, Eclipse – ganz wie Sie möchten.
 
 Das war’s. Keine zusätzlichen Parser, kein Selenium, nur reines Java und Aspose.HTML.
-
-![Beispiel für iterate nodelist java](https://example.com/iterate-nodelist-java.png "Beispiel für iterate nodelist java")
 
 *Bild‑Alt‑Text: Beispiel für iterate nodelist java*
 
@@ -220,8 +214,3 @@ Wir haben gerade den kompletten Workflow für **iterate nodelist java** behandel
 Probieren Sie es aus – ersetzen Sie die XPath‑Abfrage durch `//a/@href`, wenn Sie Links benötigen, oder ändern Sie den Dateipfad, um auf eine Live‑Webseite zu zeigen (denken Sie daran, das HTML zuerst abzurufen). Das Muster bleibt gleich, und die Möglichkeiten sind praktisch unbegrenzt.
 
 Wenn Sie auf Probleme gestoßen sind oder Ideen haben, dieses Tutorial zu erweitern, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden und beim Durchlaufen dieser NodeLists!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

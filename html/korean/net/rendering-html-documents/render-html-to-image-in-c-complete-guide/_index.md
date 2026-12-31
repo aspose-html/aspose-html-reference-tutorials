@@ -62,10 +62,6 @@ title: C#에서 HTML을 이미지로 렌더링하기 – 완전 가이드
 url: /ko/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 이미지로 렌더링 – 완전 가이드
 
 .NET 앱에서 **HTML을 이미지로 렌더링**해야 할 때, 어디서 시작해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 웹 미리보기를 위한 썸네일 생성기든, 이메일 템플릿을 공유 가능한 PNG로 변환하든, 선명한 그래픽과 읽기 쉬운 텍스트가 핵심입니다.
@@ -84,8 +80,6 @@ url: /ko/net/rendering-html-documents/render-html-to-image-in-c-complete-guide/
 - .NET 6+ (코드는 .NET Framework 4.6+에서도 동작합니다)  
 - 사용 중인 HTML 렌더링 라이브러리에 대한 참조 (예: **HtmlRenderer**, **HtmlAgilityPack**, 혹은 `HtmlRenderer.Render`를 제공하는 라이브러리)  
 - 이미 로드된 `HtmlDocument` 인스턴스 (파일이나 문자열에서 로드된 것으로 가정)
-
-![HTML을 이미지로 렌더링 예시](https://example.com/render-html-to-image.png "HTML을 이미지로 렌더링 예시 – 스타일이 적용된 웹 페이지의 깔끔한 PNG 스냅샷")
 
 ## 단계 1 – 이미지 렌더링 옵션 구성 (안티앨리어싱)
 
@@ -220,8 +214,3 @@ C#에서 **HTML을 이미지로 렌더링**하면서 **텍스트 선명도 향�
 - [Aspose를 사용하여 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose.HTML을 사용하여 .NET에서 HTML을 PNG로 렌더링](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

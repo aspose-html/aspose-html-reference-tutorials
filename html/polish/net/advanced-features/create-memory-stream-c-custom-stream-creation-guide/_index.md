@@ -24,10 +24,6 @@ title: Tworzenie strumienia pamięci w C# – Przewodnik tworzenia własnych str
 url: /pl/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzenie strumienia pamięci c# – Przewodnik tworzenia własnych strumieni
 
 Czy kiedykolwiek potrzebowałeś **create memory stream c#**, ale nie byłeś pewien, którego API wybrać? Nie jesteś jedyny. W wielu starszych projektach znajdziesz `IOutputStorage`, podczas gdy nowsze bazy kodu preferują `ResourceHandler`. W każdym razie cel jest ten sam: dostarczyć `Stream`, który może wykorzystać Twój framework.
@@ -152,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Ilustracja
 
-![Diagram pokazujący proces tworzenia strumienia pamięci c#](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* diagram pokazujący proces tworzenia strumienia pamięci c#
 
 ## Pełny działający przykład
@@ -259,8 +253,3 @@ A: Nowoczesny `ResourceHandler` wprowadza niewielki narzut związany z dodatkow�
 Właśnie omówiliśmy **create memory stream c#** ze wszystkich perspektyw, które możesz napotkać w praktyce. Teraz wiesz **how to create stream** używając zarówno starszego wzorca `IOutputStorage`, jak i nowszej klasy `ResourceHandler`, a także zobaczyłeś praktyczne wskazówki dotyczące **how to handle resources** w odpowiedzialny sposób oraz rozszerzenia wzorca o **custom stream creation** dla dużych plików lub scenariuszy async.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

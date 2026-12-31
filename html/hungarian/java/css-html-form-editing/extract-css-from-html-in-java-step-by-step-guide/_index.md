@@ -25,10 +25,6 @@ title: CSS kinyerése HTML‑ből Java‑ban – Lépésről lépésre útmutat�
 url: /hu/java/css-html-form-editing/extract-css-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑ből CSS kinyerése Java‑ban – Teljes útmutató
 
 Volt már, hogy **CSS‑t kell kinyerni HTML‑ből** Java kód írása közben? A CSS kinyerése HTML‑ből olyan, mintha tűt keresnénk egy szénakazalban, különösen akkor, ha a kaszkád lefutása után a végső számított értékekre is szükség van. A jó hír, hogy az Aspose.HTML‑del mindezt néhány sorban megteheted, a jól ismert `query selector java` szintaxis és egyszerű property getterek használatával.  
@@ -268,8 +264,3 @@ Ha a bekezdésnek nincs explicit `font-weight` deklarációja, a segédfüggvén
 ## Összegzés
 
 Most már tudod, hogyan **CSS‑t nyerj ki HTML‑ből** Java‑ban az Aspose.HTML segítségével, a `query selector java`‑val kiválasztva az elemeket, majd a `get css property java`‑t hívva mind a *megadott*, mind a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

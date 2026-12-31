@@ -52,10 +52,6 @@ title: Aspose.Html을 사용하여 C#에서 HTML을 바이트로 변환하는 �
 url: /ko/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Html을 사용하여 HTML을 바이트로 변환하는 방법
 
 .NET 애플리케이션에서 **HTML을 바이트로 변환**해야 할 경우, 이 가이드는 전체 과정을 단계별로 안내합니다. **HTML을 스트림으로 저장**하는 방법, **맞춤형 리소스 핸들러**를 연결하는 방법, 그리고 최종적으로 저장하거나 전송하거나 다른 곳에 삽입할 수 있는 바이트 배열을 가져오는 방법을 확인할 수 있습니다.
@@ -247,8 +243,3 @@ Byte array written to output.html (10234 bytes)
 - [C#에서 맞춤형 리소스 핸들러 – HTML을 ZIP으로 변환 튜토리얼](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [C#에서 HTML 저장 방법 – 맞춤형 리소스 핸들러 사용 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML 렌더링 방법 – 맞춤형 리소스 핸들러와 함께하는 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

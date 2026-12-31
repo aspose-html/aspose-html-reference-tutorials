@@ -10,10 +10,6 @@ url: /hu/java/conversion-html-to-various-image-formats/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML átalakítása különböző képfájl formátumokba – Oktatóanyagok
 
 Szeretné **HTML‑t GIF‑be** és más képfájl formátumokba, például BMP, JPEG, PNG és TIFF konvertálni? A **Aspose.HTML for Java** segítségével néhány sor kóddal alakíthatja át a HTML dokumentumokat magas minőségű képekké. Ebben az oktatóanyagban végigvezetjük a teljes folyamaton, elmagyarázzuk, miért lehet szüksége az egyes formátumokra, és gyakorlati példákat mutatunk, amelyeket egyszerűen beilleszthet a projektjeibe.
@@ -75,7 +71,6 @@ A HTML PNG képekké alakítása ideális veszteségmentes grafikákhoz, képern
 Ismerje meg, hogyan exportálhat HTML‑t PNG‑ként kötegelt módon Java‑ban az Aspose.HTML segítségével.
 ### [HTML átalakítása PNG‑be – DPI beállítása (Teljes útmutató)](./how-to-set-dpi-when-converting-html-to-png-complete-aspose-h/)
 Ismerje meg, hogyan állíthatja be a DPI‑t HTML‑t PNG‑be konvertáláskor az Aspose.HTML használatával. Részletes, lépésről‑lépésre útmutató.
-
 
 ### [HTML oldal mentése PNG‑ként Java‑val – Teljes útmutató](./save-html-page-as-png-with-java-complete-guide/)
 Ismerje meg, hogyan menthet HTML oldalt PNG‑ként Java‑ban az Aspose.HTML használatával. Részletes, lépésről‑lépésre útmutató.
@@ -257,13 +252,6 @@ A: Az Aspose kínál örökös és előfizetéses licenceket; vegye fel a kapcso
 
 ---
 
-**Last Updated:** 2025-12-19  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utoljára frissítve:** 2025-12-19  
+**Tesztelve:** Aspose.HTML for Java 24.12  
+**Szerző:** Aspose  

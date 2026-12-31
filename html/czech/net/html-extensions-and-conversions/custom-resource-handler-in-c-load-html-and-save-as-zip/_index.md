@@ -23,10 +23,6 @@ title: Vlastní obsluha zdrojů v C# – Načíst HTML a uložit jako ZIP
 url: /cs/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní manipulátor zdrojů – Načíst HTML z URL a uložit HTML jako ZIP
 
 Už jste někdy potřebovali **custom resource handler**, který načte živou stránku, uloží každý obrázek, skript a stylopis a poté vše zabalí do úhledného ZIP souboru? Nejste v tom sami. V mnoha automatizačních projektech – například offline čtečkách, archivních nástrojích nebo testovacích sadách – chcete **load HTML from URL**, zachytit všechny externí zdroje a následně **save HTML as ZIP** bez zápisu na disk.  
@@ -211,8 +207,3 @@ Právě jsme ukázali, jak **custom resource handler** může být klíčem k **
 Další kroky? Zkuste nahradit `MemoryStream` streamem založeným na souboru pro zpracování velkých webů, nebo experimentujte s `HtmlSaveOptions` pro úpravu výstupního rozvržení. Můžete také prozkoumat možnosti konverze PDF v Aspose.HTML, pokud budete potřebovat **download HTML with resources** jako PDF místo ZIP.
 
 Šťastné programování a ať jsou vaše archivy vždy uklizené!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

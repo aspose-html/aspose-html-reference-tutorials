@@ -53,10 +53,6 @@ title: Vytvořte PDF z HTML v C# – Kompletní programovací průvodce
 url: /cs/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit PDF z HTML** bez boje s desítkou nástrojů příkazové řádky? Nejste sami. Většina vývojářů narazí na tento problém, když potřebují převést dynamickou webovou stránku na tisknutelnou zprávu, fakturu nebo ke stažení brožuru.
@@ -231,8 +227,6 @@ V C# můžete také rozdělit HTML na sekce a opakovaně volat `AddPdfPages`, co
 
 Po spuštění ukázky otevřete `output.pdf` v libovolném PDF prohlížeči. Měli byste vidět věrné vykreslení `input.html` – nadpisy, odstavce a obrázky (pokud jsou) rozloženy na A4 stránkách. Velikost souboru se obvykle pohybuje od 50 KB pro čistý text až po několik stovek kilobajtů pro stránky s mnoha obrázky.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *Výše uvedený snímek obrazovky ukazuje jednoduchou HTML stránku převedenou na čisté PDF.*
 
 ## Shrnutí & Další kroky
@@ -244,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření PDF z HTML – C# krok za krokem průvodce](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Vytvoření HTML dokumentu se stylovaným textem a export do PDF – Kompletní průvodce](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

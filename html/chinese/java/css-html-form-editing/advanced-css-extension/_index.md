@@ -60,10 +60,6 @@ url: /zh/java/css-html-form-editing/advanced-css-extension/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose：使用 Aspose.HTML for Java 的高级 CSS 扩展技术
 
 ## 介绍
@@ -94,10 +90,8 @@ Configuration 存储渲染选项；UserAgent 管理 CSS 注入；HTMLDocument �
 
 `Configuration` 类是 Aspose.HTML 的核心对象，用于存储资源加载和 CSS 注入等渲染设置。
 
-```markdown
 ```java
 import com.aspose.html.HTMLDocument;
-```
 ```
 
 ## 步骤 1：设置配置
@@ -107,11 +101,9 @@ import com.aspose.html.HTMLDocument;
 
 Configuration 是保存渲染选项（如 JavaScript 和 CSS 启用）的核心对象。
 
-```markdown
 ```java
 // Initialize the configuration object
 com.aspose.html.Configuration configuration = new com.aspose.html.Configuration();
-```
 ```
 
 ## 步骤 2：访问 User Agent 服务
@@ -121,11 +113,9 @@ com.aspose.html.Configuration configuration = new com.aspose.html.Configuration(
 
 UserAgent 是控制资源加载并启用自定义样式表注入的服务。
 
-```markdown
 ```java
 // Get the User Agent service from the configuration
 com.aspose.html.services.IUserAgentService userAgent = configuration.getService(com.aspose.html.services.IUserAgentService.class);
-```
 ```
 
 ## 步骤 3：为页面边距定义自定义 CSS
@@ -133,7 +123,6 @@ com.aspose.html.services.IUserAgentService userAgent = configuration.getService(
 
 CSS 字符串通过 `setUserStyleSheet` 传入，确保在文档渲染前应用这些规则。
 
-```markdown
 ```java
 // Define custom CSS to control page layout
 userAgent.setUserStyleSheet(
@@ -154,18 +143,15 @@ userAgent.setUserStyleSheet(
         "}"
 );
 ```
-```
 
 ## 步骤 4：初始化 HTML 文档
 **直接答案：** 使用简单的 HTML 片段和已准备好的 `Configuration` 实例化 `HTMLDocument`；这将自定义 CSS 与文档内容关联。  
 
 `HTMLDocument` 表示内存中的单个 HTML 文件；它解析标记，应用注入的样式表，并准备 DOM 以供渲染。
 
-```markdown
 ```java
 // Initialize an HTML document with custom content
 com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>Hello World!!!</div>", ".", configuration);
-```
 ```
 
 ## 步骤 5：设置输出设备
@@ -173,11 +159,9 @@ com.aspose.html.HTMLDocument document = new com.aspose.html.HTMLDocument("<div>H
 
 该设备抽象化输出格式，自动处理分页、字体嵌入和图像光栅化。
 
-```markdown
 ```java
 // Initialize an XPS device for rendering output
 com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.xps.XpsDevice("output/output.xps");
-```
 ```
 
 ## 步骤 6：渲染文档
@@ -185,11 +169,9 @@ com.aspose.html.rendering.xps.XpsDevice device = new com.aspose.html.rendering.x
 
 `renderTo` 将渲染的页面直接流向设备，最小化内存使用，即使是大文档也能快速生成。
 
-```markdown
 ```java
 // Render the HTML document to the XPS device
 document.renderTo(device);
-```
 ```
 
 ## 常见问题及解决方案
@@ -229,11 +211,3 @@ A: 不需要，单一的 Aspose.HTML 许可证覆盖所有支持的格式（PDF�
 - [如何编辑 CSS - 使用 Aspose.HTML for Java 的高级外部 CSS 编辑](/html/java/editing-html-documents/advanced-external-css-editing/)
 - [使用 Aspose.HTML 在 Java 中创建带内部 CSS 的 HTML 文档](/html/java/editing-html-documents/implement-internal-css-html-documents/)
 - [从 HTML 创建 PDF – 在 Aspose.HTML for Java 中设置用户样式表](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

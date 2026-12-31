@@ -23,10 +23,6 @@ title: HTML-uitvoer genereren met Aspose.HTML – Volledige C#-gids
 url: /nl/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer HTML‑output met Aspose.HTML – Volledige C#‑gids
 
 Heb je je ooit afgevraagd hoe je **HTML‑output** kunt **genereren** vanuit een sjabloon zonder het bestandssysteem aan te raken? Je bent niet de enige. In veel server‑side scenario's heb je de HTML nodig als een stream—misschien om het te zippen, te verzenden via HTTP, of in te sluiten in een ander document.  
@@ -238,8 +234,3 @@ Volgende stappen kunnen zijn:
 * **Het resultaat streamen naar een ASP.NET Core‑endpoint** voor on‑the‑fly PDF‑conversie.  
 
 Probeer het uit, en je zult snel zien hoe flexibel de Aspose.HTML‑renderengine werkelijk is. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

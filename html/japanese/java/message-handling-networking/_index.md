@@ -7,10 +7,6 @@ weight: 25
 url: /ja/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java でのメッセージ処理とネットワーク
 
 ## 導入
@@ -59,10 +55,3 @@ Java 11 の HttpClient 認証機能を活用し、安全な HTTP リクエスト
 ### [Java でカスタムユーザーエージェントを設定 – サンドボックスでウェブページをロードするチュートリアル](./set-custom-user-agent-in-java-load-webpage-in-sandbox-tutori/)
 ### [Aspose.HTML を使用した Java での API データ取得 - 完全ガイド](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 この完全ガイドでは、Aspose.HTML を利用して Java で API データを取得し、処理する手順を詳しく解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

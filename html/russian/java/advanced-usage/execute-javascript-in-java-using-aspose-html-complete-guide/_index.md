@@ -31,10 +31,6 @@ title: Выполнение JavaScript в Java с использованием A
 url: /ru/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение JavaScript в Java – Полнофункциональное руководство
 
 Вы когда‑нибудь задумывались, как **execute JavaScript in Java** без перехода в браузер? Вы не одиноки. Многие разработчики Java сталкиваются с проблемой, когда нужно выполнить клиент‑сайд скрипты — например, динамически заполнить форму или прочитать значения, которые может вычислить только JavaScript.  
@@ -260,8 +256,3 @@ Result after JS: Hello from JavaScript!
 - [Как выполнять запросы к HTML в Java – Полное руководство](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Как редактировать дерево HTML‑документа в Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Как редактировать HTML с помощью Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

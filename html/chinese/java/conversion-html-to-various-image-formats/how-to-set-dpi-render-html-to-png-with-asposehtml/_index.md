@@ -22,10 +22,6 @@ title: 如何设置 DPI – 使用 AsposeHTML 将 HTML 渲染为 PNG
 url: /zh/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-html-to-png-with-asposehtml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置 DPI – 使用 AsposeHTML 将 HTML 渲染为 PNG
 
 有没有想过 **如何设置 DPI** 来生成类似截图的网页图像？也许你需要 300 DPI 的 PNG 用于打印，或者为移动应用准备低分辨率的缩略图。无论哪种情况，关键是告诉渲染引擎你想要的逻辑 DPI，然后让它完成繁重的工作。
@@ -33,8 +29,6 @@ url: /zh/java/conversion-html-to-various-image-formats/how-to-set-dpi-render-htm
 在本教程中，我们将使用一个实时 URL，将其渲染为 PNG 文件，**设置视口大小**，调整 DPI，最后 **将 HTML 保存为 PNG**——全部使用 Aspose.HTML for Java。无需外部浏览器，无需繁琐的命令行工具——只需干净的 Java 代码，直接放入任意 Maven 或 Gradle 项目中。
 
 > **小贴士：** 如果你只需要快速生成缩略图，可以保持 DPI 为 96 DPI（大多数屏幕的默认值）。如果是用于打印的资产，请将其提升至 300 DPI 或更高。
-
-![如何设置 DPI 示例](https://example.com/images/how-to-set-dpi.png "如何设置 DPI 示例")
 
 ## 你需要准备的东西
 
@@ -217,8 +211,3 @@ public class RenderHtmlToPng {
 接下来，你可以尝试不同的 DPI 值、更大的视口，甚至批量处理一系列 URL。想把整个网站转换为 PNG 缩略图？只需遍历 URL 数组并复用相同的 sandbox 配置。
 
 祝渲染愉快，愿你的截图始终像素完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

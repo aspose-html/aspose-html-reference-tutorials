@@ -56,10 +56,6 @@ title: Mengonversi HTML ke Markdown dengan output bergaya GitLab di Python
 url: /id/python/general/convert-html-to-markdown-with-gitlab-flavored-output-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke Markdown dengan output bergaya GitLab di Python
 
 Jika Anda perlu **mengonversi HTML ke markdown** dengan cepat, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Baik Anda mendokumentasikan situs statis besar atau mengekspor satu artikel, contoh di bawah menangani halaman besar, menerapkan sintaks markdown bergaya GitLab, dan menyimpan hasilnya dengan satu panggilan.
@@ -69,7 +65,7 @@ Anda juga akan belajar **cara mengonversi HTML** dengan kontrol detail atas pena
 ## Apa yang Anda butuhkan
 
 - Python 3.9 atau lebih baru  
-- `aspose-html` package (`pip install aspose-html`)  
+- `aspose-html` package (`pip install aspose-html-net`)  
 - File HTML lokal (misalnya, `large_page.html`) yang ingin Anda ubah  
 
 Tidak diperlukan alat build tambahan atau konverter eksternal.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Mengonversi HTML ke Markdown di .NET dengan Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Mengonversi HTML ke Markdown di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Cara Mengatur Offset Saat Mengonversi HTML ke Markdown di Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

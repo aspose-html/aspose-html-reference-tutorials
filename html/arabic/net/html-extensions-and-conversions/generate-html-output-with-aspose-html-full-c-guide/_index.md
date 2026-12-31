@@ -23,10 +23,6 @@ title: إنشاء مخرجات HTML باستخدام Aspose.HTML – دليل C#
 url: /ar/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخرجات HTML باستخدام Aspose.HTML – دليل C# الكامل
 
 هل تساءلت يومًا كيف **توليد مخرجات HTML** من قالب دون لمس نظام الملفات؟ لست الوحيد. في العديد من السيناريوهات على جانب الخادم تحتاج إلى HTML كتيار—ربما لضغطه، إرساله عبر HTTP، أو تضمينه في مستند آخر.  
@@ -238,8 +234,3 @@ class Program
 * **بث النتيجة إلى نقطة نهاية ASP.NET Core** للتحويل الفوري إلى PDF.
 
 جرّب ذلك، وسترى سريعًا مدى مرونة محرك عرض Aspose.HTML حقًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

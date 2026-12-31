@@ -23,10 +23,6 @@ title: 'Aspose HTML možnosti uložení: Uložit HTML do proudu v C#'
 url: /cs/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML Save Options: Uložení HTML do proudu v C#
 
 Už jste někdy potřebovali **Aspose HTML Save Options** k zachycení vygenerovaného HTML dokumentu, aniž byste se dotkli souborového systému? Nejste v tom sami. V mnoha webově orientovaných aplikacích chceme mít vše v paměti — ať už pro unit testování, odesílání značkování po síti, nebo prostě pro vyhnutí se dočasným souborům.  
@@ -226,8 +222,3 @@ Prošli jsme kompletním scénářem **Aspose HTML Save Options**: vytvoření d
 Co dál? Zkuste rozšířit handler tak, aby zachycoval CSS soubory, nebo přesměrujte výsledný řetězec přímo do HTTP odpovědi pro webové API. Můžete také experimentovat s `PdfSaveOptions` a generovat PDF ze stejného dokumentu v paměti — Aspose to umožňuje velmi jednoduše.
 
 Máte otázky nebo netradiční případ použití? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

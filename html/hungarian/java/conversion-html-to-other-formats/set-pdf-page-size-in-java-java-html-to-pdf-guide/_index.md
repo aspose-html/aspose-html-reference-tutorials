@@ -25,10 +25,6 @@ title: PDF oldalméret beállítása Java-ban – Java HTML-t PDF-re útmutató
 url: /hu/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméret beállítása Java-ban – Java HTML to PDF útmutató
 
 Valaha is szükséged volt **PDF oldalméret beállítására** Java-ból, de nem tudtad, melyik API hívást kellene használnod? Nem vagy egyedül. Sok projektben a kész PDF összenyomott vagy nyújtott lesz, mert az alapértelmezett oldalméretek nem egyeznek az eredeti HTML elrendezéssel.
@@ -219,10 +215,3 @@ Készen állsz a következő lépésre? Próbáld ki a **A4** helyett a **letter
 - **Set A4 Page Size** – Merülj el mélyebben az egyedi oldalméretekben számlák vagy nyugták esetén.  
 
 Ha bármilyen problémába ütközöl, hagyj megjegyzést alább. Boldog kódolást, és élvezd a tökéletes méretű PDF‑eket! 
-
-![PDF oldalméret beállításának példája](https://example.com/images/set-pdf-page-size.png "pdf oldalméret beállítása")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

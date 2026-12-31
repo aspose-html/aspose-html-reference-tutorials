@@ -24,10 +24,6 @@ title: Vykreslení HTML do PNG v C# – Kompletní průvodce s Aspose.HTML
 url: /cs/net/rendering-html-documents/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML do PNG v C# – Kompletní průvodce s Aspose.HTML
 
 Už jste někdy potřebovali **renderovat HTML do PNG**, ale nebyli jste si jisti, která knihovna vám poskytne ostré výsledky? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když se snaží zachytit snímek živé webové stránky pro zprávy, miniatury nebo náhledy e‑mailů.  
@@ -200,8 +196,3 @@ S tímto základem můžete **převést webovou stránku na obrázek**, **uloži
 - Spojte více renderů do jedné sprite sheet pro UI asset pipeline.  
 
 Máte otázky nebo narazili na problém? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

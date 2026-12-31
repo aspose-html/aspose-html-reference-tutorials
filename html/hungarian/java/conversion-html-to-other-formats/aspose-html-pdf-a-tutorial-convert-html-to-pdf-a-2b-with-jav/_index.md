@@ -52,10 +52,6 @@ title: PDF/A létrehozása HTML-ből Java-ban az Aspose.HTML segítségével
 url: /hu/java/conversion-html-to-other-formats/aspose-html-pdf-a-tutorial-convert-html-to-pdf-a-2b-with-jav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML PDF/A oktató – HTML konvertálása PDF/A‑2b‑re Java-ban
 
 Ever wondered how to turn a plain HTML invoice into a PDF/A‑2b file that passes archival checks? You’re not the only one. In this **aspose html pdfa tutorial** we’ll walk through the exact steps you need, from setting up the environment to verifying compliance, all with ready‑to‑run Java code. **How to create PDF/A** from HTML is a common requirement for long‑term document storage, and this guide shows you a production‑ready way to achieve it.
@@ -312,20 +308,12 @@ Ebben a **aspose html pdfa tutorial**‑ban mindent lefedtünk, amire szüksége
 
 ---
 
-**Last Updated:** 2026-09-29  
-**Tested With:** Aspose.HTML for Java 24.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-29  
+**Tesztelve:** Aspose.HTML for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [HTML konvertálása PDF Java‑ra – Környezet beállítása az Aspose.HTML‑ben](/html/java/configuring-environment/)
 - [Hogyan konvertáljunk HTML‑t PDF‑re Java‑ban – Az Aspose.HTML for Java használatával](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML konvertálása PDF‑re Java‑ban – Oldalmargók beállítása az Aspose.HTML‑el](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: C#'ta HTML sıkıştırma – Tam Adım Adım Kılavuz
 url: /tr/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile HTML sıkıştırma – Tam Adım‑Adım Kılavuz
 
 Hiç **HTML sıkıştırma** dosyalarına ihtiyaç duydunuz mu, böylece bir sayfayı CSS'i, resimleri ve betikleriyle tek bir paket olarak gönderebilirsiniz? Tek başınıza değilsiniz. Birçok web dağıtım senaryosunda, bir arkadaşın bir klasöre bırakıp anında açabileceği taşınabilir bir paket istersiniz. İyi haber şu ki, birkaç satır C# ve Aspose.HTML kütüphanesi ile **HTML'i CSS ile kaydedebilir**, resimleri gömebilir ve **C# zip arşivi oluştur** herhangi bir geçici klasör kullanmadan.
@@ -264,8 +260,3 @@ Bir sonraki meydan okumaya hazır mısınız? Birden fazla HTML sayfasını tek 
 Bu kılavuzu faydalı bulduysanız, paylaşın, kendi düzenlemelerinizle bir yorum bırakın veya PDF dönüşümü ya da HTML'den görüntü oluşturma gibi daha gelişmiş senaryolar için Aspose.HTML belgelerini inceleyin. Kodlamanın tadını çıkarın!
 
 ![HTML sıkıştırma](/images/how-to-zip-html.png){: .center-image alt="HTML sıkıştırma illüstrasyonu"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

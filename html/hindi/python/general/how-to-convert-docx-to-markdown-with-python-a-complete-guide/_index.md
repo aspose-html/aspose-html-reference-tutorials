@@ -52,10 +52,6 @@ title: Python के साथ docx को markdown में कैसे ब�
 url: /hi/python/general/how-to-convert-docx-to-markdown-with-python-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ docx को markdown में कैसे बदलें – एक पूर्ण गाइड
 
 यदि आपको **convert docx to markdown** करने की आवश्यकता है, तो यह गाइड Aspose.Words for Python का उपयोग करके एक सरल तरीका दिखाता है। आप यह भी सीखेंगे कि कैसे **export docx to md** किया जाए, फ़ॉर्मेटर को कस्टमाइज़ किया जाए, और **save Word as markdown** एक ही पुन: उपयोग योग्य स्क्रिप्ट में किया जाए।
@@ -237,8 +233,3 @@ md_opts.export_notes = True
 - [markdown को html में बदलें – Java गाइड PDF आउटपुट के साथ](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Java में Markdown को PDF में बदलें – पूर्ण गाइड](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-complete-guide/)
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

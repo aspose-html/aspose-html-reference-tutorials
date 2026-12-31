@@ -24,10 +24,6 @@ title: Конвертировать EPUB в PDF с внедрёнными шри
 url: /ru/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать EPUB в PDF с внедрёнными шрифтами в Java
 
 Когда‑нибудь вам нужно было **конвертировать EPUB в PDF**, но вы боялись, что полученный файл потеряет красивую типографику? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда PDF переходит к стандартным шрифтам, портя восприятие текста.  
@@ -44,8 +40,6 @@ url: /ru/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-
 - Нормальная IDE (IntelliJ IDEA, Eclipse или даже VS Code).  
 
 Вот и всё. Если у вас уже есть проект Maven или Gradle, просто добавьте зависимость Aspose.HTML и вы готовы к работе.
-
-![конвертировать epub в pdf с внедрёнными шрифтами](image-placeholder.png "Иллюстрация конвертации файла EPUB в PDF с внедрёнными шрифтами")
 
 ## Шаг 1: Настройте проект и добавьте Aspose.HTML
 
@@ -202,8 +196,3 @@ pdfOptions.setImageCompressionQuality(80); // 0‑100, higher = better quality
 Мы прошли полный, готовый к запуску пример, который **convert epub to pdf** одновременно **embed fonts in pdf**, **how to embed fonts pdf**, **subset fonts in pdf**, и **enable font embedding pdf** — всё это с помощью нескольких строк кода на Java. Главный вывод? Включите `setEmbedFonts` и `setSubsetFonts`, чтобы сохранить типографику и держать размер файлов в разумных пределах.  
 
 Попробуйте на своих EPUB‑файлах, поиграйте с параметрами конвертации, и у вас будет надёжный конвейер для создания красиво отрисованных PDF каждый раз. Есть вопросы или «упрямый» EPUB, который отказывается работать? Оставляйте комментарий ниже — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: HTML dokumentum létrehozása C# – Lépésről lépésre útmutató
 url: /hu/net/html-extensions-and-conversions/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása C# – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt már **HTML dokumentum létrehozása C#**-ra, és azt azonnal PDF‑vé alakítani? Nem vagy egyedül ezzel a problémával – a jelentéseket, számlákat vagy e‑mail sablonokat készítő fejlesztők gyakran teszik fel ugyanazt a kérdést. A jó hír, hogy az Aspose.HTML segítségével létrehozhatsz egy HTML fájlt, programozottan stílusozhatod CSS‑szel, és **HTML PDF‑vé renderelheted** csupán néhány sorban.
@@ -236,8 +232,3 @@ A lehetőségek végtelenek – ha egyszer a HTML‑PDF csővezeték működik, 
 ---
 
 *Készen állsz a következő szintre? Szerezd be a legújabb Aspose.HTML verziót, próbálj ki különböző CSS tulajdonságokat, és oszd meg az eredményeidet a kommentekben. Boldog kódolást!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

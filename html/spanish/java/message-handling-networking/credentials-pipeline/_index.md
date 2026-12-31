@@ -75,10 +75,6 @@ url: /es/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo manejar credenciales en Aspose.HTML para Java
 
 ## Introducción
@@ -197,11 +193,3 @@ Ahora sabe **how to handle credentials** en Aspose.HTML para Java usando una can
 - [Cargar documentos HTML con credenciales en .NET con Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Cargar HTML usando URL en .NET con Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [Cargar documentos HTML de forma asíncrona en .NET con Aspose.HTML](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

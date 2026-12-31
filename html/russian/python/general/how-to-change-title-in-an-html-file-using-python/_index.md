@@ -34,10 +34,6 @@ title: Как изменить заголовок в HTML‑файле с пом
 url: /ru/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить заголовок в HTML‑файле с помощью Python
 
 Если вам нужно **как изменить заголовок** в HTML‑документе программно, Python делает эту задачу простой. В этом руководстве вы прочитаете HTML‑файл, обновите элемент `<title>` и сохраните изменённый HTML обратно на диск — все это с понятным, готовым к запуску кодом.
@@ -256,8 +252,3 @@ python change_title.py
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,17 +60,11 @@ title: Как использовать Aspose для конвертации HTML
 url: /ru/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose для конвертации HTML в PDF – Полное руководство
 
 Когда‑то задавались вопросом **как использовать Aspose**, если нужно превратить громоздкий HTML‑отчёт в изящный PDF? Вы не одни. Многие разработчики сталкиваются с проблемой **конвертации HTML в PDF** без переполнения памяти, особенно когда исходный файл весит несколько мегабайт.  
 
 В этом руководстве мы пройдём пошаговый пример, показывающий **как использовать Aspose** для **save HTML as PDF**, включим потоковую запись и проверим, что результат выглядит правильно. К концу вы получите переиспользуемый фрагмент кода, который можно вставить в любой Python‑проект.
-
-![как использовать aspose процесс конвертации](placeholder-image.png)
 
 ## Что покрывает это руководство
 
@@ -87,7 +81,7 @@ url: /ru/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Колёса Aspose.HTML рассчитаны на версии 3.8 и новее. |
-| `aspose.html` package (`pip install aspose-html`) | Основная библиотека, выполняющая всю тяжёлую работу. |
+| `aspose.html` package (`pip install aspose-html-net`) | Основная библиотека, выполняющая всю тяжёлую работу. |
 | A valid HTML file (`huge_report.html`) | Исходный файл, который будет конвертироваться. |
 | Write permission to the output folder | Необходимо для **save HTML as PDF**. |
 
@@ -98,7 +92,7 @@ url: /ru/python/general/how-to-use-aspose-for-html-to-pdf-conversion-complete-gu
 Первым делом. Нужно установить библиотеку в ваш виртуальный окружение. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 После установки импортируйте нужные классы:
@@ -281,8 +275,3 @@ options.pdf_security.user_password = "user456"
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF – Web Request Execution in Aspose.HTML for Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hur man frågar HTML i Java – Välj element, filtrera efter attribut oc
 url: /sv/java/css-html-form-editing/how-to-query-html-in-java-select-elements-filter-by-attribut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man frågar HTML i Java – Komplett guide
 
 Har du någonsin undrat **hur man frågar HTML** när du behöver hämta data från en statisk sida? Kanske bygger du ett pris‑övervakningsverktyg eller skrapar produktlistor för en katalog. I båda fallen kommer du snart att upptäcka att välja rätt noder och extrahera deras text är kärnan i jobbet.  
@@ -199,8 +195,3 @@ Kör koden, justera selektorn så att den matchar din egen markup, och se hur da
 ![exempel på hur man frågar html](/images/query-html-example.png "exempel på hur man frågar html")
 
 *Bilden visar konsolutdata från programmet, som illustrerar de extraherade produkttitlarna och priserna.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

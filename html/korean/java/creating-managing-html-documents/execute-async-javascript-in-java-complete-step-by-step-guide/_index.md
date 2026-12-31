@@ -22,10 +22,6 @@ title: Java에서 비동기 JavaScript 실행 – 완전 단계별 가이드
 url: /ko/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 비동기 JavaScript 실행 – 완전 단계별 가이드
 
 Java 애플리케이션에서 **비동기 JavaScript 실행**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 서버‑사이드 Java와 클라이언트‑사이드 스크립트를 연결하려다 이 장벽에 부딪힙니다. 좋은 소식은 Aspose.HTML을 사용하면 전체 `fetch` 호출을 실행하고, 로컬 JSON 파일을 읽으며, 결과를 Java 코드로 다시 가져올 수 있다는 점입니다—브라우저는 전혀 필요하지 않습니다.
@@ -214,8 +210,6 @@ public class JsExecution {
 
 ## 시각적 개요  
 
-![비동기 JavaScript 실행 결과 스크린샷](https://example.com/placeholder.png "비동기 JavaScript 콘솔 출력")
-
 *이미지 대체 텍스트:* **비동기 JavaScript** 콘솔 출력에서 가져온 제목을 보여줍니다.
 
 ---
@@ -233,8 +227,3 @@ public class JsExecution {
 이 모든 확장은 HTML 로드, JSON 읽기, JavaScript fetch 실행이라는 핵심 아이디어를 기반으로 하므로, 이미 심화 실험을 위한 준비가 된 셈입니다.
 
 궁금한 점이나 문제가 발생하면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

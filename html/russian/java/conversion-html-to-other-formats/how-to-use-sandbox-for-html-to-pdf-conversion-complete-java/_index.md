@@ -55,10 +55,6 @@ title: Как использовать песочницу для конверт�
 url: /ru/java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как использовать sandbox для конвертации HTML‑to‑PDF – Полное руководство по Java
 
 Когда‑нибудь задавались вопросом **как использовать sandbox**, когда нужно превратить веб‑страницу в PDF, не подвергая основное приложение риску от опасных скриптов? Вы не одиноки. Многие разработчики сталкиваются с проблемой при попытке **конвертировать HTML в PDF** и беспокоятся о вредоносном JavaScript или неожиданных сетевых запросах.  
@@ -158,8 +154,6 @@ Conversion.convert(
 
 После завершения программы вы найдёте `responsive.pdf` в папке `output`. Откройте его в любом PDF‑просмотрщике, и вы увидите точный макет `responsive.html`, отрендеренный на виртуальном экране 1280 × 800 с фактором DPI 2.0. Все изображения, шрифты и CSS‑медиа‑запросы должны учитывать **установленный размер viewport** и **пользовательский user‑agent**, заданные ранее.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Текст альтернативы изображения:* как использовать sandbox – схема рабочего процесса sandbox
 
 ## Шаг 5 – Полный рабочий пример
@@ -242,8 +236,3 @@ public class SandboxExample {
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

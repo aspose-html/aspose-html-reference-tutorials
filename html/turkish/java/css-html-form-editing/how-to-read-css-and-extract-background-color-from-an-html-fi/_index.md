@@ -48,10 +48,6 @@ title: Java’da CSS’i okuyup bir HTML dosyasından arka plan rengini çıkarm
 url: /tr/java/css-html-form-editing/how-to-read-css-and-extract-background-color-from-an-html-fi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML dosyasından CSS nasıl okunur ve arka plan rengi nasıl çıkarılır
 
 Statik bir HTML belgesinden **css nasıl okunur** ihtiyacınız varsa, bu kılavuz size eksiksiz, çalıştırılabilir bir çözüm sunar. **html dosyasını ayrıştırma**, bir öğeyi ID’siyle bulma, hesaplanmış stili elde etme ve **arka plan rengini çıkarma** işlemlerini Java kodunuzdan çıkmadan öğrenebileceksiniz.
@@ -289,17 +285,10 @@ public class ExtractBackgroundColor {
             Document doc = loadHtml(html
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalarla birlikte eksiksiz çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [How to Get CSS Property in Java – Read Element Background Color](/html/english/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/)
 - [how to use getcomputedstyle in Java – Extract background color and other CSS](/html/english/java/css-html-form-editing/how-to-use-getcomputedstyle-in-java-extract-background-color/)
 - [How to Read CSS in Java – Extract Computed Styles Step‑by‑Step](/html/english/java/css-html-form-editing/how-to-read-css-in-java-extract-computed-styles-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

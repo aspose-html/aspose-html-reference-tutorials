@@ -24,10 +24,6 @@ title: Thêm phần tử con vào body trong Java – Hướng dẫn đầy đ�
 url: /vi/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phần tử con vào body trong Java – Hướng dẫn đầy đủ Aspose.HTML
 
 Bạn đã bao giờ cần **thêm phần tử con vào body** của một tệp HTML khi làm việc với Java, nhưng không biết bắt đầu từ đâu? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn tương tự khi muốn **thêm đoạn văn vào html** một cách nhanh chóng, đặc biệt là khi làm việc với mẫu email hoặc các trang web động.
@@ -142,8 +138,6 @@ Và `modified.html` hiện trông như sau (đoạn trích):
 
 Chú ý đoạn `<p>` mới ngay trước thẻ `</body>` – đó là hiệu ứng **append child to body** mà chúng ta muốn đạt được.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "ví dụ append child to body")
-
 *Image alt text: **append child to body** hình minh họa*
 
 ## Câu hỏi thường gặp & Những lưu ý
@@ -188,8 +182,3 @@ Chúng ta bắt đầu với một tệp HTML đơn giản, **append child to bo
 Nếu bạn đã theo dõi, bây giờ bạn đã có nền tảng vững chắc để tạo HTML động trong Java. Hãy tùy chỉnh ví dụ, kết hợp với các thư viện khác, hoặc tích hợp vào một dịch vụ web lớn hơn. Không giới hạn gì cả.
 
 Chúc bạn lập trình vui vẻ, và mong các thao tác DOM của bạn luôn suôn sẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

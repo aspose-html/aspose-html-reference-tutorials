@@ -23,10 +23,6 @@ title: Atur Ukuran Halaman PDF di C# – Konversi HTML ke PDF
 url: /id/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Ukuran Halaman PDF di C# – Mengonversi HTML ke PDF
 
 Pernahkah Anda perlu **mengatur ukuran halaman PDF** saat *mengonversi HTML ke PDF* dan bertanya‑tanya mengapa hasilnya selalu tampak tidak terpusat? Anda tidak sendirian. Pada tutorial ini kami akan menunjukkan secara tepat cara **mengatur ukuran halaman PDF** menggunakan Aspose.HTML, menyimpan HTML sebagai PDF, dan bahkan menghasilkan PDF A4 dengan teks yang tajam berkat hinting.
@@ -180,8 +176,6 @@ Itu cara ringkas untuk **c# html to pdf** tanpa menulis ulang boilerplate setiap
 
 ![Diagram showing how HTML content flows into Aspose.HTML, gets rendered with TextOptions, and finally saved as a PDF with the specified page size](/images/set-pdf-page-size-diagram.png)
 
-*Teks alt gambar mencakup kata kunci utama untuk membantu SEO.*
-
 ## Kesimpulan
 
 Kami telah menelusuri seluruh proses untuk **mengatur ukuran halaman PDF** ketika Anda **mengonversi html ke pdf** menggunakan Aspose.HTML di C#. Anda belajar cara **menyimpan html sebagai pdf**, mengaktifkan text hinting untuk output yang lebih tajam, dan **menghasilkan pdf a4** dengan dimensi yang tepat. Metode helper yang dapat digunakan kembali menunjukkan cara bersih untuk melakukan konversi **c# html to pdf** di berbagai proyek.
@@ -189,8 +183,3 @@ Kami telah menelusuri seluruh proses untuk **mengatur ukuran halaman PDF** ketik
 Apa selanjutnya? Coba ganti dimensi A4 dengan ukuran struk khusus, bereksperimen dengan `TextOptions` lain (seperti `FontEmbeddingMode`), atau rangkai beberapa fragmen HTML menjadi PDF multi‑halaman. Pustakanya fleksibel—jadi silakan dorong batasnya.
 
 Jika Anda merasa panduan ini berguna, beri bintang di GitHub, bagikan kepada rekan tim, atau tinggalkan komentar dengan tips Anda sendiri. Selamat coding, dan nikmati PDF berukuran sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

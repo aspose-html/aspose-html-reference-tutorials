@@ -66,10 +66,6 @@ url: /zh-hant/java/advanced-usage/dom-mutation-observer-observing-node-additions
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DOM 變更觀察器在 Aspose.HTML for Java 中將元素附加至 body
 
 如果您是需要在 DOM 中監視每一次變更，同時 **append element to body** 的 Java 開發人員，您來對地方了。Aspose.HTML for Java 讓您輕鬆 **create HTML document Java** 物件、附加 Mutation Observer，並在節點新增、移除或變更時即時回應。在本步驟教學中，我們將完整說明整個流程——從設定文件到乾淨地 **disconnect mutation observer**——讓您能自信地在 Java 應用程式中監控 DOM 變更。
@@ -223,9 +219,9 @@ A: 呼叫 `observer.disconnect()`（Step 5），若您建立了 `HTMLDocument`
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
+**最後更新：** 2026-09-03  
+**測試環境：** Aspose.HTML for Java 24.11  
+**作者：** Aspose  
 **Related resources:** [Aspose.HTML forum](https://forum.aspose.com/) | [Aspose.HTML for Java documentation](https://reference.aspose.com/html/java/)
 
 ## 相關教學
@@ -233,11 +229,3 @@ A: 呼叫 `observer.disconnect()`（Step 5），若您建立了 `HTMLDocument`
 - [使用 Aspose.HTML for Java 的進階 Mutation Observer](/html/java/mutation-observers-handlers/mutation-observer/)
 - [在 Aspose.HTML for Java 中處理文件載入事件](/html/java/creating-managing-html-documents/handle-document-load-events/)
 - [從字串建立 HTML 文件於 Aspose.HTML for Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

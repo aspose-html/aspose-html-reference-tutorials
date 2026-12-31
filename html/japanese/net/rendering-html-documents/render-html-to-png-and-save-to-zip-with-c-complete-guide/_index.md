@@ -21,10 +21,6 @@ title: C#でHTMLをPNGにレンダリングし、ZIPに保存する完全ガイ�
 url: /ja/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でHTMLをPNGにレンダリングしZIPに保存する – 完全ガイド
 
 HTMLを**PNGにレンダリング**したいけど、画像と元のマークアップを一緒に保持する方法が分からない、ということはありませんか？同じ壁にぶつかる開発者は多いです。レポートツールやメールサムネイル、オフラインドキュメントバンドルを作成するときに特にです。
@@ -270,7 +266,3 @@ A: 組み込みの `ZipArchive` では暗号化はサポートされていませ
 ## Conclusion
 
 これで、  
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

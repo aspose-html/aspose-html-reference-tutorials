@@ -42,10 +42,6 @@ title: Hoe je een prefix toevoegt aan HTML‑koppen met Python – Stapsgewijze 
 url: /nl/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een prefix aan HTML-koppen toe te voegen met Python – Complete tutorial
 
 Het toevoegen van een prefix aan HTML-koppen met Python is een veelvoorkomende behoefte wanneer je een site onderhoudt die vaak wordt bijgewerkt. In deze gids lopen we door het selecteren van meerdere koppen, het wijzigen van HTML-titels, en het opslaan van de aangepaste HTML—alles zonder je editor te verlaten.  
@@ -266,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML bewerken met Aspose.HTML voor Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Hoe CSS toevoegen – Inline CSS aan HTML‑documenten in Aspose.HTML voor Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hoe HTML queryen in Java – Complete tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

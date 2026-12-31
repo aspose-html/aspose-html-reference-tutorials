@@ -46,10 +46,6 @@ title: โหลด HTML จาก URL ใน Java – คู่มือฉบ�
 url: /th/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด HTML จาก URL ใน Java – คู่มือฉบับเต็มด้วย CSS & XPath
 
 เคยต้องการ **โหลด HTML จาก URL** ในแอป Java และดึงลิงก์เฉพาะโดยไม่ต้องเขียนเว็บ‑ครอเลอร์เต็มรูปแบบหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างตัวจัดการดาวน์โหลด, ตัวรวบรวมเนื้อหา, หรือแค่อยากรู้เกี่ยวกับหน้าที่คุณเยี่ยมชม การสามารถดึงหน้าเว็บ, **ค้นหา HTML ด้วย CSS**, แล้ว **นับโหนด XPath** เป็นทักษะที่มีประโยชน์
@@ -278,8 +274,3 @@ XPath found 3 nodes.
 - [โหลดเอกสาร HTML จาก Stream ด้วย Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [โหลดเอกสาร HTML จากไฟล์ใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [จัดการเหตุการณ์การโหลดเอกสารใน Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

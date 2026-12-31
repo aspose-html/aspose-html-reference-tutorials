@@ -43,10 +43,6 @@ title: Dapatkan Gaya Terhitung Java – Panduan Pemrograman Lengkap
 url: /id/java/creating-managing-html-documents/get-computed-style-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Computed Style Java – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **get computed style java** untuk elemen tertentu saat Anda mem-parsing HTML dalam aplikasi Java? Anda tidak sendirian—banyak pengembang mengalami hambatan yang sama ketika mencoba membaca nilai CSS akhir yang akan diterapkan oleh browser. Dalam tutorial ini kami akan menjelaskan cara memuat dokumen HTML java, mengambil elemen berdasarkan id java, dan akhirnya mengambil computed background‑color menggunakan Aspose.HTML. Pada akhir tutorial, Anda akan memiliki program siap‑jalankan dan pemahaman yang kuat mengapa setiap langkah penting.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengedit Pohon Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Menangani Event Muat Dokumen di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Menyimpan Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

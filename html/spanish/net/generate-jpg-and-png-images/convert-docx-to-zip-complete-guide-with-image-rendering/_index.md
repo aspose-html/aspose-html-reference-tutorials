@@ -51,10 +51,6 @@ title: convertir docx a zip – Guía completa con renderizado de imágenes
 url: /es/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convertir docx a zip – Tutorial completo con exportación PNG
 
 ¿Alguna vez te has preguntado cómo **convertir docx a zip** y además obtener cada página como una imagen PNG nítida? No eres el único. Muchos desarrolladores necesitan tomar un archivo Word, empaquetarlo y luego renderizar cada página para vista previa o generación de miniaturas, especialmente cuando trabajan en servidores Linux donde la interoperabilidad con Office no es una opción.
@@ -283,7 +279,6 @@ Ahora puedes integrar este flujo en procesadores por lotes, servicios web o pipe
 
 ![ejemplo de convertir docx a zip mostrando salida PNG](/images/convert-docx-to-zip.png "convertir docx a zip – páginas PNG renderizadas")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -291,8 +286,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo usar Aspose para renderizar HTML a PNG – Guía paso a paso](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cómo renderizar HTML como PNG – Guía completa en C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

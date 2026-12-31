@@ -63,10 +63,6 @@ title: Cách giới hạn độ sâu tài nguyên lồng nhau với Aspose.HTML 
 url: /vi/python/general/how-to-limit-nested-resource-depth-with-aspose-html-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách giới hạn độ sâu tài nguyên lồng nhau với Aspose.HTML trong Python
 
 Nếu bạn cần **giới hạn độ sâu tài nguyên lồng nhau** khi chuyển đổi HTML bằng Aspose.HTML, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Python. Kiểm soát thuộc tính `max_handling_depth` ngăn ngừa việc đệ quy không kiểm soát khi một trang bao gồm các tài nguyên lồng sâu như khung (frames) hoặc stylesheet được liên kết.
@@ -78,7 +74,7 @@ Bạn cũng sẽ hiểu tại sao việc đặt giới hạn độ sâu lại qu
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8 hoặc mới hơn đã được cài đặt  
-- Gói `aspose.html` (`pip install aspose-html`)  
+- Gói `aspose.html` (`pip install aspose-html-net`)  
 - Kiến thức cơ bản về quy trình chuyển đổi của Aspose.HTML  
 
 Các mục này là những phụ thuộc duy nhất cho các ví dụ dưới đây.
@@ -199,7 +195,6 @@ Sẵn sàng khám phá thêm? Hãy thử kết hợp giới hạn độ sâu v�
 --- 
 
 *Hình ảnh minh họa cài đặt giới hạn độ sâu (tùy chọn):*  
-![Ảnh chụp màn hình hiển thị cài đặt giới hạn độ sâu tài nguyên lồng nhau trong Python](placeholder.png "giới hạn độ sâu tài nguyên lồng nhau")
 
 ## Bạn nên học gì tiếp theo?
 
@@ -208,8 +203,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trình xử lý tài nguyên tùy chỉnh trong Aspose HTML – Hướng dẫn lưu vào Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Cách lưu HTML trong C# – Hướng dẫn đầy đủ sử dụng Trình xử lý tài nguyên tùy chỉnh](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Xử lý tin nhắn và mạng trong Aspose.HTML cho Java](/html/english/java/message-handling-networking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

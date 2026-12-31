@@ -9,10 +9,6 @@ url: /ja/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB を画像に変換する際の画像背景色の設定
 
 最新のウェブおよび文書ワークフローでは、**Aspose.HTML for Java** を使用すると、EPUB のような電子書籍をラスタ画像に変換し、ビジュアル出力を完全にコントロールできます。**set image background color** オプションと **custom page size** を組み合わせることで、UI コンポーネントや印刷レイアウト、その他の下流処理要件に完全に合致した画像を作成できます。本ガイドでは、前提条件から最終変換までの全プロセスを順に解説し、**convert EPUB to image** を自信を持って実行できるようにします。
@@ -125,16 +121,14 @@ Converter.convertEPUB(fileInputStream, options, Resources.output("output.jpg"));
 ### 5. Aspose.HTML for Java は初心者と経験豊富な開発者の両方に適していますか？
 もちろんです！初心者はシンプルな例から始められ、上級者はフル API を活用して複雑なワークフローを構築できます。
 
-**Additional Q&A**
+### 6. 複数の EPUB ページを個別の画像に変換できますか？
+はい。ページインデックスでループし、各ページごとに `options.setPageSetup(pageSetup)` を調整し、`Converter.convertEPUB` を繰り返し呼び出します。
 
-**Q: 複数の EPUB ページを個別の画像に変換できますか？**  
-A: はい。ページインデックスでループし、各ページごとに `options.setPageSetup(pageSetup)` を調整し、`Converter.convertEPUB` を繰り返し呼び出します。
+### 7. JPEG 出力の画像品質を変更するには？
+変換を呼び出す前に `options.setQuality(90)`（0‑100 の値）を設定します。
 
-**Q: JPEG 出力の画像品質を変更するには？**  
-A: 変換を呼び出す前に `options.setQuality(90)`（0‑100 の値）を設定します。
-
-**Q: ライブラリは透過背景をサポートしていますか？**  
-A: PNG 出力の場合、`options.setBackgroundColor(Color.getTransparent())` を使用できます。
+### 8. ライブラリは透過背景をサポートしていますか？
+PNG 出力の場合、`options.setBackgroundColor(Color.getTransparent())` を使用できます。
 
 ## Related Topics You Might Explore
 - **EPUB を PNG に変換する方法** – `ImageFormat.Png` に切り替え、必要に応じて透過背景を設定します。  
@@ -149,13 +143,6 @@ Aspose.HTML for Java は EPUB から画像への変換を細かく制御でき�
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-03-24  
+**テスト環境:** Aspose.HTML for Java 24.12  
+**作者:** Aspose  

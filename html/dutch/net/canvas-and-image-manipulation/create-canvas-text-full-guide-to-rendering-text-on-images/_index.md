@@ -23,10 +23,6 @@ title: Canvas-tekst maken – Volledige gids voor het renderen van tekst op afbe
 url: /nl/net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Canvas‑tekst maken – Complete Rendering‑gids
 
 Heb je ooit **canvas‑tekst** moeten maken, maar wist je niet hoe je scherpe glyphs op elk platform krijgt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer hun tekst er wazig uitziet op Linux, vooral bij het omzetten van HTML naar een afbeelding.  
@@ -227,8 +223,3 @@ Als je tegen vreemde problemen aanloopt of ideeën hebt voor uitbreidingen, laat
 ---  
 
 *Afbeelding die een canvas met scherpe tekst illustreert (alt‑tekst: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

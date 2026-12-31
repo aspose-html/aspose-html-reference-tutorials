@@ -23,10 +23,6 @@ title: كيفية حفظ HTML في C# – معالجات الموارد المخ
 url: /ar/net/working-with-html-documents/how-to-save-html-in-c-custom-resource-handlers-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML في C# – معالجات الموارد المخصصة و ZIP
 
 هل تساءلت يومًا **كيفية حفظ HTML** في C# دون لمس نظام الملفات؟ ربما تحتاج إلى العلامات لقالب بريد إلكتروني، أو تريد بثها مباشرة إلى المتصفح. على أي حال، المشكلة هي نفسها: لديك كائن `HTMLDocument`، لكنك لا تعرف إلى أين يجب أن يذهب الناتج.
@@ -271,8 +267,3 @@ public override Stream HandleResource(ResourceInfo info)
 ## الخلاصة
 
 أنت الآن تعرف **كيفية حفظ HTML** في C# باستخدام `MemoryResourceHandler` مخصص، وقد رأيت تنفيذًا ملموسًا لـ **كيفية إنشاء ZIP** باستخدام `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,19 +50,8 @@ schemas:
       approaches require managing external binaries and often lack fine‑grained DPI
       control. Aspose.HTML gives you a pure‑Java API, which simplifies deployment.
     question: Can I convert HTML to PNG without Aspose?
-  - answer: 'By default, the pool size equals `Runtime.getRuntime().availableProcessors()`.
+  - answer: By default, the pool size equals `Runtime.getRuntime().availableProcessors()`.
       That includes logical cores, so hyper‑threading is automatically leveraged.
-      ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-      - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-      - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)'
     question: Does the thread pool respect hyper‑threading?
   type: FAQPage
 tags:
@@ -72,10 +61,6 @@ tags:
 title: Konversi HTML ke PNG – Panduan Ekspor Batch untuk Java
 url: /id/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-export-guide-for-java/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # konversi html ke png – Tutorial Ekspor Batch Java Lengkap
 
@@ -297,8 +282,3 @@ A: Ya, Anda bisa menggunakan Selenium + headless Chrome atau wkhtmltoimage, teta
 
 **Q: Does the thread pool respect hyper‑threading?**  
 A: Secara default, ukuran pool sama dengan `Runtime.getRuntime().availableProcessors()`. Itu termasuk core logis, sehingga hyper‑threading otomatis dimanfaatkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

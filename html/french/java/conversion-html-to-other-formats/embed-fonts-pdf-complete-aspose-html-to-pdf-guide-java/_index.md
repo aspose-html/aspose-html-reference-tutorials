@@ -25,10 +25,6 @@ title: Intégrer les polices PDF – Guide complet Aspose HTML vers PDF (Java)
 url: /fr/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – Guide complet Aspose HTML to PDF (Java)
 
 Vous avez déjà eu besoin de **embed fonts pdf** pour que votre document ait exactement le même aspect sur chaque appareil ? Vous n'êtes pas le seul. Que vous expédiiez des contrats juridiques, que vous préserviez des newsletters très graphiques ou que vous archiviez des rapports sur le long terme, les polices manquantes sont un cauchemar.  
@@ -252,8 +248,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **embed fonts pdf** en uti
 Testez‑le, ajustez le niveau de conformité, ou intégrez l’extrait dans un service de génération de documents plus vaste. Le ciel est la limite une fois que vous avez maîtrisé l’incorporation des polices et le contrôle de la sortie PDF.  
 
 Des questions ou un cas d’utilisation intéressant ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

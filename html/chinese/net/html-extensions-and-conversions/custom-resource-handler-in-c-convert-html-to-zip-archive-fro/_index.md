@@ -22,10 +22,6 @@ title: C# 自定义资源处理程序 — 将 HTML 从内存转换为 ZIP 存档
 url: /zh/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-archive-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义资源处理程序 – 将 HTML 从内存转换为 ZIP 存档
 
 是否曾需要一个 **自定义资源处理程序** 来获取 HTML 页面加载的每一张图片、CSS 文件或脚本，并在不触及磁盘的情况下将所有内容压缩？你并不是唯一有此需求的人。在许多网页自动化或电子邮件模板场景中，你希望将整个页面打包成一个可移植的单文件，并且更倾向于将所有内容保存在 RAM 中以提升速度和安全性。
@@ -262,8 +258,3 @@ class Program
 ---
 
 *准备好升级了吗？* 接下来，可探索如何使用 Aspose.HTML **将 HTML 转换为 PDF**，或尝试为 ZIP 加密以提升安全性。掌握了 C# 中的内存流技术，天地无限。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Πώς να εξάγετε SVG από HTML – Οδηγός Python βήμ
 url: /el/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε SVG από HTML – Πλήρης Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε SVG** από μια σελίδα HTML χωρίς να αντιγράφετε χειροκίνητα το markup; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να εξάγουν γραφικά vector από ιστοσελίδες για επαναχρησιμοποίηση σε αναφορές, συστήματα σχεδίασης ή εκτός σύνδεσης τεκμηρίωση. Τα καλά νέα; Με μερικές γραμμές Python και Aspose.HTML μπορείτε να αυτοματοποιήσετε όλη τη διαδικασία—χωρίς drag‑and‑drop.
@@ -73,7 +69,7 @@ url: /el/python/general/how-to-extract-svg-from-html-step-by-step-python-guide/
 ## Τι Θα Χρειαστεί
 
 - Python 3.8 ή νεότερο (το script χρησιμοποιεί type hints, οπότε ένας πρόσφατος interpreter είναι καλύτερος)
-- Βιβλιοθήκη `aspose.html` για Python (`pip install aspose-html`)
+- Βιβλιοθήκη `aspose.html` για Python (`pip install aspose-html-net`)
 - Ένα δείγμα αρχείου HTML που περιέχει ένα ή περισσότερα tags `<svg>` (θα το ονομάσουμε `page_with_svgs.html`)
 - Δικαιώματα εγγραφής στον κατάλογο όπου θέλετε να αποθηκευτούν τα εξαγόμενα SVG
 
@@ -151,7 +147,7 @@ for index, svg_node in enumerate(svg_elements):
 # -*- coding: utf-8 -*-
 """
 How to extract SVG from HTML and save each graphic as a separate file.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 from pathlib import Path
@@ -270,8 +266,3 @@ for start in range(0, len(svg_nodes), batch_size):
 - [Αποθήκευση SVG Document στο Aspose.HTML για Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Μετατροπή SVG σε Image με Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Μετατροπή SVG σε PDF σε .NET με Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

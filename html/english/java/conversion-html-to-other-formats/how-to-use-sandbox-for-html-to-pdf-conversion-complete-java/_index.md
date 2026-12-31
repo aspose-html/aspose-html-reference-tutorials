@@ -52,10 +52,6 @@ title: how to use sandbox for HTML‑to‑PDF conversion – Complete Java Guide
 url: /java/conversion-html-to-other-formats/how-to-use-sandbox-for-html-to-pdf-conversion-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to use sandbox for HTML‑to‑PDF conversion – Complete Java Guide
 
 Ever wondered **how to use sandbox** when you need to turn a web page into a PDF without exposing your main application to risky scripts? You're not alone. Many developers hit a wall when they try to **convert HTML to PDF** and worry about malicious JavaScript or unexpected network calls.  
@@ -155,8 +151,6 @@ Replace `YOUR_DIRECTORY` with the absolute or relative path where your HTML live
 
 After the program finishes, you’ll find `responsive.pdf` in the `output` folder. Open it with any PDF viewer and you should see the exact layout of `responsive.html` as rendered on a 1280 × 800 virtual screen with a high‑DPI factor of 2.0. All images, fonts, and CSS media queries should respect the **set viewport size** and **custom user agent** we defined earlier.
 
-![how to use sandbox example diagram](https://example.com/images/sandbox-diagram.png "how to use sandbox")
-
 *Image alt text:* how to use sandbox – diagram of sandbox workflow
 
 ## Step 5 – Full Working Example
@@ -232,17 +226,10 @@ We’ve covered everything you need to **create PDF from HTML** safely with Aspo
 
 Give it a try, tweak the viewport or user‑agent to match your target audience, and let the sandbox do the heavy lifting. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

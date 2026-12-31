@@ -53,10 +53,6 @@ title: Como criar PNG a partir de SVG em Python – guia completo passo a passo
 url: /pt/python/general/how-to-create-png-from-svg-in-python-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar PNG a partir de SVG em Python – guia completo passo a passo
 
 Se você precisa **criar PNG a partir de SVG** rapidamente, este guia mostra exatamente como fazer isso com Python. Seja construindo um serviço web que fornece miniaturas ou preparando recursos para um aplicativo móvel, você aprenderá a **converter SVG para PNG** em apenas algumas linhas de código.
@@ -77,7 +73,7 @@ Você também verá armadilhas comuns ao **converter SVG para PNG** e como evit�
 - `aspose.svg` package (free for development). Install it with:
 
 ```bash
-pip install aspose.svg
+pip install aspose-svg-net
 ```
 
 - Um arquivo SVG de exemplo (por exemplo, `vector.svg`) colocado em um diretório conhecido.  
@@ -245,8 +241,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [svg to png java – Converter SVG para Imagem com Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Criar PNG a partir de SVG em Java – Guia completo passo a passo](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
 - [Renderizar documento SVG como PNG em .NET com Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -62,10 +60,6 @@ title: Wie man SVG in Python rasterisiert – Vollständiger Leitfaden
 url: /de/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man SVG in Python rasterisiert – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt **wie man SVG in Python rasterisiert**, wenn Sie ein Bitmap für ein Web‑Thumbnail oder ein druckbares Bild benötigen? Sie sind nicht allein. In diesem Tutorial führen wir Sie durch das Laden einer SVG, das Ändern ihrer Abmessungen und das Exportieren als PNG – alles mit nur wenigen Codezeilen.
@@ -75,12 +69,10 @@ Wir werden auch auf **change SVG dimensions** eingehen, diskutieren, warum Sie *
 ## Was Sie benötigen
 
 - Python 3.8 oder neuer (die Bibliothek unterstützt 3.6+)
-- Eine pip‑installierbare Kopie von **Aspose.HTML for Python via .NET** (`pip install aspose-html`) – dies ist die einzige externe Abhängigkeit.
+- Eine pip‑installierbare Kopie von **Aspose.HTML for Python via .NET** (`pip install aspose-html-net`) – dies ist die einzige externe Abhängigkeit.
 - Eine SVG‑Datei, die Sie rasterisieren möchten (jede Vektorgrafik ist geeignet).
 
 Das war's. Keine schweren Bildverarbeitungs‑Suites, keine externen CLI‑Tools. Nur Python und ein einziges Paket.
-
-![How to rasterize SVG in Python – diagram of conversion process](https://example.com/placeholder-image.png "How to rasterize SVG in Python – diagram of conversion process")
 
 ## Schritt 1: Aspose.HTML installieren und importieren
 
@@ -88,7 +80,7 @@ Zuerst das Wichtigste – wir holen die Bibliothek auf Ihren Rechner und importi
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -269,8 +261,3 @@ Wenn Sie auf Probleme gestoßen sind oder Ideen für Erweiterungen haben, hinter
 - [Wie man SVG in ein Bild mit Aspose.HTML für Java konvertiert](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG‑Dokument in .NET mit Aspose.HTML als PNG rendern](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [SVG in PDF in .NET mit Aspose.HTML konvertieren](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

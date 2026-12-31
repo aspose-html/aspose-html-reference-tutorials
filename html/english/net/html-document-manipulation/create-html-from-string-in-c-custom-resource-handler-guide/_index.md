@@ -22,10 +22,6 @@ title: Create HTML from String in C# – Custom Resource Handler Guide
 url: /net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML from String in C# – Custom Resource Handler Guide
 
 Ever needed to **create html from string** in a .NET app but weren’t sure how to capture the output without writing a temporary file? You’re not alone. In many automation scenarios you’ll want to **convert html to string**, pipe it straight into a memory buffer, and maybe **output html console** for debugging.  
@@ -41,8 +37,6 @@ In this guide we’ll walk through a complete, end‑to‑end solution that uses
 - A quick way to **output html console** for quick verification.  
 
 No external services, no file I/O, just pure C# code that you can drop into any console or ASP.NET project.
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "Create HTML from string example")
 
 *Image alt text: Create HTML from string example showing code snippet and console output.*
 
@@ -234,8 +228,3 @@ We’ve covered the entire lifecycle of turning a raw HTML snippet into a printa
 Give it a try in your next microservice, unit test, or quick‑and‑dirty script. The pattern scales, stays performant, and keeps your codebase tidy.  
 
 If you ran into any snags or have ideas for extensions, drop a comment below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

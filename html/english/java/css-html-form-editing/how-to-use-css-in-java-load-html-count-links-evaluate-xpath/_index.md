@@ -50,10 +50,6 @@ title: How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath
 url: /java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use CSS in Java – Load HTML, Count Links & Evaluate XPath
 
 Ever wondered **how to use CSS** selectors while processing an HTML file in Java? Maybe you're building a web‑crawler, a scraper, or just need to audit a static site. The good news? You don’t have to write a custom parser from scratch—modern libraries let you blend CSS4 selectors with XPath 3.1 expressions in a single, tidy workflow.
@@ -261,21 +257,12 @@ Ready to experiment? Try swapping the CSS selector for `section article[data-id]
 
 If you found this guide helpful, feel free to share it, star the repository, or drop a comment with your own use‑cases. Happy coding!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีลบสคริปต์จาก HTML ด้วย Java �
 url: /th/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการลบสคริปต์จาก HTML ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีลบสคริปต์** จากหน้าเว็บที่คุณดึงมาไหม? บางทีคุณอาจกำลังดึงข้อมูลสำหรับ aggregator ข่าว, หรือคุณต้องการสำเนาที่สะอาดของเว็บไซต์เพื่อการวิเคราะห์แบบออฟไลน์ ข่าวดีคือด้วยบรรทัดโค้ด Java ไม่กี่บรรทัดและไลบรารี Aspose.HTML คุณสามารถลบ JavaScript จาก HTML, โหลด HTML จาก URL, และเดินผ่านทุกโหนดใน NodeList ได้โดยไม่ทำให้โครงสร้างเอกสารเสียหาย
@@ -176,8 +172,3 @@ NodeList iframes = document.querySelectorAll("iframe");
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองขยายตัวอย่างเพื่อจัดการกับ inline event handlers, หรือผสานกับ whitelist ของแท็กที่อนุญาตสำหรับการทำความสะอาด HTML ระดับเต็ม. ไม่จำกัดอะไรเลย, ตอนนี้คุณมีพื้นฐานที่มั่นคงเพื่อสร้างต่อไป
 
 Happy coding, and may your HTML always stay script‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

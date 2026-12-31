@@ -23,10 +23,6 @@ title: Java에서 스타일을 가져오는 방법 – Aspose.HTML를 사용하�
 url: /ko/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스타일 가져오기 – Aspose.HTML로 계산된 CSS 가져오기
 
 HTML을 Java에서 처리하면서 특정 요소의 **스타일 가져오기**가 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 브라우저를 띄우지 않고도 강조된 div의 배경 색상과 같은 정확히 렌더링된 CSS가 필요할 때 벽에 부딪히곤 합니다.  
@@ -209,8 +205,3 @@ cascade 어디에서도 해당 속성이 정의되지 않으면 라이브러리�
 행복한 코딩 되시고, CSS 추출이 언제나 정확하기를 바랍니다! 
 
 ![Java에서 스타일 가져오기 스크린샷](/images/how-to-get-style-java.png "Java에서 스타일 가져오기 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

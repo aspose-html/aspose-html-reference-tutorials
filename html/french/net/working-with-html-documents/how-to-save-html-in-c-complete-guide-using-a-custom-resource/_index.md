@@ -26,10 +26,6 @@ title: Comment enregistrer du HTML en C# – Guide complet avec un gestionnaire 
 url: /fr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML en C# – Guide complet utilisant un gestionnaire de ressources personnalisé
 
 Vous êtes‑vous déjà demandé **comment enregistrer du HTML** sans toucher au système de fichiers ? Peut‑être construisez‑vous un service cloud‑native qui doit générer une page HTML à la volée, la zipper, ou l’envoyer directement à un client. Dans ce cas, une approche uniquement en mémoire est exactement ce qu’il vous faut.  
@@ -259,8 +255,3 @@ L’approche est légère, adaptée aux tests, et parfaite pour les architecture
 - Diffuser le résultat directement dans une réponse HTTP sous ASP.NET Core.
 
 Essayez, ajustez le gestionnaire selon vos besoins, et laissez la magie en mémoire simplifier votre pipeline de traitement HTML. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

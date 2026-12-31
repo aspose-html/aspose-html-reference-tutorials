@@ -47,10 +47,6 @@ title: PNG maken van HTML met Aspose.HTML – Volledige stap‑voor‑stap gids
 url: /nl/net/generate-jpg-and-png-images/create-png-from-html-with-aspose-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PNG van HTML met Aspose.HTML – Volledige Stapsgewijze Gids
 
 Moet u **PNG van HTML maken** snel? Met Aspose.HTML kunt u **HTML renderen naar PNG** in slechts een paar regels C#-code. Of u nu een thumbnail‑service bouwt, e‑mail‑voorbeelden genereert, of webpagina’s archiveert, het omzetten van markup naar een scherpe PNG‑afbeelding is een handige truc die elke .NET‑ontwikkelaar in zijn gereedschapskist zou moeten hebben.
@@ -298,8 +294,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Aspose te gebruiken om HTML naar PNG te renderen – Stapsgewijze gids](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Hoe HTML naar PNG te renderen met Aspose – Complete gids](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [PNG van HTML maken – Volledige C# rendergids](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

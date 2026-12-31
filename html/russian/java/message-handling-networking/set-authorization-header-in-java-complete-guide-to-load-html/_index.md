@@ -26,10 +26,6 @@ title: Установка заголовка Authorization в Java — Полн�
 url: /ru/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить заголовок Authorization – загрузка HTML из URL с Aspose.HTML
 
 Когда‑нибудь нужно было **установить заголовок Authorization** при получении защищённой веб‑страницы в Java? Возможно, вы вытягиваете отчёт из внутреннего API или скрейпите панель, доступ к которой имеет только ваш сервис‑токен. Хорошая новость: не придётся писать низкоуровневый код `HttpURLConnection`. С Aspose.HTML вы можете прикрепить пользовательские HTTP‑заголовки — *включая* важный заголовок `Authorization` — непосредственно к загрузчику документа.
@@ -210,8 +206,3 @@ public class UrlWithHeaders {
 Далее вы можете **add HTTP headers Java** для POST‑запросов, разобрать полученный DOM или интегрировать этот фрагмент в более крупный фреймворк веб‑скрейпинга. Как бы вы ни пошли, шаблон остаётся тем же: создайте карту заголовков, прикрепите её через `HTMLDocumentLoadOptions` и позвольте Aspose.HTML выполнить тяжёлую работу.
 
 Счастливого кодинга, и пусть ваши HTTP‑вызовы всегда возвращают нужные данные!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

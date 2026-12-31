@@ -22,10 +22,6 @@ title: كيفية استخدام querySelectorAll في Java – التصفية �
 url: /ar/java/creating-managing-html-documents/how-to-use-queryselectorall-in-java-filter-by-class/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام querySelectorAll في Java – التصفية حسب الفئة
 
 كيفية استخدام querySelectorAll في Java هي المفتاح عندما تحتاج إلى استخراج عناصر محددة من مستند HTML. في هذا الدرس سنقوم بتصفية العناصر حسب الفئة، قراءة قيم السمات، وتكرار NodeList لاستخراج أسعار المنتجات من صفحة كتالوج.
@@ -40,8 +36,6 @@ url: /ar/java/creating-managing-html-documents/how-to-use-queryselectorall-in-ja
 * **Iterates the resulting NodeList** (`iterate nodelist java`).
 
 لا تحتاج إلى أي خبرة سابقة مع Aspose.HTML—فقط إعداد Java أساسي وملف HTML للاختبار.
-
-![مثال على كيفية استخدام querySelectorAll في Java](https://example.com/images/queryselectorall-java.png "how to use querySelectorAll in Java")
 
 ---
 
@@ -211,8 +205,3 @@ public class CssSelectorDemo {
 | *هل `querySelectorAll` حسّاس لحالة الأحرف؟* | نعم—محددات CSS تعالج أسماء الفئات والسمات كحسّاسة لحالة الأحرف في HTML5. |
 | *كيف أتعامل مع ملف HTML ضخم؟* | Aspose.HTML يبث المستند، لكن يمكنك أيضًا حصر المحدد على شجرة فرعية (`someElement.querySelectorAll(...)`). |
 | *What
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

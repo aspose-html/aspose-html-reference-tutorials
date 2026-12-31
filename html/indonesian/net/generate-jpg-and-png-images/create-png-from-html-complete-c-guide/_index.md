@@ -24,10 +24,6 @@ title: Buat PNG dari HTML – Panduan Lengkap C#
 url: /id/net/generate-jpg-and-png-images/create-png-from-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PNG dari HTML – Panduan Lengkap C#
 
 Pernah perlu **membuat PNG dari HTML** tetapi tidak yakin library mana yang harus dipilih? Anda tidak sendirian. Dalam banyak skenario web‑to‑desktop—misalnya thumbnail email, snapshot laporan, atau pratinjau PDF—mengubah halaman HTML menjadi gambar PNG adalah tugas yang umum, namun cukup menantang.  
@@ -173,8 +169,6 @@ J: Font remote akan diunduh secara otomatis jika Anda memiliki akses internet. U
 
 ---
 
-![Diagram yang menggambarkan alur dari file HTML → mesin rendering Aspose.HTML → output PNG](https://example.com/placeholder.png "Diagram alur Membuat PNG dari HTML")
-
 *Teks alt gambar:* **Diagram alur Membuat PNG dari HTML**
 
 ---
@@ -192,8 +186,3 @@ Cobalah—ubah lebar, mainkan DPI, atau coba latar belakang gelap. API cukup fle
 * Gunakan pendekatan `ImageDevice` untuk menghasilkan thumbnail bagi tampilan galeri.
 
 Jika ada yang masih belum jelas, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah HTML menjadi PNG yang indah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

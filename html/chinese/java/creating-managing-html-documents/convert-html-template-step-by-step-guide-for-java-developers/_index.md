@@ -50,10 +50,8 @@ schemas:
   - answer: Wrap the conversion call in a loop, reusing the same `TemplateData` if
       the XML is identical, or create separate `TemplateData` instances for each source.
     question: Can I convert multiple templates in a batch?
-  - answer: 'After the **convert html template** step, feed the resulting HTML into
+  - answer: After the **convert html template** step, feed the resulting HTML into
       a PDF converter (e.g., `HtmlToPdfConverter`)—the same data source can be reused.
-      ## Conclusion You now know how to **convert html template** by loading an XML
-      data source, configuring conversion options, and executing a reliable '
     question: What if I need to generate PDF instead of HTML?
   type: FAQPage
 tags:
@@ -63,10 +61,6 @@ tags:
 title: 转换 HTML 模板——面向 Java 开发者的分步指南
 url: /zh/java/creating-managing-html-documents/convert-html-template-step-by-step-guide-for-java-developers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 转换 HTML 模板 – Java 开发者完整指南
 
@@ -286,8 +280,3 @@ A: 在完成**convert html template**步骤后，将生成的 HTML 交给 PDF �
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 MHTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [使用 Aspose.HTML for Java 将 HTML 转换为字符串](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

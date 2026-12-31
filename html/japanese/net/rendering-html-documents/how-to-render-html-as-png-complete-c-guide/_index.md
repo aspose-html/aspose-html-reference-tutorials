@@ -22,10 +22,6 @@ title: HTML を PNG にレンダリングする方法 – 完全 C# ガイド
 url: /ja/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLをPNGとしてレンダリングする方法 – 完全なC#ガイド
 
 HTMLを**直接画像ファイルにレンダリング**したいと考えたことはありませんか？ブラウザエンジンを自前で扱う必要はありません。多くの開発者がレポートやサムネイル、メールプレビュー用に**HTMLをPNGとして保存**したいと考えており、従来のスクリーンショット手法では自動化が難しいです。
@@ -209,8 +205,3 @@ Aspose.HTML for .NET を使って **HTMLをPNGとしてレンダリング** す�
 次のステップは？異なるページサイズで試したり、JPEG 出力を実験したり、ASP .NET API に組み込んで Web サービスからリアルタイムに画像プレビューを返すなど、可能性は無限です。学んだコードはスケーラブルに拡張できます。
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

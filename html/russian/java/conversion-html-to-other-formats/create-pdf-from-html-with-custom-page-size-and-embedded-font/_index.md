@@ -24,10 +24,6 @@ title: Создать PDF из HTML с пользовательским разм
 url: /ru/java/conversion-html-to-other-formats/create-pdf-from-html-with-custom-page-size-and-embedded-font/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из HTML с пользовательским размером страницы и встраиванием шрифтов
 
 Когда‑то вам нужно **создать PDF из HTML**, но вы застряли на этапе стилизации? Вы не одиноки. Будь то преобразование маркетинговой посадочной страницы в печатный брошюру или архивирование счетов, сгенерированных в веб‑приложении, вам, скорее всего, нужен PDF, точно соответствующий размерам вашего бренда и сохраняющий чёткость всех шрифтов.  
@@ -193,8 +189,3 @@ pdfOptions.setPageSize(new SizeF(Unit.inch(11), Unit.inch(8.5)));
 Все эти возможности опираются на ту же основу, которую мы только что построили, так что вы будете готовы к их реализации без проблем.
 
 Счастливого кодинга и приятного превращения веб‑страниц в идеально оформленные PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

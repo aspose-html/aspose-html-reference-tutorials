@@ -24,10 +24,6 @@ title: Hur du aktiverar kantutjämning när du renderar HTML till PNG i C#
 url: /sv/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar kantutjämning när man renderar HTML till PNG i C#
 
 Har du någonsin undrat **hur man aktiverar kantutjämning** när du omvandlar en webbsida till en bitmap? Det är ett vanligt fallgropar för alla som har försökt generera skarpa skärmbilder från HTML på Linux eller Windows. I den här guiden går vi igenom ett komplett, färdigt exempel som renderar HTML till PNG med mjuka kanter och text‑hinting med hjälp av Aspose.HTML‑biblioteket.
@@ -159,8 +155,6 @@ Kodblocket högst upp följer redan dessa fem steg, så du kan kopiera det ordag
 
 Efter att du kört programmet bör du se en fil med namnet `hinted.png` i din projektmapp. Bilden blir 800 × 200 px, med meningen *“Hinted text looks sharper on Linux.”* renderad i en ren, kantutjämnad stil. Jämför den med en version renderad med `UseAntialiasing = false`; skillnaden syns särskilt på diagonala streck och små teckensnittsstorlekar.
 
-![Exempel på hur man aktiverar kantutjämning](placeholder.png)
-
 *Skärmdumpen ovan (placeholder) illustrerar de mjuka kanter du får när kantutjämning och hinting är påslagna.*
 
 ## Slutsats
@@ -168,8 +162,3 @@ Efter att du kört programmet bör du se en fil med namnet `hinted.png` i din pr
 Vi har gått igenom **hur man aktiverar kantutjämning** när man renderar HTML till PNG i C#, demonstrerat **render html to png**, visat hur du **add paragraph to html**, och gått igenom **create html document c#** med Aspose.HTML. Det kompletta, körbara exemplet bevisar att du kan generera högkvalitativa bilder med bara några rader kod, och de extra tipsen adresserar de typiska fallgroparna du kan stöta på på olika plattformar.
 
 Redo för nästa steg? Prova att byta ut stycket mot ett komplext bord, experimentera med SVG‑grafik, eller öka DPI för utskriftsklar output. Samma mönster gäller—skapa dokumentet, konfigurera rendering
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

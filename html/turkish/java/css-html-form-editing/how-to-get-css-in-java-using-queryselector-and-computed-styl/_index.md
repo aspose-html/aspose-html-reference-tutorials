@@ -22,10 +22,6 @@ title: Java'da CSS Nasıl Alınır – querySelector ve Computed Style Kullanara
 url: /tr/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da CSS Nasıl Alınır – querySelector ve Computed Style Kullanarak
 
 Java kodu yazarken bir HTML düğümünden **CSS nasıl alınır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, gerçek render edilen stili gerektiğinde—örneğin birkaç kademeli kuralı olan bir `<p>` öğesinin son `color` değeri—bir duvara çarpar. İyi haber? Aspose.HTML ile DOM'u sorgulayabilir, motorundan *hesaplanmış* stili isteyebilir ve tam ihtiyacınız olanı alabilirsiniz.
@@ -202,8 +198,3 @@ Aspose.HTML standart‑uyumlu render hedeflese de, Chrome ya da Firefox gibi tar
 Aspose.HTML kullanarak Java’da **CSS nasıl alınır** konusunu, tam **query selector java** iş akışını ve **hesaplanmış stil** elde edip istediğiniz özelliği okuma adımlarını ele aldık. Bu desenle, HTML’den CSS çıkarmak artık çocuk oyuncağı—hangi kuralın cascade’ı kazandığını tahmin etmenize gerek kalmayacak.
 
 Deneyin, seçiciyi değiştirin, farklı özellikler çekin; bu yaklaşımın sunucu‑tarafı stil incelemesi için neden tercih edildiğini çabucak göreceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

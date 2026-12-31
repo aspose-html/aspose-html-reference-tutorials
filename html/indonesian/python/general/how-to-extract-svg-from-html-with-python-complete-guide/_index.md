@@ -45,10 +45,6 @@ title: Cara mengekstrak SVG dari HTML dengan Python – Panduan Lengkap
 url: /id/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak SVG dari HTML dengan Python – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengekstrak SVG** dari halaman HTML yang berantakan tanpa membuat rambut Anda rontok? Anda tidak sendirian. Baik Anda sedang membangun web‑scraper, pipeline desain, atau hanya perlu mengekspor ikon secara batch, mengetahui **bagaimana cara mengekstrak SVG** adalah trik berguna yang menghemat waktu dan mengurangi sakit kepala.
@@ -60,7 +56,7 @@ Di tutorial ini kami akan menunjukkan secara tepat **bagaimana cara mengekstrak 
 ## Apa yang Anda Butuhkan
 
 * Python 3.8+ (kode menggunakan f‑strings, jadi 3.6+ adalah minimum mutlak)
-* `pip install aspose-html` – pustaka komersial yang mendukung parsing HTML kami
+* `pip install aspose-html-net` – pustaka komersial yang mendukung parsing HTML kami
 * Sebuah folder dengan file `input.html` yang berisi SVG yang ingin Anda ambil
 * Izin menulis ke direktori output (kami akan menyebutnya `YOUR_DIRECTORY`)
 
@@ -264,8 +260,3 @@ Setiap topik tersebut menyentuh kata kunci sekunder kami—**read HTML document*
 - [Simpan Dokumen SVG di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [Cara Mengonversi SVG ke XPS dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Render dokumen SVG ke format PNG di .NET dengan Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

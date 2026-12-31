@@ -36,10 +36,6 @@ title: Cách Trích Xuất SVG – Hướng Dẫn Toàn Diện Để Lưu Tệp 
 url: /vi/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất SVG – Hướng Dẫn Đầy Đủ Để Lưu Tệp SVG Từ HTML
 
 Bạn đã bao giờ tự hỏi **cách trích xuất SVG** từ một trang web mà không cần sao chép thủ công markup chưa? Bạn không phải là người duy nhất. Các nhà phát triển thường cần lấy các đồ họa vector ra khỏi các trang HTML — dù là để tạo một thư viện tài sản thiết kế hay để xử lý hàng loạt các biểu tượng. Trong hướng dẫn này, bạn sẽ thấy một cách nhanh chóng, đáng tin cậy để **trích xuất SVG từ HTML**, lưu mỗi đồ họa thành một tệp riêng, và thậm chí chuyển các đoạn SVG trong HTML thành các tài sản độc lập.
@@ -269,14 +265,8 @@ Chúng ta đã khám phá **cách trích xuất SVG** từ HTML, **lưu tệp SV
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

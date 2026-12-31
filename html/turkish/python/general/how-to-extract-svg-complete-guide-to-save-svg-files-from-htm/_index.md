@@ -37,10 +37,6 @@ title: SVG Nasıl Çıkarılır – HTML'den SVG Dosyalarını Kaydetmek İçin 
 url: /tr/python/general/how-to-extract-svg-complete-guide-to-save-svg-files-from-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG Nasıl Çıkarılır – HTML'den SVG Dosyalarını Kaydetmek İçin Tam Kılavuz
 
 Bir web sayfasından **SVG nasıl çıkarılır** diye hiç merak ettiniz mi, işaretlemeyi manuel olarak kopyalamadan? Tek başınıza değilsiniz. Geliştiriciler, tasarım varlık kütüphanesi oluşturmak ya da ikonları toplu işlemek gibi nedenlerle HTML sayfalarından vektör grafikleri çekmek zorunda kalıyor. Bu öğreticide **HTML'den SVG çıkarma**, her grafiği ayrı bir dosya olarak kaydetme ve HTML SVG parçacıklarını bağımsız varlıklara dönüştürme yöntemini hızlı ve güvenilir bir şekilde göreceksiniz.
@@ -275,8 +271,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgil
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [svg से pdf java – Aspose.HTML for Java के साथ SVG से PDF उत्पन्न करें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

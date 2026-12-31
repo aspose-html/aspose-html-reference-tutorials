@@ -24,10 +24,6 @@ title: Crear documento HTML en C# – Guía paso a paso
 url: /es/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento HTML C# – Guía paso a paso
 
 ¿Alguna vez necesitaste **crear documento HTML C#** desde cero y luego ajustar el aspecto de un solo párrafo? No eres el único. En muchos proyectos de automatización web crearás un archivo HTML, buscarás una etiqueta por su ID y luego aplicarás un estilo—a menudo negrita + cursiva—sin tocar nunca un navegador.  
@@ -183,8 +179,3 @@ Acabamos de **crear un documento HTML C#**, **obtener elemento por id**, **local
 ¿Listo para el siguiente paso? Prueba cambiar `WebFontStyle` por otras enumeraciones como `Underline` o combina varios estilos manualmente. O experimenta cargando un archivo HTML externo y aplicando la misma técnica a cientos de elementos. El cielo es el límite, y ahora tienes una base sólida sobre la que construir.
 
 ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

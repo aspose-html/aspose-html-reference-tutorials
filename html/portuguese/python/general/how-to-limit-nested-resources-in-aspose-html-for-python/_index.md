@@ -29,7 +29,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -51,10 +51,6 @@ title: Como limitar recursos aninhados no Aspose.HTML para Python
 url: /pt/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como limitar recursos aninhados no Aspose.HTML para Python
 
 Se você precisar **limitar recursos aninhados** ao carregar um documento HTML com Aspose.HTML, este guia mostra exatamente como fazer isso. Controlar a profundidade do tratamento de recursos também **previne recursão infinita** quando uma página se referencia através de CSS, scripts ou imagens.
@@ -71,7 +67,7 @@ Nas seções a seguir, você aprenderá por que limitar recursos aninhados é im
 ### Pré-requisitos
 
 * Python 3.8 ou superior.
-* Aspose.HTML para Python instalado (`pip install aspose-html`).
+* Aspose.HTML para Python instalado (`pip install aspose-html-net`).
 * Um arquivo HTML local que inclui múltiplos níveis de recursos vinculados (por exemplo, CSS → @import → mais CSS).
 
 ---
@@ -234,8 +230,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Manipulador de Recursos Personalizado no Aspose HTML – Guia de Salvamento em Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Como Isolar JavaScript – Guia Completo do Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Renderizar HTML para PDF com Aspose.HTML – Guia Passo a Passo](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

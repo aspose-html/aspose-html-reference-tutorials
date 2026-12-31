@@ -23,10 +23,6 @@ title: Uložte HTML jako Markdown v Javě – Kompletní průvodce krok za kroke
 url: /cs/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte HTML jako Markdown v Javě – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **uložit HTML jako markdown** bez toho, aby vám to roztrhalo vlasy? Nejste v tom sami. Mnoho vývojářů Java narazí na problém, když potřebují *exportovat html do markdown* pro generátory statických stránek nebo dokumentační pipeline.
@@ -175,8 +171,3 @@ Probrali jsme vše, co potřebujete k **uložení HTML jako markdown** v Javě �
 Jste připraveni posunout to dál? Zkuste převést celý adresář stránek, experimentujte s dalšími příznaky `MarkdownSaveOptions`, nebo integrujte proces do CI/CD pipeline. Ať už zvolíte jakýkoli přístup, nyní máte solidní a citovatelný základ pro export HTML do markdown v jakémkoli Java projektu.
 
 Šťastné kódování a ať je váš Markdown vždy čistý!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

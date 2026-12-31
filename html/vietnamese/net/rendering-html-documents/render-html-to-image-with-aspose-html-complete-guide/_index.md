@@ -50,10 +50,6 @@ title: Render HTML thành hình ảnh với Aspose.HTML – Hướng dẫn đầ
 url: /vi/net/rendering-html-documents/render-html-to-image-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image with Aspose.HTML – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **render HTML to image** nhưng không chắc cài đặt nào cho bạn văn bản sắc nét trên mọi nền tảng? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tạo các tùy chọn hình ảnh, thiết lập việc render văn bản, và thậm chí **cách tắt hinting** để kết quả khớp hoàn hảo với thiết kế của bạn.
@@ -280,8 +276,3 @@ Khả năng là vô hạn, và với Aspose.HTML bạn có một engine mạnh m
 - [Cách render HTML thành PNG với Aspose – Hướng dẫn đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Cách sử dụng Aspose để render HTML thành PNG – Hướng dẫn từng bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cách render HTML thành PNG – Hướng dẫn C# đầy đủ](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

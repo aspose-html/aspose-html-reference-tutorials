@@ -48,10 +48,6 @@ title: Comment activer ClearType – Activer le mode lissage dans .NET
 url: /fr/net/advanced-features/how-to-enable-clear-type-enable-smoothing-mode-in-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer Clear Type – Activer le mode lissage dans .NET
 
 Vous vous êtes déjà demandé **comment activer clear type** pour votre interface .NET et rendre le texte d’une netteté exceptionnelle ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque les libellés de leur application apparaissent flous sur des écrans haute‑DPI, et la solution est étonnamment simple. Dans ce tutoriel, nous parcourrons les étapes exactes pour activer clear type **et** activer le mode lissage afin que vos graphiques obtiennent cette finition soignée.
@@ -205,8 +201,6 @@ g.PixelOffsetMode = PixelOffsetMode.Half;
 
 Voici un extrait de projet WinForms autonome que vous pouvez coller dans une nouvelle classe de formulaire. Il comprend toutes les pièces dont nous avons parlé, des directives using à la méthode `OnPaint`.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -214,8 +208,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment activer l’anti‑aliasing en C# – Bords lisses](/html/english/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-smooth-edges/)
 - [Comment activer l’anti‑aliasing lors de la conversion DOCX en PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [Comment rendre du HTML en PNG – Guide complet C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

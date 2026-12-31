@@ -56,10 +56,6 @@ title: Hoe SVG‑bestanden van een HTML‑pagina opslaan – stapsgewijze handle
 url: /nl/python/general/how-to-save-svg-files-from-an-html-page-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SVG-bestanden op te slaan vanuit een HTML-pagina – stapsgewijze handleiding
 
 Als je **how to save svg** van een webpagina moet opslaan, laat deze tutorial je precies zien hoe je dat doet. Je leert HTML naar SVG te converteren, SVG uit HTML te extraheren en SVG van een webpagina te exporteren met een klein Python‑programma.
@@ -253,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [SVG-document opslaan in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg naar png java – Converteer SVG naar afbeelding met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Hoe SVG naar XPS te converteren met Aspose.HTML voor Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /hu/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PDF-re az Aspose.HTML segítségével
 
 Ha gyorsan és megbízhatóan szeretne **HTML konvertálása PDF-re az Aspose.HTML** segítségével, jó helyen jár. Az Aspose.HTML egy erőteljes, platformfüggetlen API-t biztosít, amely nemcsak a HTML oldalak tökéletes PDF‑é alakítását teszi lehetővé, hanem **HTML megjelenítése képként**, **JPG generálása HTML-ből**, és még EPUB fájlok kezelését is támogatja. Ebben az útmutatóban áttekintjük a leghasznosabb oktatóanyagokat a .NET és a Java számára, elmagyarázzuk, miért fontosak ezek a képességek, és megmutatjuk, hol találja a szükséges kódot.
@@ -95,9 +91,8 @@ A HTML PDF-re konvertálása azt jelenti, hogy egy weboldalt – vagy bármilyen
 - Alapvető HTML/CSS ismeretek és a választott fejlesztési nyelv.
 
 ## Aspose.HTML .NET oktatóanyagai
-{{% alert color="primary" %}}
-Fedezze fel a részletes oktatóanyagokat és példákat az Aspose.HTML .NET számára nyújtott képességek kiaknázásához. Merüljön el a rengeteg forrásban, hogy felszabadítsa az Aspose.HTML teljes potenciálját, és emelje .NET fejlesztési készségeit új magasságokba. Akár a HTML elemzésére, manipulálására vagy **HTML konvertálása PDF-re** keres, oktatóanyagaink megadják a szükséges tudást és útmutatást a fejlesztési projektekben való kiemelkedéshez.
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel a részletes oktatóanyagokat és példákat az Aspose.HTML .NET számára nyújtott képességek kiaknázásához. Merüljön el a rengeteg forrásban, hogy felszabadítsa az Aspose.HTML teljes potenciálját, és emelje .NET fejlesztési készségeit új magasságokba. Akár a HTML elemzésére, manipulálására vagy **HTML konvertálása PDF-re** keres, oktatóanyagaink megadják a szükséges tudást és útmutatást a fejlesztési projektekben való kiemelkedéshez.
 
 Az alábbiakban néhány hasznos erőforrásra mutató hivatkozás található:
 - [HTML kiterjesztések és konverziók](./net/html-extensions-and-conversions/)
@@ -116,9 +111,8 @@ A „Rendering HTML Documents” oktatóanyag megmutatja, hogyan hívja meg a `H
 Nézze meg a „HTML Extensions and Conversions” részt – lépésről‑lépésre kódot tartalmaz az EPUB csomagok PDF jelentéssé vagy PNG/JPG oldalak sorozatává alakításához, lefedve a **EPUB konvertálása PDF-re** és **EPUB konvertálása képre** forgatókönyveket.
 
 ## Aspose.HTML Java oktatóanyagai
-{{% alert color="primary" %}}
-Fedezze fel az Aspose.HTML Java számára készült átfogó oktatóanyag-gyűjteményt, amely mélyreható útmutatást és betekintést nyújt a könyvtár sokoldalú funkcióiba. Akár olyan fejlesztő, aki testre szeretné szabni a HTML oldal margóit, megvalósítani egy DOM Mutation Observer‑t, manipulálni a HTML5 Canvas‑t, automatizálni a HTML űrlapkitöltést, vagy elsajátítani az EPUB képekké és PDF‑é konvertálás művészetét, ezek az oktatóanyagok lépésről‑lépésre útmutatót és kódrészleteket biztosítanak HTML feldolgozási készségei fejlesztéséhez. Szabadítsa fel az Aspose.HTML Java teljes potenciálját, és egyszerűsítse webfejlesztési és dokumentumkonvertálási feladatait.
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel az Aspose.HTML Java számára készült átfogó oktatóanyag-gyűjteményt, amely mélyreható útmutatást és betekintést nyújt a könyvtár sokoldalú funkcióiba. Akár olyan fejlesztő, aki testre szeretné szabni a HTML oldal margóit, megvalósítani egy DOM Mutation Observer‑t, manipulálni a HTML5 Canvas‑t, automatizálni a HTML űrlapkitöltést, vagy elsajátítani az EPUB képekké és PDF‑é konvertálás művészetét, ezek az oktatóanyagok lépésről‑lépésre útmutatót és kódrészleteket biztosítanak HTML feldolgozási készségei fejlesztéséhez. Szabadítsa fel az Aspose.HTML Java teljes potenciálját, és egyszerűsítse webfejlesztési és dokumentumkonvertálási feladatait.
 
 Az alábbiakban néhány hasznos erőforrásra mutató hivatkozás található:
 - [Az Aspose.HTML Java haladó használata](./java/advanced-usage/)
@@ -188,10 +182,3 @@ A: A kereskedelmi licenc eltávolítja az összes értékelési korlátot, és t
 **Legutóbb frissítve:** 2026-08-28  
 **Tesztelve a következővel:** Aspose.HTML 24.11 for .NET & Java  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

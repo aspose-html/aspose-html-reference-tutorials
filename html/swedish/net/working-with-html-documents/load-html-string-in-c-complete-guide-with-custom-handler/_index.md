@@ -66,10 +66,6 @@ title: Ladda HTML-sträng i C# – komplett guide med anpassad hanterare
 url: /sv/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda html-sträng i C# – komplett guide med anpassad hanterare
 
 Om du behöver **ladda html-sträng** i en C#-applikation visar den här handledningen exakt hur du gör det och hur du **skapar en anpassad hanterare** för resurshantering. Du får också lära dig **hur du sparar htmldocument** med **anpassad resurshantering** så att varje bild, CSS‑fil eller skript skrivs exakt där du vill.
@@ -325,8 +321,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar HTML i C# – Komplett guide med anpassad resurshanterare](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Skapa HTML från sträng i C# – Guide för anpassad resurshanterare](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Hur man zippar HTML i C# – Spara HTML till Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

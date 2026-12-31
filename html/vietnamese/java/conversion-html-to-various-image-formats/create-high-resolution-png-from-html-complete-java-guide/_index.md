@@ -73,10 +73,6 @@ title: Tạo PNG Độ Phân Giải Cao từ HTML – Hướng Dẫn Java Toàn 
 url: /vi/java/conversion-html-to-various-image-formats/create-high-resolution-png-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PNG Độ Phân Giải Cao từ HTML – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo ảnh png độ phân giải cao** trực tiếp từ một tệp HTML mà không mất độ nét không? Bạn không phải là người duy nhất. Dù bạn đang tạo hoá đơn, ảnh thu nhỏ cho một bộ sưu tập, hay các tài sản có thể in, một PNG sắc nét có thể tạo ra sự khác biệt lớn.
@@ -268,8 +264,6 @@ Bây giờ bạn đã biết **cách đặt độ phân giải png** và có th�
 * **Tích hợp với dịch vụ web** – cung cấp chuyển đổi dưới dạng endpoint REST, cho phép khách hàng tải lên HTML và nhận PNG độ phân giải cao ngay lập tức.
 * **Khám phá tạo PDF** – Aspose.HTML cũng cho phép bạn **convert html to pdf** với cùng kiểm soát DPI, hữu ích cho các báo cáo có thể in.
 
-Mỗi chủ đề này tự nhiên bao gồm các từ khóa phụ của chúng tôi—**convert html to png**, **export html as png**, và **how to set png resolution**—do đó bạn sẽ duy trì đà SEO trong khi mở rộng kỹ năng.
-
 ## Kết Luận
 
 Chúng tôi vừa trình bày mọi thứ bạn cần để **tạo png độ phân giải cao** từ HTML bằng Java. Bắt đầu với `ImageSaveOptions` phù hợp, gọi `Converter.convert`, và xác nhận đầu ra sẽ cho bạn
@@ -279,8 +273,3 @@ Chúng tôi vừa trình bày mọi thứ bạn cần để **tạo png độ ph
 - [HTML sang PNG Java - Chuyển đổi HTML sang PNG với Aspose.HTML](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Cách Sử Dụng Aspose Để Render HTML sang PNG – Hướng Dẫn Bước‑bước](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Chuyển Đổi HTML sang PNG với Aspose.HTML Message Handlers trong Java](/html/english/java/configuring-environment/use-message-handlers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

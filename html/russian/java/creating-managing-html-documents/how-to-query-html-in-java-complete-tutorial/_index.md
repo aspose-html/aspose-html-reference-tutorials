@@ -21,10 +21,6 @@ title: Извлечение HTML‑элементов в Java — Полное 
 url: /ru/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение HTML‑элементов в Java – Полное руководство
 
 Когда‑нибудь задавались вопросом **как извлечь html элементы** из Java‑программы, не теряя волосы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно получить данные из статического каталога или собрать простую страницу, а привычные приёмы DOM кажутся громоздкими.  
@@ -55,8 +51,6 @@ Aspose.HTML предоставляет **единственный, хорошо 
 - Применять CSS‑селекторы, включая **select multiple css classes**.  
 - **Count elements java** программно.  
 - Советы, подводные камни и варианты для реальных сценариев.
-
-![how to query html example](https://example.com/images/query-html.png "Screenshot showing how to query html with Java")
 
 ## Как выполнять запросы к HTML — загрузка документа
 
@@ -249,8 +243,3 @@ A: Библиотека работает с Java 8 и новее, включа
 **Последнее обновление:** 2026-04-23  
 **Тестировано с:** Aspose.HTML for Java 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

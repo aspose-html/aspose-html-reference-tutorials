@@ -41,10 +41,6 @@ title: كيفية تضمين الصور في تحويل HTML إلى Markdown
 url: /ar/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الصور في تحويل HTML إلى Markdown
 
 هل تساءلت يومًا **كيف يتم تضمين الصور** عندما تحتاج إلى تحويل صفحة ويب إلى Markdown نظيفة؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يحتوي الـMarkdown الناتج على روابط صور مكسورة بدلاً من الصور نفسها.  
@@ -60,7 +56,7 @@ url: /ar/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 قبل أن نغوص، تأكد من أن لديك:
 
 - Python 3.8 أو أحدث مثبت.
-- رخصة سارية لـ Aspose.HTML for Python (أو تجربة مجانية). يمكنك تثبيت الحزمة عبر `pip install aspose-html`.
+- رخصة سارية لـ Aspose.HTML for Python (أو تجربة مجانية). يمكنك تثبيت الحزمة عبر `pip install aspose-html-net`.
 - ملف HTML تجريبي يحتوي على الأقل على وسم `<img>` واحد (سنسميه `page-with-images.html`).
 - إلمام أساسي بسكريبتات Python والبيئات الافتراضية.
 
@@ -87,7 +83,7 @@ url: /ar/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 أولاً، ثبّت المكتبة إذا لم تكن قد فعلت ذلك بالفعل:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv .venv`) للحفاظ على عزل تبعياتك. هذا يمنع تعارض الإصدارات مع المشاريع الأخرى.
@@ -168,8 +164,6 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 
 فيما يلي السكريبت الكامل المستقل الذي يدمج كل خطوة تم مناقشتها. استبدل `YOUR_DIRECTORY` بالمجلد الفعلي الذي يحتوي على ملف HTML الخاص بك.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -177,8 +171,3 @@ print(f"Conversion complete! Markdown saved to: {output_md_path}")
 - [تحويل HTML إلى Markdown في .NET باستخدام Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [تحويل HTML إلى Markdown في Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [كيفية تحويل HTML إلى PDF في Java – باستخدام Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

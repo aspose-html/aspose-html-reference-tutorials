@@ -75,10 +75,6 @@ url: /ja/java/message-handling-networking/credentials-pipeline/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java で資格情報を処理する方法
 
 ## はじめに
@@ -187,20 +183,12 @@ A: 認証ハンドラの後にロギングハンドラ（例: `new LoggingHandle
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.HTML for Java (latest release)  
-**Author:** Aspose
+**最終更新日:** 2026-08-12  
+**テスト環境:** Aspose.HTML for Java (latest release)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Aspose.HTML を使用した .NET の資格情報付き HTML ドキュメントの読み込み](/html/net/html-document-manipulation/load-html-doc-with-credentials/)
 - [Aspose.HTML を使用した .NET の URL から HTML を読み込む](/html/net/html-document-manipulation/load-html-using-url/)
 - [Aspose.HTML を使用した .NET の非同期 HTML ドキュメント読み込み](/html/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

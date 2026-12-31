@@ -34,10 +34,6 @@ title: 在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸
 url: /zh/java/configuring-environment/set-custom-user-agent-and-screen-dimensions-in-aspose-html-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.HTML for Java 中设置自定义用户代理和屏幕尺寸
 
 如果您需要在使用 Aspose.HTML for Java 渲染 HTML 时**设置自定义用户代理**，本指南将准确展示如何操作。通过配置 sandbox，您还可以**设置虚拟屏幕尺寸**，确保布局匹配真实浏览器视口。
@@ -182,8 +178,3 @@ public class SandboxDemo {
 - [Java 中的高 DPI 渲染 – 使用自定义用户代理捕获网页截图](/html/english/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/)
 - [如何加载 HTML、设置设备 DPI 并读取背景颜色](/html/english/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/)
 - [创建 HTML 文件（Java）并设置网络服务 (Aspose.HTML)](/html/english/java/configuring-environment/setup-network-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

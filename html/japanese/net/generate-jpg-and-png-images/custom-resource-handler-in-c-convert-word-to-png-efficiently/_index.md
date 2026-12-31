@@ -44,10 +44,6 @@ title: C# のカスタムリソースハンドラ – Word を PNG に効率的�
 url: /ja/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムリソースハンドラ – 太字フォントとフォントヒンティングでWordをPNGに変換
 
 Ever wondered how to **custom resource handler** your way from a .docx file straight to a crisp PNG image? You’re not alone. Many developers hit a wall when they need fine‑grained control over how Word documents are streamed and rendered, especially when they want to **set bold font** or enable **font hinting** for sharper text.
@@ -308,8 +304,3 @@ class MemoryDocumentHandler : ResourceHandler
 - [C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [C# で文字列から HTML を作成 – カスタムリソースハンドラガイド](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML から PNG を作成 – 完全 C# レンダリングガイド](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

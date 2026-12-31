@@ -7,10 +7,6 @@ weight: 30
 url: /pl/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie dokumentów HTML w Aspose.HTML dla Java
 
 ## Wstęp
@@ -58,10 +54,3 @@ Dowiedz się, jak zapisać stronę internetową w formacie MHTML przy użyciu As
 Dowiedz się, jak zapisywać dokumenty SVG za pomocą Aspose.HTML dla Java, korzystając z tego prostego przewodnika krok po kroku wypełnionego przykładami.
 ### [Zapisz wygenerowany wynik HTML – Pełny przewodnik przetwarzania szablonu](./save-generated-html-result-full-template-processing-guide/)
 Dowiedz się, jak zapisać wygenerowany wynik HTML przy użyciu pełnego przetwarzania szablonu w Aspose.HTML dla Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

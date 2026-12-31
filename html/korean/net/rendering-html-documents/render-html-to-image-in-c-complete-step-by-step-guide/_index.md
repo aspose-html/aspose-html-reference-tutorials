@@ -22,10 +22,6 @@ title: C#에서 HTML을 이미지로 렌더링하기 – 완전한 단계별 가
 url: /ko/net/rendering-html-documents/render-html-to-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image – Complete C# Tutorial
 
 HTML을 **render HTML to image** 해야 하는데 어떤 라이브러리를 골라야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 웹 자동화나 보고서 생성 시에 실시간 페이지를 PNG, JPEG, 혹은 BMP 형태로 보관하고 싶을 때가 많습니다. 좋은 소식은 Aspose.HTML을 사용하면 몇 줄의 코드만으로 **convert webpage to PNG** 를 손쉽게 수행할 수 있다는 점입니다.
@@ -278,8 +274,3 @@ Aspose.HTML을 사용해 C#에서 **render HTML to image** 하는 전체 과정�
 ---
 
 ![render html to image 예시 화면](/images/render-html-to-image-example.png "render html to image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

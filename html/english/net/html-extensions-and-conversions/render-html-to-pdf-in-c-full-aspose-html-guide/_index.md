@@ -46,10 +46,6 @@ title: Render HTML to PDF in C# – Full Aspose.HTML Guide
 url: /net/html-extensions-and-conversions/render-html-to-pdf-in-c-full-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to PDF in C# – Full Aspose.HTML Guide
 
 Ever needed to **render HTML to PDF** in a .NET application and weren’t sure which library or approach would give you the cleanest output? You’re not alone. In many enterprise scenarios—think invoices, marketing brochures, or automated reports—you’ll end up needing to **generate PDF from HTML in C#** on the fly.
@@ -270,17 +266,10 @@ Running the program prints something like:
 
 Open `output.pdf` with any viewer and you’ll see the live rendering of `https://example.com`. All CSS, images, and layout are preserved—
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Generate Encrypted PDF by PdfDevice in .NET with Aspose.HTML](/html/english/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

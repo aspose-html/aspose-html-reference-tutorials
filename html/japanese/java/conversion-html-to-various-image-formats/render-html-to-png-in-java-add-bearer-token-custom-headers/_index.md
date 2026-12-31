@@ -23,10 +23,6 @@ title: JavaでHTMLをPNGにレンダリング – ベアラートークンとカ
 url: /ja/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをPNGにレンダリングする – 完全ガイド
 
 セキュアなエンドポイントを扱いながら、Javaで **HTMLをPNGにレンダリング** する必要がありましたか？Aspose.HTML を使えば、保護されたページを読み込み、**ベアラートークンを追加**し、**HTMLをPNGとして保存**することが、数行のコードで可能です。  
@@ -163,8 +159,3 @@ Java で **HTML を PNG にレンダリング** するための全工程を、**
 ヘッダーマップを調整したり、トークンプロバイダーを差し替えたり、コードを大規模なマイクロサービスに統合したりして構いません。可能性はほぼ無限で、コアパターン—**カスタムヘッダーを使用し、ドキュメントをロードし、PNG に変換**—は変わりません。
 
 コーディングを楽しんで、スクリーンショットが常にクリアでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

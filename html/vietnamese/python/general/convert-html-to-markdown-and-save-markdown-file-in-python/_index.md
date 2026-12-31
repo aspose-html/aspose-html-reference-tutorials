@@ -58,10 +58,6 @@ title: Chuyển đổi HTML sang Markdown và lưu tệp markdown trong Python
 url: /vi/python/general/convert-html-to-markdown-and-save-markdown-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang Markdown và lưu tệp markdown trong Python
 
 Nếu bạn cần **chuyển đổi HTML sang markdown**, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy chính xác cách bật xử lý tài nguyên bên ngoài và cách **lưu tệp markdown** mà không rời khỏi môi trường Python của mình. Dù bạn đang di chuyển một blog, tạo tài liệu, hay xây dựng quy trình static‑site, các bước dưới đây bao phủ toàn bộ quy trình **html to markdown python**.
@@ -82,7 +78,7 @@ Không cần kiến thức trước về Aspose.HTML—chỉ cần một cài đ
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt  
-* Kết nối Internet để tải gói Aspose.HTML (`pip install aspose-html`)  
+* Kết nối Internet để tải gói Aspose.HTML (`pip install aspose-html-net`)  
 * Một tệp HTML bạn muốn chuyển đổi (ví dụ, `sample.html`)  
 
 Nếu bạn dự định xử lý nhiều tệp, hãy cân nhắc đóng gói mã trong một hàm hoặc script CLI—hướng dẫn này tập trung vào một chuyển đổi duy nhất để rõ ràng.
@@ -94,7 +90,7 @@ Nếu bạn dự định xử lý nhiều tệp, hãy cân nhắc đóng gói m�
 API chuyển đổi nằm trong gói `aspose.html`. Cài đặt một lần, sau đó nhập các lớp bạn sẽ sử dụng.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -210,8 +206,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang Markdown – Hướng dẫn Python từng bước](/html/english/python/general/convert-html-to-markdown-step-by-step-python-guide/)
 - [Chuyển đổi HTML sang Markdown với Python – Hướng dẫn đầy đủ](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
 - [Chuyển đổi HTML sang Markdown trong Python – lưu HTML dưới dạng Markdown với Aspose.HTML](/html/english/python/general/convert-html-to-markdown-in-python-save-html-as-markdown-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

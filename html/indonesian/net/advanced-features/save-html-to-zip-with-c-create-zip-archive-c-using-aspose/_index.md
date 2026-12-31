@@ -56,10 +56,6 @@ title: Simpan HTML ke ZIP dengan C# – Buat Arsip ZIP C# Menggunakan Aspose
 url: /id/net/advanced-features/save-html-to-zip-with-c-create-zip-archive-c-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan html ke zip dengan C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **menyimpan html ke zip** langsung dari aplikasi .NET? Mungkin Anda sedang membangun alat pelaporan yang perlu menggabungkan halaman HTML bersama gambar, CSS, dan JavaScript‑nya ke dalam satu paket yang dapat diunduh. Kabar baiknya? Tidak serumit yang dibayangkan—terutama bila Anda menambahkan Aspose.HTML ke dalam proses.
@@ -311,21 +307,12 @@ Dari sini, Anda dapat:
 
 Cobalah, ubah penamaan entri, atau tambahkan enkripsi—fitur berikutnya hanya beberapa baris kode saja. Ada pertanyaan atau contoh penggunaan menarik? Tinggalkan komentar, dan mari teruskan diskusi. Selamat coding!  
 
-
-
 ![Diagram showing HTML document flow into a ZIP archive using a custom resource handler – save html to zip](/images/save-html-to-zip-diagram.png)
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

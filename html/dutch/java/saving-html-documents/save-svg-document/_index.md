@@ -7,10 +7,6 @@ weight: 14
 url: /nl/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-document opslaan in Aspose.HTML voor Java
 
 ## Invoering
@@ -73,9 +69,3 @@ Absoluut! SVG ondersteunt complexe vormen en paden, zodat u zo creatief kunt zij
  U kunt de[Aspose HTML-documentatie](https://reference.aspose.com/html/java/) voor gedetailleerde informatie over de klassen en methoden.
 ### Is er ondersteuning beschikbaar voor Aspose-producten?
  Ja, u kunt de[Aspose-forum](https://forum.aspose.com/c/html/29) voor ondersteuning en discussies in de community.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

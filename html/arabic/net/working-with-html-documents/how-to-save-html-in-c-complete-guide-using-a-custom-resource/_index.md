@@ -22,10 +22,6 @@ title: كيفية حفظ HTML في C# – دليل كامل باستخدام م�
 url: /ar/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص
 
 هل تساءلت يومًا **how to save HTML** دون الحاجة إلى لمس نظام الملفات؟ ربما تقوم بإنشاء خدمة سحابية تحتاج إلى توليد صفحة HTML في الوقت الفعلي، ضغطها، أو إرجاعها مباشرة إلى العميل. في هذه الحالة، النهج القائم على الذاكرة هو بالضبط ما تحتاجه.  
@@ -255,8 +251,3 @@ class Program
 - بث النتيجة مباشرةً إلى استجابة HTTP في ASP.NET Core.
 
 جرّبه، عدّل المعالج ليناسب احتياجاتك، ودع سحر الذاكرة يبسط خط أنابيب معالجة HTML الخاص بك. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

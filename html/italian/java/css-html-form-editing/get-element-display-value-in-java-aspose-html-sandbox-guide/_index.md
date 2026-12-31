@@ -34,10 +34,6 @@ title: Ottieni il valore di visualizzazione dell'elemento in Java – Guida al s
 url: /it/java/css-html-form-editing/get-element-display-value-in-java-aspose-html-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottenere il valore di visualizzazione di un elemento in Java – Guida Aspose HTML Sandbox
 
 Ti sei mai chiesto come **ottenere il valore di visualizzazione di un elemento** da una pagina HTML live simulando l'uso di un telefono? Non sei l'unico. In molti scenari di test o automazione è necessario sapere se una barra di navigazione è nascosta, mostrata o modificata da media query CSS. Questo tutorial ti guida passo passo—utilizzando la funzionalità sandbox di Aspose.HTML per Java per caricare un documento HTML, configurare un user‑agent simile a quello di un dispositivo mobile, interrogare un elemento tramite selettore e, infine, leggere il suo stile calcolato.
@@ -235,8 +231,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [select element by class in Java – Complete How‑To Guide](/html/english/java/css-html-form-editing/select-element-by-class-in-java-complete-how-to-guide/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

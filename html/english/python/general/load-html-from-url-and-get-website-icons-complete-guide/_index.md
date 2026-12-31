@@ -30,10 +30,6 @@ title: Load HTML from URL and Get Website Icons – Complete Guide
 url: /python/general/load-html-from-url-and-get-website-icons-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load HTML from URL and Get Website Icons – Complete Guide
 
 Ever needed to **load HTML from URL** just to pull a site’s tiny logo? You’re not alone. Whether you’re building a bookmark manager, a SEO dashboard, or just a personal hobby project, getting website icons is a small but essential piece of the puzzle.
@@ -196,17 +192,10 @@ What’s next? Try downloading the icons to a local folder, generate a CSV of do
 
 Got questions about edge cases, or want to share a clever tweak? Drop a comment below—happy icon hunting!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

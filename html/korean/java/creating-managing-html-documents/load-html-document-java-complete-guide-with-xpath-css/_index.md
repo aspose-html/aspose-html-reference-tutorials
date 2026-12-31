@@ -23,10 +23,6 @@ title: HTML 문서 로드 Java – XPath 및 CSS 완전 가이드
 url: /ko/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-xpath-css/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 문서 로드 Java – XPath 및 CSS 완전 가이드
 
 Ever needed to **load HTML document Java** and then pull out specific elements without pulling your hair out? You're not the only one. Whether you're scraping a product page or building a lightweight crawler, mastering how to parse HTML file Java is a must‑have skill.  
@@ -214,8 +210,3 @@ java -cp ".;aspose-html.jar" QueryWithXPathAndCss
 다음 단계는? XPath 표현식을 `//div[@id='content']//p`와 같이 바꾸어 보거나, 더 복잡한 CSS 조합자(`figure.photo img[data-large]`)를 실험해 보세요. 또한 Aspose.HTML의 `HTMLDocument.save` 메서드를 탐색하여 정리된 소스 파일을 디스크에 다시 쓸 수도 있습니다.
 
 해결하기 어려운 선택자가 있나요? 댓글을 남겨 주세요. 함께 문제를 해결해 드리겠습니다. 즐거운 파싱 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

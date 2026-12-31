@@ -51,10 +51,6 @@ title: docx को markdown में बदलें – पूर्ण चर
 url: /hi/python/general/convert-docx-to-markdown-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को markdown में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आप कभी सोचते रहे हैं कि **convert docx to markdown** कैसे करें बिना सिर दर्द के? आप अकेले नहीं हैं। कई डेवलपर्स को *export word to markdown* की जरूरत होती है स्थैतिक‑साइट जेनरेटर, दस्तावेज़ पाइपलाइन, या सिर्फ एक अनुबंध का हल्का संस्करण रखने के लिए। इस ट्यूटोरियल में हम Aspose.Words for Python / .NET का उपयोग करके **convert docx to markdown** का एक साफ़, पुनरुत्पादनीय तरीका दिखाएंगे, और उन छोटे‑छोटे मुद्दों को कवर करेंगे जो अक्सर लोगों को फँसाते हैं।
@@ -280,8 +276,3 @@ Markdown डिफ़ॉल्ट रूप से UTF‑8 है, लेकि�
 - [Aspose.HTML for Java में HTML को Markdown में बदलें](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown से HTML Java - Aspose.HTML के साथ बदलें](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [docx को png में बदलें – zip आर्काइव बनाएं C# ट्यूटोरियल](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

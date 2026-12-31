@@ -22,10 +22,6 @@ title: SVGからGIFを作成する方法 – ステップバイステップ Java
 url: /ja/java/conversion-html-to-various-image-formats/how-to-create-gif-from-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG から GIF を作成する方法 – 完全な Java チュートリアル
 
 サードパーティツールを使わずに SVG ファイルから直接 **GIF を作成する方法** を考えたことはありませんか？ あなたは一人ではありません。ウェブバナー、メール署名、UI アセットなどに軽量なアニメーション GIF が必要になると、多くの開発者が壁にぶつかりますが、ソースのグラフィックはスケーラブルベクタ形式のままです。良いニュースは、Aspose.HTML for Java を使えば、SVG をアニメーション GIF に変換したり、GIF を生成したり、フレームレートを微調整したり、ほんの数行のコードで実現できることです。
@@ -181,8 +177,3 @@ Web コンバータは固定サイズでラスタライズし、フレームレ�
 次の課題に挑戦したいですか？ SVG アイコンのバッチを 1 つのスプライトシート GIF に変換したり、フレームレートを変えて動きの知覚がどう変わるか試してみてください。もし問題が発生したら（例えばサポートされていない SMIL 属性など）コメントを残してください。コミュニティ（と Aspose のサポート）が迅速に対応します。
 
 コーディングを楽しんで、鮮明なベクタを活き活きとした GIF に変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

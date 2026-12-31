@@ -25,10 +25,6 @@ title: HTML konvertálása PNG-re Java-ban – Bearer token és egyéni fejléce
 url: /hu/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-add-bearer-token-custom-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG-re Java-ban – Teljes útmutató
 
 Szükséged volt már **HTML PNG-re renderelésére** Java-ban, miközben egy védett végponthoz férsz hozzá? Az Aspose.HTML segítségével betölthetsz egy védett oldalt, **hozzáadhatsz egy bearer tokent**, és **elmentheted a HTML-t PNG-ként** – mindezt néhány sor kóddal.
@@ -165,8 +161,3 @@ Ezek korai kezelése órákat spórolhat a hibakeresésben.
 Nyugodtan módosítsd a fejléc‑map‑et, cseréld ki a token‑szolgáltatót, vagy integráld a kódot egy nagyobb mikroszolgáltatásba. A lehetőségek gyakorlatilag végtelenek, és a központi minta – **használd az egyéni fejléceket, töltsd be a dokumentumot, konvertálj PNG‑re** – változatlan marad.
 
 Boldog kódolást, és legyenek a képernyőképeid mindig kristálytisztaak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

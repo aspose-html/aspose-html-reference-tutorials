@@ -48,10 +48,6 @@ title: 创建资源处理选项并在 Python 中加载 HTML 文档
 url: /zh/python/general/create-resource-handling-options-and-load-an-html-document-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中创建资源处理选项并加载 HTML 文档
 
 如果您需要 **创建资源处理选项** 来导入 HTML，本指南将一步步展示具体做法。无论是处理普通页面还是包含大量外部资源的 *大型 HTML 页面*，以下步骤都能帮助您控制深度、避免循环引用，并使内存使用保持可预测。
@@ -63,7 +59,7 @@ url: /zh/python/general/create-resource-handling-options-and-load-an-html-docume
 在开始之前，请确保您具备以下条件：
 
 - 已安装 Python 3.8 或更高版本。  
-- 已安装 `aspose-html` 包（使用 `pip install aspose-html` 安装）。  
+- 已安装 `aspose-html` 包（使用 `pip install aspose-html-net` 安装）。  
 - 本地 HTML 文件（例如 `big_page.html`），用于测试。  
 - 基本的 Python 和 HTML 资源加载知识。
 
@@ -225,8 +221,3 @@ Fetched 8 external resources (max depth = 3).
 - [如何渲染 HTML – 带自定义资源处理程序的完整指南](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [在 .NET 中使用 URL 加载 HTML（Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [在 .NET 中使用远程服务器加载 HTML（Aspose.HTML）](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

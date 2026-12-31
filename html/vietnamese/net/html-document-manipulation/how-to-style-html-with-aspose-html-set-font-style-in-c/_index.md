@@ -23,10 +23,6 @@ title: Cách định dạng HTML với Aspose.Html – Đặt kiểu phông ch�
 url: /vi/net/html-document-manipulation/how-to-style-html-with-aspose-html-set-font-style-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách định dạng HTML với Aspose.Html – Đặt Kiểu Font trong C#
 
 Bạn đã bao giờ tự hỏi **cách định dạng HTML** một cách lập trình mà không cần chạm vào tệp CSS? Có thể bạn đang xây dựng một engine báo cáo tạo HTML ngay lập tức, hoặc bạn cần áp dụng giao diện công ty nhất quán trên hàng chục trang được tạo ra. Dù sao, bạn cũng sẽ muốn một cách đáng tin cậy để **tải tài liệu HTML**, chỉnh sửa giao diện và lưu kết quả — tất cả từ C#.
@@ -139,10 +135,6 @@ htmlDoc.Save(outputPath);
 
 Mở `styled.html` trong bất kỳ trình duyệt nào. Bạn sẽ thấy mọi đoạn văn bản được hiển thị **đậm và nghiêng** (trừ khi bị ghi đè bởi CSS cụ thể hơn). Nếu bạn thêm quy tắc cho `h1`, chỉ các tiêu đề đó sẽ hiển thị kiểu kết hợp.
 
-![ví dụ cách định dạng html](https://example.com/placeholder.png "ví dụ cách định dạng html")
-
-*Image alt text includes the primary keyword for SEO.*
-
 ## Ví dụ Hoạt động Đầy đủ
 
 Kết hợp mọi thứ lại, đây là chương trình hoàn chỉnh mà bạn có thể sao chép‑dán vào một ứng dụng console:
@@ -227,8 +219,3 @@ Chúng ta đã khám phá **cách định dạng HTML** bằng Aspose.Html trong
 Hãy thoải mái thử nghiệm—có thể bạn sẽ thêm logo công ty, chèn watermark, hoặc đổi sang font khác. Các khả năng là vô hạn, và API giúp mọi việc trở nên dễ dàng.
 
 Có câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình luận bên dưới, và chúng ta sẽ tiếp tục trao đổi. Chúc bạn định dạng vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: เรนเดอร์ HTML เป็นภาพใน Java – คู
 url: /th/java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML to Image in Java – Complete Aspose.HTML Guide
 
 เคยต้อง **แปลง HTML เป็นภาพ** แต่ไม่แน่ใจว่ามีไลบรารี Java ตัวไหนทำได้โดยไม่ต้องใช้เบราว์เซอร์หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—เช่น บริการจับภาพหน้าจออัตโนมัติ, ตัวสร้างภาพย่ออีเมล, หรือเวิร์กโฟลว์ PDF‑first—การแปลงหน้าเว็บสดเป็น PNG เป็นความต้องการประจำวัน  
@@ -215,8 +211,3 @@ imgOpts.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

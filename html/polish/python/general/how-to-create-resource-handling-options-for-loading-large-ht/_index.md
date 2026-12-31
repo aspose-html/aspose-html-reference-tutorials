@@ -67,10 +67,6 @@ title: Jak stworzyć opcje obsługi zasobów przy ładowaniu dużych dokumentów
 url: /pl/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć opcje obsługi zasobów dla ładowania dużych dokumentów HTML w Pythonie
 
 Jeśli potrzebujesz **utworzyć opcje obsługi zasobów** dla ogromnego pliku HTML, ten samouczek pokaże Ci dokładnie, jak to zrobić. Ładowanie dużych dokumentów HTML może szybko zużywać pamięć lub napotykać limity rekurencji, ale poprzez skonfigurowanie odpowiednich opcji utrzymujesz proces stabilny i wydajny.
@@ -82,7 +78,7 @@ W tym przewodniku dowiesz się także, jak **ładować duże dokumenty html** pr
 Zanim rozpoczniesz, upewnij się, że masz:
 
 * Zainstalowany Python 3.8 lub nowszy.
-* Bibliotekę Aspose.HTML dla Pythona (`aspose-html`) zainstalowaną za pomocą `pip install aspose-html`.
+* Bibliotekę Aspose.HTML dla Pythona (`aspose-html`) zainstalowaną za pomocą `pip install aspose-html-net`.
 * Duży plik HTML (np. `bigpage.html`) zawierający zagnieżdżone zasoby, takie jak obrazy, CSS lub iframe'y.
 
 Jeśli którykolwiek z tych elementów jest brakujący, najpierw go zainstaluj; poniższe kroki zakładają, że środowisko jest gotowe.
@@ -263,8 +259,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

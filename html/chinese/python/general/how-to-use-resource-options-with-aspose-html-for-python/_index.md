@@ -62,10 +62,6 @@ title: 如何在 Aspose.HTML for Python 中使用资源选项
 url: /zh/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.HTML for Python 中使用资源选项
 
 如果你想了解 **如何使用资源** 处理选项与 Aspose.HTML for Python，本教程提供了完整、可直接运行的解决方案。你将学习如何配置 `ResourceHandlingOptions`、限制最大处理深度，并在不耗尽内存的情况下加载大型 HTML 页面。
@@ -82,7 +78,7 @@ url: /zh/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ## 前提条件
 
 * 已安装 Python 3.8 或更高版本。
-* 已安装 Aspose.HTML for Python 包（`aspose-html`），使用 `pip install aspose-html`。
+* 已安装 Aspose.HTML for Python 包（`aspose-html`），使用 `pip install aspose-html-net`。
 * 一个示例 HTML 文件（例如 `bigpage.html`），其中包含嵌套资源。
 * 对 Python 语法和面向对象编程有基本了解。
 
@@ -236,8 +232,3 @@ Document title: Sample Big Page
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

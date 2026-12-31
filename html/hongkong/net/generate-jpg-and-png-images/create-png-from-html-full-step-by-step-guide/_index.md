@@ -54,10 +54,6 @@ title: 從 HTML 產生 PNG – 完整逐步指南
 url: /zh-hant/net/generate-jpg-and-png-images/create-png-from-html-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HTML 建立 PNG – 完整逐步指南
 
 有沒有想過如何在不使用各種第三方工具的情況下**create PNG from HTML**？你並不是唯一有此疑問的人。無論你是要建立電子郵件預覽產生器、報告儀表板，或是縮圖服務，將 HTML 標記轉換成清晰的 PNG 圖像都是常見需求。在本教學中，我們將逐步示範一個完整且可執行的範例，**renders HTML to PNG**，示範如何使用 Aspose.HTML **convert HTML to PNG**，並說明 **how to handle resources**（如圖片、CSS 與字型）。
@@ -297,14 +293,8 @@ File.WriteAllBytes(Path.Combine("YOUR_DIRECTORY", "sprite.png"), finalSprite);
 
 *流程圖示：HTML 字串 → HTMLDocument → ResourceHandler → ImageRenderer → PNG 檔案 + 資源資料夾。*
 
-
 ## 相關教學
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [Render HTML as PNG in .NET with Aspose.HTML](/html/english/net/rendering-html-documents/render-html-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

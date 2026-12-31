@@ -52,10 +52,6 @@ title: Jak ukończyć samouczek licencjonowania Aspose HTML dla Pythona
 url: /pl/python/general/how-to-complete-the-aspose-html-licensing-tutorial-for-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek licencjonowania Aspose HTML – aktywuj licencję w Pythonie
 
 Jeśli szukasz **aspose html licensing tutorial**, trafiłeś we właściwe miejsce. Ten przewodnik przeprowadzi Cię krok po kroku przez proces ładowania i aktywacji licencji Aspose.HTML podczas pracy z Pythonem na środowisku .NET. Po zakończeniu artykułu będziesz mieć w pełni licencjonowane środowisko oraz szybki sposób na zweryfikowanie, że licencja została poprawnie zastosowana.
@@ -66,7 +62,7 @@ Licencjonowanie jest pierwszą bramą, którą musisz przejść, zanim będziesz
 
 * Poprawny plik licencji Aspose.HTML (`Aspose.HTML.Python.via.NET.lic`).  
 * Python 3.8 lub nowszy zainstalowany na maszynie z środowiskiem .NET (samouczek zakłada .NET 6+).  
-* Pakiet `aspose.html` zainstalowany przy pomocy `pip install aspose-html`.  
+* Pakiet `aspose.html` zainstalowany przy pomocy `pip install aspose-html-net`.  
 * Podstawowa znajomość importów w Pythonie oraz obsługi wyjątków.
 
 > **Wskazówka:** Przechowuj plik licencji poza katalogiem kontrolowanym przez system kontroli wersji, aby uniknąć przypadkowego ujawnienia klucza.
@@ -226,8 +222,3 @@ Poniższe samouczki obejmują tematy blisko powiązane, które rozwijają techni
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 14
 url: /hu/net/rendering-html-documents/render-multiple-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több dokumentum megjelenítése .NET-ben az Aspose.HTML segítségével
 
 A webfejlesztés és dokumentumfeldolgozás rohanó világában elengedhetetlen, hogy a megfelelő eszközökkel rendelkezzenek. Az Aspose.HTML for .NET egy hatékony könyvtár, amely képessé teszi a fejlesztőket a HTML-dokumentumok könnyed manipulálására és megjelenítésére. Ebben az oktatóanyagban mélyrehatóan foglalkozunk több dokumentum megjelenítésével az Aspose.HTML for .NET használatával.
@@ -97,10 +93,3 @@ Az Aspose.HTML for .NET egy .NET-könyvtár, amely lehetővé teszi a fejlesztő
 
 ### 5. Hol kaphatok támogatást az Aspose.HTML for .NET számára?
  Támogatást és közösségi beszélgetéseket találhat az oldalon[Aspose.HTML fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

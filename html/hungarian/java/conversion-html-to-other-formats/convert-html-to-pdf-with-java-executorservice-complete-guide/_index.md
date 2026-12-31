@@ -24,10 +24,6 @@ title: HTML átalakítása PDF-re Java ExecutorService segítségével – Telje
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-executorservice-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML PDF-re konvertálása Java ExecutorService‑vel – Teljes útmutató
 
 Valaha is szükséged volt **HTML PDF‑re konvertálására**, de aggódtál a sebesség miatt, ha tucatnyi fájlod van? Nem vagy egyedül. Sok kötegelt feldolgozási csővezetékben az egyszálú megközelítés szűk keresztmetszetté válik, különösen, ha a konvertáló könyvtár maga I/O‑központú.
@@ -318,8 +314,3 @@ Ez a megközelítés jól skálázódik — három fájltól ezrekig — miközb
 - A konverter integrálása egy **REST API**‑ba, hogy más szolgáltatások igény szerint indíthassák a PDF generálást.
 
 Próbáld ki, állítsd be a pool méretét, és nézd meg, mennyivel gyorsabbá válik a kötegelt konverzió. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

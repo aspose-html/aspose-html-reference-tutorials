@@ -25,10 +25,6 @@ title: Πώς να αποδώσετε HTML σε PNG στην Java – Πλήρη
 url: /el/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε HTML σε PNG σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε HTML** απευθείας σε αρχείο εικόνας χωρίς να ανοίξετε έναν περιηγητή; Ίσως χρειάζεστε μια μικρογραφία για ένα email, ή ένα γρήγορο στιγμιότυπο μιας δυναμικής αναφοράς. Σε κάθε περίπτωση, το πρόβλημα είναι το ίδιο: έχετε κάποιο markup, πιθανώς με CSS Grid, και θέλετε ένα PNG που να φαίνεται ακριβώς όπως θα το έδειχνε ο περιηγητής.
@@ -146,8 +142,6 @@ System.out.println("HTML rendered to PNG at: " + outputPath);
 ## Βήμα 5: Επαλήθευση του Αποτελέσματος (Τι να Περιμένετε)
 
 Τρέξτε το πρόγραμμα από το IDE ή μέσω `java -cp ...` και δείτε το `output/cssGrid.png`. Θα πρέπει να δείτε ένα ορθογώνιο 400 × 200 px με δύο χρωματιστά κελιά με ετικέτες “A” και “B”, χωρισμένα με κενό 10 pixel, όλα περιτριγυρισμένα από σκούρο περίγραμμα.
-
-![πώς να αποδώσετε html σε PNG παράδειγμα](https://example.com/assets/cssGrid.png "Αποτέλεσμα απόδοσης HTML σε PNG με χρήση Aspose.HTML")
 
 *Alt text:* **πώς να αποδώσετε html** παράδειγμα που δείχνει ένα CSS Grid αποδομένο ως PNG.
 
@@ -269,8 +263,3 @@ public class CssGridExample {
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αποδώσετε ένα πολυ‑σελίδων HTML έγγραφο σε σειρά PNG, ή πειραματιστείτε με έξοδο PDF αντικαθιστώντας το `SaveFormat.PNG` με `SaveFormat.PDF`. Το ίδιο API το κάνει αβίαστο.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, αφήστε ένα σχόλιο με την περίπτωση χρήσης σας, ή εξερευνήστε τις άλλες δυνατότητες επεξεργασίας HTML του Aspose όπως η μετατροπή σε PDF και η διαχείριση DOM. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

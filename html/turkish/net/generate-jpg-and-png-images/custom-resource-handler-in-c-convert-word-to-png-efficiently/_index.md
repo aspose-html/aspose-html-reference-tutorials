@@ -48,10 +48,6 @@ title: C#'ta Özel Kaynak İşleyicisi – Word'ü Verimli Şekilde PNG'ye Dön�
 url: /tr/net/generate-jpg-and-png-images/custom-resource-handler-in-c-convert-word-to-png-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Kaynak İşleyici – Kalın Yazı Tipi ve Yazı Tipi İpucu (Hinting) ile Word'ü PNG'ye Dönüştürme
 
 Hiç **özel kaynak işleyicisi** kullanarak bir .docx dosyasından doğrudan net bir PNG görüntüsüne nasıl geçileceğini merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Word belgelerinin nasıl akıtıldığı ve render edildiği üzerinde ince ayar yapma ihtiyacı duyduğunda, özellikle **kalın yazı tipi** ayarlamak ya da **yazı tipi ipucu** (font hinting) etkinleştirmek istediklerinde bir engelle karşılaşır.
@@ -312,8 +308,3 @@ Aşağıdaki tutoriallar, bu rehberde gösterilen tekniklere dayanarak ilgili ko
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create PNG from HTML – Full C# Rendering Guide](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

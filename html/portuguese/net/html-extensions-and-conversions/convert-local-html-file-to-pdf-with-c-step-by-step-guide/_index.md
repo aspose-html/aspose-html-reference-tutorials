@@ -27,10 +27,6 @@ title: Converter arquivo HTML local para PDF com C# – guia passo a passo
 url: /pt/net/html-extensions-and-conversions/convert-local-html-file-to-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # converter arquivo html local para pdf com C# – Guia de Programação Completo
 
 Já precisou **converter arquivo html local para pdf** mas não tinha certeza de qual biblioteca manteria seus estilos intactos? Você não está sozinho—os desenvolvedores lidam constantemente com necessidades de HTML‑to‑PDF, especialmente ao gerar faturas ou relatórios em tempo real.
@@ -244,8 +240,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Converter HTML para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Converter EPUB para PDF em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [Converter SVG para PDF em .NET com Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Python에서 SVG 크기 조정 방법 – 단계별 가이드
 url: /ko/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 SVG 크기 조정 방법 – 완전 가이드
 
 그래픽 편집기를 열지 않고 **SVG 크기를 조정하는 방법**이 궁금하셨나요? 웹 배너용 로고를 200 px 너비로 맞추거나 모바일 앱용 아이콘을 수십 개 준비해야 할 때가 있죠. 좋은 소식은? Python만으로도 가능합니다—포토샵도, Inkscape UI도 필요 없고 몇 줄의 코드만 있으면 됩니다.
@@ -242,8 +238,3 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 - [Aspose.HTML을 사용해 .NET에서 SVG를 이미지로 변환하기](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML을 사용해 .NET에서 SVG를 PDF로 변환하기](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML을 사용해 .NET에서 SVG 문서를 PNG로 렌더링하기](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

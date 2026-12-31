@@ -25,10 +25,6 @@ title: Jak wczytać HTML w Javie – Pełny przewodnik z wyodrębnianiem koloró
 url: /pl/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ładować HTML w Javie – Pełny przewodnik z wyodrębnianiem koloru CSS
 
 Zastanawiałeś się kiedyś **jak ładować html** w aplikacji Java i potem wyciągnąć styl, np. kolor tekstu? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą odczytać plik HTML, przejść po DOM‑ie i zapytać „jaki kolor naprawdę widzę?”, nie otwierając przeglądarki.  
@@ -187,8 +183,3 @@ Teraz, gdy opanowałeś ładowanie HTML i odczytywanie wartości CSS, rozważ ro
 Śmiało eksperymentuj – API jest na tyle elastyczne, że poradzi sobie z prawie każdym zadaniem analizy statycznej, które sobie wyobrazisz.
 
 **Masz pytania lub ciekawy przypadek użycia?** Dodaj komentarz poniżej lub otwórz issue w repozytorium GitHub, gdzie przechowujesz swoje fragmenty kodu. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

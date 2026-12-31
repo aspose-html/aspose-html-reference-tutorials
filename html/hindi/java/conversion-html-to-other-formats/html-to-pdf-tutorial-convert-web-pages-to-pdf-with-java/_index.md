@@ -24,10 +24,6 @@ title: 'HTML से PDF ट्यूटोरियल: वेब पेज क�
 url: /hi/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF ट्यूटोरियल – किसी भी वेब पेज को जावा के साथ PDF में बदलें
 
 क्या आपको कभी **HTML to PDF ट्यूटोरियल** की ज़रूरत पड़ी है क्योंकि आप रिपोर्ट, इनवॉइस, या मार्केटिंग पेज का प्रिंटेबल संस्करण भेजना चाहते हैं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में स्टाइल्ड डॉक्यूमेंट शेयर करने का सबसे तेज़ तरीका वेब पेज को सीधे PDF में बदलना है। सौभाग्य से, Aspose HTML for Java इस कन्वर्ज़न को एक‑लाइन ऑपरेशन बनाता है।
@@ -241,8 +237,3 @@ java -cp ".;aspose-html-23.12.jar" HtmlToPdfFullExample https://example.com ./ex
 कोई सवाल है, या कोई अजीब एज केस मिला? नीचे कमेंट करें, और चलिए साथ में ट्रबलशूट करते हैं। कोडिंग का आनंद लें!
 
 ![HTML to PDF ट्यूटोरियल स्क्रीनशॉट](image.png "HTML to PDF ट्यूटोरियल"){: alt="HTML to PDF ट्यूटोरियल"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

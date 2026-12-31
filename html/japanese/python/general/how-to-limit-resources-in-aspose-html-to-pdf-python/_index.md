@@ -49,10 +49,6 @@ title: Aspose HTML to PDF（Python）でリソースを制限する方法
 url: /ja/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF（Python）でリソースを制限する方法
 
 広範なウェブページをきれいな PDF に変換するときに **リソースを制限する方法** を考えたことはありませんか？ あなたは一人ではありません。外部 CSS、画像、スクリプトが予想以上に深く階層化され、ファイルサイズが膨らんだり、変換に失敗したりする壁に多くの開発者がぶつかっています。  
@@ -76,7 +72,7 @@ url: /ja/python/general/how-to-limit-resources-in-aspose-html-to-pdf-python/
 まずはじめに。まだインストールしていない場合は、PyPI からパッケージを取得してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用して依存関係を分離しましょう。特に複数の PDF ライブラリを併用する場合、バージョン衝突を防げます。
@@ -257,8 +253,6 @@ python convert.py
 
 質問や、変換がうまくいかないサイトがあればコメントで教えてください。一緒にトラブルシュートしましょう。Happy coding!  
 
-![リソース制限された Aspose HTML to PDF 変換の概要図](image-placeholder.png)
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
@@ -266,8 +260,3 @@ python convert.py
 - [Aspose.HTML を使った HTML から PDF への変換 – 完全操作ガイド](/html/english/)
 - [Aspose.HTML for Java で HTML から PDF を作成 – サンドボックス](/html/english/java/configuring-environment/implement-sandboxing/)
 - [HTML を PDF に変換する Java の方法 – Aspose.HTML for Java を使用](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment définir le décalage lors de la conversion de HTML en Markdown e
 url: /fr/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le décalage lors de la conversion de HTML en Markdown en Java
 
 Vous vous êtes déjà demandé **comment définir le décalage** afin que vos titres s’alignent parfaitement après avoir *converti du HTML en markdown* ? Vous n'êtes pas seul. De nombreux développeurs rencontrent un problème lorsque le Markdown généré commence par `#` au lieu de `##`, surtout lorsque le HTML source utilise déjà des titres de niveau supérieur. Dans ce tutoriel, nous parcourrons l’ensemble du processus : charger un fichier HTML, ajuster le décalage du niveau des titres, le convertir, et enfin **enregistrer le fichier markdown**.
@@ -51,8 +47,6 @@ Si vous avez déjà tout cela, super—passons à la suite. Sinon, ajoutez simpl
 ```
 
 > **Astuce :** Aspose propose une licence d’essai gratuite ; vous pouvez remplacer la clé commerciale plus tard sans modifier le code.
-
-![Comment définir le décalage dans la conversion HTML vers Markdown](https://example.com/placeholder-image.png "comment définir le décalage")
 
 ## Comment définir le décalage dans le processus de conversion
 
@@ -178,8 +172,3 @@ Chacun de ces sujets prolonge naturellement le flux de travail *html to markdown
 ### TL;DR
 
 Nous avons couvert **comment définir le décalage** avec `MarkdownSaveOptions`, démontré un exemple complet de *convert html to markdown*, et montré comment **enregistrer le fichier markdown** en toute sécurité. Avec ces étapes, vous pouvez transformer de manière fiable le contenu HTML en Markdown propre et hiérarchiquement cohérent directement depuis Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Skapa PNG från HTML – Fullständig C#-renderingsguide
 url: /sv/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PNG från HTML – Fullständig C#-renderingsguide  
 
 Har du någonsin behövt **skapa PNG från HTML** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. Många utvecklare stöter på samma hinder när de vill ha en pixelperfekt avbildning av en webbsida för rapporter, e‑post eller miniatyrbilder.  
@@ -244,8 +240,3 @@ Härnäst kan du utforska:
 * Lägga till vattenstämplar eller överlägg efter renderingen.  
 
 Prova, justera alternativen och låt biblioteket göra det tunga lyftet. Om du stöter på några konstigheter, lämna en kommentar – happy rendering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

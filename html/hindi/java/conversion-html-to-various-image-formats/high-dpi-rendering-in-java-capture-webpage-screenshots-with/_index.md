@@ -25,10 +25,6 @@ title: जावा में हाई DPI रेंडरिंग – कस�
 url: /hi/java/conversion-html-to-various-image-formats/high-dpi-rendering-in-java-capture-webpage-screenshots-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाई DPI रेंडरिंग – जावा में वेबपेज स्क्रीनशॉट कैप्चर करें
 
 क्या आपको कभी **हाई DPI रेंडरिंग** की ज़रूरत पड़ी है लेकिन जावा में रेटिना डिस्प्ले को कैसे एम्मुलेट करें, नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब आउटपुट हाई‑रिज़ॉल्यूशन मॉनीटर पर ब्लरी दिखता है, खासकर जब वे जावा के साथ HTML को इमेज में बदल रहे होते हैं।  
@@ -232,10 +228,3 @@ A: उच्च रेशियो पिक्सेल काउंट को 
 इसे एक्सपेरिमेंट करें—URL बदलें, DPI ट्यून करें, या आउटपुट फ़ॉर्मेट बदलें। वही पैटर्न थंबनेल जेनरेशन, PDF क्रिएशन, या इमेजेज़ को मशीन‑लर्निंग पाइपलाइन में फ़ीड करने के लिए भी काम करता है।  
 
 और सवाल हैं? कमेंट करें, और हैप्पी कोडिंग!
-
-![high dpi rendering example](https://example.com/high-dpi-rendering.png "high dpi rendering example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

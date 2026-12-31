@@ -50,10 +50,6 @@ title: Create HTMLDocument from String – Full Python Guide
 url: /python/general/create-htmldocument-from-string-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTMLDocument from String – Complete Python Walkthrough
 
 Ever wondered how to **create HTMLDocument from string** without touching the filesystem first? In many automation scripts you’ll receive raw HTML – maybe from an API or a template engine – and you need to treat it like a real document. The good news? You can spin up an `HTMLDocument` object straight from that string, embed an **inline SVG in HTML**, and then save everything with a single call.  
@@ -244,17 +240,10 @@ From here you can explore more advanced **HTMLDocument library** features: CSS i
 
 Got questions about handling larger templates or integrating with Jinja2? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

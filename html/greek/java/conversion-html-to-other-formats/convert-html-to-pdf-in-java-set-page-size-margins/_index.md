@@ -24,10 +24,6 @@ title: Μετατροπή HTML σε PDF σε Java – Ορισμός μεγέθ�
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-page-size-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε PDF σε Java – Ορισμός Μεγέθους Σελίδας & Περιθωρίων
 
 Χρειάζεστε **μετατροπή HTML σε PDF σε Java**; Αντιμετωπίζετε δυσκολίες με **ορισμό μεγέθους σελίδας PDF** ή **προσθήκη περιθωρίων PDF**; Δεν είστε μόνοι. Σε πολλά έργα το τελικό PDF πρέπει να ταιριάζει με την εταιρική ταυτότητα, και αυτό σημαίνει ακριβείς διαστάσεις σελίδας και τακτοποιημένα περιθώρια.  
@@ -190,8 +186,3 @@ pdfOptions.setPageSize(PdfPageSize.A4);
 ## Συμβουλές για Κώδικα Έτοιμο για Παραγωγή
 
 - **License the library** – the free
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

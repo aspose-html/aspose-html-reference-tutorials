@@ -49,10 +49,6 @@ tags:
 title: Convertir HTML en PDF en Java – set pdf page size and resolution
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir HTML en PDF en Java – définir la taille de page pdf et la résolution
 
 Vous vous êtes déjà demandé comment **convertir HTML en PDF** en Java tout en pouvant **définir la taille de page pdf** et contrôler le DPI ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin de dimensions de page précises, de marges ou de résolution d'image pour des PDF imprimables tels que des factures, des rapports ou des livres électroniques.  
@@ -299,11 +295,3 @@ public class ConvertWithOptions {
 - [Comment convertir HTML en PDF Java - Définir les marges de page avec Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Ajuster la taille de page PDF avec Aspose.HTML pour Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Comment convertir HTML en PDF Java – Utiliser Aspose.HTML pour Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

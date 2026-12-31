@@ -53,10 +53,6 @@ title: HTML opslaan als ZIP in C# – Complete gids voor aangepaste opslag
 url: /nl/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan als ZIP in C# – Complete gids voor aangepaste opslag
 
 Moet u **HTML opslaan als ZIP** in een .NET‑applicatie? U bent niet de enige die met dat probleem worstelt. In deze tutorial laten we stap voor stap zien hoe u **HTML opslaat als ZIP** door een kleine aangepaste opslagklasse te implementeren, deze aan de HTML‑naar‑ZIP‑pipeline te koppelen en een `MemoryStream` te gebruiken voor verwerking in het geheugen.
@@ -283,8 +279,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cara Mengaktifkan Antialiasing di C# – Panduan Lengkap Gaya Font
 url: /id/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengaktifkan antialiasing di C# – Panduan Lengkap Gaya Font
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan antialiasing** saat menggambar teks dalam aplikasi .NET? Anda bukan satu-satunya. Kebanyakan pengembang mengalami masalah ketika UI mereka terlihat bergerigi pada layar high‑DPI, dan solusinya sering tersembunyi di balik beberapa pengaturan properti. Dalam tutorial ini kami akan menjelaskan langkah‑langkah tepat untuk mengaktifkan antialiasing, **cara menerapkan bold**, dan bahkan **cara menggunakan hinting** agar tampilan pada layar beresolusi rendah tetap tajam. Pada akhir tutorial Anda akan dapat **mengatur gaya font secara programatis** dan menggabungkan **banyak gaya font** tanpa kesulitan.
@@ -248,8 +244,3 @@ Apa selanjutnya? Anda mungkin ingin:
 - Menambahkan **UI yang dapat dikontrol pengguna** (checkbox untuk antialiasing/hinting) agar dapat melihat dampaknya secara real time.
 
 Silakan ubah kelas `TextOptions`, ganti font, atau integrasikan logika ini ke dalam aplikasi WPF atau WinUI. Prinsipnya tetap sama: set the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

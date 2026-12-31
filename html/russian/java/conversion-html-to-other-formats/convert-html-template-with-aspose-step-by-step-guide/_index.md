@@ -57,10 +57,6 @@ title: Конвертировать HTML‑шаблон с Aspose – поша�
 url: /ru/java/conversion-html-to-other-formats/convert-html-template-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML‑шаблона с помощью Aspose – пошаговое руководство
 
 Если вам нужно **преобразовать HTML‑шаблон** в заполненный HTML‑файл, это руководство покажет, как это сделать. Загрузив XML‑данные и используя Aspose HTML Converter для Java, вы можете автоматизировать генерацию HTML из XML без написания собственного кода для манипуляций со строками.
@@ -278,8 +274,3 @@ public class PopulateTemplateFromXml {
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Как конвертировать HTML в MHTML с помощью Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Как конвертировать HTML в JPEG с использованием Aspose.HTML для Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

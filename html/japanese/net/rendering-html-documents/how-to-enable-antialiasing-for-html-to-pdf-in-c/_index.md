@@ -22,10 +22,6 @@ title: C#でHTMLからPDFへのアンチエイリアシングを有効にする�
 url: /ja/net/rendering-html-documents/how-to-enable-antialiasing-for-html-to-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML‑to‑PDF のアンチエイリアシングを有効にする方法
 
 HTML ページを PDF に変換するときに **アンチエイリアシングを有効にする方法** を考えたことはありませんか？ あなただけではありません—多くの開発者が、特に Linux ベースの CI パイプラインで出力がギザギザになる問題に直面しています。良いニュースは、Aspose.Html の数行のコードでエッジを滑らかにし、太字スタイルを適用し、手間なくきれいな PDF を取得できることです。
@@ -184,8 +180,3 @@ Converter.ConvertHTML(htmlDocument, simpleOptions, "simple-output.pdf");
 C# で **HTML PDF をレンダリング** する際に **アンチエイリアシングを有効にする方法**、**太字スタイルを適用する方法**、そして Aspose.Html を使用した **HTML の変換方法** を網羅しました。上記の完全なコードスニペットは任意の .NET プロジェクトにそのまま組み込めますし、ストリーミングや Docker ベースのビルドといったより複雑なシナリオに対応するためのバリエーションも提供しています。
 
 次のステップは、`PdfSaveOptions` を `PngSaveOptions` に置き換えて高解像度のスクリーンショットを生成したり、動的ブランディングを実現するカスタム CSS を試したりすることです。他の出力形式に興味がある場合は…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

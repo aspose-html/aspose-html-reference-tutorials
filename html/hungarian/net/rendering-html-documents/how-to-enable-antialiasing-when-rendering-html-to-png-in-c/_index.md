@@ -24,10 +24,6 @@ title: Hogyan engedélyezzük az antialiasingot HTML PNG-re renderelésekor C#-b
 url: /hu/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az antialiasingot HTML PNG-re történő renderelésekor C#-ban
 
 Valaha is elgondolkodtál **arról, hogyan engedélyezheted az antialiasingot**, amikor egy weboldalt bitmapképpé alakítod? Ez gyakori akadály azok számára, akik megpróbáltak éles kinézetű képernyőképeket generálni HTML‑ből Linuxon vagy Windowson. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan rendereljük a HTML‑t PNG‑re sima élekkel és szöveg‑hintinggel az Aspose.HTML könyvtár segítségével.
@@ -159,8 +155,6 @@ A fenti kódrészlet már követi ezt az öt lépést, így szó szerint kimáso
 
 A program futtatása után a projekt mappádban egy `hinted.png` nevű fájlt kell látnod. A kép 800 × 200 px méretű lesz, a *„Hinted text looks sharper on Linux.”* mondattal, tiszta, antialiasinggal ellátott stílusban renderelve. Hasonlítsd össze egy `UseAntialiasing = false` beállítással renderelt verzióval; a különbség különösen látható átlós vonalak és kis betűméretek esetén.
 
-![Antialiasing engedélyezésének példája](placeholder.png)
-
 *A fenti képernyőkép (helyőrző) szemlélteti a sima éleket, amelyeket az antialiasing és a hinting bekapcsolásakor kapsz.*
 
 ## Következtetés
@@ -168,8 +162,3 @@ A program futtatása után a projekt mappádban egy `hinted.png` nevű fájlt ke
 Áttekintettük, **hogyan engedélyezzük az antialiasingot** HTML PNG-re renderelésekor C#‑ban, bemutattuk a **render html to png** folyamatot, megmutattuk, hogyan **add hozzá a bekezdést a html-hez**, és végigvittük a **create html document c#** lépéseit az Aspose.HTML használatával. A teljes, futtatható példa bizonyítja, hogy néhány kódsorral magas minőségű képeket generálhatsz, és a további tippek a különböző platformokon felmerülő tipikus buktatókat fedik le.
 
 Készen állsz a következő lépésre? Próbáld meg a bekezdést egy összetett táblázatra cserélni, kísérletezz SVG grafikákkal, vagy növeld a DPI‑t nyomtatásra kész kimenethez. Ugyanaz a minta érvényes—hozd létre a dokumentumot, állítsd be a renderelést
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

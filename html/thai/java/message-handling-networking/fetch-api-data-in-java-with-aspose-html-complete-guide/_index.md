@@ -46,10 +46,6 @@ title: ดึงข้อมูล API ใน Java ด้วย Aspose.HTML - �
 url: /th/java/message-handling-networking/fetch-api-data-in-java-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูล API ใน Java ด้วย Aspose.HTML – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแ **fetch api data** ใน Java โดยไม่ต้องออกจากความสะดวกของ IDE ของคุณ? คุณไม่ได้เป็นคนเดียวที่มีความรู้สึกเช่นนั้น นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องเรียกบริการระยะไกลจากหน้า HTML ที่เรนเดอร์โดย Aspose.HTML แล้วดึงผลลัพธ์กลับมาใน Java  
@@ -105,8 +101,6 @@ url: /th/java/message-handling-networking/fetch-api-data-in-java-with-aspose-htm
 ```
 
 บันทึกไฟล์นี้ไว้ในตำแหน่งที่เข้าถึงได้, เช่น `C:/temp/async-page.html`. พาธนี้จะถูกใช้ในโค้ด Java
-
-![fetch api data example](https://example.com/fetch-api-data.png "fetch api data example")
 
 *ข้อความแทนภาพ: ตัวอย่างการดึงข้อมูล API แสดงผลลัพธ์คอนโซลของ GitHub stars.*
 
@@ -274,8 +268,3 @@ Aspose.HTML มาพร้อมกับเครื่องยนต์ Java
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Append Element to Body with Aspose.HTML for Java using a DOM Mutation Observer](/html/english/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

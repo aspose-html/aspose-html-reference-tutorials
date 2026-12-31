@@ -23,10 +23,6 @@ title: Hogyan tömörítsünk PDF-et az Aspose HTML to PDF használatával – J
 url: /hu/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan tömörítsük a PDF-et az Aspose HTML to PDF segítségével – Java útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan tömörítsd a pdf** fájlokat menet közben, amikor HTML oldalakat PDF‑vé alakítasz? Nem vagy egyedül. Sok fejlesztő szembesül azzal, hogy a PDF-ek a konverzió után hatalmasra nőnek, különösen a mobil‑első weboldalakon, ahol a sávszélesség számít. A jó hír? Az Aspose.HTML for Java segítségével összenyomhatod ezeket a PDF-eket — és azt is megmondhatod a konverternek, hogy úgy renderelje az oldalt, mintha egy egyedi méretű eszközön jelenne meg.
@@ -194,8 +190,6 @@ A: Hívj meg egy `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)
 
 ## Vizuális áttekintés
 
-![how to compress pdf example diagram](https://example.com/images/compress-pdf-diagram.png "Diagram, amely bemutatja a konverziós csővezetéket: HTML → Sandbox (egyedi képernyő) → PDF opciók (tömörítés) → Kimeneti PDF")
-
 *Az alt szöveg tartalmazza a fő kulcsszót a SEO követelményeknek megfelelően.*
 
 ## Összegzés
@@ -205,8 +199,3 @@ A: Hívj meg egy `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)
 Mi legyen a következő lépés? Kísérletezz különböző képernyőméretekkel, finomhangold a `setImageQuality`‑t a szorosabb tömörítésért, vagy láncold össze a konverziót egy PDF‑aláírási lépéssel. Felfedezheted az Aspose további kimeneti formátumait is (pl. DOCX vagy PNG) ugyanazzal a sandbox technikával.
 
 Boldog kódolást, és élvezd a karcsúbb PDF‑eket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hur man aktiverar kantutjämning vid konvertering av DOCX till PNG/JPG
 url: /sv/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du aktiverar kantutjämning när du konverterar DOCX till PNG/JPG
 
 Har du någonsin undrat **hur du aktiverar kantutjämning** så att dina konverterade DOCX‑bilder ser skarpa ut istället för hackiga? Du är inte ensam. Många utvecklare stöter på problem när de måste omvandla ett Word‑dokument till en PNG eller JPG och får suddiga kanter på linjer och text. Den goda nyheten? Med några rader C# kan du förvandla den grova utskriften till pixel‑perfekta grafik—utan att behöva tredjeparts‑bildredigerare.
@@ -252,8 +248,3 @@ class Program
 ## Slutsats
 
 Vi har gått igenom **hur du aktiverar kantutjämning** när du **konverterar DOCX till PNG eller JPG**, steg för steg hur du **convert docx to png**, **convert docx to jpg**, och även berört **how to render docx** för anpassade behov
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

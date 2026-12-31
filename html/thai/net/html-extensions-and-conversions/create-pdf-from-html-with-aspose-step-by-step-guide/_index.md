@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML ด้วย Aspose – คู่ม�
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML ด้วย Aspose – คู่มือฉบับสมบูรณ์
 
 ต้องการ **สร้าง PDF จาก HTML** แต่ไม่แน่ใจว่าจะจัดรูปแบบเนื้อหาแบบไดนามิกอย่างไร? ในบทเรียนนี้เราจะสาธิตวิธี **โหลด HTML จากสตริง**, **เพิ่มแอตทริบิวต์ style**, แล้ว **แปลง HTML เป็น PDF** ด้วย Aspose.HTML for .NET ไม่ว่าคุณจะสร้างเครื่องมือออกใบแจ้งหนี้หรือระบบรายงานแบบไดนามิก วิธีการนี้ทำงานเช่นเดียวกัน—ไม่มีบริการภายนอก เพียงแค่โค้ดเท่านั้น
@@ -98,8 +94,6 @@ class Program
 เปิด `styled.pdf` แล้วคุณจะเห็นวลี **Cross‑platform text** แสดงเป็น **ตัวหนา** และ *ตัวเอียง* สัญญาณภาพเล็ก ๆ นี้พิสูจน์ว่าเราสามารถ **เพิ่มแอตทริบิวต์ style** ให้กับ HTML ก่อนการแปลง **aspose html to pdf** ได้สำเร็จ
 
 ![ผลลัพธ์ PDF ที่จัดรูปแบบหลังจากสร้าง PDF จาก HTML](/images/styled-pdf.png)
-
-> *ข้อความ alt ของรูปภาพรวมคีย์เวิร์ดหลักเพื่อให้เป็นไปตามข้อกำหนด SEO.*
 
 ## โหลด HTML จากสตริง
 
@@ -197,8 +191,3 @@ class Program
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างหรือดูเอกสาร Aspose.HTML เพื่อรายละเอียด API เพิ่มเติม*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

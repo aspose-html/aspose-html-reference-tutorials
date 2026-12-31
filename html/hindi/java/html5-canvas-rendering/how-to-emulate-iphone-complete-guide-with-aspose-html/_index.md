@@ -24,10 +24,6 @@ title: iPhone को कैसे एमुलेट करें – Aspose.HTM
 url: /hi/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # iPhone को एम्यूलेट कैसे करें – Aspose.HTML के साथ पूर्ण गाइड
 
 क्या आपने कभी स्थानीय रूप से वेब पेज का परीक्षण करते समय **iPhone को एम्यूलेट करने** के बारे में सोचा है? शायद आप एक रिस्पॉन्सिव लेआउट को डिबग कर रहे हैं और डेस्कटॉप ब्राउज़र काम नहीं कर रहा। अच्छी खबर यह है कि आपको वास्तविक डिवाइस की ज़रूरत नहीं है—Aspose.HTML का `DocumentSandbox` आपको कुछ Java लाइनों के साथ iPhone की स्क्रीन, यूज़र‑एजेंट, और डिवाइस‑पिक्सेल‑रैशियो (DPR) की नकल करने देता है।  
@@ -44,8 +40,6 @@ url: /hi/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-a
 Aspose.HTML के अलावा कोई बाहरी लाइब्रेरी आवश्यक नहीं है, और कोड किसी भी Java 17+ पर्यावरण पर चलता है।
 
 ---
-
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
 
 ## iPhone को Aspose.HTML Sandbox के साथ एम्यूलेट कैसे करें
 
@@ -163,8 +157,3 @@ Sandbox configured with DPR=2 and iPhone user-agent.
 इसे आज़माएँ—स्क्रीन आयाम बदलें, विभिन्न यूज़र‑एजेंट्स के साथ खेलें, और देखें कि आपके पेज कैसे प्रतिक्रिया देते हैं। जब आप इन सेटिंग्स में निपुण हो जाएंगे, तो रिस्पॉन्सिव डिज़ाइन डिबगिंग एक आसान काम बन जाएगा, और आप वास्तविक डिवाइसों पर बग्स का पीछा करने में अनगिनत घंटे बचा लेंगे।
 
 कोई प्रश्न है या अपनी खुद की वैरिएशन शेयर करना चाहते हैं? नीचे टिप्पणी छोड़ें, और खुशहाल एम्यूलेशन!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

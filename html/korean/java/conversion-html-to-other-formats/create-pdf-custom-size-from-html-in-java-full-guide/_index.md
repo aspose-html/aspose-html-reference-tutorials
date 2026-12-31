@@ -52,10 +52,6 @@ title: Java에서 HTML을 PDF로 변환할 때 PDF 페이지 크기 설정 방�
 url: /ko/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PDF로 변환하면서 PDF 페이지 크기 설정하기
 
 HTML 소스에서 **PDF 맞춤 크기** 파일을 생성해야 했지만 차원이나 이미지 선명도를 제어하는 방법을 몰랐던 적이 있나요? 혼자가 아닙니다—기본 A4 출력이 청구서 템플릿이나 마케팅 전단지에 맞지 않을 때 많은 개발자들이 이 문제에 부딪힙니다.  
@@ -186,9 +182,7 @@ public class ConvertWithOptions {
 - **Unexpected DPI** – 파이프라인 후반(예: PDF 후처리기)에서 해상도를 다시 덮어쓰지 않았는지 다시 확인하세요.  
 
 ## 시각적 참고
-아래는 생성된 PDF(A5 세로)의 빠른 스크린샷입니다. SEO 목적을 위해 주요 키워드를 alt 텍스트에 포함했습니다.
-
-![PDF 맞춤 크기 생성 예시](https://example.com/images/create-pdf-custom-size.png "PDF 맞춤 크기 생성 예시")
+아래는 생성된 PDF(A5 세로)의 빠른 스크린샷입니다.
 
 ## 요약: 달성한 내용
 우리는 **HTML을 PDF로 변환하는 Java 프로그램**을 만들고, **맞춤 페이지 크기를 명시적으로 설정**했으며, **더 선명한 출력을 위해 DPI를 높였습니다**. 이 솔루션은 독립형이며 Aspose.HTML만 사용하고, Maven 기반 프로젝트에 바로 삽입할 수 있습니다.
@@ -230,10 +224,3 @@ A: 프로덕션에서는 상용 Aspose.HTML 라이선스가 필요합니다; 개
 - [HTML을 PDF로 변환 Java – Aspose.HTML 환경 구성](/html/java/configuring-environment/)
 - [HTML을 PDF로 변환 Java - Aspose.HTML로 페이지 여백 설정](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Aspose.HTML for Java를 사용해 캔버스를 PDF로 변환](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

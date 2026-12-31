@@ -52,10 +52,6 @@ title: วิธีใช้ ZipHandler – บันทึกหน้าเว
 url: /th/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpage-as-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ ZipHandler – เก็บหน้าเว็บเป็นไฟล์ ZIP ใน C#
 
 เคยสงสัย **วิธีใช้ ZipHandler** เพื่อบันทึกหน้าเว็บทั้งหมดลงในไฟล์ ZIP ที่เรียบร้อยหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องมือสำรองข้อมูล, บริการแคชเนื้อหา, หรือแค่ต้องการวิธีรวดเร็วในการดาวน์โหลดหน้าเว็บเพื่ออ่านแบบออฟไลน์ การเข้าใจรูปแบบนี้จะช่วยคุณประหยัดเวลาหลายชั่วโมงจากการทำงานด้วยมือ
@@ -72,8 +68,6 @@ url: /th/net/html-extensions-and-conversions/how-to-use-ziphandler-archive-webpa
 - IDE หรือ editor ที่คุณชอบ (Visual Studio, VS Code, Rider—เลือกตามความสะดวก)
 
 แค่นั้นเอง พร้อมหรือยัง? ไปเริ่มกันเลย
-
-![Diagram illustrating how to use ZipHandler to archive a webpage as zip](https://example.com/ziphandler-diagram.png "Diagram showing how to use ZipHandler to archive a webpage as zip")
 
 ## How to Use ZipHandler: Setting Up the ZIP Archive
 
@@ -242,8 +236,3 @@ Happy coding, and may your ZIP archives always be clean and complete!
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: HTML を PDF に変換 – 完全な Python ガイドで HTML を PDF と
 url: /ja/python/general/convert-html-to-pdf-export-html-as-pdf-with-a-complete-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を PDF に変換 – 完全な Python ガイドで HTML を PDF としてエクスポート
 
 HTML を **PDF に変換** したいと考えたことはありませんか？コマンドラインツールと格闘する必要はありません。ウェブ記事を保存したい、テンプレートから請求書を生成したい、クライアント向けにレポートをまとめたい―― *convert html to pdf* は思った以上に頻繁に出てくるタスクです。
@@ -72,7 +68,7 @@ HTML を **PDF に変換** したいと考えたことはありませんか？�
 Python で *convert html to pdf* を最も簡単に実現できるのは **Aspose.HTML for Python via .NET** パッケージです。CSS、JavaScript、画像などの外部リソースも処理してくれます。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 社内プロキシ環境下にいる場合は、コマンドに `--proxy http://your-proxy:port` を追加してください。
@@ -152,8 +148,6 @@ print(f"✅ PDF created at: {output_path}")
 * 画像が `pdf_resources` フォルダーから正しく読み込まれ、表示される
 * 元の HTML ページと同一レイアウト（余白、ヘッダー、フッターを含む）
 
-![HTML を PDF に変換した結果例](https://example.com/images/pdf-screenshot.png "Python で HTML を PDF に変換した結果")
-
 *Alt text:* *HTML を PDF に変換した結果例* – PDF 出力が元の HTML と並んで表示されています。
 
 ---
@@ -224,8 +218,3 @@ merged.save("final_output.pdf")
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

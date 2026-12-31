@@ -23,10 +23,6 @@ title: HTML megjelenítése képként C#-ban – Teljes programozási útmutató
 url: /hu/net/rendering-html-documents/render-html-as-image-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése képként C#-ban – Teljes programozási útmutató
 
 Valaha szükséged volt már **html képként való renderelésére**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor egy weboldal bélyegképére, egy PDF előnézetre vagy egy valós időben generált e‑mail bannerre van szükség.  
@@ -277,8 +273,3 @@ Most bemutattuk, hogyan **renderelj html‑t képként** az Aspose.HTML segíts�
 - Játssz a `ImageRenderingOptions.BackgroundColor` beállítással, hogy egyedi háttérrel rendelkező képeket generálj.
 
 Ha bármilyen furcsasággal (például hiányzó betűtípusok vagy külső erőforrások) találkozol, nézd meg újra a „Gyakori kérdések” részt, vagy hagyj megjegyzést alul. Boldog renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

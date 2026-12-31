@@ -55,10 +55,6 @@ title: How to Zip HTML – Complete Guide to Exporting Web Pages as ZIP
 url: /net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML – Complete Guide to Exporting Web Pages as ZIP
 
 Ever wondered **how to zip HTML** files without manually downloading each asset? You're not alone. Whether you need to archive a web page for compliance, create an offline backup, or ship a static site as a single package, mastering the “how to zip html” workflow saves you time and headaches.
@@ -270,14 +266,8 @@ Feel free to experiment, adapt the `ZipResourceHandler` to your naming conventio
 
 ![Diagram showing how to zip html process](/images/how-to-zip-html-diagram.png "how to zip html process diagram")
 
-
 ## Related Tutorials
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak ustawić offset przy konwertowaniu HTML na Markdown w Javie
 url: /pl/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić offset przy konwertowaniu HTML na Markdown w Javie
 
 Zastanawiałeś się kiedyś **jak ustawić offset**, aby nagłówki idealnie się wyrównały po *konwersji HTML na markdown*? Nie jesteś sam. Wielu programistów napotyka problem, gdy wygenerowany Markdown zaczyna się od `#` zamiast `##`, szczególnie gdy źródłowy HTML już używa nagłówków najwyższego poziomu. W tym samouczku przeprowadzimy Cię przez cały proces — wczytanie pliku HTML, dostosowanie offsetu poziomu nagłówków, konwersję i w końcu **zapisanie pliku markdown**.
@@ -49,8 +45,6 @@ Jeśli już masz te elementy, świetnie — przejdźmy dalej. Jeśli nie, dodaj 
 ```
 
 > **Pro tip:** Aspose oferuje darmową licencję próbną; później możesz zamienić klucz komercyjny bez zmiany kodu.
-
-![Jak ustawić offset w konwersji HTML na Markdown](https://example.com/placeholder-image.png "jak ustawić offset")
 
 ## Jak ustawić offset w procesie konwersji
 
@@ -178,8 +172,3 @@ Każdy z tych tematów naturalnie rozszerza przepływ pracy *html to markdown ja
 ### TL;DR
 
 Omówiliśmy **jak ustawić offset** przy użyciu `MarkdownSaveOptions`, przedstawiliśmy pełny przykład *convert html to markdown* oraz pokazaliśmy, jak **zapiszyć plik markdown** w bezpieczny sposób. Dzięki tym krokom możesz niezawodnie przekształcać treść HTML w czysty, hierarchicznie poprawny Markdown bezpośrednio z Javy. Powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

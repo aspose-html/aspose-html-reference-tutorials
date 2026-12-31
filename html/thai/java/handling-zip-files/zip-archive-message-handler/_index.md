@@ -63,10 +63,6 @@ url: /th/java/handling-zip-files/zip-archive-message-handler/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านไฟล์ zip ด้วย Java – ตัวจัดการข้อความ Aspose.HTML
 
 ## บทนำ
@@ -215,11 +211,3 @@ A: Absolutely. It integrates with Aspose.HTML’s networking stack, which can be
 - [อ่าน ZIP Entry Java – ZIP Handler ใน Aspose.HTML](/html/java/handling-zip-files/zip-file-schema-handler/)
 - [วิธีลบไฟล์จาก zip ด้วย Aspose.HTML for Java](/html/java/handling-zip-files/)
 - [การจัดการข้อความและเครือข่ายใน Aspose.HTML for Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

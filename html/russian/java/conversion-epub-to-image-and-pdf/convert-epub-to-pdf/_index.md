@@ -60,10 +60,6 @@ url: /ru/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как конвертировать epub в pdf – Конвертировать EPUB в PDF с помощью Aspose.HTML
 
 В этом полном руководстве вы узнаете **как конвертировать epub в pdf** с использованием Java и Aspose.HTML. Независимо от того, создаёте ли вы пакетный процессор, конвейер публикации электронных книг или просто нуждаетесь в надёжном способе преобразования файлов EPUB в печатные PDF, мы пройдём всё — от настройки окружения до тонкой настройки вывода и опционального добавления водяных знаков.
@@ -198,19 +194,12 @@ A: Хотя базовый метод `convertEPUB` не поддерживае�
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java (latest version)  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-07-23  
+**Тестировано с:** Aspose.HTML for Java (latest version)  
+**Автор:** Aspose  
 
 ## Похожие руководства
 
 - [How to Convert EPUB Pages to Images with Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [How to Batch Convert EPUB to XPS with Aspose.HTML for Java](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

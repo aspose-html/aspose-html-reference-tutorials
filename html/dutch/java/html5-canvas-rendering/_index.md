@@ -7,10 +7,6 @@ weight: 20
 url: /nl/java/html5-canvas-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML5 en Canvas Rendering met Aspose.HTML voor Java
 
 ## Invoering
@@ -32,10 +28,3 @@ Maak en render HTML5 Canvas met Aspose.HTML voor Java. Leer stap voor stap hoe u
 Leer hoe u HTML5 Canvas naar PDF kunt maken en converteren met Aspose.HTML voor Java. Deze gids is perfect voor ontwikkelaars die hun webprojecten willen verbeteren.
 ### [Hoe iPhone Emuleren – Complete Gids met Aspose.HTML](./how-to-emulate-iphone-complete-guide-with-aspose-html/)
 Leer hoe u een iPhone-omgeving kunt simuleren met Aspose.HTML en de rendering naar PDF exporteert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

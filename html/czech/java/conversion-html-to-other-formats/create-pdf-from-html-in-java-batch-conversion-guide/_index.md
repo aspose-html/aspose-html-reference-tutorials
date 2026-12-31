@@ -23,10 +23,6 @@ title: Vytvořte PDF z HTML v Javě – Průvodce hromadnou konverzí
 url: /cs/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML v Javě – Kompletní průvodce dávkovým zpracováním
 
 Potřebujete **vytvořit PDF z HTML v Javě**? Nejste v tom sami. Mnoho vývojářů narazí na problém, když mají desítky HTML reportů, které musí během noci přeměnit na PDF. Dobrá zpráva? Několika řádky kódu můžete celý proces automatizovat, převést složku stránek na PDF a udržet CPU spokojený.
@@ -248,8 +244,3 @@ A: To je samostatný workflow; Aspose.PDF for Java řeší PDF‑to‑HTML, ale 
 ## Závěr
 
 Nyní máte solidní, produkčně připravený vzor, jak **vytvořit PDF z HTML v Javě** pomocí Aspose.HTML. Úryvek demonstruje základní kroky – výpis souborů, spuštění `ConversionTaskManager`, odeslání konverzních úloh a čekání na dokončení – a zároveň pokrývá praktické otázky jako
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Преобразовать HTML в WebP – Руководство Java 
 url: /ru/java/conversion-html-to-various-image-formats/convert-html-to-webp-java-guide-to-save-html-as-webp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация HTML в WebP – Руководство Java по сохранению HTML как WebP
 
 Нужно **конвертировать HTML в WebP** для более быстрой загрузки страниц? Вы попали по адресу. В этом руководстве мы покажем, как **сохранить HTML как WebP** всего несколькими строками кода на Java, без каких‑либо obscure командных трюков.
@@ -183,8 +179,3 @@ HtmlDocument doc = new HtmlDocument("input.html", loadOptions);
 Что дальше? Попробуйте поэкспериментировать с другими форматами изображений (PNG, JPEG), заменив `ImageFormat.WEBP` на другое значение enum, или интегрировать этот код в REST‑endpoint Spring Boot, чтобы ваш веб‑сервис мог возвращать снимки WebP по запросу. Возможности практически безграничны.
 
 Есть вопросы о **how to convert html** в облачной среде или нужен совет по масштабированию на тысячи страниц? Оставляйте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

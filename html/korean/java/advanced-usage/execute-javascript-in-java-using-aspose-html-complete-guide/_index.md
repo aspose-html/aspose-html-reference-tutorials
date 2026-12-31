@@ -30,10 +30,6 @@ title: Aspose.HTML를 사용하여 Java에서 JavaScript 실행 – 완전 가�
 url: /ko/java/advanced-usage/execute-javascript-in-java-using-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 JavaScript 실행 – 풀‑피처 튜토리얼
 
 브라우저를 열지 않고 **Java에서 JavaScript를 실행**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 클라이언트‑사이드 스크립트를 실행해야 할 때 벽에 부딪히곤 합니다—예를 들어, 동적으로 폼을 채우거나 JavaScript만 계산할 수 있는 값을 읽어야 할 때.
@@ -259,8 +255,3 @@ Result after JS: Hello from JavaScript!
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

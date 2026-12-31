@@ -50,10 +50,6 @@ title: Cara Memuat HTML di Python – Panduan Langkah demi Langkah
 url: /id/python/general/how-to-load-html-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat HTML di Python – Tutorial Lengkap
 
 Pernah bertanya-tanya **bagaimana cara memuat HTML** dalam skrip Python tanpa membuat kepala Anda berhamburan? Anda bukan satu-satunya. Baik Anda sedang meng‑scrape situs berita, memproses laporan lokal, atau hanya perlu mengambil judul dari templat email, menguasai seni memuat HTML adalah keterampilan yang wajib dimiliki bagi setiap pengembang.
@@ -206,8 +202,6 @@ Cukup akses seperti kamus: `header['class']` atau `header['href']`. Jika atribut
 
 ## Ringkasan Visual
 
-![how to load html example](https://example.com/placeholder-image.png "how to load html example")
-
 *Teks alt:* how to load html example – diagram yang menunjukkan alur dari pembacaan file hingga ekstraksi teks.
 
 ## Ringkasan
@@ -232,8 +226,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Cara Menanyakan HTML di Java – Tutorial Lengkap](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Cara Mengedit HTML Menggunakan Aspose.HTML untuk Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

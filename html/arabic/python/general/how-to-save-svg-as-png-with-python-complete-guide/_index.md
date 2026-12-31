@@ -58,10 +58,6 @@ title: كيفية حفظ SVG كـ PNG باستخدام بايثون – دليل
 url: /ar/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ SVG كـ PNG باستخدام Python – دليل كامل
 
 إذا كنت بحاجة إلى **كيفية حفظ SVG** كصورة نقطية، يوضح لك هذا الدليل حلاً جاهزًا للتنفيذ. ستتعلم كيفية تحميل ملف SVG متجه، وضبط إعدادات حفظ الصورة اختياريًا، وتصدير النتيجة إلى PNG في ثلاث أسطر من الشيفرة فقط.
@@ -74,7 +70,7 @@ url: /ar/python/general/how-to-save-svg-as-png-with-python-complete-guide/
 * حزمة `aspose.svg` (Aspose SVG الرسمية لـ Python عبر .NET). قم بتثبيتها باستخدام:
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 * ملف SVG صالح على القرص (مثال: `vector.svg`)
@@ -249,8 +245,3 @@ PNG size: (1024, 768), mode: RGBA
 - [svg إلى png java – تحويل SVG إلى صورة باستخدام Aspose.HTML للـ Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [عرض مستند SVG كـ PNG في .NET باستخدام Aspose.HTML](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
 - [كيفية ضبط DPI عند تحويل SVG إلى PNG باستخدام Java](/html/english/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-svg-to-png-with-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

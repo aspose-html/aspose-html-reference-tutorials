@@ -25,10 +25,6 @@ title: Jak spakować HTML w C# – Kompletny przewodnik
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML do ZIP w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak spakować html** bezpośrednio z aplikacji .NET, nie zapisując najpierw plików na dysku? Być może stworzyłeś narzędzie do raportowania webowego, które generuje mnóstwo stron HTML, CSS i obrazków i potrzebujesz schludnego pakietu do wysłania klientowi. Dobra wiadomość: można to zrobić w kilku linijkach C#, bez konieczności używania zewnętrznych narzędzi wiersza poleceń.
@@ -243,8 +239,3 @@ class Program
 2. **Serwowanie ZIP przez HTTP:** Zamień `FileStream` na `MemoryStream`, a następnie przekaż `memoryStream.ToArray()` jako wynik `FileResult` w ASP.NET Core z typem zawartości `application/zip`.
 
 3. **Dodanie pliku manifestu:** Przed zamknięciem archiwum, utwórz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

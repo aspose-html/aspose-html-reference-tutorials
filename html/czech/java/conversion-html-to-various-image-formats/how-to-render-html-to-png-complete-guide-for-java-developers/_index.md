@@ -24,10 +24,6 @@ title: Jak renderovat HTML do PNG – Kompletní průvodce pro Java vývojáře
 url: /cs/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG – Kompletní průvodce pro Java vývojáře
 
 Už jste se někdy zamýšleli, **jak renderovat HTML** a získat dokonalý PNG snímek bez otevření prohlížeče? Nejste v tom sami. Mnoho vývojářů potřebuje **zachytit screenshot webové stránky** pro zprávy, e‑maily nebo automatizované testování, ale spouštění kompletního prohlížečového stacku je zbytečné. V tomto tutoriálu vás provedeme stručným, end‑to‑end řešením, které **převádí HTML do PNG**, **ukládá HTML jako PNG** a nakonec **generuje obrázek z HTML** pomocí knihovny Aspose.HTML.
@@ -154,10 +150,6 @@ public class JsExecution {
 
 Po spuštění programu vznikne PNG, který vypadá zhruba takto:
 
-![Ukázka snímku obrazovky renderování HTML](https://example.com/assets/render-html-example.png "snímek obrazovky renderování HTML")
-
-*Alternativní text obrázku: “Ukázka snímku obrazovky renderování HTML”* – všimněte si, že primární klíčové slovo se nachází v atributu alt, což splňuje SEO požadavky pro obrázky.
-
 ## Běžné varianty a okrajové případy
 
 ### Renderování složitých stránek
@@ -223,8 +215,3 @@ Právě jsme prošli **jak renderovat HTML** do PNG obrázku pomocí Aspose.HTML
 Vyzkoušejte to, experimentujte s různým markupem a nechte knihovnu udělat těžkou práci. Pokud narazíte na problém, podívejte se do FAQ výše nebo do oficiální dokumentace Aspose – čeká na vás spousta možností renderování.
 
 Šťastné kódování a užijte si ty ostré screenshoty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

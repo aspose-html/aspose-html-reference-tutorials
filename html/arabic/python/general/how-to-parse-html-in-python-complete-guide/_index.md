@@ -52,10 +52,6 @@ title: كيفية تحليل HTML في بايثون – دليل شامل
 url: /ar/python/general/how-to-parse-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحليل HTML في بايثون – دليل شامل
 
 هل تساءلت يومًا **كيفية تحليل HTML** في سكريبت بايثون دون الحاجة إلى متصفح ثقيل؟ لست وحدك. معظمنا يحتاج فقط إلى **تحميل ملف HTML**، استخراج بعض العناوين، وربما سحب رابط تحميل أو اثنين. في هذا الدرس سأوضح لك ذلك بالضبط—باستخدام مكتبة صغيرة، محدد CSS، ومثال XPath contains للحصول على قيم **خاصية href**.
@@ -253,8 +249,3 @@ if __name__ == "__main__":
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

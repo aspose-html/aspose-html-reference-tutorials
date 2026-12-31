@@ -23,10 +23,6 @@ title: जावास्क्रिप्ट निष्पादित क�
 url: /hi/java/creating-managing-html-documents/execute-javascript-java-run-js-on-html-append-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावास्क्रिप्ट जावा निष्पादित करें – HTML पर JS चलाएँ और तत्व जोड़ें
 
 क्या आपने कभी सोचा है कि बिना ब्राउज़र लॉन्च किए **execute JavaScript Java** कैसे किया जाए? शायद आपके पास एक HTML रिपोर्ट है जिसे आपको तुरंत संशोधित करना है, या आप बस अपने Java बैकएंड से प्रोग्रामेटिकली एक `<p>` टैग जोड़ना चाहते हैं। अच्छी खबर यह है कि आपको Node.js जैसे भारी इंजन की जरूरत नहीं है—Aspose.HTML आपको एक हल्का `ScriptEngine` देता है जो सीधे `HTMLDocument` के खिलाफ JavaScript चलाता है।  
@@ -199,8 +195,6 @@ try {
 
 ## Visual Overview
 
-![जावास्क्रिप्ट जावा कार्यप्रवाह चित्र](https://example.com/execute-js-java.png "जावास्क्रिप्ट जावा चित्र जिसमें दस्तावेज़ लोड → स्क्रिप्ट इंजन → DOM संशोधन → आउटपुट दिखाया गया है")
-
 *जावास्क्रिप्ट जावा चित्र जो HTML पर जावास्क्रिप्ट चलाने और बॉडी में तत्व जोड़ने के चरणों को दर्शाता है*।
 
 ## निष्कर्ष
@@ -210,8 +204,3 @@ try {
 यदि आप आगे अन्वेषण करने के लिए तैयार हैं, तो रिमोट URL लोड करने, CSS क्लासेज़ बदलने, या पूरी बाहरी स्क्रिप्ट फ़ाइल को evaluate करने की कोशिश करें। वही पैटर्न—load → bind → evaluate → verify—आपको किसी भी DOM‑केंद्रित ऑटोमेशन टास्क में मदद करेगा।  
 
 **run js from java** के बारे में और प्रश्न हैं या इस अप्रोच को स्केल करने में मदद चाहिए? नीचे टिप्पणी करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

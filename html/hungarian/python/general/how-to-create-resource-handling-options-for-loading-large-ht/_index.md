@@ -67,10 +67,6 @@ title: Hogyan hozzunk létre erőforrás‑kezelési opciókat nagy HTML dokumen
 url: /hu/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre erőforrás‑kezelési beállításokat nagy HTML dokumentumok betöltéséhez Pythonban
 
 Ha **erőforrás‑kezelési beállításokat** kell létrehoznod egy hatalmas HTML fájlhoz, ez a bemutató pontosan megmutatja, hogyan teheted ezt. Nagy HTML dokumentumok betöltése gyorsan felhasználhatja a memóriát vagy elérheti a rekurziós korlátokat, de a megfelelő beállítások konfigurálásával a folyamat stabil és teljesítmény‑optimalizált marad.
@@ -82,7 +78,7 @@ Ebben az útmutatóban megtanulod, hogyan **tölts be nagy html dokumentum** fá
 Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel a következőkkel:
 
 * Python 3.8 vagy újabb telepítve.
-* Az Aspose.HTML for Python könyvtár (`aspose-html`) telepítve a `pip install aspose-html` paranccsal.
+* Az Aspose.HTML for Python könyvtár (`aspose-html`) telepítve a `pip install aspose-html-net` paranccsal.
 * Egy nagy méretű HTML fájl (pl. `bigpage.html`), amely beágyazott erőforrásokat tartalmaz, mint képek, CSS vagy iframe-ek.
 
 Ha bármelyik elem hiányzik, először telepítsd azt; az alábbi lépések feltételezik, hogy a környezet készen áll.
@@ -263,8 +259,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

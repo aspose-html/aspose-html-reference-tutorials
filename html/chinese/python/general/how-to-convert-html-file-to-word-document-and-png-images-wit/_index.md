@@ -46,10 +46,6 @@ title: 如何使用 Python 将 HTML 文件转换为 Word 文档和 PNG 图像
 url: /zh/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 将 HTML 文件转换为 Word 文档和 PNG 图像
 
 如果你需要**快速将 HTML 文件转换为 Word 文档**，本指南将手把手教你。你还将学习如何从同一 HTML 源生成 PNG 快照，只需几行 Python 代码。
@@ -67,7 +63,7 @@ url: /zh/python/general/how-to-convert-html-file-to-word-document-and-png-images
 你可以使用以下方式安装库：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 在虚拟环境中安装该包，以保持依赖隔离。
@@ -270,8 +266,3 @@ Converter.convert_async(input_html_path, output_docx_path).wait()
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

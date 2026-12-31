@@ -24,10 +24,6 @@ title: C# के साथ HTML को PNG में रेंडर करे�
 url: /hi/net/rendering-html-documents/render-html-to-png-and-save-to-zip-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG में रेंडर करें और C# के साथ ZIP में सहेजें – पूर्ण गाइड
 
 क्या आपको **HTML को PNG में रेंडर** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि इमेज और मूल मार्कअप को साथ में कैसे रखें? आप अकेले नहीं हैं—कई डेवलपर्स को रिपोर्टिंग टूल्स, ईमेल थंबनेल, या ऑफ़लाइन डॉक्यूमेंटेशन बंडल बनाते समय यही समस्या आती है।  
@@ -273,8 +269,3 @@ class Program
 ## निष्कर्ष
 
 आप अब
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

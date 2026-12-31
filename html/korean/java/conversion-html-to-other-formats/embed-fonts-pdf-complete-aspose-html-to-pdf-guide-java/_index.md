@@ -23,10 +23,6 @@ title: 폰트 포함 PDF – 완전한 Aspose HTML to PDF 가이드 (Java)
 url: /ko/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – Complete Aspose HTML to PDF Guide (Java)
 
 모든 기기에서 문서가 동일하게 보이도록 **embed fonts pdf**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 법적 계약서를 배포하거나, 디자인이 풍부한 뉴스레터를 보존하거나, 장기 보관을 위해 보고서를 아카이브하든, 폰트가 누락되는 것은 악몽과 같습니다.
@@ -248,8 +244,3 @@ Java에서 Aspose HTML 변환을 사용해 **embed fonts pdf**를 수행하는 �
 한 번 실행해 보고, 준수 수준을 조정하거나 스니펫을 더 큰 문서 생성 서비스에 연결해 보세요. 폰트 포함과 PDF 출력 제어를 마스터하면 가능성은 무한합니다.
 
 질문이나 멋진 활용 사례가 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

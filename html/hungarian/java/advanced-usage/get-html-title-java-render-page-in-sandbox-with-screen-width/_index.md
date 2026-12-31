@@ -22,10 +22,6 @@ title: HTML cím lekérése Java – Oldal renderelése sandboxban képernyősz�
 url: /hu/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML cím lekérése Java‑ban – Oldal renderelése sandboxban képernyőszélességgel
 
 Valaha szükséged volt **get HTML title java**-ra, de nem tudtad, hogyan kerüld el a hálózati meglepetéseket vagy az inkonzisztens renderelést? Nem vagy egyedül. Sok automatizálási projektben az oldal címe az első adat, amelyhez nyúlunk, ám megbízhatóan kinyerni gyakran fejfájást okoz – különösen, ha az oldal egy adott nézetablak mérettől függ.
@@ -167,10 +163,3 @@ A Selenium egy valódi böngészőt irányít, ami erőforrás-igényes és nehe
 Megmutattuk, hogyan lehet **get HTML title java**-t megbízhatóan elvégezni egy sandbox létrehozásával, amely **set screen width java**-t alkalmaz, egy távoli oldal betöltésével, majd egyetlen metódushívással **extract page title java**-t hajt végre. A példa teljes, azonnal futtatható, és bemutatja, miért fontos a nézetablak vezérlése a determinisztikus eredményekhez.  
 
 Próbáld ki, módosítsd a képernyőméreteket, és nézd meg, hogyan változnak a címek a töréspontok között. Amikor már magabiztos vagy, bővítsd a mintát meta leírások, Open Graph címkék vagy akár teljes DOM fragmentumok lekérdezésére. Boldog kódolást, és legyenek a címeid mindig pontosak! 
-
-![HTML cím lekérése Java példakimenet](https://example.com/images/get-html-title-java.png "HTML cím lekérése Java – konzol kimenet, amely a kinyert címet mutatja")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

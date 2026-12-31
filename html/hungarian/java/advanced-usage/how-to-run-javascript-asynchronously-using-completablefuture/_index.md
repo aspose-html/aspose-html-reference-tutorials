@@ -50,11 +50,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Hogyan futtassunk JavaScript-et Java-ban a CompletableFuture használatával"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java-ban JavaScript futtatása CompletableFuture-val
 
@@ -154,7 +151,6 @@ Most csatolunk egy visszahívást a `thenAccept`‑tel, hogy kiírjuk az eredmé
 > **Miért hívjuk a `get()`‑et:** Egy valódi alkalmazásban valószínűleg máshol folytatnád a feldolgozást. Itt blokkolunk, hogy a példát önállóan működőképesen tartsuk.
 
 ## Vizuális áttekintés
-![Diagram, amely bemutatja a JavaScript aszinkron futtatását CompletableFuture-val](https://example.com/diagram.png "JavaScript futtatása – Aszinkron folyamat")
 
 [Diagram, amely bemutatja a JavaScript aszinkron futtatását CompletableFuture-val](https://example.com/diagram.png "JavaScript futtatása – Aszinkron folyamat")
 
@@ -233,11 +229,3 @@ A: Igen. Használd a `scriptEngine.put("myObject", javaObject)`‑t a kiértéke
 - [How To Run Javascript Asynchronously Using Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Enable Script Execution In Java Complete Aspose Html Guide](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Execute Javascript In Java Complete Guide To Running Js From](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

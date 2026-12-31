@@ -24,10 +24,6 @@ title: jak zapytać HTML w Javie – wczytać HTML, selektor CSS i wyodrębnić 
 url: /pl/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zapytać html w Java – pełny samouczek
 
 Zastanawiałeś się kiedyś **jak zapytać html** z lokalnego pliku przy użyciu czystej Javy? Być może tworzysz monitor cen, scraper treści lub po prostu potrzebujesz pobrać tytuły rozdziałów z e‑booka. Z mojego doświadczenia największą przeszkodą nie jest biblioteka – to znalezienie właściwej kombinacji ładowania, wyboru i wyodrębniania danych bez utraty włosów.  
@@ -181,10 +177,6 @@ Jeśli liczby wynoszą zero, sprawdź ponownie składnię selektora i rzeczywist
 
 ## Bonus: Przegląd wizualny (obraz)
 
-![how to query html diagram showing load → CSS selector → XPath extraction](https://example.com/images/query-html-diagram.png "how to query html diagram")
-
-*Tekst alternatywny zawiera główne słowo kluczowe, spełniając wymogi SEO dla obrazów.*
-
 ---
 
 ## Zakończenie
@@ -200,8 +192,3 @@ Jeśli podobało Ci się to wprowadzenie, wypróbuj kolejne kroki:
 * **Połączenie z Selenium** dla dynamicznych stron wymagających wykonania JavaScript.
 
 Miłego kodowania i niech Twoje zapytania HTML zawsze zwracają potrzebne dane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

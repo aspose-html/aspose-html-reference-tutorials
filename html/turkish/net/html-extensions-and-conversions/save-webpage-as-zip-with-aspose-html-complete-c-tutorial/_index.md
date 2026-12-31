@@ -25,10 +25,6 @@ title: Aspose.HTML ile Web Sayfasını ZIP Olarak Kaydet – Tam C# Öğreticisi
 url: /tr/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Web Sayfasını ZIP Olarak Kaydet – Aspose.HTML ile Tam C# Öğreticisi
 
 Web sayfasını **zip olarak kaydetmek** istiyor musunuz; çevrim dışı arşivleme, otomatik testler ya da sadece bir sitenin anlık görüntüsünü göndermek için? Yalnız değilsiniz. Bu öğreticide **URL'yi zip'e dönüştürme**, **HTML'yi zip'e dışa aktarma** ve hatta **web sayfasını zip olarak indirme** işlemlerini birkaç temiz C# satırıyla nasıl yapacağınızı adım adım göstereceğiz.  
@@ -211,8 +207,3 @@ C: Yerleşik `ZipArchive` şifreleme desteklemez. Bu durumda, Aspose.HTML yazmay
 
 - **`ZipHandler`'ı yeniden kullanın**; bir toplu işlemde birden çok sayfa işliyorsanız, çalıştırmalar arasında temel `MemoryStream`'i sıfırlayın.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

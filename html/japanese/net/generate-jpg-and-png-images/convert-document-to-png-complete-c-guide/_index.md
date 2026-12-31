@@ -20,10 +20,6 @@ title: ドキュメントをPNGに変換 – 完全なC#ガイド
 url: /ja/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドキュメントを PNG に変換 – 完全 C# ガイド
 
 **convert document to PNG** が必要だったことはありますか？しかし、どの設定が鮮明で正しいサイズの出力をもたらすか分からないこともあるでしょう。あなたは一人ではありません。レポート、サムネイル、Web プレビューなど多くのプロジェクトで、適切な画像サイズと品質を確保することは重要であり、以下のコードがその方法を正確に示しています。
@@ -235,8 +231,3 @@ class ConvertToPngDemo
 これで C# で **convert document to PNG** を行い、正確に **set image dimensions**、**adjust image quality**、そして **save rendered image** を効率的に実行する方法が分かりました。単一のサムネイルを生成する場合でも、フルページのギャラリーを作成する場合でも、ここで示したパターンにより出力を完全にコントロールできます。
 
 次のステップは？ ` を入れ替えてみてください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Aspose.HTMLでHTMLからPNGを作成する – ステップバイステ�
 url: /ja/python/general/create-png-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML から PNG を作成する Aspose.HTML – ステップ‑バイ‑ステップガイド
 
 **HTML から PNG を作成** したいことはありますか？どのライブラリがピクセル単位で完璧な結果を提供するか迷っていませんか？同じ悩みを抱える人は多いです。多くの Web 自動化プロジェクトでは、装飾されたページを高解像度画像に変換する作業が日常的で、最初から正しく行うことでデバッグに費やす時間を大幅に削減できます。
@@ -93,7 +89,7 @@ url: /ja/python/general/create-png-from-html-with-aspose-html-step-by-step-guide
 ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 社内プロキシの背後にいる場合は、コマンドに `--proxy http://your-proxy:port` を追加します。
@@ -285,14 +281,8 @@ if __name__ == "__main__":
 
 ![HTML から PNG を生成した例](/images/create-png-from-html.png "Aspose.HTML を使用して HTML から生成された PNG のイラスト")
 
-
 ## 関連チュートリアル
 
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップ‑バイ‑ステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML for Java を使用して HTML を JPEG に変換する方法](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Aspose.HTML for Java を使用して HTML を PDF に変換する方法](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

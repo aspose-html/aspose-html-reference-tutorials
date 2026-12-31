@@ -25,10 +25,6 @@ title: Applicera teckensnittsstil programatiskt – Snabb C#-guide
 url: /sv/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicera teckensnittsstil programatiskt – Snabb C#‑guide
 
 Har du någonsin behövt **apply font style** på ett UI‑element men varit osäker på var du ska börja? Du är inte ensam – de flesta utvecklare stöter på detta problem när de först börjar leka med dynamisk textformatering. Den goda nyheten? På bara några minuter vet du exakt hur du ändrar en etikettens utseende, tar bort understrykning från text och sätter fet text programatiskt utan att leta igenom oändliga dokument.
@@ -220,10 +216,3 @@ Vad blir nästa steg? Prova att kombinera detta tillvägagångssätt med använd
 Om du fann denna **text formatting tutorial** hjälpsam, tveka inte att lämna en kommentar eller dela dina egna varianter. Lycklig kodning, och må ditt UI alltid se exakt ut som du tänkt!
 
 ---
-
-![Skärmdump som visar hur man applicerar teckensnittsstil på en etikett i C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató
 url: /hu/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató  
 
 Valaha is szükséged volt **PNG létrehozására HTML‑ből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő ugyanazon a problémán akad, amikor egy pixel‑pontos pillanatképet szeretne egy weboldalról jelentésekhez, e‑mailekhez vagy bélyegképekhez.  
@@ -244,8 +240,3 @@ Innen tovább felfedezheted:
 * Vízjelek vagy átfedések hozzáadása a renderelés után.  
 
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a könyvtár végezze a nehéz munkát. Ha bármilyen furcsaságra bukkansz, írj egy megjegyzést – jó renderelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

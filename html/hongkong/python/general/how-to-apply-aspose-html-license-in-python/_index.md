@@ -60,10 +60,6 @@ title: 如何在 Python 中套用 Aspose HTML 授權
 url: /zh-hant/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中套用 Aspose HTML 授權
 
 如果您需要在 Python 專案中 **套用 Aspose HTML 授權**，本指南將會一步步示範如何操作。您將看到一個完整且可執行的腳本，用於啟用 Aspose.HTML for .NET 授權，並了解每一行程式碼的意義。
@@ -75,7 +71,7 @@ url: /zh-hant/python/general/how-to-apply-aspose-html-license-in-python/
 在開始之前，請確保您已具備：
 
 - 已安裝 Python 3.8 或更新版本。
-- 已透過 `pip install aspose-html` 安裝 **Aspose.HTML for .NET** 套件。
+- 已透過 `pip install aspose-html-net` 安裝 **Aspose.HTML for .NET** 套件。
 - 有效的 Aspose.HTML 授權檔案 (`Aspose.HTML.Python.via.NET.lic`)。
 - 對 Python 的匯入機制有基本了解。
 
@@ -255,8 +251,3 @@ Aspose HTML license applied – ready for use.
 - [如何在 Aspose.HTML Python 中載入授權 – 完整步驟指南](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [如何設定 Aspose 授權 – 完整 Python 指南](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [在 Python 中設定 Aspose HTML 授權 – 完整指南](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Muat HTML di Python – Panduan Lengkap untuk Mengekstrak Gambar SVG
 url: /id/python/general/load-html-in-python-complete-guide-to-extract-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat HTML di Python – Panduan Lengkap untuk Mengekstrak Gambar SVG
 
 Pernah perlu **memuat HTML di Python** hanya untuk mengambil semua grafik SVG dari sebuah halaman? Anda tidak sendirian. Baik Anda sedang membangun web‑scraper, menghasilkan laporan aset, atau sekadar penasaran dengan ikon yang digunakan situs, mengetahui cara **mengekstrak gambar SVG** menghemat banyak waktu pencarian manual.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [svg to png java – Convert SVG to Image with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

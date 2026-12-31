@@ -24,10 +24,6 @@ title: 'Mengurai HTML dengan Java: Ekstrak Properti CSS dan Dapatkan Ukuran Font
 url: /id/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai HTML dengan Java – Panduan Lengkap untuk Mengekstrak Properti CSS dan Mendapatkan Ukuran Font
 
 Pernah bertanya-tanya bagaimana **mengurai HTML dengan Java** dan mengambil styling tepat dari sebuah elemen? Anda tidak sendirian. Banyak pengembang menemui kesulitan ketika harus membaca warna paragraf atau ukuran font‑nya langsung dari markup, terutama ketika halaman menggunakan stylesheet eksternal atau aturan inline.
@@ -262,8 +258,3 @@ Setiap ekstensi ini dibangun di atas teknik inti yang telah kami bahas—jadi si
 ## Kesimpulan
 
 Kami telah menelusuri contoh lengkap yang dapat dijalankan yang menunjukkan cara **mengurai HTML dengan Java**,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

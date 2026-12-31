@@ -24,10 +24,6 @@ title: Kép létrehozása HTML‑ből C#‑ban – Teljes lépésről‑lépésr
 url: /hu/net/rendering-html-documents/create-image-from-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép létrehozása HTML-ből C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **create image from HTML**-re, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő ugyanabba a helyzetbe került, amikor egy web‑stílusú jelentést PNG‑vé akartak alakítani e‑mail mellékletekhez vagy bélyegképekhez.  
@@ -207,8 +203,3 @@ HTML rendered and saved to memory stream.
 Most már tudod, hogyan **create image from HTML** C#‑ban az Aspose.HTML segítségével, hogyan **render HTML to image**, **convert HTML to PNG**, és a helyes módját a **write stream to file**‑nak köztes lemezírások nélkül. A megközelítés tiszta, teljesen kezelt, és platformfüggetlen.  
 
 Próbáld ki, módosítsd a méreteket, próbálj JPEG‑et, vagy integráld a kódot egy webszolgáltatásba – a lehetőségek végtelenek. Ha bármilyen problémába ütközöl, nyugodtan hagyj megjegyzést; jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

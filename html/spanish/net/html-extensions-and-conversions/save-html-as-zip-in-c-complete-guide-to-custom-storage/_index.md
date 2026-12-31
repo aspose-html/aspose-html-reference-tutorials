@@ -52,10 +52,6 @@ title: Guardar HTML como ZIP en C# – Guía completa de almacenamiento personal
 url: /es/net/html-extensions-and-conversions/save-html-as-zip-in-c-complete-guide-to-custom-storage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar HTML como ZIP en C# – Guía completa de almacenamiento personalizado
 
 ¿Necesitas **guardar HTML como ZIP** en una aplicación .NET? No eres el único que se enfrenta a ese problema. En este tutorial veremos paso a paso cómo **guardar HTML como ZIP** implementando una pequeña clase de almacenamiento personalizado, conectándola a la canalización HTML‑a‑ZIP y usando un `MemoryStream` para el manejo en memoria.
@@ -282,8 +278,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar HTML a ZIP en C# – Ejemplo completo en memoria](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
 - [Cómo guardar HTML en C# – Guía completa usando un manejador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Cómo comprimir HTML en C# – Guardar HTML a ZIP](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

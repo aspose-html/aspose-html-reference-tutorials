@@ -23,10 +23,6 @@ title: Hoe combineer je lettertypen programmatisch in C# – Stapsgewijze gids
 url: /nl/net/advanced-features/how-to-combine-fonts-programmatically-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen combineren in C#
 
 Heb je je ooit afgevraagd **hoe je lettertypen combineert** in één regel C#-code? Misschien bouw je een web‑gebaseerde editor, een PDF‑generator of een game‑UI, en heb je tekst nodig die zowel **bold** *en* *italic* tegelijk is. Het goede nieuws is dat je geen tiental aparte aanroepen hoeft te schrijven—slechts een klein bitwise trucje en je bent klaar.
@@ -233,8 +229,3 @@ We hebben **hoe je lettertypen combineert** in C# vanaf de basis behandeld: een 
 Nu je de truc kent, ga gerust experimenteren—voeg onderstrepen, doorhalen, of zelfs aangepaste vlaggen toe voor schaduw‑ of reliëfeffecten. Het patroon schaalt prachtig, waardoor je UI‑code schoon en expressief blijft.
 
 Als je deze gids nuttig vond, overweeg dan om hem te delen met teamgenoten of de repository met je graphics‑hulpmiddelen een ster te geven. Veel plezier met coderen, en moge je tekst er altijd precies zo uitzien als je je voorstelt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

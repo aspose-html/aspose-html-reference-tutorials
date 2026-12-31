@@ -24,10 +24,6 @@ title: Comment rendre le HTML en PNG – Guide complet Java
 url: /fr/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rendre du HTML en PNG – Guide complet Java
 
 Vous vous êtes déjà demandé **comment rendre du HTML** en un fichier image sans lancer de navigateur ? Vous n'êtes pas seul—de nombreux développeurs ont besoin d'une méthode fiable pour transformer une page web en PNG pour des rapports, des vignettes ou des PDF. La bonne nouvelle, c'est qu'Aspose.HTML rend cela très simple. Dans ce tutoriel, nous parcourrons l'ensemble du processus, du chargement du document HTML à la définition de la taille du viewport et du DPI, jusqu'à la conversion finale de la page en image PNG.
@@ -202,8 +198,6 @@ Vous verrez le message de console confirmant le succès, et le PNG sera présent
 
 ## Capture d’écran du résultat attendu
 
-![résultat du rendu html](https://example.com/output-screenshot.png "Capture d’écran du fichier PNG rendu – comment rendre du html")
-
 *L'image ci‑dessus montre un résultat typique lors du rendu d'une page HTML simple.*
 
 ---
@@ -228,8 +222,3 @@ Avec ces éléments en place, vous pouvez automatiser la génération de vignett
 - **Performance Tuning** : Expérimentez avec différentes valeurs DPI et la réutilisation du sandbox pour accélérer les tâches à grande échelle.  
 
 Si vous avez des questions—par exemple « Et si mon HTML utilise du JavaScript ? »—laissez un commentaire ci‑dessous. Bon rendu !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak emulovat iPhone – Kompletní průvodce s Aspose.HTML
 url: /cs/java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak emulovat iPhone – Kompletní průvodce s Aspose.HTML
 
 Už jste se někdy zamýšleli **jak emulovat iPhone** při lokálním testování webové stránky? Možná ladíte responzivní rozvržení a desktopový prohlížeč prostě nevyhovuje. Dobrá zpráva je, že nepotřebujete fyzické zařízení — `DocumentSandbox` z Aspose.HTML vám umožní napodobit obrazovku iPhone, user‑agent a device‑pixel‑ratio (DPR) pomocí několika řádků Javy.  
@@ -44,8 +40,6 @@ V tomto tutoriálu projdeme přesně kroky, jak nastavit **vlastní user agent**
 Nejsou potřeba žádné externí knihovny kromě Aspose.HTML a kód běží v libovolném prostředí Java 17+.
 
 ---
-
-![jak emulovat iPhone screenshot](https://example.com/images/iphone-emulation.png "jak emulovat iPhone pomocí Aspose.HTML sandbox")
 
 ## Jak emulovat iPhone s Aspose.HTML Sandbox
 
@@ -163,8 +157,3 @@ Probrali jsme **jak emulovat iPhone** pomocí `DocumentSandbox` z Aspose.HTML, u
 Vyzkoušejte to — změňte rozměry obrazovky, pohrávejte si s různými user‑agenty a sledujte, jak vaše stránky reagují. Jakmile ovládnete tato nastavení, ladění responzivních designů bude hračkou a ušetříte nespočet hodin strávených hledáním chyb na reálných zařízeních.
 
 Máte otázky nebo chcete sdílet vlastní variace? Zanechte komentář níže a šťastnou emulaci!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

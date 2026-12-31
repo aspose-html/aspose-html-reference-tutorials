@@ -62,10 +62,6 @@ title: Come inserire immagini durante la conversione da HTML a Markdown in Pytho
 url: /it/python/general/how-to-embed-images-when-converting-html-to-markdown-in-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare immagini durante la conversione da HTML a Markdown in Python
 
 Se hai bisogno di **come incorporare immagini** durante una conversione da HTML‑to‑Markdown, questa guida ti fornisce una soluzione completa, pronta all'uso. Utilizzando Aspose.HTML per Python puoi incorporare le immagini come stringhe Base‑64 in modo che il file Markdown risultante contenga le immagini in linea. Questo elimina i collegamenti interrotti e rende il documento portabile.
@@ -84,7 +80,7 @@ Prima di iniziare, assicurati di avere:
 
 * Python 3.8 o versioni successive installate.  
 * Una licenza valida di Aspose.HTML per Python (la versione di prova gratuita è valida per la valutazione).  
-* `pip install aspose-html` eseguito nel tuo ambiente virtuale.  
+* `pip install aspose-html-net` eseguito nel tuo ambiente virtuale.  
 * Un file HTML (`input.html`) che fa riferimento a immagini locali o remote.
 
 Se uno di questi elementi manca, installalo subito per evitare errori di runtime.
@@ -218,8 +214,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Set Offset When Converting HTML to Markdown in Java](/html/english/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Muat File HTML Python – Atur Kedalaman Maksimum & Mengurai File Besar
 url: /id/python/general/load-html-file-python-set-max-depth-parse-large-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat File HTML dengan Python – Atur Kedalaman Maksimum & Parse File Besar
 
 Pernah bertanya-tanya bagaimana cara **load html file python** sambil menjaga penggunaan memori? Anda tidak sendirian—banyak pengembang menemui kendala ketika halaman HTML raksasa membuat parser mereka gagal atau skrip crash. Kabar baiknya, dengan mengonfigurasi *max handling depth* Anda dapat memberi tahu parser untuk berhenti menggali terlalu dalam, sehingga Anda dapat **parse large html file** tanpa membuat mesin Anda meledak.
@@ -197,8 +193,6 @@ Karena kami sebelumnya **set max depth** ke `2`, parser hanya akan menjelajahi `
 
 Menggabungkan semuanya, berikut satu file yang dapat Anda salin‑tempel dan jalankan segera (cukup sesuaikan path ke file HTML besar Anda).
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -206,8 +200,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Muat Dokumen HTML dari File di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Pemuat File Lanjutan untuk Dokumen HTML di Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
 - [Simpan Dokumen HTML ke File di Aspose.HTML untuk Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

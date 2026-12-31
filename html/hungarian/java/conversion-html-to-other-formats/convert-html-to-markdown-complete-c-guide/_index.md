@@ -66,10 +66,6 @@ title: Html to markdown c# – lépésről‑lépésre konverziós útmutató
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to markdown C# – lépésről‑lépésre konverziós útmutató
 
 Valaha szükséged volt **HTML markdown‑ra konvertálásra**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár egy blogot migrálsz, egy statikus weboldalgenerátort látsz el tartalommal, vagy csak a szöveget tisztítod, a HTML rendezett markdown‑ra alakítása sok fejlesztő számára gyakori fájdalomforrás.  
@@ -332,10 +328,3 @@ Boldog kódolást, és legyen a markdownod mindig tiszta!
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java-ban](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Markdown HTML-re Java – konvertálás az Aspose.HTML segítségével](/html/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML markdown‑ra konvertálása – teljes C útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-markdown-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

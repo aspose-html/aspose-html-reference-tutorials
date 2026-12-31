@@ -22,10 +22,6 @@ title: Cómo convertir HTML a PDF con Aspose HTML – Guía de Java asíncrono
 url: /es/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir HTML a PDF con Aspose HTML – Guía de Java asíncrona
 
 ¿Alguna vez te has preguntado **cómo convertir HTML** a PDF sin bloquear tu aplicación? No eres el único. Muchos desarrolladores Java se topan con un obstáculo cuando necesitan generar PDFs al vuelo, sobre todo cuando la conversión puede tardar unos segundos y no quieren congelar la UI o una solicitud web.  
@@ -284,8 +280,3 @@ Pruébalo: sustituye una plantilla de factura compleja, ajusta `PdfSaveOptions` 
 - **Integra con Spring Boot**: devuelve un `ResponseEntity<Resource>` una vez que `conversionFuture` se complete.
 
 ¿Tienes más preguntas sobre “cómo convertir HTML” en diferentes entornos? Deja tu comentario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 如何在 C# 中使用 Aspose.HTML 將 HTML 儲存為 ZIP 壓縮檔
 url: /zh-hant/net/html-extensions-and-conversions/how-to-save-html-as-a-zip-bundle-using-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML 在 C# 中將 HTML 儲存為 ZIP 包
 
 如果你需要 **how to save html** 連同其圖像、CSS 與 JavaScript 以供離線使用，本指南提供完整、即時可執行的解決方案。文章結束時，你將能夠 **convert html to zip**、**save html as zip**，以及在不觸及檔案系統的情況下從記憶體 **export html**。
@@ -223,7 +219,6 @@ public IActionResult DownloadZip()
 
 祝開發順利！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你對 API 功能的掌握，並提供其他實作方式的範例：
@@ -231,8 +226,3 @@ public IActionResult DownloadZip()
 - [如何在 C# 中壓縮 HTML – 將 HTML 儲存為 Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – 完整 C# 教程](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – 完整記憶體範例](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

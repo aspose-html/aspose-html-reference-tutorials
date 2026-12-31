@@ -65,10 +65,6 @@ title: HTML konvertálása PNG-re – Kötegelt konverziós útmutató
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása PNG-re – Tömeges konverziós útmutató
 
 Valaha szükséged volt **html png-re konvertálásra**, de csak néhány fájl állt rendelkezésedre? Nem vagy egyedül – a fejlesztők gyakran szembesülnek ezzel a dilemmával, amikor bélyegképeket, e‑mail előnézeteket vagy automatizált jelentéseket készítenek. A jó hír, hogy néhány Java sorral és az Aspose.HTML könyvtárral **html-t png‑ként mentheted** tömegesen, manuális kattintás nélkül.
@@ -76,8 +72,6 @@ Valaha szükséged volt **html png-re konvertálásra**, de csak néhány fájl 
 Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldáson, amely **hogyan lehet tömegesen konvertálni** tucatnyi oldalt néhány másodperc alatt. A végére megtudod, hogyan **konvertálj több html fájlt**, hová kerülnek a PNG‑k, és mit kell módosítani, ha az oldalaid külső erőforrásokat tartalmaznak. Nincs felesleges részlet, csak a gyakorlati lépések, amelyeket be tudsz másolni a saját projektedbe.
 
 ---
-
-![Ábra, amely a HTML mappát → Java tömeges konvertert → PNG kimeneti mappát (html png konvertálás) ábrázolja](https://example.com/convert-html-to-png-flow.png "html png konvertálás folyamata")
 
 *Kép alternatív szöveg: ábra, amely bemutatja, hogyan konvertáljunk html-t png-re egy Java tömeges folyamat segítségével.*
 
@@ -296,10 +290,3 @@ Ha bármilyen problémába ütköztél, vagy ötleteid vannak további fejleszt�
 - [HTML PNG-re konvertálás – Tömeges konverziós útmutató](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [HTML WebP-re konvertálás – Teljes Java útmutató az Aspose HTML-lel](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [HTML PDF-re konvertálás Java-ban – Párhuzamos fix szálkészlet útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

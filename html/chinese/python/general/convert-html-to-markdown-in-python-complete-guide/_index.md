@@ -59,10 +59,6 @@ title: 在 Python 中将 HTML 转换为 Markdown – 完整指南
 url: /zh/python/general/convert-html-to-markdown-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown（Python）——完整指南
 
 是否曾想过 **将 HTML 转换为 Markdown** 时不丢失图片或样式？你并不是唯一的需求者。无论是迁移博客、生成文档，还是仅仅需要网页的干净 Markdown 版本，正确的转换都至关重要。
@@ -92,7 +88,7 @@ url: /zh/python/general/convert-html-to-markdown-in-python-complete-guide/
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 将依赖写入 `requirements.txt`，便于以后重新创建相同环境：
@@ -248,7 +244,6 @@ for html_path in input_dir.glob("*.html"):
 
 有疑问或遇到边缘案例？欢迎在下方留言，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。
@@ -256,8 +251,3 @@ for html_path in input_dir.glob("*.html"):
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

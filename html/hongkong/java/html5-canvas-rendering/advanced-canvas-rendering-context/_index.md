@@ -83,10 +83,6 @@ url: /zh-hant/java/html5-canvas-rendering/advanced-canvas-rendering-context/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Canvas 上繪製漸層（使用 Aspose.HTML for Java）
 
 ## 簡介
@@ -230,15 +226,8 @@ A: 你可前往 [Aspose temporary license page](https://purchase.aspose.com/temp
 **測試環境：** Aspose.HTML for Java (latest release)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [將 HTML 轉換為 PDF（Java） – 在 Aspose.HTML 中設定環境](/html/java/configuring-environment/)
 - [使用 Aspose.HTML for Java 從 Canvas 建立 PDF](/html/java/conversion-canvas-to-pdf/canvas-to-pdf/)
 - [如何使用 Aspose.HTML for Java - 精通 HTML5 Canvas 渲染](/html/java/html5-canvas-rendering/html5-canvas/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

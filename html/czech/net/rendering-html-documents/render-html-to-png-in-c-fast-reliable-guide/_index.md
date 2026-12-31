@@ -24,10 +24,6 @@ title: Vykreslení HTML do PNG v C# – Rychlý, spolehlivý průvodce
 url: /cs/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderování HTML do PNG – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **renderovat HTML do PNG**, ale nebyli jste si jisti, která knihovna vám poskytne pixel‑perfektní výsledek? Nejste v tom sami. Mnoho vývojářů bojuje s převodem webové stránky na statický obrázek—zejména když potřebují výstup pro zprávy, náhledy nebo e‑mailové ukázky.  
@@ -231,8 +227,6 @@ namespace HtmlToPngDemo
 
 Spusťte `dotnet run` a sledujte, jak konzole potvrdí úspěch. Otevřete `output.png`—měli byste vidět přesnou vizuální reprezentaci `input.html`.
 
-![příklad renderování html do png](https://example.com/render-html-to-png.png "Příklad výstupu renderování html do png")
-
 *Text obrázku:* **příklad renderování html do png** – zobrazuje PNG vygenerovaný z HTML souboru.
 
 ## Často kladené otázky
@@ -255,8 +249,3 @@ Nyní můžete s jistotou **uložit HTML jako PNG**, provádět **konverzi HTML 
 Jste připraveni na další výzvu? Zkuste exportovat do JPEG s vlastním kompresním nastavením nebo experimentujte s dynamickým nastavením DPI pro tiskové grafiky. Stejné API se přizpůsobí těmto scénářům, takže jste připraveni vylepšit svou sadu nástrojů pro renderování obrázků.  
 
 Šťastné programování a ať jsou vaše PNG vždy ostré!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

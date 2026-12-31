@@ -55,10 +55,6 @@ title: 'Πώς να εξάγετε συνδέσμους: Μετατροπή HTML
 url: /el/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Συνδέσμους: Μετατροπή HTML σε Markdown με Aspose.Words
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε συνδέσμους** από μια σελίδα HTML χωρίς να γράψετε έναν προσαρμοσμένο parser; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να μετατρέψουν το περιεχόμενο του web σε καθαρό Markdown, αλλά θέλουν μόνο τους υπερσυνδέσμους και το κείμενο των παραγράφων — τίποτα άλλο. Σε αυτό το tutorial θα σας δείξουμε ακριβώς αυτό, χρησιμοποιώντας το Aspose.Words για Python. Στο τέλος θα γνωρίζετε τη **μετατροπή html σε markdown**, πώς να **εξάγετε συνδέσμους από html**, και τη πλήρη ροή εργασίας **convert document to markdown**.
@@ -263,8 +259,6 @@ for hl in hyperlinks:
 
 ---
 
-![Diagram showing how HTML is loaded, filtered for links and paragraphs, and saved as Markdown – illustrating how to export links](https://example.com/diagram.png "How to export links from HTML to Markdown diagram")
-
 *Κείμενο alt εικόνας:* **διάγραμμα εξαγωγής συνδέσμων**
 
 ---
@@ -282,8 +276,3 @@ for hl in hyperlinks:
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

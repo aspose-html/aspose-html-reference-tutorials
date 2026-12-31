@@ -38,7 +38,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -61,10 +61,6 @@ title: 使用 Aspose.HTML for Java 將 HTML 轉換為 JPEG 並將記憶體串流
 url: /zh-hant/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 將 HTML 轉換為 JPEG 並將記憶體串流儲存為檔案（使用 Aspose.HTML for Java）
 
@@ -142,8 +138,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### 步驟 5：將串流寫入實體檔案
 最後，結合 `FileOutputStream` 與 `Files.copy`，將 JPEG 位元組寫入磁碟，檔名為 `output.jpg`。此步驟是唯一會觸及檔案系統的地方。
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## 常見問題與解決方案
 - **大型 HTML 產生記憶體不足** – 增加 JVM 堆疊大小（`-Xmx2g`）或改用 `FileStreamProvider` 直接輸出至檔案。  
 - **缺少字型或 CSS** – 確認字型檔案已加入 classpath，或自行指定 `ResourceResolver`。  
@@ -175,18 +169,11 @@ A: 從 [官方網站](https://releases.aspose.com/) 下載試用版。
 **測試環境：** Aspose.HTML 23.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/java/data-handling-stream-management/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/java/configuring-environment/use-message-handlers/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

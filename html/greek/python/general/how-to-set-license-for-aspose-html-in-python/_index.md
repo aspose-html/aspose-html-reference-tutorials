@@ -58,10 +58,6 @@ title: Πώς να ορίσετε άδεια για το Aspose.HTML σε Python
 url: /el/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε άδεια για το Aspose.HTML σε Python
 
 Εάν χρειάζεστε **πώς να ορίσετε άδεια** για το Aspose.HTML όταν χρησιμοποιείτε Python, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Ακολουθώντας τα βήματα θα **αφαιρέσετε το υδατογράφημα αξιολόγησης** που εμφανίζεται σε κάθε παραγόμενο HTML ή PDF.
@@ -83,7 +79,7 @@ url: /el/python/general/how-to-set-license-for-aspose-html-in-python/
 Το πρώτο βήμα είναι η εγκατάσταση της επίσημης βιβλιοθήκης Aspose.HTML για Python. Το πακέτο διανέμεται ως wrapper βασισμένο σε .NET, οπότε η εντολή εγκατάστασης θα κατεβάσει τα απαιτούμενα binaries.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Η εκτέλεση αυτής της εντολής προσθέτει το module `aspose.html` στο περιβάλλον σας, καθιστώντας διαθέσιμες τις κλάσεις αδειοδότησης για εισαγωγή.
@@ -182,7 +178,7 @@ def render_pdf(html_content, output_path):
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

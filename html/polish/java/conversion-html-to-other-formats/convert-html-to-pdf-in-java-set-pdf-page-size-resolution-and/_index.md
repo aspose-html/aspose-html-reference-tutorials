@@ -49,10 +49,6 @@ tags:
 title: Konwertuj HTML do PDF w Javie – ustaw rozmiar strony pdf i rozdzielczość
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj HTML do PDF w Javie – ustaw rozmiar strony PDF i rozdzielczość
 
 Zastanawiałeś się kiedyś, jak **konwertować HTML do PDF** w Javie, jednocześnie będąc w stanie **ustawić rozmiar strony PDF** i kontrolować DPI? Nie jesteś sam. Wielu programistów napotyka trudności, gdy potrzebne są precyzyjne wymiary strony, marginesy lub rozdzielczość obrazu dla drukowanych PDF‑ów, takich jak faktury, raporty czy e‑booki.  
@@ -297,11 +293,3 @@ public class ConvertWithOptions {
 - [Jak konwertować HTML do PDF w Javie – Ustaw marginesy strony przy użyciu Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Dostosuj rozmiar strony PDF przy użyciu Aspose.HTML dla Javy](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

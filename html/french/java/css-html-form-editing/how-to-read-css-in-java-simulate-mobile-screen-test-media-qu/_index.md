@@ -24,10 +24,6 @@ title: Comment lire le CSS en Java – Simuler un écran mobile et tester les me
 url: /fr/java/css-html-form-editing/how-to-read-css-in-java-simulate-mobile-screen-test-media-qu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire le CSS en Java – Simuler un écran mobile et tester les media queries
 
 Vous vous êtes déjà demandé **comment lire le CSS** à partir d'un document HTML en direct tout en faisant semblant d'être sur un téléphone ? Peut‑être que vous ajustez une bannière hero responsive et que vous devez vérifier la couleur d'arrière‑plan qu'une media query génère. Dans ce tutoriel, nous vous montrerons une solution complète et exécutable qui vous permet de **simuler un écran mobile**, **définir le ratio de pixels de l'appareil**, **obtenir le style d'un élément**, et **tester les media queries** — le tout avec Aspose HTML for Java.
@@ -193,8 +189,6 @@ Créez une nouvelle `SandboxConfiguration` avec une valeur différente de `setDe
 
 ## Référence visuelle
 
-![comment lire le css dans une simulation sandbox](https://example.com/images/css-read-sandbox.png "comment lire le css dans une simulation sandbox")
-
 *La capture d’écran montre la sortie console après l’exécution du code du tutoriel.*
 
 ---
@@ -206,8 +200,3 @@ Vous disposez maintenant d’une recette solide, de bout en bout, pour **comment
 Prêt pour l’étape suivante ? Essayez d’extraire d’autres propriétés calculées (taille de police, marge, etc.), parcourez une liste de sélecteurs, ou intégrez cette logique dans une suite de tests JUnit. Le même schéma fonctionne pour tout composant responsive que vous devez valider.
 
 Bon codage, et que vos media queries se comportent toujours comme prévu !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

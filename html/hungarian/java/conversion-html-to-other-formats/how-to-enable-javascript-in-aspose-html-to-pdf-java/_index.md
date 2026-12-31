@@ -25,10 +25,6 @@ title: Hogyan engedélyezzük a JavaScriptet az Aspose HTML to PDF (Java) eseté
 url: /hu/java/conversion-html-to-other-formats/how-to-enable-javascript-in-aspose-html-to-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a JavaScriptet az Aspose HTML‑to‑PDF (Java) használatával
 
 Gondolkodtál már azon, **hogyan engedélyezheted a JavaScriptet**, miközben egy weboldalt PDF‑vé alakítasz Java‑val? Lehet, hogy van egy irányítópultod, amely futás közben épít táblázatokat, vagy egy űrlap, amely kliens‑oldali szkriptekkel validálja magát. JavaScript‑támogatás nélkül a konverter csak a nyers HTML‑t dönti ki, és elveszíted a dinamikus tartalmat.  
@@ -208,8 +204,3 @@ A: Csatlakoztathatsz egy egyedi `ConsoleListener`‑t a konverziós beállítás
 Készen állsz a következő kihívásra? Próbáld meg egy többoldalas webhely konvertálását, kísérletezz PDF‑biztonsági funkciókkal, vagy integráld a konverziót egy Spring Boot mikroservice‑be. Ugyanazok az elvek – JavaScript engedélyezése, időkorlátok kezelése és erőforrások kezelése – minden ilyen forgatókönyvre alkalmazhatók.
 
 Boldog kódolást, és legyenek a PDF‑jeid mindig úgy renderelve, ahogy elképzelted!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

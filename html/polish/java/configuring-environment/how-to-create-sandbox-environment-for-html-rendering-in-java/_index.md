@@ -36,10 +36,6 @@ title: Jak utworzyć środowisko piaskownicy do renderowania HTML w Javie
 url: /pl/java/configuring-environment/how-to-create-sandbox-environment-for-html-rendering-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć środowisko sandbox do renderowania HTML w Javie
 
 Jeśli potrzebujesz **utworzyć środowisko sandbox** do renderowania stron internetowych, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Po jego przeczytaniu będziesz w stanie **ustawić rozmiar viewportu**, załadować dowolny lokalny plik HTML i utrzymać proces renderowania odizolowany od reszty Twojej aplikacji.
@@ -196,8 +192,3 @@ Następnie poznaj tematy pokrewne, takie jak **dynamiczne ustawianie viewportu**
 - [Jak używać Sandbox – Ustaw User Agent i pobierz rozmiar viewportu](/html/english/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
 - [Jak stworzyć sandbox Aspose w Javie – kompletny przewodnik](/html/english/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Jak używać Sandbox do konwersji HTML na PDF w Javie – przewodnik krok po kroku](/html/english/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Come generare PDF da HTML in Python usando Aspose.HTML
 url: /it/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare PDF da HTML in Python usando Aspose.HTML
 
 Se hai bisogno di **generare PDF da HTML** in un progetto Python, questa guida ti mostra i passaggi esatti con Aspose.HTML. Otterrai una soluzione completa, a chiamata singola, che converte un file HTML in PDF senza file intermedi, rispondendo alla comune domanda *come convertire HTML in PDF* in modo pulito e pronto per la produzione.
@@ -94,7 +90,7 @@ Oltre alla conversione di base, tratteremo come **convertire file HTML in PDF**,
 Per prima cosa, aggiungi il pacchetto ufficiale Aspose.HTML da PyPI. La libreria include la classe `Converter` usata in tutto il tutorial.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Perché questo passaggio?** L'installazione del pacchetto garantisce di avere l'API più recente e completa, che supporta **python convert HTML to PDF** con rendering ad alta fedeltà di CSS, SVG e JavaScript.
@@ -198,7 +194,7 @@ Di seguito trovi l'esempio completo e eseguibile che combina tutti i passaggi so
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.
@@ -264,8 +260,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Converti HTML in PDF con Aspose.HTML – Guida completa alla manipolazione](/html/english/)
 - [Come convertire HTML in PDF Java – Usando Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converti HTML in PDF Java – Configurazione dell'ambiente in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

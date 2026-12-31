@@ -50,10 +50,6 @@ title: Aspose HtmlDocument บันทึกเป็น PDF – คู่ม�
 url: /th/java/conversion-html-to-other-formats/aspose-htmldocument-save-pdf-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HtmlDocument Save PDF – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **aspose htmldocument save pdf** แต่ไม่แน่ใจว่าจะจัดการกับหน้าที่มีการป้องกันด้วยรหัสผ่านอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลาย ๆ แอปพลิเคชันระดับองค์กร เราต้องดึงรายงาน HTML ที่ปลอดภัยและแปลงเป็น PDF เพื่อเก็บรักษาหรือส่งอีเมล และการทำด้วยตนเองนั้นเป็นเรื่องยุ่งยาก
@@ -259,8 +255,3 @@ document.save("C:/output/custom.pdf", pdfOptions);
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: HTML'yi programlı olarak nasıl oluşturursunuz – kapsamlı bir rehber
 url: /tr/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi programlı olarak oluşturma – kapsamlı bir rehber
 
 Sıfırdan **how to create html** yapmanız gerekiyorsa, bu öğretici tam olarak bunu gösterir. Ayrıca Python'un standart kütüphanesini kullanarak **how to add body**, **how to insert paragraph**, **how to set text** ve **how to append child** öğelerini nasıl ekleyeceğinizi keşfedeceksiniz. Rehberin sonunda, diske kaydedebileceğiniz veya bir web yanıtına gömebileceğiniz tam oluşmuş bir HTML belgeniz olacak.
@@ -197,8 +193,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [HTML Oluşturma ve CSS Stil Öğesi Ekleme – Adım Adım Rehber](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [CSS Ekleme – Aspose.HTML for Java'da HTML Belgelerine Satır İçi CSS](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Java DOM'da Çocuk Ekleme – Tam Aspose.HTML Rehberi](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 从字符串创建HTML并导出为Markdown（Python）
 url: /zh/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从字符串创建 HTML 并导出为 Markdown（Python）
 
 如果你需要 **从字符串创建 HTML**，随后 **将 HTML 转换为 Markdown**，本指南将手把手带你完成整个过程。你将学习如何在导出 HTML 为 Markdown 时，控制哪些特性（如链接和段落）会被包含。
@@ -71,7 +67,7 @@ url: /zh/python/general/create-html-from-string-and-export-to-markdown-python/
 你可以使用以下命令安装 Aspose.HTML 包：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **专业提示：** 运行 `python -c "import aspose.html"` 验证安装；如果没有错误，则说明包已准备就绪。
@@ -258,7 +254,6 @@ test_markdown_file(output_path)
 
 欢迎将代码迁移到其他语言或框架——大多数现代 HTML‑to‑Markdown 库都提供类似的 API。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
@@ -266,8 +261,3 @@ test_markdown_file(output_path)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

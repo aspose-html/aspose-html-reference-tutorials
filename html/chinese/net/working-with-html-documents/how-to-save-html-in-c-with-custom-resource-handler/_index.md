@@ -21,10 +21,6 @@ title: 如何在 C# 中使用自定义资源处理程序保存 HTML
 url: /zh/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自定义资源处理程序保存 HTML
 
 是否曾想过 **how to save html** 直接从字符串保存而不先触及磁盘？你并不孤单——许多开发者在需要即时生成报告或将内容流式传输到浏览器时都会遇到这个难题。好消息是 Aspose.HTML 让整个过程轻而易举，并且你甚至可以使用自定义资源处理程序插入自己的存储逻辑。
@@ -232,8 +228,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **我可以更改编码吗？**  
   可以——设置 `saveOptions.Encoding = Encoding.UTF8`（或其他任意编码）
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

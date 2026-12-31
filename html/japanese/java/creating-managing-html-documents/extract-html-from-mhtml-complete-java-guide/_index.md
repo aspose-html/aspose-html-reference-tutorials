@@ -21,10 +21,6 @@ title: MHTMLからHTMLを抽出 – 完全なJavaガイド
 url: /ja/java/creating-managing-html-documents/extract-html-from-mhtml-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTMLからHTMLを抽出 – 完全なJavaガイド
 
 **MHTMLからHTMLを抽出**したいことはありませんか？でも、どこから始めればいいか分からない…という方もいるでしょう。たとえば、アーカイブされたメール（`.mht`）を受け取り、Webプレビュー用にクリーンな本文が欲しい場合や、レガシーなアーカイブを最新のHTMLページに変換するマイグレーションスクリプトを作成している場合です。どちらの場合も問題は同じです。単一ファイルのウェブアーカイブがあり、そこから生のHTMLマークアップを取り出す必要があります。
@@ -229,8 +225,3 @@ Files.writeString(
 - **Apache POI** と組み合わせて、クリーンアップした HTML を Word や PDF に埋め込む。
 
 特定のエッジケースについて質問がある場合や、拡張した実装を共有したい場合はコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

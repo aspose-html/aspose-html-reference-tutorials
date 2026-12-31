@@ -7,10 +7,6 @@ weight: 11
 url: /ja/java/mutation-observers-handlers/credential-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java で資格情報ハンドラーを使用する
 
 ## 導入
@@ -98,9 +94,3 @@ Aspose.HTML for Java は、HTML ファイルを操作し、Java アプリケー�
 もちろんです！コミュニティーへのサポートや参加は、[Aspose フォーラム](https://forum.aspose.com/c/html/29).
 ### の目的は何ですか？`setPreAuthenticate(true)` method?  
 この方法により、ユーザーにプロンプトを表示せずに、認証用のリクエスト ヘッダーで資格情報が自動的に使用されるようになります。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 CSS 和 C# 加粗标题 – 完整分步指南
 url: /zh/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何加粗标题 – CSS 与 C# 完整指南
 
 有没有想过在网页中**如何加粗标题**而不必翻阅无尽的文档？你并不是唯一的遇到这种情况的人。大多数开发者在需要快速的视觉调整时都会卡住，尤其是当他们在混合使用 HTML、CSS 和一点 C# 来驱动 UI 时。  
@@ -283,8 +279,3 @@ h1 {
 ## 结论
 
 我们已经覆盖了关于 **如何加粗标题**、**如何应用斜体** 的全部要点，并提供了 **同时加粗和斜体** 的技巧以及从 C# 编程方式 **设置标题字体粗细** 的方法。通过一个小型 HTML 页面、WinForms WebView2 主机以及几次 `ExecuteScriptAsync` 调用，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Convert HTML to Markdown – Complete Python Guide
 url: /python/general/convert-html-to-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert HTML to Markdown – Complete Python Guide
 
 Ever wondered **how to convert HTML** into clean, readable Markdown without losing the important links? You’re not alone. Many developers need to **convert HTML to Markdown** for static‑site generators, documentation pipelines, or simply to keep version‑controlled content lightweight. In this tutorial we’ll walk through a practical, end‑to‑end solution that not only **convert html to markdown**, but also lets you **extract links from HTML** and **save HTML as Markdown** with just a few lines of Python.
@@ -72,7 +68,7 @@ Before we dive into code, make sure you have:
 Aspose.HTML is a commercial library, but they offer a free‑tier NuGet/PyPI package that works perfectly for most conversion tasks.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 If you hit a permission error, prepend `--user` or run the command inside your virtual environment. Once installed, you can import the necessary classes directly from `aspose.html`.
@@ -237,14 +233,8 @@ Give it a spin, tweak the feature flags, and watch your documentation workflow b
 
 Happy coding! 🚀
 
-
 ## Related Tutorials
 
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

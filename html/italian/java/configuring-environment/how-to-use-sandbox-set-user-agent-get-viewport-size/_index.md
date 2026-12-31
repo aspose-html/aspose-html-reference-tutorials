@@ -25,10 +25,6 @@ title: Come usare Sandbox – Impostare l'User Agent e ottenere la dimensione de
 url: /it/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Sandbox – Impostare User Agent e Ottenere la Dimensione del Viewport
 
 Ti sei mai chiesto **come usare sandbox** quando si rende HTML con Aspose.HTML for Java? Forse ti sei imbattuto in un ostacolo cercando di simulare una dimensione di schermo specifica o hai bisogno di falsificare una stringa user‑agent affinché la pagina si comporti come se fosse visitata da un browser mobile.  
@@ -204,8 +200,3 @@ Sì. Ogni istanza di `DocumentSandbox` è indipendente, quindi puoi creare un po
 Assolutamente. Un DPI più alto fa sì che un pixel CSS corrisponda a più pixel del dispositivo, il che può far apparire le immagini ad alta risoluzione più nitide. Se stai testando risorse in stile retina, prova `sandbox.setDeviceDpi(144)`.
 
 ### Come gestire certificati HTTPS auto‑firmati
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

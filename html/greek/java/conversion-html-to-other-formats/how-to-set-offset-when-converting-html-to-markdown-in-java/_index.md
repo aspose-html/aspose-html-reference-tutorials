@@ -23,11 +23,6 @@ title: Πώς να ορίσετε τη μετατόπιση κατά τη μετ
 url: /el/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε μετατόπιση κατά τη μετατροπή HTML σε Markdown σε Java
 
 Ποτέ αναρωτηθήκατε **πώς να ορίσετε μετατόπιση** ώστε οι επικεφαλίδες σας να ευθυγραμμίζονται σωστά μετά τη *μετατροπή HTML σε markdown*; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο Markdown αρχίζει με `#` αντί για `##`, ειδικά όταν το πηγαίο HTML χρησιμοποιεί ήδη επικεφαλίδες κορυφαίου επιπέδου. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — φόρτωση ενός αρχείου HTML, ρύθμιση της μετατόπισης επιπέδου επικεφαλίδας, μετατροπή του, και τελικά **αποθήκευση του αρχείου markdown**.
@@ -51,8 +46,6 @@ url: /el/java/conversion-html-to-other-formats/how-to-set-offset-when-converting
 ```
 
 > **Pro tip:** Η Aspose προσφέρει δωρεάν δοκιμαστική άδεια· μπορείτε να αντικαταστήσετε το εμπορικό κλειδί αργότερα χωρίς να αλλάξετε κανέναν κώδικα.
-
-![Πώς να ορίσετε μετατόπιση στη μετατροπή HTML σε Markdown](https://example.com/placeholder-image.png "πώς να ορίσετε μετατόπιση")
 
 ## Πώς να ορίσετε μετατόπιση στη διαδικασία μετατροπής
 
@@ -180,8 +173,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 Καλύψαμε **πώς να ορίσετε μετατόπιση** χρησιμοποιώντας `MarkdownSaveOptions`, παρουσιάσαμε ένα πλήρες παράδειγμα *convert html to markdown* και δείξαμε πώς να **αποθηκεύσετε το αρχείο markdown** με ασφάλεια. Με αυτά τα βήματα μπορείτε αξιόπιστα να μετατρέψετε περιεχόμενο HTML σε καθαρό, ιεραρχικά‑συνειδητό Markdown απευθείας από τη Java. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

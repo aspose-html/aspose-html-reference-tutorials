@@ -25,17 +25,11 @@ title: كيفية استعلام HTML في جافا – استخراج رواب�
 url: /ar/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استعلام HTML في جافا – استخراج عناوين صور
 
 هل تساءلت يومًا **كيف تستعلم عن HTML** في جافا لاستخراج كل صورة في صفحة؟ لست وحدك—المطورون يحتاجون باستمرار إلى قراءة ملفات HTML، استخراج الصور، ثم القيام بشيء مفيد مع عناوين URL. في هذا الدرس سنستعرض مثالًا عمليًا يوضح بالضبط **كيفية استعلام HTML**، قراءة ملف HTML بأسلوب جافا، والحصول على عناوين الصور بطريقة جافا.
 
 سنستخدم Aspose.HTML لجافا، لكن المفاهيم—XPath، محددات CSS، والتكرار على `NodeList`—تنطبق على أي مكتبة DOM. بنهاية هذا الدليل ستكون مرتاحًا مع **كيفية استخراج الصور**، وتعرف **كيفية التكرار على NodeList جافا**، وستحصل على مقطع شفرة جاهز يمكنك إدراجه في مشروعك.
-
-![مثال على استعلام HTML في جافا](https://example.com/placeholder.png "مثال على استعلام HTML في جافا")
 
 ---
 
@@ -186,8 +180,3 @@ Image src: images/pic2.png
 لا تتردد في تعديل الشفرة لتناسب احتياجاتك الخاصة—سواء كان ذلك باستخراج سمات أخرى، التعامل مع وسوم `<a>`، أو تمرير العناوين إلى أداة تحميل. النمط يبقى نفسه: تحميل، استعلام، تكرار، وتنفيذ.
 
 هل لديك أسئلة أو تريد مشاركة حالة استخدام مميزة؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

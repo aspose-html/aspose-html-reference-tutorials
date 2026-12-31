@@ -54,10 +54,6 @@ title: วิธีบันทึก HTML เป็น PDF ใน Python ด้
 url: /th/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML เป็น PDF ใน Python ด้วย Aspose
 
 หากคุณต้องการ **บันทึก HTML เป็น PDF** อย่างรวดเร็ว Aspose.HTML for Python มี API ที่เรียบง่ายเพียงบรรทัดเดียว ไม่ว่าคุณจะสร้างบริการรายงานหรือเก็บสำเนาเว็บเพจ คำแนะนำนี้จะแสดงให้คุณเห็นวิธีแปลง HTML เป็น PDF แบบ Python‑style และจัดการกับเอกสารขนาดใหญ่โดยไม่เกิดปัญหา Memory ขาด
@@ -86,7 +82,7 @@ url: /th/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 Aspose.HTML แจกจ่ายเป็น wheel แบบ pure‑Python ติดตั้งด้วย pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 แพ็กเกจนี้รวมไบนารีเนทีฟทั้งหมดไว้แล้ว ไม่ต้องมี runtime แยกต่างหาก
@@ -261,8 +257,3 @@ print(f"Conversion complete: '{OUTPUT_PATH}' has been created.")
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

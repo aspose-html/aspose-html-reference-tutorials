@@ -50,8 +50,7 @@ schemas:
     question: What if my HTML contains JavaScript?
   - answer: 'Absolutely. Replace the file path with the URL string: `Converter.convert_html_to_pdf("https://example.com/report.html",
       "report.pdf")`. Just be aware of network latency and possible authentication
-      requirements. ## Full Working Example Recap Below is the entire script—including
-      imports, conversion l'
+      requirements.'
     question: Can I convert a remote URL directly?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: สร้าง PDF จาก HTML ด้วย Python – คู่มือ Aspose.HTML ฉบับเต็ม
 url: /th/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # สร้าง PDF จาก HTML ใน Python – คู่มือเต็ม Aspose.HTML
 
@@ -94,7 +89,7 @@ url: /th/python/general/generate-pdf-from-html-in-python-full-aspose-html-guide/
 เริ่มต้นกันเลย—ให้ติดตั้งไลบรารีลงในระบบของคุณ เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 คำสั่งเดียวนี้จะดาวน์โหลด wheel ของ Aspose.HTML เวอร์ชันล่าสุดพร้อมไบนารีเนทีฟ หากคุณใช้ virtual environment (แนะนำอย่างยิ่ง) ให้แน่ใจว่าได้เปิดใช้งานก่อนรันคำสั่งติดตั้ง
@@ -294,8 +289,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

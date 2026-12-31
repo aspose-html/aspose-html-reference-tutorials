@@ -50,10 +50,6 @@ title: Μετατροπή html σε pdf java με σταθερό thread pool
 url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή html σε pdf java με σταθερό thread pool
 
 Αν χρειάζεστε **convert html to pdf java** και το τρέχον μονό‑νήμα σενάριό σας κολλάει σε δεκάδες αρχεία, βρίσκεστε στο σωστό μέρος. Σε πολλές web‑κεντρικές εφαρμογές παράγουμε μια παρτίδα HTML αναφορών που πρέπει να αρχειοθετηθούν, να σταλούν μέσω email ή να αποθηκευτούν ως PDF για συμμόρφωση. Εκμεταλλευόμενοι ένα **fixed thread pool java**, μπορείτε να **επεξεργαστείτε αρχεία παράλληλα**, μειώνοντας δραστικά τον χρόνο μετατροπής ενώ διατηρείτε τη χρήση μνήμης προβλέψιμη.
@@ -88,6 +84,7 @@ url: /el/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-paral
 >     <version>23.10</version>
 > </dependency>
 > ```
+```
 
 ## Πώς βελτιώνει ένα σταθερό thread pool την ταχύτητα μετατροπής;
 Ένα σταθερό thread pool περιορίζει τα ενεργά νήματα σε γνωστό αριθμό, επιτρέποντας στο OS να προγραμματίσει τον χρόνο CPU αποδοτικά. Κάθε νήμα επεξεργάζεται μία μετατροπή, έτσι πολλά αρχεία τρέχουν ταυτόχρονα χωρίς να υπερφορτώνουν το CPU. Σε διακομιστή με 8‑πυρήνες, ορίζοντας το μέγεθος του pool σε οκτώ μπορεί να μειώσει το συνολικό χρόνο επεξεργασίας έως και 80 % σε σχέση με έναν βρόχο μονό‑νήματος.
@@ -164,7 +161,7 @@ if (!finished) {
 - **Δυναμική ανακάλυψη:** Αντικαταστήστε τον στατικό πίνακα με `Files.list(Paths.get("YOUR_DIRECTORY"))` και φιλτράρετε για `*.html`.
 
 ## Πλήρες, εκτελέσιμο παράδειγμα
-Παρακάτω είναι το πλήρες πρόγραμμα που μπορείτε να επικολλήσετε σε ένα IDE και να τρέξετε αμέσως. Όλα τα placeholders (`CODE_BLOCK_PLACEHOLDER_X_END`) αντιστοιχούν στα αποσπάσματα που εμφανίστηκαν στα προηγούμενα βήματα.
+Παρακάτω είναι το πλήρες πρόγραμμα που μπορείτε να επικολλήσετε σε ένα IDE και να τρέξετε αμέσως.
 
 ```java
 import com.aspose.html.*;
@@ -244,8 +241,6 @@ YOUR_DIRECTORY/c.html → PDF created at YOUR_DIRECTORY/output/c.pdf
 
 ---
 
-![Διάγραμμα ενός σταθερού thread pool που διαχειρίζεται πολλαπλές εργασίες HTML‑to‑PDF παράλληλα](image-placeholder.png "διάγραμμα σταθερού thread pool java")
-
 *Image alt text:* “διάγραμμα σταθερού thread pool java που δείχνει παράλληλες εργασίες convert html to pdf”
 
 ## Συχνές ερωτήσεις
@@ -274,10 +269,3 @@ A: Μπορείτε να αυξήσετε έναν `AtomicInteger` μέσα σε
 - [Δημιουργία Fixed Thread Pool για Παράλληλη Μετατροπή Html σε Pdf](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Java Thread Pool Tutorial: Μετατροπή Πολλαπλών Html Αρχείων σε Pdf](/html/java/conversion-html-to-other-formats/java-thread-pool-tutorial-convert-multiple-html-files-to-pdf/)
 - [Aspose Html To Pdf σε Java: Γρήγορος Οδηγός Βήμα‑Βήμα](/html/java/conversion-html-to-other-formats/aspose-html-to-pdf-in-java-quick-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

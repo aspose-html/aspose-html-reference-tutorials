@@ -22,10 +22,6 @@ title: Tạo PNG từ Word – Hướng dẫn C# chi tiết từng bước
 url: /vi/net/generate-jpg-and-png-images/create-png-from-word-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PNG from Word – Complete C# Tutorial
 
 Bạn đã bao giờ cần **tạo PNG từ Word** nhưng không chắc nên chọn API nào chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi họ cần một hình thu nhỏ cho bản xem trước tài liệu hoặc một hình ảnh nhanh cho email.  
@@ -204,8 +200,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử xử lý hàng loạt một
 Chúc lập trình vui vẻ, và mong các PNG của bạn luôn luôn sắc nét! 
 
 ![ví dụ tạo png từ word](/images/create-png-from-word.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

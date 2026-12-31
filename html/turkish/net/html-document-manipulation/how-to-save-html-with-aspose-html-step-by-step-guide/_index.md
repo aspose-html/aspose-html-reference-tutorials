@@ -20,10 +20,6 @@ title: Aspose.Html ile HTML Nasıl Kaydedilir – Adım Adım Rehber
 url: /tr/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Aspose.Html ile Kaydetme – Adım Adım Kılavuz
 
 C# uygulamasından **html nasıl kaydedilir** diye hiç merak ettiniz mi, saçınızı çekmeden? Tek başınıza değilsiniz. Birçok geliştirici, anlık olarak bir sayfa oluşturmak zorunda—belki bir fatura, bir rapor ya da dinamik bir e-posta şablonu—ve ardından bu sayfayı diske yazmak istiyor. İyi haber şu ki, Aspose.Html tüm süreci şaşırtıcı derecede sorunsuz hâle getiriyor.
@@ -223,10 +219,3 @@ Aspose.Html kullanarak **html nasıl kaydedilir** konusunu ele aldık; **create 
 Denemeye hazır mısınız? İşaretlemeyi bir CSS bloğu ekleyecek şekilde değiştirin ya da handler'ı `assets` adlı bir alt klasöre kaynakları yazacak şekilde ayarlayın. Aspose.Html'in esnekliği, aynı temel mantığı e-posta şablonlarından tam rapor jeneratörlerine kadar her şeye uyarlayabileceğiniz anlamına gelir.
 
 Bu kılavuzu faydalı bulduysanız, beğenin, bir ekip arkadaşınızla paylaşın veya kendi varyasyonlarınızı yorum olarak bırakın. Kodlamanın tadını çıkarın!
-
-![HTML dizesi → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html akışını gösteren diyagram (html nasıl kaydedilir akış diyagramı)](image-placeholder.png "html nasıl kaydedilir akış diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

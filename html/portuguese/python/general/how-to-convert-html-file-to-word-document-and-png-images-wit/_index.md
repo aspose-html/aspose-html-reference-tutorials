@@ -49,10 +49,6 @@ title: Como converter arquivo HTML em documento Word e imagens PNG com Python
 url: /pt/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter arquivo HTML em documento Word e imagens PNG com Python
 
 Se você precisa **converter arquivo HTML em documento Word** rapidamente, este guia mostra exatamente como fazer. Você também aprenderá a criar instantâneos PNG a partir da mesma fonte HTML, tudo com algumas linhas de código Python.
@@ -70,7 +66,7 @@ Antes de começar, certifique‑se de que você tem:
 Você pode instalar a biblioteca com:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Dica profissional:** Instale o pacote dentro de um ambiente virtual para manter as dependências isoladas.
@@ -273,8 +269,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Converter HTML para PNG em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Como Converter HTML para JPEG Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

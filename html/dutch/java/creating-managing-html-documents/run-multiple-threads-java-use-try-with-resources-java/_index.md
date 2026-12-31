@@ -23,10 +23,6 @@ title: Meerdere threads uitvoeren in Java – gebruik try‑with‑resources in 
 url: /nl/java/creating-managing-html-documents/run-multiple-threads-java-use-try-with-resources-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # meerdere threads uitvoeren java – try‑with‑resources gebruiken java
 
 Heb je je ooit afgevraagd hoe je **run multiple threads java** kunt uitvoeren zonder elkaars tenen te schoppen? Je bent niet de enige—de meeste ontwikkelaars lopen tegen dezelfde muur aan wanneer ze proberen een mutabel object over threads te delen. Het goede nieuws? Er is een nette, moderne manier om het te doen, en die begint met de `try‑with‑resources` statement.
@@ -233,8 +229,3 @@ Vanaf hier kun je verkennen:
 - Meer geavanceerde foutafhandeling of retry‑logica toevoegen voor onstabiele I/O.
 
 Geef het een draai, pas het aantal workers aan, en zie de console‑output netjes blijven—geen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

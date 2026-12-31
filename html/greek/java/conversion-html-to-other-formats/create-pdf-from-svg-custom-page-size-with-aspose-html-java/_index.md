@@ -24,10 +24,6 @@ title: Δημιουργία PDF από SVG – Προσαρμοσμένο μέγ
 url: /el/java/conversion-html-to-other-formats/create-pdf-from-svg-custom-page-size-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από SVG – Προσαρμοσμένο Μέγεθος Σελίδας με Aspose.HTML (Java)
 
 Χρειάζεστε **να δημιουργήσετε PDF από SVG** και να ελέγξετε τις ακριβείς διαστάσεις κάθε σελίδας; Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από ένα πλήρες, εκτελέσιμο παράδειγμα που δείχνει **πώς να μετατρέψετε SVG** σε PDF καθορίζοντας *προσαρμοσμένο μέγεθος σελίδας PDF* και περιθώρια.  
@@ -172,8 +168,3 @@ public class MultiSvgToPdf {
 Από εδώ μπορείτε να πειραματιστείτε με διαφορετικά μεγέθη σελίδας, να ενσωματώσετε γραμματοσειρές ή να συνδυάσετε πολλά SVG σε ένα πολυσελιδικό έγγραφο. Η ευελιξία του Aspose.HTML κάνει αυτές τις εργασίες να φαίνονται παιχνιδάκι.
 
 Έχετε περισσότερες ερωτήσεις για **πώς να μετατρέψετε svg** αρχεία, ή θέλετε να εξερευνήσετε τεχνικές *προσαρμοσμένου μεγέθους pdf* για τοπικές διατάξεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

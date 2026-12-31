@@ -30,10 +30,6 @@ title: Как включить потоковую передачу в Aspose HTM
 url: /ru/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить потоковую обработку в Aspose HTML для Python – Полное руководство
 
 Когда‑нибудь задумывались **как включить потоковую обработку** при работе с большими HTML‑файлами в Python? В реальных проектах вы быстро столкнётесь с ограничениями памяти, как только попытаетесь загрузить или сохранить объёмную страницу, и именно здесь потоковая обработка спасает ситуацию.  
@@ -43,19 +39,17 @@ url: /ru/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## Требования
 
 - Python 3.8+ (рекомендована последняя версия 3.x)  
-- Пакет `aspose.html` установлен (`pip install aspose-html`)  
+- Пакет `aspose.html` установлен (`pip install aspose-html-net`)  
 - Достаточно места на диске для входных и выходных файлов  
 
 Если всё готово, приступаем.
-
-![Диаграмма, показывающая потоковый рабочий процесс – как включить потоковую обработку в примере Aspose HTML Python](https://example.com/placeholder.png "как включить потоковую обработку в примере Aspose HTML Python")
 
 ## Шаг 1: Установить и импортировать Aspose.HTML
 
 Прежде чем писать код, необходимо установить библиотеку. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Затем импортируйте необходимые классы:
@@ -156,14 +150,8 @@ save_opts.resource_handling_options = resource_opts
 
 ## Что изучать дальше?
 
-
 Ниже представлены руководства, тесно связанные с темами, рассмотренными в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

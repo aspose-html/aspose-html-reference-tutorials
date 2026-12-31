@@ -49,10 +49,6 @@ title: วิธีแปลง HTML เป็น Markdown และดึงล
 url: /th/python/general/how-to-convert-html-to-markdown-and-extract-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง HTML เป็น Markdown และดึงลิงก์ใน Python
 
 หากคุณต้องการ **แปลง HTML เป็น Markdown** บทแนะนำนี้จะให้วิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธีดึงลิงก์จาก HTML, เลือกตัวจัดรูปแบบ Markdown แบบ GitLab, และบันทึกผลลัพธ์ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -68,7 +64,7 @@ url: /th/python/general/how-to-convert-html-to-markdown-and-extract-links-in-pyt
 คุณสามารถติดตั้งไลบรารีด้วย:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment เพื่อแยกการพึ่งพาออกจากกัน
@@ -237,8 +233,3 @@ python convert_html_to_markdown.py
 - [แปลง HTML เป็น Markdown Python – ดึงลิงก์และย่อหน้า](/html/english/python/general/convert-html-to-markdown-python-extract-links-paragraphs/)
 - [แปลง HTML เป็น Markdown ใน Python – คู่มือแบบ GitLab Flavored](/html/english/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/)
 - [แปลง HTML เป็น Markdown ด้วย Python – คู่มือฉบับสมบูรณ์](/html/english/python/general/convert-html-to-markdown-with-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF dari HTML – Panduan Langkah-demi-Langkah untuk Pengembang
 url: /id/net/html-extensions-and-conversions/create-pdf-from-html-step-by-step-guide-for-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari HTML – Tutorial C# Lengkap
 
 Pernah perlu **membuat PDF dari HTML** tetapi tidak yakin panggilan API mana yang harus dipakai? Anda tidak sendirian. Baik Anda sedang membangun dasbor pelaporan, generator faktur, atau pengekspor situs statis, mengubah HTML menjadi PDF adalah kebutuhan yang sering muncul untuk aplikasi berbasis web modern.
@@ -199,8 +195,3 @@ Silakan bereksperimen dengan opsi berbeda—mungkin beralih ke kepatuhan `PdfA` 
 ---
 
 *Selamat coding! Jika Anda menemukan kejanggalan, tinggalkan komentar di bawah atau periksa halaman isu GitHub pustaka tersebut. Komunitas sangat membantu dalam berbagi trik yang membuat **html to pdf conversion** semakin mulus.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

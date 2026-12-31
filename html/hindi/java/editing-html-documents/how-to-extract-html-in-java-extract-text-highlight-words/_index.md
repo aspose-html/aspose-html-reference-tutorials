@@ -23,10 +23,6 @@ title: जावा में HTML निकालने का तरीका 
 url: /hi/java/editing-html-documents/how-to-extract-html-in-java-extract-text-highlight-words/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Extract HTML in Java – Extract Text & Highlight Words
 
 क्या आपने कभी **HTML से टेक्स्ट निकालने** के बारे में सोचा है, बिना सिरदर्द के? आप अकेले नहीं हैं। जब आपको विशिष्ट पेजों से सादा टेक्स्ट निकालना हो, किसी शब्द की हर घटना को चिन्हित करना हो, और फिर हाइलाइटेड संस्करण को सेव करना हो, तो यह प्रक्रिया चाकू की तरह तेज़ लग सकती है।  
@@ -45,8 +41,6 @@ url: /hi/java/editing-html-documents/how-to-extract-html-in-java-extract-text-hi
 पूर्वापेक्षाएँ? बस एक नया JDK (8 या उससे ऊपर) और क्लासपाथ में Aspose.HTML for Java लाइब्रेरी। यदि आपने पहले Aspose नहीं इस्तेमाल किया है, तो इसे HTML मैनिपुलेशन के लिए एक स्विस‑आर्मी नाइफ़ समझें—तेज़, भरोसेमंद, और पूरी तरह दस्तावेज़ीकृत।
 
 ---
-
-![how to extract html diagram](https://example.com/placeholder.png "how to extract html example")
 
 *Image alt text: लोडिंग से सेविंग तक के वर्कफ़्लो को दर्शाता हुआ “how to extract html” उदाहरण।*
 
@@ -203,8 +197,3 @@ public class TextDemo {
 हमने Aspose.HTML for Java के साथ **HTML से टेक्स्ट निकालने**, **HTML में शब्द को हाइलाइट करने**, और **HTML को सर्च करने** के सभी प्रमुख चरणों को कवर किया। पूरा उदाहरण सबको जोड़ता है, ताकि आप इसे अभी कॉपी‑पेस्ट करके चला सकें।
 
 अगला कदम? लाल
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

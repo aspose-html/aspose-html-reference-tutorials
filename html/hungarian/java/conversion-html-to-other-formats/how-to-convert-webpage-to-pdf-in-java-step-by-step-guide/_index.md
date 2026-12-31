@@ -26,10 +26,6 @@ title: Hogyan konvertáljunk weboldalt PDF-re Java-ban – Lépésről lépésre
 url: /hu/java/conversion-html-to-other-formats/how-to-convert-webpage-to-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk weboldalt PDF-re Java-ban – Teljes útmutató
 
 Gondoltad már valaha, **how to convert webpage to pdf**-t anélkül, hogy külső szolgáltatásokkal küzdenél vagy fej nélküli böngészőkkel babrálnál? Nem vagy egyedül. Sok projektben – legyen szó jelentéskészítő motorról, számlagenerátorról vagy egy egyszerű „letöltés PDF-ként” gombról – szükség lesz egy HTML oldal hordozható PDF-fájlba konvertálására.
@@ -61,8 +57,6 @@ A jó hír, hogy az Aspose.HTML for Java a teljes folyamatot gyerekjátékká te
 ```
 
 ---
-
-![Példa a weboldal PDF-re konvertálására](https://example.com/images/convert-webpage-to-pdf.png "Ábra a weboldal PDF-re konvertálásáról Aspose.HTML Java használatával")
 
 ## 1. lépés – Rendering Sandbox beállítása (Primary Keyword in Action)
 
@@ -232,8 +226,3 @@ Ezek a kiterjesztések mind ugyanarra az alapmintára épülnek, amelyet most be
 Bemutattuk a teljes, production‑ready megközelítést a **how to convert webpage to pdf** Java-ban az Aspose.HTML sandboxolt renderelő motorjával. Az útmutató lefedte az egyes lépések miértjét és hogyanját, egy teljes, futtatható példát biztosított, és gyakorlati tippeket emelt ki a **save pdf file java**, **generate pdf from url java**, **convert html to pdf java**, és **convert html document to pdf** témakörökben. Próbáld ki, finomítsd a sandbox beállításokat a céleszközökhöz, és percek alatt megbízható PDF-generálási folyamatod lesz.
 
 Nyugodtan hagyj megjegyzést, ha elakadsz vagy ötleteid vannak a további fejlesztésekhez. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

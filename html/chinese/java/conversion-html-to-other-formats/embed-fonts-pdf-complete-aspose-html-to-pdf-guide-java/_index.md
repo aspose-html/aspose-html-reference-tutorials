@@ -23,10 +23,6 @@ title: 嵌入字体 PDF – 完整的 Aspose HTML 转 PDF 指南（Java）
 url: /zh/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – 完整的 Aspose HTML 转 PDF 指南（Java）
 
 是否曾经需要 **embed fonts pdf**，让你的文档在每台设备上都保持完全一致？你并不是唯一的遇到这种情况的人。无论是发送法律合同、保存设计密集的新闻简报，还是长期归档报告，缺失字体都是噩梦。
@@ -250,8 +246,3 @@ public class ConvertWithAdvancedOptions {
 快去试一试，调整合规级别，或将代码片段集成到更大的文档生成服务中。掌握了字体嵌入和 PDF 输出控制后，创意的边界将不再受限。
 
 有任何问题或酷炫的使用案例？欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

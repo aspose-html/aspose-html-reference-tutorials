@@ -49,10 +49,6 @@ title: HTML を Markdown に変換 – アセット制限付き完全ガイド
 url: /ja/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – アセット制限付き完全ガイド
 
 HTML を **Markdown に変換** したいけれど、画像やスクリプト、深くネストされたアセットに悩まされたことはありませんか？ あなただけではありません。多くのプロジェクト—静的サイトジェネレータ、ドキュメントパイプライン、またはコンテンツの迅速な移行—で、リッチな HTML からクリーンな Markdown を取得することは日常的な課題です。  
@@ -73,7 +69,7 @@ HTML を **Markdown に変換** したいけれど、画像やスクリプト、
 
 前提条件からエッジケースの対処まで、必要な情報をすべて網羅します。
 
-- **前提条件** – Python 3.9+、`pip install aspose-html`（または同等のコンバータ）。  
+- **前提条件** – Python 3.9+、`pip install aspose-html-net`（または同等のコンバータ）。  
 - **ステップバイステップのコード** を `html_to_md.py` というファイルに貼り付けるだけで使用可能。  
 - **各設定が重要な理由**—特に **アセットを制限する方法** を答える `max_handling_depth` オプション。  
 - **よくある落とし穴**：ファイルが見つからない、サポート外のタグ、アセットを取りすぎてしまうケース。  
@@ -88,7 +84,7 @@ HTML を **Markdown に変換** したいけれど、画像やスクリプト、
 **HTML ドキュメントを読み込む** 前に、HTML と Markdown の両方を理解できるライブラリが必要です。例では **Aspose.HTML for Python via .NET** を使用しますが、`html2text` や `pandoc` など同様の API を持つライブラリでも動作します。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ**：純粋な Python ソリューションが好みの場合は、次のセクションのインポート文を `import html2text` に置き換えてください。コアコンセプトは同じです。
@@ -293,8 +289,3 @@ Python の `os.path` モジュールが抽象化してくれます。ハード�
 - [Aspose.HTML for Java で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Aspose.HTML で Markdown を HTML に変換（Java）](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Aspose.HTML で .NET における HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

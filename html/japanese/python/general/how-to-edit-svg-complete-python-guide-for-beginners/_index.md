@@ -56,10 +56,6 @@ title: SVGの編集方法 – 初心者向け完全Pythonガイド
 url: /ja/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVGの編集方法 – 初心者向け完全Pythonガイド
 
 グラフィックエディタを開かずに **SVGを編集する方法** を考えたことはありませんか？たとえば、アイコンの色をその場で変更したり、マーケティングキャンペーン用にカスタマイズされたロゴを大量に生成したりしたい場合があります。良いニュースは、これらすべてを Python だけで直接行えることです。このチュートリアルでは、SVG を読み込み、塗りつぶし色を変更し、堅牢な Python SVG 操作のためのいくつかの追加テクニックを紹介します。
@@ -277,8 +273,3 @@ Python を使って **SVGを編集する方法** を、ファイルの読み込�
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

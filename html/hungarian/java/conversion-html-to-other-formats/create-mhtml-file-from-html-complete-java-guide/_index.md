@@ -25,10 +25,6 @@ title: MHTML fájl létrehozása HTML-ből – Teljes Java útmutató
 url: /hu/java/conversion-html-to-other-formats/create-mhtml-file-from-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHTML fájl létrehozása HTML-ből – Teljes Java útmutató
 
 Valaha szükséged volt **MHTML fájl** létrehozására egy helyi weboldalból, de nem tudtad, melyik API-t kell hívni? Nem vagy egyedül. Sok vállalati intraneten elengedhetetlen egy oldal archiválása egyetlen, önálló fájlként, és a legegyszerűbb módja ennek, ha programozottan **HTML‑t MHTML‑re konvertálod**.
@@ -246,8 +242,3 @@ V: A könyvtár több száz megabájt méretű fájlokat is kezel, de a memória
 Most már van egy stabil, termelés‑kész mintád a **MHTML fájl** létrehozására bármely HTML forrásból Java használatával. A lépések – betöltés, konfigurálás, mentés és ellenőrzés – lefedik a teljes életciklust, és a kód mind a `.mhtml`, mind a `.mht` kiterjesztésnél működik, kielégítve a **convert html to mhtml**, **save html as mhtml**, és **export html to mht** eseteket.
 
 A következő lépésben talán
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: วิธีแก้ไข SVG – คู่มือ Python ฉบั�
 url: /th/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไข SVG – คู่มือ Python ฉบับสมบูรณ์สำหรับผู้เริ่มต้น
 
 เคยสงสัย **วิธีแก้ไข SVG** โดยไม่ต้องเปิดโปรแกรมกราฟิกหรือไม่? บางทีคุณอาจต้องการเปลี่ยนสีไอคอนแบบทันทีหรือสร้างโลโก้ที่ปรับแต่งได้หลายชุดสำหรับแคมเปญการตลาด ข่าวดีคือคุณทำทั้งหมดนี้ได้—และมากกว่านั้น—โดยตรงจาก Python ในบทแนะนำนี้เราจะพาคุณผ่านการโหลดไฟล์ SVG, การเปลี่ยนสีเติม (fill) ของมัน, และการสำรวจเทคนิคเพิ่มเติมสำหรับการจัดการ SVG ด้วย Python อย่างมั่นคง
@@ -278,8 +274,3 @@ if __name__ == "__main__":
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

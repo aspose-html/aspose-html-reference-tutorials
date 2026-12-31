@@ -60,10 +60,6 @@ title: Hoe PDF te maken van HTML Java met sandbox stap‑voor‑stap
 url: /nl/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF maken van HTML Java met sandbox stap‑voor‑stap
 
 Heb je je ooit afgevraagd **hoe je sandbox gebruikt** wanneer je een HTML-pagina naar een PDF wilt omzetten met Java? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer hun HTML afhankelijk is van scripts of een specifiek browser‑fingerprint, en de conversie ziet er totaal anders uit dan het origineel.  
@@ -263,11 +259,6 @@ Heb je meer vragen over randgevallen, of wil je zien hoe je lettertypen kunt ins
 **Getest met:** Aspose.HTML for Java 4.0  
 **Auteur:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.converters.*;
@@ -348,11 +339,3 @@ public class SandboxExample {
 - [HTML naar PDF Java converteren – Omgeving configureren in Aspose.HTML](/html/java/configuring-environment/)
 - [Aspose HTML Sandbox maken – Complete Java‑gids](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Sandbox gebruiken – User Agent instellen – Viewport‑grootte ophalen](/html/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

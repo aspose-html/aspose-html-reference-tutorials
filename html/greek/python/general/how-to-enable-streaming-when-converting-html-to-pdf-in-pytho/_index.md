@@ -51,10 +51,6 @@ title: Πώς να ενεργοποιήσετε τη ροή κατά τη μετ
 url: /el/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε τη ροή δεδομένων κατά τη μετατροπή HTML σε PDF με Python
 
 Αν χρειάζεστε **πώς να ενεργοποιήσετε τη ροή δεδομένων** κατά τη διάρκεια μιας μεγάλης μετατροπής HTML‑σε‑PDF, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Ενεργοποιώντας τη ροή δεδομένων αποφεύγετε τη φόρτωση ολόκληρου του εγγράφου στη μνήμη, κάτι που είναι απαραίτητο όταν μετατρέπετε HTML σε PDF για μεγάλα αρχεία.
@@ -220,8 +216,3 @@ if __name__ == "__main__":
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Create Fixed Thread Pool for Parallel HTML to PDF Conversion](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

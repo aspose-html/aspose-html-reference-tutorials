@@ -25,15 +25,6 @@ title: Comment intégrer des polices dans un PDF avec Aspose HTML – guide de c
 url: /fr/java/converting-epub-to-pdf/how-to-embed-fonts-in-pdf-using-aspose-html-convert-epub-to/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment intégrer des polices dans un PDF avec Aspose HTML – Guide complet
 
 Vous vous êtes déjà demandé **comment intégrer des polices** dans un PDF sans casser la mise en page ? Vous n'êtes pas seul—les développeurs le demandent constamment lorsqu'ils ont besoin d'un PDF fiable, prêt pour l'archivage. La bonne nouvelle, c'est qu'Aspose.HTML rend cela étonnamment simple, et vous pouvez le faire tout en **convertissant epub en pdf** en une seule opération.
@@ -197,8 +188,3 @@ Nous avons couvert **comment intégrer des polices** dans un document PDF/A‑3 
 - Réutilisez le même schéma pour d’autres tâches de **aspose html conversion**.
 
 Prêt à passer à l’étape suivante ? Essayez de convertir un lot d’EPUB, ajoutez un filigrane personnalisé, ou expérimentez la conformité PDF/A‑2. L’API Aspose.HTML est suffisamment flexible pour gérer tout cela, et vous disposez maintenant d’un
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

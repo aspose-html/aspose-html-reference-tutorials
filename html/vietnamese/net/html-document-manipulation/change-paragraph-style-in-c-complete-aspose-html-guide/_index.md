@@ -61,10 +61,6 @@ title: Thay đổi Kiểu Đoạn Văn trong C# – Hướng Dẫn Toàn Diện 
 url: /vi/net/html-document-manipulation/change-paragraph-style-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Kiểu Đoạn Văn trong C# – Hướng Dẫn Đầy Đủ Aspose.HTML
 
 Bạn đã bao giờ cần **thay đổi kiểu đoạn văn** trong một ứng dụng C# nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi mới làm việc với Aspose.HTML. Tin tốt là chỉ với vài dòng code, bạn có thể tải HTML từ chuỗi, lấy phần tử theo id, và **sửa đổi thuộc tính của phần tử HTML** ngay lập tức.
@@ -262,19 +258,10 @@ Hãy thử những điều trên, và bạn sẽ nhanh chóng thấy Aspose.HTML
 
 Chúc lập trình vui! 🚀
 
-![Styled paragraph example – change paragraph style](https://example.com/images/change-paragraph-style.png "change paragraph style example")
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tải HTML bằng URL trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Tải HTML từ Máy Chủ Từ Xa trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [Tải Tài Liệu HTML Bất Đồng Bộ trong .NET với Aspose.HTML](/html/english/net/html-document-manipulation/load-html-doc-asynchronously/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

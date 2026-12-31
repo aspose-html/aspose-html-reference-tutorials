@@ -22,10 +22,6 @@ title: hur man renderar html till png – komplett C#‑guide
 url: /sv/net/rendering-html-documents/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man renderar html – Komplett C#-guide
 
 Har du någonsin undrat **how to render html** till en skarp PNG‑bild utan att kämpa med låg‑nivå grafik‑API:er? Du är inte ensam. Oavsett om du behöver en miniatyr för en e‑post‑förhandsgranskning, ett ögonblicksbild för en testsvit, eller en statisk resurs för en UI‑mock‑up, är konvertering av HTML till en bitmap ett praktiskt knep att ha i verktygslådan.  
@@ -212,8 +208,3 @@ I den här guiden har vi besvarat huvudfrågan **how to render html** till en ra
 Redo för nästa utmaning? Prova att rendera flersidiga rapporter, experimentera med olika teckensnitt, eller byt ut utdataformatet till JPEG eller BMP. Samma mönster gäller, så du kommer enkelt att kunna utöka denna lösning.
 
 Lycklig kodning, och må dina skärmbilder alltid vara pixelperfekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -16,10 +16,6 @@ url: /el/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αρχείου HTML Java & Ρύθμιση Υπηρεσίας Δικτύου (Aspose.HTML)
 
 ## Εισαγωγή
@@ -157,10 +153,3 @@ A: Ελέγξτε την τεκμηρίωση Aspose.HTML for Java και τη �
 **Τελευταία Ενημέρωση:** 2026-04-23  
 **Δοκιμή Με:** Aspose.HTML for Java 24.12 (latest)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

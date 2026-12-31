@@ -22,10 +22,6 @@ title: วิธีเข้ารหัส PDF ด้วย Java – ป้อ�
 url: /th/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเข้ารหัส PDF ใน Java – ป้องกัน PDF ด้วยรหัสผ่านจาก HTML
 
 เคยสงสัยไหมว่า **how to encrypt PDF** สามารถทำได้โดยตรงจากโค้ด Java ของคุณ? บางทีคุณอาจกำลังสร้างพอร์ทัลเว็บที่ให้ผู้ใช้ดาวน์โหลดรายงาน, แต่คุณต้องการปกป้องเอกสารเหล่านั้นจากสายตาที่อยากรู้อยากเห็น. ข่าวดีคือ? ด้วย Aspose.HTML for Java คุณสามารถ **password protect PDF** ได้ขณะแปลงหน้า HTML เป็น PDF—ไม่ต้องใช้เครื่องมือเพิ่มเติม, ไม่ต้องทำขั้นตอนด้วยตนเอง.
@@ -170,8 +166,6 @@ Converter.convertDocument(
 
 ### ภาพรวมเชิงภาพ
 
-![แผนภาพการเข้ารหัส pdf](https://example.com/images/pdf-encryption.png "แผนภาพการเข้ารหัส pdf")
-
 *แผนภาพแสดงกระบวนการ: HTML → Converter → PdfSaveOptions (พร้อมการเข้ารหัส) → Encrypted PDF.*
 
 ---
@@ -214,8 +208,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - **สำรวจการผสมผสานสิทธิ์อื่น**: ลองปิดการพิมพ์สำหรับเอกสารที่เป็นความลับสูง.
 - **ประมวลผลหลายไฟล์ HTMLเป็นชุด**: ใส่การแปลงในลูปและสร้าง zip ของ PDF ที่เข้ารหัส.
 - **รวมกับลายเซ็นดิจิทัล**: หลังการเข้ารหัส, ใช้ Aspose.PDF เพื่อเพิ่มลายเซ็นคริปโตสำหรับการไม่ปฏิเสธ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

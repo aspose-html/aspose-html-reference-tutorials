@@ -54,10 +54,6 @@ title: Menyematkan Font dalam PDF – Panduan Java Lengkap Menggunakan Aspose HT
 url: /id/java/conversion-html-to-other-formats/embed-fonts-in-pdf-complete-java-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menyematkan font dalam pdf – Panduan Java Lengkap Menggunakan Aspose HTML
 
 Perlu **embed fonts in PDF** saat mengonversi HTML dengan Java? Anda berada di tempat yang tepat. Baik Anda membuat faktur, laporan, atau selebaran pemasaran, font yang hilang dapat mengubah dokumen yang rapi menjadi berantakan pada mesin penerima. Dalam tutorial ini kami akan membahas alur kerja **aspose convert html to pdf** yang bersih dari awal hingga akhir yang menjamin font tetap berada di tempat yang Anda inginkan.
@@ -220,15 +216,8 @@ Logika **aspose convert html to pdf** yang sama berlaku; font tetap disematkan k
 
 ## Full Working Example (All Code in One Place)
 
-
-
 ## Related Tutorials
 
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Embed Fonts When Converting EPUB to PDF in Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

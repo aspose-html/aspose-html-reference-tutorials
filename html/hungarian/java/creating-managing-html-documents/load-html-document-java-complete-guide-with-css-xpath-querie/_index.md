@@ -45,10 +45,6 @@ title: HTML dokumentum betöltése Java-ban – Teljes útmutató CSS és XPath 
 url: /hu/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum betöltése Java – Teljes útmutató CSS és XPath lekérdezésekkel
 
 Valaha szükséged volt **load HTML document java** betöltésére, de nem tudtad, melyik API adja meg egyszerre a CSS‑selector erőt és az XPath rugalmasságot? Nem vagy egyedül. Sok projektben—adatgyűjtők, jelentéskészítők vagy egyszerű tartalom-ellenőrzők—egy lekérdezhető DOM megszerzése úgy érződik, mint az első nagy akadály.  
@@ -260,8 +256,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 - [HTML dokumentumok betöltése URL‑ről az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [HTML dokumentumok betöltése stream‑ből az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML for Java‑ban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: วิธีการใช้ใบอนุญาต Aspose HTML ใน
 url: /th/python/general/how-to-apply-aspose-html-license-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการใช้ลิขสิทธิ์ Aspose HTML ใน Python
 
 หากคุณต้อง **ใช้ลิขสิทธิ์ Aspose HTML ** ในโครงการ Python คำแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนที่ต้องทำอย่างละเอียด คุณจะได้เห็นสคริปต์ที่ทำงานได้เต็มรูปแบบซึ่งเปิดใช้งานลิขสิทธิ์ Aspose.HTML for .NET และเข้าใจว่าทำไมแต่ละบรรทัดจึงสำคัญ
@@ -76,7 +72,7 @@ url: /th/python/general/how-to-apply-aspose-html-license-in-python/
 ก่อนเริ่มทำตามขั้นตอน โปรดตรวจสอบว่าคุณมี:
 
 - Python 3.8 หรือใหม่กว่า
-- แพ็กเกจ **Aspose.HTML for .NET** ที่ติดตั้งผ่าน `pip install aspose-html`
+- แพ็กเกจ **Aspose.HTML for .NET** ที่ติดตั้งผ่าน `pip install aspose-html-net`
 - ไฟล์ลิขสิทธิ์ Aspose.HTML ที่ถูกต้อง (`Aspose.HTML.Python.via.NET.lic`)
 - ความคุ้นเคยพื้นฐานกับระบบ import ของ Python
 
@@ -256,8 +252,3 @@ Aspose HTML license applied – ready for use.
 - [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
 - [How to Set Aspose License – Complete Python Guide](/html/english/python/general/how-to-set-aspose-license-complete-python-guide/)
 - [Configure Aspose HTML Licensing in Python – Complete Guide](/html/english/python/general/configure-aspose-html-licensing-in-python-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

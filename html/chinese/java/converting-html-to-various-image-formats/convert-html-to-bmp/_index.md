@@ -64,10 +64,6 @@ url: /zh/java/converting-html-to-various-image-formats/convert-html-to-bmp/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 BMP 使用 Aspose.HTML for Java
 
 在本综合指南中，您将学习 **如何使用 Aspose.HTML for Java 将 html 转换为 bmp**，该库在服务器端提供像素级完美的网页内容渲染。无论是为报告生成缩略图、将网页归档为无损图像，还是自动化文档工作流，本教程都将逐步演示从环境搭建到生成 BMP 文件的完整 Java 代码。完成后，您将拥有一个可复用的模式，适用于任何 HTML 源，并可扩展到 PNG、JPEG、GIF 等其他图像格式。
@@ -194,22 +190,20 @@ if (document != null) {
 **问：官方支持哪些 Java 版本？**  
 答：完全支持 Java 8、11、17 以及更新的 LTS 版本，并对早期版本提供向后兼容保证。
 
-## 常见问答 (FAQ)
+**问: 转换是否需要互联网连接？**  
+答: 不需要。只要 Aspose.HTML JAR 已加入类路径，所有渲染均在本地完成。外部资源（如图片、CSS）必须通过绝对 URL 可访问或已嵌入。
 
-**问：转换是否需要互联网连接？**  
-答：不需要。只要 Aspose.HTML JAR 已加入类路径，所有渲染均在本地完成。外部资源（如图片、CSS）必须通过绝对 URL 可访问或已嵌入。
+**问: 输入的 HTML 最大可以多大？**  
+答: 库能够处理多达数百页、约 500 MB 的 HTML 文档，而无需一次性将整个文件加载到内存，因为采用流式解析器。
 
-**问：输入的 HTML 最大可以多大？**  
-答：库能够处理多达数百页、约 500 MB 的 HTML 文档，而无需一次性将整个文件加载到内存，因为采用流式解析器。
+**问: 能否转换包含 JavaScript 的 HTML 吗？**  
+答: Aspose.HTML 会执行用于 DOM 操作和布局的子集 JavaScript。复杂脚本可能需要预处理或简化。
 
-**问：能否转换包含 JavaScript 的 HTML 吗？**  
-答：Aspose.HTML 会执行用于 DOM 操作和布局的子集 JavaScript。复杂脚本可能需要预处理或简化。
+**问: BMP 输出是否压缩？**  
+答: BMP 本质上是未压缩的；文件存储原始像素数据。如果需要更小的文件，请考虑使用相同 API 转换为 PNG 或 JPEG。
 
-**问：BMP 输出是否压缩？**  
-答：BMP 本质上是未压缩的；文件存储原始像素数据。如果需要更小的文件，请考虑使用相同 API 转换为 PNG 或 JPEG。
-
-**问：如何处理需要身份验证的页面？**  
-答：使用 `HtmlLoadOptions` 提供自定义 HTTP 头、Cookie 或基本身份验证凭据，然后再加载页面。
+**问: 如何处理需要身份验证的页面？**  
+答: 使用 `HtmlLoadOptions` 提供自定义 HTTP 头、Cookie 或基本身份验证凭据，然后再加载页面。
 
 ## 结论
 
@@ -226,11 +220,3 @@ if (document != null) {
 - [将 HTML 转换为各种图像格式](/html/java/converting-html-to-various-image-formats/)
 - [HTML 转图像 Java – 使用 Aspose.HTML 将 HTML 转换为 TIFF](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [使用 Aspose.HTML 消息处理程序在 Java 中将 HTML 转换为 PNG](/html/java/configuring-environment/use-message-handlers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

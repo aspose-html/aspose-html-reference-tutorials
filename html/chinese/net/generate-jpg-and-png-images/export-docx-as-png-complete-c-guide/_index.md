@@ -20,10 +20,6 @@ title: 将 docx 导出为 png – 完整 C# 指南
 url: /zh/net/generate-jpg-and-png-images/export-docx-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 docx 导出为 png – 完整 C# 指南
 
 是否曾经需要 **将 docx 导出为 png**，却不确定该使用哪个 API 调用？你并不孤单——许多开发者在需要为 Word 文件生成缩略图、邮件预览或归档时都会遇到这个难题。
@@ -231,8 +227,3 @@ class ExportDocxAsPng
 
 *示例图片（仅供说明）：*  
 ![导出 docx 为 png 示例](/images/export-docx-as-png.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

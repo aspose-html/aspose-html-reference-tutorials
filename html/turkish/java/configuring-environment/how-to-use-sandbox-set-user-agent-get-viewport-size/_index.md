@@ -26,10 +26,6 @@ title: Sandbox Nasıl Kullanılır – Kullanıcı Aracısını Ayarla ve Görü
 url: /tr/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sandbox Nasıl Kullanılır – Kullanıcı Aracısını Ayarlama ve Görüntüleme Alanı Boyutunu Alma
 
 HTML'i Aspose.HTML for Java ile işlerken **sandbox nasıl kullanılır** diye hiç merak ettiniz mi? Belki belirli bir ekran boyutunu taklit etmeye çalışırken takıldınız ya da sayfanın mobil bir tarayıcıdan ziyaret ediliyormuş gibi davranmasını sağlamak için bir kullanıcı‑aracısı (user‑agent) dizesi taklit etmeniz gerekiyor.  
@@ -205,8 +201,3 @@ Evet. Her `DocumentSandbox` örneği bağımsızdır; bir iş parçacığı havu
 Kesinlikle. Daha yüksek DPI, bir CSS pikselinin daha fazla cihaz pikseline karşılık gelmesini sağlar; bu da yüksek çözünürlüklü görsellerin daha keskin görünmesine yol açar. Retina‑stil varlıkları test ediyorsanız `sandbox.setDeviceDpi(144)` deneyin.
 
 ### Kendinden‑imzalı HTTPS sertifikalarını nasıl ele alırım?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

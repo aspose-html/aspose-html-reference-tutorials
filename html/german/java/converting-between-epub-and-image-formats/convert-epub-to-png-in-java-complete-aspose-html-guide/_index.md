@@ -45,10 +45,6 @@ title: EPUB nach PNG in Java konvertieren – Vollständiger Aspose HTML Leitfad
 url: /de/java/converting-between-epub-and-image-formats/convert-epub-to-png-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB in PNG mit Java konvertieren – Vollständiger Aspose HTML Leitfaden
 
 Haben Sie jemals **EPUB in PNG konvertieren** müssen, waren sich aber nicht sicher, welche Bibliothek pixelperfekte Ergebnisse liefert? Sie sind nicht allein. Viele Java‑Entwickler stoßen auf dieses Problem, wenn sie E‑Book‑Vorschau‑Tools erstellen oder Thumbnails für digitale Bibliotheken generieren.
@@ -180,8 +176,6 @@ for (int i = 1; i <= totalPages; i++) {
 
 Nach dem Ausführen des Programms sollten Sie eine PNG‑Datei sehen, die die erste Seite des EPUBs widerspiegelt. Öffnen Sie sie mit einem beliebigen Bildbetrachter – Windows Photos, macOS Preview oder sogar einem Webbrowser. Die Abmessungen entsprechen der im EPUB‑CSS definierten Viewport‑Größe, und der Text sollte auswählbar sein, wenn Sie später einen OCR‑Schritt ausführen.
 
-![convert epub to png Beispielausgabe](https://example.com/images/epub-page1.png "convert epub to png Beispielausgabe")
-
 *Alt-Text:* **convert epub to png** Beispielausgabe, die eine gerenderte E‑Book‑Seite zeigt.
 
 ## Zusammenfassung & nächste Schritte
@@ -208,8 +202,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [EPUB in Bild konvertieren mit Aspose.HTML für Java – Benutzerdefinierte Seitengröße festlegen](/html/english/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Wie man EPUB mit Java in PDF konvertiert – Verwendung von Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Wie man EPUB mit Aspose.HTML für Java in XPS konvertiert](/html/english/java/converting-epub-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

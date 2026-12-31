@@ -51,10 +51,6 @@ title: Java'da HTML'yi okuma ve metin çıkarma – adım adım rehber
 url: /tr/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML okuma ve metin çıkarma – adım adım kılavuz
 
 Yerel bir dosyadan **how to read html** yapmanız gerekiyorsa, bu kılavuz eksiksiz bir çözüm sunar. Bir HTML belgesini nasıl yükleyeceğinizi, düz metni nasıl çıkaracağınızı ve isteğe bağlı olarak HTML'yi ince ayarlı kontrolle metne nasıl dönüştüreceğinizi öğreneceksiniz. Eğitim sonunda örnek kodu çalıştırabilir ve çıkarılan metnin konsola yazdırıldığını görebilirsiniz.
@@ -307,8 +303,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java’da XPath Kullanımı – HTML Okuma ve Metin Çıkarma](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Java’da HTML Ayrıştırma – HTML Makalelerinden Metin Çıkarma](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Java ile HTML’den Metin Çıkarma – Tam Adım Adım Kılavuz](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

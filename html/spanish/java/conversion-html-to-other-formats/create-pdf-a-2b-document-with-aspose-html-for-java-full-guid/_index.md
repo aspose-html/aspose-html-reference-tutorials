@@ -46,10 +46,6 @@ title: Crear documento PDF/A-2b con Aspose HTML para Java – Guía completa
 url: /es/java/conversion-html-to-other-formats/create-pdf-a-2b-document-with-aspose-html-for-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento PDF/A-2b con Aspose HTML para Java – Guía completa
 
 ¿Alguna vez necesitaste **crear documento PDF/A-2b** a partir de una factura HTML pero no estabas seguro de qué biblioteca te mantendría conforme con los estándares de archivo? No estás solo. En muchas industrias reguladas—como finanzas, salud o legal—el cumplimiento de PDF/A‑2b no es opcional; es un requisito estricto.  
@@ -224,8 +220,6 @@ Si la salida muestra `PASS`, has creado con éxito **documento pdf/a-2b** que cu
 
 A continuación tienes el *único* archivo Java que puedes compilar y ejecutar. Reemplaza `YOUR_DIRECTORY` con una ruta absoluta en tu máquina.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -233,8 +227,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo convertir HTML a PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Crear PDF desde HTML – Configurar hoja de estilo de usuario en Aspose.HTML para Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [Crear PDF desde HTML usando Aspose.HTML para Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

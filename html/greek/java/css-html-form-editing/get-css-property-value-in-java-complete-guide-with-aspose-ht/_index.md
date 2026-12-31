@@ -75,10 +75,6 @@ title: Απόκτηση τιμής ιδιότητας CSS σε Java – Πλήρ
 url: /el/java/css-html-form-editing/get-css-property-value-in-java-complete-guide-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκτηση τιμής ιδιότητας CSS σε Java – Πλήρης Οδηγός με Aspose.HTML
 
 Ποτέ χρειάστηκε να **get CSS property value** σε Java αλλά δεν ήξερες ποιο API να χρησιμοποιήσεις; Δεν είσαι μόνος. Είτε δημιουργείς έναν web‑scraper, έναν PDF renderer, είτε ένα UI test harness, η λήψη ενός υπολογισμένου στυλ όπως το πλάτος ενός στοιχείου μπορεί να σου εξοικονομήσει πολύ χρόνο. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό παράδειγμα που δείχνει ακριβώς πώς να **get element width java**, να διαβάσεις ιδιότητες CSS και να δουλέψεις με το αντικείμενο computed style χρησιμοποιώντας το Aspose.HTML.
@@ -290,8 +286,3 @@ Background color: rgb(255, 255, 0)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [Create html document java with internal CSS using Aspose.HTML](/html/english/java/editing-html-documents/implement-internal-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

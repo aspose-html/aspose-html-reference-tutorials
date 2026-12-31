@@ -25,10 +25,6 @@ title: Преобразование Markdown в HTML на Java – пошаго
 url: /ru/java/creating-managing-html-documents/convert-markdown-to-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Markdown в HTML на Java – пошаговое руководство
 
 Задумывались ли вы когда‑нибудь, как **convert markdown to html** без борьбы с сторонними инструментами командной строки? Возможно, у вас есть генератор статических сайтов, который выводит файлы Markdown, но ваша downstream‑система принимает только HTML. По моему опыту, выполнение преобразования напрямую в Java экономит множество переключений контекста и поддерживает чистоту конвейера.  
@@ -220,10 +216,3 @@ Aspose.HTML предлагает бесплатную пробную верси�
 Мы рассмотрели всё, что нужно для **convert markdown to html** в Java: загрузку файла Markdown, извлечение front‑matter (включая **how to get markdown title**), выполнение преобразования и, наконец, **save html document java**‑style. Полный пример работает сразу же, а объяснения дают представление о *почему* каждый шаг важен, а не только о *как* его выполнить.
 
 Готовы к следующему вызову? Попробуйте связать это преобразование с экспортёром PDF или создать небольшой генератор статических сайтов, который читает папку с файлами Markdown и генерирует готовый к публикации HTML‑вебсайт. Возможности безграничны — приятного кодинга!
-
-![Диаграмма, показывающая поток от файла Markdown через Aspose.HTML к файлу HTML — процесс convert markdown to html](https://example.com/convert-markdown-to-html-diagram.png "диаграмма convert markdown to html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Crear PDF a partir de HTML con viewport móvil – Guía completa de Java
 url: /es/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF a partir de HTML con Viewport móvil – Guía completa de Java
 
 ¿Alguna vez necesitaste **crear PDF a partir de HTML** pero la salida se veía como una página de escritorio en una pantalla de teléfono diminuta? No eres el único. Cuando conviertes un sitio web responsivo a PDF, el viewport predeterminado a menudo ignora los puntos de quiebre móviles, dejándote con un desastre apretado.  
@@ -228,8 +224,6 @@ R: Sí. Usa `PdfSaveOptions.setDpi(300)` antes de la conversión. Un DPI más al
 Below is an illustration of the final PDF page (mobile viewport simulated).  
 ![Captura de pantalla del PDF generado por la demostración de crear pdf a partir de html mostrando diseño de tamaño iPhone]  
 
-*El texto alternativo de la imagen incluye la palabra clave principal para SEO.*
-
 ---
 
 ## Conclusión
@@ -239,8 +233,3 @@ Ahora tienes un flujo de trabajo sólido, **crear pdf a partir de html**, que re
 ¿Listo para el próximo desafío? Intenta combinar este enfoque con Aspose.PDF para añadir marcas de agua, combinar varios PDFs o proteger el documento con una contraseña. Y no olvides experimentar con otros dispositivos—simplemente cambia los valores `Size` y `DeviceScaleFactor` para que coincidan con la densidad de píxeles que necesites.
 
 ¡Feliz codificación, y que tus PDFs siempre se vean tan nítidos en papel como en la pantalla de un teléfono!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

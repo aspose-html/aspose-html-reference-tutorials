@@ -43,10 +43,6 @@ title: Hoe SVG in Python te schalen – Stapsgewijze handleiding
 url: /nl/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SVG te schalen in Python – Complete tutorial
 
 Heb je je ooit afgevraagd **hoe je SVG kunt verkleinen** zonder een grafische editor te openen? Misschien heb je een logo dat 200 px breed moet zijn voor een webbanner, of ben je tientallen iconen aan het voorbereiden voor een mobiele app. Het goede nieuws? Je kunt het allemaal in Python doen—geen Photoshop, geen Inkscape UI, slechts een paar regels code.
@@ -244,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose.HTML के साथ .NET में SVG को इमेज में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

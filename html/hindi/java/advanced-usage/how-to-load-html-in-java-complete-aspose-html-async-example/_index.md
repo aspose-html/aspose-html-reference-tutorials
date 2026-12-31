@@ -25,10 +25,6 @@ title: जावा में HTML कैसे लोड करें – प�
 url: /hi/java/advanced-usage/how-to-load-html-in-java-complete-aspose-html-async-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Load HTML in Java – Complete Aspose.HTML Async Example
 
 क्या आपने कभी **HTML को Java में लोड करने** के बारे में सोचा है बिना पूरा ब्राउज़र खोले? आप अकेले नहीं हैं। कई डेवलपर्स को एक छोटा स्क्रिप्ट—जैसे, डेटा फ़ेच करने वाला async फ़ंक्शन—हेडलेस वातावरण में चलाने की ज़रूरत पड़ती है और वे अटक जाते हैं। अच्छी खबर? Aspose.HTML के साथ आप एक `HTMLDocument` बना सकते हैं, उसे एक स्ट्रिंग दे सकते हैं, और एम्बेडेड JavaScript को पूर्णता तक चलने दे सकते हैं।  
@@ -249,8 +245,3 @@ document.getWindow().setConsole(new Console() {
 इन विचारों को आज़माएँ, और आप देखेंगे कि यह एप्रोच कितनी बहुमुखी है। कोई ट्विस्ट ट्राय किया? नीचे कमेंट करें—हमें सुनना पसंद है कि डेवलपर्स कैसे सीमाओं को आगे बढ़ाते हैं।
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

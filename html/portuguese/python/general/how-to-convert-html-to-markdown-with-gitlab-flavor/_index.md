@@ -54,10 +54,6 @@ title: Como converter HTML para markdown com a variante do GitLab
 url: /pt/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter HTML para markdown com o sabor GitLab
 
 Se você precisa **converter HTML para markdown**, este guia orienta você através de uma solução completa em Python usando a biblioteca Aspose.HTML. Também mostraremos **como extrair links de HTML** e gerar um arquivo **markdown com sabor GitLab** em uma única passagem.
@@ -77,7 +73,7 @@ Antes de começar, certifique‑se de que você tem:
 | Requisito | Motivo |
 |-------------|--------|
 | Python ≥ 3.8 | Necessário para o pacote Python Aspose.HTML. |
-| `aspose.html` package | Fornece `HTMLDocument`, `MarkdownSaveOptions` e `Converter`. Instale com `pip install aspose-html`. |
+| `aspose.html` package | Fornece `HTMLDocument`, `MarkdownSaveOptions` e `Converter`. Instale com `pip install aspose-html-net`. |
 | Um arquivo fonte HTML (ex.: `article.html`) | O arquivo que você deseja converter. |
 | Permissão de escrita no diretório de saída | O script criará `article.md`. |
 
@@ -86,7 +82,7 @@ Antes de começar, certifique‑se de que você tem:
 ## Instale o pacote Aspose.HTML para Python
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 O pacote inclui os binários nativos para Windows, macOS e Linux, portanto não são necessárias bibliotecas de sistema adicionais.
@@ -246,8 +242,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Converter HTML para Markdown em Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Converter markdown para html – Guia Java com saída PDF](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

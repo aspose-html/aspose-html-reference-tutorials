@@ -50,10 +50,6 @@ title: 如何在 C# 中使用 Aspose.Html 將 HTML 轉換為位元組
 url: /zh-hant/net/html-extensions-and-conversions/how-to-convert-html-to-bytes-in-c-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Html 將 HTML 轉換為位元組
 
 如果您需要在 .NET 應用程式中 **將 HTML 轉換為位元組**，本指南將帶您完成整個流程。您將看到如何 **將 HTML 儲存為串流**、插入 **自訂資源處理程式**，最後取得可儲存、傳輸或嵌入其他地方的位元組陣列。
@@ -243,8 +239,3 @@ Byte array written to output.html (10234 bytes)
 - [C# 自訂資源處理程式 – 將 HTML 轉換為 ZIP 教學](/html/english/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/)
 - [如何在 C# 中儲存 HTML – 使用自訂資源處理程式的完整指南](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [如何渲染 HTML – 搭配自訂資源處理程式的完整指南](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

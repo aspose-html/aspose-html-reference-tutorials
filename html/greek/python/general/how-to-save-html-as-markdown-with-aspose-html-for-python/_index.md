@@ -51,10 +51,6 @@ title: Πώς να αποθηκεύσετε HTML ως Markdown με το Aspose.
 url: /el/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε HTML ως Markdown με Aspose.HTML για Python
 
 Αν χρειάζεστε **να αποθηκεύσετε HTML ως Markdown** σε ένα έργο Python, αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία από την αρχή μέχρι το τέλος. Στο τέλος του σεμιναρίου θα μπορείτε να **μετατρέψετε HTML σε Markdown** χρησιμοποιώντας τη βιβλιοθήκη Aspose.HTML χωρίς να βγείτε από το περιβάλλον ερμηνείας.
@@ -68,7 +64,7 @@ url: /el/python/general/how-to-save-html-as-markdown-with-aspose-html-for-python
 - Το πακέτο `aspose-html` εγκατεστημένο μέσω `pip`.  
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Συμβουλή:** Εγκαταστήστε το πακέτο σε ένα εικονικό περιβάλλον για να αποφύγετε συγκρούσεις εκδόσεων με άλλα έργα.
@@ -257,8 +253,3 @@ for script in doc.select_nodes("//script"):
 - [Μετατροπή HTML σε Markdown με Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

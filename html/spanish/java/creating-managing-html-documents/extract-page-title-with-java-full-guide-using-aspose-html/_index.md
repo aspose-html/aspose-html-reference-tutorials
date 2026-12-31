@@ -55,10 +55,6 @@ title: Extraer el título de la página con Java – Guía completa usando Aspos
 url: /es/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer el título de la página con Java – Guía completa usando Aspose.HTML
 
 ¿Alguna vez necesitaste **extraer el título de la página** de un sitio remoto pero no querías que tu aplicación descargara cada archivo CSS, script o imagen suelta? No estás solo. En muchos escenarios de automatización—piensa en auditorías SEO o monitoreo de contenido—solo nos importa los metadatos de una página, no su renderizado visual completo.  
@@ -235,7 +231,6 @@ A partir de aquí puedes ampliar la solución—obtener descripciones meta, etiq
 
 ![Captura de pantalla que muestra la salida de consola al extraer el título de la página usando el sandbox de Aspose.HTML](extract-page-title.png "extraer título de la página usando el sandbox de Aspose.HTML")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -243,8 +238,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Cargar documentos HTML desde URL en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Manejar eventos de carga de documentos en Aspose.HTML para Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Crear sandbox para HTML en Java – Guía paso a paso](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

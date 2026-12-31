@@ -51,10 +51,6 @@ title: แปลง HTML เป็น Markdown ด้วย Aspose.HTML – ค�
 url: /th/python/general/convert-html-to-markdown-with-aspose-html-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง HTML เป็น Markdown ด้วย Aspose.HTML – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **แปลง HTML เป็น Markdown** อย่างไรโดยไม่ต้องเขียนพาร์เซอร์ของคุณเอง? คุณไม่ได้เป็นคนเดียวที่เจออุปสรรค นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้องแปลงเนื้อหาเว็บที่เต็มรูปแบบให้เป็น Markdown ที่เบา—โดยเฉพาะเมื่อแพลตฟอร์มเป้าหมายต้องการไวยากรณ์แบบ GitLab‑flavored. ข่าวดีคือ? ด้วย Aspose.HTML สำหรับ Python คุณสามารถทำได้ในสามขั้นตอนที่เรียบง่าย และคุณจะได้เรียนรู้ **วิธีเปิดใช้งาน markdown** ที่ตรงกับลักษณะพิเศษของ GitLab
@@ -63,7 +59,7 @@ url: /th/python/general/convert-html-to-markdown-with-aspose-html-complete-pytho
 
 > **ข้อกำหนดเบื้องต้น**  
 > • ติดตั้ง Python 3.8+  
-> • แพ็กเกจ `aspose.html` (`pip install aspose-html`)  
+> • แพ็กเกจ `aspose.html` (`pip install aspose-html-net`)  
 > • ไฟล์ HTML ง่าย ๆ ที่คุณต้องการแปลง (เราจะเรียกมันว่า `input.html`)  
 
 หากคุณมีพื้นฐานเหล่านี้ครบแล้ว ไปต่อกันเลย
@@ -231,6 +227,7 @@ print("Hello, world!")
 สังเกตบล็อกโค้ดที่มี fence และไวยากรณ์ตัวหนา—ตรงกับที่ GitLab คาดหวัง
 
 ---
+```
 
 ## ข้อผิดพลาดทั่วไปและวิธีหลีกเลี่ยง
 
@@ -271,8 +268,3 @@ print("Hello, world!")
 - [แปลง HTML เป็น Markdown ด้วย Aspose.HTML สำหรับ Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [แปลง HTML เป็น Markdown ด้วย .NET และ Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown เป็น HTML ด้วย Java - แปลงด้วย Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

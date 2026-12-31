@@ -63,10 +63,6 @@ url: /ja/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUBから画像を抽出 – カスタムストリームプロバイダーでEPUBから画像への変換を指定
 
 このチュートリアルでは、**Aspose.HTML for Java** とカスタムストリームプロバイダーを使用して **EPUB から画像を抽出** する方法を学びます。クラウドベースの電子書籍プレビューサービスを構築する場合や、デジタルライブラリ用のサムネイルを生成する必要がある場合でも、ここで示すアプローチにより、ファイルシステムに触れることなく画像出力を完全に制御できます。
@@ -208,14 +204,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.HTML for Java を使用した EPUB から画像への変換 – カスタムページサイズの設定](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Aspose.HTML for Java で EPUB を画像に変換する方法](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB から PDF へ – カスタムストリームプロバイダーの指定](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

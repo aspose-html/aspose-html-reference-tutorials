@@ -22,10 +22,6 @@ title: 在 Java 中將 HTML 轉換為 Markdown 時如何設定偏移量
 url: /zh-hant/java/conversion-html-to-other-formats/how-to-set-offset-when-converting-html-to-markdown-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 HTML 轉換為 Markdown 時設定偏移量
 
 有沒有想過 **如何設定偏移量**，讓你的標題在 *將 HTML 轉換為 markdown* 後恰好對齊？你並不孤單。許多開發者在產生的 Markdown 以 `#` 開頭而不是 `##` 時會卡住，尤其是當來源 HTML 已經使用最高層級的標題時。在本教學中，我們將逐步說明整個流程——載入 HTML 檔案、調整標題層級偏移、執行轉換，最後 **儲存 markdown 檔案**。
@@ -49,8 +45,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/how-to-set-offset-when-conve
 ```
 
 > **小技巧：** Aspose 提供免費試用授權；你之後可以在不更改任何程式碼的情況下替換為商業金鑰。
-
-![在 HTML 轉換為 Markdown 時設定偏移量](https://example.com/placeholder-image.png "設定偏移量")
 
 ## 在轉換過程中設定偏移量
 
@@ -178,8 +172,3 @@ HTML → Markdown conversion complete.
 ### TL;DR
 
 我們說明了使用 `MarkdownSaveOptions` **設定偏移量** 的方法，示範了完整的 *convert html to markdown* 範例，並展示了如何安全地 **儲存 markdown 檔案**。透過這些步驟，你可以可靠地將 HTML 內容直接從 Java 轉換為乾淨且具層級感的 Markdown。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

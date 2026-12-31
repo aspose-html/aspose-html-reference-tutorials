@@ -21,10 +21,6 @@ title: 使用 Aspose.HTML 在 C# 中將 HTML 轉換為字串 – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-string-in-c-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為字串 – 完整 Aspose.HTML 教程
 
 是否曾經需要即時 **convert HTML to string**，卻不確定哪個 API 能提供乾淨且記憶體效率高的結果？你並不孤單。在許多以 Web 為中心的應用程式——電子郵件範本、PDF 產生或 API 回應——你都會需要取得 DOM，將其轉成字串，然後傳遞到其他地方。  
@@ -268,8 +264,3 @@ Console.WriteLine(generatedHtml);
 ---
 
 *祝編程愉快！如果在嘗試 **write html to stream** 或 **generate html programmatically** 時遇到任何問題，歡迎在下方留言，我會很樂意協助你排除故障。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

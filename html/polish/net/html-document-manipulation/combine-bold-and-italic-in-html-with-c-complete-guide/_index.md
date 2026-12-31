@@ -23,10 +23,6 @@ title: Połącz pogrubienie i kursywę w HTML za pomocą C# – Kompletny przewo
 url: /pl/net/html-document-manipulation/combine-bold-and-italic-in-html-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie pogrubienia i kursywy w HTML przy użyciu C# – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **połączyć pogrubienie i kursywę** w fragmencie HTML, ale nie wiedziałeś, jak zrobić to programowo? Nie jesteś sam — wielu programistów napotyka ten problem przy generowaniu dynamicznych e‑maili lub raportów. Dobra wiadomość jest taka, że wystarczy kilka linii C# i biblioteka Aspose.HTML, aby zastosować połączony styl czcionki pogrubiona‑i‑kursywa do dowolnego dokumentu, a następnie **zapisz zmodyfikowany HTML** do późniejszego użycia.
@@ -40,8 +36,6 @@ W tym tutorialu przejdziemy przez cały proces: wczytanie małego fragmentu HTML
 - Edytor tekstu lub IDE (Visual Studio, VS Code, Rider — cokolwiek lubisz)  
 
 Żadnych innych zależności. Jeśli masz już projekt, po prostu dodaj pakiet NuGet i gotowe.
-
-![Screenshot showing combined bold and italic text in a browser – combine bold and italic](https://example.com/combine-bold-italic.png)
 
 *Tekst alternatywny obrazu: połącz pogrubienie i kursywę*
 
@@ -192,8 +186,3 @@ Teraz wiesz, jak **połączyć pogrubienie i kursywę** w dokumencie HTML przy u
 Co dalej? Spróbuj eksperymentować z innymi wartościami `WebFontStyle` — `Underline`, `StrikeThrough` lub własnymi klasami CSS, aby rozbudować swój zestaw narzędzi stylizacji. Możesz także zbadać funkcje obsługi obrazów i konwersji do PDF w Aspose.HTML, aby w locie przekształcić ten sam stylowany dokument w PDF.
 
 Masz pytania lub trudny przypadek brzegowy? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

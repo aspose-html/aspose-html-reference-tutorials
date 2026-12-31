@@ -35,10 +35,6 @@ title: HTML naar PDF converteren in Python – volledige gids met Markdown‑exp
 url: /nl/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren in Python – volledige gids met Markdown‑export
 
 Als je **HTML naar PDF wilt converteren in Python**, laat deze tutorial je een kant‑klaar werkende oplossing zien. Je ontdekt ook hoe je **HTML als PDF kunt opslaan** en **HTML naar Markdown kunt exporteren** met de Aspose.HTML‑bibliotheek, zodat je zowel PDF‑rapporten als versie‑gecontroleerde documentatie kunt genereren vanuit één bronbestand.
@@ -50,7 +46,7 @@ We lopen stap voor stap alle vereiste handelingen door – van het licentiëren 
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Het `aspose.html`‑pakket (`pip install aspose-html`) – dit is de officiële Aspose.HTML SDK voor Python via .NET.
+* Het `aspose.html`‑pakket (`pip install aspose-html-net`) – dit is de officiële Aspose.HTML SDK voor Python via .NET.
 * Een geldig Aspose.HTML‑licentiebestand (optioneel voor evaluatiemodus).  
 * Een HTML‑bestand (`large_page.html`) dat je wilt converteren.
 
@@ -62,7 +58,7 @@ Eerst installeer je de SDK en importeer je de benodigde klassen. De import‑sta
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -238,8 +234,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML naar PDF converteren met Aspose.HTML – Volledige manipulatiegids](/html/english/)
 - [HTML naar PDF converteren in .NET met Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [HTML naar Markdown converteren in Aspose.HTML voor Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

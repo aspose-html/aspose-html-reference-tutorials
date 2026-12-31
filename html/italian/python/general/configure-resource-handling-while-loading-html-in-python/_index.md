@@ -35,10 +35,6 @@ title: Configurare la gestione delle risorse durante il caricamento di HTML in P
 url: /it/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configura la gestione delle risorse durante il caricamento di HTML in Python
 
 Se hai bisogno di **configurare la gestione delle risorse** per una pipeline di conversione HTML, questa guida ti mostra esattamente come farlo in Python usando Aspose.HTML. Imparerai anche il modo più affidabile per **caricare un documento HTML in Python**, così il tuo codice verrà eseguito in modo sicuro anche quando la sorgente contiene molte risorse esterne.
@@ -51,7 +47,7 @@ Prima di iniziare, assicurati di avere:
 
 * Python 3.8 o versioni successive installato.
 * Una licenza attiva di Aspose.HTML per Python (o una prova gratuita) – puoi ottenerla dal sito web di Aspose.
-* Pacchetto `aspose-html` installato tramite `pip install aspose-html`.
+* Pacchetto `aspose-html` installato tramite `pip install aspose-html-net`.
 * Una cartella contenente un file `input.html` che desideri elaborare.
 
 Questi requisiti sono minimi; il tutorial funziona in qualsiasi IDE o editor tu preferisca.
@@ -183,8 +179,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come utilizzare le opzioni di risorsa con Aspose.HTML per Python](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [Come salvare un documento HTML con limiti di risorse – Guida completa Python](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Come impostare max_handling_depth in Aspose.HTML Python – Guida completa](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

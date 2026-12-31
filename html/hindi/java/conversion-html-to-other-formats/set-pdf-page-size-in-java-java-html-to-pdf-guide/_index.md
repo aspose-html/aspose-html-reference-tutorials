@@ -23,10 +23,6 @@ title: जावा में पीडीएफ पेज आकार से�
 url: /hi/java/conversion-html-to-other-formats/set-pdf-page-size-in-java-java-html-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में PDF पेज आकार सेट करें – जावा HTML से PDF गाइड
 
 क्या आपको कभी जावा से **PDF पेज आकार सेट** करने की जरूरत पड़ी है लेकिन सही API कॉल का पता नहीं था? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में अंतिम PDF संकुचित या खिंचा हुआ दिखता है क्योंकि डिफ़ॉल्ट पेज डाइमेंशन मूल HTML लेआउट से मेल नहीं खाते।
@@ -217,10 +213,3 @@ public class AdvancedConvert {
 - **Set A4 Page Size** – इनवॉइस या रसीदों के लिए कस्टम पेज डाइमेंशन में गहराई से जाएँ।  
 
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें। कोडिंग का आनंद लें, और अपने परफेक्ट साइज वाले PDFs का मज़ा लें! 
-
-![PDF पेज आकार सेट करने का उदाहरण](https://example.com/images/set-pdf-page-size.png "pdf पेज आकार सेट करें")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

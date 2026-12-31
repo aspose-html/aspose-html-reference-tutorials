@@ -15,10 +15,6 @@ url: /vi/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tập Tin HTML Java & Thiết Lập Dịch Vụ Mạng (Aspose.HTML)
 
 ## Giới thiệu
@@ -150,10 +146,3 @@ A: Kiểm tra tài liệu Aspose.HTML cho Java và trang mẫu chính thức tr�
 **Cập nhật lần cuối:** 2026-04-23  
 **Kiểm tra với:** Aspose.HTML for Java 24.12 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

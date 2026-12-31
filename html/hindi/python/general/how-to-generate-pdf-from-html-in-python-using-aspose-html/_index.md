@@ -60,10 +60,6 @@ title: Python में Aspose.HTML का उपयोग करके HTML स
 url: /hi/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose.HTML का उपयोग करके HTML से PDF कैसे जनरेट करें
 
 यदि आपको Python प्रोजेक्ट में **HTML से PDF जनरेट** करना है, तो यह गाइड Aspose.HTML के साथ सटीक चरण दिखाता है। आप एक पूर्ण, एक‑लाइन समाधान प्राप्त करेंगे जो किसी भी मध्यवर्ती फ़ाइल के बिना HTML फ़ाइल को PDF में बदलता है, जिससे *HTML को PDF में कैसे बदलें* का सामान्य प्रश्न साफ़, प्रोडक्शन‑रेडी तरीके से हल हो जाता है।
@@ -94,7 +90,7 @@ url: /hi/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-htm
 सबसे पहले, PyPI से आधिकारिक Aspose.HTML पैकेज जोड़ें। लाइब्रेरी में `Converter` क्लास शामिल है जिसका उपयोग इस ट्यूटोरियल में बार‑बार किया जाएगा।
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Why this step?** पैकेज इंस्टॉल करने से आपको नवीनतम, पूरी‑फ़ीचर API मिलती है जो **python convert HTML to PDF** को उच्च फ़िडेलिटी रेंडरिंग (CSS, SVG, JavaScript) के साथ सपोर्ट करती है।
@@ -198,7 +194,7 @@ Converter.convert(str(html_path), str(pdf_path), settings)
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.
@@ -264,8 +260,3 @@ if __name__ == "__main__":
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

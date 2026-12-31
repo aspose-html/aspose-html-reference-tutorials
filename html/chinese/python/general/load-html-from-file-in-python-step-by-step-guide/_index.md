@@ -35,10 +35,6 @@ title: 在 Python 中从文件加载 HTML – 步骤指南
 url: /zh/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中从文件加载 HTML – 步骤指南
 
 如果你需要 **在 Python 中从文件加载 HTML**，本指南将为你展示完整步骤。你还将学习如何 **使用 python 读取 html 文件**、从 URL 加载 HTML，以及 **从字符串创建 htmldocument**，从而处理任何来源的 HTML 内容。
@@ -196,7 +192,6 @@ print("String heading:", string_doc.find("h2").text)
 
 现在你已经掌握了如何使用 `HTMLDocument` 类 **在 Python 中从文件加载 HTML**，以及如何 **read html file using**（未完）。
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -204,8 +199,3 @@ print("String heading:", string_doc.find("h2").text)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

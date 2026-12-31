@@ -38,10 +38,6 @@ url: /th/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีกรองข้อความด้วย Aspose.HTML สำหรับ Java
 
 ## บทนำ
@@ -121,15 +117,8 @@ A: จำเป็นต้องมีลิขสิทธิ์เชิง�
 **ทดสอบด้วย:** Aspose.HTML for Java 23.12 (latest)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีสร้าง custom schema handler ด้วย Aspose.HTML สำหรับ Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [การจัดการข้อมูลและการจัดการสตรีมใน Aspose.HTML สำหรับ Java](/html/java/data-handling-stream-management/)
 - [การจัดการข้อความและเครือข่ายใน Aspose.HTML สำหรับ Java](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

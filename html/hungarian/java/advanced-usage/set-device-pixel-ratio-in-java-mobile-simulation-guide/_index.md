@@ -25,10 +25,6 @@ title: Eszköz pixelarány beállítása Java-ban – Mobil szimulációs útmut
 url: /hu/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # eszköz pixel arány beállítása Java-ban – Mobil szimulációs útmutató
 
 Valaha szükséged volt már arra, hogy **set device pixel ratio** Java-ban, hogy lásd, hogyan néz ki egy oldal egy retina‑kész telefonon? Nem vagy egyedül. Az Aspose.HTML segítségével elindíthatsz egy sandboxot, **set custom user agent**‑t állíthatsz be, és még **retrieve element background** színeket is lekérhetsz – mindezt anélkül, hogy elhagynád az IDE‑det.
@@ -135,8 +131,6 @@ Ha az oldal mobil nézetben sötét fejlécet használ, a kimenet ezt tükrözi 
 
 ## Vizuális áttekintés
 
-![Diagram, amely bemutatja, hogyan kombinálódik a set device pixel ratio, a custom user agent és a viewport az Aspose.HTML sandboxon belül a mobil eszköz szimulálásához](https://example.com/images/sandbox-diagram.png)
-
 *The image’s alt text contains the primary keyword, helping both search crawlers and screen readers.*
 
 * A kép alt szövege tartalmazza az elsődleges kulcsszót, ami segíti a keresőrobotokat és a képernyőolvasókat is.*
@@ -163,8 +157,3 @@ Most megtanultad, hogyan **set device pixel ratio** Java-ban, hogyan konfigurál
 Nyugodtan módosítsd a viewport méreteket, próbálj ki más URL‑t, vagy kísérletezz más CSS tulajdonságokkal, például `font-size` vagy `margin`. Ugyanaz a minta bármely elem vizsgálatához működik, így ez a megközelítés sokoldalú eszköz a web‑tesztelési eszköztáradban.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg a csapattagokkal, vagy csillagozd meg az Aspose.HTML repót a GitHub‑on. Boldog kódolást, és legyenek a pixel‑tökéletes tesztjeid mindig sikeresek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

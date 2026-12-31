@@ -48,10 +48,6 @@ title: วิธีแปลงไฟล์ HTML เป็นเอกสาร 
 url: /th/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงไฟล์ HTML เป็นเอกสาร Word และภาพ PNG ด้วย Python
 
 หากคุณต้องการ **แปลงไฟล์ HTML เป็นเอกสาร Word** อย่างรวดเร็ว คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธีสร้างภาพ PNG จากแหล่ง HTML เดียวกัน เพียงไม่กี่บรรทัดของโค้ด Python
@@ -69,7 +65,7 @@ url: /th/python/general/how-to-convert-html-file-to-word-document-and-png-images
 คุณสามารถติดตั้งไลบรารีด้วย:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **เคล็ดลับระดับมืออาชีพ:** ติดตั้งแพ็กเกจภายใน virtual environment เพื่อแยกการพึ่งพาออกจากกัน
@@ -272,8 +268,3 @@ Converter.convert_async(input_html_path, output_docx_path).wait()
 - [แปลง HTML เป็น PNG ใน .NET ด้วย Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [วิธีแปลง HTML เป็น PDF ด้วย Java – ใช้ Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [วิธีแปลง HTML เป็น JPEG ด้วย Aspose.HTML สำหรับ Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

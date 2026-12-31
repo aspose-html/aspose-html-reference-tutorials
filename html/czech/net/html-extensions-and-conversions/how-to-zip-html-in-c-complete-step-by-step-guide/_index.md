@@ -25,10 +25,6 @@ title: Jak zipovat HTML v C# – Kompletní průvodce krok za krokem
 url: /cs/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkomprimovat HTML do ZIP v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak zkomprimovat HTML** přímo ve své C# aplikaci bez použití externích nástrojů pro kompresi? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují spojit HTML soubor s jeho prostředky (CSS, obrázky, skripty) do jednoho archivu pro snadný přenos.  
@@ -238,8 +234,3 @@ Probrali jsme **jak zkomprimovat HTML** v C# od začátku do konce, ukázali jsm
 Nyní můžete tento vzor integrovat do webových API, desktopových utilit nebo build pipeline, které automaticky balí dokumentaci pro offline použití. Chcete jít dál? Zkuste přidat šifrování do ZIP, nebo zkombinovat více HTML stránek do jednoho archivu pro tvorbu e‑knih.
 
 Máte další otázky ohledně komprese HTML, řešení okrajových případů nebo integrace s jinými .NET knihovnami? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

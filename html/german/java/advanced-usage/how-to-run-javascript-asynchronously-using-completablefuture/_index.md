@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Wie man JavaScript in Java mit CompletableFuture ausführt"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man JavaScript in Java mit CompletableFuture ausführt
 
@@ -153,7 +150,6 @@ Jetzt hängen wir einen Callback mit `thenAccept` an, um das Ergebnis auszugeben
 > **Warum wir `get()` aufrufen:** In einer realen Anwendung würden Sie wahrscheinlich anderweitig weiterverarbeiten. Hier blockieren wir, um das Beispiel eigenständig zu halten.
 
 ## Visuelle Übersicht
-![Diagramm, das zeigt, wie man JavaScript asynchron mit CompletableFuture ausführt](https://example.com/diagram.png "Wie man JavaScript ausführt – Asynchroner Ablauf")
 
 [Diagramm, das zeigt, wie man JavaScript asynchron mit CompletableFuture ausführt](https://example.com/diagram.png "Wie man JavaScript ausführt – Asynchroner Ablauf")
 
@@ -232,10 +228,3 @@ A: Ja. Verwenden Sie `scriptEngine.put("myObject", javaObject)` vor der Auswertu
 - [Wie man JavaScript asynchron mit CompletableFuture ausführt](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Skript‑Ausführung in Java aktivieren – Vollständiger Aspose HTML‑Leitfaden](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [JavaScript in Java ausführen – Vollständiger Leitfaden zum Ausführen von JS](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

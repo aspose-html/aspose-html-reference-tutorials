@@ -74,10 +74,6 @@ title: C#에서 HTML 렌더링하는 방법 – 단계별 가이드
 url: /ko/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 렌더링하는 방법 – 단계별 가이드
 
 전체 브라우저 엔진을 도입하지 않고 .NET 애플리케이션에서 **HTML을 렌더링하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 썸네일 생성기, 이메일 미리보기, 혹은 웹 페이지의 빠른 스크린샷이 필요할 때, 이 기술을 마스터하면 몇 시간의 작업을 절약할 수 있습니다.
@@ -279,8 +275,3 @@ class Program
 - [C#에서 HTML 저장 방법 – 사용자 정의 리소스 핸들러를 이용한 완전 가이드](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML을 PNG로 렌더링하는 방법 – 완전 C# 가이드](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 완전 가이드](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

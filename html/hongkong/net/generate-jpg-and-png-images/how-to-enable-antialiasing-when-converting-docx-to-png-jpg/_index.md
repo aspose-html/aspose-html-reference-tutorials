@@ -21,10 +21,6 @@ title: 將 DOCX 轉換為 PNG/JPG 時如何啟用抗鋸齒
 url: /zh-hant/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 DOCX 轉換為 PNG/JPG 時啟用抗鋸齒
 
 你是否曾經想過 **如何啟用抗鋸齒**，讓轉換後的 DOCX 圖片看起來更清晰而不是鋸齒狀？你並不孤單。許多開發者在需要將 Word 文件轉成 PNG 或 JPG 時會卡住，結果線條和文字的邊緣模糊不清。好消息是，只要幾行 C# 程式碼，就能把粗糙的輸出變成像素完美的圖形——不需要第三方圖像編輯器。
@@ -250,8 +246,3 @@ class Program
 ## 結論
 
 我們已說明 **如何在將 DOCX 轉換為 PNG 或 JPG 時啟用抗鋸齒**，完整示範 **convert docx to png**、**convert docx to jpg** 的步驟，並簡要提及 **how to render docx** 的自訂應用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

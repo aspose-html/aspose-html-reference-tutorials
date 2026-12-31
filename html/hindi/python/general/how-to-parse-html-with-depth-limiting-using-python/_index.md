@@ -48,10 +48,6 @@ title: Python का उपयोग करके गहराई सीमा �
 url: /hi/python/general/how-to-parse-html-with-depth-limiting-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python का उपयोग करके गहराई सीमा के साथ HTML कैसे पार्स करें
 
 यदि आपको बड़े रिपोर्ट से **how to parse html** करने की आवश्यकता है, तो पहला कदम है HTML दस्तावेज़ को एक सुरक्षा जाल के साथ लोड करना जो गहरी नेस्टिंग को रोकता है। यह ट्यूटोरियल आपको दिखाता है कि HTML दस्तावेज़ को कैसे लोड करें, अधिकतम हैंडलिंग गहराई सेट करें, और जब संसाधन एक-दूसरे को संदर्भित करते हैं तो **अनंत पुनरावृत्ति को रोकें**।
@@ -216,8 +212,3 @@ python parse_report.py
 - [HTML Java कैसे पार्स करें – लोड, क्वेरी और एलिमेंट्स गिनें](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [Java में HTML क्वेरी कैसे करें – HTML लोड करें, CSS सेलेक्टर, और हेडिंग्स निकालें](/html/english/java/css-html-form-editing/how-to-query-html-in-java-load-html-css-selector-and-extract/)
 - [Aspose.HTML for Java में HTML दस्तावेज़ ट्री को कैसे संपादित करें](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

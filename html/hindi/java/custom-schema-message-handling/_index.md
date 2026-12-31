@@ -39,10 +39,6 @@ url: /hi/java/custom-schema-message-handling/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java का उपयोग करके संदेशों को फ़िल्टर कैसे करें
 
 ## परिचय
@@ -120,15 +116,8 @@ A: मूल्यांकन के बाहर डिप्लॉयमे�
 **परीक्षित संस्करण:** Aspose.HTML for Java 23.12 (latest)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.HTML for Java के साथ कस्टम स्कीमा हैंडलर कैसे बनाएं](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Aspose.HTML for Java में डेटा हैंडलिंग और स्ट्रीम प्रबंधन](/html/java/data-handling-stream-management/)
 - [Aspose.HTML for Java में संदेश हैंडलिंग और नेटवर्किंग](/html/java/message-handling-networking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

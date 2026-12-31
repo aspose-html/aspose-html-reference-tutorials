@@ -50,10 +50,6 @@ title: HTML mentése ZIP-be – Teljes Aspose.Html útmutató
 url: /hu/net/html-extensions-and-conversions/save-html-to-zip-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML mentése ZIP-be – Teljes Aspose.Html útmutató
 
 Valaha is szükséged volt **HTML ZIP-be mentésére**, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbál egy HTML oldalt a képeivel, CSS‑eivel és scriptjeivel egyetlen archívumba csomagolni. A jó hír? Az Aspose.Html ezt gyerekjátékká teszi, és egy apró egyedi `ResourceHandler` segítségével **zip archívum streamet** hozhatsz létre menet közben.
@@ -71,8 +67,6 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 **Előfeltételek** – szükséged lesz .NET 6+ (vagy .NET Framework 4.6+), az Aspose.Html for .NET könyvtárra, és alapvető C# ismeretekre. Egyéb harmadik‑fél könyvtár nem szükséges.
 
 ---
-
-![Diagram a HTML ZIP‑be mentés folyamatáról](https://example.com/images/save-html-to-zip-diagram.png "HTML ZIP‑be mentés példadiagramja")
 
 ## HTML mentése ZIP-be – Lépésről‑lépésre áttekintés
 
@@ -274,17 +268,10 @@ Most már van egy szilárd, vég‑től‑végig recepted a **HTML ZIP‑be ment
 
 Mi a következő? Próbáld meg több oldalt egyetlen archívumba tömöríteni, adj hozzá jelszóvédelmet, vagy tedd a ZIP‑et letölthető végpontra egy ASP.NET Core API‑ban. A lehetőségek végtelenek,
 
-
 ## Mit érdemes legközelebb tanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Save HTML to ZIP in C# – Complete In‑Memory Example](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

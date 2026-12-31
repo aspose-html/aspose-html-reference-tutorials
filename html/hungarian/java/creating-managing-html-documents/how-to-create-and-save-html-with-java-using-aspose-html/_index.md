@@ -37,10 +37,6 @@ title: HTML létrehozása és mentése Java-val az Aspose.HTML segítségével
 url: /hu/java/creating-managing-html-documents/how-to-create-and-save-html-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML létrehozása és mentése Java-val az Aspose.HTML segítségével
 
 Ha **HTML-t kell létrehoznod és mentened** egy Java alkalmazásból, ez az útmutató egy komplett, azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan lehet szöveget hozzáadni a HTML-hez, teljes HTML-dokumentumot generálni, és beilleszteni egy bekezdés elemet – mindezt az Aspose.HTML for Java könyvtárral.
@@ -216,8 +212,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Create HTML from Code with Aspose.HTML for Java and Save](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [How to Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Create new html element with Java – Full Aspose.HTML Guide](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

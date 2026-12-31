@@ -19,10 +19,6 @@ title: كيفية حفظ HTML باستخدام Aspose.Html – دليل خطوة
 url: /ar/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ HTML باستخدام Aspose.Html – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيفية حفظ html** من تطبيق C# دون أن تشعر بالإحباط؟ لست وحدك. يحتاج العديد من المطورين إلى إنشاء صفحة في الوقت الفعلي — ربما فاتورة، تقرير، أو قالب بريد إلكتروني ديناميكي — ثم كتابة تلك الصفحة إلى القرص. الخبر السار هو أن Aspose.Html يجعل العملية بأكملها سهلة بشكل مدهش.
@@ -224,10 +220,3 @@ saveOptions.Encoding = System.Text.Encoding.UTF8;
 هل أنت مستعد للتجربة؟ جرّب تعديل العلامات لتضمين كتلة CSS، أو عدل المعالج لكتابة الموارد في مجلد فرعي يُسمى `assets`. مرونة Aspose.Html تسمح لك بتكييف المنطق الأساسي لأي شيء من قوالب البريد الإلكتروني إلى مولدات تقارير متكاملة.
 
 إذا وجدت هذا الدليل مفيدًا، اضغط إعجابًا، شاركه مع زميل، أو اترك تعليقًا بأصالتك. برمجة سعيدة!
-
-![Diagram showing the flow from HTML string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (how to save html)](image-placeholder.png "how to save html flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

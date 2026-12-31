@@ -21,10 +21,6 @@ title: 如何使用 Aspose 将图像嵌入 HTML 转 PDF – Java 指南
 url: /zh/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 HTML 转 PDF 时嵌入图像的 Aspose – Java 指南
 
 Ever wondered **how to embed images** when you convert HTML to PDF in Java? You’re not the only one. Many developers hit a snag when their HTML references images that live inside the JAR or on a private server, and the conversion ends up with blank placeholders. The good news? Aspose HTML for Java lets you plug in a **custom resource handler** so every image, CSS, or script can be resolved exactly the way you need.
@@ -295,10 +291,3 @@ If you’re comfortable with this setup, the next logical steps are:
 Happy coding, and may your PDFs always look exactly as you designed them!  
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

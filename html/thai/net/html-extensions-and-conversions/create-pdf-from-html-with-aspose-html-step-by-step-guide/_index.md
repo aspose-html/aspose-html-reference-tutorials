@@ -22,10 +22,6 @@ title: สร้าง PDF จาก HTML ด้วย Aspose.HTML – คู่
 url: /th/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก HTML – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยต้อง **create pdf from html** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้การควบคุมระดับละเอียดเกี่ยวกับฟอนต์, ขนาดหน้า, และการจัดรูปแบบหรือไม่? คุณไม่ได้อยู่คนเดียว ในคู่มือนี้เราจะพาคุณผ่านตัวอย่างจริงที่ **convert html to pdf** ด้วยไลบรารี Aspose.HTML สำหรับ .NET พร้อมแสดงวิธี **set pdf page size** และ **append style to head** เพื่อใช้ฟอนต์แบบกำหนดเอง
@@ -217,8 +213,3 @@ Ready for the next challenge? Try **convert html to pdf** with more complex layo
 Happy coding, and may your PDFs always look exactly as you intended! 
 
 ![ตัวอย่างการสร้าง PDF จาก HTML](/images/create-pdf-from-html.png "Screenshot showing the generated PDF – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

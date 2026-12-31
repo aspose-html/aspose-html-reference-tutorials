@@ -24,10 +24,6 @@ title: C#'te HTML Nasıl Zip'lenir – Adım Adım Rehber
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile HTML Nasıl Ziplenir – Adım Adım Rehber
 
 Hiç **HTML dosyalarını ziplemenin** nasıl yapılacağını, ağır bir üçüncü‑taraf aracı kullanmadan merak ettiniz mi? Belki küçük bir web‑scraper geliştirdiniz ya da statik bir siteyi çevrimdışı kullanım için tek bir paket halinde dağıtmanız gerekiyor. Hangi durumda olursanız olun, Aspose.HTML'i .NET'in yerleşik ZIP desteğiyle birleştirdiğinizde çözüm şaşırtıcı derecede basit.
@@ -276,8 +272,3 @@ C# ve Aspose.HTML kullanarak **HTML nasıl ziplenir** sorusunu adım adım ele a
 Sırada ne var? Tüm bir statik siteyi paketleyin, farklı sıkıştırma seviyeleriyle deney yapın ya da bu rutini CI pipeline'ınıza entegre ederek dokümantasyonu otomatik olarak çevrimdışı dağıtım için paketleyin. Ufkunuz geniş, ve şimdi elinizdeki kod sağlam bir temel oluşturuyor.
 
 İyi kodlamalar, ve takıldığınız bir nokta olursa yorum bırakmaktan çekinmeyin! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

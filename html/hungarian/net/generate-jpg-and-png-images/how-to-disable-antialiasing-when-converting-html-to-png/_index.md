@@ -23,10 +23,6 @@ title: Hogyan kapcsoljuk ki az élsimítást HTML PNG-re konvertáláskor
 url: /hu/net/generate-jpg-and-png-images/how-to-disable-antialiasing-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan tiltsuk le az antialiasingot HTML‑ról PNG‑re konvertáláskor
 
 Gondolkodtál már azon, **hogyan tiltsuk le az antialiasingot**, hogy a HTML‑ról PNG‑re konvertálás pontosan úgy nézzen ki, mint a forráskód? Lehet, hogy egy UI komponensekhez készülő bélyegkép‑generátort építesz, és a elmosódott élek rontják a vizuális hűséget. Nem vagy egyedül – sok fejlesztő találkozik ezzel a problémával, amikor **HTML‑t PNG‑re konvertál** pixel‑tökéletes képernyőképekhez.
@@ -230,8 +226,3 @@ Futtasd a programot, és a **output.png** megjelenik a futtatható fájl mellett
 Ha tovább szeretnél lépni, kísérletezz különböző képformátumokkal (JPEG, BMP), fedezd fel a vektor‑raster skálázási trükköket, vagy integráld ezt a kódrészletet egy webszolgáltatásba, amely valós időben generál bélyegképeket. Ugyanazok az elvek érvényesek, akár dokumentációgenerátort, vizuális regressziós tesztelő eszközt vagy dinamikus diagram exportert építesz.
 
 További kérdésed van a renderelési sajátosságokkal vagy az Aspose.HTML funkciókkal kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

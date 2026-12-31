@@ -56,10 +56,6 @@ title: Crear HTML a partir de una cadena y exportar a Markdown (Python)
 url: /es/python/general/create-html-from-string-and-export-to-markdown-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear HTML a partir de una cadena y exportar a Markdown (Python)
 
 Si necesitas **crear HTML a partir de una cadena** y luego **convertir HTML a Markdown**, esta guía te lleva paso a paso por todo el proceso. Aprenderás a exportar HTML a Markdown mientras controlas qué características—como enlaces y párrafos—se incluyen.
@@ -75,7 +71,7 @@ Trabajar con HTML de forma programática es común al extraer contenido web, gen
 Puedes instalar el paquete Aspose.HTML con:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Consejo profesional:** Verifica la instalación ejecutando `python -c "import aspose.html"`; si no hay error, el paquete está listo.
@@ -269,8 +265,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear HTML a partir de una cadena en C# – Guía de manejador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Convertir HTML a Markdown en Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convertir HTML a Markdown en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: HTML को मेमोरी में PNG और ZIP में रे�
 url: /hi/net/rendering-html-documents/render-html-to-png-and-zip-in-memory-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML को PNG और ZIP में मेमोरी में रेंडर करें – पूर्ण C# गाइड
 
 क्या आपको कभी **HTML को PNG में रेंडर** करने की आवश्यकता पड़ी है तुरंत और स्रोत को उसकी एसेट्स के साथ बंडल करने की? शायद आप एक थंबनेल सेवा, एक ईमेल प्रीव्यू जेनरेटर, या एक रिपोर्टिंग टूल बना रहे हैं जो एक सेल्फ‑कंटेन्ड HTML पैकेज भेजता है। जो भी परिदृश्य हो, समस्या आमतौर पर समान होती है: आपके पास मार्कअप की एक स्ट्रिंग है, आप उसे स्टाइल करना चाहते हैं, आपको एक रास्टर इमेज चाहिए, और आप सब कुछ ज़िप करना चाहते हैं बिना फ़ाइल सिस्टम को छुए।
@@ -228,8 +224,3 @@ class Program
 हमने एक पूर्ण **render html to png** वर्कफ़्लो को साथ‑साथ **create zip in memory**, **load html from string**, **add bold style html**, और **save html as zip** के साथ चलाया। कोड सेल्फ‑कंटेन्ड है, केवल Aspose.HTML और .NET बेस क्लास लाइब्रेरी का उपयोग करता है, और रास्टर तथा आर्काइव दोनों आउटपुट को दर्शाता है।
 
 अगले कदम? PNG को JPEG से बदलें, CSS ट्रांसफ़ॉर्म के साथ प्रयोग करें, या ZIP को सीधे HTTP रिस्पॉन्स में स्ट्रीम करके डाउनलोड एन्डपॉइंट बनाएं। आप एक ही आर्काइव में कई HTML पेज भी एम्बेड कर सकते हैं—बस अतिरिक्त `Document` ऑब्जेक्ट बनाएं और उसी `resourceHandler` के साथ `doc.Save` कॉल करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

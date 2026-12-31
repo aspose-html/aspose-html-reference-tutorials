@@ -26,10 +26,6 @@ title: Mengatur Header Otorisasi di Java – Panduan Lengkap untuk Memuat HTML d
 url: /id/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Header Otorisasi – Muat HTML dari URL dengan Aspose.HTML
 
 Pernahkah Anda perlu **set authorization header** saat mengambil halaman web yang dilindungi di Java? Mungkin Anda sedang mengambil laporan dari API internal, atau meng‑scrape dasbor yang hanya dapat dibuka dengan token layanan Anda. Kabar baiknya, Anda tidak perlu menulis kode `HttpURLConnection` tingkat rendah. Dengan Aspose.HTML Anda dapat melampirkan header HTTP khusus—*termasuk* header `Authorization` yang sangat penting—langsung ke pemuat dokumen.
@@ -210,8 +206,3 @@ Anda kini tahu cara **set authorization header**, **set accept header**, dan **c
 Selanjutnya, Anda mungkin ingin **add HTTP headers Java** untuk permintaan POST, mengurai DOM yang diambil, atau mengintegrasikan potongan kode ini ke dalam kerangka kerja web‑scraping yang lebih besar. Apa pun pilihan Anda, pola tetap sama: buat peta header, lampirkan melalui `HTMLDocumentLoadOptions`, dan biarkan Aspose.HTML melakukan pekerjaan berat.
 
 Selamat coding, semoga panggilan HTTP Anda selalu mengembalikan data yang Anda butuhkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,10 +11,6 @@ url: /vi/java/conversion-html-to-other-formats/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML sang PDF Java - Chuyển đổi - Hướng dẫn HTML sang các định dạng khác
 
 Trong bối cảnh kỹ thuật số ngày càng nhanh chóng hiện nay, khả năng **convert HTML to PDF Java** và các định dạng khác trực tiếp từ các ứng dụng Java của bạn là một bước đột phá. Cho dù bạn cần các báo cáo có thể in, lưu trữ ngoại tuyến, hoặc tài liệu đa nền tảng, Aspose.HTML for Java cung cấp cho bạn một giải pháp đáng tin cậy, chất lượng cao. Hướng dẫn này sẽ đưa bạn qua toàn bộ loạt các bài học chuyển đổi, chỉ ra cách chuyển đổi chính xác nội dung HTML, Markdown và SVG thành PDF, MHTML, XPS, hình ảnh và hơn nữa.
@@ -84,7 +80,6 @@ Biến đồ họa SVG sang định dạng XPS để in đồng nhất trên cá
 Kết luận, việc nắm vững **html to pdf java** và bộ chuyển đổi rộng hơn mở ra các quy trình tài liệu mạnh mẽ cho bất kỳ nhà phát triển Java nào. Aspose.HTML for Java cung cấp các tutorial toàn diện, dễ theo dõi, cho phép bạn chuyển đổi HTML, Markdown và SVG sang các định dạng cần thiết, với chất lượng cao và kiểm soát đầy đủ.
 
 ## Chuyển đổi - Hướng dẫn HTML sang các định dạng khác
-
 
 ### [Chuyển đổi HTML sang PDF](./convert-html-to-pdf/)
 Tìm hiểu cách chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML. Tạo PDF chất lượng cao từ nội dung HTML của bạn một cách dễ dàng.
@@ -197,7 +192,6 @@ Hướng dẫn chuyển đổi nhiều tệp HTML sang PDF đồng thời sử d
 ### [Chuyển đổi HTML sang PDF với Java – Hướng dẫn đầy đủ](./convert-html-to-pdf-with-java-full-guide/)
 
 ### [Chuyển đổi HTML sang PDF trong Java – Hướng dẫn chi tiết từng bước](./convert-html-to-pdf-in-java-step-by-step-guide/)
-
 
 ### [Chuyển đổi HTML sang PDF trong Java – Đặt kích thước trang và lề](./convert-html-to-pdf-in-java-set-page-size-margins/)
 Hướng dẫn cách thiết lập kích thước trang và lề khi chuyển đổi HTML sang PDF trong Java bằng Aspose.HTML.
@@ -499,10 +493,3 @@ A: Có. Bạn có thể đặt tiêu đề, tác giả, chủ đề và từ kh�
 **Cập nhật lần cuối:** 2025-12-18  
 **Đã kiểm tra với:** Aspose.HTML for Java 24.12  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

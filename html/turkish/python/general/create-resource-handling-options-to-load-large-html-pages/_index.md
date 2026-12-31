@@ -36,10 +36,6 @@ title: Büyük HTML sayfalarını yüklemek için kaynak işleme seçenekleri ol
 url: /tr/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Büyük HTML sayfalarını yüklemek için kaynak işleme seçenekleri oluşturun
 
 Eğer devasa bir HTML dosyası için **resource handling options** oluşturmanız gerekiyorsa, bu kılavuz size bunları nasıl ayarlayacağınızı ve ardından **large HTML page** içeriğini güvenli bir şekilde nasıl **load** edeceğinizi tam olarak gösterir. Büyük sayfalar genellikle derin iç içe geçmiş script'ler, görseller veya harici kaynaklar içerir ve bu da bir ayrıştırıcının sonsuz döngüye girmesine neden olabilir. Otomatik yükleme derinliğini sınırlayarak bellek kullanımını öngörülebilir tutar ve zaman aşımını önlersiniz.
@@ -187,8 +183,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,9 @@ schemas:
   - answer: Yes—just feed each URL into `requests.get(url, stream=True)` and write
       the content to a file. Remember to handle relative URLs with `urljoin`.
     question: Can I fetch the icons automatically?
-  - answer: 'Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
+  - answer: Absolutely. Replace the file‑reading step with `requests.get(page_url).text`
       and pass the HTML string to BeautifulSoup. Just be mindful of robots.txt and
-      rate limits. --- ## Wrap‑Up We’ve covered **how to extract icons** from any
-      static HTML using Python, from reading the file to printing out each f'
+      rate limits.
     question: Does this work on remote pages?
   type: FAQPage
 tags:
@@ -44,10 +43,6 @@ tags:
 title: Jak extrahovat ikony z HTML pomocí Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-extract-icons-from-html-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak extrahovat ikony z HTML pomocí Pythonu – Kompletní průvodce
 
@@ -64,8 +59,6 @@ V tomto tutoriálu si projdeme načtení HTML souboru v Pythonu, parsování HTM
 - Shromáždit a vypsat všechny nalezené **favicon URLs**  
 
 Nejsou potřeba žádné externí služby – jen standardní knihovna a populární balíček **BeautifulSoup**.
-
-![Snímek obrazovky ukazující Python skript extrahující ikony – jak extrahovat ikony](https://example.com/images/extract-icons-python.png "jak extrahovat ikony")
 
 *Text alternativy obrázku: "jak extrahovat ikony pomocí Python skriptu"*
 
@@ -246,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dotazovat HTML v Javě – Kompletní tutoriál](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Jak upravit strom HTML dokumentu v Aspose.HTML pro Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Uložit HTML dokument do souboru v Aspose.HTML pro Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

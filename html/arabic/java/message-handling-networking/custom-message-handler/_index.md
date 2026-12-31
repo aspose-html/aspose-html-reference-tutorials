@@ -57,10 +57,6 @@ url: /ar/java/message-handling-networking/custom-message-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة معالج مخصص java مع Aspose.HTML
 
 ## مقدمة
@@ -170,18 +166,12 @@ HTMLDocument document = new HTMLDocument(documentPath, configuration);
 
 ---
 
-**Last Updated:** 2026-06-29  
-**Tested With:** Aspose.HTML for Java 23.10 (latest at time of writing)  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-29  
+**تم الاختبار مع:** Aspose.HTML for Java 23.10 (latest at time of writing)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [تحميل HTML باستخدام URL في .NET مع Aspose.HTML](/html/net/html-document-manipulation/load-html-using-url/)
 - [تهيئة البيئة في .NET مع Aspose.HTML](/html/net/advanced-features/environment-configuration/)
 - [إنشاء مزود تدفق في .NET مع Aspose.HTML](/html/net/advanced-features/create-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

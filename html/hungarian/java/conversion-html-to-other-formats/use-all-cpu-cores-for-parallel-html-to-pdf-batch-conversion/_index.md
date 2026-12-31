@@ -28,10 +28,6 @@ title: Az összes CPU-mag használata párhuzamos HTML‑PDF kötegelt konverzi�
 url: /hu/java/conversion-html-to-other-formats/use-all-cpu-cores-for-parallel-html-to-pdf-batch-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes CPU mag használata párhuzamos HTML‑to‑PDF kötegelt átalakításhoz
 
 Valaha is elgondolkodtál, hogyan lehet villámgyorsan HTML‑t PDF‑re konvertálni anélkül, hogy saját szálkezelőt írnál? A trükk, hogy **az összes CPU magot** használjuk, amelyet a géped kínál. Ebben az útmutatóban végigvezetünk a több HTML‑fájl párhuzamos PDF‑re konvertálásán az Aspose.HTML for Java segítségével. A végére egy kész‑a‑futtatni programot kapsz, amely kötegelt módon konvertálja a HTML‑fájlokat, miközben teljes mértékben kiaknázza a hardvert.
@@ -183,8 +179,3 @@ Most már van egy kompakt Java programod, amely **kötegelt módon konvertálja 
 Ha bármilyen problémába ütköztél, hagyj megjegyzést alább. Boldog konvertálást!
 
 ![Diagram illustrating parallel batch conversion that uses all CPU cores](use-all-cpu-cores-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Rendu HTML en PNG en C# – Guide complet étape par étape
 url: /fr/net/generate-jpg-and-png-images/render-html-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre du HTML en PNG en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **render HTML to PNG** mais vous ne saviez pas quelle bibliothèque choisir ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils veulent générer des miniatures, des aperçus d'e‑mail ou des PDF à partir d'une page web en direct. Bonne nouvelle ? Avec Aspose.HTML, vous pouvez convertir une page web en image en quelques lignes seulement, et vous bénéficiez d'un contrôle fin sur la couleur d'arrière‑plan, les dimensions de l'image et le rendu du texte.
@@ -151,8 +147,6 @@ using (var renderer = new ImageRenderer(htmlDoc, renderingOptions))
 
 Après avoir exécuté le programme, ouvrez `output/page.png`. Vous devriez voir un aperçu fidèle de `https://example.com` en 1024 × 768 pixels, avec un arrière‑plan blanc uni. Si l'image apparaît floue, augmentez les dimensions ou activez un DPI plus élevé via `renderingOptions.DpiX`/`DpiY`.
 
-![exemple de rendu HTML en PNG](https://via.placeholder.com/1024x768.png?text=Render+HTML+to+PNG "sortie du rendu HTML en PNG")
-
 *Texte alternatif : sortie du rendu HTML en PNG*
 
 ## Problèmes courants & astuces professionnelles
@@ -181,8 +175,3 @@ Vous avez maintenant une recette solide, prête pour la production, pour **rende
 Essayez‑le : modifiez les dimensions, testez une URL différente, ou générez un JPEG à la place. Le même schéma fonctionne pour les PDF, SVG ou même les TIFF multi‑pages — il suffit d'échanger la classe du renderer.
 
 Si vous rencontrez des problèmes ou souhaitez explorer des scénarios avancés comme l'exécution JavaScript sans tête, consultez la documentation officielle d'Aspose ou laissez un commentaire ci‑dessous. Bon rendu !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

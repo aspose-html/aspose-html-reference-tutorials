@@ -67,10 +67,6 @@ title: Carica stringa HTML in C# – guida completa con gestore personalizzato
 url: /it/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricare una stringa HTML in C# – guida completa con gestore personalizzato
 
 Se hai bisogno di **caricare una stringa html** in un'applicazione C#, questo tutorial ti mostra esattamente come farlo e come **creare un gestore personalizzato** per la gestione delle risorse. Imparerai anche **come salvare htmldocument** usando **la gestione personalizzata delle risorse** in modo che ogni immagine, file CSS o script venga scritto esattamente dove desideri.
@@ -326,8 +322,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Creare HTML da stringa in C# – Guida al gestore di risorse personalizzato](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Come comprimere HTML in C# – Salva HTML in Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

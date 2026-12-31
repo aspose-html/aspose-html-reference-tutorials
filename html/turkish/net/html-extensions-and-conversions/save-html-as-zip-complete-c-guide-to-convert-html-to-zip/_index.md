@@ -24,10 +24,6 @@ title: HTML'yi ZIP olarak kaydet – HTML'yi ZIP'e Dönüştürmek için Tam C# 
 url: /tr/net/html-extensions-and-conversions/save-html-as-zip-complete-c-guide-to-convert-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP olarak Kaydet – HTML'yi ZIP'e Dönüştürmek için Tam C# Kılavuzu
 
 Ever needed to **save HTML as ZIP** but weren’t sure which API calls to chain together? You’re not alone. Many developers hit a wall when they want to bundle an HTML page together with its CSS, images, and fonts into a single archive—especially when they want the whole thing to stay in memory until they decide what to do with it.  
@@ -240,10 +236,3 @@ We’ve just shown how to **save HTML as ZIP** using Aspose.HTML, a **custom res
 Feel free to experiment: swap `MemoryStream` for a cloud storage stream, add password protection, or batch‑process dozens of pages in parallel. The core pattern—load, handle, configure, save—remains the same, making this a reusable building block for any .NET solution that needs to **render HTML to ZIP** or **create ZIP from HTML**.
 
 Got more questions about custom resource handling or other Aspose.HTML features? Drop a comment below, and happy coding!  
-
-![HTML kaynağından bellek içi ZIP arşivine akışın diyagramı](placeholder.png "HTML'yi ZIP olarak kaydet örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Benutzerdefinierter Ressourcen‑Handler in C# – Webseite zu Bild rende
 url: /de/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzdefinierter Ressourcen‑Handler in C# – Webseite als Bild rendern
 
 Haben Sie sich jemals gefragt, wie Sie mit einem **custom resource handler** zu einem perfekten Screenshot jeder Seite kommen? Sie sind nicht der Einzige. Das programmgesteuerte Erfassen eines Webseiten‑Screenshots kann sich anfühlen, als würde man einem sich bewegenden Ziel nachjagen, besonders wenn Sie die Bilder und Schriftarten genau dort speichern müssen, wo Sie sie haben wollen.
@@ -74,8 +70,6 @@ In diesem Leitfaden zeigen wir, wie man einen **custom resource handler** in C# 
 - Ein Ausgabeverzeichnis, in das der Renderer Dateien ablegen kann (gerne manuell erstellen oder vom Code anlegen lassen)
 
 Das war's. Keine zusätzlichen Dienste, keine Headless‑Browser, nur reiner .NET‑Code.
-
-![Custom resource handler saving rendered resources](https://example.com/assets/custom-resource-handler.png "custom resource handler")
 
 ## Schritt 1: Einen **Custom Resource Handler** erstellen
 
@@ -243,8 +237,3 @@ Hinterlassen Sie gerne einen Kommentar, wenn Sie auf ein Problem stoßen oder ei
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

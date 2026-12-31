@@ -22,10 +22,6 @@ title: How to Zip HTML in C# – Custom Resource Handler Tutorial
 url: /net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Zip HTML in C# – Custom Resource Handler Tutorial
 
 Ever wondered **how to zip HTML** directly from your .NET app without touching the file system? You’re not alone. Many developers need to package an HTML document together with its resources—images, CSS, scripts—into a single ZIP file for easy transport or storage.  
@@ -232,8 +228,3 @@ You now have a solid, **how to zip HTML** recipe that leverages a **custom resou
 Ready for the next step? Try extending the handler to compress the output further with `System.IO.Compression.GZipStream`, or integrate it into an ASP.NET Core controller that returns the ZIP directly to the browser. The sky’s the limit, and now you’ve got the foundation to build on.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

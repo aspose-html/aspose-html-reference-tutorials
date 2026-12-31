@@ -22,10 +22,6 @@ title: Jak získat CSS v Javě – pomocí querySelector a vypočteného stylu
 url: /cs/java/css-html-form-editing/how-to-get-css-in-java-using-queryselector-and-computed-styl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat CSS v Javě – pomocí querySelector a Computed Style
 
 Už jste se někdy zamýšleli **jak získat CSS** z HTML uzlu při psaní Java kódu? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují skutečný vykreslený styl – například finální `color` elementu `<p>`, který má několik kaskádových pravidel. Dobrá zpráva? S Aspose.HTML můžete dotazovat DOM, požádat engine o *computed* styl a získat přesně to, co potřebujete.
@@ -200,8 +196,3 @@ Aspose.HTML usiluje o standardně kompatibilní vykreslování, přesto se mohou
 Probrali jsme **jak získat CSS** v Javě pomocí Aspose.HTML, ukázali kompletní workflow **query selector java**, a ukázali, jak **získat computed style** a přečíst libovolnou vlastnost. S tímto vzorem se extrakce CSS z HTML stane hračkou – už žádné hádání, které pravidlo vyhrává v kaskádě.
 
 Vyzkoušejte to, upravte selektor, vytáhněte jiné vlastnosti a rychle pochopíte, proč je tento přístup preferovaným řešením pro server‑side kontrolu stylů. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

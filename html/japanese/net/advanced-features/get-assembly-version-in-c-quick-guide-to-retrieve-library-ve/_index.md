@@ -20,10 +20,6 @@ title: C#でアセンブリ バージョンを取得 – ライブラリ バー�
 url: /ja/net/advanced-features/get-assembly-version-in-c-quick-guide-to-retrieve-library-ve/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でアセンブリ バージョンを取得する – クイック ガイド
 
 サードパーティ DLL の **アセンブリ バージョンを取得** したいけど、どこから手を付ければいいか分からないこと、ありませんか？ 同じ壁にぶつかる開発者は多いです。幸い .NET には余計なパッケージを導入せずに **バージョン取得方法** を提供するシンプルなリフレクション API が用意されています。
@@ -225,8 +221,6 @@ Console.WriteLine($"File version: {fileVer ?? "N/A"}");
 
 ![Diagram showing steps to get assembly version in C#](/images/get-assembly-version-diagram.png){: .align-center alt="Get assembly version workflow"}
 
-*画像の alt テキストには主要キーワードが含まれており、SEO 要件を満たしています。*
-
 ---
 
 ## まとめ
@@ -236,8 +230,3 @@ C# で **アセンブリ バージョンを取得** する方法を、既知の�
 このコードスニペットを活用すれば、Aspose.HTML はもちろん、Newtonsoft.Json や自作プラグインなど、あらゆる .NET ライブラリに対して **バージョン取得方法** を即座に答えられるようになります。次のステップとして、アプリ起動時にバージョンをログに記録したり、ロードされたすべてのアセンブリとそのバージョンを一覧表示する診断ページを作成してみてください。サポートチケットやコンプライアンス監査にも役立ちます。
 
 Happy coding, and remember: a quick reflection call is often all you need to **retrieve library version** and keep your software transparent. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

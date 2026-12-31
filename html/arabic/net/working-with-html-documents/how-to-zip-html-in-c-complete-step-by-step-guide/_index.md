@@ -23,10 +23,6 @@ title: كيفية ضغط ملفات HTML في C# – دليل خطوة بخطو�
 url: /ar/net/working-with-html-documents/how-to-zip-html-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضغط html في C# – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **how to zip html** ملفات بحيث يمكنك شحن صفحة مع ملفات CSS والصور والسكربتات كحزمة واحدة؟ لست وحدك. في العديد من سيناريوهات نشر الويب تريد حزمة محمولة يمكن لزميلك وضعها في مجلد وفتحها فورًا. الخبر السار هو أنه ببضع أسطر من C# ومكتبة Aspose.HTML يمكنك **save html with css**، تضمين الصور، و**create zip archive c#** دون أي مجلدات مؤقتة.
@@ -262,8 +258,3 @@ class Program
 إذا وجدت هذا الدليل مفيدًا، شاركه، اترك تعليقًا بتعديلاتك الخاصة، أو استكشف وثائق Aspose.HTML لمزيد من السيناريوهات المتقدمة مثل تحويل PDF أو تحويل HTML إلى صورة. برمجة سعيدة!
 
 ![كيفية ضغط html](/images/how-to-zip-html.png){: .center-image alt="رسم توضيحي لكيفية ضغط html"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

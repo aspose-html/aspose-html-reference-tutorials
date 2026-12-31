@@ -33,10 +33,6 @@ title: Python에서 aspose.html 라이선스 경로 설정 – 완전 가이드
 url: /ko/python/general/set-license-path-aspose-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 라이선스 경로 aspose.html 설정 – 완전 가이드
 
 Python 프로젝트에 **set license path aspose.html** 을 설정해야 한다면, 이 가이드는 Aspose.HTML 라이선스 파일을 로드하는 정확한 방법을 보여줍니다. 평가 모드 제한을 피하고 **Aspose.HTML Python** SDK의 전체 기능을 사용할 수 있게 됩니다.
@@ -61,7 +57,7 @@ Python 프로젝트에 **set license path aspose.html** 을 설정해야 한다�
 SDK는 PyPI를 통해 배포됩니다. 터미널이나 명령 프롬프트에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 이 명령은 `License` 클래스를 포함하는 최신 **Aspose HTML SDK** 버전을 가져옵니다.
@@ -183,17 +179,10 @@ License applied successfully – Aspose.HTML is fully functional.
 
 ![set license path aspose.html 예제 다이어그램](license_path_diagram.png)
 
-
 ## 다음에 배워야 할 내용은 무엇인가요?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.HTML을 사용한 .NET에서 Metered License 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose.HTML을 사용하여 .NET에서 Metered License 적용](/html/korean/net/licensing-and-initialization/apply-metered-license/)
 - [Använd Metered License i .NET med Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

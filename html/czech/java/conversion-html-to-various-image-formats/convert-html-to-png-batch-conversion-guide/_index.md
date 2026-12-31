@@ -65,11 +65,6 @@ title: Převod html na png – Průvodce hromadným převodem
 url: /cs/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod html na png – Průvodce hromadným převodem
 
 Už jste někdy potřebovali **convert html to png**, ale měli jste jen pár souborů po ruce? Nejste v tom sami – vývojáři často čelí stejnému dilematu při tvorbě miniatur, náhledů e‑mailů nebo automatizovaných reportů. Dobrou zprávou je, že s několika řádky Javy a knihovnou Aspose.HTML můžete **save html as png** hromadně, bez nutnosti ručního klikání.
@@ -77,8 +72,6 @@ Už jste někdy potřebovali **convert html to png**, ale měli jste jen pár so
 V tomto tutoriálu vás provedeme kompletním, připraveným řešením, které **how to batch convert** desítky stránek během několika sekund. Na konci budete vědět, jak **convert multiple html files**, kam se PNG soubory ukládají a co upravit, pokud vaše stránky obsahují externí zdroje. Žádné zbytečnosti, jen praktické kroky, které můžete zkopírovat a vložit do svého projektu.
 
 ---
-
-![Diagram zobrazující tok z HTML složky → Java dávkový konvertér → PNG výstupní složka (convert html to png)](https://example.com/convert-html-to-png-flow.png "tok převodu html na png")
 
 *Image alt text: diagram illustrating how to convert html to png using a Java batch process.*
 
@@ -288,20 +281,12 @@ Pokud jste narazili na nějaké potíže nebo máte nápady na další vylepšen
 
 ---
 
-**Last updated:** 2026-09-19  
-**Tested with:** Aspose.HTML 23.9 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-19  
+**Testováno s:** Aspose.HTML 23.9 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Průvodce hromadným převodem Html na Png](/html/java/conversion-html-to-various-image-formats/convert-html-to-png-batch-conversion-guide/)
 - [Kompletní Java průvodce převodem Html na Webp s Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Průvodce převodem Html na Pdf v Javě s paralelním fixním thread poolem](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

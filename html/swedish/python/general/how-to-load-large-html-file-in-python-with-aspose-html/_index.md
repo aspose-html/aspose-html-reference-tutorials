@@ -58,10 +58,6 @@ title: Hur man laddar en stor HTML‑fil i Python med Aspose.HTML
 url: /sv/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man laddar en stor HTML-fil i Python med Aspose.HTML
 
 Om du behöver **load large HTML file** i Python, ger Aspose.HTML dig ett snabbt, minnes‑effektivt sätt att analysera och bearbeta dokumentet. Denna handledning visar hela arbetsflödet, från att installera SDK:n till att konfigurera resurshantering så att du vet **how to set max depth** för säker parsning.
@@ -89,7 +85,7 @@ Stegen nedan fungerar med Python 3.9+ på Windows, macOS eller Linux. Inga ytt
 Öppna en terminal och kör:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paketet innehåller klassen `HTMLDocument` och typen `ResourceHandlingOptions` som behövs för **load html document python**‑skript.
@@ -233,7 +229,7 @@ Du bör se titeln och ett utdrag av HTML‑källan skrivet till konsolen, vilket
 | **Out‑of‑memory errors** när HTML-filen överstiger flera hundra megabyte | Aspose.HTML laddar hela DOM‑trädet i minnet | Använd `max_handling_depth` för att stoppa djup resurshämtning, och överväg att strömma stora tillgångar separat |
 | **Missing external images or CSS** | Djupgränsen är för låg, så resurser ignoreras | Öka `max_handling_depth` till `2` eller `3` om du behöver dessa resurser |
 | **Incorrect file path** | Relativa sökvägar löses mot den aktuella arbetskatalogen | Använd absoluta sökvägar eller `os.path.abspath` för att normalisera |
-| **Unsupported HTML5 features** | Äldre Aspose.HTML-versioner kanske inte fullt stödjer de senaste specifikationerna | Uppgradera till den senaste SDK:n (`pip install --upgrade aspose-html`) |
+| **Unsupported HTML5 features** | Äldre Aspose.HTML-versioner kanske inte fullt stödjer de senaste specifikationerna | Uppgradera till den senaste SDK:n (`pip install --upgrade aspose-html-net`) |
 
 **Pro‑tips:** När du bearbetar många stora filer i ett batch‑läge, återanvänd en enda `ResourceHandlingOptions`‑instans för att undvika upprepade allokeringar.
 
@@ -267,8 +263,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [How to Set Timeout – Manage Network Timeout in Aspose.HTML for Java](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

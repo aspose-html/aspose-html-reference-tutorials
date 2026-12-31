@@ -49,10 +49,6 @@ title: 如何使用 HTML 和 Handlebars 从数据生成表格
 url: /zh/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 HTML 和 Handlebars 从数据生成表格
 
 如果您需要在网页中**从数据生成表格**，本教程将为您详细演示。通过一个简单的 Handlebars 循环，您可以**从 JSON 填充表格**，创建**重复表格行**，并最终得到一个完整的**动态 HTML 表格**，只要源数据变化，它就会自动更新。
@@ -372,8 +368,3 @@ fetch('/api/persons')
 - [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
 - [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

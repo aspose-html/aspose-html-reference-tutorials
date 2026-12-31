@@ -23,10 +23,6 @@ title: Como Compactar HTML com Aspose.HTML – Guia Passo a Passo
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML com Aspose.HTML – Guia Passo a Passo
 
 Já se perguntou **como compactar arquivos HTML** sem precisar usar uma ferramenta de linha de comando ou escrever um monte de código boiler‑plate? Você não está sozinho. Muitos desenvolvedores precisam agrupar uma página HTML junto com suas imagens, CSS e scripts para enviá‑la como um único arquivo – pense em um pacote de página web portátil que você pode enviar por e‑mail ou armazenar na nuvem.
@@ -156,8 +152,6 @@ Quando este bloco terminar, `output.zip` conterá:
 - `sample.html` (o documento principal)  
 - Todas as imagens, arquivos CSS, JavaScript, etc. referenciados, preservando a hierarquia de pastas.
 
-![exemplo de como compactar html](https://example.com/placeholder.png "exemplo de como compactar html")
-
 *A imagem acima ilustra a estrutura de pastas dentro do ZIP gerado.*
 
 ---
@@ -201,8 +195,3 @@ Se algum recurso estiver faltando, verifique se o HTML original usa caminhos rel
 | **Nomes de arquivos Unicode quebram** | Caracteres não‑ASCII não são codificados corretamente. | Garanta que o projeto use UTF‑8 e defina `entry.NameEncoding = Encoding.UTF8`. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Edytuj SVG w Pythonie – Kompletny przewodnik po zmianie kolorów wypeł
 url: /pl/python/general/edit-svg-with-python-complete-guide-to-changing-fill-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edytuj SVG w Pythonie – Kompletny przewodnik po zmianie kolorów wypełnienia
 
 Czy kiedykolwiek potrzebowałeś edytować SVG w Pythonie, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy modyfikujesz kolor logo w ramach odświeżenia marki, czy generujesz ikony w locie, nauka **load SVG document python** i manipulowanie jego atrybutami to przydatna umiejętność. W tym tutorialu przeprowadzimy Cię przez krótki, praktyczny przykład, który pokaże, jak **change SVG fill programmatically** oraz **set SVG fill attribute** bez wychodzenia ze skryptu.
@@ -228,9 +224,6 @@ Co dalej? Spróbuj rozszerzyć funkcję o modyfikację kolorów obrysu, dodawani
 
 Śmiało eksperymentuj, dziel się wynikami lub zadawaj pytania w komentarzach. Szczęśliwego kodowania i ciesz się kolorowym światem programistycznej manipulacji SVG!
 
-![Edit SVG with Python example](https://example.com/placeholder-image.png "Edit SVG with Python example")
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -238,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [SVG-document renderen als PNG in .NET met Aspose.HTML](/html/dutch/net/rendering-html-documents/render-svg-doc-as-png/)
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/hindi/java/conversion-html-to-other-formats/convert-svg-to-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

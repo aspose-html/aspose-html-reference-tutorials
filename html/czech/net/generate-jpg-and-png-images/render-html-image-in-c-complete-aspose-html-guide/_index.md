@@ -24,10 +24,6 @@ title: Vykreslení HTML obrázku v C# – Kompletní průvodce Aspose.Html
 url: /cs/net/generate-jpg-and-png-images/render-html-image-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML Image in C# – Complete Aspose.Html Guide
 
 Už jste někdy potřebovali **renderovat HTML obrázek** z útržku značkovacího jazyka, ale nebyli jste si jisti, kterou API použít? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží převést dynamické HTML na PNG nebo JPEG za běhu. Dobrá zpráva? Aspose.Html to dělá hračkou a můžete dokonce připojit vlastní handler, který určuje, kam se zdroje ukládají.
@@ -257,10 +253,3 @@ Ukázali jsme vám, jak **renderovat HTML obrázek** v C# pomocí Aspose.Html, p
 Jste připraveni na další výzvu? Zkuste změnit `ImageSaveOptions` na JPEG pro menší soubory, nebo prozkoumejte `PdfRendererSettings` pro vložení písem pro PDF/A kompatibilitu. Můžete také připojit `MyHandler` k webovému API endpointu, který bude na požádání vracet obrázky — ideální pro služby s miniaturami nebo e‑mailové renderovací pipeline.
 
 Pokud narazíte na problém nebo máte nápady na další vylepšení, neváhejte zanechat komentář. Šťastné kódování a užívejte si převod HTML na pixely! 
-
-![Diagram showing render html image workflow](placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

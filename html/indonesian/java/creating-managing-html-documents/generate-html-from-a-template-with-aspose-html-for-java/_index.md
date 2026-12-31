@@ -36,10 +36,6 @@ title: Buat HTML dari templat dengan Aspose.HTML untuk Java
 url: /id/java/creating-managing-html-documents/generate-html-from-a-template-with-aspose-html-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan HTML dari template dengan Aspose.HTML untuk Java
 
 Jika Anda perlu **menghasilkan HTML dari sebuah template** dalam aplikasi Java, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara **mengonversi template ke HTML** dengan memuat data XML atau JSON, mengisi placeholder, dan menyimpan file akhir—semua dengan Aspose.HTML untuk Java.
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat Dokumen HTML Baru menggunakan Aspose.HTML untuk Java](/html/english/java/creating-managing-html-documents/generate-new-html-documents/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Cara Mengonversi HTML ke JPEG Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

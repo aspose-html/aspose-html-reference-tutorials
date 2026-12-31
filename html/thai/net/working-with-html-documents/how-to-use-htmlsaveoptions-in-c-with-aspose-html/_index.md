@@ -58,10 +58,6 @@ title: วิธีใช้ HtmlSaveOptions ใน C# กับ Aspose.HTML
 url: /th/net/working-with-html-documents/how-to-use-htmlsaveoptions-in-c-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ HtmlSaveOptions ใน C# กับ Aspose.HTML
 
 หากคุณต้องการควบคุมวิธีที่ Aspose.HTML บันทึกเอกสาร HTML, **การเรียนรู้วิธีใช้ HtmlSaveOptions เป็นสิ่งสำคัญ**. บทแนะนำนี้จะแสดงขั้นตอนโดยละเอียดว่าต้องใช้ HtmlSaveOptions เพื่อเปิดใช้งานสไตล์ฟอนต์เว็บแบบหนาและเอียงขณะบันทึกเอกสารอย่างไร.
@@ -296,7 +292,6 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
@@ -304,8 +299,3 @@ HTML saved successfully to 'YOUR_DIRECTORY/output.html'.
 - [วิธีบันทึก HTML ด้วย Aspose.Html – คู่มือ C# ฉบับสมบูรณ์](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [วิธีใช้ Aspose เพื่อแปลง HTML เป็น PNG ใน C#](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-in-c/)
 - [วิธีใช้ Aspose เพื่อแปลง HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

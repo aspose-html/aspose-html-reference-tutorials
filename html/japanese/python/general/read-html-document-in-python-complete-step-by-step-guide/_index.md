@@ -33,10 +33,6 @@ title: PythonでHTMLドキュメントを読む – 完全ステップバイス�
 url: /ja/python/general/read-html-document-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLドキュメントを読む – 完全ステップバイステップガイド
 
 Pythonで**HTMLドキュメントを読む**必要がある場合、このチュートリアルではその手順を正確に示します。HTMLファイルをPythonでパースしたり、WebサイトからHTMLを取得したり、データ抽出のためにPythonでHTMLをロードしたりしたい場合でも、以下のソリューションはすべての一般的なシナリオをカバーしています。
@@ -263,8 +259,3 @@ python example.py
 - [Aspose.HTML for JavaでファイルからHTMLドキュメントをロードする](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Aspose.HTML for JavaでHTMLドキュメントツリーを編集する](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Aspose.HTML for JavaでHTMLドキュメントをファイルに保存する](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Włącz wykonywanie skryptów w Javie – Kompletny przewodnik Aspose.HTM
 url: /pl/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włączanie wykonywania skryptów w Javie – Kompletny przewodnik Aspose.HTML
 
 Zastanawiałeś się kiedyś, jak **włączyć wykonywanie skryptów** podczas przetwarzania pliku HTML w Javie? Być może tworzysz renderowanie po stronie serwera lub po prostu potrzebujesz wyodrębnić wartości generowane przez JavaScript w czasie działania. W tym samouczku zobaczysz dokładnie, jak włączyć wykonywanie skryptów, **ustawić limit czasu skryptu** i pobrać obliczony kolor tła z dynamicznego elementu — wszystko przy użyciu Aspose.HTML.
@@ -210,8 +206,3 @@ Miłego kodowania i nie zapomnij eksperymentować z ustawieniami limitu czasu or
 ---
 
 ![Zrzut ekranu pokazujący włączenie wykonywania skryptów w Aspose.HTML](/images/enable-script-execution.png "Przykład włączenia wykonywania skryptów w Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

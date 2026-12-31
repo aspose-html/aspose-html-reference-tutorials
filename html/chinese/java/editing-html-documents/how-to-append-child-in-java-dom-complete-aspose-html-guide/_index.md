@@ -23,10 +23,6 @@ title: 在 Java DOM 中如何追加子节点 – 完整的 Aspose.HTML 指南
 url: /zh/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java DOM 中追加子节点 – 完整 Aspose.HTML 指南
 
 有没有想过 **how to append child** 节点到 HTML 文档中使用 Java？也许你曾盯着一个静态页面，心想，“我需要注入一个全新的 `<div>`，而不必重写整个文件”。其实你并不孤单。在本教程中，我们将演示一个真实场景，**add div element**，使用 **set inner html** 修改其内容，**set element class** 为其设置类名，甚至在不再需要时 **remove element by id**。
@@ -166,8 +162,6 @@ public class DomManipulationTutorial {
 
 ## 可视化概览
 
-![如何追加子节点示例](https://example.com/append-child-diagram.png "展示新 div 如何追加到 body 并替换旧元素的示意图"){: alt="如何追加子节点示例"}
-
 上图将每段代码映射到生成的 DOM 树，帮助你直观看出节点的插入、替换或删除位置。
 
 ## 常见问题与边缘情况
@@ -208,8 +202,3 @@ public class DomManipulationTutorial {
 ---
 
 祝编码愉快！如遇到问题，欢迎留言讨论，或分享你在项目中对示例的自定义实现。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

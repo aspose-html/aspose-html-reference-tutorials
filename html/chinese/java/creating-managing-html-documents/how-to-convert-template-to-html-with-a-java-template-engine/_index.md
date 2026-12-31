@@ -44,10 +44,6 @@ title: 如何使用 Java 模板引擎将模板转换为 HTML
 url: /zh/java/creating-managing-html-documents/how-to-convert-template-to-html-with-a-java-template-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 模板引擎将模板转换为 HTML
 
 如果您需要 **将模板转换为** 可直接提供的 HTML 页面，本指南提供完整的解决方案。您将看到如何 **从模板生成 HTML**，以及如何使用 **foreach 循环**，并通过一个 **Java 模板引擎示例** 来处理 XML 或 JSON 数据源。
@@ -331,7 +327,7 @@ class Template {
     public static void convertTemplate(String templatePath,
                                        TemplateData data,
                                        Template
-
+```
 
 ## 接下来应该学习什么？
 
@@ -340,8 +336,3 @@ class Template {
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Convert HTML to String using Aspose.HTML for Java](/html/english/java/editing-html-documents/manage-inner-outer-html-properties/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

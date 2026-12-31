@@ -15,10 +15,6 @@ url: /ar/java/configuring-environment/setup-network-service/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف HTML Java وإعداد خدمة الشبكة (Aspose.HTML)
 
 ## مقدمة
@@ -147,10 +143,3 @@ if (configuration != null) {
 **آخر تحديث:** 2026-04-23  
 **تم الاختبار مع:** Aspose.HTML for Java 24.12 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

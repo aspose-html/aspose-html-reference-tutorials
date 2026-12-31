@@ -63,10 +63,6 @@ title: Cómo crear PDF a partir de una plantilla en Java con Aspose.HTML
 url: /es/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear PDF a partir de una plantilla en Java con Aspose.HTML
 
 Si necesitas **crear PDF a partir de una plantilla** de forma rápida y fiable, estás en el lugar correcto. En muchos escenarios empresariales los desarrolladores deben convertir páginas HTML dinámicas en documentos PDF a gran escala, y hacerlo sin una canalización bien diseñada puede convertirse en un cuello de botella de rendimiento. Este tutorial te muestra cómo generar PDF a partir de HTML usando Aspose.HTML para Java, aprovechar un pool de documentos reutilizable y ejecutar conversiones a través de un pool de hilos fijo para obtener el máximo rendimiento. Al final de la guía tendrás un ejemplo de código completo y listo para producción que puedes incorporar a cualquier servicio Java.
@@ -277,20 +273,12 @@ Este patrón escala desde utilidades simples de línea de comandos hasta servici
 
 ---
 
-**Last Updated:** 2026-09-19  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-09-19  
+**Probado con:** Aspose.HTML for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Crear PDF a partir de HTML – Configurar hoja de estilo de usuario en Aspose.HTML para Java](/html/java/configuring-environment/set-user-style-sheet/)
 - [Crear pool de hilos fijo para conversión paralela de HTML a PDF](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Ajustar tamaño de página PDF con Aspose.HTML para Java](/html/java/advanced-usage/adjust-pdf-page-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

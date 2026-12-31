@@ -16,10 +16,6 @@ url: /hu/java/converting-html-to-various-image-formats/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG létrehozása HTML-ből és HTML konvertálása BMP, GIF, JPG formátumokra
 
 Ha **PNG-t szeretne létrehozni HTML-ből** vagy más raszteres képeket, például BMP, GIF vagy JPG formátumban generálni, jó helyen jár. Ez az útmutató végigvezet a HTML dokumentumok magas minőségű képfájlokká konvertálásán az Aspose.HTML for Java segítségével, elmagyarázva, miért érdemes ezt megtenni, mire van szükség előzetesen, és hogyan hajtható végre minden konverziós lépés lépésről lépésre.
@@ -98,10 +94,3 @@ A: Örökös licenc opcionális támogatási szerződéssel. Ingyenes ideiglenes
 **Szerző:** Aspose  
 ### [HTML képpé konvertálási oktatóanyag – HTML fájlok PNG és JPEG formátumba Java-val](./html-to-image-tutorial-convert-html-files-to-png-jpeg-with-j/)
 Tanulja meg, hogyan konvertálhat HTML fájlokat PNG és JPEG képekké Java segítségével az Aspose.HTML for Java használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

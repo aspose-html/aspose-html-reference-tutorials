@@ -58,10 +58,6 @@ url: /cs/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-pdf-save-option
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní velikost stránky PDF: Specifikace možností uložení PDF pro převod EPUB na PDF
 
 ## Úvod
@@ -207,10 +203,3 @@ A: Odpovědi na otázky a podporu najdete na [fóru Aspose.HTML](https://forum.a
 - [Upravit velikost stránky PDF pomocí Aspose.HTML for Java](/html/java/advanced-usage/adjust-pdf-page-size/)
 - [Jak převést EPUB na PDF pomocí Java – s využitím Aspose.HTML](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Převod EPUB na PDF a obrázky s Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

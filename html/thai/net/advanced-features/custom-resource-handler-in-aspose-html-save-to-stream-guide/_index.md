@@ -23,10 +23,6 @@ title: ตัวจัดการทรัพยากรแบบกำหน�
 url: /th/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวจัดการทรัพยากรแบบกำหนดเอง – จับผลลัพธ์ HTML ด้วย Aspose HTML
 
 เคยต้องการ **custom resource handler** เพื่อตรวจจับทุกไฟล์ที่ Aspose HTML เขียนระหว่างการแปลงหรือไม่? บางทีคุณอาจต้องการส่งต่อ HTML, รูปภาพ หรือ CSS ไปยังหน่วยความจำโดยตรงแทนดิสก์ นี่เป็นสถานการณ์ที่พบได้บ่อยเมื่อคุณกำลังสร้างเว็บ‑เซอร์วิสที่ต้องไม่มีสถานะหรือเมื่อคุณเพียงต้องการ **save HTML to stream** เพื่อประมวลผลต่อในภายหลัง.
@@ -263,8 +259,3 @@ class SaveToStreamTutorial
 - **Streaming directly to an HTTP response** ใน ASP.NET Core เพื่อดาวน์โหลดทันที.
 
 ลองทำดู แล้วคุณจะเห็นว่าตัว **custom resource handler** ที่ปรับแต่งได้มีพลังแค่ไหนในสถานการณ์จริง. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ja/java/conversion-html-to-various-image-formats/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML をさまざまな画像フォーマットに変換するチュートリアル
 
 HTML を **GIF に変換** したり、BMP、JPEG、PNG、TIFF などの他の画像フォーマットに変換したりしたいですか？ **Aspose.HTML for Java** を使用すれば、数行のコードで HTML ドキュメントを高品質な画像に変換できます。このチュートリアルでは、全工程を解説し、各フォーマットが必要になる理由を説明し、プロジェクトにコピーできる実用的な例を示します。
@@ -241,10 +237,3 @@ Aspose.HTML for Java を使用して HTML を画像にレンダリングする�
 
 ### [Aspose を使用して Java で SVG を PNG に変換する方法](./how-to-convert-svg-to-png-in-java-using-aspose/)
 Aspose HTML を使用して Java で SVG を PNG に変換します。SVG を PNG としてエクスポートし、SVG を PNG として保存し、数行で変換を処理する方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

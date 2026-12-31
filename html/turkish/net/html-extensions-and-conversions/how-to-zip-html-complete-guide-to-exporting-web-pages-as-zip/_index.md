@@ -57,10 +57,6 @@ title: HTML'yi Zip'lemek Nasıl – Web Sayfalarını ZIP Olarak Dışa Aktarmak
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi Zipleme – Web Sayfalarını ZIP Olarak Dışa Aktarma Tam Kılavuzu
 
 Hiç **HTML'yi ziplemenin** nasıl yapılacağını, her bir kaynağı manuel olarak indirmeden merak ettiniz mi? Tek değilsiniz. Bir web sayfasını uyumluluk için arşivlemeniz, çevrim dışı bir yedek oluşturmanız veya statik bir siteyi tek bir paket olarak dağıtmanız gerekse, “HTML'yi zipleme” iş akışını ustalaşmak size zaman ve baş ağrısı kazandırır.
@@ -270,14 +266,8 @@ Denemekten çekinmeyin, `ZipResourceHandler`'ı adlandırma kurallarınıza gör
 
 ![Diagram showing how to zip html process](/images/how-to-zip-html-diagram.png "how to zip html process diagram")
 
-
 ## İlgili Öğreticiler
 
 - [C#'ta HTML'yi Zipleme – HTML'yi Zip Olarak Kaydet](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML'yi ZIP Olarak Kaydet – Tam C# Öğreticisi](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [C#'ta HTML'yi ZIP'e Kaydet – Tam Bellek İçi Örnek](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

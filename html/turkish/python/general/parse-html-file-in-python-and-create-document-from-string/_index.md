@@ -54,10 +54,6 @@ title: Python ile HTML dosyasını ayrıştır ve dizeden belge oluştur
 url: /tr/python/general/parse-html-file-in-python-and-create-document-from-string/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da HTML dosyasını ayrıştır ve dizeden belge oluştur
 
 If you need to **parse HTML file in Python**, this guide shows you exactly how to read a local HTML file, load an HTML document from file, and also **create HTML document from string**. Whether you are scraping data, testing templates, or generating dynamic content, the steps below give you a complete, runnable solution.
@@ -267,7 +263,7 @@ def main():
     # Create from a raw string
     html_str = "<html><head><title>Hello</title></head><body><h1>Hello</h1></body></html>"
     string_doc = HTMLDocument(html
-
+```
 
 ## Sonraki Öğrenmeniz Gerekenler?
 
@@ -276,8 +272,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

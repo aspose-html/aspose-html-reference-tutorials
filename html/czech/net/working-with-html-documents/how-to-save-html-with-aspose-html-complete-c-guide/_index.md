@@ -23,10 +23,6 @@ title: Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce C#
 url: /cs/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit HTML pomocí Aspose.Html – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli **jak uložit HTML**, které načtete z webu, aniž byste zapisovali dočasný soubor na disk? Nejste v tom sami. Mnoho vývojářů potřebuje načíst stránku, upravit ji a poté ji buď streamovat zpět klientovi, nebo uložit do paměti. V tomto tutoriálu vás provedeme přesně tím – pomocí Aspose.Html **načíst HTML z URL**, převést URL na HTML, získat výsledek **jako řetězec** a, co je nejdůležitější, ukázat **jak vytvořit handler** pro vlastní správu zdrojů.
@@ -199,8 +195,3 @@ Jste připraveni na další krok? Zkuste nahradit `MemoryStream` za `FileStream`
 Pokud se vám tento průvodce líbil, dejte mu hvězdičku, sdílejte ho s kolegy nebo zanechte komentář s vašimi vlastními variantami. Šťastné kódování a užívejte si svobodu práce s HTML kompletně v paměti!  
 
 ![Jak uložit HTML](/images/how-to-save-html.png "jak uložit html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

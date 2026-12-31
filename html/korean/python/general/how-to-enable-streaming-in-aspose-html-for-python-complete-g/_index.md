@@ -28,10 +28,6 @@ title: Aspose HTML for Python에서 스트리밍을 활성화하는 방법 – �
 url: /ko/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML for Python에서 스트리밍 활성화 방법 – 완전 가이드
 
 대용량 HTML 파일을 Python에서 다룰 때 **스트리밍을 어떻게 활성화하는지** 궁금하셨나요? 실제 프로젝트에서는 무거운 페이지를 로드하거나 저장하려는 순간 메모리 한계에 부딪히게 되는데, 이때 스트리밍이 문제를 해결해 줍니다.  
@@ -41,19 +37,17 @@ url: /ko/python/general/how-to-enable-streaming-in-aspose-html-for-python-comple
 ## Prerequisites
 
 - Python 3.8+ (가능하면 최신 3.x 버전)  
-- `aspose.html` 패키지 설치 (`pip install aspose-html`)  
+- `aspose.html` 패키지 설치 (`pip install aspose-html-net`)  
 - 입력·출력 파일을 위한 적당한 디스크 공간  
 
 위 조건을 갖췄다면 바로 시작해 보세요.
-
-![스트리밍 워크플로우를 보여주는 다이어그램 – Aspose HTML Python 예제에서 스트리밍을 활성화하는 방법](https://example.com/placeholder.png "Aspose HTML Python 예제에서 스트리밍을 활성화하는 방법")
 
 ## Step 1: Install and Import Aspose.HTML
 
 코드를 실행하기 전에 라이브러리를 먼저 설치해야 합니다. 터미널을 열고 다음을 입력하세요:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 그 다음 사용할 클래스를 임포트합니다:
@@ -152,17 +146,10 @@ save_opts.resource_handling_options = resource_opts
 
 궁금한 점이 있나요? 댓글로 남겨 주세요. 즐거운 스트리밍 되세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

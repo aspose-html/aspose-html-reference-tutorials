@@ -22,12 +22,6 @@ title: 如何在 Java 中读取 CSS – 使用 Aspose.HTML 的完整指南
 url: /zh/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-with-aspose-html/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中读取 CSS – 使用 Aspose.HTML 的完整指南
 
 有没有想过在编写 Java 代码时 **how to read css** 从 HTML 文档中获取？你并不是唯一的。许多开发者在需要获取样式的实际渲染值——比如段落的精确颜色——而不是原始样式表文本时，常常碰壁。  
@@ -167,8 +161,6 @@ Computed color: rgb(255, 102, 0)
 
 ## 可视化概览
 
-![how to read css example showing the console output of computed color](placeholder-image.png){alt="how to read css 示例"}
-
 上面的截图展示了运行程序后的控制台输出，确认我们成功 **read css**，获取了 **computed color**，并将其打印出来。
 
 ## 结论
@@ -178,8 +170,3 @@ Computed color: rgb(255, 102, 0)
 准备好迎接下一个挑战了吗？尝试提取其他属性，如 `font-size`，或使用多个选择器构建完整的样式审计工具。你也可以将此方法与 PDF 生成、截图或自动化 UI 测试结合——任何需要 *实际* 渲染 CSS 的场景。  
 
 有疑问或不同的使用场景？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

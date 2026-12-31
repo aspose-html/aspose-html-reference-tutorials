@@ -32,10 +32,6 @@ title: Como analisar HTML em Python usando seletores CSS
 url: /pt/python/general/how-to-parse-html-in-python-using-css-selectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como analisar HTML em Python usando seletores CSS
 
 Se você precisa **how to parse html** em um script Python, este guia mostra exatamente isso. Você aprenderá como carregar um documento HTML, como usar a sintaxe de seletores para encontrar elementos e como extrair hyperlinks de html sem escrever um analisador personalizado.
@@ -216,8 +212,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como configurar o manuseio de recursos HTML em Python e carregar um documento HTML](/html/english/python/general/how-to-configure-html-resource-handling-in-python-and-load-a/)
 - [Como analisar HTML em Python – Guia completo](/html/english/python/general/how-to-parse-html-in-python-complete-guide/)
 - [Como carregar HTML em Python – Guia passo a passo](/html/english/python/general/how-to-load-html-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

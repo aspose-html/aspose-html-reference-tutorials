@@ -53,10 +53,6 @@ title: Crear PDF a partir de HTML en C# – Guía completa de programación
 url: /es/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF a partir de HTML en C# – Guía de Programación Completa
 
 ¿Alguna vez te has preguntado cómo **crear PDF a partir de HTML** sin luchar con una docena de herramientas de línea de comandos? No estás solo. La mayoría de los desarrolladores se topan con ese problema cuando necesitan convertir una página web dinámica en un informe imprimible, una factura o un folleto descargable.
@@ -229,8 +225,6 @@ En C# también puedes dividir el HTML en secciones y llamar a `AddPdfPages` repe
 
 Después de ejecutar el ejemplo, abre `output.pdf` con cualquier visor de PDF. Deberías ver una representación fiel de `input.html`—títulos, párrafos e imágenes (si las hay) todos distribuidos en páginas A4. El tamaño del archivo típicamente varía de 50 KB para texto plano a unos pocos cientos de kilobytes para páginas con muchas imágenes.
 
-![create pdf from html example output](https://example.com/assets/create-pdf-from-html.png "create pdf from html example output")
-
 *La captura de pantalla anterior muestra una página HTML simple convertida en un PDF limpio.*
 
 ## Recapitulación y siguientes pasos
@@ -242,8 +236,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear PDF a partir de HTML – Guía paso a paso en C#](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/)
 - [Convertir HTML a PDF en .NET con Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Crear documento HTML con texto con estilo y exportar a PDF – Guía completa](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

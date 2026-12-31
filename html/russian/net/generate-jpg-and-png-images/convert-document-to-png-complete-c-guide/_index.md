@@ -22,10 +22,6 @@ title: Конвертировать документ в PNG – Полное р�
 url: /ru/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация документа в PNG – Полное руководство на C#
 
 Когда‑то вам нужно **convert document to PNG**, но вы не уверены, какие настройки дадут чёткое изображение правильного размера? Вы не одиноки. Во многих проектах — отчёты, миниатюры или веб‑превью — правильные размеры и качество изображения имеют решающее значение, а код ниже показывает, как это сделать.
@@ -241,8 +237,3 @@ class ConvertToPngDemo
 Теперь вы знаете, как **convert document to PNG** в C#, точно **set image dimensions**, **adjust image quality** и эффективно **save rendered image**. Независимо от того, генерируете ли вы одну миниатюру или целую галерею страниц, показанный шаблон даёт полный контроль над результатом.
 
 Следующий шаг? Попробуйте заменить `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

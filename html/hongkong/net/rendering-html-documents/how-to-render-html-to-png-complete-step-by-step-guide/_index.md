@@ -20,10 +20,6 @@ title: 如何將 HTML 渲染為 PNG – 完整逐步指南
 url: /zh-hant/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 HTML 渲染為 PNG – 完整逐步指南
 
 如果你正在尋找 **how to render html** 成為圖片的方式，你來對地方了。無論你需要 **convert webpage to image** 來製作縮圖、將頁面存檔為 PNG，或即時產生社交媒體預覽，只要使用合適的函式庫，整個流程其實相當簡單。
@@ -218,8 +214,3 @@ public IActionResult RenderHtml(string url)
 不妨自行嘗試不同的 URL、調整尺寸，或自動為商品目錄產生縮圖。一旦掌握了 **render html to png** 的基礎，創意的可能性就無限延伸。
 
 *Ready to level up?* 立即取得 NuGet 套件、將程式碼放入專案，即可開始將網頁轉換為影像。如遇任何問題，歡迎留言討論——祝渲染愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

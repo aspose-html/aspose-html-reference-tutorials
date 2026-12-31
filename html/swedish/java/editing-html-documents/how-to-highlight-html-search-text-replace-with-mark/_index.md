@@ -22,10 +22,6 @@ title: Hur man markerar HTML – Sök text och ersätt med <mark>
 url: /sv/java/editing-html-documents/how-to-highlight-html-search-text-replace-with-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man markerar HTML – Sök text & ersätt med `<mark>`
 
 Har du någonsin undrat **hur man markerar HTML** när ett visst ord förekommer flera gånger? Kanske bygger du en dokumentationssajt, en bloggplattform, eller bara behöver betona ett varumärkesnamn på en statisk sida. Den goda nyheten? Det är ganska enkelt när du vet hur du söker text i HTML och omsluter resultaten med ett `<mark>`‑element.
@@ -191,8 +187,3 @@ Nästa steg? Prova att utöka skriptet för att:
 Dessa variationer kommer att fördjupa din förståelse för både Aspose.HTML‑API:t och generella text‑bearbetningsmönster.
 
 Om du stöter på problem eller har idéer för ytterligare förbättringar, lämna en kommentar nedanför. Lycka till med markeringen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

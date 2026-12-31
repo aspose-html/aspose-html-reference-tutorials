@@ -22,10 +22,6 @@ title: サンドボックスを使用してウェブページのスクリーン�
 url: /ja/java/conversion-html-to-various-image-formats/how-to-use-sandbox-to-capture-webpage-screenshot/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # サンドボックスを使用してウェブページのスクリーンショットを取得する方法
 
 サンドボックスを使用してウェブページのスクリーンショットを取得することは、レスポンシブページのピクセル単位で正確なプレビューが必要なときに頻繁に求められる要件です。このガイドでは、Aspose.HTML for Java を使用して **HTML を PNG として保存** する方法も紹介し、*html to image conversion* から *html to png conversion* までを単一の再現可能な例で網羅します。
@@ -195,8 +191,3 @@ A: 変換前に `DeviceInfo` の高さをページのスクロール高さ（`do
 次は何をしますか？ PNG 出力を PDF に置き換えてみたり、Retina ディスプレイを模倣するためにデバイスピクセル比を変えてみたり、数十件の URL をバッチ処理する自動化に挑戦したりしてください。同じサンドボックス技術は **html to png conversion** を CI パイプラインやビジュアルリグレッションテスト、コンテンツ管理システム向けサムネイル生成にも再利用できます。
 
 質問や問題があれば遠慮なくコメントしてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

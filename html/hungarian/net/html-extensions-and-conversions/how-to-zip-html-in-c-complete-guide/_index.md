@@ -25,10 +25,6 @@ title: HTML ZIP-elése C#‑ban – Teljes útmutató
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan tömörítsünk HTML-t C#‑ben – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan zip‑eljünk html** fájlokat közvetlenül a .NET alkalmazásodból anélkül, hogy előbb a lemezre írnád őket? Talán egy web‑jelentéskészítő eszközt építettél, amely egy csomó HTML oldalt, CSS‑t és képet generál, és egy rendezett csomagra van szükséged, amit elküldhetsz az ügyfélnek. A jó hír, hogy ezt néhány C# sorral megteheted, anélkül, hogy külső parancssori eszközökhöz nyúlnál.
@@ -243,8 +239,3 @@ class Program
 2. **ZIP kiszolgálása HTTP‑n keresztül:** Cseréld le a `FileStream`‑et egy `MemoryStream`‑re, majd írd a `memoryStream.ToArray()`‑t egy ASP.NET Core `FileResult`‑ba `application/zip` tartalom típussal.
 
 3. **Manifest fájl hozzáadása:** A archívum lezárása előtt hozd létre
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

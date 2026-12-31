@@ -53,10 +53,6 @@ title: 如何將 HTML 轉換為 GitLab 風格的 Markdown
 url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 GitLab 風格將 HTML 轉換為 Markdown
 
 如果您需要 **將 HTML 轉換為 Markdown**，本指南將帶您完成使用 Aspose.HTML 函式庫的完整 Python 解決方案。我們同時會示範 **如何從 HTML 中擷取連結**，並在一次執行中產生 **GitLab 風格的 Markdown** 檔案。
@@ -76,7 +72,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 | Requirement | Reason |
 |-------------|--------|
 | Python ≥ 3.8 | 需要 Aspose.HTML Python 套件的相容版本。 |
-| `aspose.html` 套件 | 提供 `HTMLDocument`、`MarkdownSaveOptions` 與 `Converter`。使用 `pip install aspose-html` 安裝。 |
+| `aspose.html` 套件 | 提供 `HTMLDocument`、`MarkdownSaveOptions` 與 `Converter`。使用 `pip install aspose-html-net` 安裝。 |
 | HTML 原始檔案（例如 `article.html`） | 您想要轉換的檔案。 |
 | 輸出目錄的寫入權限 | 腳本會建立 `article.md`。 |
 
@@ -85,7 +81,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-gitlab-flavor/
 ## 安裝 Aspose.HTML Python 套件
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件已將 Windows、macOS 與 Linux 的原生二進位檔案打包，無需額外的系統函式庫。
@@ -245,8 +241,3 @@ print(md_file.read_text().splitlines()[:10])  # Show first 10 lines
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

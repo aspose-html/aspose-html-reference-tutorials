@@ -20,10 +20,6 @@ title: Hoe HTML opslaan met Aspose.Html – Stapsgewijze handleiding
 url: /nl/net/html-document-manipulation/how-to-save-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML op te slaan met Aspose.Html – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je html kunt opslaan** vanuit een C#‑applicatie zonder je haar uit je hoofd te trekken? Je bent niet de enige. Veel ontwikkelaars moeten een pagina on‑the‑fly genereren—misschien een factuur, een rapport, of een dynamische e‑mail‑template—en die pagina vervolgens naar schijf schrijven. Het goede nieuws is dat Aspose.Html het hele proces verrassend moeiteloos maakt.
@@ -225,10 +221,3 @@ We hebben behandeld **hoe je html kunt opslaan** met Aspose.Html, beginnend met 
 Klaar om te experimenteren? Probeer de markup aan te passen zodat er een CSS‑blok in zit, of wijzig de handler zodat resources in een sub‑map `assets` worden weggeschreven. De flexibiliteit van Aspose.Html betekent dat je dezelfde kernlogica kunt toepassen op alles van e‑mail‑templates tot volledige rapportgeneratoren.
 
 Als je deze gids nuttig vond, geef dan een duimpje omhoog, deel hem met een collega, of laat een reactie achter met jouw eigen variaties. Veel programmeerplezier!
-
-![Diagram dat de stroom laat zien van HTML‑string → HTMLDocument → ResourceHandler → HtmlSaveOptions → output.html (hoe html op te slaan)](image-placeholder.png "diagram van hoe html op te slaan stroom")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /nl/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe epub naar pdf converteren – Converteer EPUB naar PDF met Aspose.HTML
 
 In deze uitgebreide tutorial leer je **hoe je epub naar pdf kunt converteren** met Java en Aspose.HTML. Of je nu een batchprocessor, een e‑book publicatie‑pipeline bouwt, of gewoon een betrouwbare manier nodig hebt om EPUB‑bestanden om te zetten naar afdrukbare PDF's, we lopen alles door — van het opzetten van de omgeving tot het fijn afstellen van de output en optionele watermerken.
@@ -200,15 +196,8 @@ A: Hoewel de basis `convertEPUB`‑methode geen watermerken direct ondersteunt, 
 **Getest met:** Aspose.HTML for Java (latest version)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe EPUB‑pagina's naar afbeeldingen te converteren met Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Hoe EPUB in batch naar XPS te converteren met Aspose.HTML for Java](/html/java/conversion-epub-to-xps/convert-epub-to-xps/)
 - [Hoe HTML naar PDF te converteren in Java – Met Aspose.HTML for Java](/html/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

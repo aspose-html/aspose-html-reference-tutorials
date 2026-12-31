@@ -7,10 +7,6 @@ weight: 14
 url: /es/java/saving-html-documents/save-svg-document/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento SVG en Aspose.HTML para Java
 
 ## Introducción
@@ -73,9 +69,3 @@ Sí, asegúrese de estar utilizando JDK 8 o superior para garantizar la compatib
  Puedes consultar el[Documentación HTML de Aspose](https://reference.aspose.com/html/java/) para obtener información detallada sobre sus clases y métodos.
 ### ¿Hay soporte disponible para los productos Aspose?
  Sí, puedes visitar el[Foro de Aspose](https://forum.aspose.com/c/html/29) para soporte y discusiones comunitarias.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

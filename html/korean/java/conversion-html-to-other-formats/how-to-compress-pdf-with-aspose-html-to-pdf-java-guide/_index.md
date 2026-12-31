@@ -22,10 +22,6 @@ title: Aspose HTML to PDF로 PDF 압축하는 방법 – Java 가이드
 url: /ko/java/conversion-html-to-other-formats/how-to-compress-pdf-with-aspose-html-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF를 사용한 PDF 압축 방법 – Java 가이드
 
 Ever wondered **how to compress pdf** files on the fly when turning HTML pages into PDFs? You're not the only one. Many developers hit a wall when their PDFs balloon in size after conversion, especially on mobile‑first sites where bandwidth matters. The good news? With Aspose.HTML for Java you can shrink those PDFs — and you can also tell the converter to render the page as if it were displayed on a custom‑sized device.
@@ -191,10 +187,6 @@ A: Use `PdfConversionOptions.setPdfACompliance(PdfACompliance.PdfA_1b)` before c
 
 ## Visual overview
 
-![PDF 압축 예시 다이어그램](https://example.com/images/compress-pdf-diagram.png "HTML → Sandbox(맞춤 화면) → PDF 옵션(압축) → 출력 PDF 변환 파이프라인을 보여주는 다이어그램")
-
-*Alt text includes the primary keyword to satisfy SEO requirements.*
-
 ## Conclusion
 
 We’ve covered **how to compress pdf** files while converting HTML to PDF in Java, demonstrated the **convert html to pdf** workflow with Aspose.HTML, and shown you how to **set custom screen** dimensions for mobile‑friendly layouts. The full code snippet above is ready to run, and the explanations give you the “why” behind each line—so you can adapt the solution to your own projects.
@@ -202,8 +194,3 @@ We’ve covered **how to compress pdf** files while converting HTML to PDF in Ja
 Next steps? Try experimenting with different screen sizes, tweak `setImageQuality` for tighter compression, or chain the conversion with a PDF signing step. You might also explore Aspose’s other output formats (e.g., DOCX or PNG) using the same sandbox technique.
 
 Happy coding, and enjoy those leaner PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

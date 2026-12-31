@@ -52,10 +52,6 @@ title: Конвертация HTML в Markdown — Полное руководс
 url: /ru/python/general/convert-html-to-markdown-complete-guide-with-asset-limiting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация HTML в Markdown – Полное руководство с ограничением ресурсов
 
 Когда‑нибудь вам нужно было **конвертировать HTML в Markdown**, но вы запутались в изображениях, скриптах или глубоко вложенных ресурсах? Вы не одиноки. Во многих проектах — генераторах статических сайтов, конвейерах документации или быстрых миграциях контента — получение чистого Markdown из насыщенного HTML является ежедневной проблемой.  
@@ -76,7 +72,7 @@ url: /ru/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 
 Мы рассмотрим всё, что вам нужно знать, от предварительных требований до обработки крайних случаев:
 
-- **Prerequisites** — Python 3.9+, `pip install aspose-html` (или любой аналогичный конвертер).  
+- **Prerequisites** — Python 3.9+, `pip install aspose-html-net` (или любой аналогичный конвертер).  
 - **Step‑by‑step code**, который вы можете поместить в файл `html_to_md.py`.  
 - **Why each setting matters** — особенно параметр `max_handling_depth`, отвечающий на вопрос **how to limit assets**.  
 - **Common pitfalls**, такие как отсутствие файлов, неподдерживаемые теги или случайное копирование слишком большого количества ресурсов.  
@@ -91,7 +87,7 @@ url: /ru/python/general/convert-html-to-markdown-complete-guide-with-asset-limit
 Прежде чем мы сможем **load HTML document**, нам нужна библиотека, понимающая как HTML, так и Markdown. В примере используется **Aspose.HTML for Python via .NET**, но подойдёт любая библиотека с похожим API (например, `html2text`, `pandoc`).
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Если вы предпочитаете решение полностью на Python, замените импорты в следующих разделах на `import html2text`. Основные концепции останутся теми же.
@@ -296,8 +292,3 @@ Aspose.HTML аккуратно пропускает неизвестные те�
 - [Конвертация HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Markdown в HTML Java — Конвертация с Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Конвертация HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

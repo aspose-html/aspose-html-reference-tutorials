@@ -23,10 +23,6 @@ title: एंटीएलियासिंग कैसे सक्षम क�
 url: /hi/net/generate-jpg-and-png-images/how-to-enable-antialiasing-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एंटीएलियासिंग कैसे सक्षम करें – C# में HTML को PNG में रेंडर करें
 
 क्या आपने कभी सोचा है **कैसे एंटीएलियासिंग सक्षम करें** जब आप वेब पेज को एक चित्र में बदलते हैं? आप अकेले नहीं हैं—डेवलपर्स लगातार तेज़ स्क्रीन पर दिखाए जाने वाले PNG के लिए तेज़ स्क्रीनशॉट चाहते हैं। अच्छी खबर यह है कि Aspose.Html के साथ आप एक ही फ़्लैग को बदलकर स्मूद किनारे प्राप्त कर सकते हैं, बिना किसी अतिरिक्त इमेज‑प्रोसेसिंग ट्रिक के।
@@ -190,8 +186,3 @@ class AntialiasDemo
 यदि आप अगली चुनौती के लिए तैयार हैं, तो **convert html to image** को बल्क में आज़माएँ, विभिन्न आउटपुट फ़ॉर्मेट के साथ प्रयोग करें, या इस कोड को वेब API में इंटीग्रेट करें जो ऑन‑डिमांड स्क्रीनशॉट सर्व करता है। वही सिद्धांत लागू होते हैं, और एंटीएलियासिंग स्विच आपके विज़ुअल्स को हर बार प्रोफ़ेशनल रखेगा।
 
 हैप्पी कोडिंग, और आपके पिक्सेल हमेशा स्मूद रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

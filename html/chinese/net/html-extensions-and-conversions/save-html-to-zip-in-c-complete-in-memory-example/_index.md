@@ -23,10 +23,6 @@ title: 在 C# 中将 HTML 保存为 ZIP – 完整的内存示例
 url: /zh/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 HTML 保存为 ZIP – 完整内存示例
 
 是否曾经需要 **save HTML to ZIP**，但不确定如何在内存中完成所有操作？你并不孤单。许多开发者在想将生成的 HTML 页面及其资源打包，而在最后时刻之前不触碰磁盘时，都会遇到这个难题。
@@ -249,11 +245,4 @@ class ZipResourceHandler : ResourceHandler
 
 ---
 
-![Diagram showing the flow of saving HTML to ZIP in memory](placeholder-image.png){alt="保存 HTML 到 ZIP 流程图"}
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# ile docx'i png'ye dönüştür – Tam Adım Adım Rehber
 url: /tr/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i png'e C# ile Dönüştür – Tam Adım‑Adım Kılavuz
 
 Ağır Office interop'ını kullanmadan **docx'i png'e dönüştür**menin nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok web hizmetinde veya mikro‑serviste bir Word belgesini *görüntüye render* etmenin hafif bir yoluna ihtiyacınız var ve bunu saf C# ile yapmak dağıtımı basit tutar.
@@ -244,8 +240,3 @@ Ve iki PNG dosyasını yan yana bulacaksınız; her biri farklı bir render tekn
 ---
 
 ## Sonuç
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

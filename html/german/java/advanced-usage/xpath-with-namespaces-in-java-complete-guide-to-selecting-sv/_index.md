@@ -32,10 +32,6 @@ title: XPath mit Namespaces in Java – Vollständiger Leitfaden zur Auswahl von
 url: /de/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath mit Namespaces in Java – Vollständiger Leitfaden zur Auswahl von SVG-Elementen
 
 Haben Sie sich jemals gefragt, wie man **xpath with namespaces** verwendet, wenn Ihr HTML Inline‑SVG enthält? Sie sind nicht allein. In vielen realen Projekten – denken Sie an Dashboards, die Diagramme einbetten, oder Web‑Scraper, die Vektordaten benötigen – reicht ein einfaches Abfragen des DOM nicht aus, weil die SVG‑Elemente in einem eigenen XML‑Namespace leben. Die gute Nachricht? Mit ein paar Zeilen Java können Sie den SVG‑Namespace registrieren, einen XPath‑Ausdruck ausführen und jedes `<svg:path>` extrahieren, das Sie benötigen.
@@ -242,14 +238,8 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder schau
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Trích xuất CSS từ HTML trong Java – Hướng dẫn từng bước
 url: /vi/java/css-html-form-editing/extract-css-from-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất CSS từ HTML trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **trích xuất CSS từ HTML** khi viết mã Java chưa? Việc trích xuất CSS từ HTML có thể giống như tìm kim trong đống cỏ khô, đặc biệt khi bạn cũng cần các giá trị đã tính toán cuối cùng sau khi cascade chạy. Tin tốt là với Aspose.HTML bạn có thể thực hiện trong một vài dòng, sử dụng cú pháp `query selector java` quen thuộc và các getter thuộc tính đơn giản.  
@@ -268,8 +264,3 @@ Nếu đoạn văn không có `font-weight` rõ ràng, trợ giúp sẽ in “(n
 ## Kết luận
 
 Bây giờ bạn đã biết cách **trích xuất CSS từ HTML** trong Java bằng Aspose.HTML, sử dụng `query selector java` để xác định phần tử, sau đó gọi `get css property java` cho cả *specified* và
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

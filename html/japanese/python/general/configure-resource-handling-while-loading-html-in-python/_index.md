@@ -32,10 +32,6 @@ title: PythonでHTMLを読み込む際のリソース処理の設定
 url: /ja/python/general/configure-resource-handling-while-loading-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLを読み込む際のリソースハンドリングの設定
 
 HTML変換パイプラインのために**リソースハンドリングを構成**する必要がある場合、このガイドではAspose.HTMLを使用してPythonで正確に行う方法を示します。また、**PythonでHTMLドキュメントを読み込む**最も信頼できる方法も学べるので、ソースに多数の外部リソースが含まれていてもコードが安全に実行されます。
@@ -48,7 +44,7 @@ HTML変換パイプラインのために**リソースハンドリングを構�
 
 * Python 3.8以上がインストールされていること。
 * 有効な Aspose.HTML for Python ライセンス（または無料トライアル）— Aspose のウェブサイトから取得できます。
-* `aspose-html` パッケージが `pip install aspose-html` でインストールされていること。
+* `aspose-html` パッケージが `pip install aspose-html-net` でインストールされていること。
 * 処理したい `input.html` ファイルが入っているフォルダー。
 
 これらの要件は最小限です。チュートリアルはお好みのIDEやエディタで動作します。
@@ -180,8 +176,3 @@ print("HTML processing complete. Output saved to output.html")
 - [Aspose.HTML for Python でリソースオプションを使用する方法](/html/english/python/general/how-to-use-resource-options-with-aspose-html-for-python/)
 - [リソース制限付き HTML ドキュメントの保存方法 – 完全 Python ガイド](/html/english/python/general/how-to-save-html-document-with-resource-limits-complete-pyth/)
 - [Aspose.HTML Python で max_handling_depth を設定する方法 – 完全ガイド](/html/english/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

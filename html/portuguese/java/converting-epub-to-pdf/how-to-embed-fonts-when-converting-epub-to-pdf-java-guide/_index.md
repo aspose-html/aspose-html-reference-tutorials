@@ -25,10 +25,6 @@ title: Como incorporar fontes ao converter EPUB para PDF – Guia Java
 url: /pt/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar fontes ao converter EPUB para PDF – Guia Java
 
 Já se perguntou **como incorporar fontes** quando precisa transformar um arquivo EPUB em um PDF refinado? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando o PDF resultante parece uma bagunça de fontes padrão do sistema em vez da bela tipografia do e‑book original.  
@@ -177,8 +173,6 @@ Executar o programa imprime uma linha de confirmação e produz `output.pdf` com
 
 ## Resumo visual
 
-![Diagrama ilustrando como incorporar fontes durante a conversão de EPUB para PDF](https://example.com/diagram-embed-fonts.png "Como incorporar fontes")
-
 *A imagem acima mostra o fluxo: EPUB → HTMLDocument → PdfSaveOptions (incorporar fontes + margens) → Converter → PDF.*
 
 ## Conclusão
@@ -192,8 +186,3 @@ Em seguida, você pode querer explorar:
 - Experimentar diferentes valores de margem para ajustar tamanhos de página específicos (`set pdf margins` por impressora alvo).
 
 Sinta‑se à vontade para ajustar o código, experimentar diferentes fontes ou combinar isso com outros recursos do Aspose, como criptografia de PDF. Feliz codificação, e que seus PDFs mantenham sempre a tipografia perfeita!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

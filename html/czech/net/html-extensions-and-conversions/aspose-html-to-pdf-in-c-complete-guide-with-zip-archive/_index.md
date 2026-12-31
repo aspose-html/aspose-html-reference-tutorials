@@ -24,10 +24,6 @@ title: Aspose HTML na PDF v C# – Kompletní průvodce se ZIP archivem
 url: /cs/net/html-extensions-and-conversions/aspose-html-to-pdf-in-c-complete-guide-with-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose HTML to PDF v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **aspose html to pdf** provést, aniž byste museli prohledávat nekonečné vlákna na fórech? Nejste v tom sami. Převod HTML stránek do ostrých PDF je běžná potřeba – ať už budujete reportingový engine, archivujete faktury, nebo jen nabízíte tlačítko *stáhnout‑jako‑PDF* ve webové aplikaci.  
@@ -250,8 +246,3 @@ A: Přeskočte vlastní handler a zavolejte `HtmlConverter.ConvertToPdf(htmlDoc,
 - **Integrace s cloudovým úložištěm** – nahrajte výsledný ZIP přímo do Azure Blob Storage nebo AWS S3 pro škálovatelnou distribuci.
 
 Pokud hledáte **generate pdf from html c#** v pokročilejších scénářích – například přidání vodoznaků nebo digitálních podpisů – podívejte se na další moduly Aspose. Šťastné kódování a ať se vaše PDF vždy vykreslí přesně tak, jak má!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

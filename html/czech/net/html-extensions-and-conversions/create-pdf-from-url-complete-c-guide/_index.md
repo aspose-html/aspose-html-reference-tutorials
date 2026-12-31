@@ -23,10 +23,6 @@ title: Vytvořte PDF z URL – Kompletní průvodce C#
 url: /cs/net/html-extensions-and-conversions/create-pdf-from-url-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z URL – Kompletní průvodce C#
 
 Už jste někdy potřebovali **vytvořit PDF z URL**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když chtějí archivovat webovou stránku, generovat faktury z online šablony nebo jednoduše nabídnout tlačítko „stáhnout jako PDF“ na svém webu.
@@ -192,8 +188,3 @@ Klidně experimentujte: změňte velikost stránky na `Letter`, přepněte orien
 - Použití **Aspose.PDF** ke sloučení více PDF vygenerovaných z různých URL do jedné zprávy.
 
 Máte otázky? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

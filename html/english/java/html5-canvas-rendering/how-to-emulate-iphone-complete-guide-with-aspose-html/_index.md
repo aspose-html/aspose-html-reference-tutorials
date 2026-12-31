@@ -22,10 +22,6 @@ title: Use Aspose.HTML to Emulate iPhone in Java – Complete Guide
 url: /java/html5-canvas-rendering/how-to-emulate-iphone-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Emulate iPhone – Complete Guide with Aspose.HTML
 
 Ever wondered **how to emulate iPhone** when testing a web page locally? Maybe you’re debugging a responsive layout and the desktop browser just won’t cut it. The good news is you don’t need a physical device—Aspose.HTML’s `DocumentSandbox` lets you mimic an iPhone’s screen, user‑agent, and device‑pixel‑ratio (DPR) with a few lines of Java.  
@@ -42,8 +38,6 @@ In this tutorial we’ll walk through the exact steps to set a **custom user age
 No external libraries beyond Aspose.HTML are required, and the code runs on any Java 17+ environment.
 
 ---
-
-![how to emulate iphone screenshot](https://example.com/images/iphone-emulation.png "how to emulate iphone using Aspose.HTML sandbox")
 
 ## How to Emulate iPhone with Aspose.HTML Sandbox
 
@@ -161,8 +155,3 @@ We’ve covered **how to emulate iPhone** using Aspose.HTML’s `DocumentSandbox
 Give it a try—swap the screen dimensions, play with different user‑agents, and watch how your pages react. When you master these settings, debugging responsive designs becomes a piece of cake, and you’ll save countless hours chasing bugs on real devices.
 
 Got questions or want to share your own variations? Drop a comment below, and happy emulating!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

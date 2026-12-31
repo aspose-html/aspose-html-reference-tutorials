@@ -23,10 +23,6 @@ title: epub to pdf tutorial – Convert Your eBooks with Java in Minutes
 url: /java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-your-ebooks-with-java-in-minute/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub to pdf tutorial – Convert Your eBooks with Java
 
 Ever needed an **epub to pdf tutorial** because your favorite reader only supports PDF? You're not alone. Many developers hit this roadblock when they try to embed eBooks in web portals, mobile apps, or corporate training platforms. The good news? With a few lines of Java and the Aspose.HTML library, you can turn any EPUB into a polished PDF—fast, reliable, and without any manual copy‑pasting.
@@ -270,8 +266,3 @@ Remember: the core `Converter.convert` call does the heavy lifting, but understa
 Got more questions—like “Can I add a watermark?” or “What about DRM‑protected eBooks?”—feel free to explore Aspose’s documentation or drop a comment below. Happy converting! 
 
 ![Diagram illustrating the epub to pdf conversion flow – primary step-by-step process](/images/epub-to-pdf-flow.png "epub to pdf tutorial diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

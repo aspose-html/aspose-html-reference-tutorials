@@ -22,10 +22,6 @@ title: كيفية تحويل HTML إلى PNG باستخدام Aspose.Html – د
 url: /ar/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل HTML إلى PNG باستخدام Aspose.Html – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيفية تحويل HTML** إلى ملف صورة نقطية؟ في هذا الدليل سنوضح لك **كيفية تحويل HTML** إلى PNG باستخدام Aspose.Html لـ .NET. سواء كنت تبني خدمة تقارير، أو تنشئ صورًا مصغرة للبريد الإلكتروني، أو تحتاج فقط إلى تصور سريع لمقتطف، فإن تحويل HTML إلى صورة هو حيلة مفيدة.
@@ -127,8 +123,6 @@ bitmap.Save(outputPath, ImageFormat.Png);
 
 بعد تشغيل البرنامج، يجب أن تجد `output.png` في الموقع الذي حددته. فتحه سيظهر قماشًا أبيض بحجم 800 × 600 مع كلمة **Hello** مرسومة بالخط العريض، متمركزة (أو محاذاة إلى اليسار حسب HTML الخاص بك). إليك صورة توضيحية سريعة:
 
-![مثال على كيفية تحويل HTML](https://example.com/placeholder.png "كيفية تحويل HTML إلى PNG باستخدام Aspose.Html")
-
 *نص بديل للصورة*: **how to render html** – مثال على صورة PNG تم إنشاؤها بواسطة Aspose.Html.
 
 ## الحالات الخاصة والأسئلة الشائعة
@@ -216,8 +210,3 @@ class Program
 ما التالي؟ جرّب استبدال تنسيق PNG بـ JPEG إذا كان حجم الملف مهمًا، جرب إعدادات DPI أعلى للحصول على إخراج بجودة طباعة، أو أدخل PNG المولد في مولد PDF لسير عمل كامل للوثيقة. الـ API مرن بما يكفي لاستيعاب جميع هذه السيناريوهات.
 
 إذا واجهت أي مشاكل—مثل نقص خط أو تخطيط غير متوقع—اترك تعليقًا أدناه. نتمنى لك عرضًا سعيدًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

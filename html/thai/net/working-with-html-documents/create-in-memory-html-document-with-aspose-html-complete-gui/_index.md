@@ -66,10 +66,6 @@ title: สร้างเอกสาร HTML ในหน่วยความ�
 url: /th/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร HTML ในหน่วยความจำด้วย Aspose.HTML – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **สร้างเอกสาร HTML ในหน่วยความจำ** แต่ไม่อยากทำให้ดิสก์ของคุณเต็มไปด้วยไฟล์ชั่วคราวหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องมือเทมเพลตอีเมล, ตัวแปลง PDF, หรือเบราว์เซอร์แบบ headless การจัดการ HTML อย่างเต็มที่ในหน่วยความจำทำให้ทุกอย่างเร็วและเป็นระเบียบ ในคู่มือนี้เราจะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อ **สร้างเอกสาร HTML ในหน่วยความจำ** ด้วย Aspose.HTML สำหรับ .NET แล้ว **แปลง HTML เป็น Stream** เพื่อให้คุณส่งต่อโดยตรงไปยัง API อื่น—ไม่ต้องทำ I/O กับไฟล์เลย
@@ -202,8 +198,6 @@ Console.WriteLine(resultHtml);
 
 ด้านล่างเป็นโปรแกรมที่สามารถคัดลอก‑วางลงในแอปคอนโซลได้โดยตรง มันสร้างเอกสาร HTML ในหน่วยความจำ, แปลงเป็น Stream, และพิมพ์ผลลัพธ์ออกทางคอนโซล
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณเอง
@@ -211,8 +205,3 @@ Console.WriteLine(resultHtml);
 - [Memory Stream Provider ใน .NET ด้วย Aspose.HTML](/html/english/net/advanced-features/memory-stream-provider/)
 - [สร้าง Stream Provider ใน .NET ด้วย Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
 - [สร้างเอกสาร HTML พร้อมข้อความจัดรูปแบบและส่งออกเป็น PDF – คู่มือเต็ม](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

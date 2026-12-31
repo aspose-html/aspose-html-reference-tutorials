@@ -47,10 +47,6 @@ title: Linkek megnyitása új lapon – Teljes útmutató a HTML horgonyok friss
 url: /hu/python/general/open-links-new-tab-complete-guide-to-updating-html-anchors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linkek új lapon megnyitása – Teljes útmutató a HTML horgonyok frissítéséhez
 
 Valaha szükséged volt **linkek új lapon megnyitására** egy statikus HTML oldalon, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor régi oldalakat tisztít vagy hozzáférhetőségi módosításokat végez. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk, amely **hozzáadja a target blank-et**, **megváltoztatja a hivatkozás célját**, és biztonságosan **elmenti a módosított html-t** – minde néhány Python sorral.
@@ -266,8 +262,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [HTML szerkesztése Aspose.HTML for Java használatával](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [CSS hozzáadása – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

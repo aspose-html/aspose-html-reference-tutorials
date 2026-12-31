@@ -53,10 +53,6 @@ title: Java-ban JavaScript futtatása az Aspose.HTML segítségével
 url: /hu/java/advanced-usage/execute-javascript-in-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # javascript végrehajtása Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Szükséged volt már **javascript végrehajtására Java‑ban**, de nem tudtad, hogyan indíts egy szkriptet, amely egy HTML‑szövegben él? Nem vagy egyedül. Sok Java fejlesztő ütközik ebbe a falba, amikor weboldalakat automatizál, dinamikus tartalmakat kapará, vagy kliens‑oldali logikát tesztel böngésző nélkül.  
@@ -213,14 +209,8 @@ Each of these extensions still relies on the core pattern we covered: **load htm
 
 Give it a try in your next Java project—no Selenium, no Chrome, just pure Java and a few lines of code. Happy coding!
 
-
 ## What Should You Learn Next?
 
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

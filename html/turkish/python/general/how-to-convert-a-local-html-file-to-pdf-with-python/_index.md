@@ -37,10 +37,6 @@ title: Python ile yerel bir HTML dosyasını PDF'ye nasıl dönüştürürsünü
 url: /tr/python/general/how-to-convert-a-local-html-file-to-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yerel bir HTML dosyasını Python ile PDF'ye dönüştürme
 
 Python projesinde **yerel HTML dosyasını PDF'ye dönüştürmeniz** gerekiyorsa, bu öğretici size hazır‑çalıştır çözümünü gösterir. Aspose.HTML kütüphanesini nasıl kuracağınızı, PDF seçeneklerini nasıl yapılandıracağınızı ve dönüşümü sadece birkaç kod satırıyla nasıl çalıştıracağınızı göreceksiniz. Kılavuz ayrıca **convert html to pdf python** en iyi uygulamalarını da açıklıyor, böylece kodu kendi iş akışlarınıza uyarlayabilirsiniz.
@@ -60,7 +56,7 @@ Ek bir sistem‑seviyesi bağımlılığa ihtiyacınız yoktur; SDK PDF oluştur
 Aspose.HTML SDK'sı PyPI üzerinden dağıtılır. Sanal ortamınızda `pip` ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Komutu çalıştırmak, kurulu sürümü yazdırır ve paketin içe aktarılabilir olduğunu doğrular.
@@ -195,8 +191,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Adım‑Adım Kılavuz](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştürme – Tam Manipülasyon Kılavuzu](/html/english/)
 - [.NET'te Aspose.HTML ile HTML'yi PDF'ye Dönüştürme](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

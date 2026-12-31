@@ -33,10 +33,6 @@ title: Μετατροπή HTML σε Markdown – Οδηγός με γεύση Gi
 url: /el/python/general/convert-html-to-markdown-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Markdown – Οδηγός με Γεύση GitLab
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert HTML to Markdown** χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε οι μόνοι. Είτε μεταφέρετε έναν ιστότοπο τεκμηρίωσης στο GitLab είτε απλώς χρειάζεστε μια καθαρή έκδοση plain‑text μιας ιστοσελίδας, η μετατροπή HTML σε Markdown μπορεί να μοιάζει με την επίλυση ενός παζλ με λείποντα κομμάτια.
@@ -195,8 +191,3 @@ with open(output_path, "r", encoding="utf-8") as f:
 - [Μετατροπή HTML σε Markdown με Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown σε .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

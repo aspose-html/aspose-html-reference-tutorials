@@ -17,10 +17,6 @@ url: /ru/java/configuring-environment/set-user-style-sheet/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF из HTML – Установить пользовательскую таблицу стилей в Aspose.HTML для Java
 
 ## Введение
@@ -155,10 +151,3 @@ if (configuration != null) {
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.HTML для Java 24.11 (самая последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

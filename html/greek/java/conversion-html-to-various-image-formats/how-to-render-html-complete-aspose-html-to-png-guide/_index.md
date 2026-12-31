@@ -30,10 +30,6 @@ title: Πώς να αποδώσετε HTML – Πλήρης οδηγός Aspose 
 url: /el/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε HTML – Πλήρης Οδηγός Aspose HTML σε PNG
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε HTML** σε μια καθαρή εικόνα χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Είτε χρειάζεστε μια μικρογραφία για έναν web crawler, ένα εκτός σύνδεσης στιγμιότυπο για μια αναφορά, ή απλώς έναν γρήγορο τρόπο να μετατρέψετε μια τεράστια σελίδα σε PNG, η βιβλιοθήκη Aspose.HTML for Java το κάνει απίστευτα εύκολο.
@@ -48,8 +44,6 @@ url: /el/java/conversion-html-to-various-image-formats/how-to-render-html-comple
 - Το αγαπημένο σας IDE ή έναν απλό επεξεργαστή κειμένου + εργαλεία build από τη γραμμή εντολών
 
 Καμία πρόσθετη native βιβλιοθήκη, κανένα Chrome headless, μόνο η Aspose που κάνει το σκληρό κομμάτι.
-
-![Διάγραμμα που δείχνει πώς να αποδώσετε HTML σε PNG χρησιμοποιώντας Aspose HTML for Java](https://example.com/diagram.png "Διάγραμμα ροής αποδόσης HTML σε PNG")
 
 *Κείμενο alt εικόνας: Διάγραμμα που δείχνει πώς να αποδώσετε HTML σε PNG χρησιμοποιώντας Aspose HTML for Java*
 
@@ -153,8 +147,3 @@ public class LargePageToPng {
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

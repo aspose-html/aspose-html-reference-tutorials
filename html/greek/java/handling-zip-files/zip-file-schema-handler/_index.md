@@ -62,10 +62,6 @@ url: /el/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε Καταχώρηση ZIP Java – Διαχειριστής ZIP στο Aspose.HTML
 
 ## Εισαγωγή
@@ -197,15 +193,8 @@ Stream GetFile(String path) {
 **Ε: Μπορεί αυτός ο διαχειριστής να χρησιμοποιηθεί με ασφάλεια σε περιβάλλον πολλαπλών νημάτων;**  
 Α: Ναι, εφόσον κάθε αίτημα δημιουργεί τη δική του παρουσία `ZipFile` (όπως φαίνεται). Αποφύγετε την κοινή χρήση μεταβλητής κατάστασης μεταξύ νημάτων.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Διαχειριστής Μηνυμάτων Αρχείου ZIP στο Aspose.HTML για Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Πώς να δημιουργήσετε προσαρμοσμένο διαχειριστή σχήματος με Aspose.HTML για Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Προσαρμοσμένο Φίλτρο Σχήματος και Διαχείριση Μηνυμάτων στο Aspose.HTML για Java](/html/java/custom-schema-message-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

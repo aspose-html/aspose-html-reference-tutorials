@@ -23,10 +23,6 @@ title: Create canvas text – Full Guide to Rendering Text on Images
 url: /net/canvas-and-image-manipulation/create-canvas-text-full-guide-to-rendering-text-on-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create canvas text – Complete Rendering Guide
 
 Ever needed to **create canvas text** but weren’t sure how to get crisp glyphs on every platform? You’re not alone. Many developers hit a snag when their text looks fuzzy on Linux, especially when converting HTML to an image.  
@@ -227,8 +223,3 @@ If you ran into any quirks or have ideas for extensions, drop a comment. Happy c
 ---  
 
 *Image illustrating a canvas with crisp text (alt text: “create canvas text example showing hinted rendering on Linux”).*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

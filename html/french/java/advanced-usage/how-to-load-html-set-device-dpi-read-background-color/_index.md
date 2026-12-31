@@ -82,10 +82,6 @@ title: Comment convertir HTML en PDF en Java et lire la couleur de fond
 url: /fr/java/advanced-usage/how-to-load-html-set-device-dpi-read-background-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir du HTML en PDF en Java et lire la couleur d'arrière‑plan
 
 Si vous devez **convertir du HTML en PDF en Java** tout en inspectant programmétiquement les valeurs CSS, vous êtes au bon endroit. Ce tutoriel vous montre comment charger un fichier HTML avec Aspose.HTML, émuler une DPI d'appareil spécifique, définir une taille d'écran virtuelle, et enfin lire la couleur d'arrière‑plan calculée de n'importe quel élément — parfait pour la génération de PDF, l'automatisation de captures d'écran ou les tests d'interface utilisateur. À la fin, vous disposerez d'un extrait Java prêt à l'exécution qui affiche la valeur exacte de la couleur d'arrière‑plan.
@@ -125,8 +121,7 @@ Définir une taille d’écran virtuelle permet aux media queries (par ex., `@me
 La classe `HtmlLoadOptions` est l’objet de configuration d’Aspose.HTML qui spécifie les dimensions de l’écran virtuel, la DPI de l’appareil et d’autres comportements de chargement.  
 `Size` représente la largeur et la hauteur en pixels CSS pour l’écran virtuel.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -141,7 +136,6 @@ public class SandboxDemo {
         // setDeviceDpi – typical desktop DPI (96 is the default for most monitors)
         loadOptions.setDeviceDpi(96);
 ```
-```
 
 **Pourquoi c’est important :**  
 Une taille d’écran virtuelle de 1280 × 720 px émule un affichage d’ordinateur portable typique, garantissant que les mises en page réactives sont rendues correctement. Définir `deviceDpi` à 300 dpi produit une sortie haute définition adaptée aux PDF prêts à l’impression.
@@ -150,11 +144,9 @@ Une taille d’écran virtuelle de 1280 × 720 px émule un affichage d’
 
 La classe `Document` représente un document HTML unique en mémoire.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 2️⃣ Load the HTML file with the options we just set.
         Document document = new Document("YOUR_DIRECTORY/responsive.html", loadOptions);
-```
 ```
 
 Si le fichier ne peut être trouvé, Aspose lève `FileNotFoundException`. Dans le code de production, vous devriez attraper cette exception et éventuellement revenir à une chaîne HTML en ligne.
@@ -163,13 +155,11 @@ Si le fichier ne peut être trouvé, Aspose lève `FileNotFoundException`. Dans 
 
 Vous pouvez modifier la DPI ou la taille d’écran avant le premier rendu, mais toute modification après la création du `Document` nécessite de recharger le document car les paramètres deviennent immuables.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 3️⃣ Adjust DPI for a high‑resolution render (optional).
         loadOptions.setDeviceDpi(300);   // 300 DPI is common for print‑ready images
         // 4️⃣ Change screen size for a mobile layout test.
         loadOptions.setScreenSize(new Size(375, 667)); // iPhone X viewport
-```
 ```
 
 Pour des PDF ultra‑haute résolution, augmentez la DPI à 600 dpi ; pour les images d’aperçu web, 96 dpi suffit.
@@ -179,8 +169,7 @@ Pour des PDF ultra‑haute résolution, augmentez la DPI à 600 dpi ; pour l
 `Element.getComputedStyle()` renvoie un objet `ComputedStyle` qui contient les valeurs CSS finales, résolues par la cascade, pour l’élément.  
 `Element` représente un élément HTML dans le DOM et fournit des méthodes pour accéder à son style calculé.  
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
         // 5️⃣ Retrieve the <body> element.
         Element bodyElement = document.getBody();
 
@@ -190,22 +179,18 @@ Pour des PDF ultra‑haute résolution, augmentez la DPI à 600 dpi ; pour l
     }
 }
 ```
-```
 
 Lorsque `responsive.html` contient `body { background: #ff5722; }`, la console affichera la représentation RGBA de cette couleur.
 
 ```text
-// Placeholder for code block – original tutorial uses ```
 Computed background color: rgba(255,87,34,1)
-```
 ```
 
 ### Étape 5 : rendre le document en PDF
 
 Enfin, convertissez le document HTML en mémoire en PDF en utilisant la classe `PdfSaveOptions`.
 
-```text
-// Placeholder for code block – original tutorial uses ```java
+```java
 import com.aspose.html.load.HtmlLoadOptions;
 import com.aspose.html.load.Size;
 import com.aspose.html.dom.Document;
@@ -233,7 +218,6 @@ public class SandboxDemo {
                 bodyElement.getComputedStyle().getBackgroundColor());
     }
 }
-```
 ```
 
 Le PDF généré conservera la couleur d’arrière‑plan exacte, la mise en page et les graphiques haute résolution définis par le réglage de la DPI.
@@ -277,11 +261,3 @@ Computed background color: rgba(255,255,255,1)
 - [Comment convertir du HTML en PDF Java - Définir les marges de page avec Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convertir HTML en PDF en Java - Définir la taille et la résolution de la page PDF](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Convertir HTML en PDF Java – Configurer l’environnement dans Aspose.HTML](/html/java/configuring-environment/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

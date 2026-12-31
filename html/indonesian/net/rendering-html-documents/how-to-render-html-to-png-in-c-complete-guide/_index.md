@@ -23,10 +23,6 @@ title: Cara Merender HTML ke PNG di C# – Panduan Lengkap
 url: /id/net/rendering-html-documents/how-to-render-html-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender HTML ke PNG di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **cara merender html** langsung ke file gambar tanpa harus mengatur mesin peramban sendiri? Anda tidak sendirian. Dalam banyak skenario desktop atau sisi‑server, Anda membutuhkan snapshot cepat dari sebuah halaman web—misalnya thumbnail email, pratinjau sampul PDF, atau pengujian UI otomatis. Kabar baiknya? Dengan Aspose.Html Anda dapat **convert html to png** hanya dengan beberapa baris kode C#.
@@ -231,8 +227,3 @@ Anda kini tahu **cara merender html** ke file PNG menggunakan Aspose.Html di C#.
 Punya pertanyaan tentang kasus tepi, lisensi, atau penyetelan performa? Tinggalkan komentar di bawah atau lihat dokumentasi resmi Aspose.Html untuk penjelasan lebih mendalam. Selamat coding, dan nikmati mengubah HTML menjadi gambar yang indah!  
 
 ![how to render html example](/images/html-to-png-sample.png "how to render html example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

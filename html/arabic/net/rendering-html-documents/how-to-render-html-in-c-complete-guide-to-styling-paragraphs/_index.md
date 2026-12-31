@@ -22,10 +22,6 @@ title: كيفية عرض HTML في C# – دليل كامل لتنسيق الف�
 url: /ar/net/rendering-html-documents/how-to-render-html-in-c-complete-guide-to-styling-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عرض HTML في C# – دليل كامل لتنسيق الفقرات
 
 هل تساءلت يومًا **how to render html** مباشرةً من C# دون تشغيل متصفح؟ ربما تحتاج إلى صورة مصغرة لتقرير، أو تريد إنشاء صورة مرفقة بالبريد الإلكتروني. باختصار، تحتاج إلى طريقة موثوقة لتحويل العلامات إلى صورة bitmap. الخبر السار؟ Aspose.HTML يجعل الأمر سهلًا للغاية، ويمكنك أيضًا **how to style paragraph** العناصر، **set font size**، **set font weight**، و **set font style** أثناء ذلك.
@@ -207,8 +203,3 @@ class Program
 - إضافة صور خلفية أو تدرجات لمرئيات أغنى
 
 لا تتردد في التجربة—غيّر الألوان، استبدل الخط، أو عدّل حجم القماش. الـ API مرن بما يكفي للنماذج الأولية السريعة والحلول الإنتاجية على حد سواء. نتمنى لك برمجة سعيدة، وأن يكون HTML المصوَّر دائمًا مثاليًا على مستوى البكسل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

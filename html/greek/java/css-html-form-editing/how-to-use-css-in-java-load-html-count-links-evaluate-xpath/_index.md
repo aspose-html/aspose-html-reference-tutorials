@@ -54,10 +54,6 @@ title: Πώς να χρησιμοποιήσετε CSS στην Java – Φορτ
 url: /el/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε CSS σε Java – Φόρτωση HTML, Καταμέτρηση Συνδέσμων & Αξιολόγηση XPath
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε** επιλεκτές CSS ενώ επεξεργάζεστε ένα αρχείο HTML σε Java; Ίσως να δημιουργείτε έναν web‑crawler, έναν scraper, ή απλώς χρειάζεστε να ελέγξετε έναν στατικό ιστότοπο. Τα καλά νέα; Δεν χρειάζεται να γράψετε έναν προσαρμοσμένο parser από την αρχή—σύγχρονες βιβλιοθήκες σας επιτρέπουν να συνδυάσετε επιλεκτές CSS4 με εκφράσεις XPath 3.1 σε μια ενιαία, τακτοποιημένη ροή εργασίας.
@@ -265,10 +261,7 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, δώστε αστέρι στο αποθετήριο, ή αφήστε ένα σχόλιο με τις δικές σας περιπτώσεις χρήσης. Καλή προγραμματιστική!
 
-![how to use css example diagram](https://example.com/diagram.png "how to use css example")
-
 ---
-
 
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
@@ -277,8 +270,3 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Edit CSS - Advanced External CSS Editing with Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

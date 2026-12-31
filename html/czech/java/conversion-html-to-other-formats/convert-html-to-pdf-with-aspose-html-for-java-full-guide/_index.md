@@ -50,10 +50,6 @@ title: Převod HTML do PDF pomocí Aspose HTML pro Java – kompletní průvodce
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-with-aspose-html-for-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF pomocí Aspose HTML for Java – Kompletní tutoriál
 
 Už jste někdy potřebovali **převést HTML do PDF**, ale uvízli jste v podrobnostech? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když chtějí spolehlivé PDF připravené pro produkci z webového obsahu. Dobrá zpráva? S Aspose HTML for Java to zvládnete během několika řádků a zároveň se naučíte, jak **aktivovat smart shrinking**, **nastavit barvu pozadí PDF** a dokonce vytvořit **PDF s bílým pozadím** pro dokonalý tisk.
@@ -250,17 +246,10 @@ Právě jsme prošli, jak **převést HTML do PDF** pomocí Aspose HTML for Ja
 
 Jste připraveni na další krok? Zkuste přidat záhlaví a zápatí, vložit fonty nebo generovat PDF z dynamických HTML šablon. Můžete také prozkoumat **Aspose.PDF for Java**
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Create PDF from HTML – Set User Style Sheet in Aspose.HTML for Java](/html/english/java/configuring-environment/set-user-style-sheet/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

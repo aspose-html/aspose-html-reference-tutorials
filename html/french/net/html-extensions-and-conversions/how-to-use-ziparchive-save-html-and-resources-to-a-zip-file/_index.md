@@ -26,10 +26,6 @@ title: Comment utiliser ZipArchive – Enregistrer le HTML et les ressources dan
 url: /fr/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser ZipArchive – Enregistrer HTML et ressources dans un fichier ZIP
 
 Vous vous êtes déjà demandé **comment utiliser ZipArchive** pour regrouper une page HTML avec ses images, CSS et autres ressources ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent livrer un package HTML autonome, surtout lorsque la page référence des ressources externes. La bonne nouvelle ? En quelques lignes de C# et Aspose.HTML, vous pouvez **convertir HTML en ZIP**, **enregistrer HTML en ZIP**, et même **compresser les images HTML** sans quitter votre IDE.
@@ -275,8 +271,3 @@ Prochaines étapes que vous pourriez explorer :
 - **Intégrer avec ASP.NET Core** pour diffuser le zip directement au navigateur client (`FileStreamResult`).
 
 Vous avez d’autres questions sur le zip de HTML, la gestion des polices ou l’optimisation de la taille des images ? Laissez un commentaire ou contactez‑moi sur Stack Overflow. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

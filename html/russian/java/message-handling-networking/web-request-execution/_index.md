@@ -10,11 +10,6 @@ url: /ru/java/message-handling-networking/web-request-execution/
 weight: 14
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML в PDF – Выполнение веб‑запросов в Aspose.HTML для Java
 
 ## Введение
@@ -160,10 +155,3 @@ A: Вы можете приобрести лицензию на Aspose.HTML со
 **Последнее обновление:** 2026-02-23  
 **Тестировано с:** Aspose.HTML for Java 24.11 (latest at time of writing)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

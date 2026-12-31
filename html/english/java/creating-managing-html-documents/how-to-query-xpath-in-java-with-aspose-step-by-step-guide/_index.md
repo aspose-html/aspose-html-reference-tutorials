@@ -23,10 +23,6 @@ title: How to query xpath in Java with Aspose – Step‑by‑Step Guide
 url: /java/creating-managing-html-documents/how-to-query-xpath-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to query xpath in Java with Aspose – Complete Guide
 
 Ever wondered **how to query xpath** inside a Java program without pulling in a heavyweight DOM library? You're not alone. Many developers need to read an HTML file java, locate specific elements, and then count links or iterate over a NodeList java—all in a clean, type‑safe way.  
@@ -216,8 +212,3 @@ You now know **how to query xpath** in Java using the Aspose HTML API, how to **
 Next steps? Try extracting other attributes (like `data-id`), switch the selector to target `<section>` elements, or experiment with XPath functions such as `position()` to paginate results. The same pattern scales from tiny snippets to full‑blown web‑scraping utilities.
 
 Got a twist you’d like to share? Leave a comment, or fork the snippet on GitHub and submit a pull request. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

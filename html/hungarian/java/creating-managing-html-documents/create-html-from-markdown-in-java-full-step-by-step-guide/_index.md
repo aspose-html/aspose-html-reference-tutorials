@@ -24,10 +24,6 @@ title: HTML létrehozása Markdownból Java‑ban – Teljes lépésről‑lép�
 url: /hu/java/creating-managing-html-documents/create-html-from-markdown-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML létrehozása markdownból Java‑ban – Teljes lépés‑ről‑lépésre útmutató
 
 Valaha is szükséged volt **HTML létrehozására markdownból**, de nem tudtad, melyik könyvtár teszi ezt tisztán Java‑ban? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor könnyű jelölőnyelvből web‑kész formátumba szeretné átalakítani a tartalmat. A jó hír, hogy az Aspose.HTML megkönnyíti a feladatot, sőt akár saját CSS‑t is beilleszthetsz a folyamat során.
@@ -232,8 +228,3 @@ Most már tudod, hogyan **hozz létre HTML‑t markdownból** Java‑ban az Aspo
 Készen állsz a következő kihívásra? Próbáld meg egy egész dokumentációs mappát konvertálni, vagy kísérletezz különböző CSS témákkal, hogy illeszkedjenek a márkádhoz. Ha más nyelveken kell markdownot konvertálni, a logika ugyanaz marad – csak cseréld ki a Java‑specifikus API‑kat a .NET vagy Python megfelelőire.
 
 Boldog kódolást, és legyen a markdownod mindig gyönyörű HTML‑re változva, gond nélkül!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak renderovat HTML do PNG pomocí Aspose.Html – krok za krokem
 url: /cs/net/generate-jpg-and-png-images/how-to-render-html-to-png-with-aspose-html-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat HTML do PNG pomocí Aspose.Html – krok za krokem průvodce
 
 Už jste se někdy zamysleli nad tím, **jak renderovat HTML** do bitmapového souboru? V tomto průvodci vám ukážeme, **jak renderovat HTML** do PNG pomocí Aspose.Html pro .NET. Ať už vytváříte reportingovou službu, generujete náhledy pro e‑maily, nebo jen potřebujete rychlý vizuál úryvku, převod HTML na obrázek je užitečný trik.
@@ -127,8 +123,6 @@ Pokud adresář neexistuje, `Save` vyhodí výjimku – ujistěte se tedy, že c
 
 Po spuštění programu byste měli najít `output.png` na zadaném umístění. Po otevření uvidíte bílé plátno 800 × 600 s tučným slovem **Hello**, vycentrovaným (nebo zarovnaným vlevo podle vašich HTML). Zde je rychlý vizuální placeholder:
 
-![příklad renderování html](https://example.com/placeholder.png "renderování html do PNG pomocí Aspose.Html")
-
 *Alt text obrázku*: **renderování html** – příklad výstupního PNG vygenerovaného pomocí Aspose.Html.
 
 ## Okrajové případy a časté otázky
@@ -216,8 +210,3 @@ Prošli jsme **jak renderovat HTML** do PNG obrázku pomocí Aspose.Html, pokrý
 Co dál? Zkuste vyměnit formát PNG za JPEG, pokud záleží na velikosti souboru, experimentujte s vyššími DPI nastavení pro výstup v tiskové kvalitě, nebo vložte vygenerované PNG do PDF generátoru pro kompletní dokumentový workflow. API je dostatečně flexibilní, aby zvládlo všechny tyto scénáře.
 
 Pokud narazíte na nějaké potíže – například chybějící font nebo neočekávané rozložení – zanechte komentář níže. Šťastné renderování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

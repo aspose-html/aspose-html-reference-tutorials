@@ -24,10 +24,6 @@ title: Jak povolit JavaScript v Java HTMLDocument – krok za krokem průvodce
 url: /cs/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit JavaScript v Java HTMLDocument – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak povolit JavaScript**, když načítáte HTML soubor z Javy? Možná vytváříte generátor reportů, web‑scraper nebo headless preview engine a potřebujete, aby se spustila logika na straně klienta. Dobrá zpráva? S Aspose.HTML můžete proměnit to „možná“ na pevné „ano, funguje“.
@@ -44,8 +40,6 @@ V tomto tutoriálu si projdeme načítání HTML s podporou JavaScriptu, spušt�
 - Oblíbené IDE (IntelliJ, Eclipse, VS Code…) – cokoliv, co umí kompilovat Javu
 
 Žádné externí prohlížeče, žádný Selenium, jen čistá Java a Aspose.HTML.
-
-![jak povolit JavaScript v Java HTMLDocument](placeholder.png)
 
 *Alt text: jak povolit JavaScript v Java HTMLDocument*
 
@@ -223,8 +217,3 @@ Každé z těchto témat staví přímo na základu **load html with javascript*
 ### Závěrečné myšlenky
 
 Právě jste se naučili **jak povolit JavaScript** v Java HTMLDocument, spustili skript stránky a získali výsledek zpět do vaší aplikace. Jedná se o jednoduchý vzor, který odemyká spoustu skryté funkčnosti v jinak statických HTML souborech. Klidně upravte příklad, experimentujte s různými skripty a integrujte tento přístup do větších projektů. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

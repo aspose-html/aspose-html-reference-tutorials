@@ -24,10 +24,6 @@ title: Hogyan zipeljük a HTML-t az Aspose.HTML‑el – Lépésről lépésre �
 url: /hu/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csomagoljuk ZIP‑be a HTML‑t az Aspose.HTML‑el – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan zip‑eljük** a HTML fájlokat anélkül, hogy parancssori eszközt kellene elővenned vagy egy csomó sablonkódot írnál? Nem vagy egyedül. Sok fejlesztőnek szüksége van arra, hogy egy HTML oldalt a képekkel, CSS‑sel és szkriptekkel együtt csomagoljon, hogy egyetlen archívumként küldhesse el — gondolj egy hordozható weboldal csomagra, amelyet e‑mailben vagy a felhőben tárolhatsz.
@@ -157,8 +153,6 @@ Amikor ez a blokk befejeződik, az `output.zip` a következőket tartalmazza:
 - `sample.html` (a fő dokumentum)
 - Minden hivatkozott kép, CSS fájl, JavaScript fájl stb., megőrizve a mappaszerkezetet.
 
-![hogyan zip‑eljük a html példát](https://example.com/placeholder.png "hogyan zip‑eljük a html példát")
-
 *A fenti kép szemlélteti a generált ZIP‑en belüli mappaszerkezetet.*
 
 ---
@@ -202,8 +196,3 @@ Ha valamelyik erőforrás hiányzik, ellenőrizd, hogy az eredeti HTML helyes re
 | **Unicode fájlnevek hibásak** | A nem‑ASCII karakterek nem megfelelően kódolódnak. | Győződj meg róla, hogy a projekt UTF‑8‑at használ, és állítsd be az `entry.NameEncoding = Encoding.UTF8`‑t. |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

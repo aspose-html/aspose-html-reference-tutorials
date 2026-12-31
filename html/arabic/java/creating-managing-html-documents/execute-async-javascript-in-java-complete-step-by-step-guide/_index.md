@@ -22,10 +22,6 @@ title: تنفيذ جافاسكريبت غير المتزامن في جافا –
 url: /ar/java/creating-managing-html-documents/execute-async-javascript-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ جافاسكريبت غير المتزامن في جافا – دليل خطوة بخطوة كامل
 
 هل احتجت يوماً إلى **تنفيذ جافاسكريبت غير المتزامن** من تطبيق جافا لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عند محاولة ربط جافا من جانب الخادم مع السكريبتات من جانب العميل. الخبر السار هو أنه باستخدام Aspose.HTML يمكنك تشغيل استدعاء `fetch` كامل، قراءة ملف JSON محلي، وإرجاع النتيجة إلى كود جافا الخاص بك—دون الحاجة إلى متصفح.
@@ -212,8 +208,6 @@ public class JsExecution {
 
 ## نظرة بصرية  
 
-![لقطة شاشة نتيجة تنفيذ جافاسكريبت غير المتزامن](https://example.com/placeholder.png "إخراج وحدة التحكم لتنفيذ جافاسكريبت غير المتزامن")
-
 *نص بديل للصورة:* **تنفيذ جافاسكريبت غير المتزامن** إظهار عنوان تم جلبه في مخرجات وحدة التحكم.
 
 ---
@@ -231,8 +225,3 @@ public class JsExecution {
 كل هذه الامتدادات لا تزال تدور حول الأفكار الأساسية لتحميل HTML، قراءة JSON، وتشغيل JavaScript fetch—لذا فأنت جاهز لتجارب أعمق.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tworzenie HTML z ciągu znaków w C# – Przewodnik krok po kroku
 url: /pl/net/working-with-html-documents/create-html-from-string-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie HTML z ciągu znaków w C# – przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć HTML z ciągu znaków** w aplikacji .NET i nie wiedziałeś, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy chce generować dynamiczne strony, treści e‑maili lub markup gotowy do PDF‑a „w locie”. Dobra wiadomość? Dzięki Aspose.HTML możesz zamienić surowy ciąg na w pełni funkcjonalny dokument HTML, dokładnie określić, jak ma być zapisany, a nawet przesłać wynik bezpośrednio do strumienia pamięci. W tym samouczku przejdziemy przez cały proces — **jak zapisać HTML**, **konwertować HTML do strumienia** i podłączyć **niestandardowy handler zasobów** przy użyciu `HtmlSaveOptions`.
@@ -42,8 +38,6 @@ Kiedykolwiek potrzebowałeś **utworzyć HTML z ciągu znaków** w aplikacji .NE
 - Visual Studio, Rider lub dowolny edytor, którego używasz.
 
 To wszystko. Bez dodatkowych usług, bez zewnętrznych plików, tylko kod.
-
-![Diagram illustrating how to create HTML from string, save it, and pipe it into a stream](placeholder-image.png "Create HTML from string flow diagram")
 
 ## Krok 1 – Utwórz projekt i zainstaluj Aspose.HTML
 
@@ -217,8 +211,3 @@ Jeśli podobało Ci się to wprowadzenie, spróbuj zamienić konstruktor `HTMLDo
 ### TL;DR
 
 Teraz wiesz, jak **tworzyć HTML z ciągu znaków** w C#, kontrolować **sposób zapisu HTML**, **konwertować HTML do strumienia** oraz podłączyć **niestandardowy handler zasobów** za pomocą `Aspose.HtmlSaving.HtmlSaveOptions`. Kod jest w pełni gotowy do uruchomienia, wyjaśnienia obejmują zarówno *co*, jak i *dlaczego*, a dodatkowo otrzymałeś wskazówki dotyczące rzeczywistych scenariuszy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

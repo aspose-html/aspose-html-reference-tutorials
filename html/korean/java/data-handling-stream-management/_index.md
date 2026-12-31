@@ -7,10 +7,6 @@ weight: 22
 url: /ko/java/data-handling-stream-management/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.HTML에서의 데이터 처리 및 스트림 관리
 
 ## 소개
@@ -28,9 +24,3 @@ Aspose.HTML for Java로 HTML 데이터 처리의 비밀을 밝힐 준비가 되�
 메모리 스트림을 사용하여 Aspose.HTML for Java로 HTML을 JPEG로 변환합니다. HTML을 이미지로 원활하게 변환하기 위한 단계별 가이드를 따르세요.
 ### [Java 고정 스레드 풀: 병렬 파일에서 이미지 수 세기](./java-fixed-thread-pool-count-images-in-parallel-files/)
 Java 고정 스레드 풀을 사용하여 병렬 파일에서 이미지를 효율적으로 카운트하는 방법을 단계별로 안내합니다.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

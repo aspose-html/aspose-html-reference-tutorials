@@ -66,10 +66,6 @@ title: Aspose.HTML for Python के साथ रिसोर्स विक�
 url: /hi/python/general/how-to-use-resource-options-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python के साथ रिसोर्स ऑप्शन कैसे उपयोग करें
 
 यदि आप **रिसोर्स** हैंडलिंग ऑप्शन को Aspose.HTML for Python के साथ कैसे उपयोग करें, इस बारे में सोच रहे हैं, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान देता है। आप सीखेंगे कि `ResourceHandlingOptions` को कैसे कॉन्फ़िगर करें, अधिकतम हैंडलिंग डेप्थ को सीमित करें, और बड़ी HTML पेज को मेमोरी समाप्त हुए बिना लोड करें।
@@ -86,7 +82,7 @@ Aspose.HTML for Python लाइब्रेरी और एक मानक Py
 ## Prerequisites
 
 * Python 3.8 या बाद का संस्करण स्थापित हो।
-* Aspose.HTML for Python पैकेज (`aspose-html`) स्थापित हो (`pip install aspose-html`)।
+* Aspose.HTML for Python पैकेज (`aspose-html`) स्थापित हो (`pip install aspose-html-net`)।
 * एक सैंपल HTML फ़ाइल (जैसे `bigpage.html`) जिसमें नेस्टेड रिसोर्सेज हों।
 * Python सिंटैक्स और ऑब्जेक्ट‑ओरिएंटेड प्रोग्रामिंग की बुनियादी समझ।
 
@@ -240,8 +236,3 @@ A: No. Inline resources are part of the original HTML and are always processed. 
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

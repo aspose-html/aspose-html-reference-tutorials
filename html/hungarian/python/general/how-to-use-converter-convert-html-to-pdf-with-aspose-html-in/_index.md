@@ -31,10 +31,6 @@ title: Hogyan használjuk a konvertert – HTML PDF-re konvertálása az Aspose.
 url: /hu/python/general/how-to-use-converter-convert-html-to-pdf-with-aspose-html-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a konvertert – HTML PDF-re konvertálása Aspose.HTML segítségével Pythonban
 
 Valaha is elgondolkodtál **how to use converter**-on, hogy egy hatalmas HTML oldalt egy elegáns PDF fájlba alakítsd? Nem vagy egyedül. Sok fejlesztő akad el, amikor **convert html to pdf**-t kell végrehajtania, de nem tudja, mely API beállítások tartják a folyamatot gyorsan és memória‑kímélő módon. Ebben az útmutatóban pontosan megmutatom, hogyan használhatod a **how to use converter**-t az Aspose.HTML for Python-ból, végigvezetlek egy HTML dokumentum betöltésén, az erőforrás-kezelés finomhangolásán, és végül a PDF mentésén. A végére egy kész‑futásra kész szkriptet kapsz, és világos megértést arról, miért fontos minden opció.
@@ -54,13 +50,13 @@ Mielőtt belemerülnénk, győződj meg róla, hogy rendelkezel:
 
 * Python 3.8+ telepítve (a kód típusjelöléseket használ, de korábbi 3.x verziókon is működik).  
 * Aktív Aspose.HTML for Python licenc (elindíthatod egy ingyenes próbaidőszakkal).  
-* Az Aspose.HTML csomag telepítve a `pip install aspose-html` paranccsal.  
+* Az Aspose.HTML csomag telepítve a `pip install aspose-html-net` paranccsal.  
 * Egy helyi HTML fájl, amelyet konvertálni szeretnél (a példa a `huge_page.html`-t használja).  
 
 Ha még nem telepítetted a csomagot, futtasd:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ennyi—további semmi nem szükséges.
@@ -179,8 +175,6 @@ for html_file in source_dir.glob("*.html"):
 
 ## Kép: Hogyan használjuk a konvertert diagram
 
-![how to use converter example diagram](https://example.com/images/how-to-use-converter.png "how to use converter")
-
 *Alt text:* **how to use converter** – vizuális folyamat a HTML betöltésétől a PDF mentéséig.
 
 ## Gyakori kérdések megválaszolva
@@ -223,8 +217,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

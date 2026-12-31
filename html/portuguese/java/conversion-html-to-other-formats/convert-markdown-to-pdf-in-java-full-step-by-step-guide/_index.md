@@ -32,10 +32,6 @@ title: Converter Markdown para PDF em Java – Guia Completo Passo a Passo
 url: /pt/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Markdown para PDF em Java – Guia Completo Passo a Passo
 
 Já se perguntou **como converter markdown para pdf** sem sair do seu IDE? Você não está sozinho. Muitos desenvolvedores precisam transformar arquivos README, rascunhos de blogs ou especificações técnicas em PDFs bem formatados para compartilhamento, e fazer isso programaticamente economiza muito tempo de copiar e colar manualmente.
@@ -258,8 +254,6 @@ Abra `readme.pdf` – você deverá ver um documento bem formatado que espelha a
 
 Se precisar de numeração de páginas ou um título em cada página, injete um pouco de CSS e um bloco HTML `<header>`/`<footer>`.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -267,8 +261,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as t
 - [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Como Converter HTML para PDF Java – Usando Aspose.HTML para Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Converter HTML para PDF Java – Configurando o Ambiente no Aspose.HTML](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

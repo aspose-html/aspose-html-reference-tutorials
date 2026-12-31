@@ -41,10 +41,6 @@ title: 使用 Python 从 HTML 中提取 SVG 的完整指南
 url: /zh/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 从 HTML 中提取 SVG – 完整指南
 
 是否曾经想过 **如何从杂乱的 HTML 页面中提取 SVG** 而不抓狂？你并不孤单。无论你是在构建网页爬虫、设计流水线，还是仅仅需要批量导出图标，掌握 **如何提取 SVG** 都是一个省时省力的实用技巧。
@@ -58,7 +54,7 @@ url: /zh/python/general/how-to-extract-svg-from-html-with-python-complete-guide/
 在开始之前，请确保你拥有：
 
 * Python 3.8+（代码使用 f‑string，最低要求 3.6+）
-* `pip install aspose-html` – 为我们的 HTML 解析提供商业库
+* `pip install aspose-html-net` – 为我们的 HTML 解析提供商业库
 * 一个包含 `input.html` 文件的文件夹，文件中有你想提取的 SVG
 * 对输出目录的写入权限（我们将其称为 `YOUR_DIRECTORY`）
 
@@ -264,8 +260,3 @@ print("\n✅ Extraction complete. Check the", OUTPUT_DIR, "folder for your SVGs.
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
 - [How to Convert SVG to XPS with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Rendre un document SVG au format PNG dans .NET avec Aspose.HTML](/html/french/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

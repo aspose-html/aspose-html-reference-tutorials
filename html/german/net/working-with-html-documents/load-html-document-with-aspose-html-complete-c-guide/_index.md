@@ -24,10 +24,6 @@ title: HTML-Dokument mit Aspose.HTML laden – Vollständiger C#‑Leitfaden
 url: /de/net/working-with-html-documents/load-html-document-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Dokument mit Aspose.HTML laden – Vollständige C#‑Anleitung
 
 Haben Sie jemals ein **HTML‑Dokument** in einer .NET‑Anwendung laden müssen, waren sich aber nicht sicher, wie Sie jede Ressource — CSS, Bilder, sogar eingebettete Schriften — genau dort behalten können, wo Sie sie benötigen? Sie sind nicht allein. In diesem Tutorial führen wir Sie Schritt für Schritt durch das Laden eines HTML‑Dokuments, die Verwendung eines **benutzerdefinierten Resource‑Handlers**, das Einbetten von Schriften, das Zurückspulen eines Memory‑Streams und schließlich den Aufruf von **aspose html save**, sodass die Ausgabe für nachgelagerte Verwendungen bereitsteht.
@@ -221,8 +217,3 @@ Wir haben gezeigt, wie man ein **html document** mit Aspose.HTML **lädt**, eine
 - **Eine Caching‑Schicht implementieren** für häufig genutzte Ressourcen, um I/O bei wiederholten Saves zu reduzieren.
 
 Experimentieren Sie gern, brechen Sie Dinge bewusst und kommen Sie dann zu diesem Leitfaden zurück, um schnell wieder aufzuräumen. Viel Spaß beim Coden und möge Ihr HTML stets exakt so rendern, wie Sie es erwarten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

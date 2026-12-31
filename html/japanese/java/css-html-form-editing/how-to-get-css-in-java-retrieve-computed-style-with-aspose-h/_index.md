@@ -23,10 +23,6 @@ title: JavaでCSSを取得する – Aspose.HTMLで計算されたスタイル�
 url: /ja/java/css-html-form-editing/how-to-get-css-in-java-retrieve-computed-style-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでCSSを取得する方法 – Aspose.HTMLで計算済みスタイルを取得
 
 HTML ドキュメントから **CSS を取得する方法** を Java コードで書くときに、考えたことはありませんか？ あなただけではありません。多くの開発者が、元の CSS が外部スタイルシートにある場合に、ブラウザエンジンが計算した style 属性を読み取る壁にぶつかります。  
@@ -265,8 +261,6 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 
 ## ビジュアルサマリー
 
-![JavaでCSSを取得する方法 – HTML の読み込み、window の取得、要素の取得、スタイル抽出のフロー図](placeholder-image.png "JavaでCSSを取得する方法 – HTML の読み込み、window の取得、要素の取得、スタイル抽出のフロー図")
-
 *Alt text:* *JavaでCSSを取得する方法 – HTML の読み込み、window の取得、要素の取得、スタイル抽出の手順を示す図。*
 
 ---
@@ -282,8 +276,3 @@ int widthPx = Integer.parseInt(widthStr.replaceAll("[^0-9]", ""));
 * **大規模なウェブスクレイピングパイプライン**への統合
 
 ぜひ試してみて、問題があればコメントで質問してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

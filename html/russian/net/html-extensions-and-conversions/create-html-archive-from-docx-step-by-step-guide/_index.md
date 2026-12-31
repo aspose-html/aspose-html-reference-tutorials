@@ -22,10 +22,6 @@ title: Создание HTML‑архива из DOCX – пошаговое �
 url: /ru/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание HTML‑архива из DOCX – Полный учебник C#
 
 Когда‑то вам нужно **создать HTML‑архив из DOCX**, но вы не знали, как собрать полученные файлы в один пакет? Вы не одиноки. Будь то функция предварительного просмотра в вебе или экспорт документов для офлайн‑использования, преобразование Word‑файла в самодостаточный HTML‑ZIP‑архив – частая задача.  
@@ -185,8 +181,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![Диаграмма, иллюстрирующая поток от DOCX к HTML‑архиву и ZIP‑файлу](https://example.com/diagram-create-html-archive-from-docx.png "Диаграмма создания HTML‑архива из DOCX")
-
 *Текст alt изображения: "Диаграмма, показывающая, как создать HTML‑архив из DOCX и сгенерировать ZIP‑файл из Word‑документа."*
 
 ---
@@ -198,8 +192,3 @@ styles.css   (auto‑generated stylesheet)
 Теперь вы можете встроить этот фрагмент кода в более крупные приложения — веб‑API, фоновые сервисы или даже настольные инструменты. Далее попробуйте поэкспериментировать с пользовательским CSS, встраиванием шрифтов или добавлением JSON‑манифеста для более богатой интеграции.  
 
 Если возникнут проблемы или появятся идеи для улучшений, оставляйте комментарий ниже. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

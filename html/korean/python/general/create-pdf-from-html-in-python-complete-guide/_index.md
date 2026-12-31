@@ -65,10 +65,6 @@ title: Python으로 HTML에서 PDF 만들기 – 완전 가이드
 url: /ko/python/general/create-pdf-from-html-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 PDF로 만들기 – 완전 가이드
 
 Python으로 **HTML에서 PDF 만들기**가 필요했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑앱에서 영수증, 보고서, 마케팅 전단지를 실시간으로 생성하는데, 인쇄 가능한 문서를 얻는 가장 좋은 방법은 **HTML을 PDF로 변환**하는 것입니다.  
@@ -103,7 +99,7 @@ Aspose 사용 경험은 필요 없으며, 기본적인 Python 지식과 최신 P
 먼저 Aspose.HTML 라이브러리를 설치해야 합니다. 상용 제품이지만 학습 및 프로토타이핑에 충분한 무료 **평가 모드**를 제공합니다.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** 가상 환경(강력히 권장) 안에서 작업한다면, 명령을 실행하기 전에 환경을 활성화하세요. 이렇게 하면 의존성을 격리하고 버전 충돌을 방지할 수 있습니다.
@@ -281,8 +277,3 @@ html_doc.base_uri = "file:///YOUR_DIRECTORY/"
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

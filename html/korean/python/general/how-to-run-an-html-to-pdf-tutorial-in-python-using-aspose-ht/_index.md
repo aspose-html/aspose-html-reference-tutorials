@@ -34,10 +34,6 @@ title: Python에서 Aspose.HTML를 사용해 HTML을 PDF로 변환하는 튜토�
 url: /ko/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 HTML을 PDF로 변환하는 튜토리얼 – Aspose.HTML 빠른 가이드
 
 **html to pdf tutorial**이 필요하다면, 이 문서는 전체 과정을 단계별로 안내합니다. Python과 Aspose HTML 변환기를 사용하여 **generate pdf from html**을 IDE를 떠나지 않고 배울 수 있습니다.
@@ -59,7 +55,7 @@ url: /ko/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspos
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 위 명령을 실행하면 `aspose.html` 모듈이 Python 환경에 추가됩니다. 설치 후에는 `Converter` 클래스를 임포트할 수 있으며, 이는 **aspose html converter**의 핵심입니다.
@@ -205,8 +201,3 @@ Converter.convert(html_path, pdf_path, options)
 - [Java에서 HTML을 PDF로 변환하는 방법 – Aspose.HTML for Java 사용](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Aspose.HTML를 사용해 HTML을 PDF로 변환 – 전체 단계별 가이드](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Java에서 HTML을 PDF로 변환 – Aspose.HTML로 페이지 여백 설정](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

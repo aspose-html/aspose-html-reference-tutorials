@@ -64,10 +64,6 @@ url: /zh-hant/java/conversion-html-to-other-formats/convert-svg-to-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.HTML for Java 將 SVG 轉換為圖像
 
 ## 介紹
@@ -195,15 +191,8 @@ A7: 可以——只需在建立 `ImageSaveOptions` 時設定 `ImageFormat.Bmp`�
 **測試環境:** Aspose.HTML for Java 24.12 (latest)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.HTML for Java 將 SVG 轉換為 XPS](/html/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [在 Aspose.HTML for Java 中儲存 SVG 文件](/html/java/saving-html-documents/save-svg-document/)
 - [使用 Aspose.HTML for Java 將 HTML 轉換為 PNG](/html/java/conversion-html-to-various-image-formats/convert-html-to-png/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

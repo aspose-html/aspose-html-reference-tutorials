@@ -24,10 +24,6 @@ title: Element aan body toevoegen – Complete C#‑gids met Aspose.HTML
 url: /nl/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Element aan body toevoegen – Complete C#-gids met Aspose.HTML
 
 Heb je ooit moeten **append element to body** van een HTML‑document vanuit C# en je afgevraagd waarom de voorbeelden er altijd half‑afgewerkt uitzien? Je bent niet de enige. In veel quick‑start‑fragmenten zie je dat er een alinea wordt toegevoegd, maar de stylingdetails—zoals het **set font weight bold** maken van de tekst of het **set font family arial** gebruiken—worden weggelaten.  
@@ -256,8 +252,3 @@ Heb je een variatie geprobeerd? Deel het in de reacties, en happy coding!
 <img src="append-element-to-body.png" alt="voorbeeld van element aan body toevoegen" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

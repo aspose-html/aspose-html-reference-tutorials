@@ -30,10 +30,6 @@ title: XPath مع الفضاءات الاسمية في جافا – دليل ش�
 url: /ar/java/advanced-usage/xpath-with-namespaces-in-java-complete-guide-to-selecting-sv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPath مع المساحات الاسمية في Java – دليل كامل لاختيار عناصر SVG
 
 هل تساءلت يومًا كيف تستخدم **xpath with namespaces** عندما يحتوي HTML الخاص بك على SVG مضمّن؟ لست وحدك. في العديد من المشاريع الواقعية—مثل لوحات التحكم التي تدمج مخططات أو أدوات استخراج الويب التي تحتاج إلى بيانات متجهة—ليس الاستعلام عن DOM كافيًا لأن عناصر SVG تعيش في مساحة اسم XML منفصلة. الخبر السار؟ ببضع أسطر من Java يمكنك تسجيل مساحة اسم SVG، تشغيل تعبير XPath، واستخراج كل `<svg:path>` تحتاجه.
@@ -245,8 +241,3 @@ java -cp ".:path/to/aspose-html.jar" XPathNamespaceDemo
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Save SVG Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-svg-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

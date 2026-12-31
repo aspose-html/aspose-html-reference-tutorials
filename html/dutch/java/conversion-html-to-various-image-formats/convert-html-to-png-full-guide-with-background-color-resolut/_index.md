@@ -25,10 +25,6 @@ title: HTML naar PNG converteren – Complete gids met achtergrondkleur en resol
 url: /nl/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PNG converteren – Complete programmeertutorial
 
 Moet je **HTML naar PNG converteren** en wil je dat het resultaat scherp is en de juiste achtergrond heeft? Het converteren van HTML naar PNG met Aspose.HTML voor Java is eenvoudig, en je kunt ook **de achtergrondkleur van de afbeelding wijzigen**, **een transparante achtergrond vervangen**, en **de uitvoerresolutie instellen** in slechts een paar regels code.  
@@ -231,8 +227,3 @@ Voel je vrij om te experimenteren, dingen kapot te maken, en daarna terug te kom
 ![Voorbeeldoutput van HTML naar PNG](/images/convert-html-to-png.png "Schermafbeelding die een PNG toont die is gegenereerd vanuit HTML – HTML naar PNG converteren")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

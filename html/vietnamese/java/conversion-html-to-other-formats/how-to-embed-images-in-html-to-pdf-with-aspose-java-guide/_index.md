@@ -23,10 +23,6 @@ title: Cách nhúng hình ảnh trong HTML sang PDF với Aspose – Hướng d�
 url: /vi/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh trong HTML sang PDF với Aspose – Hướng dẫn Java
 
 Bạn đã bao giờ tự hỏi **cách nhúng hình ảnh** khi chuyển đổi HTML sang PDF trong Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi HTML của họ tham chiếu tới các hình ảnh nằm trong JAR hoặc trên máy chủ riêng, và kết quả chuyển đổi chỉ hiển thị các chỗ trống. Tin tốt là gì? Aspose HTML for Java cho phép bạn cài đặt một **bộ xử lý tài nguyên tùy chỉnh** để mọi hình ảnh, CSS hay script đều được giải quyết đúng cách theo nhu cầu của bạn.
@@ -270,10 +266,3 @@ Nếu bạn đã quen với cấu hình này, các bước tiếp theo hợp lý
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn hiển thị đúng như thiết kế!  
 
 ---  
-
-![how to embed images example](placeholder.png "how to embed images in PDF conversion")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

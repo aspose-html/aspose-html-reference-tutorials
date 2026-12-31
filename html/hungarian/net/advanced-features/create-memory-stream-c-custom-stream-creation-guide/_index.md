@@ -24,10 +24,6 @@ title: Memóriastream létrehozása C# – Egyéni stream létrehozási útmutat
 url: /hu/net/advanced-features/create-memory-stream-c-custom-stream-creation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memory stream létrehozása c# – Egyéni stream létrehozás útmutatója
 
 Valaha szükséged volt **memory stream létrehozása c#**-ra, de nem tudtad, melyik API-t válaszd? Nem vagy egyedül. Sok régi projektben megtalálod a `IOutputStorage`-t, míg az újabb kódbázisok a `ResourceHandler`-t részesítik előnyben. Bármelyik is legyen, a cél ugyanaz: egy `Stream` előállítása, amelyet a keretrendszered felhasználhat.
@@ -152,8 +148,6 @@ public class MyHandler : ResourceHandler
 
 ## Kép illusztráció
 
-![Diagram showing create memory stream c# process](https://example.com/images/create-memory-stream-diagram.png)
-
 *Alt text:* diagram a memory stream létrehozásának c# folyamatáról
 
 ## Teljes futtatható példa
@@ -259,8 +253,3 @@ V: A modern `ResourceHandler` kis extra terhet jelent a bázisosztály logikája
 Most lefedtük a **memory stream létrehozása c#** minden szempontját, amellyel a gyakorlatban találkozhatsz. Most már tudod, hogyan **hozz létre stream**-et a régi `IOutputStorage` mintával és az új `ResourceHandler` osztállyal, valamint láttál gyakorlati tippeket arra, hogyan **kezelj erőforrásokat** felelősségteljesen, és hogyan bővítsd a mintát **egyéni stream létrehozással** nagy fájlok vagy aszinkron szcenáriók esetén.
 
 Ready for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

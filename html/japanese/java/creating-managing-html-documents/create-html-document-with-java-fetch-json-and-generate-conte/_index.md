@@ -22,10 +22,6 @@ title: JavaでHTMLドキュメントを作成 – JSONを取得してコンテ�
 url: /ja/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLドキュメントの作成 – 完全なJavaチュートリアル
 
 オンザフライで **HTMLドキュメントを作成** したいが、リモートデータをどうやって取り込むか分からないことはありませんか？ あなたは一人ではありません。多くのプロジェクトで、JavaScriptでJSONを取得し、その結果をページに注入し、最終的なマークアップを静的ファイルとして保存したい場面があります。このガイドでは、Aspose.HTML for Java を使用してその手順をまさに実演します。
@@ -218,8 +214,3 @@ public class JsFetchExample {
 次のステップとして、配列オブジェクトをループ処理したり、CSS スタイルを追加したり、同じ手法で複数ページを生成したりしてみてください。`fetch` の URL を自分の API に置き換えれば、動的データを静的スナップショットに変換でき、SEO フレンドリーな事前レンダリングに最適です。
 
 Happy coding, and feel free to share your experiments in the comments!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

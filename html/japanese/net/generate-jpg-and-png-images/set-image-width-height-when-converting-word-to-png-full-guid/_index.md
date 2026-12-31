@@ -47,10 +47,6 @@ title: Word を PNG に変換する際の画像幅と高さの設定 – 完全�
 url: /ja/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word を PNG に変換するときに画像の幅と高さを設定する – 完全ガイド
 
 Ever wondered how to **set image width height** while you **convert Word to PNG**? You're not the only one. Many developers hit a wall when the default export gives a blurry picture or the wrong dimensions, and then they spend hours hunting for a fix that actually works.
@@ -336,8 +332,3 @@ namespace WordToPngDemo
 - [DOCX を PNG/JPG に変換する際のアンチエイリアス有効化方法](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [docx を png に変換 – zip アーカイブ作成 C# チュートリアル](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

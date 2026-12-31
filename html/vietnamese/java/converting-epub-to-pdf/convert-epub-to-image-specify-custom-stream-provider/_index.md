@@ -65,10 +65,6 @@ url: /vi/java/converting-epub-to-pdf/convert-epub-to-image-specify-custom-stream
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất hình ảnh từ EPUB – Chỉ định nhà cung cấp luồng tùy chỉnh cho việc chuyển đổi EPUB sang hình ảnh
 
 Trong hướng dẫn này, bạn sẽ học **cách trích xuất hình ảnh từ EPUB** bằng **Aspose.HTML for Java** với một nhà cung cấp luồng tùy chỉnh. Cho dù bạn đang xây dựng dịch vụ xem trước ebook dựa trên đám mây hoặc cần tạo thumbnail cho thư viện kỹ thuật số, cách tiếp cận được trình bày ở đây cho phép bạn kiểm soát hoàn toàn đầu ra hình ảnh mà không cần chạm vào hệ thống tệp.
@@ -207,15 +203,8 @@ try (java.io.FileOutputStream fileOutputStream = new java.io.FileOutputStream(Re
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi EPUB sang hình ảnh bằng Aspose.HTML for Java – Đặt kích thước trang tùy chỉnh](/html/java/converting-between-epub-and-image-formats/convert-epub-to-image-specify-image-save-options/)
 - [Cách chuyển đổi EPUB sang hình ảnh với Aspose.HTML for Java](/html/java/conversion-epub-to-image-and-pdf/convert-epub-to-image/)
 - [Java EPUB sang PDF – Chỉ định nhà cung cấp luồng tùy chỉnh](/html/java/converting-epub-to-pdf/convert-epub-to-pdf-specify-custom-stream-provider/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

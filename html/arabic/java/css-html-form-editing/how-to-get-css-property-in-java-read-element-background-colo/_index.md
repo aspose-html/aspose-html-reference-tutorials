@@ -24,10 +24,6 @@ title: كيفية الحصول على خاصية CSS في جافا – قراء�
 url: /ar/java/css-html-form-editing/how-to-get-css-property-in-java-read-element-background-colo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على خاصية CSS في Java – قراءة لون خلفية العنصر
 
 هل تساءلت يومًا **كيف تحصل على خاصية CSS** لعنصر محدد عندما تقوم بتحليل ملف HTML في Java؟ ربما تقوم بإنشاء أداة استخراج ويب، أو محول PDF، أو فقط تحتاج إلى التحقق من قواعد التنسيق قبل نشر الصفحة. الخبر السار هو أنك لست بحاجة لتشغيل متصفح أو كتابة محلل مخصص—Aspose.HTML for Java يقوم بالعمل الشاق نيابةً عنك.
@@ -237,8 +233,3 @@ public class ComputedStyleDemo {
 لقد غطينا **كيفية الحصول على خاصية CSS** لعنصر محدد، وعرضنا **تحميل مستند HTML في Java**، وأظهرنا كيفية **قراءة لون خلفية العنصر**، وحتى **استخراج background-color في Java** بصيغتي `rgb` و hex. مع هذه المعرفة، يمكنك فحص الأنماط بثقة، والتحقق من تنفيذ التصميم، أو تمرير قيم CSS إلى خطوط معالجة لاحقة.
 
 هل لديك تعديل على هذا المثال؟ ربما تحتاج إلى استخراج `color` لفقرة أو `border` لزر. اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

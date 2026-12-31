@@ -25,10 +25,6 @@ title: Betűtípusok beágyazása PDF-be – Teljes Aspose HTML‑PDF útmutató
 url: /hu/java/conversion-html-to-other-formats/embed-fonts-pdf-complete-aspose-html-to-pdf-guide-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts pdf – Teljes Aspose HTML to PDF útmutató (Java)
 
 Volt már szükséged arra, hogy **embed fonts pdf**, így a dokumentumod minden eszközön azonosan nézzen ki? Nem vagy egyedül. Akár jogi szerződéseket küldesz, akár dizájn‑intenzív hírleveleket őrzöl, vagy hosszú távra archiválsz jelentéseket, a hiányzó betűtípusok rémálom.
@@ -252,8 +248,3 @@ Megtárgyaltuk mindazt, amire szükséged van a **embed fonts pdf** megvalósít
 Próbáld ki, finomítsd a megfelelőségi szintet, vagy illeszd be a kódrészletet egy nagyobb dokumentum‑generáló szolgáltatásba. A lehetőségek határtalanok, ha már elsajátítottad a betűtípusok beágyazását és a PDF‑kimenet szabályozását.  
 
 Van kérdésed vagy egy izgalmas felhasználási eseted? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

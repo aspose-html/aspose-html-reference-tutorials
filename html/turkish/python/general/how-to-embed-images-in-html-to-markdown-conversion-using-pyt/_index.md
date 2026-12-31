@@ -59,10 +59,6 @@ title: Python kullanarak HTML'den Markdown'a dönüşümde resimleri nasıl göm
 url: /tr/python/general/how-to-embed-images-in-html-to-markdown-conversion-using-pyt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile HTML'den Markdown'a Dönüştürürken Görüntüleri Gömme
 
 HTML dosyasını Markdown'a dönüştürürken **görüntüleri nasıl gömeceğinizi** öğrenmek istiyorsanız, bu öğretici size eksiksiz, çalıştırmaya hazır bir çözüm sunar. Aspose.HTML for Python kullanarak HTML'yi Markdown'a dönüştürebilir, her görüntüyü Base64 dizesi olarak gömebilir ve sonucu tek bir çağrı ile kaydedebilirsiniz.
@@ -71,12 +67,10 @@ Görüntüleri Base64 olarak gömmek, dış dosya bağımlılıklarını ortadan
 
 > **Önkoşullar**  
 > • Python 3.8+ yüklü  
-> • `aspose.html` paketi (`pip install aspose-html`)  
+> • `aspose.html` paketi (`pip install aspose-html-net`)  
 > • En az bir `<img>` etiketi içeren yerel bir HTML dosyası (`sample.html`)  
 
 Bu rehberin sonunda `embedded_images.md` adlı bir dosya üreten bir betiği çalıştırabilecek durumdasınız; bu Markdown dosyası, her görüntüyü zaten Base64 veri URI'si olarak gömülü şekilde içerir.
-
-![Python ile HTML'den Markdown'a Dönüştürme sırasında Görüntüleri Gömme](https://example.com/placeholder-image.png){.align-center width=600 alt="Python ile HTML'den Markdown'a Dönüştürme sırasında Görüntüleri Gömme"}
 
 ## HTML'den Markdown'a Dönüştürürken Görüntüleri Gömme
 
@@ -240,8 +234,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.HTML for Java ile HTML'yi GIF olarak Kaydetme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-gif/)
 - [Aspose.HTML for Java ile HTML'yi JPEG'e Dönüştürme](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [Aspose.HTML for Java ile HTML'yi PDF'e Dönüştürme – Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

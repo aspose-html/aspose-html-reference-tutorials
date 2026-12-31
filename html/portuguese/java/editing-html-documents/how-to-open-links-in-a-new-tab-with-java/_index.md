@@ -35,10 +35,6 @@ title: Como abrir links em uma nova aba com Java
 url: /pt/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como abrir links em uma nova aba com Java
 
 Se você precisa **abrir links em uma nova aba** a partir de um arquivo HTML estático, este guia mostra exatamente como fazer isso. Você aprenderá a **analisar HTML em Java**, **encontrar links externos**, **adicionar target blank**, e **salvar HTML modificado** sem sair do seu IDE.
@@ -222,8 +218,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como usar CSS em Java – Carregar HTML, Contar Links e Avaliar XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Como analisar HTML em Java – Extrair texto de artigos HTML](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Criar novo elemento html com Java – Guia completo do Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

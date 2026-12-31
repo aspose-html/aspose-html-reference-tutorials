@@ -22,10 +22,6 @@ title: 將 HTML 轉換為 PNG 時如何設定 DPI
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-converting-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 HTML 轉換為 PNG 時設定 DPI
 
 有沒有想過 **如何設定 DPI** 以產生自網頁的點陣圖？也許你正在構建報告工具、縮圖服務，或是可列印的資產流程——這些情境通常都會從需要轉換成高解析度 PNG 的 HTML 文件開始。  
@@ -58,8 +54,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-set-dpi-when-
 ---
 
 ## 設定 HTML 轉 PNG 轉換的 DPI 方法
-
-![顯示程式碼中 DPI 設定的圖示 – 在將 HTML 轉換為 PNG 時如何設定 DPI](https://example.com/images/dpi-setting.png)
 
 **主要步驟** 會控制影像的清晰度，即 `ImageSaveOptions` 的 `Resolution` 屬性。以下我們將把整個流程拆解為簡單步驟。
 
@@ -201,8 +195,3 @@ for (Path htmlPath : Files.newDirectoryStream(Paths.get("batch_html"))) {
 接下來的步驟？可以嘗試將 PNG 格式改為 JPEG，觀察壓縮與 DPI 的互動，或實驗批次處理以大規模 **convert HTML to PNG**。你也可以探索加入浮水印或自訂中繼資料——這兩者皆受 Aspose.HTML 完備 API 支援。
 
 遇到未涵蓋的複雜情境嗎？留下評論，我們會一起找出解決方案。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: PythonでHTMLをMarkdownに変換し、リンクと段落を抽出する�
 url: /ja/python/general/how-to-convert-html-to-markdown-in-python-and-extract-links/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLをMarkdownに変換し、リンクと段落を抽出する方法
 
 Pythonで**HTMLをMarkdownに変換**する必要がある場合、このチュートリアルではすぐに実行できるソリューションを示します。静的サイトジェネレータを構築している場合でも、ドキュメントを収集している場合でも、HTMLからリンクを抽出し、HTMLから段落を抽出し、出力を正確に制御しながらHTMLをMarkdownとして保存する方法を学べます。
@@ -48,13 +44,13 @@ Pythonで**HTMLをMarkdownに変換**する必要がある場合、このチュ�
 
 * Python 3.8 以上がインストールされていること。
 * 有効な Aspose.HTML for Python ライセンス（評価用の無料トライアルでも可）。
-* SDK をインストールするための `pip install aspose-html`。
+* SDK をインストールするための `pip install aspose-html-net`。
 * 参照できるフォルダーにあるサンプル HTML ファイル（`sample.html`）。
 
 まだ SDK をインストールしていない場合は、以下を実行してください：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ## 手順 1: 変換したい HTML ドキュメントを読み込む
@@ -203,8 +199,3 @@ python convert_html_to_markdown.py
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert markdown to html – Java guide with PDF output](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html-java-guide-with-pdf-output/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

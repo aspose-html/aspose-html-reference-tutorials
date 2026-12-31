@@ -67,10 +67,6 @@ title: Konversi HTML ke PDF di Python menggunakan Aspose HTML Converter
 url: /id/python/general/convert-html-to-pdf-in-python-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi HTML ke PDF di Python menggunakan Aspose HTML Converter
 
 Jika Anda perlu **mengonversi HTML ke PDF** dengan cepat, panduan ini menunjukkan cara melakukannya menggunakan pustaka Aspose.HTML untuk Python. Baik Anda sedang membangun layanan web yang mengubah halaman yang dikirim pengguna menjadi PDF yang dapat dicetak maupun mengotomatisasi pembuatan laporan, langkah‑langkah di bawah ini memberikan solusi lengkap yang siap dijalankan.
@@ -87,7 +83,7 @@ Sebelum memulai, pastikan Anda memiliki:
 * File HTML atau EPUB contoh yang ingin Anda konversi.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Instal paket di dalam lingkungan virtual untuk menjaga ketergantungan tetap terisolasi.
@@ -153,8 +149,6 @@ print(f"✅ HTML successfully converted to PDF: {pdf_output}")
 ### Output yang diharapkan
 
 Setelah menjalankan skrip, `output.pdf` akan berisi representasi yang setia dari `input.html`. Buka dengan penampil PDF apa pun untuk memverifikasi bahwa font, gambar, dan pemisah halaman cocok dengan halaman web asli.
-
-![Diagram konversi](https://example.com/conversion-diagram.png "Diagram yang menunjukkan konversi file HTML dan EPUB ke PDF menggunakan Aspose HTML Converter")
 
 *(Teks alt gambar: Diagram yang menunjukkan konversi file HTML dan EPUB ke PDF menggunakan Aspose HTML Converter)*
 
@@ -339,8 +333,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

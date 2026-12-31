@@ -43,10 +43,6 @@ title: Cómo cargar la licencia en Aspose.HTML Python – Guía completa paso a 
 url: /es/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo cargar la licencia en Aspose.HTML Python – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado **cómo cargar la licencia** en Aspose.HTML para Python sin buscar en interminables documentos? No estás solo. En muchos proyectos el paso de licenciamiento parece una caja negra, pero una vez que lo domines tu código podrá aprovechar al máximo las potentes funciones de HTML‑a‑PDF, conversión de imágenes y renderizado de Aspose.
@@ -59,7 +55,7 @@ En este tutorial recorreremos **cómo cargar la licencia** apuntando Aspose.HTML
 
 ## Lo que necesitarás
 
-- **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html-python-via-net`).  
+- **Aspose.HTML for Python via .NET** instalado (`pip install aspose-html-net`).  
 - Un archivo de licencia **Aspose.HTML** válido (`Aspose.HTML.Python.via.NET.lic`).  
 - Python 3.8+ (la misma versión que usas para tu proyecto).  
 - Acceso para establecer variables de entorno en tu SO (Windows, macOS o Linux).  
@@ -240,8 +236,3 @@ Hemos cubierto **cómo cargar la licencia** para Aspose.HTML en Python usando un
 - [Aplicar licencia medida en .NET con Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Cargar HTML usando URL en .NET con Aspose.HTML](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Cómo renderizar HTML a PNG con Aspose – Guía completa](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

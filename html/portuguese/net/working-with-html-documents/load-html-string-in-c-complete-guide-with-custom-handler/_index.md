@@ -67,10 +67,6 @@ title: Carregar string HTML em C# – guia completo com manipulador personalizad
 url: /pt/net/working-with-html-documents/load-html-string-in-c-complete-guide-with-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar string HTML em C# – guia completo com manipulador personalizado
 
 Se você precisa **carregar string HTML** em uma aplicação C#, este tutorial mostra exatamente como fazer isso e como **criar um manipulador personalizado** para gerenciamento de recursos. Você também aprenderá **como salvar htmldocument** usando **manipulação de recursos personalizada** para que cada imagem, arquivo CSS ou script seja gravado exatamente onde você desejar.
@@ -326,8 +322,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Como salvar HTML em C# – Guia completo usando um manipulador de recursos personalizado](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Criar HTML a partir de string em C# – Guia de manipulador de recursos personalizado](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Como compactar HTML em C# – Salvar HTML em Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

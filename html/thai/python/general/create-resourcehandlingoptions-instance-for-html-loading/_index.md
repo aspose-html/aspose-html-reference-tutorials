@@ -29,10 +29,6 @@ title: สร้างอินสแตนซ์ ResourceHandlingOptions สำ
 url: /th/python/general/create-resourcehandlingoptions-instance-for-html-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างอินสแตนซ์ ResourceHandlingOptions สำหรับการโหลด HTML
 
 เคยสงสัยไหมว่า **จะสร้างอินสแตนซ์ ResourceHandlingOptions** อย่างไรเพื่อไม่ให้หน้า HTML ขนาดใหญ่ทำให้ parser ของคุณพัง? คุณไม่ได้เป็นคนเดียว—เอกสารขนาดใหญ่ที่มีสคริปต์ ฝังเฟรม หรือ include ซ้อนกันหลายระดับสามารถทำให้การดึงข้อมูลง่าย ๆ กลายเป็นฝันร้ายได้อย่างรวดเร็ว  
@@ -169,8 +165,3 @@ if __name__ == "__main__":
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create Stream Provider in .NET with Aspose.HTML](/html/english/net/advanced-features/create-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

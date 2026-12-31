@@ -21,10 +21,6 @@ title: HTML दस्तावेज़ C# बनाएं – कस्टम �
 url: /hi/net/working-with-html-documents/create-html-document-c-complete-guide-with-custom-resource-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create HTML Document C# – Complete Guide with Custom Resource Handler
 
 क्या आपने कभी सोचा है कि **create HTML document C#** कैसे बनाएं बिना डिस्क पर स्थैतिक फ़ाइल लिखे? आप अकेले नहीं हैं। कई डेवलपर्स को ऑन‑द‑फ़्लाई HTML जेनरेट करनी पड़ती है—जैसे ईमेल बॉडी, डायनामिक रिपोर्ट, या सर्वर‑साइड रेंडरिंग—पर वे फ़ाइल सिस्टम को गंदा नहीं करना चाहते।  
@@ -236,8 +232,3 @@ namespace HtmlGenerationDemo
 अगला कदम? हैंडलर के माध्यम से एक CSS स्टाइलशीट जोड़ें, या HTML को सीधे ASP.NET Core रिस्पॉन्स में स्ट्रीम करें (`await response.Body.WriteAsync(handler.HtmlStream.ToArray())`)। आप आउटपुट को PDF कन्वर्टर या HTML‑to‑image लाइब्रेरी में भी फीड कर सकते हैं ताकि वर्कफ़्लो और भी रिच हो जाए।
 
 इमेजेज़ हैंडलिंग, async सेविंग, या अन्य लाइब्रेरीज़ के इंटीग्रेशन के बारे में सवाल हों तो कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

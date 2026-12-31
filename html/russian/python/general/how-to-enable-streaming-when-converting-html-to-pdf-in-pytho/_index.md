@@ -50,10 +50,6 @@ title: Как включить потоковую передачу при кон
 url: /ru/python/general/how-to-enable-streaming-when-converting-html-to-pdf-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить потоковую передачу при конвертации HTML в PDF на Python
 
 Если вам нужно **how to enable streaming** во время большой конвертации HTML‑в‑PDF, это руководство покажет вам точные шаги. Включив потоковую передачу, вы избегаете загрузки всего документа в память, что необходимо при конвертации HTML в PDF для больших файлов.
@@ -219,8 +215,3 @@ if __name__ == "__main__":
 - [Как конвертировать HTML в PDF на Java – используя Aspose.HTML для Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Создание фиксированного пула потоков для параллельной конвертации HTML в PDF](/html/english/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Как включить JavaScript в Aspose HTML – загрузка HTML и получение текста](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

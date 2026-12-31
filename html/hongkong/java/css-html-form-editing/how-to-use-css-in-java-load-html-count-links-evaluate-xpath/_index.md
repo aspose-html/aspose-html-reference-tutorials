@@ -48,10 +48,6 @@ title: 在 Java 中使用 CSS – 載入 HTML、計算連結與評估 XPath
 url: /zh-hant/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 CSS – 載入 HTML、計算連結數量與評估 XPath
 
 有沒有想過 **如何在 Java 處理 HTML 檔案時使用 CSS** 選擇器？也許你正在開發網路爬蟲、資料抓取工具，或只是需要檢查靜態網站。好消息是，你不必從頭寫自訂的解析器——現代函式庫讓你可以在同一個整潔的工作流程中，同時混合 CSS4 選擇器與 XPath 3.1 表達式。
@@ -259,10 +255,7 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 
 如果你覺得本指南對你有幫助，歡迎分享、為倉庫加星，或留下你的使用案例評論。祝開發順利！
 
-![如何使用 CSS 範例圖示](https://example.com/diagram.png "如何使用 CSS 範例")
-
 ---
-
 
 ## 接下來該學什麼？
 
@@ -271,8 +264,3 @@ for (Path p : Files.newDirectoryStream(Paths.get("html_folder"), "*.html")) {
 - [如何在 Aspose.HTML for Java 中加入 CSS – 內嵌 CSS 到 HTML 文件](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [如何編輯 CSS – 使用 Aspose.HTML for Java 進行進階外部 CSS 編輯](/html/english/java/editing-html-documents/advanced-external-css-editing/)
 - [如何編輯 HTML 文件樹 – Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

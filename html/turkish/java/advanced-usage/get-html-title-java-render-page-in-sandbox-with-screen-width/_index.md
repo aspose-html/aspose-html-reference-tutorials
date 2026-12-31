@@ -22,10 +22,6 @@ title: HTML Başlığını Al Java – Sandbox'ta Ekran Genişliğiyle Sayfayı 
 url: /tr/java/advanced-usage/get-html-title-java-render-page-in-sandbox-with-screen-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get HTML Title Java – Render Page in Sandbox with Screen Width
 
 Hiç **get HTML title java** almak istediniz ama ağ sürprizlerinden ya da tutarsız renderlamadan nasıl kaçınacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok otomasyon projesinde sayfa başlığı, ulaşmaya çalıştığınız ilk veri olur, ancak bunu güvenilir bir şekilde çekmek bir baş ağrısı olabilir—özellikle sayfa belirli bir görünüm boyutuna (viewport) bağlıysa.  
@@ -169,10 +165,3 @@ All of these build on the same sandbox concept, so you’ll find the code patter
 **get HTML title java**’yı güvenilir bir şekilde elde etmek için **set screen width java** yapan bir sandbox oluşturduk, uzak bir sayfayı yükledik ve ardından tek bir metod çağrısıyla **extract page title java** yaptık. Örnek eksiksiz, kutudan çıkar çıkmaz çalışıyor ve viewport kontrolünün deterministik sonuçlar için neden önemli olduğunu gösteriyor.  
 
 Deneyin, ekran boyutlarını değiştirin ve başlıkların kırılma noktalarına göre nasıl değiştiğini görün. Rahat hissettiğinizde, bu deseni meta açıklamaları, Open Graph etiketleri ya da tam DOM parçacıkları kazımak için genişletin. İyi kodlamalar, ve başlıklarınız her zaman doğru olsun! 
-
-![Get HTML title Java example output](https://example.com/images/get-html-title-java.png "Get HTML title Java – console output showing the extracted title")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

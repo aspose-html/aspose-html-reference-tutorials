@@ -7,10 +7,6 @@ weight: 25
 url: /tr/java/message-handling-networking/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.HTML'de Mesaj İşleme ve Ağ Oluşturma
 
 ## giriiş
@@ -62,9 +58,3 @@ Bu öğreticide Java'da özel bir kullanıcı aracısı ayarlayarak sandbox orta
 
 ### [Java için Aspose.HTML ile API Verilerini Getirme - Tam Kılavuz](./fetch-api-data-in-java-with-aspose-html-complete-guide/)
 Java için Aspose.HTML kullanarak API'den veri çekmeyi adım adım öğrenin ve uygulamalarınıza entegre edin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

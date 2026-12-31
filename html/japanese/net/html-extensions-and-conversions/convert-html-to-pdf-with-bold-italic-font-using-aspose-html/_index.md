@@ -57,10 +57,6 @@ title: Aspose.HTML を使用して、太字・斜体フォントで HTML を PDF
 url: /ja/net/html-extensions-and-conversions/convert-html-to-pdf-with-bold-italic-font-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML を使用した太字・斜体フォントでの HTML から PDF への変換
 
 **HTML を PDF に変換** したい、かつ出力で太字と斜体テキストを保持したい場合、このガイドでは Aspose.HTML を使って正確にその方法を示します。*HTML を PDF として保存* の方法と、画像を滑らかに、テキストを鮮明にするレンダリングオプションの設定方法を学びます。
@@ -234,8 +230,3 @@ class Program
 - [Java で HTML を PDF に変換 – フォント埋め込み完全ガイド](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-complete-guide-with-font-embeddi/)
 - [Java で HTML を PDF に変換 – PDF ページサイズ、解像度の設定、HTML の保存](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [Aspose の使用方法 – Java で HTML をバッチ変換して PDF にする](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

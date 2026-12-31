@@ -24,10 +24,6 @@ title: Renderizar HTML para PNG em Java – Emular Dispositivo Móvel
 url: /pt/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-emulate-mobile-device/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML para PNG em Java – Emular Dispositivo Móvel
 
 Já precisou **renderizar HTML para PNG** mas não tinha certeza de como obter uma aparência realmente móvel? Você não está sozinho. Em muitas pipelines de teste precisamos capturar uma página exatamente como ela apareceria em um telefone, e fazer isso programaticamente economiza horas de esforço manual.  
@@ -174,8 +170,4 @@ public class SandboxRendering {
         sandbox.setViewportWidth(375);
         sandbox.setViewportHeight(667);
         sandbox
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

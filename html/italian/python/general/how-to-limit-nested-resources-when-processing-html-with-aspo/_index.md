@@ -63,10 +63,6 @@ title: Come limitare le risorse nidificate durante l'elaborazione di HTML con As
 url: /it/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come limitare le risorse nidificate durante l'elaborazione di HTML con Aspose.HTML per Python
 
 Se hai bisogno di **limitare le risorse nidificate** durante il rendering o la conversione di HTML, questa guida mostra i passaggi esatti per configurare Aspose.HTML per Python. Controllare la profondità della gestione delle risorse impedisce ricorsioni incontrollate quando una pagina include molti livelli di riferimenti a CSS, JavaScript o immagini.
@@ -99,7 +95,7 @@ Di seguito trovi un esempio completo e eseguibile che dimostra l'intero flusso d
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -239,8 +235,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

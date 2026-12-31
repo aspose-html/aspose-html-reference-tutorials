@@ -51,10 +51,6 @@ title: Как получить text из HTML в Java с помощью библ
 url: /ru/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как получить текст из HTML в Java с использованием библиотеки Aspose HTML
 
 В этом руководстве вы узнаете **как получить текст из HTML в Java** с помощью библиотеки Aspose.HTML. Мы пройдем процесс включения JavaScript, загрузки HTML‑файла, содержащего скрипты, и, наконец, извлечения текста элемента из отрисованного DOM. К концу вы также поймёте, как **загружать html с js**, **извлекать текст элемента java**, и как обеспечить безопасность песочницы.
@@ -201,14 +197,9 @@ A: Aspose.HTML способен обрабатывать более 100 000 HT
 **Q: Как работать с очень большими HTML‑файлами?**  
 A: Используйте `HtmlLoadOptions.setPageLoadMode(PageLoadMode.Streaming)`, чтобы потоково считывать содержимое вместо полной загрузки файла в память.
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose  
-
-
-
-
-
+**Последнее обновление:** 2026-08-22  
+**Тестировано с:** Aspose.HTML for Java 24.12 (latest)  
+**Автор:** Aspose  
 
 ```java
 import com.aspose.html.*;
@@ -304,11 +295,3 @@ public class JsSandbox {
 - [Как включить JavaScript в Aspose HTML: загрузка HTML и получение текста](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Загрузка HTML‑документов из файла в Aspose.HTML для Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Обработка событий загрузки документа в Aspose.HTML для Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

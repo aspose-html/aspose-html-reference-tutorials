@@ -48,10 +48,6 @@ title: C#でHTMLを画像に変換する – ステップバイステップガ�
 url: /ja/net/html-extensions-and-conversions/convert-html-to-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を画像に変換 – 完全ガイド
 
 HTML を画像に **変換** したいと思ったことはありますか、しかしどのライブラリがピクセル単位で完璧な結果を提供するか分からなかったことはありませんか？ あなただけではありません。サムネイルサービスを構築したり、ウェブページをアーカイブしたり、ソーシャルメディアのプレビューを生成したりする場合でも、ライブサイトを PNG に変換することは、ツールボックスに入れておくと便利なテクニックです。
@@ -286,15 +282,8 @@ imgOptions.BackgroundColor = System.Drawing.Color.Transparent;
 
 問題が発生したり、面白いユースケースがあれば、下にコメントを残してください。コーディングを楽しんで！
 
-![convert html to image example output](https://example.com/placeholder-output.png "convert html to image example output")
-
 ## 関連チュートリアル
 
 - [HTML to PNG Java - Aspose.HTML を使用した HTML の PNG 変換](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose.HTML を使用した .NET での HTML から PNG への変換](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [Aspose で HTML を PNG にレンダリングする方法 – 完全ガイド](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

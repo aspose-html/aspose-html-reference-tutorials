@@ -24,10 +24,6 @@ title: Zapisz HTML do ZIP w C# – Kompletny przewodnik
 url: /pl/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz HTML do ZIP – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **save HTML to ZIP**, ale nie byłeś pewien, których klas użyć? Nie jesteś sam. W wielu projektach automatyzacji sieciowej skończysz z plikiem HTML oraz obrazami, CSS i skryptami, które muszą podróżować razem. Dobrą wiadomością jest to, że kilka linii C# pozwala strumieniować każdy zasób bezpośrednio do pliku ZIP — bez konieczności tworzenia tymczasowych folderów.  
@@ -235,8 +231,3 @@ Właśnie pokazaliśmy, jak **save HTML to ZIP** w C# poprzez podłączenie poto
 From here you might want to:
 
 - Explore streaming large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

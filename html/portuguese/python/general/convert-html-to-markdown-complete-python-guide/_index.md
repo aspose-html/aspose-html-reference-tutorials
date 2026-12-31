@@ -42,10 +42,6 @@ title: Converter HTML para Markdown – Guia Completo de Python
 url: /pt/python/general/convert-html-to-markdown-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter HTML para Markdown – Guia Completo em Python
 
 Já se perguntou **como converter HTML** em Markdown limpo e legível sem perder os links importantes? Você não está sozinho. Muitos desenvolvedores precisam **converter HTML para Markdown** para geradores de sites estáticos, pipelines de documentação ou simplesmente para manter o conteúdo versionado mais leve. Neste tutorial, vamos percorrer uma solução prática, de ponta a ponta, que não só **convert html to markdown**, mas também permite **extract links from HTML** e **save HTML as Markdown** com apenas algumas linhas de Python.
@@ -68,7 +64,7 @@ Usaremos a poderosa biblioteca Aspose.HTML for Python, que oferece controle deta
 Aspose.HTML é uma biblioteca comercial, mas eles oferecem um pacote gratuito NuGet/PyPI que funciona perfeitamente para a maioria das tarefas de conversão.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Se você encontrar um erro de permissão, adicione `--user` ou execute o comando dentro do seu ambiente virtual. Uma vez instalado, você pode importar as classes necessárias diretamente de `aspose.html`.
@@ -230,8 +226,3 @@ Feliz codificação! 🚀
 - [Markdown para HTML Java - Converter com Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Converter HTML para Markdown no Aspose.HTML para Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Converter HTML para Markdown em .NET com Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

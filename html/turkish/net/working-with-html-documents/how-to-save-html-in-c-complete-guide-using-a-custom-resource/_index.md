@@ -24,10 +24,6 @@ title: C#'ta HTML Nasıl Kaydedilir – Özel Bir Kaynak İşleyicisi Kullanarak
 url: /tr/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML Nasıl Kaydedilir – Özel Bir Kaynak İşleyici Kullanarak Tam Kılavuz
 
 Hiç **HTML nasıl kaydedilir** sorusunu dosya sistemine dokunmadan merak ettiniz mi? Belki de bulut‑yerel bir hizmet oluşturuyorsunuz ve anlık olarak bir HTML sayfası üretip sıkıştırmak ya da doğrudan bir istemciye geri göndermek istiyorsunuz. Bu durumda, yalnızca bellek tabanlı bir yaklaşım tam da ihtiyacınız olan şey.
@@ -255,8 +251,3 @@ Aspose.HTML kullanarak **HTML’in tamamen bellek içinde nasıl kaydedileceğin
 - Sonucu doğrudan ASP.NET Core’da bir HTTP yanıtına akıtmak.
 
 Deneyin, işleyiciyi ihtiyacınıza göre özelleştirin ve bellek‑içinde sihrin HTML işleme hattınızı nasıl basitleştirdiğini görün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

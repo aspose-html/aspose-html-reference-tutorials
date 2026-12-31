@@ -56,10 +56,6 @@ title: Περιορίστε το βάθος των πόρων HTML με το Asp
 url: /el/python/general/limit-html-resource-depth-with-aspose-html-for-python-comple/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιορισμός Βάθους Πόρων HTML με Aspose.HTML για Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **περιορίσετε το βάθος πόρων HTML** κατά τη μετατροπή ή την επεξεργασία ιστοσελίδων σε Python; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν προβλήματα όταν εξωτερικά στοιχεία όπως εικόνες, σενάρια ή στυλ διαστέλλονται πολύ πιο πέρα από ό,τι χρειάζονται, προκαλώντας πιο αργές κατασκευές και υπερβολικό αποτέλεσμα.  
@@ -80,7 +76,7 @@ url: /el/python/general/limit-html-resource-depth-with-aspose-html-for-python-co
 Αν κάποιο από αυτά σας φαίνεται άγνωστο, κάντε παύση και αποκτήστε το επίσημο πακέτο Aspose.HTML for Python:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ---
@@ -247,8 +243,3 @@ document.save("YOUR_DIRECTORY/trimmed_output.html")
 
 - [Διαχείριση Μηνυμάτων και Δικτύωσης στο Aspose.HTML για Java](/html/english/java/message-handling-networking/)
 - [Διαχείριση Δεδομένων και Διαχείριση Ροής στο Aspose.HTML για Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

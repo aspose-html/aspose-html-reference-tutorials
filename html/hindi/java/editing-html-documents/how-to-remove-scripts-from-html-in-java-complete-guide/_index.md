@@ -24,10 +24,6 @@ title: जावा में HTML से स्क्रिप्ट्स क�
 url: /hi/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में HTML से स्क्रिप्ट्स को हटाने का तरीका – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **स्क्रिप्ट्स को कैसे हटाएँ** किसी पेज से जिसे आपने अभी प्राप्त किया है? शायद आप न्यूज़ एग्रीगेटर के लिए डेटा खींच रहे हैं, या आपको ऑफ़लाइन विश्लेषण के लिए साइट की एक साफ़ कॉपी चाहिए। अच्छी बात यह है कि कुछ ही Java लाइनों और Aspose.HTML लाइब्रेरी के साथ आप HTML से JavaScript को हटा सकते हैं, URL से HTML लोड कर सकते हैं, और NodeList में प्रत्येक नोड को बिना दस्तावेज़ संरचना को तोड़े पार कर सकते हैं।
@@ -178,8 +174,3 @@ NodeList iframes = document.querySelectorAll("iframe");
 अगली चुनौती के लिए तैयार हैं? उदाहरण को विस्तारित करके इनलाइन इवेंट हैंडलर्स को हटाने की कोशिश करें, या पूर्ण‑स्तरीय HTML सैनिटाइज़ेशन के लिए अनुमति वाले टैग्स की व्हाइटलिस्ट के साथ मिलाएँ। संभावनाएँ असीमित हैं, और अब आपके पास निर्माण के लिए एक ठोस आधार है।
 
 कोडिंग का आनंद लें, और आपका HTML हमेशा स्क्रिप्ट‑मुक्त रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

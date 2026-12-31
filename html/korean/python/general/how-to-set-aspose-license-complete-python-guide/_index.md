@@ -54,10 +54,9 @@ schemas:
       it as a volume) and set `ASPOSE_HTML_LICENSE_PATH` either in the Dockerfile
       or at container start‑up.
     question: Does this work on Linux containers?
-  - answer: 'Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
+  - answer: Each product respects its own environment variable (`ASPOSE_PDF_LICENSE_PATH`,
       `ASPOSE_WORDS_LICENSE_PATH`). Setting the HTML variable does not interfere with
-      the others. ## Best Practices for Aspose License Management 1. **Never commit
-      the `.lic` file to source control.** Store it in a secure vault'
+      the others.
     question: What if I have multiple Aspose products (e.g., PDF, Words) in the same
       app?
   type: FAQPage
@@ -69,10 +68,6 @@ title: Aspose 라이선스 설정 방법 – 완전한 파이썬 가이드
 url: /ko/python/general/how-to-set-aspose-license-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 라이선스 설정 방법 – 완전한 Python 가이드
 
 Python 프로젝트에서 평가 제한에 걸리지 않고 **Aspose 라이선스를 설정하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 첫 번째 평가 메시지가 나타나면 많은 개발자들이 막히게 되는데, 올바른 단계를 알면 해결 방법은 꽤 간단합니다.
@@ -83,7 +78,7 @@ Python 프로젝트에서 평가 제한에 걸리지 않고 **Aspose 라이선�
 
 시작하기 전에 다음이 준비되어 있는지 확인하세요:
 
-- **Aspose.HTML for Python via .NET**가 설치되어 있음 (`pip install aspose-html`).
+- **Aspose.HTML for Python via .NET**가 설치되어 있음 (`pip install aspose-html-net`).
 - 유효한 **Aspose.HTML .NET 라이선스 파일** (`Aspose.HTML.Python.via.NET.lic`).
 - 패키지와 호환되는 .NET 런타임 (보통 Windows, macOS, Linux에서 .NET 6 이상).
 - 기본적인 Python 지식과 원하는 IDE 또는 편집기.
@@ -198,8 +193,3 @@ A: 각 제품은 자체 환경 변수(`ASPOSE_PDF_LICENSE_PATH`, `ASPOSE_WORDS_L
 - [Aspose.HTML를 사용한 .NET에서 메터링 라이선스 적용](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [Aspose를 사용해 HTML을 PNG로 렌더링하는 방법 – 단계별 가이드](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Java Runtime Service에서 Aspose.HTML 타임아웃 설정 방법](/html/english/java/configuring-environment/configure-runtime-service/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

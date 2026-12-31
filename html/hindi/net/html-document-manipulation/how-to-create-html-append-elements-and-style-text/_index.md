@@ -24,10 +24,6 @@ title: HTML कैसे बनाएं – तत्व जोड़ें औ
 url: /hi/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML कैसे बनाएं – तत्व जोड़ें और टेक्स्ट को स्टाइल करें
 
 क्या आप कभी सोचते रहे हैं कि **HTML कैसे बनाएं** C# से बिना स्ट्रिंग बिल्डर में डाले? आप अकेले नहीं हैं। कई वेब‑ऑटोमेशन या ईमेल‑जनरेशन परिदृश्यों में आपको एक साफ़, DOM‑आधारित दृष्टिकोण चाहिए जो आपको बॉडी में तत्व जोड़ने, उसे स्टाइल करने और सब कुछ टाइप‑सेफ रखने की अनुमति देता है।  
@@ -220,8 +216,3 @@ class Program
 - **Export Options:** `HTMLDocument` को सीधे Aspose.PDF या Aspose.Words में फीड करें ताकि बिना मध्यवर्ती स्ट्रिंग के PDF या DOCX फ़ाइलें बन सकें।
 
 बिना हिचकिचाए प्रयोग करें, चीज़ें तोड़ें, फिर उन्हें ठीक करें—यह C# में DOM प्रोग्रामिंग को आंतरिक रूप से समझने का सबसे तेज़ तरीका है। कोई प्रश्न या अलग उपयोग‑केस है? नीचे कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

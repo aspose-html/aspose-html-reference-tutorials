@@ -56,10 +56,6 @@ title: Προσαρμοσμένος Διαχειριστής Πόρων σε C# 
 url: /el/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-webpage-to-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένος Διαχειριστής Πόρων σε C# – Απόδοση Ιστοσελίδας σε Εικόνα
 
 Έχετε αναρωτηθεί ποτέ πώς να **custom resource handler** τη διαδρομή σας προς ένα τέλειο screenshot οποιασδήποτε ιστοσελίδας; Δεν είστε οι μόνοι. Η λήψη screenshot μιας ιστοσελίδας προγραμματιστικά μπορεί να μοιάζει με κυνήγι ενός κινούμενου στόχου, ειδικά όταν χρειάζεται να αποθηκεύσετε τις εικόνες και τις γραμματοσειρές ακριβώς εκεί που θέλετε.
@@ -74,8 +70,6 @@ url: /el/net/generate-jpg-and-png-images/custom-resource-handler-in-c-render-web
 - Ένας φάκελος εξόδου όπου ο renderer μπορεί να αποθηκεύει αρχεία (δημιουργήστε τον χειροκίνητα ή αφήστε τον κώδικα να το κάνει)
 
 Αυτό είναι όλο. Χωρίς επιπλέον υπηρεσίες, χωρίς headless browsers, μόνο καθαρός κώδικας .NET.
-
-![Αποθήκευση αποδοθέντων πόρων από προσαρμοσμένο διαχειριστή πόρων](https://example.com/assets/custom-resource-handler.png "προσαρμοσμένος διαχειριστής πόρων")
 
 ## Βήμα 1: Δημιουργία **Custom Resource Handler**
 
@@ -243,8 +237,3 @@ class Program
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

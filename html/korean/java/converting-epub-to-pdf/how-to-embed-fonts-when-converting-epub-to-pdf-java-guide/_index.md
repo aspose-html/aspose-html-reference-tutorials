@@ -23,10 +23,6 @@ title: EPUB를 PDF로 변환할 때 글꼴을 포함하는 방법 – Java 가�
 url: /ko/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB를 PDF로 변환할 때 폰트 포함 방법 – Java 가이드
 
 EPUB 파일을 깔끔한 PDF로 변환할 때 **폰트를 포함하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 변환된 PDF가 원본 전자책의 아름다운 타이포그래피 대신 기본 시스템 폰트로 표시되는 문제에 부딪히곤 합니다.  
@@ -183,8 +179,6 @@ public class ConvertEpubToPdf {
 
 ## Visual summary
 
-![Diagram illustrating how to embed fonts during EPUB to PDF conversion](https://example.com/diagram-embed-fonts.png "How to embed fonts")
-
 *위 이미지는 흐름을 보여줍니다: EPUB → HTMLDocument → PdfSaveOptions (폰트 포함 + 여백) → Converter → PDF.*
 
 ---
@@ -200,8 +194,3 @@ public class ConvertEpubToPdf {
 - 특정 페이지 크기에 맞게 여백 값 조정 (`set pdf margins`를 프린터 목표에 맞게).  
 
 코드를 자유롭게 수정하고, 다양한 폰트를 시험해 보거나 PDF 암호화와 같은 다른 Aspose 기능과 결합해 보세요. 즐거운 코딩 되시고, 언제나 완벽한 타이포그래피를 유지하는 PDF를 만들길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

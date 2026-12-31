@@ -61,10 +61,6 @@ title: Aspose.HTML for Python ile HTML işlenirken iç içe kaynakları nasıl s
 url: /tr/python/general/how-to-limit-nested-resources-when-processing-html-with-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Python ile HTML işlenirken iç içe kaynakları nasıl sınırlarsınız
 
 HTML'yi **iç içe kaynakları sınırlayarak** render ederken veya dönüştürürken, bu kılavuz Aspose.HTML for Python'u yapılandırmak için gereken adımları gösterir. Kaynak işleme derinliğini kontrol etmek, bir sayfa birçok katman CSS, JavaScript veya resim referansı içerdiğinde kontrolsüz özyinelemeyi önler.
@@ -97,7 +93,7 @@ Aşağıda tüm iş akışını gösteren tam, çalıştırılabilir bir örnek 
 # ---------------------------------------------------------
 # Step 0: Install the Aspose.HTML package (if not already)
 # ---------------------------------------------------------
-# pip install aspose-html
+# pip install aspose-html-net
 
 # ---------------------------------------------------------
 # Step 1: Import the required classes
@@ -230,17 +226,10 @@ Bu noktadan itibaren şunları yapabilirsiniz:
 
 Farklı derinlik değerleriyle denemeler yapın ve yüklü kaynak sayısının nasıl değiştiğini gözlemleyin. Hazır olduğunuzda bu deseni daha büyük HTML dönüşüm veya render hizmetinize entegre ederek öngörülebilir, güvenli ve verimli bir yürütme sağlayın.
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [Custom Schema Filter and Message Handling in Aspose.HTML for Java](/html/english/java/custom-schema-message-handling/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

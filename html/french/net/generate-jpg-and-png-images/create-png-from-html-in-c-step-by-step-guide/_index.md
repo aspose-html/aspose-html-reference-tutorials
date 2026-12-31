@@ -24,10 +24,6 @@ title: Créer un PNG à partir de HTML en C# – Guide étape par étape
 url: /fr/net/generate-jpg-and-png-images/create-png-from-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PNG à partir de HTML en C# – Tutoriel de programmation complet
 
 Vous avez déjà eu besoin de **créer un PNG à partir de HTML** dans une application .NET sans savoir par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils essaient de transformer une page web en bitmap pour des e‑mails, des rapports ou des miniatures. La bonne nouvelle, c’est qu’avec Aspose.HTML vous pouvez rendre du HTML en PNG en quelques lignes de code seulement, et vous bénéficierez également de la capacité de **convertir du HTML en image** avec un antialiasing de haute qualité et du text hinting.
@@ -52,8 +48,6 @@ dotnet add package Aspose.HTML
 ```
 
 C’est tout — aucun binaire natif supplémentaire ou installation système requise.
-
-![Image PNG résultante créée à partir du HTML – créer png à partir de html](placeholder.png "Image PNG résultante créée à partir du HTML – créer png à partir de html")
 
 *(texte alternatif : « Image PNG résultante créée à partir du HTML – créer png à partir de html »)*
 
@@ -189,8 +183,3 @@ Et après ? Expérimentez avec les mots‑clés secondaires que nous avons pr�
 - **Save HTML as PNG** tout en préservant la transparence pour des graphiques superposés.
 
 Chacune de ces variantes repose sur le même code de base, vous permettant de vous adapter rapidement. Si vous rencontrez des problèmes — comme des ressources externes qui ne se chargent pas ou des pics de mémoire — revenez à la table des cas limites ci‑dessus. Bon rendu, et que vos PNG restent toujours pixel‑perfect !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

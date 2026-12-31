@@ -54,10 +54,6 @@ title: Mengonversi EPUB ke PDF dengan Java – Panduan Pemrograman Lengkap
 url: /id/java/converting-epub-to-pdf/convert-epub-to-pdf-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi EPUB ke PDF dengan Java – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **mengonversi EPUB ke PDF** tetapi tidak yakin perpustakaan mana yang akan mempertahankan tata letak? Anda tidak sendirian. Baik Anda sedang membangun platform e‑learning atau hanya ingin mengarsipkan buku digital, mengubah file EPUB menjadi PDF yang dapat dicetak adalah tantangan umum. Dalam panduan ini kami akan menunjukkan solusi praktis yang **menghasilkan PDF dari EPUB** menggunakan Aspose.HTML, dan juga cara menjalankan konversi yang sama dari baris perintah.
@@ -298,15 +294,8 @@ java -jar epub-to-pdf.jar mybook.epub mybook.pdf
 
 Jika Anda ingin mendistribusikan ini sebagai JAR yang dapat dijalankan tunggal (tanpa Maven di mesin target), gunakan plugin Maven Shade:
 
-
-
 ## Tutorial Terkait
 
 - [Mengonversi EPUB ke PDF dan Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-epub-to-image-and-pdf/)
 - [Cara Menyematkan Font Saat Mengonversi EPUB ke PDF di Java](/html/english/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/)
 - [Cara Mengonversi HTML ke PDF Java – Menggunakan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: बड़े HTML पृष्ठों को लोड करने क
 url: /hi/python/general/create-resource-handling-options-to-load-large-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बड़े HTML पृष्ठों को लोड करने के लिए संसाधन हैंडलिंग विकल्प बनाएं
 
 यदि आपको एक विशाल HTML फ़ाइल के लिए **संसाधन हैंडलिंग विकल्प बनाना** है, तो यह गाइड आपको दिखाएगा कि इन्हें कैसे सेट करें और फिर **बड़े HTML पृष्ठ** की सामग्री को सुरक्षित रूप से **लोड** करें। बड़े पृष्ठ अक्सर गहराई‑से‑गहराई स्क्रिप्ट, छवियों या बाहरी संसाधनों को शामिल करते हैं जो पार्सर को अनिश्चितकाल तक पुनरावृत्ति करने पर मजबूर कर सकते हैं। स्वचालित लोडिंग गहराई को सीमित करके आप मेमोरी उपयोग को पूर्वानुमेय बनाते हैं और टाइम‑आउट से बचते हैं।
@@ -178,17 +174,10 @@ Root children count: 42
 
 अगला, **HTML दस्तावेज़ पार्सिंग** तकनीकों जैसे XPath क्वेरीज, CSS सिलेक्टर्स, या स्ट्रीमिंग पार्सर की खोज करें जो बड़े फ़ाइलों के साथ काम करते समय मेमोरी दबाव को और कम कर सकते हैं। विभिन्न गहराई मान और टाइमआउट सेटिंग्स के साथ प्रयोग करें ताकि आपके विशिष्ट वर्कलोड के लिए सबसे उपयुक्त संतुलन मिल सके। Happy parsing!
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
 
 - [How to Render HTML – Complete Guide with Custom Resource Handler](/html/english/net/rendering-html-documents/how-to-render-html-complete-guide-with-custom-resource-handl/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

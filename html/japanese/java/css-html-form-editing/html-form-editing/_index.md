@@ -94,10 +94,6 @@ url: /ja/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLフォームの送信（Java） – 編集、送信、およびAspose.HTML for Javaによるフォーム送信結果の確認
 
 ## はじめに
@@ -277,10 +273,3 @@ A: `result.isSuccess()` は `false` を返します。`result.getStatusCode()` �
 - [フォーム送信の確認 - Aspose.HTML for Java を使用した HTML フォームの編集と送信](/html/java/css-html-form-editing/html-form-editing/)
 - [Aspose.HTML for Java を使用した HTML フォーム自動入力](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Aspose.HTML for Java を使用した CSS と HTML フォームの編集](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

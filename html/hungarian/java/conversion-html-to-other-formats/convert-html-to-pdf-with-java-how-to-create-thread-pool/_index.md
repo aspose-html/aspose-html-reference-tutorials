@@ -66,10 +66,6 @@ title: Hogyan hozzunk létre thread pool java-t HTML‑t PDF‑re konvertálásh
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-with-java-how-to-create-thread-pool/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre szálkészletet Java-ban HTML PDF-re konvertáláshoz
 
 Ha **convert html to pdf**-t kell végeznie egy olyan szerveren, amely egyszerre tucatnyi dokumentumot dolgoz fel, akkor egy olyan megoldásra van szüksége, amely skálázható anélkül, hogy kimerítené a memóriát. Ez az útmutató bemutatja, hogyan **create thread pool java**-t hozhat létre a szabványos `ExecutorService` használatával, hogyan adhat neki egy HTML fájlok listáját, és hogyan állíthatja le tisztán a végrehajtót, miután minden konverzió befejeződött. Emellett láthatja, hogyan kezeli az Aspose HTML for Java a tömeges HTML‑to‑PDF konverziót magas hűséggel.
@@ -293,10 +289,3 @@ All conversions completed.
 - [HTML PDF konvertálás Java-ban párhuzamos fix szálkészlettel útmutató](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-fixed-thread-pool-guide/)
 - [HTML PDF konvertálás fix szálkészlettel Java-ban lépésről lépésre](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/)
 - [Fix szálkészlet létrehozása párhuzamos HTML PDF konverzióhoz](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

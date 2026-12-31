@@ -22,10 +22,6 @@ title: JavaでAuthorizationヘッダーを設定する – URLからHTMLを取�
 url: /ja/java/message-handling-networking/set-authorization-header-in-java-complete-guide-to-load-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Authorization ヘッダーの設定 – Aspose.HTML で URL から HTML を読み込む
 
 保護されたウェブページを Java で取得する際に **Authorization ヘッダーを設定** したことがありますか？社内 API からレポートを取得したり、サービス トークンだけがアクセスできるダッシュボードをスクレイピングしたりする場面です。低レベルの `HttpURLConnection` を自前で組む必要はありません。Aspose.HTML を使えば、カスタム HTTP ヘッダー（*特に重要な* `Authorization` ヘッダー）をドキュメント ローダーに直接付与できます。
@@ -206,8 +202,3 @@ public class UrlWithHeaders {
 次のステップとして、**POST リクエスト用に HTTP ヘッダーを Java 方式で追加** したり、取得した DOM を解析したり、より大規模なウェブスクレイピングフレームワークに組み込んだりできるでしょう。パターンは変わりません：ヘッダーマップを作成し、`HTMLDocumentLoadOptions` に添付し、Aspose.HTML に任せるだけです。
 
 Happy coding, and may your HTTP calls always return the data you need!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

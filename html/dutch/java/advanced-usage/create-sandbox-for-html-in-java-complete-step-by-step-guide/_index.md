@@ -65,10 +65,6 @@ title: Sandbox maken voor HTML in Java – Complete stapsgewijze handleiding
 url: /nl/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sandbox voor HTML in Java maken – Complete stapsgewijze gids
 
 Heb je ooit **sandbox voor HTML maken** moeten in een Java‑applicatie, maar wist je niet hoe je kwaadaardige scripts op afstand kon houden? Je bent niet de enige. In moderne web‑gerichte Java‑apps is het laden van HTML van derden zonder juiste isolatie een recept voor problemen.  
@@ -266,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF maken vanuit HTML met Aspose.HTML voor Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Lege HTML‑documenten maken in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [HTML‑documenten maken vanuit een string in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

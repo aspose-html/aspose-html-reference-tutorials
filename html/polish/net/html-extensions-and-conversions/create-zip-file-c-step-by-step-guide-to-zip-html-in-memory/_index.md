@@ -24,10 +24,6 @@ title: Tworzenie pliku zip w C# – Przewodnik krok po kroku, jak spakować HTML
 url: /pl/net/html-extensions-and-conversions/create-zip-file-c-step-by-step-guide-to-zip-html-in-memory/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik zip C# – Kompletny przewodnik po kompresji HTML
 
 Zastanawiałeś się kiedyś **jak spakować HTML** bezpośrednio z aplikacji C# bez dotykania systemu plików? Nie jesteś sam. Wielu programistów potrzebuje **create zip file C#**‑style dla raportów webowych, załączników e‑mailowych lub tymczasowego przechowywania, a typowy proces „zapisz na dysk → zip” jest nieporęczny.  
@@ -327,8 +323,3 @@ To wszystko — brak folderów tymczasowych, brak zewnętrznych narzędzi zip i 
 - **Rozszerz handler** o dodatkowe pliki (np. manifesty JSON) obok HTML.  
 
 Feel free to experiment: change the HTML,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /th/java/message-handling-networking/zip-to-pdf/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # วิธีใช้ Aspose.HTML สำหรับ Java – แปลง ZIP เป็น PDF  
 
 ## บทนำ  
@@ -214,11 +210,3 @@ document.renderTo(device);
 - [แปลง HTML เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [แปลง SVG เป็น PDF ใน .NET ด้วย Aspose.HTML](/html/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [สร้าง PDF ที่เข้ารหัสโดย PdfDevice ใน .NET ด้วย Aspose.HTML](/html/net/advanced-features/generate-encrypted-pdf-by-pdfdevice/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

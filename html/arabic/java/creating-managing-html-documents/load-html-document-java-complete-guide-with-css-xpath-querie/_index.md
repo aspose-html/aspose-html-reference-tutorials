@@ -44,10 +44,6 @@ title: تحميل مستند HTML في Java – دليل شامل مع استع�
 url: /ar/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستند HTML Java – دليل كامل مع استعلامات CSS & XPath
 
 هل احتجت يوماً إلى **load HTML document java** لكن لم تكن متأكدًا أي API سيمنحك قوة محددات CSS ومرونة XPath؟ لست وحدك. في العديد من المشاريع—المجمعات، مولدات التقارير، أو مدققي المحتوى البسيط—الحصول على DOM يمكنك الاستعلام عنه يبدو كالعقبة الكبيرة الأولى.
@@ -254,8 +250,3 @@ Paragraph: Aspose provides powerful APIs for both CSS and XPath.
 - [تحميل مستندات HTML من URL في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [تحميل مستندات HTML من Stream باستخدام Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [تحميل مستندات HTML من ملف في Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 使用 Aspose.HTML 的 Java 创建 HTML 文档——一步步指南
 url: /zh/java/creating-managing-html-documents/create-html-document-java-step-by-step-guide-with-aspose-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 HTML 文档 Java – 完整编程指南
 
 是否曾经需要从零 **create HTML document Java** 创建 HTML 文档 Java，但不确定从何入手？你并不是唯一的遇到这种情况的人。无论是生成电子邮件模板、即时构建静态网页，还是自动化报告输出，了解如何在 Java 中以编程方式组装 HTML 文件都能为你节省大量手动复制粘贴的时间。
@@ -247,8 +243,3 @@ public class BuildHtmlDocument {
 - [在 Aspose.HTML for Java 中将 HTML 文档保存到文件](/html/english/java/saving-html-documents/save-html-to-file/)
 - [在 Aspose.HTML for Java 中保存 HTML 文档](/html/english/java/saving-html-documents/save-html-document/)
 - [如何在 Aspose.HTML for Java 中编辑 HTML 文档树](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

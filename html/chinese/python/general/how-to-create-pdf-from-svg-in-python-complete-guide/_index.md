@@ -46,10 +46,6 @@ title: 如何在 Python 中从 SVG 创建 PDF – 完整指南
 url: /zh/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中从 SVG 创建 PDF – 完整指南
 
 如果您需要快速 **create PDF from SVG**，本教程将准确展示操作步骤。我们将演示如何使用流行的 SVG‑to‑PDF 转换器将 SVG 文件转换为 PDF，以便在报告、发票或电子书中嵌入矢量图形，而无需离开 Python 代码。
@@ -61,14 +57,14 @@ url: /zh/python/general/how-to-create-pdf-from-svg-in-python-complete-guide/
 | 需求 | 原因 |
 |-------------|--------|
 | Python 3.8+ | 该库面向现代 Python 运行时。 |
-| `aspose.svg` package | 提供 `SVGDocument`、`PdfSaveOptions` 和 `Converter`。使用 `pip install aspose-svg` 安装。 |
+| `aspose.svg` package | 提供 `SVGDocument`、`PdfSaveOptions` 和 `Converter`。使用 `pip install aspose-svg-net` 安装。 |
 | An SVG file (`vector.svg`) | SVG 文件 (`vector.svg`) 您想要转换的源矢量图形。 |
 | Write permission to the output folder | 对输出文件夹的写入权限，用于 **save SVG as PDF** 所必需的。 |
 
 您可以使用以下方式安装库：
 
 ```bash
-pip install aspose-svg
+pip install aspose-svg-net
 ```
 
 > **专业提示：** 使用虚拟环境（`python -m venv venv`）以保持依赖隔离。
@@ -84,8 +80,6 @@ The conversion consists of three simple steps:
 以下章节将逐步拆解每一步，解释代码为何如此编写，并展示完整可运行的脚本。
 
 ## 使用 Aspose.SVG for Python 从 SVG 创建 PDF
-
-此 H2 标题包含主要关键词 **create pdf from svg**, 满足 SEO 要求。
 
 ```python
 # step_01_load_svg.py
@@ -263,8 +257,6 @@ if __name__ == "__main__":
 
 ### 预期控制台输出
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -272,8 +264,3 @@ if __name__ == "__main__":
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [svg to pdf java – Generate PDF from SVG with Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-pdf/)
 - [Convierte SVG a PDF en .NET con Aspose.HTML](/html/spanish/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

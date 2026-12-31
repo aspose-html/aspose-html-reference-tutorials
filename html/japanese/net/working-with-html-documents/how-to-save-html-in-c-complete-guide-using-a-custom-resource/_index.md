@@ -21,10 +21,6 @@ title: C#でHTMLを保存する方法 – カスタムリソースハンドラ�
 url: /ja/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を保存する方法 – カスタムリソースハンドラを使用した完全ガイド
 
 ファイルシステムに触れずに **HTML を保存する** 方法を考えたことはありますか？クラウドネイティブなサービスで、HTML ページをその場で生成して zip にしたり、クライアントに直接返したりしたい場合、メモリだけで完結するアプローチがまさに必要です。  
@@ -254,8 +250,3 @@ class Program
 - ASP.NET Core で HTTP 応答に直接ストリームを送信する
 
 ぜひハンドラをカスタマイズして自分のシナリオに合わせ、メモリ上の魔法で HTML 処理パイプラインをシンプルにしましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,11 +24,6 @@ title: Buat Teks Tebal Miring di C# – Panduan Cepat untuk Menata HTML
 url: /id/net/html-document-manipulation/make-text-bold-italic-in-c-quick-guide-to-styling-html/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Teks Tebal Miring di C# – Panduan Cepat untuk Menata HTML
 
 Pernah perlu **membuat teks tebal miring** dalam file HTML dari aplikasi C#? Anda tidak sendirian; ini adalah permintaan umum saat membuat laporan, email, atau cuplikan web dinamis. Kabar baiknya? Anda dapat melakukannya dalam beberapa baris kode menggunakan Aspose.HTML.
@@ -224,8 +219,3 @@ Ada pertanyaan lebih lanjut tentang manipulasi HTML di C#? Jangan ragu menjelaja
 ---
 
 ![make text bold italic example](image.png "Screenshot showing a paragraph rendered bold and italic after applying the style")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

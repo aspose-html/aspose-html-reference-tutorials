@@ -21,10 +21,6 @@ title: epub转pdf教程 – 用Java在几分钟内转换您的电子书
 url: /zh/java/converting-epub-to-pdf/epub-to-pdf-tutorial-convert-your-ebooks-with-java-in-minute/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # epub 转 pdf 教程 – 使用 Java 转换您的电子书
 
 是否曾因为喜欢的阅读器只支持 PDF 而需要一个 **epub 转 pdf 教程**？您并不孤单。许多开发者在尝试将电子书嵌入网页门户、移动应用或企业培训平台时都会遇到这个难题。好消息是，只需几行 Java 代码并使用 Aspose.HTML 库，您就可以将任何 EPUB 快速、可靠地转换为精美的 PDF，且无需手动复制粘贴。
@@ -268,8 +264,3 @@ System.out.println("PDF has " + pageCount + " pages.");
 如果还有其他问题，例如“如何添加水印？”或“DRM 受保护的电子书怎么办？”欢迎查阅 Aspose 文档或在下方留言。祝您转换愉快！
 
 ![展示 epub 转 pdf 转换流程的图示 – 主要步骤](/images/epub-to-pdf-flow.png "epub 转 pdf 教程图示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

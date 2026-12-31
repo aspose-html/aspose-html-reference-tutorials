@@ -23,10 +23,6 @@ title: 如何將 HTML 轉換為 PNG – 完整 C# 教學
 url: /zh-hant/net/generate-jpg-and-png-images/how-to-render-html-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 HTML 渲染為 PNG – 完整 C# 指南
 
 有沒有想過 **如何將 html 渲染** 成圖片檔而不需要開啟瀏覽器？你並不是唯一的——開發人員經常需要 *convert html to png* 來製作電郵縮圖、PDF 預覽或自動化測試。好消息是？使用 Aspose.Html，你只需幾行程式碼就能 **render HTML to PNG**，而且稍後你還會學習如何 *render html as image* 以支援其他格式。
@@ -206,8 +202,3 @@ A: 可以。先分別渲染每個頁面，然後使用任意影像處理函式�
 準備好進一步了嗎？嘗試不同的 `Width`/`Height` 組合、加入透明背景，或將此邏輯包裝成 Web API，讓其他應用程式可隨時請求螢幕截圖。沒有極限，而你已擁有堅實的基礎可供構建。
 
 祝開發愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

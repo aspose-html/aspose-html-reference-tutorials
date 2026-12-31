@@ -27,10 +27,6 @@ title: 如何渲染 HTML – 完整的 Aspose HTML 轉 PNG 指南
 url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-render-html-complete-aspose-html-to-png-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何渲染 HTML – 完整 Aspose HTML 轉 PNG 指南
 
 有沒有想過 **如何將 HTML 渲染** 成為清晰的圖片卻不至於抓狂？你並不是唯一的疑問者。無論你是需要為網路爬蟲產生縮圖、為報告製作離線快照，或只是想快速把一個巨大的頁面轉成 PNG，Aspose.HTML for Java 函式庫都能讓這件事變得相當簡單。
@@ -45,8 +41,6 @@ url: /zh-hant/java/conversion-html-to-various-image-formats/how-to-render-html-c
 - 你喜愛的 IDE 或簡單的文字編輯器 + 命令列建置工具
 
 不需要額外的原生函式庫、也不需要 Chrome headless，全部交給 Aspose 處理。
-
-![示意圖說明如何使用 Aspose HTML for Java 將 HTML 渲染成 PNG](https://example.com/diagram.png "如何將 HTML 渲染成 PNG 流程圖")
 
 *圖片替代文字：示意圖說明如何使用 Aspose HTML for Java 將 HTML 渲染成 PNG*
 
@@ -143,7 +137,6 @@ public class LargePageToPng {
 
 祝開發順利，願你的截圖永遠像素完美！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能在此基礎上延伸技術，並提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能或探索其他實作方式。
@@ -151,8 +144,3 @@ public class LargePageToPng {
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

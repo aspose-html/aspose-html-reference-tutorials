@@ -44,10 +44,6 @@ title: Jak dodać prefiks do nagłówków HTML przy użyciu Pythona – przewodn
 url: /pl/python/general/how-to-add-prefix-to-html-headings-with-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać prefiks do nagłówków HTML przy użyciu Pythona – Kompletny poradnik
 
 Dodawanie prefiksu do nagłówków HTML przy użyciu Pythona jest powszechną potrzebą, gdy utrzymujesz stronę, która jest często aktualizowana. W tym przewodniku przeprowadzimy Cię przez wybieranie wielu nagłówków, zmianę tytułów HTML oraz zapisywanie zmodyfikowanego HTML — wszystko bez opuszczania edytora.  
@@ -256,8 +252,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak edytować HTML przy użyciu Aspose.HTML dla Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [Jak dodać CSS – Inline CSS do dokumentów HTML w Aspose.HTML dla Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Jak zapytać HTML w Java – Kompletny poradnik](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

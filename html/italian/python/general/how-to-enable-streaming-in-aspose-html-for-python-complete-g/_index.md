@@ -30,10 +30,6 @@ title: Come abilitare lo streaming in Aspose HTML per Python – Guida completa
 url: /it/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare lo streaming in Aspose HTML per Python – Guida completa
 
 Ti sei mai chiesto **come abilitare lo streaming** quando lavori con file HTML di grandi dimensioni in Python? In molti progetti reali incontrerai limiti di memoria nel momento in cui provi a caricare o salvare una pagina ingombrante, ed è qui che lo streaming entra in gioco per salvare la situazione.  
@@ -43,19 +39,17 @@ In questo tutorial percorreremo i passaggi esatti per **caricare un documento HT
 ## Prerequisiti
 
 - Python 3.8+ (la serie più recente 3.x è preferita)  
-- Pacchetto `aspose.html` installato (`pip install aspose-html`)  
+- Pacchetto `aspose.html` installato (`pip install aspose-html-net`)  
 - Una quantità modesta di spazio su disco per i file di input e output  
 
 Se li hai, immergiamoci.
-
-![Diagramma che mostra il flusso di lavoro dello streaming – come abilitare lo streaming in Aspose HTML per Python example](https://example.com/placeholder.png "come abilitare lo streaming in Aspose HTML per Python example")
 
 ## Passo 1: Installare e importare Aspose.HTML
 
 Prima che qualsiasi codice venga eseguito è necessaria la libreria. Apri un terminale e digita:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Quindi importa le classi che utilizzeremo:
@@ -161,8 +155,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Salva documento HTML in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Salva documento HTML su file in Aspose.HTML per Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Come modificare l'albero del documento HTML in Aspose.HTML per Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

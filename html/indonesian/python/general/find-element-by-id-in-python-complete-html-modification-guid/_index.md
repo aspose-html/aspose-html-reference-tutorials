@@ -47,10 +47,6 @@ title: menemukan elemen berdasarkan id di Python – Panduan Lengkap Modifikasi 
 url: /id/python/general/find-element-by-id-in-python-complete-html-modification-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # temukan elemen berdasarkan id di Python – Panduan Lengkap Modifikasi HTML
 
 Pernah perlu **menemukan elemen berdasarkan id** dalam sebuah file HTML dan langsung memperbarui judul halaman? Anda tidak sendirian. Baik Anda mengotomatisasi migrasi situs statis atau menyesuaikan templat sebelum penyebaran, kemampuan untuk **mengubah judul html** secara programatik menghemat berjam‑jam kerja menyalin‑tempel manual.
@@ -267,19 +263,10 @@ Langkah selanjutnya? Coba ganti elemen `title` dengan tag `<meta>`, atau kembang
 
 Ada trik yang ingin Anda bagikan? Tinggalkan komentar di bawah, dan selamat coding!  
 
-![Python script that finds an element by id and changes the HTML title](https://example.com/images/find-element-by-id.png "Python script finding element by id and changing HTML title")
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik‑topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [Advanced File Loading for HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/advanced-file-loading-html-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

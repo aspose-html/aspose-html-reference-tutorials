@@ -23,10 +23,6 @@ title: วิธีบันทึก HTML เป็น ZIP ใน C# – คู
 url: /th/net/html-extensions-and-conversions/how-to-save-html-as-zip-in-c-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก HTML เป็น ZIP ใน C# – คู่มือ Aspose.HTML ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก html เป็น zip** โดยไม่ต้องเขียนไฟล์ชั่วคราวจำนวนมากลงดิสก์หรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดแบบนี้ นักพัฒนาจำนวนมากต้องการรวมหน้า HTML กับรูปภาพ, CSS หรือ JavaScript ไว้ในไฟล์เก็บข้อมูลเดียว—โดยเฉพาะเมื่อส่งอีเมลหรือเปิดให้ดาวน์โหลดผ่าน endpoint  
@@ -269,8 +265,4 @@ class Program
             string htmlFileName = "document.html";
             ZipArchiveEntry htmlEntry = zip.CreateEntry(htmlFileName, CompressionLevel.Optimal);
             using (Stream htmlStream =
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

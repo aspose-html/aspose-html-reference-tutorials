@@ -53,10 +53,6 @@ title: Cara mengatur ukuran halaman PDF saat mengonversi HTML ke PDF di Java
 url: /id/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur ukuran halaman PDF saat mengonversi HTML ke PDF di Java
 
 Pernah membutuhkan untuk **membuat file PDF ukuran khusus** dari sumber HTML tetapi tidak yakin cara mengontrol dimensi atau ketajaman gambar? Anda tidak sendirian—banyak pengembang mengalami hal ini ketika output default A4 terlihat salah untuk template faktur atau selebaran pemasaran mereka.
@@ -186,9 +182,7 @@ Kompilasi kelas, jalankan, dan buka `output.pdf`. Anda akan melihat HTML dirende
 - **DPI tidak sesuai harapan** – Periksa kembali bahwa Anda tidak menimpa resolusi di tahap selanjutnya dalam pipeline (misalnya, melalui post‑processor PDF).  
 
 ## Referensi visual
-Berikut adalah tangkapan layar cepat PDF yang dihasilkan (potret A5). Teks alt sengaja memuat kata kunci utama untuk keperluan SEO.
-
-![Contoh membuat PDF ukuran khusus](https://example.com/images/create-pdf-custom-size.png "Contoh membuat PDF ukuran khusus")
+Berikut adalah tangkapan layar cepat PDF yang dihasilkan (potret A5).
 
 ## Ringkasan: apa yang kami capai
 Kami **membuat program Java yang mengonversi HTML ke PDF**, secara eksplisit **menetapkan ukuran halaman khusus**, dan **meningkatkan DPI** untuk output yang lebih tajam. Solusi ini mandiri, hanya menggunakan Aspose.HTML, dan dapat dimasukkan ke proyek berbasis Maven mana pun.
@@ -230,10 +224,3 @@ A: Lisensi komersial Aspose.HTML diperlukan untuk produksi; lisensi evaluasi gra
 - [Konversi HTML ke PDF Java – Mengonfigurasi Lingkungan di Aspose.HTML](/html/java/configuring-environment/)
 - [Cara Mengonversi HTML ke PDF Java - Mengatur Margin Halaman dengan Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Konversi Canvas ke PDF dengan Aspose.HTML untuk Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Come abilitare l'antialiasing per il rendering di immagini HTML in C#
 url: /it/net/rendering-html-documents/how-to-enable-antialiasing-for-html-image-rendering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare l'antialiasing per il rendering di immagini HTML in C#
 
 Se hai bisogno di **how to enable antialiasing** durante la conversione di contenuti web in una bitmap, questo tutorial ti offre una soluzione completa, pronta‑all'uso. Il rendering di immagini ad alta qualità è importante quando generi miniature, PDF o screenshot che devono apparire nitidi su qualsiasi display. Alla fine di questa guida sarai in grado di renderizzare HTML in immagine con bordi lisci e senza artefatti frastagliati.
@@ -227,7 +223,7 @@ class Program
         using var bitmap = new Bitmap(outputPath);
         Console.WriteLine($"Width: {bitmap.Width}px, Height: {bitmap.Height}px");
         Console.Write
-
+```
 
 ## Cosa dovresti imparare dopo?
 
@@ -236,8 +232,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come renderizzare HTML in un'immagine con C# – Guida completa](/html/english/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/)
 - [Tutorial HTML to Image – Renderizzare HTML in PNG con C#](/html/english/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/)
 - [Come usare Aspose per renderizzare HTML in PNG – Guida passo‑passo](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

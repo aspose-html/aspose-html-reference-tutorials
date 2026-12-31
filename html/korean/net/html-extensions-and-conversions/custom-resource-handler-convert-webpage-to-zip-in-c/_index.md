@@ -23,10 +23,6 @@ title: 맞춤 리소스 핸들러 – C#로 웹페이지를 ZIP으로 변환
 url: /ko/net/html-extensions-and-conversions/custom-resource-handler-convert-webpage-to-zip-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # custom resource handler – C#에서 웹페이지를 ZIP으로 변환
 
 실시간 페이지를 가져와 모든 자산을 하나의 ZIP 파일에 저장하는 **custom resource handler**가 필요했던 적 있나요? 네, 마케팅 랜딩 페이지를 보관하거나 도움말 기사 오프라인 사본을 배포하고 싶을 때 많은 사람들이 겪는 상황입니다. 좋은 소식은? Aspose.HTML을 사용하면 C# 몇 줄만으로 **convert URL to zip**을 할 수 있습니다—외부 도구 없이, 수동 압축 없이.
@@ -269,8 +265,3 @@ class Program
 ## Wrapping Up
 
 우리는 **custom resource handler**를 사용해 어떤 실시간 URL도 깔끔한 ZIP 패키지로 변환할 수 있음을 보여주었습니다—즉, 몇 줄의 C# 코드만으로 만든 **download webpage zip** 유틸리티입니다. The approach is
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

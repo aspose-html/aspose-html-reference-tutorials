@@ -58,10 +58,6 @@ title: C# में कस्टम हैंडलर के साथ HTML क
 url: /hi/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम हैंडलर के साथ HTML को स्ट्रीम में कैसे बदलें
 
 यदि आपको .NET एप्लिकेशन में **HTML को स्ट्रीम में बदलने** की आवश्यकता है, तो यह गाइड एक पूरी, तैयार‑से‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि *कस्टम रिसोर्स हैंडलर* जनरेटेड HTML आउटपुट को सीधे `MemoryStream` में कैप्चर करने का अनुशंसित तरीका क्यों है, और आपको वह सटीक कोड मिलेगा जिसे आप आज ही अपने प्रोजेक्ट में पेस्ट कर सकते हैं।
@@ -291,8 +287,3 @@ Response.ContentType = "text/html";
 - [Custom Resource Handler in Aspose HTML – Save to Stream Guide](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Aspose HTML Save Options: Save HTML to Stream in C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [How to Save HTML in C# with Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

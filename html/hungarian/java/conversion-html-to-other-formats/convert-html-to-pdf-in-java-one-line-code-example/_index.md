@@ -49,10 +49,6 @@ title: Generate PDF from HTML in Java – one‑line kódpélda
 url: /hu/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-one-line-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF generálása HTML-ből Java-ban – egy soros kódpélda
 
 Valaha szükséged volt **HTML PDF‑re konvertálásra**, de úgy érezted, hogy az API túl nehézkes? Nem vagy egyedül. Sok projektben—gondolj számlákra, jelentésekre vagy statikus weboldal pillanatképekre—a leggyorsabb módja a PDF elkészítésének, ha átadod a HTML‑t egy könyvtárnak, és hagyod, hogy elvégezze a nehéz munkát.  
@@ -166,8 +162,6 @@ Ezek korai kezelése megakadályozza, hogy később hibákat keress.
 
 ## Vizualizált összefoglaló
 
-![convert html to pdf workflow diagram](placeholder.png){alt="convert html to pdf workflow diagram"}
-
 [convert html to pdf workflow diagram](placeholder.png)
 
 A fenti diagram (az alt szöveg tartalmazza az elsődleges kulcsszót) egyszerű folyamatot mutat: **HTML forrás → Aspose HTML konverter → PDF kimenet + oldal szám**.
@@ -202,8 +196,6 @@ Ha bármilyen problémába ütköztél, hagyj megjegyzést alább—boldog kódo
 **Utolsó frissítés:** 2026-10-19  
 **Tesztelve:** Aspose HTML for Java 24.10  
 **Szerző:** Aspose  
-
-
 
 ```xml
 <!-- pom.xml -->
@@ -276,11 +268,3 @@ System.out.println("Created PDF with " + result.getPageCount() + " pages using c
 - [HTML PDF-re konvertálás Java – környezet konfigurálása az Aspose.HTML-ben](/html/java/configuring-environment/)
 - [PDF oldalméret beállítása Aspose HTML Full Java útmutatóval](/html/java/conversion-html-to-other-formats/set-pdf-page-size-with-aspose-html-full-java-guide/)
 - [Hogyan konvertáljunk HTML-t PDF-re az Aspose HTML Async Java útmutatóval](/html/java/conversion-html-to-other-formats/how-to-convert-html-to-pdf-with-aspose-html-async-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

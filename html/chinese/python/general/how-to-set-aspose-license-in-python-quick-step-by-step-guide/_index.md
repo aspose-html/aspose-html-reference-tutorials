@@ -27,10 +27,6 @@ title: 如何在 Python 中设置 Aspose 许可证 – 快速分步指南
 url: /zh/python/general/how-to-set-aspose-license-in-python-quick-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中设置 Aspose 许可证 – 完整指南
 
 在开始自动化 HTML 到 PDF 转换时，如何在 Python 中设置 Aspose 许可证是一个常见的难题。如果你曾经面对神秘的“License not found”错误而束手无策，你并不孤单。在本教程中，我们将逐步演示如何应用 Aspose.HTML 许可证，验证其是否生效，并排查常见的陷阱——无需猜测。
@@ -193,16 +189,9 @@ apply_license_from_env()
 
 ---
 
-![展示在 Python 中应用 Aspose 许可证流程的示意图 – 如何设置 Aspose 许可证](https://example.com/images/aspose-license-flow.png "在 Python 中设置 Aspose 许可证示例")
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [在 .NET 中使用 Aspose.HTML 应用计量许可证](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [如何使用 Aspose 将 HTML 渲染为 PNG – 步骤指南](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

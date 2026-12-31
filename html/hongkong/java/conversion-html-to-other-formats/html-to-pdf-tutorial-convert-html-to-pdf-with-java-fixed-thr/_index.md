@@ -23,10 +23,6 @@ title: HTML 轉 PDF 教學 – 使用 Java 固定執行緒池將 HTML 轉換為 
 url: /zh-hant/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-with-java-fixed-thr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html 轉 pdf 教學 – 使用 Java 固定執行緒池的平行轉換
 
 有沒有想過如何在不佔用過多 CPU 的情況下批量將數十個 HTML 頁面轉換成 PDF？在 **html to pdf tutorial** 中，你會很快發現，簡單的迴圈會變成效能噩夢，尤其是每次轉換都會觸及磁碟與 Aspose 引擎。
@@ -239,8 +235,3 @@ Converted: YOUR_DIRECTORY/d.html → YOUR_DIRECTORY/d.pdf
 你現在擁有可重複使用的程式碼片段、對 **aspose pdf save options** 的了解，以及將解決方案擴展至更大批次的路線圖。試著調整池大小、微調 `PdfSaveOptions`，或將此邏輯整合至 Web 服務——你的下一個 PDF 產生挑戰僅在幾行程式碼之遙。
 
 *祝轉換順利，歡迎在留言中分享你的調整！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

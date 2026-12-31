@@ -9,10 +9,6 @@ url: /nl/java/converting-between-epub-and-image-forms/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EPUB converteren naar BMP en andere afbeeldingen – Aspose.HTML Java Tutorial
 
 Bent u op zoek naar een probleemloze manier om **EPUB naar BMP te converteren** en andere populaire afbeeldingsformaten? U bent op de juiste plek. In deze uitgebreide gids lopen we stap voor stap door elke conversie met behulp van Aspose.HTML for Java. Of u nu BMP, GIF, JPG, PNG of TIFF output nodig heeft, of u de stream providers en image‑save opties fijn wilt afstellen, wij hebben het voor u. **We zullen ook onderzoeken waarom deze conversies belangrijk zijn in real‑world toepassingen zoals e‑learning, publicatie‑pijplijnen en geautomatiseerde thumbnail‑generatie.**  
@@ -109,7 +105,6 @@ Leer hoe je EPUB naar PNG converteert met Java en Aspose.HTML. Volledige stapsge
 ### [EPUB naar PNG converteren in Java – Complete Aspose HTML-gids](./convert-epub-to-png-in-java-complete-aspose-html-guide/)
 Leer hoe je EPUB naar PNG converteert in Java met Aspose.HTML. Volledige stap‑voor‑stap gids.
 
-
 ## Veelgestelde vragen
 
 **Q: Hoe converteer ik EPUB naar JPG met Aspose.HTML?**  
@@ -132,10 +127,3 @@ A: Absoluut – `new HtmlDocument("input.epub").save("output.bmp", new ImageSave
 **Laatst bijgewerkt:** 2026-03-07  
 **Getest met:** Aspose.HTML for Java 24.12  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 将HTML转换为PNG – C# 开发者的逐步指南
 url: /zh/net/generate-jpg-and-png-images/create-png-from-html-step-by-step-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 HTML 创建 PNG – 完整的 C# 渲染教程
 
 是否曾经需要**从 HTML 创建 PNG**，但不确定哪个库能够提供清晰、抗锯齿的效果？你并不孤单。在许多 web‑to‑image 流程中，最大的痛点是让文本和图形看起来像在浏览器中一样锐利。  
@@ -229,8 +225,3 @@ class Program
 接下来，你可以尝试更高 DPI、透明背景，或批量处理数十个 HTML 片段。无论是构建缩略图服务、PDF 生成流水线，还是静态站点预览工具，都是相同的模式。
 
 祝渲染愉快，如遇问题欢迎留言！🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Manejador de recursos personalizado en C# – Tutorial para convertir HTM
 url: /es/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-zip-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejador de Recursos Personalizado – Convertir HTML a ZIP en C#
 
 ¿Alguna vez te has preguntado cómo **custom resource handler** tu camino desde HTML sin procesar directamente a un archivo ZIP? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan empaquetar una página HTML con sus recursos sin ensuciar el disco con archivos temporales. ¿La buena noticia? Con Aspose.HTML puedes hacerlo todo en memoria, y el truco está en un manejador de recursos personalizado.
@@ -225,10 +221,3 @@ El patrón escala: sustituye el `MemoryStream` en memoria por un stream de blob 
 --- 
 
 *Imagen que ilustra el flujo de un custom resource handler convirtiendo HTML en un archivo ZIP.*
-
-![custom resource handler workflow](https://example.com/placeholder-image.png "custom resource handler workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

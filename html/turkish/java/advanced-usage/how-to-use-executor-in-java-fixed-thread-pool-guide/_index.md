@@ -31,10 +31,6 @@ title: Java'da Executor Nasıl Kullanılır – Sabit İş Parçacığı Havuzu 
 url: /tr/java/advanced-usage/how-to-use-executor-in-java-fixed-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Executor Nasıl Kullanılır – Fixed Thread Pool Rehberi
 
 Birçok görevi aynı anda çalıştırmak için **executor nasıl kullanılır** diye hiç merak ettiniz mi, belleğinizi tüketmeden? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada bir klasördeki HTML dosyalarını taramanız, gövde metnini çıkarmanız ve bunu hızlı yapmanız gerekir—tam da bu öğreticinin çözdüğü senaryo.
@@ -264,8 +260,3 @@ Sonraki adımlar? `extractBodyText` uygulamasını daha gelişmiş bir kazıyıc
 - [Fixed thread pool java – ExecutorService ile Paralel HTML Temizleme](/html/english/java/editing-html-documents/fixed-thread-pool-java-parallel-html-cleaning-with-executors/)
 - [Java'da HTML Sorgulama – Tam Öğretici](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [Java için Aspose.HTML Kullanımı – HTML5 Canvas Rendering'i Ustalaştırma](/html/english/java/html5-canvas-rendering/html5-canvas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

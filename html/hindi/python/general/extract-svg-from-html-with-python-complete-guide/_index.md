@@ -31,10 +31,6 @@ title: Python के साथ HTML से SVG निकालें – पू�
 url: /hi/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ HTML से SVG निकालें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **HTML से SVG निकालें** बिना मैन्युअली मार्कअप कॉपी किए? आप अकेले नहीं हैं—डेवलपर्स अक्सर वेब पेजों से वेक्टर ग्राफिक्स को पुन: उपयोग, रिपोर्टिंग या डिज़ाइन ट्यूनिंग के लिए निकालते हैं। अच्छी खबर यह है कि कुछ ही पंक्तियों के Python कोड और Aspose.HTML लाइब्रेरी के साथ, आप पूरी प्रक्रिया को स्वचालित कर सकते हैं, **SVG को फ़ाइल के रूप में सहेजें**, और प्रत्येक ग्राफिक को एक स्वतंत्र दस्तावेज़ के रूप में भी मान सकते हैं।
@@ -46,7 +42,7 @@ url: /hi/python/general/extract-svg-from-html-with-python-complete-guide/
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 - Python 3.8+ स्थापित (कोई भी हालिया संस्करण चलेगा)।
-- `aspose.html` पैकेज। इसे `pip install aspose-html` से इंस्टॉल करें।
+- `aspose.html` पैकेज। इसे `pip install aspose-html-net` से इंस्टॉल करें।
 - वह स्थानीय HTML फ़ाइल जिसकी SVG ग्राफिक्स आप निकालना चाहते हैं।
 - Python की बुनियादी समझ—कुछ भी जटिल नहीं, बस स्क्रिप्ट चलाने की क्षमता।
 
@@ -206,8 +202,6 @@ All SVG files have been extracted successfully.
 
 नीचे डेटा फ्लो का एक त्वरित आरेख दिया गया है—स्रोत HTML फ़ाइल से लेकर डिस्क पर व्यक्तिगत SVG फ़ाइलों तक।
 
-![HTML से SVG निकालने की प्रक्रिया का आरेख](https://example.com/diagram.png "HTML से SVG निकालने की कार्यप्रवाह")
-
 *Alt text: Python और Aspose.HTML का उपयोग करके HTML से SVG निकालने की प्रक्रिया दिखाता आरेख।*
 
 ## Extending the Solution
@@ -233,8 +227,3 @@ All SVG files have been extracted successfully.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Convertir SVG en PNG avec Python – Guide d’exportation haute résolut
 url: /fr/python/general/convert-svg-to-png-in-python-high-resolution-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir SVG en PNG avec Python – Guide d'Exportation Haute Résolution
 
 Vous vous êtes déjà demandé comment **convertir SVG en PNG** sans perdre cette qualité vectorielle nette ? Vous n'êtes pas le seul—les designers, les data scientists et les développeurs web rencontrent tous cet obstacle lorsqu'ils ont besoin d'une image raster pixel‑parfait pour des rapports, des tableaux de bord ou l'impression.  
@@ -247,8 +243,3 @@ Bonne rasterisation, et n’hésitez pas à laisser un commentaire si vous renco
 - [Rendre un document SVG en PNG avec .NET et Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Rendre des documents SVG en PNG avec .NET et Aspose.HTML](/html/german/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Convertir un document SVG au format PNG avec .NET et Aspose.HTML](/html/spanish/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

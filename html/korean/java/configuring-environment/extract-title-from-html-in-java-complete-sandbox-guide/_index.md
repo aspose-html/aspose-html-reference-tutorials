@@ -21,10 +21,6 @@ title: Java로 HTML에서 제목 추출 – 완전한 샌드박스 가이드
 url: /ko/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML에서 제목 추출 – 완전 샌드박스 가이드
 
 HTML에서 **제목을 추출**해야 했지만 페이지를 안전하게 실행하는 방법을 몰랐던 적이 있나요?  
@@ -37,8 +33,6 @@ HTML에서 **제목을 추출**해야 했지만 페이지를 안전하게 실행
 > - Aspose HTML을 사용한 **Java에서 HTML 문서 로드** 정확한 단계.  
 > - 악성 스크립트가 앱을 멈추지 않도록 **스크립트 제한 시간 구성** 방법.  
 > - 스크립트가 완료(또는 제한 시간 초과)된 후 결과 `<title>` 태그를 읽는 방법.
-
-![HTML에서 제목 추출 샌드박스](image-placeholder.png "Java 샌드박스를 사용한 HTML 제목 추출")
 
 ## 개요: HTML에서 제목을 추출할 때 샌드박스가 중요한 이유
 
@@ -178,8 +172,3 @@ catch (com.aspose.html.environment.ScriptTimeoutException toe) {
 문제가 발생하면 댓글을 남기거나 Aspose HTML for Java 문서를 확인하세요—프레임, SVG 등 다양한 예제가 풍부합니다.
 
 행복한 코딩 되시고, 여러분의 제목이 언제나 정확히 추출되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

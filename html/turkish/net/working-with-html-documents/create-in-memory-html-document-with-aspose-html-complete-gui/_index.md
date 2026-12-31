@@ -66,10 +66,6 @@ title: Aspose.HTML ile Bellek İçinde HTML Belgesi Oluşturun – Tam Kılavuz
 url: /tr/net/working-with-html-documents/create-in-memory-html-document-with-aspose-html-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In‑Memory HTML Belgesi Oluşturma Aspose.HTML ile – Tam Kılavuz
 
 Hiç **in-memory HTML belgesi** oluşturmanız gerekti, ancak geçici dosyalarla disk alanınızı kirletmek istemediniz mi? Yalnız değilsiniz. İster bir e‑posta şablon motoru, bir PDF dönüştürücü ya da başsız bir tarayıcı oluşturuyor olun, HTML'i tamamen bellek içinde işlemek işleri hızlı ve düzenli tutar. Bu kılavuzda, Aspose.HTML for .NET kullanarak **in-memory HTML belgesi** oluşturmanın tam adımlarını ve ardından **HTML'i akışa dönüştürme** işlemini göstererek, başka bir API'ye doğrudan dosya I/O'su olmadan besleyebileceksiniz.
@@ -202,8 +198,6 @@ Bir `ResourceHandler`, Aspose.HTML'in ne yazmaya çalıştığını size söyley
 
 Aşağıda, bir konsol uygulamasına kopyalayıp yapıştırabileceğiniz, bağımsız bir program örneği bulunmaktadır. Bu program, bellek içinde bir HTML belgesi oluşturur, akışa dönüştürür ve sonucu konsola yazdırır.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Bu kılavuzda gösterilen teknikleri temel alan, yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, adım adım açıklamalar içeren tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
@@ -211,8 +205,3 @@ Bu kılavuzda gösterilen teknikleri temel alan, yakından ilgili konuları kaps
 - [Aspose.HTML ile .NET'te Memory Stream Sağlayıcı](/html/english/net/advanced-features/memory-stream-provider/)
 - [Aspose.HTML ile .NET'te Stream Sağlayıcı Oluşturma](/html/english/net/advanced-features/create-stream-provider/)
 - [Stil Verilmiş Metinle HTML Belgesi Oluşturma ve PDF'ye Dönüştürme – Tam Kılavuz](/html/english/net/html-extensions-and-conversions/create-html-document-with-styled-text-and-export-to-pdf-full/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

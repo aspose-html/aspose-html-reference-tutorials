@@ -58,10 +58,6 @@ title: Cách tạo PDF từ HTML Java với sandbox từng bước
 url: /vi/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF từ HTML Java với sandbox từng bước
 
 Bạn đã bao giờ tự hỏi **cách sử dụng sandbox** khi cần chuyển một trang HTML thành PDF bằng Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi HTML của họ phụ thuộc vào script hoặc một dấu vân tay trình duyệt cụ thể, và quá trình chuyển đổi không giống gì bản gốc.  
@@ -261,11 +257,6 @@ Có câu hỏi về các trường hợp đặc biệt, hoặc muốn xem cách 
 **Kiểm tra với:** Aspose.HTML for Java 4.0  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.converters.*;
@@ -346,11 +337,3 @@ public class SandboxExample {
 - [Chuyển đổi HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Tạo Aspose Html Sandbox – Hướng dẫn Java đầy đủ](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Cách sử dụng Sandbox Đặt User Agent và Lấy Kích thước Viewport](/html/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Egyéni erőforráskezelő C#‑ban – HTML konvertálása streambe
 url: /hu/net/html-extensions-and-conversions/custom-resource-handler-in-c-convert-html-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi erőforráskezelő C#‑ban – HTML konvertálása stream‑re
 
 Gondolkodtál már azon, hogyan lehet **custom resource handler**‑rel végigmenni a HTML konvertáláson úgy, hogy minden memóriában marad? Nem vagy egyedül. Sok fejlesztő akad el, amikor *convert HTML to stream* kell, anélkül, hogy a fájlrendszert érintené, különösen felhő‑natív vagy sandbox környezetekben.
@@ -254,8 +250,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan mentsünk HTML‑t C#‑ban – Teljes útmutató egyedi Resource Handler használatával](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [HTML létrehozása stringből C#‑ban – Egyedi Resource Handler útmutató](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [HTML konvertálása PDF‑re Aspose.HTML‑del – Teljes manipulációs útmutató](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

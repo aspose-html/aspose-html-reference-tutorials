@@ -61,10 +61,6 @@ url: /ru/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение ZIP‑записи Java – Обработчик ZIP в Aspose.HTML
 
 ## Введение
@@ -197,14 +193,8 @@ A: Реализуйте поддержку HTTP‑запросов диапаз�
 **Q: Можно ли безопасно использовать этот обработчик в многопоточном окружении?**  
 A: Да, при условии, что каждый запрос создаёт собственный экземпляр `ZipFile` (как показано). Избегайте совместного использования изменяемого состояния между потоками.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Обработчик сообщений ZIP‑архива в Aspose.HTML для Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Как создать пользовательский обработчик схемы с Aspose.HTML для Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Пользовательский фильтр схем и обработка сообщений в Aspose.HTML для Java](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

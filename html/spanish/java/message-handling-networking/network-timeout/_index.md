@@ -11,10 +11,6 @@ url: /es/java/message-handling-networking/network-timeout/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el tiempo de espera – Gestionar el tiempo de espera de red en Aspose.HTML para Java
 
 ## Introducción
@@ -126,13 +122,6 @@ Siguiendo los pasos anteriores ahora sabes **how to set timeout** y **configure 
 
 ---
 
-**Last Updated:** 2026-02-23  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Última actualización:** 2026-02-23  
+**Probado con:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose  

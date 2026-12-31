@@ -22,10 +22,6 @@ title: Převod HTML do PDF – Vlastní velikost stránky a okraje v Javě
 url: /cs/java/conversion-html-to-other-formats/convert-html-to-pdf-custom-page-size-margins-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF – Vlastní velikost stránky a okraje v Javě
 
 Už jste někdy potřebovali **převést HTML do PDF** a přemýšleli, jak ovládat rozměry stránky? V tomto tutoriálu vás provedeme kompletním, připraveným řešením, které ukazuje, jak **převést HTML do PDF** s *vlastní velikostí PDF stránky*, jak **nastavit okraje PDF**, a dokonce jak **nastavit šířku PDF stránky** pomocí Aspose.HTML pro Java.  
@@ -176,10 +172,6 @@ Otevřete výsledné PDF v libovolném prohlížeči (Adobe Reader, Chrome nebo 
 * Jednotné okraje kolem obsahu.
 * CSS aplikované, jako by stránka byla tištěna (díky `setMediaType("print")`).
 
-![Příklad výstupu převodu HTML do PDF](https://example.com/convert-html-to-pdf-output.png "příklad výstupu převodu html do pdf")
-
-*Alt text obrázku obsahuje primární klíčové slovo pro SEO.*
-
 ## Běžné okrajové případy a jak je řešit
 
 | Problém | Příznak | Řešení |
@@ -231,8 +223,3 @@ public class PdfConversionAdvanced {
 ```
 
 Running this program generates `output.pdf` with the exact dimensions and margins you specified, giving you a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

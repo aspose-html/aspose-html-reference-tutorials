@@ -25,10 +25,6 @@ title: Cara Membaca CSS di Java – Panduan Lengkap Menggunakan Aspose.HTML
 url: /id/java/css-html-form-editing/how-to-read-css-in-java-complete-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca CSS di Java – Panduan Lengkap Menggunakan Aspose.HTML
 
 Pernah bertanya‑tanya **bagaimana cara membaca CSS** dari dokumen HTML yang sedang berjalan saat Anda menulis kode Java? Anda tidak sendirian. Dalam banyak proyek—misalnya templating email, pengujian UI, atau pembuatan PDF dinamis—Anda perlu memeriksa gaya akhir yang akan diterapkan oleh browser (atau mesin rendering). Untungnya, Aspose.HTML menyediakan API yang bersih untuk melakukan hal tersebut.
@@ -229,8 +225,3 @@ Cobalah, ubah selector, eksperimen dengan properti berbeda, dan biarkan API mela
 <img src="how-to-read-css-java.png" alt="How to read CSS in Java example diagram" style="max-width:100%;">
 
 *Diagram di atas memvisualisasikan alur: load → select → compute → read.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

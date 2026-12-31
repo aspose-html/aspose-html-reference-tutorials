@@ -70,10 +70,6 @@ url: /ru/java/advanced-usage/html-form-editor-filling-submitting-forms/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Парсинг JSON в Java при загрузке HTML – автоматизация заполнения формы
 
 В современных Java‑бэкенд сервисах часто требуется **парсить JSON в Java** после программного взаимодействия со страницей. С помощью Aspose.HTML for Java можно загрузить HTML‑документ, заполнить его элементы `<form>`, отправить запрос и затем **json parsing java** JSON‑полезную нагрузку сервера — все без безголового браузера. Это руководство проведёт вас через каждый шаг, от загрузки страницы до извлечения JSON‑ответа, чтобы вы могли встроить автоматизацию форм непосредственно в свои Java‑приложения.
@@ -214,20 +210,12 @@ A: Загрузите документ один раз, затем создай�
 **Q: Где можно получить дополнительную поддержку и помощь?**  
 A: Для технической поддержки посетите форум Aspose.HTML **[Aspose.HTML support forum](https://forum.aspose.com/)**.
 
-**Last Updated:** 2026-09-14  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-14  
+**Тестировано с:** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Загрузка HTML‑документов по URL в Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Проверка отправки формы — редактирование и отправка HTML‑форм с Aspose.HTML for Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Обработка событий загрузки документа в Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

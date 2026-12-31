@@ -24,10 +24,6 @@ title: Obtener CSS calculado en Java – Guía completa de Aspose HTML
 url: /es/java/css-html-form-editing/get-computed-css-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # get computed css in Java – Complete Aspose HTML Guide
 
 ¿Alguna vez necesitaste **obtener CSS calculado** para un elemento del DOM mientras trabajas en Java? Tal vez estés raspando una página, probando un componente UI, o simplemente tengas curiosidad por los estilos finales después de la cascada. En este tutorial recorreremos un ejemplo práctico que muestra cómo **buscar elemento por id**, **recuperar estilo calculado**, e incluso **cargar cadena HTML java** con Aspose HTML—todo en unos pocos pasos sencillos.
@@ -202,8 +198,6 @@ Ejecutar este código en Java 17 con Aspose HTML 23.12 imprime los valores
 
 ## Diagram – Visual Overview
 
-![Diagrama que muestra el proceso de obtener CSS calculado en Java](https://example.com/diagram-get-computed-css.png "Diagrama que muestra el proceso de obtener CSS calculado en Java")
-
 *La imagen ilustra el flujo desde cargar una cadena HTML hasta extraer valores de CSS calculado.*
 
 ## Conclusion
@@ -213,8 +207,3 @@ En esta guía hemos demostrado cómo **obtener CSS calculado** en Java usando As
 ¿Qué sigue? Prueba a sustituir el bloque `<style>` inline por una hoja de estilos externa, experimenta con media queries, o integra esta lógica en un framework de pruebas más amplio. La técnica escala perfectamente, ya sea que estés validando componentes UI o construyendo un inspector ligero de CSS.
 
 No dudes en dejar un comentario si encuentras algún problema, o compartir cómo has extendido el ejemplo en tus propios proyectos. ¡Feliz codificación y disfruta del poder de **obtener CSS calculado** programáticamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

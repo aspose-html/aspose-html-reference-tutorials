@@ -58,10 +58,6 @@ title: कनवर्टर का उपयोग कैसे करें �
 url: /hi/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कन्वर्टर का उपयोग कैसे करें – Python में HTML को PDF/A में बदलें
 
 क्या आप कभी सोचते थे **how to use converter** को एक वेब पेज को PDF/A‑2b फ़ाइल में बदलने के लिए? आप अकेले नहीं हैं। कई डेवलपर्स को आर्काइविंग, अनुपालन, या केवल पेज का स्थैतिक स्नैपशॉट साझा करने के लिए **convert html to pdf** का भरोसेमंद तरीका चाहिए। इस ट्यूटोरियल में हम सटीक चरणों को दिखाएंगे, पूरा कोड दिखाएंगे, और समझाएंगे कि प्रत्येक भाग क्यों महत्वपूर्ण है—ताकि आप **save html as pdf** बिना किसी समस्या के कर सकें।
@@ -243,8 +239,3 @@ Feel free to experiment—change the compliance level, swap out the font, or hoo
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण हेरफेर गाइड](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Hogyan használjuk a SaveOptions-t Pythonban – HTML oldalak vágása
 url: /hu/python/general/how-to-use-saveoptions-in-python-trim-html-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a SaveOptions-t Pythonban – HTML oldalak vágása
 
 Gondolkodtál már azon, **hogyan használjuk a SaveOptions-t**, hogy egy hatalmas HTML fájlt zsugorítsunk anélkül, hogy bármit tönkretennénk? Nem vagy egyedül. Amikor egy olyan oldalt húzol be, amely tucatnyi egymásba ágyazott erőforrást tartalmaz – gondolj csak a CSS‑re, JS‑re vagy akár más HTML részletekre – a kimeneted könnyen kifolyhat.
@@ -194,8 +190,6 @@ Futtasd a szkriptet, állítsd be az `INPUT`‑ot egy bonyolult HTML fájlra, é
 
 Az alábbi gyors diagram szemlélteti a folyamatot – a dokumentum betöltésétől, az erőforrás‑kezelésen át a levágott eredmény mentéséig.
 
-![hogyan használjuk a saveoptions példát](https://example.com/placeholder.png "Diagram, amely bemutatja, hogyan használjuk a SaveOptions‑t HTML oldalak vágásához")
-
 *Alt szöveg:* **hogyan használjuk a saveoptions példát** – a háromlépéses folyamatot mutatja: dokumentum betöltése, konfigurálása és mentése.
 
 ---
@@ -234,8 +228,3 @@ Próbáld ki, kísérletezz különböző `max_handling_depth` értékekkel, és
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

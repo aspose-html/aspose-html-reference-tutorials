@@ -51,10 +51,6 @@ title: Cómo convertir un archivo HTML a PDF en Python usando Aspose
 url: /es/python/general/how-to-convert-html-file-to-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir un archivo HTML a PDF en Python usando Aspose
 
 Si necesitas **cómo convertir un archivo HTML a PDF** rápidamente, este tutorial te brinda una solución lista para ejecutar. Al final de la guía podrás generar PDF a partir de HTML en Python, convertir HTML local a PDF y comprender las opciones clave que ofrece Aspose.HTML.
@@ -70,14 +66,14 @@ Antes de comenzar, asegúrate de tener:
 - Un archivo HTML que deseas convertir (p.ej., `input.html`).
 - Una licencia válida de Aspose.HTML (opcional para producción; la evaluación gratuita funciona para pruebas).
 
-> **Consejo profesional:** Si planeas ejecutar esto en una canalización CI/CD, agrega `pip install aspose-html` a tu `requirements.txt` para que la dependencia se rastree automáticamente.
+> **Consejo profesional:** Si planeas ejecutar esto en una canalización CI/CD, agrega `pip install aspose-html-net` a tu `requirements.txt` para que la dependencia se rastree automáticamente.
 
 ## Paso 1: Instalar el paquete Aspose.HTML para Python
 
 Aspose proporciona un paquete puro de Python que incluye los binarios nativos para Windows, macOS y Linux. Instálalo con pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 El comando descarga el wheel `aspose-html` y todos los DLL/so nativos requeridos. Después de la instalación puedes importar la biblioteca directamente en tu script.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convertir HTML a PDF con Aspose.HTML – Guía completa de manipulación](/html/english/)
 - [Convertir HTML a PDF con Aspose.HTML – Guía completa paso a paso](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [convertir html a pdf – Tutoriales completos de Aspose.HTML](/html/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

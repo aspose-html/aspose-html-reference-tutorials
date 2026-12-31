@@ -52,10 +52,6 @@ title: Πώς να εξάγετε κείμενο από HTML σε Java χρησ�
 url: /el/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να λάβετε κείμενο από HTML σε Java χρησιμοποιώντας τη βιβλιοθήκη Aspose HTML
 
 Σε αυτό το σεμινάριο θα μάθετε **πώς να λαμβάνετε κείμενο από HTML σε Java** με τη βιβλιοθήκη Aspose.HTML. Θα περάσουμε από την ενεργοποίηση της JavaScript, τη φόρτωση ενός αρχείου HTML που περιέχει σενάρια, και τελικά την εξαγωγή του κειμένου στοιχείου από το αποδοθέν DOM. Στο τέλος θα καταλάβετε επίσης πώς να **φορτώνετε html με js**, **εξάγετε κείμενο στοιχείου java**, και να διατηρείτε το sandbox ασφαλές.
@@ -300,10 +296,3 @@ public class JsSandbox {
 - [Πώς να ενεργοποιήσετε τη Javascript στο Aspose Html Load Html Get Text](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Φόρτωση εγγράφων HTML από αρχείο στο Aspose.HTML for Java](/html/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Διαχείριση συμβάντων φόρτωσης εγγράφου στο Aspose.HTML for Java](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

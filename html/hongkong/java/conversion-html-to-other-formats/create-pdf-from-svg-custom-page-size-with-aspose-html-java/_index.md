@@ -22,10 +22,6 @@ title: 從 SVG 建立 PDF – 使用 Aspose.HTML（Java）自訂頁面大小
 url: /zh-hant/java/conversion-html-to-other-formats/create-pdf-from-svg-custom-page-size-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 SVG 建立 PDF – 使用 Aspose.HTML (Java) 的自訂頁面大小
 
 需要 **從 SVG 建立 PDF** 並控制每頁的精確尺寸嗎？在本指南中，我們將逐步說明一個完整、可執行的範例，展示 **如何將 SVG 轉換為 PDF**，同時指定 *自訂 PDF 頁面大小* 與邊距。  
@@ -170,8 +166,3 @@ public class MultiSvgToPdf {
 從此你可以嘗試不同的頁面大小、嵌入字型，或將多個 SVG 串接成多頁文件。Aspose.HTML 的彈性讓這些工作變得輕而易舉。
 
 對 **如何將 svg 轉換** 為檔案有更多疑問，或想探索 *自訂 pdf 頁面大小* 在橫向版面上的技巧？歡迎留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

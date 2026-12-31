@@ -24,10 +24,6 @@ title: Cómo obtener estilo en Java con Aspose.HTML – Guía paso a paso
 url: /es/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo obtener estilo en Java con Aspose.HTML – Tutorial de programación completo
 
 ¿Alguna vez te has preguntado **cómo obtener estilo** de un elemento DOM cuando estás analizando HTML del lado del servidor? Tal vez estás intentando leer el color de un botón para que coincida con una especificación de marca, o necesitas el tamaño exacto de la fuente para una canalización de renderizado de PDF. En resumen, necesitas una forma fiable de **extraer el color de fondo** y **extraer el tamaño de la fuente** de una página que puede obtener su CSS de varios archivos externos.  
@@ -172,8 +168,3 @@ Comenzamos con la pregunta **how to get style** desde un entorno Java del lado d
 Siéntete libre de experimentar con otras propiedades CSS, consultas de medios, o incluso cadenas HTML dinámicas (`new HTMLDocument("<html>…</html>")`). El mismo patrón se aplica: cargar → esperar → seleccionar → calcular → extraer.
 
 ¿Tienes preguntas sobre un caso límite específico o quieres ver cómo manejar variables CSS? Deja un comentario abajo, y con gusto profundizaré. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

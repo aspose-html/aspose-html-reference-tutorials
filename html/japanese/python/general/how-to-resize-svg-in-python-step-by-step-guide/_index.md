@@ -39,10 +39,6 @@ title: PythonでSVGをリサイズする方法 – ステップバイステッ�
 url: /ja/python/general/how-to-resize-svg-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでSVGのサイズを変更する方法 – 完全チュートリアル
 
 グラフィックエディタを開かずに **SVGのサイズを変更する方法** を考えたことはありませんか？たとえば、ウェブバナー用に幅200 pxのロゴが必要だったり、モバイルアプリ用に何十個ものアイコンを用意したりすることがあるかもしれません。良いニュースは、すべてPythonで実行できることです—PhotoshopもInkscapeのUIも不要で、数行のコードだけです。
@@ -240,8 +236,3 @@ batch_resize("assets/icons", "assets/icons_resized", 64)
 - [Aspose.HTML を使用して .NET で SVG を画像に変換する](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Aspose.HTML を使用して .NET で SVG を PDF に変換する](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML を使用して .NET で SVG ドキュメントを PNG としてレンダリングする](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

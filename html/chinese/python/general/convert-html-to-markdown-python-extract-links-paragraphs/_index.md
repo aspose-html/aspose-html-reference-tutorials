@@ -48,10 +48,6 @@ title: 将HTML转换为Markdown（Python）——提取链接和段落
 url: /zh/python/general/convert-html-to-markdown-python-extract-links-paragraphs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 Markdown（Python）——提取链接和段落
 
 如果您需要 **将 HTML 转换为 Markdown**，本教程将向您展示在 Python 中实现此操作的实用方法，同时有选择地 **从 HTML 中提取链接** 和 **从 HTML 中提取段落**。您将看到一个完整、可运行的示例，它会将过滤后的内容保存为干净的 Markdown 文件。
@@ -162,8 +158,6 @@ md_options.features = link_only_features
 
 使用此配置运行转换后，会得到一个每行仅包含一个链接的 Markdown 文件，例如：
 
-
-
 所有其他 HTML 元素均被过滤掉，只保留链接。
 
 ## 接下来您应该学习什么？
@@ -173,8 +167,3 @@ md_options.features = link_only_features
 - [将 HTML 转换为 Markdown（Aspose.HTML for Java）](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [将 HTML 转换为 Markdown（.NET 版 Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [如何使用 Aspose.HTML for Java 将 HTML 转换为 PDF（Java）](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

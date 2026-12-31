@@ -51,10 +51,6 @@ title: Cách chuyển đổi tài liệu HTML sang PDF trong Python với Aspose
 url: /vi/python/general/how-to-convert-html-document-to-pdf-in-python-with-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi tài liệu HTML sang PDF trong Python với Aspose.HTML
 
 Nếu bạn cần **chuyển đổi tài liệu HTML sang PDF** trên backend Python, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ học cách **lưu HTML dưới dạng PDF Python**‑style, xử lý các tệp cục bộ, và xác minh đầu ra đã tạo.
@@ -77,7 +73,7 @@ Không cần phụ thuộc hệ thống bổ sung vì thư viện đã bao gồm
 Aspose.HTML for Python được phân phối dưới dạng wheel bao bọc runtime .NET. Cài đặt nó bằng `pip`:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Lệnh này sẽ tải phiên bản ổn định mới nhất, hỗ trợ PDF, PNG, JPEG và các định dạng đầu ra khác. Sau khi cài đặt, bạn có thể import thư viện trong bất kỳ script Python nào.
@@ -142,7 +138,7 @@ Dưới đây là chương trình hoàn chỉnh, có thể chạy ngay. Lưu l�
 # Complete example that converts a local HTML file to PDF using Aspose.HTML
 
 # Step 1: Install the library (run once in your environment)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Step 2: Import required classes
 from aspose.html import Converter
@@ -232,16 +228,9 @@ Mỗi chủ đề này dựa trên mẫu **python html to pdf converter** cốt 
 
 Bằng cách làm theo tutorial này, bạn đã học cách **lưu HTML dưới dạng PDF Python** bằng Aspose.HTML, cách **chuyển đổi tệp HTML cục bộ sang PDF**, và cách **tạo PDF từ tệp HTML** một cách đáng tin cậy. Hãy thử các tùy chọn nâng cao, và tích hợp script vào quy trình tự động của bạn để có đầu ra PDF nhất quán, chất lượng cao.
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [convert html to pdf python – convert large html to pdf](/html/english/python/general/convert-html-to-pdf-python-convert-large-html-to-pdf/)
 - [how to use converter – Convert HTML to PDF/A in Python](/html/english/python/general/how-to-use-converter-convert-html-to-pdf-a-in-python/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

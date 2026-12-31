@@ -29,10 +29,6 @@ title: ดึง SVG จาก HTML ด้วย Python – คู่มือ�
 url: /th/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัด SVG จาก HTML ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **extract SVG from HTML** โดยไม่ต้องคัดลอก markup ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องดึงกราฟิกเวกเตอร์ออกจากหน้าเว็บเพื่อการนำกลับมาใช้ใหม่, รายงาน, หรือการปรับแต่งการออกแบบ. ข่าวดีคือด้วยไม่กี่บรรทัดของ Python และไลบรารี Aspose.HTML, คุณสามารถทำกระบวนการทั้งหมดโดยอัตโนมัติ, **save SVG as file**, และแม้แต่จัดการแต่ละกราฟิกให้เป็นเอกสารแยกอิสระ.
@@ -42,7 +38,7 @@ url: /th/python/general/extract-svg-from-html-with-python-complete-guide/
 ## ข้อกำหนดเบื้องต้น
 
 - ติดตั้ง Python 3.8+ (เวอร์ชันล่าสุดใดก็ได้)
-- แพคเกจ `aspose.html` ติดตั้งโดยใช้ `pip install aspose-html`
+- แพคเกจ `aspose.html` ติดตั้งโดยใช้ `pip install aspose-html-net`
 - มีไฟล์ HTML ที่อยู่ในเครื่องซึ่งบรรจุกราฟิก SVG ที่ต้องการสกัด
 - มีความคุ้นเคยพื้นฐานกับ Python—ไม่มีอะไรซับซ้อน, เพียงแค่สามารถรันสคริปต์ได้
 
@@ -202,8 +198,6 @@ All SVG files have been extracted successfully.
 
 ด้านล่างเป็นแผนภาพการไหลของข้อมูลอย่างรวดเร็ว—from the source HTML file to the individual SVG files on disk.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt text: Diagram showing how to extract SVG from HTML using Python and Aspose.HTML.*
 
 ## การขยายโซลูชัน
@@ -229,8 +223,3 @@ All SVG files have been extracted successfully.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

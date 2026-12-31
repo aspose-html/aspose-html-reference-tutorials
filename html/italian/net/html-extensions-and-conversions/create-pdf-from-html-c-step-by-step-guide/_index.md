@@ -24,10 +24,6 @@ title: Crea PDF da HTML – Guida passo‑passo C#
 url: /it/net/html-extensions-and-conversions/create-pdf-from-html-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF da HTML – Guida passo‑passo C#
 
 Ti è mai capitato di **creare PDF da HTML** senza sapere quale libreria ti garantisse una tipografia nitida e il pieno controllo sulle dimensioni della pagina? Non sei solo. In molte pipeline web‑to‑document il problema più grande è far sì che il PDF renderizzato abbia esattamente l’aspetto della visualizzazione nel browser—soprattutto su Linux, dove l’hinting può fare la differenza nella chiarezza del testo.  
@@ -187,8 +183,3 @@ Successivamente potresti esplorare l’aggiunta di header/footer tramite CSS `@p
 Hai un’idea diversa da provare? Condividila nei commenti, o apri una pull request sul gist GitHub collegato qui sotto. Buon coding, e goditi quei PDF nitidi!  
 
 ![Esempio di creazione PDF da HTML](image.png "Crea PDF da HTML – output renderizzato")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#'ta HTML'yi ZIP olarak kaydet – Özel Kaynak İşleyicili Tam Kılavu
 url: /tr/net/working-with-html-documents/save-html-as-zip-in-c-complete-guide-with-custom-resource-ha/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi ZIP olarak Kaydetmek C#'ta – Özel Kaynak İşleyici ile Tam Kılavuz
 
 C#'ta **HTML'yi ZIP olarak kaydetmenin** nasıl yapılacağını hiç merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Tek başınıza değilsiniz—birçok geliştirici, bir HTML sayfasını resimler, CSS veya JavaScript dosyalarıyla birlikte göndermeleri gerektiğinde bir duvara çarpar. İyi haber? Aspose.HTML ile bunu birkaç düzenli adımda yapabilirsiniz ve **özel bir kaynak işleyici** süreci sorunsuz hâle getirir.
@@ -218,8 +214,3 @@ Tüm bunlar aynı **custom resource handler** deseni ve **create ZIP archive in 
 ### Final Thoughts
 
 You’ve just seen how easy it is to **save HTML as ZIP** in C# when you let Aspose.HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

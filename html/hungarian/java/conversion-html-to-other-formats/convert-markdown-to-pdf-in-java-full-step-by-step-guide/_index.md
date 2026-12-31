@@ -32,10 +32,6 @@ title: Markdown konvertálása PDF‑be Java‑ban – Teljes lépésről‑lép
 url: /hu/java/conversion-html-to-other-formats/convert-markdown-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown konvertálása PDF‑be Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan lehet markdown‑t pdf‑be konvertálni** anélkül, hogy elhagynád a fejlesztői környezetet? Nem vagy egyedül. Sok fejlesztőnek kell README fájlokat, blogvázlatokat vagy műszaki specifikációkat szép‑formázott PDF‑ekké alakítania megosztás céljából, és programozottan megtenni rengeteg kézi másolás‑beillesztés helyett időt takarít meg.
@@ -258,8 +254,6 @@ Nyisd meg a `readme.pdf`‑t – egy szép formázott dokumentumot kell látnod,
 
 Ha oldal számokra vagy címre van szükséged minden oldalon, injektálj egy kis CSS‑t és egy HTML `<header>`/`<footer>` blokkot.
 
-
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív implementációs megközelítéseket a saját projektjeidben.
@@ -267,8 +261,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Markdown HTML-re Java - Konvertálás Aspose.HTML‑el](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [HTML PDF‑re konvertálása Java‑ban – Aspose.HTML használata Java‑hoz](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML PDF‑re konvertálása Java – Környezet beállítása Aspose.HTML‑ben](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

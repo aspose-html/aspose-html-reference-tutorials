@@ -47,10 +47,6 @@ title: Cách hoàn thành hướng dẫn cấp phép Aspose HTML trong Python
 url: /vi/python/general/how-to-complete-an-aspose-html-licensing-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn cấp phép Aspose HTML cho Python – hướng dẫn đầy đủ
 
 Nếu bạn cần thực hiện một **aspose html licensing tutorial** trong Python, hướng dẫn này sẽ chỉ cho bạn cách áp dụng tệp giấy phép Aspose.HTML một cách chính xác. Bạn sẽ hiểu tại sao việc cấp phép quan trọng, cách tải giấy phép, và cách xử lý khi tệp không được tìm thấy.
@@ -61,7 +57,7 @@ Bài hướng dẫn bao gồm mọi thứ cần thiết cho việc kích hoạt 
 
 - Python 3.8+ đã được cài đặt trên máy phát triển của bạn.
 - .NET 6.0 (hoặc phiên bản mới hơn) runtime vì Aspose.HTML cho Python chạy trên cầu nối .NET Core.
-- Gói **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html`).
+- Gói **Aspose.HTML for Python via .NET** đã được cài đặt (`pip install aspose-html-net`).
 - Một tệp giấy phép hợp lệ có tên `Aspose.HTML.Python.via.NET.lic` được đặt trong một thư mục đã biết.
 - Quyền để đọc tệp giấy phép từ thư mục bạn chỉ định.
 
@@ -126,7 +122,7 @@ Nếu script chạy mà không ném ngoại lệ liên quan tới giấy phép v
 |-------|-------|-----|
 | `FileNotFoundError` | Chuỗi đường dẫn không đúng hoặc tệp bị thiếu | Sử dụng chuỗi thô (`r"path"`), dấu gạch chéo ngược kép, hoặc `os.path.abspath` để tạo đường dẫn tuyệt đối. |
 | `InvalidLicenseException` | Tệp giấy phép bị hỏng hoặc đã hết hạn | Xác minh tệp giấy phép khớp với tệp đã tải xuống từ cổng Aspose và ngày hết hạn vẫn còn hợp lệ. |
-| `ImportError` | Gói `aspose-html` chưa được cài đặt | Chạy `pip install aspose-html` và đảm bảo runtime .NET có thể truy cập từ môi trường Python. |
+| `ImportError` | Gói `aspose-html` chưa được cài đặt | Chạy `pip install aspose-html-net` và đảm bảo runtime .NET có thể truy cập từ môi trường Python. |
 | License not applied to subsequent objects | Giấy phép được đặt sau khi tạo `HtmlDocument` | Gọi `set_license` **trước** khi bất kỳ đối tượng Aspose.HTML nào được khởi tạo. |
 
 **Mẹo chuyên nghiệp:** Lưu đường dẫn giấy phép trong tệp cấu hình hoặc biến môi trường. Điều này giữ cho mã sạch sẽ và dễ dàng chuyển đổi giữa các môi trường (phát triển, staging, production).
@@ -215,8 +211,3 @@ Nếu việc kích hoạt giấy phép thất bại, script sẽ in ra thông b�
 - [Sử dụng Metered License trong .NET với Aspose.HTML](/html/swedish/net/licensing-and-initialization/apply-metered-license/)
 
 *Bạn đã có một **aspose html licensing tutorial** hoàn chỉnh cho Python, từ việc cài đặt gói đến việc xác minh giấy phép đã hoạt động. Áp dụng các bước vào dự án của bạn, điều chỉnh đường dẫn giấy phép khi cần, và khám phá các khả năng rộng hơn của Aspose.HTML.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

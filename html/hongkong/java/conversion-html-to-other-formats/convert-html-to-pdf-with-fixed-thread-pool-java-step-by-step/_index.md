@@ -48,10 +48,6 @@ title: 使用固定執行緒池的 Java 將 HTML 轉換為 PDF – 步驟指南
 url: /zh-hant/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用固定執行緒池的 Java 轉換 HTML 為 PDF – 完整教學
 
 曾經需要 **將 HTML 轉換為 PDF**，卻發現單執行緒的做法成為瓶頸嗎？你並不孤單。在許多批次處理情境——例如電子報、發票或靜態網站建置——速度至關重要，而固定執行緒池可以為你提供所需的效能提升。  
@@ -256,8 +252,6 @@ public class ParallelConversionTutorial {
 
 ## 圖示說明
 
-![convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
-
 [convert html to pdf example](https://example.com/convert-html-to-pdf-diagram.png "Diagram showing parallel conversion of HTML files to PDF using a fixed thread pool")
 
 *此圖（替代文字包含主要關鍵字）說明每個執行緒如何挑選 HTML 檔案、執行轉換，並寫入 PDF 輸出。*
@@ -309,11 +303,6 @@ A: 安全，只要確保每個租戶的轉換在獨立任務中執行，並對�
 **測試環境：** Aspose.HTML 24.12 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- Maven -->
 <dependency>
@@ -328,11 +317,3 @@ A: 安全，只要確保每個租戶的轉換在獨立任務中執行，並對�
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Save Html As Pdf With Java Complete Guide Using Thread Pool](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [Convert Html To Pdf In Java Set Pdf Page Size Resolution And](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

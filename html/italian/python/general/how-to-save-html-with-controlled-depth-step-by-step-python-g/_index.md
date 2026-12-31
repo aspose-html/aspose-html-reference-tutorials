@@ -29,10 +29,6 @@ title: Come salvare HTML con profondità controllata – Guida Python passo pass
 url: /it/python/general/how-to-save-html-with-controlled-depth-step-by-step-python-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare HTML con profondità controllata – Guida passo‑passo in Python
 
 Salvare HTML può sembrare complicato quando si ha a che fare con pagine enormi che includono decine di immagini, script e fogli di stile. In questo tutorial vi mostreremo come caricare un documento HTML, configurare la gestione delle risorse e **come limitare la profondità** affinché il processo non sfugga al controllo con ricorsioni infinite.
@@ -51,7 +47,7 @@ Niente magia, solo codice chiaro che potete copiare‑incollare ed eseguire subi
 ### Prerequisiti
 
 * Python 3.8 o versioni successive.  
-* Il pacchetto `aspose.html` (installabile con `pip install aspose-html`).  
+* Il pacchetto `aspose.html` (installabile con `pip install aspose-html-net`).  
 * Un file HTML di esempio (`bigpage.html`) collocato in una cartella su cui potete scrivere.  
 
 Se vi manca qualcosa, installatelo ora—altrimenti gli snippet di codice non funzioneranno.
@@ -63,7 +59,7 @@ Se vi manca qualcosa, installatelo ora—altrimenti gli snippet di codice non fu
 Prima di poter **caricare un documento html**, ci servono gli strumenti giusti. La libreria Aspose.HTML per Python fornisce un’API pulita sia per il caricamento sia per il salvataggio.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 ```python
@@ -237,14 +233,8 @@ Buon coding!
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarvi a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei vostri progetti.
 
 - [Save HTML Document in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-document/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

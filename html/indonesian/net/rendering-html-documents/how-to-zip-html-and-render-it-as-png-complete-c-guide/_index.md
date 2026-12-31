@@ -52,10 +52,6 @@ title: Cara Mengompres HTML menjadi ZIP dan Merendernya sebagai PNG – Panduan 
 url: /id/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meng-zip HTML dan Merendernya sebagai PNG – Panduan Lengkap C#
 
 Pernah bertanya-tanya **cara meng-zip HTML** sambil tetap dapat melihat pratinjau sebagai gambar? Mungkin Anda sedang membangun mesin pelaporan yang perlu mengemas HTML yang sudah ditata bersama thumbnail PNG cepat‑lihat. Dalam tutorial ini kami akan membahas langkah demi langkah—membuat potongan HTML yang ditata, menerapkan format **bold underline**, menyimpan semuanya sebagai arsip ZIP, dan akhirnya merender HTML ke PNG sehingga Anda dapat memeriksa antialiasing dan hinting.
@@ -177,8 +173,6 @@ Saat Anda membuka `styled_output.png` Anda akan melihat teks “Styled text” d
 | `styled_output.zip` | Berisi `index.html` plus semua sumber daya inline (tidak ada dalam contoh sederhana ini). |
 | `styled_output.png` | PNG 800 × 600 yang menampilkan paragraf bold‑underlined. |
 
-![contoh output how to zip html](https://example.com/images/styled_output.png "contoh output how to zip html")
-
 *Teks alt gambar*: **contoh output how to zip html**
 
 ## Langkah 6: Tutup dengan Pesan Konsol yang Ramah
@@ -235,17 +229,10 @@ Sekarang Anda dapat mengintegrasikan alur kerja ini ke dalam sistem yang lebih b
 
 Punya pertanyaan atau kasus penggunaan menarik yang ingin dibagikan? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Meng-zip HTML di C# – Simpan HTML ke Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Cara Menggunakan Aspose untuk Merender HTML ke PNG – Panduan Langkah‑per‑Langkah](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Cara Merender HTML sebagai PNG – Panduan Lengkap C#](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

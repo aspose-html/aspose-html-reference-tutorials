@@ -25,10 +25,6 @@ title: HTML'yi PNG'ye Dönüştür – Arka Plan Rengi ve Çözünürlük ile Ta
 url: /tr/java/conversion-html-to-various-image-formats/convert-html-to-png-full-guide-with-background-color-resolut/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PNG'ye Dönüştür – Tam Programlama Öğreticisi
 
 HTML'yi **PNG'ye dönüştürmek** istiyor ama çıktının net ve doğru arka plana sahip olmasını mı istiyorsunuz? Aspose.HTML for Java ile HTML'yi PNG'ye dönüştürmek oldukça basittir ve ayrıca **görsel arka plan rengini değiştirme**, **şeffaf arka planı değiştirme** ve **çıktı çözünürlüğünü ayarlama** işlemlerini sadece birkaç satır kodla yapabilirsiniz.  
@@ -231,8 +227,3 @@ Denemeler yapmaktan, hatalar üretmekten çekinmeyin ve ardından temeller için
 ![HTML'yi PNG'ye Dönüştür örnek çıktısı](/images/convert-html-to-png.png "HTML'den oluşturulan bir PNG'yi gösteren ekran görüntüsü – html'yi png'ye dönüştür")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

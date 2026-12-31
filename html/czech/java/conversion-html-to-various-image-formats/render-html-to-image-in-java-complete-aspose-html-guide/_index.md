@@ -55,10 +55,6 @@ title: Vykreslení HTML do obrázku v Javě – Kompletní průvodce Aspose.HTML
 url: /cs/java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderovat HTML do obrázku v Javě – Kompletní průvodce Aspose.HTML
 
 Už jste někdy potřebovali **renderovat HTML do obrázku**, ale nebyli jste si jisti, která knihovna pro Javu to zvládne bez prohlížeče? Nejste v tom sami. V mnoha projektech – například automatizované služby pro snímky obrazovky, generátory miniatur e‑mailů nebo workflow zaměřené na PDF – je převod živé webové stránky na PNG každodenní požadavek.  
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PNG with Aspose.HTML for Java](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Convert HTML to PNG with Aspose.HTML Message Handlers in Java](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML to Image Java – Convert HTML to TIFF with Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

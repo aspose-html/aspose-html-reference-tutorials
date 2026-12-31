@@ -19,10 +19,6 @@ title: 在 C# 中将 docx 转换为 png – 完整分步指南
 url: /zh/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 docx 转换为 png – 完整分步指南
 
 有没有想过如何在不引入笨重的 Office 互操作的情况下 **将 docx 转换为 png**？你并不是唯一有此需求的人。在许多 Web 服务或微服务中，你需要一种轻量级的方式将 *Word 文档* 渲染为图像，而使用纯 C# 可以保持部署的简洁。
@@ -240,8 +236,3 @@ All done! Check YOUR_DIRECTORY for the two PNG files.
 ---
 
 ## 结论
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

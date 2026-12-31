@@ -22,10 +22,6 @@ title: Aspose.HTML के साथ HTML से PDF बनाएं – चर�
 url: /hi/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से PDF बनाएं – पूर्ण Aspose.HTML ट्यूटोरियल
 
 क्या आपको कभी **create pdf from html** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपको फ़ॉन्ट्स, पेज साइज और स्टाइलिंग पर बारीकी से नियंत्रण देगी? आप अकेले नहीं हैं। इस गाइड में हम एक वास्तविक उदाहरण के माध्यम से दिखाएंगे कि कैसे Aspose.HTML for .NET लाइब्रेरी का उपयोग करके **convert html to pdf** किया जाता है, साथ ही **set pdf page size** और **append style to head** करके कस्टम फ़ॉन्ट्स को कैसे जोड़ें।
@@ -217,8 +213,3 @@ class Program
 कोडिंग का आनंद लें, और आपके PDFs हमेशा वही दिखें जैसा आपने सोचा था! 
 
 ![HTML से PDF बनाने का उदाहरण](/images/create-pdf-from-html.png "जनरेटेड PDF का स्क्रीनशॉट – create pdf from html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

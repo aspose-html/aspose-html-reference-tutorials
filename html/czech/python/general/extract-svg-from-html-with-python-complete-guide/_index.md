@@ -30,10 +30,6 @@ title: Extrahujte SVG z HTML pomocí Pythonu – Kompletní průvodce
 url: /cs/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování SVG z HTML pomocí Pythonu – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **extrahovat SVG z HTML** bez ručního kopírování značek? Nejste sami – vývojáři často potřebují vytáhnout vektorovou grafiku z webových stránek pro opětovné použití, reportování nebo úpravy designu. Dobrou zprávou je, že s několika řádky Pythonu a knihovnou Aspose.HTML můžete celý proces automatizovat, **uložit SVG jako soubor**, a dokonce zacházet s každou grafikou jako s vlastním samostatným dokumentem.
@@ -45,7 +41,7 @@ V tomto tutoriálu projdeme vše, co potřebujete: načtení HTML stránky, vyhl
 Než se pustíme dál, ujistěte se, že máte:
 
 - Python 3.8+ nainstalovaný (jakákoli recentní verze funguje).
-- `aspose.html` balíček. Nainstalujte jej pomocí `pip install aspose-html`.
+- `aspose.html` balíček. Nainstalujte jej pomocí `pip install aspose-html-net`.
 - Lokální kopii HTML souboru, který obsahuje SVG grafiku, kterou chcete extrahovat.
 - Základní znalost Pythonu – nic složitého, jen schopnost spustit skript.
 
@@ -205,8 +201,6 @@ Nyní můžete otevřít kterýkoli z vygenerovaných `.svg` souborů v Inkscape
 
 Níže je rychlý diagram toku dat – od zdrojového HTML souboru po jednotlivé SVG soubory na disku.
 
-![Extract SVG from HTML process diagram](https://example.com/diagram.png "Extract SVG from HTML workflow")
-
 *Alt text: Diagram ukazující, jak extrahovat SVG z HTML pomocí Pythonu a Aspose.HTML.*
 
 ## Rozšíření řešení
@@ -232,8 +226,3 @@ Máte otázky ohledně **how to export SVG files** v jiném prostředí, nebo po
 - [Převod SVG na obrázek v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Převod SVG na PDF v .NET s Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Vytváření a správa SVG dokumentů v Aspose.HTML pro Javu](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

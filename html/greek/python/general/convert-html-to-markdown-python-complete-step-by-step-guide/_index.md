@@ -49,10 +49,6 @@ title: Μετατροπή HTML σε Markdown με Python – Πλήρης Οδη
 url: /el/python/general/convert-html-to-markdown-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μετατροπή html σε markdown python – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **convert html to markdown python** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να το κάνει χωρίς ένα βουνό εξαρτήσεων; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν αυτό το πρόβλημα όταν προσπαθούν να μεταβιβάσουν την έξοδο HTML από έναν web scraper ή ένα CMS κατευθείαν σε έναν static‑site generator.
@@ -71,14 +67,12 @@ url: /el/python/general/convert-html-to-markdown-python-complete-step-by-step-gu
 
 Αυτό είναι όλο. Χωρίς επιπλέον πακέτα pip, χωρίς περίπλοκες επιλογές γραμμής εντολών. Ας ξεκινήσουμε.
 
-![παράδειγμα μετατροπής html σε markdown python](https://example.com/image.png "παράδειγμα μετατροπής html σε markdown python")
-
 ## μετατροπή html σε markdown python – Ρύθμιση Περιβάλλοντος
 
 Πρώτο πράγμα: εγκαταστήστε το πακέτο Aspose.HTML. Ανοίξτε ένα τερματικό και τρέξτε:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Ο εγκαταστάτης κατεβάζει τα βασικά binaries και το Python wrapper, ώστε να μπορείτε να εισάγετε τη βιβλιοθήκη στο script σας.
@@ -252,8 +246,3 @@ print("✅ Conversion complete! Files saved in:", output_dir)
 - [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown στο .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

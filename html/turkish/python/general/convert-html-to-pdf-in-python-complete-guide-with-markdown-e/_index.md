@@ -35,10 +35,6 @@ title: Python’da HTML’yi PDF’ye Dönüştür – Markdown Dışa Aktarıml
 url: /tr/python/general/convert-html-to-pdf-in-python-complete-guide-with-markdown-e/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da HTML'yi PDF'ye Dönüştür – Markdown dışa aktarımıyla tam rehber
 
 Python'da **HTML'yi PDF'ye dönüştürmeniz** gerekiyorsa, bu öğretici size hazır‑çalıştır çözümünü gösterir. Aspose.HTML kütüphanesini kullanarak **HTML'yi PDF olarak kaydetmeyi** ve **HTML'yi Markdown'a dışa aktarmayı** da öğreneceksiniz, böylece tek bir kaynak dosyasından hem PDF raporları hem de sürüm‑kontrollü belgeler oluşturabilirsiniz.
@@ -48,7 +44,7 @@ Kütüphaneyi lisanslamaktan kaynak yönetimini yapılandırmaya, PDF'yi kaydetm
 ## Önkoşullar
 
 * Python 3.8 ve üzeri yüklü.
-* `aspose.html` paketi (`pip install aspose-html`) – bu, Python için resmi Aspose.HTML SDK'sıdır (.NET üzerinden).
+* `aspose.html` paketi (`pip install aspose-html-net`) – bu, Python için resmi Aspose.HTML SDK'sıdır (.NET üzerinden).
 * Geçerli bir Aspose.HTML lisans dosyası (değerlendirme modu için isteğe bağlı).
 * Dönüştürmek istediğiniz bir HTML dosyası (`large_page.html`).
 
@@ -60,7 +56,7 @@ Kütüphaneyi lisanslamaktan kaynak yönetimini yapılandırmaya, PDF'yi kaydetm
 
 ```python
 # Install the SDK (run once in your terminal)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the Aspose.HTML namespace
 from aspose.html import License, HTMLDocument, ResourceHandlingOptions, PdfSaveOptions, MarkdownSaveOptions, Converter
@@ -236,8 +232,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.HTML ile HTML'yi PDF'ye Dönüştür – Tam Manipülasyon Rehberi](/html/english/)
 - [Aspose.HTML ile .NET'te HTML'yi PDF'ye Dönüştür](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
 - [Aspose.HTML for Java'da HTML'yi Markdown'a Dönüştür](/html/english/java/saving-html-documents/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Converti SVG in AVIF con Java – Guida completa passo‑a‑passo
 url: /it/java/advanced-usage/convert-svg-to-avif-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire SVG in AVIF con Java – Guida completa passo‑passo
 
 Hai mai avuto bisogno di **convertire SVG in AVIF** ma non eri sicuro quale libreria Java potesse fare il lavoro pesante? Non sei solo—molti sviluppatori si trovano di fronte a questo ostacolo quando cercano di servire immagini nitide e moderne sul web. La buona notizia? Con Aspose.HTML for Java puoi trasformare un'immagine vettoriale SVG in un piccolo file AVIF in poche righe di codice.
@@ -233,8 +229,6 @@ public class SvgToAvif {
 
 > **Nota:** La classe esegue entrambe le conversioni in sequenza, sovrascrivendo lo stesso `logo.avif`. In uno script reale probabilmente scriveresti in nomi di file diversi (ad es., `logo_lossy.avif` e `logo_lossless.avif`).
 
-![diagramma del flusso di conversione da svg a avif](https://example.com/convert-svg-to-avif.png "Diagramma che mostra il processo di conversione da SVG a AVIF, dal sorgente SVG all'output AVIF")
-
 *Testo alternativo: “diagramma del flusso di conversione da svg a avif che illustra SVG sorgente, passaggi di conversione Aspose.HTML e output AVIF.”*
 
 ## Domande comuni e casi particolari
@@ -274,8 +268,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [svg to png java – Converti SVG in immagine con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Come convertire SVG in XPS con Aspose.HTML per Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Converti html in webp – Guida completa Java con Aspose.HTML](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

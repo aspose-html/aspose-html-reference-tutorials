@@ -24,10 +24,6 @@ title: Cara Merender HTML ke PNG – Panduan Java Lengkap
 url: /id/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Merender HTML ke PNG – Panduan Java Lengkap
 
 Pernah bertanya-tanya **bagaimana merender HTML** ke file gambar tanpa harus membuka browser? Anda tidak sendirian—banyak pengembang membutuhkan cara yang andal untuk mengubah halaman web menjadi PNG untuk laporan, thumbnail, atau PDF. Kabar baiknya, Aspose.HTML membuat ini sangat mudah. Dalam tutorial ini kami akan membahas seluruh proses, mulai dari memuat dokumen HTML hingga mengatur ukuran viewport dan DPI, dan akhirnya mengonversi halaman menjadi gambar PNG.
@@ -202,8 +198,6 @@ Anda akan melihat pesan konsol yang mengonfirmasi keberhasilan, dan PNG akan ber
 
 ## Screenshot Hasil yang Diharapkan
 
-![hasil render html](https://example.com/output-screenshot.png "Tangkapan layar file PNG yang dirender – cara merender html")
-
 *Gambar di atas menunjukkan output tipikal saat merender halaman HTML sederhana.*
 
 ---
@@ -228,8 +222,3 @@ Dengan komponen-komponen ini, Anda dapat mengotomatisasi pembuatan thumbnail, me
 - **Performance Tuning:** Bereksperimen dengan nilai DPI yang berbeda dan penggunaan kembali sandbox untuk mempercepat pekerjaan berskala besar.
 
 Jika Anda memiliki pertanyaan—misalnya “Bagaimana jika HTML saya menggunakan JavaScript?”—tinggalkan komentar di bawah. Selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java에서 HTML을 PNG로 렌더링 – 모바일 디바이스 에뮬레�
 url: /ko/java/conversion-html-to-various-image-formats/render-html-to-png-in-java-emulate-mobile-device/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 PNG로 렌더링 – 모바일 디바이스 에뮬레이션
 
 진짜 모바일 화면을 얻는 방법을 몰라서 **render HTML to PNG**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 테스트 파이프라인에서 페이지를 전화기에서 보이는 그대로 스냅샷해야 하는데, 이를 프로그래밍으로 처리하면 수시간의 수작업을 절약할 수 있습니다.  
@@ -172,8 +168,4 @@ public class SandboxRendering {
         sandbox.setViewportWidth(375);
         sandbox.setViewportHeight(667);
         sandbox
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

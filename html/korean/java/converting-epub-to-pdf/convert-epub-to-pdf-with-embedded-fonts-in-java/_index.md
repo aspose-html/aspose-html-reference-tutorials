@@ -22,10 +22,6 @@ title: Java로 임베디드 폰트가 포함된 EPUB을 PDF로 변환
 url: /ko/java/converting-epub-to-pdf/convert-epub-to-pdf-with-embedded-fonts-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 임베디드 폰트로 EPUB을 PDF로 변환하기
 
 EPUB을 PDF로 변환해야 했지만 결과 파일이 아름다운 타이포그래피를 잃을까 걱정되셨나요? 혼자가 아닙니다. 많은 개발자들이 PDF가 일반 폰트로 대체되어 독서 경험을 망치는 문제에 직면합니다.  
@@ -42,8 +38,6 @@ EPUB을 PDF로 변환해야 했지만 결과 파일이 아름다운 타이포그
 - 괜찮은 IDE (IntelliJ IDEA, Eclipse, 혹은 VS Code).  
 
 그게 전부입니다. 이미 Maven이나 Gradle 프로젝트가 있다면 Aspose.HTML 의존성을 추가하면 바로 시작할 수 있습니다.
-
-![convert epub to pdf with embedded fonts](image-placeholder.png "Illustration of converting an EPUB file to a PDF with embedded fonts")
 
 ## Step 1: 프로젝트 설정 및 Aspose.HTML 추가
 
@@ -200,8 +194,3 @@ pdfOptions.setImageCompressionQuality(80); // 0‑100, higher = better quality
 우리는 **convert epub to pdf**와 동시에 **embed fonts in pdf**, **how to embed fonts pdf**, **subset fonts in pdf**, **enable font embedding pdf**를 수행하는 완전하고 실행 가능한 예제를 살펴보았습니다—모두 몇 줄의 Java 코드만으로 가능합니다. 핵심 요점은? `setEmbedFonts`와 `setSubsetFonts`를 켜서 타이포그래피를 보존하고 파일 크기를 적절히 유지하는 것입니다.  
 
 자신의 EPUB으로 한 번 실행해 보고, 변환 옵션을 조정하면 매번 아름답게 렌더링된 PDF를 제공하는 견고한 파이프라인을 갖게 됩니다. 질문이 있거나 다루기 힘든 EPUB이 있나요? 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

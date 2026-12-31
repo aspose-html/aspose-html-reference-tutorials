@@ -25,17 +25,6 @@ title: Cách Nén HTML trong C# – Tải HTML và Sử dụng Trình Xử lý T
 url: /vi/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nén HTML thành ZIP trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách nén HTML** trong khi vẫn có thể chỉnh sửa tệp gốc và thậm chí render nó thành hình ảnh chưa? Có thể bạn đang xây dựng một công cụ báo cáo cần gói một trang web cùng với các tài nguyên của nó, hoặc bạn chỉ muốn đóng gói một trang tĩnh thành một archive duy nhất. Dù sao đi nữa, bạn đã đến đúng nơi.
@@ -250,10 +239,3 @@ Chúng ta đã bao quát **cách nén HTML** trong C# từ đầu đến cuối:
 Bước tiếp theo? Hãy thử nén nhiều trang vào một archive, hoặc tạo PDF thay vì PNG bằng các tùy chọn render PDF của thư viện. Bạn cũng có thể khám phá việc mã hoá ZIP hoặc thêm file manifest để quản lý phiên bản.
 
 Chúc bạn lập trình vui vẻ, và tận hưởng sự đơn giản khi đóng gói nội dung web bằng C#!
-
-![Diagram showing the flow from loading HTML, applying a custom handler, zipping, and rendering to PNG](https://example.com/placeholder.png "how to zip html example diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: HTML naar PDF converteren in Java – Gids voor parallelle threadpool
 url: /nl/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-parallel-thread-pool-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML naar PDF converteren in Java – Gids voor Parallelle Threadpool  
 
 Heb je je ooit afgevraagd hoe je **HTML naar PDF** kunt **converteren** zonder je UI te blokkeren of te wachten tot elk bestand één voor één is verwerkt? Je bent niet de enige. In veel enterprise‑scenario’s hebben we tientallen rapporten, facturen of marketingpagina’s die tegelijk naar PDF moeten worden omgezet, en sequentieel werken is gewoon niet efficiënt.  
@@ -283,14 +279,8 @@ Replace `libs/*` with the actual path to the Aspose JARs.
 
 You now have a battle‑tested recipe to **convert HTML to PDF** in Java using a **fixed thread pool**, efficiently handling **multiple HTML files** and correctly **shutting down the ExecutorService**. Drop the code into your
 
-
 ## What Should You Learn Next?
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

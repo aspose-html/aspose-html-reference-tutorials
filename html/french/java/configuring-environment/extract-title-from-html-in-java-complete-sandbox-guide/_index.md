@@ -23,10 +23,6 @@ title: Extraire le titre d’un HTML en Java – Guide complet du bac à sable
 url: /fr/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le titre depuis HTML en Java – Guide complet du sandbox
 
 Vous avez déjà eu besoin d'**extraire le titre depuis HTML** mais vous ne saviez pas comment exécuter la page en toute sécurité ?  
@@ -41,8 +37,6 @@ Dans ce tutoriel, nous vous montrons une méthode infaillible pour **extraire le
 > - Comment lire la balise `<title>` résultante après la fin du script (ou l’expiration).
 
 ---
-
-![Extraire le titre depuis HTML sandbox](image-placeholder.png "Extraire le titre depuis HTML en utilisant le sandbox Java")
 
 ## Vue d’ensemble : pourquoi un sandbox est important lorsque vous extrayez le titre depuis HTML
 
@@ -198,8 +192,3 @@ N’hésitez pas à expérimenter — modifiez les dimensions d’écran, au
 Si vous rencontrez des particularités, laissez un commentaire ou consultez la documentation Aspose HTML for Java — vous y trouverez de nombreux exemples sur la gestion des frames, SVG, et plus encore.
 
 Bon codage, et que vos titres soient toujours parfaits !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

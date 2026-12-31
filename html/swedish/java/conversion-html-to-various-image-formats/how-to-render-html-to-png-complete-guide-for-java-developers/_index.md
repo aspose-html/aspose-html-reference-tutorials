@@ -23,10 +23,6 @@ title: Hur man renderar HTML till PNG – Komplett guide för Java‑utvecklare
 url: /sv/java/conversion-html-to-various-image-formats/how-to-render-html-to-png-complete-guide-for-java-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man renderar HTML till PNG – Komplett guide för Java‑utvecklare
 
 Har du någonsin undrat **hur man renderar HTML** och får en perfekt PNG‑ögonblicksbild utan att öppna en webbläsare? Du är inte ensam. Många utvecklare behöver **fånga en webbsideskärmdump** för rapporter, e‑post eller automatiserade tester, men att starta en fullständig webbläsarstack är överdrivet. I den här handledningen går vi igenom en koncis, end‑to‑end‑lösning som **konverterar HTML till PNG**, **sparar HTML som PNG**, och slutligen **genererar bild från HTML** med hjälp av Aspose.HTML‑biblioteket.
@@ -153,8 +149,6 @@ public class JsExecution {
 
 Att köra programmet kommer att producera en PNG som ser ungefär ut så här:
 
-![Exempel på hur man renderar html](https://example.com/assets/render-html-example.png "skärmdump av hur man renderar html")
-
 *Bildens alt‑text: “exempel på hur man renderar html”* – notera att huvudnyckelordet finns i alt‑attributet, vilket uppfyller SEO‑kraven för bilder.
 
 ## Vanliga variationer och kantfall
@@ -222,8 +216,3 @@ Vi har just gått igenom **hur man renderar HTML** till en PNG‑bild med Aspose
 Ge det ett försök, experimentera med olika markup, och låt biblioteket göra det tunga arbetet. Om du stöter på problem, kolla FAQ‑avsnittet ovan eller dyka ner i Asposes officiella dokumentation—det finns en hel värld av renderingsalternativ som väntar på dig.
 
 Lycklig kodning, och njut av de skarpa skärmdumparna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

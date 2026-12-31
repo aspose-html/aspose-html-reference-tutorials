@@ -25,10 +25,6 @@ title: Πώς να αποθηκεύσετε HTML σε C# με προσαρμοσ
 url: /el/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε HTML σε C# με Προσαρμοσμένο Διαχειριστή Πόρων
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε html** απευθείας από μια συμβολοσειρά χωρίς να αγγίξετε το δίσκο πρώτα; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν χρειάζεται να δημιουργήσουν αναφορές επί τόπου ή να μεταδώσουν περιεχόμενο σε έναν περιηγητή. Τα καλά νέα είναι ότι το Aspose.HTML κάνει όλη τη διαδικασία παιχνιδάκι, και μπορείτε ακόμη και να ενσωματώσετε τη δική σας λογική αποθήκευσης με έναν προσαρμοσμένο διαχειριστή πόρων.
@@ -236,8 +232,3 @@ HTML saved to: C:\YourProject\bin\Debug\net6.0\result.html
 
 - **Μπορώ να αλλάξω την κωδικοποίηση;**  
   Ναι—ορίστε `saveOptions.Encoding = Encoding.UTF8` (ή οποιαδήποτε άλλη).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

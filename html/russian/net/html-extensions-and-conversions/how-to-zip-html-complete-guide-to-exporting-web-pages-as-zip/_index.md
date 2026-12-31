@@ -56,10 +56,6 @@ title: Как заархивировать HTML – Полное руковод�
 url: /ru/net/html-extensions-and-conversions/how-to-zip-html-complete-guide-to-exporting-web-pages-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заархивировать HTML – Полное руководство по экспорту веб‑страниц в ZIP
 
 Вы когда‑нибудь задумывались, **как заархивировать HTML**‑файлы без ручного скачивания каждого ресурса? Вы не одиноки. Независимо от того, нужно ли вам архивировать веб‑страницу для соответствия требованиям, создать офлайн‑резервную копию или отправить статический сайт в виде единого пакета, освоение процесса «как заархивировать HTML» экономит ваше время и избавляет от головной боли.
@@ -274,8 +270,3 @@ using var zipStream = new FileStream("temp.zip", FileMode.Create, FileAccess.Rea
 - [Как заархивировать HTML в C# — Сохранить HTML в Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Сохранить HTML как ZIP — Полное руководство по C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Сохранить HTML в ZIP в C# — Полный пример в памяти](/html/english/net/html-extensions-and-conversions/save-html-to-zip-in-c-complete-in-memory-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

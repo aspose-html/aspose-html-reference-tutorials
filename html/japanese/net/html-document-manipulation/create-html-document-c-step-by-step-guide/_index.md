@@ -20,10 +20,6 @@ title: C#でHTMLドキュメントを作成 – ステップバイステップ�
 url: /ja/net/html-document-manipulation/create-html-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML ドキュメント C# の作成 – ステップバイステップ ガイド
 
 最初から **HTML ドキュメント C#** を作成し、単一の段落の見た目を調整したことがありますか？ あなただけではありません。多くのウェブ自動化プロジェクトでは、HTML ファイルを作成し、ID でタグを検索し、ブラウザに触れずにスタイリング（たいていは太字 + 斜体）を適用します。  
@@ -179,8 +175,3 @@ System.IO.File.WriteAllText("output.html", result);
 次のステップに進む準備はできましたか？ `WebFontStyle` を `Underline` などの他の列挙体に置き換えたり、複数のスタイルを手動で組み合わせてみてください。また、外部 HTML ファイルを読み込み、同じ手法を数百の要素に適用する実験もできます。可能性は無限で、これでしっかりとした基盤ができました。
 
 コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

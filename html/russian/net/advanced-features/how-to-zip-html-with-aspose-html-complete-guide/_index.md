@@ -24,10 +24,6 @@ title: Как заархивировать HTML с помощью Aspose HTML�
 url: /ru/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как упаковать HTML в ZIP с помощью Aspose HTML – Полное руководство
 
 Когда‑нибудь вам нужно было **упаковать HTML** вместе со всеми изображениями, CSS‑файлами и скриптами, на которые он ссылается? Возможно, вы создаёте пакет для загрузки офлайн‑справочной системы, или просто хотите разместить статический сайт в виде одного файла. В любом случае, знание **как упаковать HTML** — полезный навык в арсенале .NET‑разработчика.
@@ -246,8 +242,3 @@ writer.WriteLine("This ZIP contains an offline HTML site.");
 Теперь вы уверенно можете создавать zip‑пакеты для статических сайтов, экспортировать наборы документации или даже автоматизировать офлайн‑резервные копии — всё это с несколькими строками C#.
 
 Есть свой вариант решения? Оставьте комментарий, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

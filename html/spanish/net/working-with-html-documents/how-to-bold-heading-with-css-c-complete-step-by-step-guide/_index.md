@@ -24,10 +24,6 @@ title: Cómo poner en negrita un encabezado con CSS y C# – Guía completa paso
 url: /es/net/working-with-html-documents/how-to-bold-heading-with-css-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo poner en negrita un encabezado – Guía completa para CSS & C#
 
 ¿Alguna vez te has preguntado **cómo poner en negrita un encabezado** en una página web sin tener que hurgar en interminables documentos? No eres el único. La mayoría de los desarrolladores se topan con ese problema cuando necesitan un ajuste visual rápido, especialmente cuando están combinando HTML, CSS y un poco de C# para controlar la UI.  
@@ -291,8 +287,3 @@ La negrita y la cursiva son pistas visuales, no semánticas. Para lectores de pa
 ## Conclusión
 
 Hemos cubierto todo lo que necesitas saber sobre **cómo poner en negrita un encabezado** y **cómo aplicar cursiva**, además del truco para **aplicar negrita y cursiva** juntos y **establecer el peso de fuente del encabezado** programáticamente desde C#. Usando una pequeña página HTML, un host WinForms WebView2 y un puñado de llamadas `ExecuteScriptAsync`, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

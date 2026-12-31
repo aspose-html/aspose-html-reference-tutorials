@@ -34,10 +34,6 @@ title: 使用 Aspose.HTML 在 Python 中將 SVG 轉換為 PNG
 url: /zh-hant/python/general/convert-svg-to-png-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.HTML 在 Python 中將 SVG 轉換為 PNG
 
 如果您需要在 Python 中將 SVG 轉換為 PNG，本指南將示範如何使用 Aspose.HTML 完成。將 SVG 檔案轉換為 PNG 圖像是網頁儀表板、報表工具以及桌面應用程式的常見需求。
@@ -60,7 +56,7 @@ url: /zh-hant/python/general/convert-svg-to-png-in-python-using-aspose-html/
 在終端機或虛擬環境中執行以下指令：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 此套件包含在轉換過程中使用的 `Converter` 與 `SVGDocument` 類別。安裝完成後，您即可直接從 `aspose.html` 命名空間匯入它們。
@@ -223,8 +219,3 @@ Aspose.HTML 會串流 SVG 內容，並在每次轉換後釋放資源。對於非
 - [svg to png java – 使用 Aspose.HTML for Java 轉換 SVG 為圖像](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [在 .NET 中使用 Aspose.HTML 將 SVG 文件渲染為 PNG](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [在 Java 中從 SVG 建立 PNG – 完整步驟指南](/html/english/java/conversion-html-to-various-image-formats/create-png-from-svg-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

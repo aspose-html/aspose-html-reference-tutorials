@@ -22,10 +22,6 @@ title: كيفية تحميل HTML في جافا – دليل خطوة بخطوة
 url: /ar/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل HTML في Java – دليل برمجي كامل
 
 هل تساءلت يومًا **كيفية تحميل HTML** في تطبيق Java دون أن تفقد أعصابك؟ لست وحدك. يواجه معظم المطورين صعوبة عندما يحتاجون إلى قراءة صفحة ثابتة، استخراج بعض الروابط، أو عدّ عدد الصور الموجودة. الخبر السار؟ مع Aspose.HTML يمكنك فعل كل ذلك—والمزيد—في بضع أسطر فقط.
@@ -39,8 +35,6 @@ url: /ar/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-
 - ملف HTML تجريبي (`sample.html`) موجود في مجلد يمكنك الإشارة إليه، مثال: `C:/myproject/resources/`.
 
 إذا كنت مرتاحًا مع بيئة تطوير متكاملة مثل IntelliJ IDEA أو Eclipse، فأنت جاهز. وإلا، فإن سطر أوامر بسيط `javac`/`java` سيؤدي المهمة.
-
-![how to load html example](placeholder.png){alt="كيفية تحميل html"}
 
 ## كيفية تحميل HTML والوصول إلى محتواه
 
@@ -198,8 +192,3 @@ Serialized HTML size: 45231
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة روتين يعيد كتابة كل سمة `src` لتشير إلى CDN، أو أنشئ مولد خريطة موقع صغير يستعرض DOM بعمق أولاً. السماء هي الحد عندما تتقن الأساسيات.
 
 إذا وجدت هذا الدليل مفيدًا، شاركه، اترك تعليقًا بحالتك الخاصة، أو استكشف ميزات Aspose الأخرى لمعالجة HTML مثل تحويل PDF أو إنشاء لقطات شاشة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

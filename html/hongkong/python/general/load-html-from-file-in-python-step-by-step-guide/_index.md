@@ -35,10 +35,6 @@ title: 在 Python 中從檔案載入 HTML – 步驟指南
 url: /zh-hant/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中從檔案載入 HTML – 步驟說明指南
 
 如果您需要 **在 Python 中從檔案載入 HTML**，本指南會一步一步說明。您也會學會如何 **使用 python 讀取 html 檔案**、從 URL 載入 HTML，以及 **從字串建立 htmldocument**，以便處理任何來源的 HTML 內容。
@@ -203,8 +199,3 @@ print("String heading:", string_doc.find("h2").text)
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Save HTML Document to File in Aspose.HTML for Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

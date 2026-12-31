@@ -35,10 +35,6 @@ title: Как открыть ссылки в новой вкладке с пом
 url: /ru/java/editing-html-documents/how-to-open-links-in-a-new-tab-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как открыть ссылки в новой вкладке с помощью Java
 
 Если вам нужно **открывать ссылки в новой вкладке** из статического HTML‑файла, это руководство покажет, как это сделать. Вы научитесь **разбирать HTML в Java**, **находить внешние ссылки**, **добавлять target blank** и **сохранять изменённый HTML** без выхода из вашей IDE.
@@ -224,8 +220,3 @@ public class LinkUpdater {
 - [Как использовать CSS в Java – загрузка HTML, подсчёт ссылок и оценка XPath](/html/english/java/css-html-form-editing/how-to-use-css-in-java-load-html-count-links-evaluate-xpath/)
 - [Как разбирать HTML в Java – извлечение текста из HTML‑статей](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Создание нового HTML‑элемента с Java – полное руководство Aspose.HTML](/html/english/java/editing-html-documents/create-new-html-element-with-java-full-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

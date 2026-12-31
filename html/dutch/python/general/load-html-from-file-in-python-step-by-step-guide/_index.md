@@ -37,10 +37,6 @@ title: HTML uit bestand laden in Python – stap‑voor‑stap gids
 url: /nl/python/general/load-html-from-file-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML laden vanuit bestand in Python – stapsgewijze handleiding
 
 Als je **html vanuit een bestand in Python wilt laden**, laat deze gids je precies zien hoe. Je leert ook hoe je **html‑bestand kunt lezen met python**, html vanuit een url kunt laden, en **htmldocument kunt maken vanuit een string**, zodat je elke bron van HTML‑inhoud kunt verwerken.
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [HTML‑documenten laden vanuit URL in Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [HTML‑documenten laden vanuit stream met Aspose.HTML voor Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [HTML‑document opslaan naar bestand in Aspose.HTML voor Java](/html/english/java/saving-html-documents/save-html-to-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

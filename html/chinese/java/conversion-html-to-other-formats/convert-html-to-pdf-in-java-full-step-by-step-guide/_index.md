@@ -42,10 +42,6 @@ title: 在 Java 中将 HTML 转换为 PDF – 完整的逐步指南
 url: /zh/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 HTML 转换为 PDF – 完整分步指南
 
 需要在 Java 中**将 HTML 转换为 PDF**吗？将 HTML 转换为 PDF 是一个常见需求，当你想直接从网页内容生成可打印的发票、报告或电子书时。本文教程将通过一个真实案例，展示如何**从 HTML 文件生成 PDF**，并解答使用 Aspose.HTML 库的**如何在 Java 中将 HTML 转换为 PDF**这一常见问题。
@@ -219,9 +215,6 @@ Aspose.HTML 会自动识别 `pageNumber` 和 `totalPages` 占位符。
 
 祝编码愉快，遇到问题欢迎在评论区留言！
 
-![convert html to pdf example](https://example.com/images/convert-html-to-pdf.png "convert html to pdf
-
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在本教程展示的技术之上进一步提升。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并探索在项目中实现的替代方案。
@@ -229,8 +222,3 @@ Aspose.HTML 会自动识别 `pageNumber` 和 `totalPages` 占位符。
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Convert HTML to PDF in Java – Step‑by‑Step Guide with Page Size Settings](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

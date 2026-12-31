@@ -39,7 +39,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
   type: HowTo
 - questions:
   - answer: Yes. Use `ImageSaveOptions` with `SaveFormat.Png`, `SaveFormat.Bmp`, or
@@ -63,10 +63,6 @@ title: HTML naar JPEG converteren en geheugenstroom opslaan naar bestand met Asp
 url: /nl/java/data-handling-stream-management/memory-stream-to-file/
 weight: 10
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML naar JPEG converteren en geheugenstroom opslaan naar bestand met Aspose.HTML voor Java
 
@@ -144,8 +140,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Stap 5: Schrijf de stroom naar een fysiek bestand
 Gebruik uiteindelijk `FileOutputStream` samen met `Files.copy` om de JPEG‑bytes naar schijf op te slaan als `output.jpg`. Deze stap is de enige plek waar het bestandssysteem wordt aangeraakt.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Veelvoorkomende problemen en oplossingen
 - **Out‑Of‑Memory‑fouten bij grote HTML** – Verhoog de JVM‑heap (`-Xmx2g`) of schakel over naar direct‑file output met `FileStreamProvider`.  
 - **Ontbrekende lettertypen of CSS** – Zorg ervoor dat de lettertype‑bestanden toegankelijk zijn op het classpath of specificeer een aangepaste `ResourceResolver`.  
@@ -177,18 +171,11 @@ Je hebt nu geleerd hoe je **HTML naar JPEG kunt converteren** met Aspose.HTML vo
 **Getest met:** Aspose.HTML 23.12 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Gegevensverwerking en streambeheer in Aspose.HTML voor Java](/html/java/data-handling-stream-management/)
 - [HTML naar PNG converteren met Aspose.HTML Message Handlers in Java](/html/java/configuring-environment/use-message-handlers/)
 - [HTML-document opslaan naar bestand in Aspose.HTML voor Java](/html/java/saving-html-documents/save-html-to-file/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();

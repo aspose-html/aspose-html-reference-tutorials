@@ -50,10 +50,6 @@ title: 在 Java 中执行 JavaScript – 从 Java 运行 JS 的完整指南
 url: /zh/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中执行 JavaScript – 运行 JavaScript 的完整指南
 
 在 Java 应用程序中运行客户端 JavaScript 过去感觉像走钢丝：一个行为异常的脚本可能导致 JVM 卡死或暴露安全漏洞。使用 Aspose.HTML 的 sandbox，您可以获得一个受限的环境，限制执行时间、内存使用和文件系统访问。在本教程中，您将学习如何 **在 Java 中加载 HTML 文件**，安全地 **从 Java 调用 JavaScript**，并获取结果——同时保持服务器的稳定和安全。
@@ -265,11 +261,3 @@ function add(a, b) { return a + b; }
 - [创建 Aspose Html Sandbox 完整 Java 指南](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [如何在 Aspose Html 加载 HTML 获取文本时启用 Javascript](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [在 Java 中启用脚本执行的完整 Aspose Html 指南](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

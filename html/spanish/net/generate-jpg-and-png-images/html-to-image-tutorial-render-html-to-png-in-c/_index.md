@@ -24,10 +24,6 @@ title: Tutorial de HTML a Imagen – Renderizar HTML a PNG en C#
 url: /es/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de HTML a Imagen – Renderizar HTML a PNG en C#
 
 ¿Alguna vez te has preguntado cómo convertir un fragmento de HTML en un archivo PNG nítido sin abrir un navegador? No estás solo. En este **html to image tutorial** recorreremos los pasos exactos para **render html to png**, **save html as image**, y también **save bitmap as png** usando la biblioteca Aspose.HTML en C#.  
@@ -136,10 +132,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 Después de ejecutar el programa (`dotnet run`), deberías ver un archivo llamado **hello.png** en la carpeta del proyecto. Al abrirlo se mostrará un lienzo blanco con un encabezado grande “Hello, world!” renderizado en Arial 24 pt.
 
-![Diagrama que muestra el flujo de conversión de HTML a imagen](https://example.com/diagram.png "Flujo de conversión de HTML a imagen"){: alt="Diagrama que muestra el flujo de conversión de HTML a imagen"}
-
-*(El texto alternativo de la imagen incluye la palabra clave principal para SEO.)*
-
 ## Paso 5: Verificar la salida y manejar casos límite comunes
 
 ### Verificación rápida
@@ -247,8 +239,3 @@ Próximos pasos que podrías explorar:
 - **Advanced styling** – incorporar CSS externo, gráficos SVG o incluso animaciones impulsadas por JavaScript (Aspose soporta scripting limitado).  
 
 Siéntete libre de ajustar `ImageRenderingOptions` para adaptarlo a las necesidades de tu proyecto, y no dudes en dejar un comentario si encuentras algún problema. ¡Feliz codificación y disfruta convirtiendo HTML en imágenes nítidas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

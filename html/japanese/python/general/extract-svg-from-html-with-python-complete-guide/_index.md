@@ -28,10 +28,6 @@ title: PythonでHTMLからSVGを抽出する – 完全ガイド
 url: /ja/python/general/extract-svg-from-html-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでHTMLからSVGを抽出する – 完全ガイド
 
 手動でマークアップをコピーせずに **HTMLからSVGを抽出** したいと思ったことはありませんか？ あなたは一人ではありません。開発者は再利用やレポート作成、デザイン調整のためにウェブページからベクターグラフィックを取り出す必要が頻繁にあります。嬉しいことに、数行のPythonコードと Aspose.HTML ライブラリさえあれば、プロセス全体を自動化し、**SVGをファイルとして保存** でき、さらに各グラフィックを独立したドキュメントとして扱うことができます。
@@ -43,7 +39,7 @@ url: /ja/python/general/extract-svg-from-html-with-python-complete-guide/
 作業を始める前に、以下が揃っていることを確認してください。
 
 - Python 3.8 以上がインストールされていること（最近のバージョンであれば問題ありません）。
-- `aspose.html` パッケージ。`pip install aspose-html` でインストールできます。
+- `aspose.html` パッケージ。`pip install aspose-html-net` でインストールできます。
 - 抽出したい SVG グラフィックが含まれるローカルの HTML ファイル。
 - 基本的な Python の知識—特別なスキルは不要です。スクリプトを実行できれば OK です。
 
@@ -203,8 +199,6 @@ All SVG files have been extracted successfully.
 
 以下は、データフローの簡易図です—ソース HTML ファイルから個別の SVG ファイルがディスクに生成されるまでの流れを示しています。
 
-![HTMLからSVGを抽出するプロセス図](https://example.com/diagram.png "HTMLからSVGを抽出するワークフロー")
-
 *Alt text: Python と Aspose.HTML を使用して HTML から SVG を抽出する方法を示す図。*
 
 ## Extending the Solution
@@ -230,8 +224,3 @@ All SVG files have been extracted successfully.
 - [Convert SVG to Image in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-image/)
 - [Convert SVG to PDF in .NET with Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Create and Manage SVG Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-manage-svg-documents/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

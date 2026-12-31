@@ -24,10 +24,6 @@ title: Cara Membuat HTML – Menambahkan Elemen dan Mengatur Gaya Teks
 url: /id/net/html-document-manipulation/how-to-create-html-append-elements-and-style-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat HTML – Menambahkan Elemen dan Menata Teks
 
 Pernah bertanya-tanya **how to create HTML** dari C# tanpa harus menggunakan string builder? Anda bukan satu-satunya. Dalam banyak skenario web‑automation atau pembuatan email, Anda memerlukan pendekatan berbasis DOM yang bersih yang memungkinkan Anda menambahkan elemen ke body, menatanya, dan menjaga semuanya type‑safe.  
@@ -220,8 +216,3 @@ Jika Anda nyaman dengan pola ini, Anda dapat memperluasnya untuk menghasilkan ha
 - **Export Options:** Masukkan `HTMLDocument` langsung ke Aspose.PDF atau Aspose.Words untuk menghasilkan file PDF atau DOCX tanpa string perantara.
 
 Silakan bereksperimen, memecahkan sesuatu, lalu memperbaikinya—itulah cara tercepat untuk memahami pemrograman DOM di C#. Ada pertanyaan atau kasus penggunaan yang berbeda? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

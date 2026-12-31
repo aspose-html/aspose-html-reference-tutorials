@@ -58,10 +58,6 @@ title: Cara mengonversi HTML menjadi stream dengan handler khusus di C#
 url: /id/net/html-extensions-and-conversions/how-to-convert-html-to-stream-with-a-custom-handler-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi HTML menjadi stream dengan handler khusus di C#
 
 Jika Anda perlu **mengonversi HTML menjadi stream** dalam aplikasi .NET, panduan ini menunjukkan solusi lengkap yang siap‑dijalankan. Anda akan melihat mengapa *custom resource handler* merupakan cara yang direkomendasikan untuk menangkap output HTML yang dihasilkan langsung ke dalam `MemoryStream`, dan Anda akan mendapatkan kode tepat yang dapat Anda tempelkan ke proyek Anda hari ini.
@@ -281,8 +277,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Handler Sumber Daya Kustom di Aspose HTML – Panduan Simpan ke Stream](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Opsi Simpan Aspose HTML: Simpan HTML ke Stream di C#](/html/english/net/html-extensions-and-conversions/aspose-html-save-options-save-html-to-stream-in-c/)
 - [Cara Menyimpan HTML di C# dengan Handler Sumber Daya Kustom](/html/english/net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

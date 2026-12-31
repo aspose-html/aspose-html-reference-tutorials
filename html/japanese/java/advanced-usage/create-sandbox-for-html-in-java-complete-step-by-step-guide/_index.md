@@ -61,10 +61,6 @@ title: JavaでHTML用サンドボックスを作成する – 完全ステップ
 url: /ja/java/advanced-usage/create-sandbox-for-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLのサンドボックスを作成する – 完全ステップバイステップガイド
 
 Java アプリケーションで **create sandbox for HTML** が必要だったことはありませんか？しかし、悪意あるスクリプトを防ぐ方法が分からずに困ったことはありませんか？あなただけではありません。モダンな Web 中心の Java アプリでは、サードパーティの HTML を適切に分離せずに読み込むことはトラブルの元です。
@@ -262,8 +258,3 @@ Document loaded with CSP enforcement.
 - [Create PDF from HTML using Aspose.HTML for Java – Sandbox](/html/english/java/configuring-environment/implement-sandboxing/)
 - [Create Empty HTML Documents in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Create HTML Documents from String in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/create-html-documents-from-string/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

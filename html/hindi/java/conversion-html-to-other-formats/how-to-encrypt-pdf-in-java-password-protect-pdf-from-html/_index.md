@@ -24,10 +24,6 @@ title: Java में PDF को एन्क्रिप्ट कैसे क
 url: /hi/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में PDF को एन्क्रिप्ट कैसे करें – HTML से PDF को पासवर्ड प्रोटेक्ट करें
 
 क्या आपने कभी सोचा है कि **how to encrypt PDF** फ़ाइलों को सीधे अपने Java कोड से कैसे एन्क्रिप्ट किया जाए? शायद आप एक वेब पोर्टल बना रहे हैं जो उपयोगकर्ताओं को रिपोर्ट डाउनलोड करने देता है, लेकिन आपको उन दस्तावेज़ों को जासूसों की नजरों से सुरक्षित रखना है। अच्छी खबर? Aspose.HTML for Java के साथ आप **password protect PDF** फ़ाइलों को HTML पेजों को PDF में बदलते समय एन्क्रिप्ट कर सकते हैं—कोई अतिरिक्त टूल नहीं, कोई मैनुअल स्टेप नहीं।
@@ -172,8 +168,6 @@ Converter.convertDocument(
 
 ### Visual Overview
 
-![how to encrypt pdf diagram](https://example.com/images/pdf-encryption.png "how to encrypt pdf diagram")
-
 *डायग्राम फ्लो को दर्शाता है: HTML → Converter → PdfSaveOptions (with encryption) → Encrypted PDF.*
 
 ---
@@ -212,8 +206,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - **अन्य permission कॉम्बो एक्सप्लोर करें**: अत्यधिक गोपनीय दस्तावेज़ों के लिए प्रिंटिंग को डिसेबल करने की कोशिश करें।
 - **कई HTML फ़ाइलों को बैच‑प्रोसेस करें**: रूपांतरण को लूप में रखें और एन्क्रिप्टेड PDFs का ज़िप बनाएं।
 - **डिजिटल सिग्नेचर के साथ संयोजन**: एन्क्रिप्शन के बाद, Aspose.PDF का उपयोग करके नॉन‑रेपुडिएशन के लिए क्रिप्टोग्राफिक सिग्नेचर जोड़ें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

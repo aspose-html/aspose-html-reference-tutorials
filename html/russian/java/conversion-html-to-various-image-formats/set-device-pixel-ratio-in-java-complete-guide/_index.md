@@ -24,10 +24,6 @@ title: Установка коэффициента пикселей устрой
 url: /ru/java/conversion-html-to-various-image-formats/set-device-pixel-ratio-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка коэффициента пикселей устройства в Java – Полное руководство
 
 Когда‑то задумывались, как **установить коэффициент пикселей устройства** при рендеринге веб‑страницы из Java? Вы не одиноки. Многие разработчики хотят эмулировать экраны мобильных устройств с высоким DPI, чтобы скриншоты выглядели чётко, особенно когда позже **сохраняют html как изображение** для отчётов или маркетинговых материалов. В этом руководстве мы пройдём через практический пример, который делает именно это — а также покажем, как **установить пользовательский user agent**, **получить заголовок страницы java**, и **конвертировать html в png** с помощью Aspose.HTML.
@@ -210,8 +206,3 @@ public class SandboxDemo {
 Если это руководство оказалось полезным, изучите связанные темы, такие как **генерация PDF с Aspose.HTML**, **альтернативы headless Chrome** или **пакетный рендеринг нескольких URL**. Приятного кодинга, и пусть ваши скриншоты всегда будут кристально‑чёткими! 
 
 ![установка коэффициента пикселей устройства в Java sandbox](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

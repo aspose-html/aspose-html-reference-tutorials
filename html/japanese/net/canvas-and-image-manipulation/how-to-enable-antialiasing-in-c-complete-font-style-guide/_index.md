@@ -20,10 +20,6 @@ title: C#でアンチエイリアスを有効にする方法 – 完全フォン
 url: /ja/net/canvas-and-image-manipulation/how-to-enable-antialiasing-in-c-complete-font-style-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でアンチエイリアシングを有効にする方法 – 完全フォントスタイルガイド
 
 .NET アプリでテキストを描画する際に **アンチエイリアシングを有効にする方法** を考えたことがありますか？ あなただけではありません。多くの開発者は、高 DPI 画面で UI がギザギザになる問題に直面し、解決策は数個のプロパティ切り替えに隠されています。このチュートリアルでは、アンチエイリアシングを有効にする正確な手順、**太字の適用方法**、さらには **ヒンティングの使用方法** を解説し、低解像度ディスプレイでも鮮明に表示できるようにします。最後まで読めば、**プログラムでフォントスタイルを設定** でき、**複数のフォントスタイルを組み合わせ**ても簡単に行えるようになります。
@@ -249,8 +245,3 @@ C# のグラフィックコンテキストで **アンチエイリアシング�
 - **ユーザー操作可能な UI**（アンチエイリアシング/ヒンティング用のチェックボックス）を追加し、リアルタイムで影響を確認する。
 
 `TextOptions` クラスを自由に調整したり、フォントを入れ替えたり、WPF や WinUI アプリにこのロジックを統合したりしてください。原則は変わりません: set the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

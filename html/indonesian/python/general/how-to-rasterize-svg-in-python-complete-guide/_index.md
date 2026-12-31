@@ -48,10 +48,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -61,10 +59,6 @@ tags:
 title: Cara Merasterisasi SVG di Python – Panduan Lengkap
 url: /id/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Rasterisasi SVG di Python – Panduan Lengkap
 
@@ -78,12 +72,10 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 - Python 3.8 atau lebih baru (library mendukung 3.6+)
 - Salinan yang dapat di‑install via pip dari **Aspose.HTML for Python via .NET**  
-  (`pip install aspose-html`) – ini satu‑satunya dependensi eksternal.
+  (`pip install aspose-html-net`) – ini satu‑satunya dependensi eksternal.
 - File SVG yang ingin Anda rasterisasi (grafik vektor apa saja).
 
 Itu saja. Tanpa suite pemrosesan gambar yang berat, tanpa alat CLI eksternal. Hanya Python dan satu paket.
-
-![Cara rasterisasi SVG di Python – diagram proses konversi](https://example.com/placeholder-image.png "Cara rasterisasi SVG di Python – diagram proses konversi")
 
 ## Langkah 1: Instal dan Impor Aspose.HTML
 
@@ -91,7 +83,7 @@ Langkah pertama—pasang library ke mesin Anda dan impor kelas yang akan kita gu
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -272,8 +264,3 @@ Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komenta
 - [Cara Mengonversi SVG ke Gambar dengan Aspose.HTML untuk Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Render Dokumen SVG sebagai PNG di .NET dengan Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Mengonversi SVG ke PDF di .NET dengan Aspose.HTML](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

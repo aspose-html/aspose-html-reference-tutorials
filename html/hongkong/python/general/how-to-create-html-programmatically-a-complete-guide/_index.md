@@ -32,10 +32,6 @@ title: 如何以程式方式建立 HTML – 完整指南
 url: /zh-hant/python/general/how-to-create-html-programmatically-a-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何以程式方式建立 HTML – 完整指南
 
 如果你需要從頭開始 **how to create html**，本教學會完整示範。你亦會學習 **how to add body**、**how to insert paragraph**、**how to set text**，以及使用 Python 標準函式庫 **how to append child** 元素。完成本指南後，你將擁有一個完整的 HTML 文件，可儲存至磁碟或嵌入於網頁回應中。
@@ -194,8 +190,3 @@ if __name__ == '__main__':
 - [How to Create HTML and Add CSS Style Element – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/how-to-create-html-and-add-css-style-element-step-by-step-gu/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Append Child in Java DOM – Complete Aspose.HTML Guide](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

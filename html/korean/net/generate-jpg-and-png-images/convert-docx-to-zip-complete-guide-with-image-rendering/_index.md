@@ -49,10 +49,6 @@ title: docx를 zip으로 변환 – 이미지 렌더링 포함 완전 가이드
 url: /ko/net/generate-jpg-and-png-images/convert-docx-to-zip-complete-guide-with-image-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert docx to zip – PNG 내보내기 전체 튜토리얼
 
 Word 파일을 **convert docx to zip** 하면서 각 페이지를 선명한 PNG 이미지로 추출하고 싶으신가요? 혼자가 아닙니다. 많은 개발자들이 Word 파일을 패키징하고, 미리보기나 썸네일 생성을 위해 모든 페이지를 렌더링해야 하는 상황에 직면합니다—특히 Office interop을 사용할 수 없는 Linux 서버에서 작업할 때 말이죠.
@@ -281,17 +277,10 @@ FontSettings.GetInstance().SetFontsFolder("/usr/share/fonts/truetype", true);
 
 ![convert docx to zip example showing PNG output](/images/convert-docx-to-zip.png "convert docx to zip – rendered PNG pages")
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색할 수 있도록 단계별 코드 예제를 제공합니다.
 
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

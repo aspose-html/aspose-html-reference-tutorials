@@ -25,10 +25,6 @@ title: C# ile HTML Nasıl Ziplenir – ZIP Arşivi Oluşturma İçin Tam Rehber
 url: /tr/net/working-with-html-documents/how-to-zip-html-in-c-complete-guide-to-create-zip-archive/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'i C#'ta Zipleme – ZIP Arşivi Oluşturma İçin Tam Kılavuz
 
 HTML dosyalarını **nasıl zipleyebileceğinizi** doğrudan C# uygulamanızdan, önce dışarı çıkarmadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir HTML sayfasını görselleri, CSS'i ve script'leriyle birlikte tek bir taşınabilir paket olarak göndermek zorunda kaldığında bir çıkmaza giriyor. İyi haber? Birkaç satır kodla bunu tam da yapabilirsiniz—**HTML'i nasıl zipleyebileceğiniz** artık çocuk oyuncağı.
@@ -243,8 +239,3 @@ C: Yerleşik `ZipArchive` şifreleme desteklemez. Bunun için üçüncü‑taraf
 Artık C#’ta **HTML'i nasıl zipleyebileceğinize** dair eksiksiz, üretim‑hazır bir yanıtınız var. Özel bir `ResourceHandler` kullanarak **c# create zip archive**, **save html as zip** ve **optimal zip compression** elde edebilir, dosya sistemine bir kezden fazla dokunmadan işlemi tamamlayabilirsiniz. Bu desen, çok‑sayfalı siteler, seçmeli dışlamalar ve özel adlandırma şemaları için yeterince esnek—tek yapmanız gereken işleyici mantığını ihtiyacınıza göre ayarlamak.
 
 Ready for the next step
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

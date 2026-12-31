@@ -70,10 +70,6 @@ url: /nl/java/conversion-html-to-other-formats/convert-html-to-mhtml/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe HTML naar MHTML converteren met Aspose.HTML voor Java
 
 HTML naar MHTML converteren is een veelvoorkomende behoefte wanneer je een enkel, draagbaar bestand nodig hebt dat een HTML-pagina bevat samen met al zijn bronnen (afbeeldingen, CSS, scripts). In deze tutorial leer je **how to convert HTML to MHTML** using Aspose.HTML for Java, zie hoe je **save HTML as MHTML**, en ontdek de beste manier om **load HTML document Java**‑style. Of je nu webpagina's archiveert, e‑mail‑klaar content genereert, of een rapportage‑pipeline bouwt, de onderstaande stappen brengen je er snel.
@@ -227,10 +223,3 @@ Je hebt nu een volledige, productie‑klare handleiding voor **how to convert ht
 - [HTML‑document opslaan in Aspose.HTML voor Java](/html/java/saving-html-documents/save-html-document/)
 - [HTML naar PDF converteren in Java – Stapsgewijze handleiding met paginagrootte](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-step-by-step-guide-with-page-siz/)
 - [HTML‑documenten laden vanaf URL in Aspose.HTML voor Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

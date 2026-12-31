@@ -23,10 +23,6 @@ title: Aspose ile HTML'den PDF'ye Görüntü Gömme – Java Rehberi
 url: /tr/java/conversion-html-to-other-formats/how-to-embed-images-in-html-to-pdf-with-aspose-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'den PDF'ye Görüntü Gömme Aspose – Java Kılavuzu
 
 Hiç **görselleri nasıl gömeceğinizi** merak ettiniz mi, HTML'yi Java’da PDF’ye dönüştürürken? Tek başınıza değilsiniz. Birçok geliştirici, HTML'lerinin JAR içinde ya da özel bir sunucuda bulunan görüntülere referans vermesi durumunda takılıp kalıyor ve dönüşüm boş yer tutucularla sonuçlanıyor. İyi haber? Aspose HTML for Java, **özel bir kaynak işleyicisi** eklemenize olanak tanıyor, böylece her görüntü, CSS ya da script tam istediğiniz şekilde çözümlenebiliyor.
@@ -270,10 +266,3 @@ Bu kurulumla rahat hissettiyseniz bir sonraki mantıklı adımlar şunlar olabil
 Keyifli kodlamalar, PDF'leriniz daima tasarladığınız gibi görünsün!
 
 ---  
-
-![görselleri gömme örneği](placeholder.png "PDF dönüşümünde görselleri gömme")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Создание HTML‑вывода с Aspose.HTML – Полное ру
 url: /ru/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация HTML‑вывода с Aspose.HTML – Полное руководство по C#
 
 Задумывались ли вы когда‑нибудь, как **генерировать HTML‑вывод** из шаблона, не касаясь файловой системы? Вы не одиноки. Во многих серверных сценариях вам нужен HTML в виде потока — возможно, чтобы заархивировать его, отправить по HTTP или встроить в другой документ.  
@@ -236,8 +232,3 @@ class Program
 * **Потоковая передача результата в endpoint ASP.NET Core** для мгновенного преобразования в PDF.
 
 Попробуйте их, и вы быстро увидите, насколько гибок движок рендеринга Aspose.HTML. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

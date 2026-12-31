@@ -20,10 +20,6 @@ title: 문서를 PNG로 변환 – 완전한 C# 가이드
 url: /ko/net/generate-jpg-and-png-images/convert-document-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 PNG로 변환 – 완전한 C# 가이드
 
 문서를 **PNG로 변환**해야 할 때, 어떤 설정이 선명하고 올바른 크기의 출력을 제공하는지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 보고서, 썸네일, 웹 미리보기 등 많은 프로젝트에서 올바른 이미지 크기와 품질을 확보하는 것이 중요하며, 아래 코드는 그 방법을 정확히 보여줍니다.
@@ -239,8 +235,3 @@ class ConvertToPngDemo
 이제 C#에서 **convert document to PNG**를 수행하면서 정확히 **set image dimensions**, **adjust image quality**, 그리고 **save rendered image**를 효율적으로 할 수 있게 되었습니다. 단일 썸네일을 만들든 전체 페이지 갤러리를 만들든, 여기서 보여준 패턴을 통해 출력에 대한 완전한 제어가 가능합니다.
 
 다음 단계는? `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

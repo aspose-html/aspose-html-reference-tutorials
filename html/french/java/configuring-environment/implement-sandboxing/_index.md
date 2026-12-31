@@ -81,10 +81,6 @@ url: /fr/java/configuring-environment/implement-sandboxing/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de HTML avec Aspose.HTML pour Java – Sandbox
 
 ## Introduction
@@ -226,20 +222,12 @@ Vous avez maintenant vu comment **créer un pdf à partir de html java** tout en
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-23  
+**Testé avec :** Aspose.HTML for Java 24.12 (latest)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Convertir HTML en PDF Java – Configuration de l’environnement dans Aspose.HTML](/html/java/configuring-environment/)
 - [Convertir HTML en PDF – Exécution de requêtes Web dans Aspose.HTML pour Java](/html/java/message-handling-networking/web-request-execution/)
 - [Créer un PDF à partir de HTML – Définir une feuille de style utilisateur dans Aspose.HTML pour Java](/html/java/configuring-environment/set-user-style-sheet/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

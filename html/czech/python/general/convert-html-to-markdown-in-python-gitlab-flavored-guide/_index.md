@@ -51,10 +51,6 @@ title: Převod HTML na Markdown v Pythonu – Průvodce s rozšířením GitLab
 url: /cs/python/general/convert-html-to-markdown-in-python-gitlab-flavored-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML na Markdown v Pythonu – Průvodce s GitLab formátem
 
 Už jste se někdy zamýšleli, jak **převést HTML na Markdown** bez toho, abyste si trhali vlasy? Nejste v tom sami. Ať už vkládáte dokumentaci do GitLab wiki nebo potřebujete čistý markdown výpis pro generátor statických stránek, správná transformace HTML‑na‑Markdown je důležitá.
@@ -74,7 +70,7 @@ To je vše—žádné těžké frameworky, žádné Docker triky. Jen čistý Py
 Nejprve: potřebujete knihovnu, která skutečně umí parsovat HTML a generovat markdown. Aspose.HTML je komerční balíček, ale nabízí bezplatnou zkušební verzi, která je pro učení naprosto dostačující.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Pokud pracujete ve virtuálním prostředí (vysoce doporučeno), aktivujte jej před spuštěním `pip install`. Udrží to vaše globální site‑packages čisté.
@@ -205,18 +201,12 @@ import os
 # ------------------------------------------------------------------
 HTML_INPUT = "YOUR_DIRECTORY/sample.html"   # <-- change this
 MD_OUTPUT = "YOUR_DIRECTORY/sample.md"      # <-- change
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Markdown na HTML Java – Převod pomocí Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
 - [Převod HTML na Markdown v Aspose.HTML pro Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Převod HTML na Markdown v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

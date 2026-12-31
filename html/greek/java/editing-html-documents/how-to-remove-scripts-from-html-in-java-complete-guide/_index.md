@@ -24,10 +24,6 @@ title: Πώς να αφαιρέσετε τα scripts από το HTML στη Jav
 url: /el/java/editing-html-documents/how-to-remove-scripts-from-html-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αφαιρέσετε τα script από HTML σε Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αφαιρέσετε τα script** από μια σελίδα που μόλις έχετε ανακτήσει; Ίσως να αντλείτε δεδομένα για έναν aggregator ειδήσεων, ή χρειάζεστε ένα καθαρό αντίγραφο ενός ιστότοπου για ανάλυση εκτός σύνδεσης. Τα καλά νέα είναι ότι με λίγες γραμμές Java και τη βιβλιοθήκη Aspose.HTML μπορείτε να αφαιρέσετε το JavaScript από HTML, να φορτώσετε HTML από ένα URL, και να περάσετε από κάθε κόμβο σε ένα NodeList χωρίς να διασπάτε τη δομή του εγγράφου.
@@ -178,8 +174,3 @@ NodeList iframes = document.querySelectorAll("iframe");
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να επεκτείνετε το παράδειγμα ώστε να αφαιρεί ενσωματωμένους χειριστές συμβάντων, ή συνδυάστε το με μια whitelist επιτρεπόμενων ετικετών για πλήρη HTML sanitization. Ο ουρανός είναι το όριο, και τώρα έχετε μια σταθερή βάση για να χτίσετε.
 
 Καλό προγραμματισμό, και ας παραμένει το HTML σας πάντα χωρίς script!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

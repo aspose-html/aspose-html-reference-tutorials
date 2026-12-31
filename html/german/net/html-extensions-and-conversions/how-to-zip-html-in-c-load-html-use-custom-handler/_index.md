@@ -25,10 +25,6 @@ title: Wie man HTML in C# zippt – HTML laden und benutzerdefinierten Handler v
 url: /de/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man HTML in C# zippt – Vollständiger End‑zu‑End‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man HTML zippt**, dabei aber die Originaldatei editierbar bleibt und sogar als Bild gerendert werden kann? Vielleicht bauen Sie ein Reporting‑Tool, das eine Webseite mit ihren Assets bündeln muss, oder Sie wollen einfach eine statische Seite als ein einziges Archiv ausliefern. So oder so sind Sie hier genau richtig.
@@ -243,10 +239,3 @@ Wir haben gezeigt, **wie man HTML in C# zippt** – von Anfang bis Ende: Laden e
 Nächste Schritte? Versuchen Sie, mehrere Seiten in ein Archiv zu komprimieren, oder PDFs anstelle von PNGs zu erzeugen, indem Sie die PDF‑Render‑Optionen der Bibliothek nutzen. Vielleicht möchten Sie das ZIP verschlüsseln oder eine Manifest‑Datei für Versionierung hinzufügen.
 
 Viel Spaß beim Coden und genießen Sie die Einfachheit, Web‑Inhalte mit C# zu bündeln!
-
-![Diagramm, das den Ablauf vom Laden des HTML, über das Anwenden eines benutzerdefinierten Handlers, das Zippen und das Rendern zu PNG zeigt](https://example.com/placeholder.png "Beispieldiagramm zum Zippen von HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

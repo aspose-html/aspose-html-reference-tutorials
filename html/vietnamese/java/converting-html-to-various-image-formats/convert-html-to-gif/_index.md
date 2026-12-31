@@ -57,10 +57,6 @@ url: /vi/java/converting-html-to-various-image-formats/convert-html-to-gif/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo gif từ html bằng Aspose.HTML cho Java
 
 Chuyển đổi một trang HTML thành ảnh GIF là một nhiệm vụ phổ biến khi bạn cần các bản xem trước nhẹ, hoạt hình của nội dung web, hình thu nhỏ email, hoặc đồ họa báo cáo. Trong hướng dẫn này, bạn sẽ **tạo gif từ html** chỉ với vài dòng mã Java, sử dụng thư viện mạnh mẽ Aspose.HTML cho Java. Chúng tôi sẽ hướng dẫn từng bước, từ cài đặt môi trường đến tạo ra tệp GIF cuối cùng.
@@ -190,18 +186,11 @@ Bạn đã biết cách **tạo gif từ html** bằng Aspose.HTML cho Java. Cá
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi HTML sang các định dạng ảnh khác nhau](/html/java/converting-html-to-various-image-formats/)
 - [HTML sang Image Java – Chuyển đổi HTML sang TIFF với Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [Chuyển đổi Html sang Webp – Hướng dẫn Java đầy đủ với Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 Converter.convertHTML(document, options, "output.gif");

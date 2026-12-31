@@ -48,10 +48,6 @@ title: 如何在 Python 中將 HTML 轉換為帶有連結的 Markdown
 url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-links-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中將 HTML 轉換為 Markdown（含連結）
 
 如果你需要快速 **將 HTML 轉換為 Markdown**，本指南會向你展示完整步驟，同時保留超連結與段落結構。你亦會學習 **如何加入連結**，讓產生的 markdown 讀起來自然流暢。  
@@ -67,7 +63,7 @@ url: /zh-hant/python/general/how-to-convert-html-to-markdown-with-links-in-pytho
 你可以使用 pip 安裝 Aspose.HTML 套件：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **小技巧：** 使用虛擬環境（`python -m venv venv`）以保持相依套件的獨立性。
@@ -238,8 +234,3 @@ with open("YOUR_DIRECTORY/partial.md", "r", encoding="utf-8") as f:
 - [如何使用 Aspose – 將 HTML 轉換為 Markdown 並擷取連結](/html/english/python/general/how-to-use-aspose-convert-html-to-markdown-and-extract-links/)
 - [如何匯出連結：使用 Aspose.Words 將 HTML 轉換為 Markdown](/html/english/python/general/how-to-export-links-convert-html-to-markdown-with-aspose-wor/)
 - [使用 Aspose 將 HTML 轉換為 Markdown – 完整 Python 指南](/html/english/python/general/convert-html-to-markdown-with-aspose-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

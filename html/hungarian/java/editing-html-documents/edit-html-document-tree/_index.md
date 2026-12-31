@@ -9,13 +9,6 @@ url: /hu/java/editing-html-documents/edit-html-document-tree/
 weight: 10
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szerkesszük a HTML dokumentumfát az Aspose.HTML for Java segítségével
 
 ## Bevezetés
@@ -155,31 +148,23 @@ Igen, egy érvényes licenc szükséges a kiterjesztett használathoz, de a kezd
 ### Hol találok támogatást az Aspose.HTML‑hez?
 Támogatást kaphat az Aspose fórumon [itt](https://forum.aspose.com/c/html/29).
 
-## Részletes GYIK
-**K: Szerkeszthetek meglévő HTML fájlt is, vagy csak újat hozhatok létre?**  
-A: Természetesen. Töltsük be a fájlt a `new HTMLDocument("input.html")` paranccsal, majd manipuláljuk a DOM‑ot, ahogy a fenti példában.
+### Szerkeszthetek meglévő HTML fájlt is, vagy csak újat hozhatok létre?
+Természetesen. Töltsük be a fájlt a `new HTMLDocument("input.html")` paranccsal, majd manipuláljuk a DOM‑ot, ahogy a fenti példában.
 
-**K: Hogyan adhatok több egyedi attribútumot egy elemhez?**  
-A: Hívja meg többször a `setAttribute`‑ot különböző attribútumnevekkel, például `p.setAttribute("class", "myClass");`.
+### Hogyan adhatok több egyedi attribútumot egy elemhez?
+Hívja meg többször a `setAttribute`‑ot különböző attribútumnevekkel, például `p.setAttribute("class", "myClass");`.
 
-**K: Lehet programozottan CSS stílusokat beszúrni?**  
-A: Igen. Hozzon létre egy `<style>` elemet a `document.createElement("style")` segítségével, állítsa be a szövegtartalmát, és csatolja a `<head>` részhez.
+### Lehet programozottan CSS stílusokat beszúrni?
+Igen. Hozzon létre egy `<style>` elemet a `document.createElement("style")` segítségével, állítsa be a szövegtartalmát, és csatolja a `<head>` részhez.
 
-**K: Támogatja az Aspose.HTML az HTML5 elemeket?**  
-A: A könyvtár teljes mértékben támogatja a modern HTML5 címkéket, mint a `<section>`, `<article>`, `<canvas>` stb.
+### Támogatja az Aspose.HTML az HTML5 elemeket?
+A könyvtár teljes mértékben támogatja a modern HTML5 címkéket, mint a `<section>`, `<article>`, `<canvas>` stb.
 
-**K: Melyik Java verzió ajánlott a legjobb kompatibilitáshoz?**  
-A: A Java 11 vagy újabb a legstabilabb futtatókörnyezet az Aspose.HTML for Java számára.
+### Melyik Java verzió ajánlott a legjobb kompatibilitáshoz?
+A Java 11 vagy újabb a legstabilabb futtatókörnyezet az Aspose.HTML for Java számára.
 
 ---
 
 **Utoljára frissítve:** 2026-02-12  
 **Tesztelve:** Aspose.HTML for Java 24.11 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

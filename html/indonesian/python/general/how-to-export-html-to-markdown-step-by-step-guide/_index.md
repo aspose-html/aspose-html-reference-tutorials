@@ -31,7 +31,7 @@ schemas:
     text: '- Python 3.8 or newer installed on your machine. - A modest amount of familiarity
       with the command line. - The `aspose.html` (or similar) package that provides
       `HTMLDocument`, `MarkdownSaveOptions`, and `MarkdownFeatures`. If you don’t
-      have it yet, you can install it with `pip install aspose-html`.'
+      have it yet, you can install it with `pip install aspose-html-net`.'
   - name: Missing Source File
     text: 'If the source HTML file is missing, `HTMLDocument` throws a `FileNotFoundError`.
       Wrap the load step in a `try/except` block to give a friendly message:'
@@ -51,10 +51,9 @@ schemas:
   - answer: 'Add `MarkdownFeatures.HEADING` to the feature list. Example: `include_features=[MarkdownFeatures.LINK,
       MarkdownFeatures.PARAGRAPH, MarkdownFeatures.HEADING]`.'
     question: What if I need to keep headings (`<h1>`, `<h2>`) as well?
-  - answer: 'No. Inline styles are stripped because Markdown has no native styling.
+  - answer: No. Inline styles are stripped because Markdown has no native styling.
       If you need to preserve styling, consider converting to HTML first, then using
       a CSS‑in‑Markdown approach, but that goes beyond simple **html to markdown conversion**.
-      --- ## Conclusion We’ve just walked through **how to export h'
     question: Does the converter handle inline CSS?
   type: FAQPage
 tags:
@@ -65,10 +64,6 @@ tags:
 title: Cara Mengekspor HTML ke Markdown – Panduan Langkah demi Langkah
 url: /id/python/general/how-to-export-html-to-markdown-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Mengekspor HTML ke Markdown – Tutorial Python Lengkap
 
@@ -87,7 +82,7 @@ Dalam panduan ini kami akan menunjukkan cara praktis **mengonversi html ke markd
 
 - Python 3.8 atau lebih baru terpasang di mesin Anda.
 - Sedikit pengalaman dengan baris perintah.
-- Paket `aspose.html` (atau serupa) yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `MarkdownFeatures`. Jika belum memilikinya, Anda dapat menginstalnya dengan `pip install aspose-html`.
+- Paket `aspose.html` (atau serupa) yang menyediakan `HTMLDocument`, `MarkdownSaveOptions`, dan `MarkdownFeatures`. Jika belum memilikinya, Anda dapat menginstalnya dengan `pip install aspose-html-net`.
 
 > **Pro tip:** Jika Anda menggunakan lingkungan virtual (sangat disarankan), aktifkan dulu sebelum menginstal paket agar dependensi tetap rapi.
 
@@ -99,7 +94,7 @@ Pertama, mari tambahkan pustaka ke dalam proyek. Contoh kode di bawah ini menunj
 
 ```python
 # Install the library (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 ```
@@ -187,7 +182,7 @@ Menggabungkan semuanya, berikut skrip siap‑jalankan yang mencakup instalasi, p
 # how_to_export_html.py – Export HTML to Markdown
 # -------------------------------------------------
 
-# pip install aspose-html   # Uncomment if needed
+# pip install aspose-html-net   # Uncomment if needed
 
 from aspose.html import HTMLDocument, Converter, MarkdownSaveOptions, MarkdownFeatures
 import sys
@@ -263,8 +258,3 @@ Selamat coding, semoga Markdown Anda selalu bersih!
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

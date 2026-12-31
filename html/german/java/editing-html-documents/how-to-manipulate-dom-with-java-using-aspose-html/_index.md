@@ -58,10 +58,6 @@ title: Wie man das DOM mit Java und Aspose.HTML manipuliert
 url: /de/java/editing-html-documents/how-to-manipulate-dom-with-java-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man das DOM mit Java unter Verwendung von Aspose.HTML manipuliert
 
 Wenn Sie **wie man das DOM mit Java manipuliert** benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte zum Laden einer HTML-Datei, Ausführen von JavaScript und Speichern des aktualisierten Inhalts. Sie werden außerdem sehen, **wie man JavaScript in Java ausführt**, sodass dynamische Seitenelemente korrekt auf der Serverseite verarbeitet werden.
@@ -261,8 +257,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Kind in Java DOM anhängt – Vollständiger Aspose.HTML Leitfaden](/html/english/java/editing-html-documents/how-to-append-child-in-java-dom-complete-aspose-html-guide/)
 - [Wie man JavaScript in Java aktiviert – Vollständiger Aspose.HTML Leitfaden](/html/english/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/)
 - [Wie man HTML mit Aspose.HTML für Java bearbeitet](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

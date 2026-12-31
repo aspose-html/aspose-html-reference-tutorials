@@ -23,10 +23,6 @@ title: convert html to png – Java guide to rendering HTML tables as images
 url: /java/conversion-html-to-various-image-formats/convert-html-to-png-java-guide-to-rendering-html-tables-as-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # convert html to png – Java guide to rendering HTML tables as images
 
 Ever needed to **convert html to png** but weren't sure where to start? You're not alone. Many developers hit a wall when they have to turn a dynamic HTML snippet—especially one built with JavaScript—into a static image. In this tutorial we’ll walk through a complete, runnable example that takes a tiny HTML page, populates a table with JavaScript, and finally renders it as a PNG file using Aspose.HTML for Java.  
@@ -175,8 +171,6 @@ public class JsDomManipulation {
 
 When you open `table.png`, you should see something like this:
 
-![convert html to png example output](https://example.com/assets/table.png "convert html to png – rendered table")
-
 The image displays a 5‑row table with the “Row 1 – Odd” … “Row 5 – Odd” pattern, styled with thin borders and padding.
 
 ## Common pitfalls and how to avoid them
@@ -199,8 +193,3 @@ The image displays a 5‑row table with the “Row 1 – Odd” … “Row
 You now have a solid, production‑ready recipe to **convert html to png** using pure Java. The tutorial covered everything from creating an empty HTML document, writing the markup, **populate html table javascript**, configuring **render html to png** options, and finally executing the conversion.  
 
 Feel free to experiment: try larger tables, different CSS themes, or even embed SVG graphics. When you’re ready, explore other Aspose.HTML features like PDF conversion or HTML‑to‑DOCX. Happy coding, and may your screenshots always look pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Java’da HTML Nasıl Yüklenir – CSS Renk Çıkarma ile Tam Kılavuz
 url: /tr/java/css-html-form-editing/how-to-load-html-in-java-full-guide-with-css-color-extractio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da HTML Yükleme – CSS Renk Çıkarma ile Tam Kılavuz
 
 Java uygulamasında **how to load html** konusunda hiç merak ettiniz mi ve ardından metin rengi gibi bir stili çıkarmak istediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir HTML dosyasını okuyup DOM’da dolaşması ve “gerçekten hangi rengi görüyorum?” sorusunu bir tarayıcı açmadan sorması gerektiğinde bir duvara çarpar.  
@@ -187,8 +183,3 @@ HTML yükleme ve CSS değerlerini okuma konusunda uzmanlaştığınıza göre, k
 Deney yapmaktan çekinmeyin – API, hayal edebileceğiniz hemen hemen her statik analiz görevine yeterince esnektir.
 
 **Sorularınız veya ilginç bir kullanım senaryonuz mu var?** Aşağıya yorum bırakın veya snippet'lerinizi tuttuğunuz GitHub deposunda bir issue açın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

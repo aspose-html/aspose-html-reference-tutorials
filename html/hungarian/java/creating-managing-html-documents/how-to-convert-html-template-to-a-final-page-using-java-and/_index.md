@@ -62,10 +62,6 @@ title: Hogyan konvertáljunk HTML sablont végső oldalra Java és Aspose.HTML h
 url: /hu/java/creating-managing-html-documents/how-to-convert-html-template-to-a-final-page-using-java-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML sablon konvertálása Java-val – teljes programozási útmutató
 
 Ha **HTML sablont** kell konvertálni egy készen‑használható oldalra, ez az útmutató pontosan megmutatja, hogyan. Meg fogja látni, hogyan töltsön be JSON adatokat Java-ban, hogyan egyesítse őket egy HTML fájllal, és végül hogyan **mentse a konvertált HTML fájlt** a lemezre. A megközelítés e‑mail törzsekhez, jelentésekhez vagy bármilyen dinamikus webes tartalomhoz működik, amelyet helyben generál.
@@ -278,8 +274,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertáljunk HTML-t PDF-re Java‑ban – Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Hogyan konvertáljunk HTML-t MHTML-re az Aspose.HTML for Java-val](/html/english/java/conversion-html-to-other-formats/convert-html-to-mhtml/)
 - [Hogyan használjuk az Aspose‑t – HTML kötegelt konvertálása PDF-re Java‑ban](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

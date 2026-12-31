@@ -33,10 +33,9 @@ schemas:
   - answer: Wrap the conversion code in a loop that iterates over a list of file paths.
       Re‑use the same `resource_options` and `pdf_options` objects for efficiency.
     question: Can I convert multiple HTML files in a batch?
-  - answer: 'GroupDocs.Viewer renders the static HTML; it does **not** execute JavaScript.
+  - answer: GroupDocs.Viewer renders the static HTML; it does **not** execute JavaScript.
       For dynamic pages, render the page in a headless browser (e.g., Selenium) first,
-      then feed the resulting static HTML to the converter. ## Conclusion You now
-      have a complete, production‑ready method to **convert HTML to PDF'
+      then feed the resulting static HTML to the converter.
     question: What if the HTML uses JavaScript to modify the DOM?
   type: FAQPage
 tags:
@@ -46,10 +45,6 @@ tags:
 title: HTML in PDF mit Python konvertieren – vollständiger Programmierleitfaden
 url: /de/python/general/convert-html-to-pdf-in-python-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML in PDF konvertieren in Python – vollständiger Programmierleitfaden
 
@@ -206,8 +201,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML in PDF Java konvertiert – Verwendung von Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [HTML nach PDF konvertieren Java – Umgebung konfigurieren in Aspose.HTML](/html/english/java/configuring-environment/)
 - [HTML nach PDF konvertieren – Web‑Request‑Ausführung in Aspose.HTML für Java](/html/english/java/message-handling-networking/web-request-execution/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

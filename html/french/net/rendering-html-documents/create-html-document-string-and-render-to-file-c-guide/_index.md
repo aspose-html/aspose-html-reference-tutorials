@@ -23,10 +23,6 @@ title: Créer une chaîne de document HTML et la rendre dans un fichier – Guid
 url: /fr/net/rendering-html-documents/create-html-document-string-and-render-to-file-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une chaîne de document HTML et rendre dans un fichier – Guide C#
 
 Vous avez déjà eu besoin de **create html document string** à la volée et vous vous êtes demandé comment obtenir un vrai fichier à partir de cela ? Vous n'êtes pas le seul. Dans de nombreux scénarios d'automatisation web ou de génération de rapports, vous commencez avec un petit extrait HTML, puis vous devez **render html to file** afin que les navigateurs, les clients de messagerie ou les services en aval puissent le consommer.  
@@ -277,8 +273,3 @@ Ouvrir `result.html` dans n’importe quel navigateur affichera le titre stylis�
 ## Conclusion
 
 Vous savez maintenant **how to create html document string**, le fournir à Aspose.HTML, et **render html to file** tout en préservant le CSS et les images. Le tutoriel a couvert tout depuis le
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

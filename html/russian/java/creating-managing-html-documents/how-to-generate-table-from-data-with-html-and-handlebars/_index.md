@@ -53,10 +53,6 @@ title: Как создать таблицу из данных с помощью 
 url: /ru/java/creating-managing-html-documents/how-to-generate-table-from-data-with-html-and-handlebars/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сгенерировать таблицу из данных с помощью HTML и Handlebars
 
 Если вам нужно **сгенерировать таблицу из данных** на веб‑странице, этот учебник покажет, как это сделать. С помощью простого цикла Handlebars вы сможете **заполнять таблицу из JSON**, создавать **повторяющиеся строки таблицы** и получить полностью **динамическую HTML‑таблицу**, которая обновляется каждый раз при изменении источника.
@@ -378,8 +374,3 @@ fetch('/api/persons')
 - [Create HTML Document with Java – Fetch JSON and Generate Content](/html/english/java/creating-managing-html-documents/create-html-document-with-java-fetch-json-and-generate-conte/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
 - [How to Load HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak převést HTML soubor na dokument Word a PNG obrázky pomocí Pythonu
 url: /cs/python/general/how-to-convert-html-file-to-word-document-and-png-images-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést soubor HTML na dokument Word a obrázky PNG pomocí Pythonu
 
 Pokud potřebujete **rychle převést soubor HTML na dokument Word**, tento průvodce vám ukáže přesně jak. Také se naučíte vytvořit snímky PNG ze stejného HTML zdroje, vše pomocí několika řádků kódu v Pythonu.
@@ -69,7 +65,7 @@ Předtím, než začnete, ujistěte se, že máte:
 Můžete nainstalovat knihovnu pomocí:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Nainstalujte balíček uvnitř virtuálního prostředí, aby byly závislosti izolovány.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert HTML to PNG in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-png/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

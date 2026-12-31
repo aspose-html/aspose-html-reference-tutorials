@@ -45,10 +45,8 @@ schemas:
       via HTTP or relative file paths. For embedded fonts, ensure the font files are
       present in the same directory.
     question: What if my SVG contains external CSS or fonts?
-  - answer: 'Aspose provides a 30‑day trial with full functionality. For long‑term
-      projects, consider the licensing options that fit your budget. ## Conclusion
-      And there you have it—**how to rasterize SVG in Python** from start to finish.
-      We covered loading an SVG, **changing SVG dimensions**, saving the edited '
+  - answer: Aspose provides a 30‑day trial with full functionality. For long‑term
+      projects, consider the licensing options that fit your budget.
     question: Is there a free tier?
   type: FAQPage
 tags:
@@ -58,10 +56,6 @@ tags:
 title: PythonでSVGをラスタライズする方法 – 完全ガイド
 url: /ja/python/general/how-to-rasterize-svg-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでSVGをラスター化する方法 – 完全ガイド
 
@@ -75,12 +69,10 @@ url: /ja/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 - Python 3.8 以上（ライブラリは3.6以降をサポート）
 - **Aspose.HTML for Python via .NET** の pip インストール可能なコピー  
-  (`pip install aspose-html`) – これが唯一の外部依存関係です。
+  (`pip install aspose-html-net`) – これが唯一の外部依存関係です。
 - ラスター化したい SVG ファイル（任意のベクターグラフィックで構いません）。
 
 以上です。重い画像処理スイートや外部CLIツールは不要です。Python と 1 つのパッケージだけで完結します。
-
-![PythonでSVGをラスター化する方法 – 変換プロセスの図](https://example.com/placeholder-image.png "PythonでSVGをラスター化する方法 – 変換プロセスの図")
 
 ## ステップ 1: Aspose.HTML のインストールとインポート
 
@@ -88,7 +80,7 @@ url: /ja/python/general/how-to-rasterize-svg-in-python-complete-guide/
 
 ```python
 # Install via pip (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # Import the necessary Aspose.HTML classes
 from aspose.html import SVGDocument, ImageSaveOptions
@@ -269,8 +261,3 @@ A: Aspose はフル機能の 30 日間トライアルを提供しています。
 - [Aspose.HTML for Java を使用した SVG から画像への変換](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [.NET で Aspose.HTML を使用して SVG ドキュメントを PNG にレンダリング](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [.NET で Aspose.HTML を使用して SVG を PDF に変換](/html/english/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

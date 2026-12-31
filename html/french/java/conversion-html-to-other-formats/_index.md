@@ -10,10 +10,6 @@ url: /fr/java/conversion-html-to-other-formats/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML to PDF Java - Conversion - Tutoriels de conversion HTML vers d'autres formats
 
 Dans le paysage numérique en constante évolution d'aujourd'hui, pouvoir **convertir HTML en PDF Java** et d'autres formats directement depuis vos applications Java est une véritable révolution. Que vous ayez besoin de rapports imprimables, d'archives hors ligne ou de documents multiplateformes, Aspose.HTML for Java vous offre une solution fiable et de haute qualité. Ce guide vous fait parcourir l'ensemble des tutoriels de conversion, montrant exactement comment transformer le contenu HTML, Markdown et SVG en PDF, MHTML, XPS, images, et plus encore.
@@ -96,7 +92,6 @@ Transformez les graphiques SVG en format XPS pour une impression cohérente sur 
 En conclusion, maîtriser **html to pdf java** et l'ensemble plus large de conversions ouvre des flux de travail documentaires puissants pour tout développeur Java. Aspose.HTML for Java propose des tutoriels complets et faciles à suivre qui vous permettent de convertir HTML, Markdown et SVG dans les formats dont vous avez besoin, avec une haute qualité et un contrôle total.
 
 ## Conversion - Tutoriels HTML vers d'autres formats
-
 
 ### [Converting HTML to PDF](./convert-html-to-pdf/)
 ### [Comment convertir HTML en PDF en Java avec Aspose.HTML](./how-to-convert-html-to-pdf-in-java-using-aspose-html/)
@@ -524,10 +519,3 @@ Comment générer un PDF à partir de HTML en Java avec Aspose.HTML – un guide
 
 ### [Comment lire du HTML et extraire le texte en Java – guide étape par étape](./how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/)
 Comment lire du HTML en Java et extraire le texte des fichiers HTML. Apprenez à convertir le HTML en texte avec Jsoup, en couvrant la lecture du HTML depuis un fichier et les techniques Java de conversion du HTML en texte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: สร้าง PDF จาก SVG – ขนาดหน้ากำห�
 url: /th/java/conversion-html-to-other-formats/create-pdf-from-svg-custom-page-size-with-aspose-html-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก SVG – ขนาดหน้ากระดาษกำหนดเองด้วย Aspose.HTML (Java)
 
 ต้อง **สร้าง PDF จาก SVG** และควบคุมขนาดที่แน่นอนของแต่ละหน้าใช่ไหม? ในคู่มือนี้เราจะพาคุณผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งแสดง **วิธีแปลง SVG** เป็น PDF พร้อมระบุ *ขนาดหน้ากระดาษ PDF ที่กำหนดเอง* และขอบกระดาษ  
@@ -170,8 +166,3 @@ public class MultiSvgToPdf {
 จากนี้คุณสามารถทดลองขนาดหน้ากระดาษต่าง ๆ ฝังฟอนต์ หรือรวมหลาย SVG เป็นเอกสารหลายหน้า ความยืดหยุ่นของ Aspose.HTML ทำให้ทุกอย่างเป็นเรื่องง่ายเหมือนเค้ก  
 
 มีคำถามเพิ่มเติมเกี่ยวกับ **วิธีแปลง svg** หรืออยากสำรวจเทคนิค *ขนาดหน้ากระดาษ PDF กำหนดเอง* สำหรับการจัดวางแนวนอน? แสดงความคิดเห็นได้เลย และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

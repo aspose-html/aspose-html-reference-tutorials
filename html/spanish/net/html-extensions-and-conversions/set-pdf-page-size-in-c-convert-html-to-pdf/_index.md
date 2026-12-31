@@ -23,10 +23,6 @@ title: Establecer el tamaño de página PDF en C# – Convertir HTML a PDF
 url: /es/net/html-extensions-and-conversions/set-pdf-page-size-in-c-convert-html-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el tamaño de página PDF en C# – Convertir HTML a PDF
 
 ¿Alguna vez necesitaste **establecer el tamaño de página PDF** mientras *convertías HTML a PDF* y te preguntaste por qué el resultado siempre parece descentrado? No estás solo. En este tutorial te mostraremos exactamente cómo **establecer el tamaño de página PDF** usando Aspose.HTML, guardar HTML como PDF y generar un PDF A4 con un texto nítido mediante hinting.
@@ -180,8 +176,6 @@ Así tienes una forma compacta de **c# html to pdf** sin reescribir el código b
 
 ![Diagrama que muestra cómo el contenido HTML fluye hacia Aspose.HTML, se renderiza con TextOptions y finalmente se guarda como PDF con el tamaño de página especificado](/images/set-pdf-page-size-diagram.png)
 
-*El texto alternativo de la imagen incluye la palabra clave principal para ayudar al SEO.*
-
 ## Conclusión
 
 Hemos recorrido todo el proceso para **establecer el tamaño de página PDF** cuando **conviertes html a pdf** usando Aspose.HTML en C#. Aprendiste a **guardar html como pdf**, habilitar el hinting de texto para una salida más nítida y **generar un pdf a4** con dimensiones exactas. El método reutilizable muestra una forma limpia de realizar conversiones **c# html to pdf** en diferentes proyectos.
@@ -189,8 +183,3 @@ Hemos recorrido todo el proceso para **establecer el tamaño de página PDF** cu
 ¿Qué sigue? Prueba cambiar las dimensiones A4 por un tamaño de recibo personalizado, experimenta con diferentes `TextOptions` (como `FontEmbeddingMode`), o encadena varios fragmentos HTML en un PDF multipágina. La biblioteca es flexible, así que siéntete libre de explorar sus límites.
 
 Si este guía te resultó útil, dale una estrella en GitHub, compártela con tus compañeros o deja un comentario con tus propios consejos. ¡Feliz codificación y disfruta de esos PDFs perfectamente dimensionados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

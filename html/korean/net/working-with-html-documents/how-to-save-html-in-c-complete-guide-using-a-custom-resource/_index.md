@@ -22,10 +22,6 @@ title: C#에서 HTML 저장 방법 – 커스텀 리소스 핸들러를 활용�
 url: /ko/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML 저장하기 – 맞춤 리소스 핸들러를 활용한 완전 가이드
 
 파일 시스템에 손대지 않고 **HTML을 저장하는 방법**이 궁금하셨나요? 클라우드‑네이티브 서비스에서 즉석에서 HTML 페이지를 생성하고, 압축하거나, 바로 클라이언트에 반환해야 할 때가 있습니다. 이럴 때 메모리 전용 접근 방식이 바로 정답입니다.  
@@ -255,8 +251,3 @@ Aspose.HTML을 활용해 **HTML을 완전히 메모리 내에 저장**하는 방
 - ASP.NET Core에서 HTTP 응답 스트림으로 직접 전송
 
 핸들러를 필요에 맞게 커스터마이징하고, 메모리 기반 마법으로 HTML 처리 파이프라인을 간소화해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

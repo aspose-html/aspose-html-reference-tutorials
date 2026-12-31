@@ -30,7 +30,7 @@ schemas:
   steps:
   - name: Prerequisites
     text: '* Python 3.8 or newer. * Aspose.HTML for Python installed (`pip install
-      aspose-html`). * A local HTML file that includes multiple levels of linked resources
+      aspose-html-net`). * A local HTML file that includes multiple levels of linked resources
       (e.g., CSS → @import → more CSS).'
   - name: Common patterns that trigger recursion
     text: '| Pattern | Why it recurses | How the depth limit helps | |---------|----------------|---------------------------|
@@ -52,10 +52,6 @@ title: Comment limiter les ressources imbriquées dans Aspose.HTML pour Python
 url: /fr/python/general/how-to-limit-nested-resources-in-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment limiter les ressources imbriquées dans Aspose.HTML pour Python
 
 Si vous devez **limiter les ressources imbriquées** lors du chargement d'un document HTML avec Aspose.HTML, ce guide vous montre exactement comment le faire. Contrôler la profondeur du traitement des ressources permet également **d'éviter les récursions infinies** lorsqu'une page se référence elle‑même via CSS, scripts ou images.
@@ -72,7 +68,7 @@ Dans les sections suivantes, vous apprendrez pourquoi limiter les ressources imb
 ### Prérequis
 
 * Python 3.8 ou version supérieure.
-* Aspose.HTML pour Python installé (`pip install aspose-html`).
+* Aspose.HTML pour Python installé (`pip install aspose-html-net`).
 * Un fichier HTML local qui inclut plusieurs niveaux de ressources liées (par ex., CSS → @import → plus de CSS).
 
 ---
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Gestionnaire de ressources personnalisé dans Aspose HTML – Guide d’enregistrement en flux](/html/english/net/advanced-features/custom-resource-handler-in-aspose-html-save-to-stream-guide/)
 - [Comment sandboxer JavaScript – Guide complet Aspose.HTML](/html/english/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
 - [Rendre le HTML en PDF avec Aspose.HTML – Guide étape par étape](/html/english/net/rendering-html-documents/render-html-to-pdf-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

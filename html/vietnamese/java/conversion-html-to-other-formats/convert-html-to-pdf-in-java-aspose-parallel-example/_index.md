@@ -22,10 +22,6 @@ title: Chuyển đổi HTML sang PDF trong Java – Ví dụ song song Aspose
 url: /vi/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-aspose-parallel-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi HTML sang PDF trong Java – Ví dụ song song Aspose
 
 Bạn đã bao giờ cần **chuyển đổi HTML sang PDF** ngay lập tức nhưng lo lắng về các nút thắt hiệu năng? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải vấn đề này khi xử lý hàng loạt các báo cáo web, hoá đơn, hoặc các trang tĩnh. Tin tốt là với Aspose HTML cho Java, bạn có thể tạo một pool luồng nhỏ và chuyển đổi hàng chục tài liệu thành PDF đồng thời, chỉ với vài dòng mã.
@@ -275,8 +271,3 @@ Chúng ta vừa trình bày một cách sạch sẽ, sẵn sàng cho sản xuấ
 Sẵn sàng lên cấp độ tiếp theo? Hãy thử:
 
 - Thêm một **progress listener**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

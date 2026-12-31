@@ -22,10 +22,6 @@ title: C#でHTMLをPNGにレンダリングする – ステップバイステ�
 url: /ja/net/rendering-html-documents/render-html-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML を PNG にレンダリング – 完全プログラミングウォークスルー
 
 Ever needed to **render HTML to PNG** but weren’t sure which library would give you pixel‑perfect results? You’re not alone. In many web‑to‑image pipelines developers stumble over missing fonts, blurry text, or the dreaded “how do I capture the HTML without writing it to disk first?”  
@@ -137,14 +133,6 @@ Console.WriteLine("Rendered image saved.");
 ```
 
 プログラムを実行すると、作業ディレクトリに `output.png` というファイルが生成されます。そこには `<h1>` 見出しがボールドイタリックスタイルでレンダリングされています。
-
-### 期待される出力
-
-| Description | Screenshot |
-|-------------|------------|
-| ボールドイタリックで “Aspose.HTML demo – render html to png” を表示するレンダリングされた PNG | ![render html to png の例出力](https://via.placeholder.com/600x150?text=render+html+to+png+example) |
-
-> **Image alt text:** *render html to png の例出力* – これは alt 属性の SEO 要件を満たします。
 
 ---
 
@@ -261,8 +249,3 @@ Rendered image saved.
 - **PDF conversion:** PNG の代わりに **convert html to pdf** が必要な場合は `ImageRenderer` を `PdfRenderer` に置き換えます。  
 
 さまざまなレンダリングオプションを試したり、出力形式を切り替えたり、コードをオンデマンドで画像を返す Web API に組み込んだりしてみてください。問題があれば下にコメントを残してください – コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

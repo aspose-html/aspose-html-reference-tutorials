@@ -26,17 +26,11 @@ title: जावा में HTML को क्वेरी कैसे कर
 url: /hi/java/creating-managing-html-documents/how-to-query-html-in-java-extract-image-urls/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में HTML क्वेरी कैसे करें – इमेज URL निकालें
 
 क्या आपने कभी सोचा है **how to query HTML** जावा में, ताकि पेज पर मौजूद हर तस्वीर को निकाला जा सके? आप अकेले नहीं हैं—डेवलपर्स को लगातार HTML फ़ाइलें पढ़नी पड़ती हैं, इमेजेस स्क्रैप करनी होती हैं, और फिर उन URL‑स के साथ कुछ उपयोगी करना होता है। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से दिखाएंगे कि **how to query HTML** कैसे किया जाता है, जावा शैली में HTML फ़ाइल को कैसे पढ़ा जाता है, और इमेज URL‑स को जावा‑वाइज़ कैसे प्राप्त किया जाता है।
 
 हम Aspose.HTML for Java का उपयोग करेंगे, लेकिन अवधारणाएँ—XPath, CSS selectors, और `NodeList` पर इटरेशन—किसी भी DOM लाइब्रेरी पर लागू होती हैं। इस गाइड के अंत तक आप **how to extract images** करने में सहज महसूस करेंगे, **iterate over NodeList Java** करना जानेंगे, और आपके प्रोजेक्ट में डालने के लिए तैयार कोड स्निपेट प्राप्त करेंगे।
-
-![जावा में HTML क्वेरी कैसे करें उदाहरण](https://example.com/placeholder.png "जावा में HTML क्वेरी कैसे करें")
 
 ---
 
@@ -187,8 +181,3 @@ Image src: images/pic2.png
 कोड को अपनी स्क्रैपिंग जरूरतों के अनुसार अनुकूलित करने में संकोच न करें—चाहे वह अन्य एट्रीब्यूट्स निकालना हो, `<a>` टैग संभालना हो, या URL‑स को डाउनलोडर में फीड करना हो। पैटर्न वही रहता है: लोड, क्वेरी, इटरेट, और एक्शन।
 
 कोई प्रश्न है या कोई दिलचस्प उपयोग‑केस शेयर करना चाहते हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

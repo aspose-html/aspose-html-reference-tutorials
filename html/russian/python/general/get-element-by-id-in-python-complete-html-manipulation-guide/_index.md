@@ -52,10 +52,6 @@ title: Получить элемент по id в Python — Полное рук
 url: /ru/python/general/get-element-by-id-in-python-complete-html-manipulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить элемент по id в Python – Полное руководство по манипуляции HTML
 
 Когда‑то вам нужно **получить элемент по id** со страницы HTML, пиша быстрый скрипт на Python? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда начинают сканировать сайты или править локальные отчёты. Хорошая новость: всего несколькими строками кода можно вывести текст элемента, изменить его цвет фона и даже задать новые атрибуты, не выходя из редактора.
@@ -279,8 +275,3 @@ if __name__ == "__main__":
 - [How to Edit HTML Using Aspose.HTML for Java](/html/english/java/editing-html-documents/advanced-html-document-tree-editing/)
 - [How to Query HTML in Java – Complete Tutorial](/html/english/java/creating-managing-html-documents/how-to-query-html-in-java-complete-tutorial/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

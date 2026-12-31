@@ -52,10 +52,6 @@ title: Πώς να συμπιέσετε HTML σε αρχείο ZIP και να �
 url: /el/net/rendering-html-documents/how-to-zip-html-and-render-it-as-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Συμπιέσετε HTML σε ZIP και να το Μετατρέψετε σε PNG – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί **πώς να συμπιέσετε HTML** αρχεία ενώ μπορείτε ακόμη να τα προβάλετε ως εικόνες; Ίσως δημιουργείτε μια μηχανή αναφορών που χρειάζεται να συσκευάσει στυλιζαρισμένο HTML μαζί με μια γρήγορη προεπισκόπηση PNG. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από τη δημιουργία ενός στυλιζαρισμένου αποσπάσματος HTML, την εφαρμογή μορφοποίησης **bold underline**, την αποθήκευση του ως αρχείο ZIP, και τέλος τη μετατροπή του HTML σε PNG ώστε να ελέγξετε το antialiasing και το hinting.
@@ -177,8 +173,6 @@ htmlDoc.Save("YOUR_DIRECTORY/styled_output.png", imageOptions);
 | `styled_output.zip` | Περιέχει το `index.html` συν τυχόν ενσωματωμένους πόρους (κανένας σε αυτό το απλό παράδειγμα). |
 | `styled_output.png` | PNG 800 × 600 που δείχνει την παράγραφο bold‑underlined. |
 
-![παράδειγμα εξόδου zip html](https://example.com/images/styled_output.png "παράδειγμα εξόδου zip html")
-
 *Κείμενο alt εικόνας*: **παράδειγμα εξόδου zip html**
 
 ## Βήμα 6: Ολοκλήρωση με Φιλικό Μήνυμα Console
@@ -242,8 +236,3 @@ using (var ms = new MemoryStream())
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Render HTML as PNG – Complete C# Guide](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

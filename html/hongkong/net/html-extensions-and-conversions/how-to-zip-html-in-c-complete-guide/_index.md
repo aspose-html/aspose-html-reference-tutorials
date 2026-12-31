@@ -22,10 +22,6 @@ title: 如何在 C# 中壓縮 HTML – 完整指南
 url: /zh-hant/net/html-extensions-and-conversions/how-to-zip-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中壓縮 HTML – 完整指南
 
 有沒有想過 **how to zip html** 檔案直接從 .NET 應用程式中壓縮，而不必先將檔案寫入磁碟？也許你已經建立了一個網頁報告工具，會產生一堆 HTML 頁面、CSS 與圖片，且需要一個整齊的封裝來傳給客戶。好消息是，你只需要幾行 C# 程式碼就能完成，且不必依賴外部指令列工具。
@@ -240,8 +236,3 @@ class Program
 2. **透過 HTTP 提供 ZIP：** 將 `FileStream` 換成 `MemoryStream`，之後將 `memoryStream.ToArray()` 寫入 ASP.NET Core 的 `FileResult`，並設定 `application/zip` 內容類型。
 
 3. **加入清單檔案：** 在關閉壓縮檔之前，建立
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

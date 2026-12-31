@@ -33,10 +33,6 @@ title: Convert EPUB to PDF with Python – Complete Guide
 url: /python/general/convert-epub-to-pdf-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert EPUB to PDF with Python – Complete Guide
 
 Ever wondered **how to convert EPUB to PDF** without juggling a dozen command‑line tools? You're not alone. In many projects—whether you're building a digital library, automating report generation, or just backing up your favorite e‑books—being able to *convert EPUB to PDF* programmatically saves hours of manual work.
@@ -71,7 +67,7 @@ The first thing you need is the Aspose.HTML package. It ships with everything re
 
 ```bash
 # Install the package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** If you’re working inside a virtual environment (highly recommended), activate it first. This keeps your project dependencies isolated and makes future upgrades painless.
@@ -264,17 +260,10 @@ Give those a try, and you’ll soon have a full‑featured e‑book conversion p
 
 If you ran into any snags or have ideas for extensions, drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
 - [Convert EPUB to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-epub-to-pdf/)
 - [How to Convert EPUB to PNG using Aspose.HTML for Java](/html/english/java/converting-epub-to-pdf/convert-epub-to-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF aus HTML mit Java‑Threads erstellen – Vollständige Anleitung
 url: /de/java/conversion-html-to-other-formats/create-pdf-from-html-with-java-threads-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus HTML mit Java-Threads erstellen – Vollständige Anleitung
 
 Haben Sie jemals **PDF aus HTML erstellen** müssen, aber fühlten sich festgefahren, weil eine einstufige Konvertierung quält? Sie sind nicht allein. In vielen Web‑App‑Szenarien haben Sie Dutzende von HTML‑Berichten, die in Lichtgeschwindigkeit zu PDFs werden müssen, und ein einzelner Konvertierungs‑Thread reicht einfach nicht aus.
@@ -290,8 +286,3 @@ public class ParallelPdfConverter {
 ## Fazit
 
 Wir haben gerade gezeigt
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

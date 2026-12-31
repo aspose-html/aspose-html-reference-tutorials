@@ -52,10 +52,6 @@ title: Как установить размер страницы PDF при ко
 url: /ru/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить размер страницы PDF при конвертации HTML в PDF на Java
 
 Когда‑нибудь вам нужно было **создать PDF пользовательского размера** из HTML‑источника, но вы не знали, как контролировать размеры или чёткость изображений? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда вывод по умолчанию A4 выглядит некорректно для их шаблонов счетов или рекламных листовок.  
@@ -188,8 +184,6 @@ public class ConvertWithOptions {
 ## Визуальная ссылка
 Ниже показан быстрый скриншот сгенерированного PDF (портрет A5). Alt‑текст специально содержит ключевое слово для SEO.
 
-![Пример создания PDF пользовательского размера](https://example.com/images/create-pdf-custom-size.png "Пример создания PDF пользовательского размера")
-
 ## Итоги: чего мы достигли
 Мы **создали Java‑программу, конвертирующую HTML в PDF**, явно **устанавливающую пользовательский размер страницы** и **увеличивающую DPI** для более чёткого вывода. Решение автономно, использует только Aspose.HTML и может быть внедрено в любой Maven‑проект.
 
@@ -221,19 +215,12 @@ A: Для продакшна требуется коммерческая лиц�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-08  
+**Тестировано с:** Aspose.HTML for Java 23.9  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Конвертация HTML в PDF Java – Настройка окружения в Aspose.HTML](/html/java/configuring-environment/)
 - [Как конвертировать HTML в PDF Java — Установка полей страницы с Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Конвертация Canvas в PDF с помощью Aspose.HTML для Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

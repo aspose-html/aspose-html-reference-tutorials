@@ -57,10 +57,6 @@ title: Hur man ställer in licens för Aspose.HTML i Python
 url: /sv/python/general/how-to-set-license-for-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in licens för Aspose.HTML i Python
 
 Om du behöver **hur man ställer in licens** för Aspose.HTML när du använder Python, ger den här guiden en komplett, färdig‑att‑köra lösning. Genom att följa stegen kommer du också att **ta bort utvärderingsvattenstämpeln** som visas på varje genererad HTML‑ eller PDF‑utdata.
@@ -82,7 +78,7 @@ Dessa krav säkerställer att **apply license aspose**‑processen kan slutföra
 Den första uppgiften är att installera det officiella Aspose.HTML‑biblioteket för Python. Paketet distribueras som ett .NET‑baserat omslag, så installationskommandot hämtar de nödvändiga binärerna.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 När du kör detta kommando läggs `aspose.html`‑modulen till i din miljö, vilket gör licensklasserna tillgängliga för import.
@@ -181,7 +177,7 @@ När alla delar sätts ihop ser ett komplett skript ut så här, redo att kopier
 # -------------------------------------------------
 
 # Install the package first:
-# pip install aspose-html
+# pip install aspose-html-net
 
 from aspose.html import License, HtmlDocument, PdfSaveOptions
 import os
@@ -216,17 +212,10 @@ Utforska sedan relaterade ämnen som **convert HTML to PDF with custom fonts**, 
 
 Lycka till med kodningen, och njut av vattenstämpelfri dokumentgenerering!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Apply Metered License in .NET with Aspose.HTML](/html/english/net/licensing-and-initialization/apply-metered-license/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

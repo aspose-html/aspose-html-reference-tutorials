@@ -60,10 +60,6 @@ title: Hogyan készítsünk PDF-et HTML Java-ból sandbox lépésről‑lépésr
 url: /hu/java/advanced-usage/how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk PDF-et HTML-ből Java-val sandbox lépésről‑lépésre
 
 Gondolkodtál már azon, **hogyan használjuk a sandboxot**, amikor egy HTML oldalt PDF‑vé kell konvertálni Java‑val? Nem vagy egyedül—számos fejlesztő ütközik akadályba, ha a HTML szkriptekre vagy egy adott böngésző ujjlenyomatára támaszkodik, és a konverzió egyáltalán nem hasonlít az eredetihez.  
@@ -265,11 +261,6 @@ Van még kérdésed a szélsőséges esetekkel kapcsolatban, vagy szeretnéd lá
 **Tesztelve a következővel:** Aspose.HTML for Java 4.0  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.html.*;
 import com.aspose.html.converters.*;
@@ -350,11 +341,3 @@ public class SandboxExample {
 - [HTML konvertálása PDF-re Java – Környezet konfigurálása az Aspose.HTML-ben](/html/java/configuring-environment/)
 - [Aspose HTML Sandbox létrehozása – Teljes Java útmutató](/html/java/configuring-environment/create-aspose-html-sandbox-complete-java-guide/)
 - [Hogyan használjuk a Sandboxot – Felhasználói ügynök beállítása, nézetablak méretének lekérése](/html/java/configuring-environment/how-to-use-sandbox-set-user-agent-get-viewport-size/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Extrahera sidtitel med Java – Fullständig guide med Aspose.HTML
 url: /sv/java/creating-managing-html-documents/extract-page-title-with-java-full-guide-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera sidtitel med Java – Fullständig guide med Aspose.HTML
 
 Har du någonsin behövt **extrahera sidtitel** från en fjärrplats men inte velat att din app laddar ner varje enstaka CSS‑fil, skript eller bild? Du är inte ensam. I många automationsscenario—tänk SEO‑granskningar eller innehållsövervakning—är vi bara intresserade av en sidas metadata, inte dess fullständiga visuella rendering.  
@@ -235,17 +231,10 @@ Redo att integrera detta i en större crawler? Lägg till en trådpott, mata in 
 
 ![Skärmbild som visar konsolutdata för extrahering av sidtitel med Aspose.HTML sandbox](extract-page-title.png "extrahera sidtitel med Aspose.HTML sandbox")
 
-
 ## Vad du bör lära dig härnäst
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Ladda HTML‑dokument från URL i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Hantera dokumentladdningshändelser i Aspose.HTML för Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Skapa sandbox för HTML i Java – Steg‑för‑steg‑guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

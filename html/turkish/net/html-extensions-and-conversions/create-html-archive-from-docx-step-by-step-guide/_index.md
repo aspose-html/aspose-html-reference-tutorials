@@ -22,10 +22,6 @@ title: DOCX'ten HTML arşivi oluşturma – Adım adım rehber
 url: /tr/net/html-extensions-and-conversions/create-html-archive-from-docx-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'ten HTML arşivi oluşturma – Tam C# Öğreticisi
 
 Hiç **DOCX'ten HTML arşivi oluşturma** ihtiyacı duydunuz mu ama ortaya çıkan dosyaları tek bir paket içinde nasıl birleştireceğinizi bilmiyor muydunuz? Tek başınıza değilsiniz. İster bir web önizleme özelliği geliştiriyor olun, ister belgeleri çevrim dışı kullanım için dışa aktarıyor olun, bir Word dosyasını kendi içinde barındıran bir HTML ZIP'ine dönüştürmek yaygın bir gereksinimdir.  
@@ -185,8 +181,6 @@ styles.css   (auto‑generated stylesheet)
 
 ---
 
-![DOCX'ten HTML arşivi oluşturma ve bir Word belgesinden ZIP dosyası üretme akış diyagramı](https://example.com/diagram-create-html-archive-from-docx.png "DOCX'ten HTML arşivi oluşturma akış diyagramı")
-
 *Resim alt metni: "DOCX'ten HTML arşivi oluşturma ve bir Word belgesinden ZIP dosyası üretme sürecini gösteren diyagram."*
 
 ---
@@ -198,8 +192,3 @@ Aspose.Words ile C# içinde **DOCX'ten HTML arşivi oluşturma** ve **bir Word b
 Şimdi bu kod parçacığını daha büyük uygulamalara—web API'lerine, arka plan servislerine ya da masaüstü araçlarına—entegre edebilirsiniz. Sonraki adımda özel CSS denemeleri, font gömme veya daha zengin entegrasyonlar için bir JSON manifest eklemeyi deneyin.  
 
 Herhangi bir sorunla karşılaşırsanız ya da geliştirme fikirleriniz varsa aşağıya yorum bırakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

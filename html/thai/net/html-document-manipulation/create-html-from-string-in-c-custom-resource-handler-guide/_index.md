@@ -22,10 +22,6 @@ title: สร้าง HTML จากสตริงใน C# – คู่ม�
 url: /th/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTML จากสตริงใน C# – คู่มือตัวจัดการทรัพยากรแบบกำหนดเอง
 
 เคยต้องการ **create html from string** ในแอป .NET แต่ไม่แน่ใจว่าจะจับผลลัพธ์โดยไม่ต้องเขียนไฟล์ชั่วคราวหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์อัตโนมัติคุณอาจต้องการ **convert html to string**, ส่งต่อโดยตรงไปยังบัฟเฟอร์หน่วยความจำ, และอาจ **output html console** เพื่อการดีบัก  
@@ -41,8 +37,6 @@ url: /th/net/html-document-manipulation/create-html-from-string-in-c-custom-reso
 - วิธีรวดเร็วในการ **output html console** เพื่อการตรวจสอบอย่างเร็ว  
 
 ไม่มีบริการภายนอก, ไม่มีการอ่าน/เขียนไฟล์, เพียงโค้ด C# แท้ที่คุณสามารถใส่ลงในโปรเจกต์คอนโซลหรือ ASP.NET ใดก็ได้  
-
-![Create HTML from string example](https://example.com/create-html-from-string.png "ตัวอย่างการสร้าง HTML จากสตริง")
 
 *ข้อความแทนภาพ: ตัวอย่างการสร้าง HTML จากสตริงแสดงโค้ดสแนปช็อตและผลลัพธ์คอนโซล*  
 
@@ -234,8 +228,3 @@ class Program
 ลองใช้ในไมโครเซอร์วิสต่อไปของคุณ, การทดสอบหน่วย, หรือสคริปต์เร็ว ๆ นี้ รูปแบบนี้สามารถขยายได้, มีประสิทธิภาพ, และทำให้โค้ดของคุณเป็นระเบียบ  
 
 หากคุณเจออุปสรรคหรือมีไอเดียสำหรับการขยาย, แสดงความคิดเห็นด้านล่างได้เลย. Happy coding!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Crea documento da HTML – Guida completa per esportare HTML con immagini
 url: /it/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea documento da HTML – Tutorial completo
 
 Hai mai avuto bisogno di **creare documento da HTML** ma non eri sicuro di come mantenere le immagini insieme? Non sei solo. In molti scenari web‑to‑document le immagini vanno perse, lasciando una pagina rotta che non assomiglia per niente all'originale.  
@@ -304,8 +300,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come comprimere HTML in C# – Salva HTML in Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Salva HTML come ZIP – Tutorial completo C#](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

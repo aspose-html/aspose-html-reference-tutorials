@@ -49,10 +49,6 @@ title: วิธีใช้ Aspose เพื่อสตรีม HTML ไป�
 url: /th/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose เพื่อสตรีม HTML ไปยังไฟล์ใน Python
 
 หากคุณต้องการ **วิธีใช้ aspose** สำหรับจัดการไฟล์ HTML ขนาดใหญ่ การสตรีมผลลัพธ์เป็นวิธีที่ประหยัดหน่วยความจำที่สุด ในบทแนะนำนี้คุณจะได้เห็นวิธีสตรีม HTML ไปยังไฟล์, แปลงการสตรีม HTML ให้เป็นเอกสารที่บันทึกไว้, และหลีกเลี่ยงการโหลด markup ทั้งหมดเข้าสู่ RAM
@@ -89,7 +85,7 @@ url: /th/python/general/how-to-use-aspose-to-stream-html-to-a-file-in-python/
 รันคำสั่งต่อไปนี้ในเทอร์มินัลของคุณ:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 แพ็กเกจนี้ประกอบด้วยคลาส `HTMLDocument` และ `SaveOptions` ที่คุณต้องการ หลังจากติดตั้งเสร็จ คุณสามารถตรวจสอบเวอร์ชันได้ด้วย:
@@ -196,8 +192,3 @@ Streaming complete: YOUR_DIRECTORY/input.html → YOUR_DIRECTORY/output.html
 - [How to Enable Streaming in Aspose HTML for Python – Complete Guide](/html/english/python/general/how-to-enable-streaming-in-aspose-html-for-python-complete-g/)
 - [How to Use SaveOptions in Aspose.HTML (Python)](/html/english/python/general/how-to-use-saveoptions-in-aspose-html-python/)
 - [how to load license in Aspose.HTML Python – Complete Step‑by‑Step Guide](/html/english/python/general/how-to-load-license-in-aspose-html-python-complete-step-by-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: แปลงเอกสาร Word เป็น PNG – คู่มื�
 url: /th/net/generate-jpg-and-png-images/convert-word-document-to-png-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเอกสาร Word เป็น PNG – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **convert Word document to PNG** แต่ไม่แน่ใจว่าจะเลือกไลบรารีหรือการตั้งค่าใด? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติกระดาษทำงานคุณอาจต้องการภาพราสเตอร์ของไฟล์ `.docx` — อาจใช้สำหรับแสดงตัวอย่างภาพย่อ, ฝังในอีเมล, หรือการตรวจสอบภาพอย่างรวดเร็ว ข่าวดีคือด้วยไม่กี่บรรทัดของ C# คุณก็สามารถ **save Word document as PNG** ได้โดยไม่ต้องทำอะไรด้วยมือ
@@ -225,8 +221,3 @@ YOUR_DIRECTORY/page_3_antialiased.png
 - [แปลง docx เป็น png – สร้างไฟล์ zip c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [วิธีเปิดใช้งาน Antialiasing เมื่อแปลง DOCX เป็น PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [วิธีใช้ Aspose เพื่อเรนเดอร์ HTML เป็น PNG – คู่มือขั้นตอนโดยละเอียด](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

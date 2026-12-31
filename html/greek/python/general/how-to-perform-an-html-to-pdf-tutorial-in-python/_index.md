@@ -49,10 +49,6 @@ title: Πώς να εκτελέσετε έναν οδηγό html σε pdf με P
 url: /el/python/general/how-to-perform-an-html-to-pdf-tutorial-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να πραγματοποιήσετε ένα tutorial html σε pdf σε Python
 
 Αν χρειάζεστε ένα **html to pdf tutorial**, αυτός ο οδηγός σας δείχνει πώς να **αποθηκεύσετε html ως pdf**, **μετατρέψετε html σε pdf**, και **εξάγετε html σε pdf** χρησιμοποιώντας Python. Θα μάθετε επίσης πώς να διαμορφώσετε τις επιλογές **resource handling pdf** ώστε η μετατροπή να παραμένει γρήγορη και αξιόπιστη.
@@ -227,8 +223,3 @@ if __name__ == "__main__":
 - [Μετατροπή HTML σε PDF σε Java – Ορισμός μεγέθους σελίδας PDF, ανάλυσης και αποθήκευση HTML](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
 - [HTML σε PDF Tutorial: Μετατροπή ιστοσελίδων σε PDF με Java](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-web-pages-to-pdf-with-java/)
 - [html to pdf tutorial: Μετατροπή HTML σε PDF σε Java με μία γραμμή](/html/english/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-in-one-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

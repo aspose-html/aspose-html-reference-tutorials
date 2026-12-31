@@ -63,10 +63,6 @@ title: Python에서 대용량 HTML 문서를 로드하기 위한 리소스 처�
 url: /ko/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대용량 HTML 문서를 Python에서 로드하기 위한 리소스 처리 옵션 생성 방법
 
 대용량 HTML 파일에 대한 **리소스 처리 옵션을 생성**해야 하는 경우, 이 튜토리얼에서 정확한 방법을 알려드립니다. 큰 HTML 문서를 로드하면 메모리를 빠르게 소모하거나 재귀 제한에 걸릴 수 있지만, 올바른 옵션을 구성하면 프로세스를 안정적이고 성능 있게 유지할 수 있습니다.
@@ -78,7 +74,7 @@ url: /ko/python/general/how-to-create-resource-handling-options-for-loading-larg
 시작하기 전에 다음이 준비되어 있는지 확인하세요.
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
-* `pip install aspose-html` 명령으로 Aspose.HTML for Python 라이브러리(`aspose-html`)를 설치합니다.
+* `pip install aspose-html-net` 명령으로 Aspose.HTML for Python 라이브러리(`aspose-html`)를 설치합니다.
 * 이미지, CSS, iframe 등 중첩 리소스를 포함하고 있는 충분히 큰 HTML 파일(예: `bigpage.html`)이 필요합니다.
 
 위 항목 중 누락된 것이 있다면 먼저 설치하세요. 아래 단계는 환경이 준비되었다는 전제하에 진행됩니다.
@@ -259,8 +255,3 @@ with FileStream(document_path, FileStream.READ) as stream:
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Create HTML Document with Aspose.HTML – Step‑by‑Step Guide](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML képre konvertálás útmutató – HTML renderelése PNG-be C#-ban
 url: /hu/net/generate-jpg-and-png-images/html-to-image-tutorial-render-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML‑kép oktató – HTML renderelése PNG‑ként C#‑ban
 
 Valaha is elgondolkodtál azon, hogyan lehet egy HTML‑darabot éles PNG‑fájllá alakítani böngésző megnyitása nélkül? Nem vagy egyedül. Ebben a **html to image tutorial** lépésről lépésre végigvezetünk a **render html to png**, **save html as image**, és még a **save bitmap as png** folyamatokon, az Aspose.HTML könyvtár használatával C#‑ban.  
@@ -135,10 +131,6 @@ using (Bitmap bitmapImage = document.RenderToBitmap(renderingOptions))
 
 A program futtatása után (`dotnet run`) egy **hello.png** nevű fájlt kell látnod a projekt mappájában. Megnyitva egy fehér vászon látható, amelyen egy nagy „Hello, world!” felirat jelenik meg Arial 24 pt betűtípussal.
 
-![Diagram, amely bemutatja a HTML‑kép átalakítási folyamatot](https://example.com/diagram.png "HTML‑kép átalakítási folyamat"){: alt="Diagram, amely bemutatja a HTML‑kép átalakítási folyamatot"}
-
-*(A kép alt szövege tartalmazza az elsődleges kulcsszót a SEO‑hoz.)*
-
 ## 5. lépés: Kimenet ellenőrzése és gyakori szélsőséges esetek kezelése
 
 ### Gyors ellenőrzés
@@ -246,8 +238,3 @@ A következő lépéseket érdemes felfedezni:
 - **Haladó stílusozás** – külső CSS, SVG grafikák vagy akár JavaScript‑vezérelt animációk beépítése (az Aspose korlátozott szkriptelést támogat).  
 
 Nyugodtan módosítsd az `ImageRenderingOptions`‑t a projekted igényei szerint, és ne habozz kommentet írni, ha elakadsz. Boldog kódolást, és élvezd a HTML‑kép konvertálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

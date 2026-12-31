@@ -74,10 +74,6 @@ title: كيفية عرض HTML في C# – دليل خطوة بخطوة
 url: /ar/net/generate-jpg-and-png-images/how-to-render-html-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية عرض html في C# – دليل خطوة بخطوة
 
 هل تساءلت يوماً **كيفية عرض html** في تطبيق .NET دون الحاجة إلى محرك متصفح كامل؟ لست وحدك. سواء كنت تبني مولّدًا للصور المصغرة، أو معاينة بريد إلكتروني، أو تحتاج فقط إلى لقطة سريعة لصفحة ويب، فإن إتقان هذه التقنية يمكن أن يوفر لك ساعات من العمل.
@@ -279,8 +275,3 @@ class Program
 - [كيفية حفظ HTML في C# – دليل كامل باستخدام معالج موارد مخصص](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [كيفية عرض HTML كـ PNG – دليل C# كامل](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [كيفية عرض HTML إلى PNG باستخدام Aspose – دليل كامل](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

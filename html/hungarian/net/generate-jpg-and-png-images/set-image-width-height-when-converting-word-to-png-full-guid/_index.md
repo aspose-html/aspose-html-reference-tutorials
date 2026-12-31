@@ -53,10 +53,6 @@ title: Kép szélességének és magasságának beállítása Wordből PNG-re ko
 url: /hu/net/generate-jpg-and-png-images/set-image-width-height-when-converting-word-to-png-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a kép szélességét és magasságát a Word PNG‑re konvertálásakor – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **állítsd be a kép szélességét és magasságát** miközben **Word‑t PNG‑re konvertálsz**? Nem vagy egyedül. Sok fejlesztő akad el, amikor az alapértelmezett export elmosódott képet vagy helytelen méreteket ad, és órákat tölt el egy valóban működő megoldás keresésével.
@@ -255,8 +251,3 @@ namespace WordToPngDemo
 - [How to Enable Antialiasing When Converting DOCX to PNG/JPG](/html/english/net/generate-jpg-and-png-images/how-to-enable-antialiasing-when-converting-docx-to-png-jpg/)
 - [convert docx to png – create zip archive c# tutorial](/html/english/net/generate-jpg-and-png-images/convert-docx-to-png-create-zip-archive-c-tutorial/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

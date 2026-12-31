@@ -24,10 +24,6 @@ title: 모바일 뷰포트로 HTML에서 PDF 생성 – 완전한 Java 가이드
 url: /ko/java/conversion-html-to-other-formats/create-pdf-from-html-with-mobile-viewport-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 PDF 만들기 (모바일 뷰포트) – 완전한 Java 가이드
 
 작은 휴대폰 화면에서 출력이 데스크톱 페이지처럼 보였던 적이 있나요? **HTML에서 PDF 만들기**가 필요했지만 말이죠. 반응형 웹사이트를 PDF로 변환할 때 기본 뷰포트가 모바일 브레이크포인트를 무시해 답답한 결과물이 나오는 경우가 많습니다.  
@@ -239,8 +235,3 @@ A: 가능합니다. 변환 전에 `PdfSaveOptions.setDpi(300)`을 호출하면 �
 행복한 코딩 되시고, PDF가 종이 위에서도 휴대폰 화면처럼 선명하게 보이길 바랍니다! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

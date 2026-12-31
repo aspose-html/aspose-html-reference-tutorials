@@ -24,10 +24,6 @@ title: Agregar un elemento hijo al cuerpo en Java – Tutorial completo de Aspos
 url: /es/java/editing-html-documents/append-child-to-body-in-java-full-aspose-html-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # append child to body en Java – Guía completa de Aspose.HTML
 
 ¿Alguna vez necesitaste **append child to body** de un archivo HTML mientras trabajas en Java, pero no sabías por dónde empezar? No estás solo. Muchos desarrolladores se encuentran con el mismo problema cuando quieren **add paragraph to html** sobre la marcha, especialmente al trabajar con plantillas de correo electrónico o páginas web dinámicas.
@@ -142,8 +138,6 @@ And `modified.html` now looks like this (excerpt):
 
 Observa el nuevo `<p>` justo antes de la etiqueta de cierre `</body>` – ese es el efecto **append child to body** que nos propusimos lograr.
 
-![Diagram showing a paragraph node being appended to the body element – append child to body](https://example.com/append-child-body.png "append child to body example")
-
 *Texto alternativo de la imagen: **append child to body** ilustración*
 
 ## Common Questions & Gotchas
@@ -188,8 +182,3 @@ Comenzamos con un archivo HTML sencillo, **append child to body** creando un ele
 Si has seguido el tutorial, ahora tienes una base sólida para la generación dinámica de HTML en Java. Siéntete libre de ajustar el ejemplo, combinarlo con otras bibliotecas o integrarlo en un servicio web más grande. El cielo es el límite.
 
 ¡Feliz codificación, y que tus manipulaciones del DOM siempre sean fluidas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

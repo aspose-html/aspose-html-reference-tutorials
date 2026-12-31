@@ -81,10 +81,6 @@ url: /es/java/saving-html-documents/save-html-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un documento HTML en Aspose.HTML para Java
 
 ## Introducción
@@ -215,19 +211,12 @@ Ahora dominas **how to save html** usando Aspose.HTML para Java. Siguiendo los p
 
 ---
 
-**Last Updated:** 2026-07-09  
-**Tested With:** Aspose.HTML for Java 23.12  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Última actualización:** 2026-07-09  
+**Probado con:** Aspose.HTML for Java 23.12  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 
 - [Crear documentos HTML vacíos en Aspose.HTML para Java](/html/java/creating-managing-html-documents/create-empty-html-documents/)
 - [Crear documentos HTML a partir de una cadena en Aspose.HTML para Java](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Cargar documentos HTML desde URL en Aspose.HTML para Java](/html/java/creating-managing-html-documents/load-html-documents-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

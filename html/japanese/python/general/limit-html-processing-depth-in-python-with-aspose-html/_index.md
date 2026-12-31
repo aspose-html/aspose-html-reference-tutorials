@@ -52,10 +52,6 @@ title: PythonでAspose.HTMLを使用してHTML処理の深さを制限する
 url: /ja/python/general/limit-html-processing-depth-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでAspose.HTMLを使用したHTML処理深度の制限
 
 Pythonで**HTML処理の深度を制限**する必要がある場合、Aspose.HTMLは簡単な方法を提供します。CSS と JavaScript の処理深度を制御することで、深くネストされたリソースチェーンが過剰なメモリを消費するのを防げます。これは大規模なページやサーバー側のバッチジョブにとって重要です。
@@ -78,7 +74,7 @@ Pythonで**HTML処理の深度を制限**する必要がある場合、Aspose.HT
 このライブラリは PyPI 経由で配布されています。ターミナルで以下のコマンドを実行してください。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 インストール時に現在のプラットフォーム用のコアネイティブバイナリが取得されるため、追加のシステムパッケージは不要です。
@@ -190,8 +186,3 @@ Happy coding, and keep your HTML pipelines lean!
 - [Aspose.HTML を使用した .NET のメモリストリームプロバイダー](/html/english/net/advanced-features/memory-stream-provider/)
 - [Aspose を使用して HTML を PNG にレンダリングする方法 – ステップバイステップガイド](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [Aspose.HTML で HTML を PDF に変換する – 完全ステップバイステップガイド](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

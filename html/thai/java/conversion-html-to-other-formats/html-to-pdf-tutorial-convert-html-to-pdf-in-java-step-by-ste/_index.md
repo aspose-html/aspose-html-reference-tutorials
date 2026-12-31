@@ -44,10 +44,6 @@ title: บทแนะนำ html ไป pdf – แปลง HTML เป็น 
 url: /th/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html-to-pdf-in-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # html to pdf tutorial – Convert HTML to PDF in Java
 
 เคยสงสัยไหมว่าจะเปลี่ยน html เป็น pdf อย่างไรโดยไม่ต้องต่อสู้กับเครื่องมือบรรทัดคำสั่งหรือการดัดแปลงเบราว์เซอร์? คุณไม่ได้เป็นคนเดียว ใน **html to pdf tutorial** นี้เราจะสาธิตวิธีที่สะอาดและเป็นโปรแกรมเมติกเพื่อแปลงไฟล์ HTML ใด ๆ ให้เป็น PDF ที่จัดรูปแบบอย่างดีโดยใช้ Aspose.HTML for Java
@@ -75,8 +71,6 @@ url: /th/java/conversion-html-to-other-formats/html-to-pdf-tutorial-convert-html
 * ไฟล์ HTML ง่าย ๆ ที่คุณต้องการแปลง (เราจะเรียกมันว่า `sample.html`)  
 
 เท่านี้แค่นั้น ไม่ต้อง Docker, ไม่ต้อง Chrome แบบ headless, ไม่ต้องการ PDF‑box gymnastics
-
-![Screenshot of the generated PDF from the html to pdf tutorial](https://example.com/assets/html-to-pdf-result.png "html to pdf tutorial result preview")
 
 ## Step 1 – Add Aspose.HTML to Your Project
 
@@ -273,18 +267,12 @@ import com.aspose.html.saving.HtmlLoadOptions;
  *   • generate pdf from html
  *   • programmatically create pdf with custom options
  */
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert HTML to PDF Java – Configuring Environment in Aspose.HTML](/html/english/java/configuring-environment/)
 - [How to Convert HTML to PDF Java - Set Page Margins with Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [How to Convert EPUB to PDF with Java – Using Aspose.HTML](/html/english/java/conversion-epub-to-image-and-pdf/convert-epub-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

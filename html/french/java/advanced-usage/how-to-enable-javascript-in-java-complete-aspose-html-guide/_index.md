@@ -51,10 +51,6 @@ title: Exécuter JavaScript dans Java avec Aspose.HTML – guide complet
 url: /fr/java/advanced-usage/how-to-enable-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter du JavaScript en Java avec le guide complet Aspose.HTML
 
 Si vous devez **exécuter du JavaScript en Java** lors du traitement de HTML sur le serveur, Aspose.HTML vous fournit un moteur léger qui exécute les scripts sans lancer de navigateur complet. Dans ce tutoriel, vous apprendrez comment charger un fichier HTML, activer le moteur de script, puis lire la valeur calculée d’un élément par son ID. À la fin, vous serez capable d’**exécuter du JavaScript en Java**, d’**lire un élément par ID** et de **récupérer le texte interne d’un élément** en quelques lignes de code.
@@ -234,10 +230,3 @@ java -cp ".:aspose-html-<version>.jar" JsEngineDemo
 - [Activer l’exécution de script en Java – Guide complet Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Comment activer JavaScript en Aspose Html – Charger HTML et obtenir le texte](/html/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
 - [Comment sandboxer JavaScript – Guide complet Aspose Html](/html/java/advanced-usage/how-to-sandbox-javascript-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: HTML opslaan naar ZIP met Aspose.HTML – volledige gids
 url: /nl/net/html-extensions-and-conversions/save-html-to-zip-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML opslaan naar ZIP met Aspose.HTML – volledige gids
 
 Als je snel **HTML naar ZIP** wilt **opslaan**, laat deze tutorial precies zien hoe je dat doet met Aspose.HTML voor .NET. Aan het einde van de eerste twee zinnen begrijp je hoe een **custom resource handler** je in staat stelt te bepalen waar elke bron terechtkomt, waardoor je **HTML naar ZIP kunt converteren**, **HTML als ZIP kunt opslaan**, of **ZIP vanuit HTML kunt maken** met slechts een paar regels code.
@@ -251,8 +247,6 @@ Nu bevat het archief ook `README.txt`, wat laat zien hoe je **create zip from ht
 
 Hieronder staat een één‑bestand console‑programma dat je kunt kopiëren, plakken en uitvoeren. Het bevat alle onderdelen die hierboven zijn besproken.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -260,8 +254,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe HTML op te slaan in C# – Complete gids met een aangepaste resource handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Hoe HTML te zippen in C# – HTML opslaan naar Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [HTML opslaan als ZIP – Complete C# tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

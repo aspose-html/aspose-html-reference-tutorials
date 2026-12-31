@@ -25,10 +25,6 @@ title: Menghasilkan Output HTML dengan Aspose.HTML – Panduan Lengkap C#
 url: /id/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan Output HTML dengan Aspose.HTML – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **menghasilkan output HTML** dari sebuah templat tanpa menyentuh sistem file? Anda tidak sendirian. Dalam banyak skenario sisi‑server Anda memerlukan HTML sebagai aliran—mungkin untuk meng‑zip‑nya, mengirimnya lewat HTTP, atau menyematkannya dalam dokumen lain.  
@@ -240,8 +236,3 @@ Langkah selanjutnya dapat meliputi:
 * **Streaming hasil ke endpoint ASP.NET Core** untuk konversi PDF secara langsung.  
 
 Cobalah, dan Anda akan segera melihat betapa fleksibelnya mesin rendering Aspose.HTML. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

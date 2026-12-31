@@ -33,10 +33,6 @@ title: Python을 사용하여 HTML 파일의 제목을 변경하는 방법
 url: /ko/python/general/how-to-change-title-in-an-html-file-using-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 HTML 파일의 제목을 변경하는 방법
 
 HTML 문서의 **제목을 변경하는 방법**을 프로그래밍으로 처리해야 할 때, Python을 사용하면 작업이 간단합니다. 이 튜토리얼에서는 HTML 파일을 읽고, `<title>` 요소를 업데이트한 뒤, 수정된 HTML을 디스크에 저장하는 과정을 명확하고 실행 가능한 코드와 함께 보여줍니다.
@@ -255,8 +251,3 @@ python change_title.py
 - [How to Save HTML with Aspose.Html – Complete C# Guide](/html/english/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [How to Render HTML to PNG – Complete Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: JavaでHTMLをPDFに変換 – フルサンドボックスガイド
 url: /ja/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-full-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでHTMLをPDFに変換 – フルサンドボックスガイド
 
 Ever needed to **convert HTML to PDF** in Java but weren’t sure which library would give you the right balance of speed and fidelity? You’re not alone. Many developers wrestle with rendering quirks, DPI settings, and the ever‑mysterious user‑agent string when they try to **generate PDF from HTML**.  
@@ -161,7 +157,7 @@ Running the conversion again may produce a simplified layout (Googlebot often re
 
 1. **Compile** the class with your preferred build tool. For Maven, add the Aspose.HTML dependency:
 
-   ```xml
+```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-html</artifactId>
@@ -217,8 +213,3 @@ Take the code, adapt the paths, and start converting your own web pages today. N
 Feel free to drop a comment if you hit any snags, or share how you customized the user‑agent for SEO‑focused PDF generation. Happy coding!
 
 問題があれば遠慮なくコメントを残してください。また、SEO 重視の PDF 生成のために user‑agent をどのようにカスタマイズしたかを共有してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

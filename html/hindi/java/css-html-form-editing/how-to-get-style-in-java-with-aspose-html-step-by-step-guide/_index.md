@@ -24,10 +24,6 @@ title: Java में Aspose.HTML के साथ स्टाइल कैस�
 url: /hi/java/css-html-form-editing/how-to-get-style-in-java-with-aspose-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.HTML के साथ स्टाइल कैसे प्राप्त करें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आप कभी सोचते थे **स्टाइल कैसे प्राप्त करें** DOM एलिमेंट से जब आप सर्वर साइड पर HTML को पार्स कर रहे हों? शायद आप बटन का रंग पढ़ना चाहते हैं ताकि ब्रांडिंग स्पेसिफिकेशन से मेल खाए, या आपको PDF रेंडरिंग पाइपलाइन के लिए सटीक फ़ॉन्ट साइज चाहिए। संक्षेप में, आपको एक भरोसेमंद तरीका चाहिए जिससे आप **बैकग्राउंड कलर निकाल सकें** और **फ़ॉन्ट साइज निकाल सकें** ऐसी पेज से जो कई बाहरी फ़ाइलों से CSS लेता है।  
@@ -178,8 +174,3 @@ Button font size: 14px
 अन्य CSS प्रॉपर्टीज़, मीडिया क्वेरीज़, या डायनामिक HTML स्ट्रिंग्स (`new HTMLDocument("<html>…</html>")`) के साथ प्रयोग करने में संकोच न करें। वही पैटर्न लागू होता है: load → wait → select → compute → extract।
 
 क्या आपके पास किसी विशेष किनारे के केस के बारे में प्रश्न हैं या आप देखना चाहते हैं कि CSS वेरिएबल्स को कैसे हैंडल किया जाए? नीचे कमेंट करें, मैं खुशी‑खुशी और गहराई में जाऊँगा। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

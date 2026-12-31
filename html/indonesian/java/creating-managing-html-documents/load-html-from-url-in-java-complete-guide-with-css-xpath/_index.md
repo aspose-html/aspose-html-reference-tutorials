@@ -48,10 +48,6 @@ title: Muat HTML dari URL di Java – Panduan Lengkap dengan CSS & XPath
 url: /id/java/creating-managing-html-documents/load-html-from-url-in-java-complete-guide-with-css-xpath/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat HTML dari URL di Java – Panduan Lengkap dengan CSS & XPath
 
 Pernahkah Anda perlu **memuat HTML dari URL** dalam aplikasi Java dan mengambil tautan‑tautan tertentu tanpa menulis perayap web yang lengkap? Anda tidak sendirian. Baik Anda sedang membangun pengelola unduhan, agregator konten, atau sekadar penasaran dengan halaman‑halaman yang Anda kunjungi, kemampuan untuk mengambil sebuah halaman, **menelusuri HTML dengan CSS**, dan kemudian **menghitung node XPath** adalah keterampilan yang sangat berguna.
@@ -291,17 +287,10 @@ Kami baru saja mendemonstrasikan cara **memuat HTML dari URL** di Java, kemudian
 
 Silakan sesuaikan selector‑selectornya
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik‑topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

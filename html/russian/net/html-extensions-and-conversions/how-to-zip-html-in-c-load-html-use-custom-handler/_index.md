@@ -27,13 +27,6 @@ title: Как заархивировать HTML в C# – загрузить HTM
 url: /ru/net/html-extensions-and-conversions/how-to-zip-html-in-c-load-html-use-custom-handler/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заархивировать HTML в C# – Полное пошаговое руководство
 
 Когда‑нибудь задумывались **как заархивировать HTML**, при этом иметь возможность редактировать исходный файл и даже отобразить его как изображение? Возможно, вы создаёте инструмент отчётности, которому нужно упаковать веб‑страницу вместе с её ресурсами, или просто хотите доставить статический сайт в виде одного архива. В любом случае, вы попали в нужное место.
@@ -248,10 +241,3 @@ class Program
 Дальнейшие шаги? Попробуйте упаковать несколько страниц в один архив или генерировать PDF вместо PNG, используя возможности библиотеки по рендерингу PDF. Можно также добавить шифрование ZIP или манифест‑файл для версионирования.
 
 Счастливого кодинга и наслаждайтесь простотой объединения веб‑контента с помощью C#! 
-
-![Диаграмма, показывающая поток от загрузки HTML, применения пользовательского обработчика, архивирования и рендеринга в PNG](https://example.com/placeholder.png "how to zip html example diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

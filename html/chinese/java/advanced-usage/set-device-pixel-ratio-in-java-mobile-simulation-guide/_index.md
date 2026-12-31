@@ -20,10 +20,6 @@ title: 在 Java 中设置设备像素比 — 移动模拟指南
 url: /zh/java/advanced-usage/set-device-pixel-ratio-in-java-mobile-simulation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置设备像素比 – 移动模拟指南
 
 是否曾需要在 Java 中 **设置设备像素比** 来查看页面在视网膜屏手机上的显示效果？你并不是唯一的需求者。使用 Aspose.HTML，你可以创建一个沙箱，**设置自定义 User‑Agent**，甚至 **获取元素背景** 颜色——全部在 IDE 中完成，无需离开。
@@ -130,8 +126,6 @@ Header background: rgb(255, 255, 255)
 
 ## 可视化概览
 
-![展示 set device pixel ratio、custom user agent 与 viewport 在 Aspose.HTML 沙箱中如何组合以模拟移动设备的示意图](https://example.com/images/sandbox-diagram.png)
-
 *图片的 alt 文本包含主要关键词，有助于搜索爬虫和屏幕阅读器。*
 
 ## 常见坑点及规避方法
@@ -156,8 +150,3 @@ Header background: rgb(255, 255, 255)
 随意调整视口尺寸、尝试不同 URL，或实验其他 CSS 属性如 `font-size`、`margin`。相同的模式适用于任何需要检查的元素，使其成为你网页测试工具箱中多功能的利器。
 
 如果本指南对你有帮助，请与同事分享或在 GitHub 上为 Aspose.HTML 项目点星。祝编码愉快，愿你的像素完美测试始终通过！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

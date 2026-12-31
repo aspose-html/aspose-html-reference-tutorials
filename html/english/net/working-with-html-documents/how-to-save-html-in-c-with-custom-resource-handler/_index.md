@@ -23,10 +23,6 @@ title: How to Save HTML in C# with Custom Resource Handler
 url: /net/working-with-html-documents/how-to-save-html-in-c-with-custom-resource-handler/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save HTML in C# with Custom Resource Handler
 
 Ever wondered **how to save html** directly from a string without touching the disk first? You're not alone—many developers hit this snag when they need to generate reports on the fly or stream content to a browser. The good news is that Aspose.HTML makes the whole process a piece of cake, and you can even plug in your own storage logic with a custom resource handler.
@@ -234,8 +230,3 @@ Open `result.html` in any browser and you’ll see “Hello, Aspose!” rendered
 
 - **Can I change the encoding?**  
   Yes—set `saveOptions.Encoding = Encoding.UTF8` (or any other)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

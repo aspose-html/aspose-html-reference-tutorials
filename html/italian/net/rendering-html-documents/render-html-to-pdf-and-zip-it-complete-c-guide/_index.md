@@ -25,10 +25,6 @@ title: Converti HTML in PDF e comprimilo – Guida completa a C#
 url: /it/net/rendering-html-documents/render-html-to-pdf-and-zip-it-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML in PDF e Zip – Guida Completa C#
 
 Ti è mai capitato di **render HTML to PDF** al volo e poi inviare il file a un client come un unico archivio? Forse stai creando un servizio di reporting che recupera una pagina web live, la trasforma in PDF e memorizza il risultato in un zip per un facile download. In questo tutorial ti guideremo passo passo—renderizzare una pagina web remota in PDF, poi **comprimere il PDF in un zip** senza mai toccare il disco.
@@ -227,8 +223,3 @@ Se esegui il programma e lo zip è vuoto, verifica che l'URL sia raggiungibile e
 ## Conclusione
 
 Ti abbiamo appena mostrato come **render HTML to PDF**, **convert URL to PDF**, **generate PDF from website**, e infine **zip PDF file**—tutto in un flusso di lavoro pulito e in‑memoria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

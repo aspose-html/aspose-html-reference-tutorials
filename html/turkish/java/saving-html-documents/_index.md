@@ -7,10 +7,6 @@ weight: 30
 url: /tr/java/saving-html-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML for Java'da HTML Belgelerini Kaydetme
 
 ## giriiş
@@ -58,9 +54,3 @@ Bu adım adım kılavuzla, kod örnekleri ve pratik ipuçlarıyla birlikte Aspos
 Aspose.HTML for Java kullanarak bir web sayfasını MHTML formatında kaydetmeyi adım adım öğrenin.
 ### [Oluşturulan HTML Sonucunu Kaydet – Tam Şablon İşleme Kılavuzu](./save-generated-html-result-full-template-processing-guide/)
 Java için Aspose.HTML kullanarak tam şablon işleme ile oluşturulan HTML sonucunu kaydetmeyi öğrenin.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

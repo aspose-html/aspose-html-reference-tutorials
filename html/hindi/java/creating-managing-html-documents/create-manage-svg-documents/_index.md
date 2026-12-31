@@ -16,10 +16,6 @@ url: /hi/java/creating-managing-html-documents/create-manage-svg-documents/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG दस्तावेज़ कैसे बनाएं Aspose.HTML for Java के साथ
 
 Scalable Vector Graphics (SVG) आपको स्पष्ट, रिज़ॉल्यूशन‑स्वतंत्र ग्राफ़िक्स प्रदान करता है जो किसी भी डिवाइस पर स्केल होते हैं। इस ट्यूटोरियल में आप सीखेंगे **कैसे SVG** इमेजेज़ को प्रोग्रामेटिकली Aspose.HTML for Java का उपयोग करके बनाना, SVG भरने का रंग सेट करना, डायनामिक रूप से आकार बनाना, और अंत में SVG दस्तावेज़ को फ़ाइल के रूप में निर्यात करना। चाहे आप रिपोर्टिंग टूल, चार्टिंग लाइब्रेरी बना रहे हों, या तुरंत वेक्टर ग्राफ़िक्स की आवश्यकता हो, यह गाइड आपको हर कदम दिखाता है।
@@ -130,13 +126,6 @@ SVG का अर्थ Scalable Vector Graphics है, जो XML‑आधा�
 ### मैं Aspose.HTML के लिए समर्थन कैसे प्राप्त कर सकता हूँ?
 आप समर्थन [Aspose forum](https://forum.aspose.com/c/html/29) में पा सकते हैं।
 
-**Last Updated:** 2026-04-12  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-04-12  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.12  
+**लेखक:** Aspose  

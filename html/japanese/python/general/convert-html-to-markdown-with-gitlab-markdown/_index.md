@@ -33,10 +33,6 @@ title: GitLab MarkdownでHTMLをMarkdownに変換
 url: /ja/python/general/convert-html-to-markdown-with-gitlab-markdown/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – 完全チュートリアル
 
 HTML を **markdown に変換** したいと思ったことはありますか、でもどのライブラリが GitLab 風の構文に対応しているか分からなかったことはありませんか？ あなたは一人ではありません。多くのプロジェクトでは、markdown の出力が GitLab の独特な仕様—テーブル、タスク一覧、フェンス付きコードブロック—に合わせる必要があります。標準的な CommonMark とは少し挙動が異なります。  
@@ -57,7 +53,7 @@ HTML を **markdown に変換** したいと思ったことはありますか、
 まずは PyPI からパッケージを取得します：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv venv`) を使用して依存関係を分離しましょう。後々のトラブルを大幅に減らせます。
@@ -127,7 +123,7 @@ options.bullet_list_marker = "*"      # use * instead of -
 #!/usr/bin/env python3
 """
 Convert HTML to Markdown with GitLab flavored markdown support.
-Requires: aspose-html (pip install aspose-html)
+Requires: aspose-html (pip install aspose-html-net)
 """
 
 import sys
@@ -197,8 +193,3 @@ open preview.html   # macOS; use your OS’s default browser command
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

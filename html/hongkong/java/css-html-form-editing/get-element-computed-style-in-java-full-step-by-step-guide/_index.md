@@ -20,10 +20,6 @@ title: 在 Java 中取得元素的計算樣式 – 完整逐步指南
 url: /zh-hant/java/css-html-form-editing/get-element-computed-style-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中取得元素計算樣式 – 完整逐步指南
 
 是否曾需要在 Java 中 **取得元素計算樣式**，卻不確定該使用哪個 API？你並非唯一遇到此問題的人——許多開發者在從瀏覽器端腳本轉向伺服器端處理時，都會碰到這道牆。好消息是，使用 Aspose.HTML 你可以載入 HTML 檔案、依類別選取元素，並抽取任何 CSS 屬性——包括難以取得的背景顏色——全部在 Java 中完成。
@@ -219,8 +215,3 @@ if (highlightedDiv == null) {
 接下來的步驟？試著將範例擴展為遍歷所有具有特定類別的元素，或將抽取的樣式寫入 JSON 檔以供後續分析。你也可以結合 Aspose.PDF 產生包含計算顏色的報告——這對自動化 UI 測試流水線相當理想。
 
 還有其他問題嗎？留下評論，或參考 Aspose 官方文件深入了解 DOM API。祝開發順利，盡情體驗伺服器端 CSS 抽取的威力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

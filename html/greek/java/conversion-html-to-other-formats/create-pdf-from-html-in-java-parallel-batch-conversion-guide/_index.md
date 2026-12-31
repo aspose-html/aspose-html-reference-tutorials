@@ -23,10 +23,6 @@ title: Δημιουργία PDF από HTML σε Java – Οδηγός Παρά�
 url: /el/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-parallel-batch-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF από HTML – Παράλληλη Συλλογική Μετατροπή με Java
 
 Έχετε ποτέ χρειαστεί να **create PDF from HTML** αλλά νιώσατε κολλημένοι προσπαθώντας να διαχειριστείτε δεκάδες αρχεία ένα‑ένα; Δεν είστε οι μόνοι. Σε πολλά έργα—γεννήτριες τιμολογίων, αρχειοθέτες στατικών ιστοσελίδων ή αυτοματοποιημένες γραμμές αναφοράς—η μετατροπή μιας στοίβας σελίδων HTML σε PDF είναι καθημερινή δουλειά.  
@@ -234,8 +230,6 @@ Conversion.convert(htmlPath, pdfPath, options);
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα που δείχνει αρχεία HTML → ThreadPool → Μετατροπή Aspose → αρχεία PDF](https://example.com/diagram.png "δημιουργία pdf από html workflow")
-
 *Image alt text:* **δημιουργία pdf από html workflow**
 
 ---
@@ -249,8 +243,3 @@ Conversion.convert(htmlPath, pdfPath, options);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσθέσετε προσαρμοσμένα `PdfSaveOptions`, πειραματιστείτε με δυναμική σάρωση καταλόγων, ή ενσωματώστε αυτό το απόσπασμα σε μια μικροϋπηρεσία Spring Boot που δέχεται μεταφορτώσεις HTML μέσω REST. Ο ουρανός είναι το όριο, και τώρα έχετε μια στέρεη βάση για να χτίσετε πάνω της.
 
 Καλή προγραμματιστική, και ας αποδίδουν πάντα τέλεια τα PDFs σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

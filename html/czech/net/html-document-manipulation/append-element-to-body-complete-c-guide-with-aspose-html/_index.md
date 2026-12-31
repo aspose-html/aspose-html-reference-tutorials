@@ -24,10 +24,6 @@ title: Přidat prvek do těla – Kompletní průvodce C# s Aspose.HTML
 url: /cs/net/html-document-manipulation/append-element-to-body-complete-c-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání elementu do těla – Kompletní průvodce C# s Aspose.HTML
 
 Už jste někdy potřebovali **append element to body** HTML dokumentu z C# a přemýšleli, proč příklady vždy vypadají polovičatě? Nejste v tom sami. V mnoha rychlých ukázkách uvidíte, že se přidá odstavec, ale podrobnosti o stylování – jako nastavení **set font weight bold** nebo použití **set font family arial** – jsou vynechány.  
@@ -258,8 +254,3 @@ Máte vlastní úpravu, kterou jste vyzkoušeli? Podělte se o ni v komentáří
 <img src="append-element-to-body.png" alt="příklad přidání elementu do těla" width="600">
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

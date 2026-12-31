@@ -23,10 +23,6 @@ title: Převod docx na png v C# – Kompletní průvodce krok za krokem
 url: /cs/net/generate-jpg-and-png-images/convert-docx-to-png-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod docx na png – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **convert docx to png**, ale nebyli jste si jisti, kterou knihovnu nebo nastavení zvolit? Nejste v tom sami — vývojáři často narazí na tento problém, když musí zobrazit obsah Wordu ve webovém UI nebo jej vložit do zprávy.  
@@ -117,8 +113,6 @@ Níže je ukázkový snímek vygenerovaného PNG (obrázek slouží pouze k ilus
 
 ![convert docx to png example – a rendered Word page saved as PNG](/images/convert-docx-to-png-example.png)
 
-*Alt text: “convert docx to png example – a rendered Word page saved as PNG”* — tento alt atribut splňuje SEO požadavek na primární klíčové slovo.
-
 ---
 
 ## Časté otázky a okrajové případy
@@ -165,8 +159,3 @@ Nyní máte kompletní, připravené řešení, které **convert docx to png** p
 Odtud můžete zkoumat převod do dalších formátů (JPEG, BMP) nebo integrovat PNG do ASP.NET Core API, které je bude podávat za běhu. Možnosti jsou neomezené — experimentujte s různými kombinacemi `Width`/`Height`, hrajte si s `TextOptions` jako `UseHinting` a sledujte, jak váš Word obsah ožívá jako ostré obrázky.
 
 Máte další otázky ohledně převodu Word‑na‑obrázek? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

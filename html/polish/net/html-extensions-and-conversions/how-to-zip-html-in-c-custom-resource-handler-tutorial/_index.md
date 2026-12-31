@@ -23,10 +23,6 @@ title: Jak spakować HTML w C# – Poradnik o niestandardowym obsługiwaniu zaso
 url: /pl/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spakować HTML w formacie ZIP w C# – Samouczek z niestandardowym obsługiwaczem zasobów
 
 Zastanawiałeś się kiedyś **jak spakować HTML** bezpośrednio z aplikacji .NET, nie dotykając systemu plików? Nie jesteś sam. Wielu programistów musi zapakować dokument HTML wraz z jego zasobami — obrazami, CSS, skryptami — do jednego pliku ZIP, aby łatwo go przenieść lub przechować.  
@@ -233,8 +229,3 @@ Masz teraz solidny przepis **how to zip HTML**, który wykorzystuje **custom res
 Gotowy na kolejny krok? Spróbuj rozszerzyć obsługiwacz, aby dodatkowo kompresować wynik przy użyciu `System.IO.Compression.GZipStream`, lub zintegrować go z kontrolerem ASP.NET Core, który zwraca ZIP bezpośrednio do przeglądarki. Nie ma granic, a Ty masz już fundament, na którym możesz budować.
 
 Miłego kodowania! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

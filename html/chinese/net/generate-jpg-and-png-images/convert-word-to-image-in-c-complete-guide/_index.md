@@ -20,10 +20,6 @@ title: 在 C# 中将 Word 转换为图像 – 完整指南
 url: /zh/net/generate-jpg-and-png-images/convert-word-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 Word 转换为图像 – 完整指南
 
 是否曾需要 **将 Word 转换为图像**，却不确定该使用哪些 API 调用？你并不孤单；许多开发者在为文档预览生成缩略图时都会遇到这个难题。好消息是，只需几行 C# 代码，就可以将 DOCX 页面渲染为清晰的 PNG，启用字形 hinting 以获得更锐利的文字，并应用抗锯齿平滑边缘。本教程将完整展示 *如何渲染 docx* 文件、*如何使用 hinting*，以及 *如何对图像应用抗锯齿*，从而轻松 *导出 word 页面 png*。
@@ -197,8 +193,3 @@ A: 将方法包装在 `foreach (var file in Directory.GetFiles(folder, "*.docx")
 在下一个项目中尝试一下吧——无论是文档管理系统、预览服务还是报表仪表盘，这一模式都能为你节省大量 UI 开发时间。有什么问题或想分享你的自定义实现？欢迎在下方留言，我很乐意帮助。
 
 祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

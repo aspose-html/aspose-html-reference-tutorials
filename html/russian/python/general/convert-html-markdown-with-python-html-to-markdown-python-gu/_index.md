@@ -34,10 +34,8 @@ schemas:
     question: Can I convert multiple files in a batch?
   - answer: Set `use_git_formatter=False` or assign `options.formatter = options.Formatter.DEFAULT`.
     question: What if I need standard markdown instead of GFM?
-  - answer: 'Markdown cannot represent every HTML feature (e.g., complex CSS). The
-      conversion preserves structure and text but may drop visual styling. ## Best
-      practices and performance tips - **Reuse `MarkdownSaveOptions`** when converting
-      many files; creating a new object for each file adds overhead. - **Valid'
+  - answer: Markdown cannot represent every HTML feature (e.g., complex CSS). The
+      conversion preserves structure and text but may drop visual styling.
     question: Is the conversion lossless?
   type: FAQPage
 tags:
@@ -48,10 +46,6 @@ title: 'Конвертировать HTML в Markdown с помощью Python: 
   HTML в Markdown на Python'
 url: /ru/python/general/convert-html-markdown-with-python-html-to-markdown-python-gu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Конвертация HTML в Markdown с помощью Python: руководство по html в markdown python
 
@@ -64,12 +58,12 @@ url: /ru/python/general/convert-html-markdown-with-python-html-to-markdown-pytho
 | ТRequirement | Почему это важно |
 |-------------|----------------|
 | Python 3.8+ | SDK Aspose.HTML ориентирован на современные среды выполнения Python. |
-| `aspose-html` package | Предоставляет `HTMLDocument`, `Converter` и `MarkdownSaveOptions`. Установите его с помощью `pip install aspose-html`. |
+| `aspose-html` package | Предоставляет `HTMLDocument`, `Converter` и `MarkdownSaveOptions`. Установите его с помощью `pip install aspose-html-net`. |
 | An HTML file to convert | HTML‑файл для конвертации | Исходный контент, который вы преобразуете в Markdown. |
 | Write permission to the output folder | Разрешение на запись в папку вывода | Необходимо для сохранения сгенерированного файла `.md`. |
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Совет:** Используйте виртуальное окружение (`python -m venv venv`), чтобы изолировать зависимости.
@@ -239,8 +233,3 @@ This is an example paragraph rendered from HTML.
 - [Конвертация HTML в Markdown в Aspose.HTML для Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Конвертация HTML в Markdown в .NET с Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown в HTML Java — конвертация с помощью Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

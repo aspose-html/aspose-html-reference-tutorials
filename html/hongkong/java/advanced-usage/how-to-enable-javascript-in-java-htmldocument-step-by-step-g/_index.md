@@ -23,10 +23,6 @@ title: 如何在 Java HTMLDocument 中啟用 JavaScript – 逐步指南
 url: /zh-hant/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java HTMLDocument 中啟用 JavaScript – 完整指南
 
 有沒有想過在從 Java 載入 HTML 檔案時 **如何啟用 JavaScript**？也許你正在構建報告產生器、網頁爬蟲或無頭預覽引擎，需要執行頁面的客戶端邏輯。好消息是？使用 Aspose.HTML，你可以把那個「也許」變成堅定的「是的，它可以運作」。
@@ -43,8 +39,6 @@ url: /zh-hant/java/advanced-usage/how-to-enable-javascript-in-java-htmldocument-
 - 喜愛的 IDE（IntelliJ、Eclipse、VS Code…）– 任何能編譯 Java 的環境
 
 不需要外部瀏覽器，也不需要 Selenium，僅靠純 Java 與 Aspose.HTML 即可。
-
-![如何在 Java HTMLDocument 中啟用 JavaScript](placeholder.png)
 
 *Alt text: 如何在 Java HTMLDocument 中啟用 JavaScript*
 
@@ -240,8 +234,3 @@ public class JsExecutionDemo {
 ### 最後的想法
 
 你剛剛學會了 **如何在 Java HTMLDocument 中啟用 JavaScript**、執行頁面腳本，並將結果拉回應用程式。這是一個簡潔的模式，能為原本靜態的 HTML 檔案解鎖大量隱藏功能。歡迎自行調整範例、嘗試不同腳本，並將此方法整合到更大型的專案中。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

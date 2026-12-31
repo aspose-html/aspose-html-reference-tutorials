@@ -53,10 +53,6 @@ title: Konwertuj HTML do PDF przy użyciu Fixed Thread Pool w Java – Przewodni
 url: /pl/java/conversion-html-to-other-formats/convert-html-to-pdf-with-fixed-thread-pool-java-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie HTML do PDF przy użyciu stałej puli wątków w Javie – Kompletny samouczek
 
 Czy kiedykolwiek potrzebowałeś **konwertować HTML do PDF**, ale odczuwałeś, że Twoje jednowątkowe podejście jest wąskim gardłem? Nie jesteś sam. W wielu scenariuszach przetwarzania wsadowego — pomyśl o biuletynach, fakturach lub budowie statycznych stron — szybkość ma znaczenie, a stała pula wątków może dać Ci potrzebny przyspieszenie.  
@@ -261,8 +257,6 @@ public class ParallelConversionTutorial {
 
 ## Ilustracja obrazkowa
 
-![przykład konwersji html do pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram przedstawiający równoległą konwersję plików HTML do PDF przy użyciu stałej puli wątków")
-
 [przykład konwersji html do pdf](https://example.com/convert-html-to-pdf-diagram.png "Diagram przedstawiający równoległą konwersję plików HTML do PDF przy użyciu stałej puli wątków")
 
 *Diagram (tekst alternatywny zawiera główne słowo kluczowe) wizualizuje, jak każdy wątek pobiera plik HTML, wykonuje konwersję i zapisuje wynikowy PDF.*
@@ -310,14 +304,9 @@ Gotowy na kolejny krok? Spróbuj:
 
 ---
 
-**Last updated:** 2026-09-08  
-**Tested with:** Aspose.HTML 24.12 for Java  
-**Author:** Aspose  
-
-
-
-
-
+**Ostatnia aktualizacja:** 2026-09-08  
+**Testowano z:** Aspose.HTML 24.12 for Java  
+**Autor:** Aspose  
 
 ```xml
 <!-- Maven -->
@@ -333,11 +322,3 @@ Gotowy na kolejny krok? Spróbuj:
 - [Create Fixed Thread Pool For Parallel Html To Pdf Conversion](/html/java/conversion-html-to-other-formats/create-fixed-thread-pool-for-parallel-html-to-pdf-conversion/)
 - [Save Html As Pdf With Java Complete Guide Using Thread Pool](/html/java/conversion-html-to-other-formats/save-html-as-pdf-with-java-complete-guide-using-thread-pool/)
 - [Convert Html To Pdf In Java Set Pdf Page Size Resolution And](/html/java/conversion-html-to-other-formats/convert-html-to-pdf-in-java-set-pdf-page-size-resolution-and/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta HTML Nasıl Sıkıştırılır – Özel Kaynak İşleyici Öğreti
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-in-c-custom-resource-handler-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'i C#'ta Zipleme – Özel Kaynak İşleyici Öğreticisi
 
 Hiç **HTML'i zipleme** .NET uygulamanızdan dosya sistemine dokunmadan nasıl yapılacağını merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir HTML belgesini kaynakları—görseller, CSS, betikler—ile birlikte tek bir ZIP dosyasında paketleyerek kolay taşıma veya depolama ihtiyacı duyar.  
@@ -231,8 +227,3 @@ Artık **HTML'i zipleme** konusunda sağlam bir tarifiniz var; bu tarif **özel 
 Bir sonraki adıma hazır mısınız? İşleyiciyi `System.IO.Compression.GZipStream` ile çıktıyı daha da sıkıştıracak şekilde genişletmeyi deneyin ya da ZIP'i doğrudan tarayıcıya döndüren bir ASP.NET Core denetleyicisine entegre edin. Gökyüzü sınırdır ve artık üzerine inşa edebileceğiniz temele sahipsiniz.
 
 Kodlamaktan keyif alın! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

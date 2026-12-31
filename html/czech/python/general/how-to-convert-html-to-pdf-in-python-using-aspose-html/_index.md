@@ -51,10 +51,6 @@ title: Jak převést HTML na PDF v Pythonu pomocí Aspose.HTML
 url: /cs/python/general/how-to-convert-html-to-pdf-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést HTML na PDF v Pythonu pomocí Aspose.HTML
 
 Pokud potřebujete **převést HTML na PDF** rychle a spolehlivě, tento průvodce vám přesně ukáže, jak to provést v Pythonu. Na konci prvních dvou vět budete znát jednoduché kroky k **převodu HTML dokumentu na PDF** bez opuštění vašeho vývojového prostředí. Ať už vytváříte reportingovou službu nebo automatizujete generování faktur, řešení funguje pro jakýkoli lokální HTML soubor.
@@ -102,7 +98,7 @@ print(f"✅ Conversion complete: '{output_path}' has been created.")
 Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 *Balíček obsahuje nativní binární soubory, takže první instalace může trvat několik sekund.*  
@@ -181,7 +177,7 @@ Converter.convert(input_path, output_path, options)
 |---|---|---|
 | Obrázky se nezobrazují | Relativní cesty `src` ukazují mimo pracovní složku | Použijte absolutní cesty nebo zkopírujte assets do stejného adresáře jako HTML soubor |
 | CSS styly chybí | URL externího stylesheetu je blokováno firewallem | Stáhněte stylesheet lokálně a odkažte na něj relativní cestou |
-| Converter vyhazuje `ImportError` | Aspose.HTML není nainstalováno v aktuálním prostředí | Znovu spusťte `pip install aspose-html` v aktivním virtuálním prostředí |
+| Converter vyhazuje `ImportError` | Aspose.HTML není nainstalováno v aktuálním prostředí | Znovu spusťte `pip install aspose-html-net` v aktivním virtuálním prostředí |
 | PDF je větší, než se očekávalo | Vložené fonty nejsou podmnoženy | Nastavte `options.embed_fonts = False`, pokud potřebujete jen standardní fonty |
 
 **Pro tip:** Při konverzi mnoha souborů najednou obalte volání konverze do bloku `try / except`, abyste zaznamenali selhání bez zastavení celého procesu.
@@ -213,8 +209,6 @@ Nyní máte kompletní, připravené řešení pro **převod HTML na PDF** v Pyt
 
 Dále prozkoumejte související témata, jako je **převod HTML dokumentu na PDF s vlastními záhlavími/patkami**, **vkládání PDF do e‑mailových příloh**, nebo **použití schopností Aspose.HTML pro převod HTML na DOCX**. Experimentujte s různými CSS rozvrženími, velkými datovými tabulkami a dynamickými grafy, abyste viděli, jak konvertor zachovává věrnost napříč různým obsahem. Šťastné kódování!  
 
-![převod html na pdf příklad](https://example.com/convert-html-to-pdf.png){alt="převod html na pdf příklad"}
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -222,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod HTML na PDF s Aspose.HTML – Kompletní průvodce manipulací](/html/english/)
 - [Jak převést HTML na PDF v Java – Použití Aspose.HTML pro Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Převod HTML na PDF v .NET s Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

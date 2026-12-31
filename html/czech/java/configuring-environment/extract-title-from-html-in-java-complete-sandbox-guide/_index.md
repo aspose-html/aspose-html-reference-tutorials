@@ -22,10 +22,6 @@ title: Extrahovat název z HTML v Javě – Kompletní průvodce sandboxem
 url: /cs/java/configuring-environment/extract-title-from-html-in-java-complete-sandbox-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování titulu z HTML v Javě – Kompletní průvodce sandboxem
 
 Už jste někdy potřebovali **extrahovat titulek z HTML**, ale nebyli jste si jisti, jak stránku spustit bezpečně?  
@@ -40,8 +36,6 @@ V tomto tutoriálu vám ukážeme neomylný způsob, jak **extrahovat titulek z 
 > - Jak přečíst výsledný `<title>` tag po dokončení (nebo vypršení) skriptu.
 
 ---
-
-![Extrahování titulu z HTML sandbox](image-placeholder.png "Extrahování titulu z HTML pomocí Java sandboxu")
 
 ## Přehled: Proč je sandbox důležitý při extrahování titulu z HTML
 
@@ -195,8 +189,3 @@ Klidně experimentujte – měňte rozměry obrazovky, zvyšujte timeout neb
 Pokud narazíte na podivnosti, zanechte komentář nebo se podívejte do dokumentace Aspose HTML for Java – najdete tam spoustu příkladů, jak pracovat s rámy, SVG a dalšími.
 
 Šťastné kódování a ať jsou vaše titulky vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

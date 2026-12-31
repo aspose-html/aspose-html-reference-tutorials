@@ -24,10 +24,6 @@ title: C#'ta HTML'yi PNG'ye render ederken antialiasing'i nasıl etkinleştirirs
 url: /tr/net/rendering-html-documents/how-to-enable-antialiasing-when-rendering-html-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'da HTML'yi PNG'ye Render ederken Antialiasing'i Nasıl Etkinleştirirsiniz
 
 Web sayfasını bir bitmap'e dönüştürürken **antialiasing'i nasıl etkinleştireceğinizi** hiç merak ettiniz mi? Linux ya da Windows'ta HTML'den keskin görünümlü ekran görüntüleri üretmeye çalışan herkes için sıkça karşılaşılan bir engel. Bu rehberde, Aspose.HTML kütüphanesini kullanarak HTML'yi PNG'ye pürüzsüz kenarlar ve metin hinting'i ile render eden tam, çalıştırmaya hazır bir örnek üzerinden ilerleyeceğiz.
@@ -159,8 +155,6 @@ Yukarıdaki kod bloğu zaten bu beş adımı izliyor, bu yüzden onu olduğu gib
 
 Programı çalıştırdıktan sonra proje klasörünüzde `hinted.png` adlı bir dosya görmelisiniz. Görüntü 800 × 200 px olacak ve *“Hinted text looks sharper on Linux.”* cümlesi temiz, antialiasing uygulanmış bir stil ile renderlanacaktır. `UseAntialiasing = false` ile renderlanmış bir sürümle karşılaştırın; fark özellikle çapraz çizgilerde ve küçük font boyutlarında belirgindir.
 
-![How to enable antialiasing example](placeholder.png)
-
 *Yukarıdaki ekran görüntüsü (placeholder), antialiasing ve hinting açık olduğunda elde edilen pürüzsüz kenarları gösterir.*
 
 ## Sonuç
@@ -168,8 +162,3 @@ Programı çalıştırdıktan sonra proje klasörünüzde `hinted.png` adlı bir
 C#'da HTML'yi PNG'ye render ederken **how to enable antialiasing** konusunu ele aldık, **render html to png** gösterdik, **add paragraph to html** nasıl yapılacağını gösterdik ve Aspose.HTML kullanarak **create html document c#** sürecini anlattık. Tam, çalıştırılabilir örnek, sadece birkaç satır kodla yüksek kaliteli görüntüler üretebileceğinizi kanıtlıyor ve ek ipuçları farklı platformlarda karşılaşabileceğiniz tipik sorunları ele alıyor.
 
 Bir sonraki adıma hazır mısınız? Paragrafı karmaşık bir tabloyla değiştirin, SVG grafiklerle deney yapın veya baskıya hazır çıktı için DPI'yi artırın. Aynı desen geçerli—belgeyi oluşturun, render'ı yapılandırın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

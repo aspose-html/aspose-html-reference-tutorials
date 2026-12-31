@@ -56,10 +56,6 @@ title: HTML पेज से SVG फ़ाइलें कैसे सहेज
 url: /hi/python/general/how-to-save-svg-files-from-an-html-page-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML पेज से SVG फ़ाइलें कैसे सहेजें – चरण‑दर‑चरण गाइड
 
 यदि आपको वेब पेज से **how to save svg** की आवश्यकता है, तो यह ट्यूटोरियल आपको ठीक‑ठीक बताता है कि इसे कैसे करें। आप HTML को SVG में बदलना, HTML से SVG निकालना, और एक छोटे Python प्रोग्राम का उपयोग करके वेबपेज से SVG निर्यात करना सीखेंगे।
@@ -253,8 +249,3 @@ if __name__ == "__main__":
 - [Aspose.HTML for Java में SVG दस्तावेज़ सहेजें](/html/english/java/saving-html-documents/save-svg-document/)
 - [svg to png java – Aspose.HTML for Java के साथ SVG को इमेज में बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [Aspose.HTML for Java के साथ SVG को XPS में कैसे बदलें](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

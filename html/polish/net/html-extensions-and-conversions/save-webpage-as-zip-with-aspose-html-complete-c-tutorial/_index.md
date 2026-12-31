@@ -27,10 +27,6 @@ title: Zapisz stronę internetową jako ZIP przy użyciu Aspose.HTML – komplet
 url: /pl/net/html-extensions-and-conversions/save-webpage-as-zip-with-aspose-html-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz stronę internetową jako ZIP przy użyciu Aspose.HTML – Kompletny samouczek C#
 
 Potrzebujesz **zapisać stronę internetową jako zip** w celu archiwizacji offline, testów automatycznych lub po prostu udostępnić migawkę witryny? Nie jesteś sam. W tym samouczku przejdziemy przez to, jak **konwertować URL na zip**, **eksportować HTML do zip**, a nawet **pobrać stronę internetową jako zip** przy użyciu kilku czystych linii C#.
@@ -213,8 +209,3 @@ O: Wbudowany `ZipArchive` nie obsługuje szyfrowania. W takim przypadku, przeka�
 
 - **Ponownie używaj `ZipHandler`** przy przetwarzaniu wielu stron w partii; po prostu zresetuj podstawowy `MemoryStream` między uruchomieniami.  
 - **Log
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

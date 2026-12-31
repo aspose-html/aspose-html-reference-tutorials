@@ -26,10 +26,6 @@ title: 'Phân tích HTML bằng Java: Trích xuất thuộc tính CSS và lấy 
 url: /vi/java/css-html-form-editing/parse-html-with-java-extract-css-property-and-get-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích HTML bằng Java – Hướng dẫn đầy đủ để Trích xuất Thuộc tính CSS và Lấy Kích thước Phông chữ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **parse HTML with Java** và lấy ra kiểu dáng chính xác của một phần tử? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần đọc màu của một đoạn văn hoặc kích thước phông chữ của nó trực tiếp từ markup, đặc biệt khi trang sử dụng các stylesheet bên ngoài hoặc quy tắc inline.
@@ -250,8 +246,3 @@ Mỗi phần mở rộng này dựa trên kỹ thuật cốt lõi mà chúng tô
 ## Kết luận
 
 Chúng tôi đã đi qua một ví dụ hoàn chỉnh, có thể chạy được, cho thấy cách **parse HTML with Java**, 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

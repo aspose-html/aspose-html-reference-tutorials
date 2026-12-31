@@ -22,10 +22,6 @@ title: 헤드리스 HTML 렌더링을 위한 사용자 에이전트 설정 – �
 url: /ko/java/configuring-environment/set-user-agent-for-headless-html-rendering-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 헤드리스 HTML 렌더링을 위한 사용자 에이전트 설정 – 완전 가이드
 
 사이트를 스크래핑하면서 **사용자 에이전트**를 설정해야 했지만 렌더링된 페이지에 어떤 영향을 미치는지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 헤드리스 시나리오에서 서버는 UA 문자열에 따라 어떤 HTML을 보낼지 결정하므로, 올바르게 설정하는 것이 빈 페이지와 실제로 필요한 콘텐츠 사이의 차이를 만들 수 있습니다.  
@@ -192,8 +188,3 @@ Title: Example Domain
 다음으로, UA 문자열에 따라 다른 콘텐츠를 제공하는 사이트로 URL을 교체해 보거나, 높은 DPI 값을 실험하여 CSS 레이아웃이 어떻게 변하는지 확인해 보세요. 또한 라이브러리의 `HTMLDocument.save` 오버로드를 활용해 PDF를 생성해 보는 것도 좋습니다—렌더링된 페이지를 보관하는 또 다른 유용한 방법입니다.
 
 코딩을 즐기세요, 그리고 여러분의 스크래퍼가 탐지되지 않기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

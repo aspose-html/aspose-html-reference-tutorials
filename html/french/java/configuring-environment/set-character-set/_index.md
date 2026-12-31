@@ -13,10 +13,6 @@ url: /fr/java/configuring-environment/set-character-set/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le jeu de caractères en Java avec Aspose.HTML
 
 ## Introduction
@@ -157,13 +153,6 @@ Vous savez maintenant **comment définir le charset en java** avec Aspose.HTML e
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.HTML for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Dernière mise à jour :** 2026-04-05  
+**Testé avec :** Aspose.HTML for Java 24.12 (latest at time of writing)  
+**Auteur :** Aspose  

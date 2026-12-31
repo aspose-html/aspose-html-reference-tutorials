@@ -53,10 +53,6 @@ title: Crea opzioni di gestione delle risorse in Python – Guida completa
 url: /it/python/general/create-resource-handling-options-in-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea opzioni di gestione delle risorse in Python – Guida completa
 
 Ti sei mai chiesto come **creare opzioni di gestione delle risorse** per una pagina HTML enorme senza esaurire la memoria? Non sei il solo. Quando inserisci un documento gigantesco in un parser, le risorse annidate come frame, iframe o CSS collegati possono rapidamente sfuggire di mano.  
@@ -241,8 +237,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Create HTML from String in C# – Custom Resource Handler Guide](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Create sandbox for HTML in Java – Step‑by‑Step Guide](/html/english/java/creating-managing-html-documents/create-sandbox-for-html-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

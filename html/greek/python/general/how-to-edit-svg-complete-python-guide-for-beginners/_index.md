@@ -59,10 +59,6 @@ title: Πώς να επεξεργαστείτε SVG – Πλήρης οδηγό�
 url: /el/python/general/how-to-edit-svg-complete-python-guide-for-beginners/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επεξεργαστείτε SVG – Πλήρης Οδηγός Python για Αρχάριους
 
 Έχετε αναρωτηθεί ποτέ **πώς να επεξεργαστείτε SVG** χωρίς να ανοίξετε κάποιο πρόγραμμα γραφικών; Ίσως χρειάζεστε να αλλάξετε το χρώμα ενός εικονιδίου άμεσα ή να δημιουργήσετε μια παρτίδα προσαρμοσμένων λογοτύπων για μια καμπάνια μάρκετινγκ. Τα καλά νέα είναι ότι μπορείτε να κάνετε όλα αυτά—και πολλά περισσότερα—απευθείας από την Python. Σε αυτό το tutorial θα περάσουμε από τη φόρτωση ενός SVG, την αλλαγή του χρώματος γεμίσματος, και θα εξερευνήσουμε μερικά επιπλέον κόλπα για αξιόπιστη διαχείριση SVG με Python.
@@ -280,8 +276,3 @@ if __name__ == "__main__":
 - [Πώς να Μετατρέψετε SVG σε XPS με το Aspose.HTML για Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-xps/)
 - [Aspose.HTML के साथ .NET में SVG को PDF में बदलें](/html/hindi/net/canvas-and-image-manipulation/convert-svg-to-pdf/)
 - [Aspose.HTML के साथ .NET में SVG दस्तावेज़ को PNG के रूप में प्रस्तुत करें](/html/hindi/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

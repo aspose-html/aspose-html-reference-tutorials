@@ -23,10 +23,6 @@ title: C# ile HTML'yi Görsele Dönüştürme – Tam Rehber
 url: /tr/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile html'yi bir görüntüye dönüştürme – Tam Kılavuz
 
 Ever wondered **how to render html** into a bitmap without pulling in a heavyweight browser engine? You're not alone. Many developers hit a wall when they need a quick PNG of a snippet, a full page, or even a ZIP‑packed HTML document. In this tutorial we’ll walk through a practical solution that **enables antialiasing**, lets you **load an HTML file**, supports **HTML from string**, and shows you how to apply a **bold font style**—all in plain C#.
@@ -324,10 +320,3 @@ Sonraki adımlar? `WebFontStyle.Bold`'ı `Italic` ya da özel bir font ailesiyle
 Got more questions about HTML rendering, antialiasing tricks, or ZIP packaging? Leave a comment, and happy coding! 
 
 HTML renderlama, antialiasing ipuçları ya da ZIP paketleme hakkında daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-![How to render html example](image-placeholder.png "How to render html example – rendered PNG with antialiasing and bold text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

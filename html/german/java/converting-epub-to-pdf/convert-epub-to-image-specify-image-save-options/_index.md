@@ -10,10 +10,6 @@ url: /de/java/converting-epub-to-pdf/convert-epub-to-image-specify-image-save-op
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildhintergrundfarbe für EPUB-zu-Bild-Konvertierung festlegen
 
 In modernen Web- und Dokument-Workflows ermöglicht **Aspose.HTML for Java** Ihnen, e‑Books wie EPUB in Rasterbilder zu konvertieren und dabei die volle Kontrolle über die visuelle Ausgabe zu behalten. Durch die Verwendung der **set image background color**‑Option zusammen mit einer **custom page size** können Sie Bilder erzeugen, die perfekt zu UI‑Komponenten, Drucklayouts oder anderen nachgelagerten Verarbeitungsanforderungen passen. In diesem Leitfaden führen wir Sie durch den gesamten Prozess – von den Voraussetzungen bis zur finalen Konvertierung – sodass Sie **EPUB in Bild konvertieren** mit Zuversicht **konvertieren** können.
@@ -126,14 +122,14 @@ Ja, Aspose.HTML for Java unterstützt verschiedene Konvertierungen, darunter HTM
 ### 5. Ist Aspose.HTML for Java sowohl für Anfänger als auch für erfahrene Entwickler geeignet?
 Absolut! Anfänger können mit einfachen Beispielen beginnen, während fortgeschrittene Nutzer die vollständige API für komplexe Workflows nutzen können.
 
-**Q: Kann ich mehrere EPUB‑Seiten in separate Bilder konvertieren?**  
-A: Ja. Verwenden Sie eine Schleife über Seitenindizes, passen Sie `options.setPageSetup(pageSetup)` für jede Seite an und rufen Sie `Converter.convertEPUB` wiederholt auf.
+### 6. Kann ich mehrere EPUB‑Seiten in separate Bilder konvertieren?
+Ja. Verwenden Sie eine Schleife über Seitenindizes, passen Sie `options.setPageSetup(pageSetup)` für jede Seite an und rufen Sie `Converter.convertEPUB` wiederholt auf.
 
-**Q: Wie ändere ich die Bildqualität für JPEG‑Ausgabe?**  
-A: Setzen Sie `options.setQuality(90)` (Wert 0‑100) bevor Sie die Konvertierung aufrufen.
+### 7. Wie ändere ich die Bildqualität für JPEG‑Ausgabe?
+Setzen Sie `options.setQuality(90)` (Wert 0‑100) bevor Sie die Konvertierung aufrufen.
 
-**Q: Unterstützt die Bibliothek transparente Hintergründe?**  
-A: Für PNG‑Ausgabe können Sie `options.setBackgroundColor(Color.getTransparent())` verwenden.
+### 8. Unterstützt die Bibliothek transparente Hintergründe?
+Für PNG‑Ausgabe können Sie `options.setBackgroundColor(Color.getTransparent())` verwenden.
 
 ## Verwandte Themen, die Sie erkunden könnten
 - **Wie man EPUB zu PNG konvertiert** – wechseln Sie zu `ImageFormat.Png` und setzen Sie optional einen transparenten Hintergrund.  
@@ -148,13 +144,6 @@ Haben Sie Fragen oder benötigen Unterstützung? Wenden Sie sich an die [Aspose.
 
 ---
 
-**Last Updated:** 2026-03-24  
-**Tested With:** Aspose.HTML for Java 24.12  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-03-24  
+**Getestet mit:** Aspose.HTML for Java 24.12  
+**Autor:** Aspose  

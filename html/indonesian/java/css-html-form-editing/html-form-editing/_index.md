@@ -98,10 +98,6 @@ url: /id/java/css-html-form-editing/html-form-editing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kirim Form HTML Java – Mengedit, Mengirim, dan Memeriksa Pengiriman Form dengan Aspose.HTML untuk Java
 
 ## Pendahuluan
@@ -279,10 +275,3 @@ A: `result.isSuccess()` mengembalikan `false`; Anda dapat mengambil kode status 
 - [Periksa Pengiriman Form - Pengeditan dan Pengiriman Form HTML dengan Aspose.HTML untuk Java](/html/java/css-html-form-editing/html-form-editing/)
 - [Otomatisasi Pengisian Form HTML Aspose dengan Aspose.HTML untuk Java](/html/java/advanced-usage/html-form-editor-filling-submitting-forms/)
 - [Pengeditan Form CSS dan HTML dengan Aspose.HTML untuk Java](/html/java/css-html-form-editing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

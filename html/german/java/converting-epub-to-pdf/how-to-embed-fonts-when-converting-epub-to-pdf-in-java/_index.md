@@ -22,10 +22,6 @@ title: PDF‑Seitengröße festlegen und Schriftarten einbetten für EPUB‑zu�
 url: /de/java/converting-epub-to-pdf/how-to-embed-fonts-when-converting-epub-to-pdf-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Seitengröße festlegen & Schriftarten einbetten für EPUB zu PDF in Java
 
 Wenn Sie **PDF-Seitengröße festlegen** müssen, während Sie **EPUB zu PDF konvertieren** und sicherstellen wollen, dass das resultierende Dokument exakt wie die Quelle aussieht, sind Sie hier genau richtig. In diesem Tutorial führen wir Sie durch ein vollständiges, produktionsreifes Java‑Beispiel, das zeigt, wie man **Schriftarten einbettet**, eine **benutzerdefinierte PDF‑Seitengröße** auswählt und die Konvertierung mit Aspose.HTML ausführt. Am Ende haben Sie ein sofort einsatzbereites Programm, das jedes Mal ein treues PDF erzeugt.
@@ -212,17 +208,8 @@ Nächste Schritte? Probieren Sie verschiedene Seitenformate wie **A4** oder eine
 
 Viel Spaß beim Programmieren, und möge Ihr PDF immer genau so aussehen, wie Sie es beabsichtigt haben! 
 
-![Wie man Schriftarten bei der PDF-Konvertierung einbettet](https://example.com/images/embed-fonts.png "Wie man Schriftarten bei der PDF-Konvertierung einbettet")
-
 ---
 
 **Zuletzt aktualisiert:** 2026-04-12  
 **Getestet mit:** Aspose.HTML for Java 23.10  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

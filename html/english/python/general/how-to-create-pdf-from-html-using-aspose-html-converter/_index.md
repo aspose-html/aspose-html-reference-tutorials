@@ -53,10 +53,6 @@ title: How to create PDF from HTML using Aspose HTML Converter
 url: /python/general/how-to-create-pdf-from-html-using-aspose-html-converter/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create PDF from HTML using Aspose HTML Converter
 
 If you need to **create PDF from HTML** in a Python project, this guide shows the complete process. You will learn how to convert HTML to PDF, save HTML as PDF, and handle common edge cases with the Aspose HTML Converter library.
@@ -78,7 +74,7 @@ The only external dependency is **Aspose.HTML for Python via .NET**, which you i
 The Aspose HTML Converter is distributed as a NuGet package that works through the `pythonnet` bridge. Install both `aspose.html` and `pythonnet` in one command:
 
 ```bash
-pip install aspose.html pythonnet
+pip install aspose-html-net pythonnet
 ```
 
 Running this command downloads the library, registers the .NET runtime, and makes the `aspose.html` Python package available. If you encounter permission errors, add `--user` or run the command in a virtual environment.
@@ -200,7 +196,7 @@ Include this CSS in your HTML file, then run the same conversion steps. The resu
 * **Pro tip:** Always use absolute paths when the script runs as a scheduled job. Relative paths can break if the working directory changes.  
 * **Pitfall:** Attempting to convert an HTML file that references external resources (fonts, images) hosted on a private network will fail unless the script has network access. Pre‑download those resources or embed them as data URIs.  
 * **Pro tip:** Set `pdf_options.optimize_output = True` for large documents to reduce file size without sacrificing quality.  
-* **Pitfall:** Using an outdated version of Aspose HTML may cause rendering differences. Keep the library up‑to‑date with `pip install -U aspose.html`.
+* **Pitfall:** Using an outdated version of Aspose HTML may cause rendering differences. Keep the library up‑to‑date with `pip install -U aspose-html-net`.
 
 ## Conclusion
 
@@ -208,17 +204,10 @@ You now know how to **create PDF from HTML** using the Aspose HTML Converter in 
 
 Next, explore related topics such as **embedding custom fonts**, **handling JavaScript‑generated content**, or **integrating the conversion into a web service**. These extensions let you build robust PDF generation pipelines that fit any Python‑based workflow.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Use Aspose – Batch Convert HTML to PDF in Java](/html/english/java/conversion-html-to-other-formats/how-to-use-aspose-batch-convert-html-to-pdf-in-java/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

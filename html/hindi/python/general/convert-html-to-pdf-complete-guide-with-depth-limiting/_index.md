@@ -25,27 +25,27 @@ schemas:
     a webpage as PDF using Python. Includes step‑by‑step code.
   name: Convert HTML to PDF – Complete Guide with Depth Limiting
   steps:
-  - name: '## Convert HTML to PDF with Depth Control'
+  - name: Convert HTML to PDF with Depth Control
     text: The core of the solution lives in four concise steps. Let’s break each one
       down, explain **why** it’s needed, and show the exact code you’ll paste into
       `convert_html_to_pdf.py`.
-  - name: '## Save Webpage as PDF – Verifying the Result'
+  - name: Save Webpage as PDF – Verifying the Result
     text: After the script finishes, check `YOUR_DIRECTORY/output.pdf`. You should
       see the page rendered correctly, with images and styles that fell within the
       five‑level depth you set. If the PDF looks missing a stylesheet or an image,
       increase `max_handling_depth` by one and re‑run.
-  - name: '### When to Adjust the Depth Limit'
+  - name: When to Adjust the Depth Limit
     text: '| Situation | Recommended `max_handling_depth` | |-----------|-----------------------------------|
       | Simple blog post with a few images | 2–3 | | Complex web app with nested iframes
       | 6–8 | | Documentation site that uses CSS imports | 4–5 | | Unknown third‑party
       site | Start low (2) and increase gra'
-  - name: '### Handling Authentication‑Protected Pages'
+  - name: Handling Authentication‑Protected Pages
     text: 'If the target page requires a login, you’ll need to fetch the HTML yourself
       (using `requests` with a session) and feed the raw string to `HTMLDocument`:'
-  - name: '### Setting a Custom Base URL'
+  - name: Setting a Custom Base URL
     text: 'When you pass raw HTML, you may need to tell the converter where to resolve
       relative links:'
-  - name: '### Common Pitfalls'
+  - name: Common Pitfalls
     text: '- **Forgot to attach `resource_options`** – the converter silently ignores
       your depth setting. - **Using an invalid output folder** – you’ll get a `PermissionError`.
       Make sure the directory exists and is writable. - **Mixing HTTP and HTTPS resources**
@@ -58,10 +58,6 @@ tags:
 title: HTML को PDF में परिवर्तित करें – गहराई सीमा के साथ संपूर्ण मार्गदर्शिका
 url: /hi/python/general/convert-html-to-pdf-complete-guide-with-depth-limiting/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # HTML को PDF में बदलें – गहराई सीमा के साथ पूर्ण गाइड
 
@@ -274,8 +270,3 @@ print(f"✅ Conversion complete! PDF saved to: {OUTPUT_FILE}")
 - [Aspose.HTML के साथ HTML को PDF में बदलें – पूर्ण मैनिपुलेशन गाइड](/html/english/)
 - [HTML को PDF में Java के साथ कैसे बदलें – Aspose.HTML for Java का उपयोग करके](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [.NET में Aspose.HTML के साथ HTML को PDF में बदलें](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

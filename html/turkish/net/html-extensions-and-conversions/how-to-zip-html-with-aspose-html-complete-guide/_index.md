@@ -25,10 +25,6 @@ title: Aspose.HTML ile HTML Nasıl Sıkıştırılır – Tam Rehber
 url: /tr/net/html-extensions-and-conversions/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML ile HTML'yi Zipleme – Tam Kılavuz
 
 Harici kaynaklar (görseller, CSS veya JavaScript) içeren **HTML'yi ziplemenin** nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede sayfa düzenini koruyan tek bir paket göndermemiz gerekir ve HTML'yi varlıklarıyla birlikte ziplemek en pratik çözümdür.  
@@ -274,8 +270,3 @@ Deneyin, işleyiciyi klasör düzeninize göre ayarlayın ve ZIP paketlemesinin 
 ---
 
 ![how to zip html example](/images/how-to-zip-html.png "Illustration showing how to zip html with Aspose.HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

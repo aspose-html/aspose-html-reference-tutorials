@@ -43,7 +43,7 @@ schemas:
   - name: Write the Stream to a Physical File
     text: Finally, use `FileOutputStream` together with `Files.copy` to persist the
       JPEG bytes to disk as `output.jpg`. This step is the only place where the file
-      system is touched. CODE_BLOCK_PLACEHOLDER_6_END
+      system is touched.
 - type: FAQPage
   questions:
   - question: Can I convert HTML to other image formats using Aspose.HTML for Java?
@@ -61,10 +61,6 @@ schemas:
   - question: How can I get a free trial of Aspose.HTML for Java?
     answer: Download a trial version from the [website](https://releases.aspose.com/).
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Convert HTML to JPEG and Save Memory Stream to File using Aspose.HTML for Java
 
@@ -142,8 +138,6 @@ java.nio.file.Files.copy(memory, new java.io.File("output.jpg").toPath());
 ### Step 5: Write the Stream to a Physical File
 Finally, use `FileOutputStream` together with `Files.copy` to persist the JPEG bytes to disk as `output.jpg`. This step is the only place where the file system is touched.
 
-CODE_BLOCK_PLACEHOLDER_6_END
-
 ## Common issues and solutions
 - **Out‑Of‑Memory errors on large HTML** – Increase the JVM heap (`-Xmx2g`) or switch to direct‑file output using `FileStreamProvider`.  
 - **Missing fonts or CSS** – Ensure the font files are accessible on the classpath or specify a custom `ResourceResolver`.  
@@ -175,8 +169,6 @@ You’ve now learned how to **convert HTML to JPEG** using Aspose.HTML for Java,
 **Tested With:** Aspose.HTML 23.12 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Data Handling and Stream Management in Aspose.HTML for Java](../)
@@ -186,10 +178,3 @@ You’ve now learned how to **convert HTML to JPEG** using Aspose.HTML for Java,
 ```java
 MemoryStreamProvider streamProvider = new MemoryStreamProvider();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Πώς να αποδώσετε HTML σε εικόνα με C# – Πλή�
 url: /el/net/rendering-html-documents/how-to-render-html-to-an-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε HTML σε εικόνα με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε HTML** σε bitmap χωρίς να ενσωματώσετε μια βαριά μηχανή περιήγησης; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν χρειάζονται ένα γρήγορο PNG ενός αποσπάσματος, μιας πλήρους σελίδας ή ακόμη και ενός HTML εγγράφου σε αρχείο ZIP. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική λύση που **επιτρέπει antialiasing**, σας δίνει τη δυνατότητα **φόρτωσης αρχείου HTML**, υποστηρίζει **HTML από string**, και δείχνει πώς να εφαρμόσετε **στυλ έντονου γραμματοσειράς** — όλα σε απλό C#.
@@ -229,10 +225,3 @@ class Program
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε το `WebFontStyle.Bold` με `Italic` ή μια προσαρμοσμένη οικογένεια γραμματοσειράς, πειραματιστείτε με διαφορετικούς συνδυασμούς `Width`/`Height`, ή ενσωματώστε αυτή τη ροή σε ένα endpoint ASP.NET Core που επιστρέφει PNG on‑demand. Οι δυνατότητες είναι απεριόριστες.
 
 Έχετε περισσότερες ερωτήσεις για απόδοση HTML, τεχνικές antialiasing ή συσκευασία σε ZIP; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-![Πώς να αποδώσετε html παράδειγμα](image-placeholder.png "Πώς να αποδώσετε html παράδειγμα – αποδομένο PNG με antialiasing και έντονο κείμενο")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

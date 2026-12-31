@@ -10,10 +10,6 @@ url: /cs/java/configuring-environment/
 weight: 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML do PDF Java – Konfigurace prostředí v Aspose.HTML
 
 ## Úvod
@@ -142,16 +138,9 @@ Naučte se, jak nastavit User Agent a získat velikost viewportu v sandboxu Aspo
 
 ---
 
-**Last Updated:** 2025-12-03  
-**Tested With:** Aspose.HTML for Java 24.12 (latest)  
-**Author:** Aspose
+**Poslední aktualizace:** 2025-12-03  
+**Testováno s:** Aspose.HTML for Java 24.12 (latest)  
+**Autor:** Aspose
 
 ### [Jak vytvořit sandboxové prostředí pro renderování HTML v Javě](./how-to-create-sandbox-environment-for-html-rendering-in-java/)
 Vytvořte sandboxové prostředí v Javě a nastavte velikost viewportu pro vykreslování HTML. Naučte se, jak bezpečně načítat HTML soubory pomocí krok‑za‑krokem kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

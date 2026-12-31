@@ -45,10 +45,6 @@ title: HTML-document laden in Java – Complete gids met CSS- en XPath‑query�
 url: /nl/java/creating-managing-html-documents/load-html-document-java-complete-guide-with-css-xpath-querie/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-document laden in Java – Complete Guide met CSS‑ en XPath‑queries
 
 Heb je ooit **HTML-document java laden** moeten doen, maar wist je niet welke API zowel CSS‑selectorkracht als XPath‑flexibiliteit biedt? Je bent niet de enige. In veel projecten—scrapers, rapportgeneratoren of eenvoudige content‑validators—voelt het verkrijgen van een DOM die je kunt queryen als de eerste grote hindernis.  
@@ -256,7 +252,6 @@ Als je tegen problemen aanloopt of ideeën hebt om dit patroon uit te breiden, l
 
 ![Voorbeeld van HTML-document laden in Java](/images/load-html-document-java.png "load html document java diagram")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
@@ -264,8 +259,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Load HTML Documents from URL in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-url/)
 - [Load HTML Documents from Stream with Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-stream/)
 - [Load HTML Documents from File in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

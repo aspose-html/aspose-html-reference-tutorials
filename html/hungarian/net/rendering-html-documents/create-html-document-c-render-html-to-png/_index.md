@@ -24,10 +24,6 @@ title: HTML dokumentum létrehozása C#‑ban – HTML renderelése PNG‑be
 url: /hu/net/rendering-html-documents/create-html-document-c-render-html-to-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML dokumentum létrehozása C# – HTML renderelése PNG‑be
 
 Valaha szükséged volt már **HTML dokumentum létrehozására C#‑ben**, és azt azonnal PNG képpé alakítani? Lehet, hogy egy jelentéskészítő eszközt építesz, amelynek előnézeti bélyegképekre van szüksége, vagy egyszerűen csak gyors módot keresel a markupból grafika generálására. Bármelyik esetben a megfelelő helyen vagy. Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható példán, amely **létrehozza az HTML dokumentumot C#‑ben**, stílusos bekezdést ad hozzá, és **rendereli az HTML‑t PNG‑be** az Aspose.HTML segítségével.
@@ -45,8 +41,6 @@ Meg fogjuk szórni a többi kulcsszót is, amire esetleg keresel — **convert H
 - Írási jogosultság egy olyan mappához, ahová a PNG mentésre kerül
 
 Ennyi—nincs extra szolgáltatás, nincs felhő‑API, csak egyetlen könyvtár és néhány C# sor.
-
-![HTML dokumentum létrehozása C# példa](https://example.com/placeholder.png "html dokumentum létrehozása c# példa")
 
 *(Kép alt szöveg: html dokumentum létrehozása c# példa – egy egyszerű bekezdést mutat PNG‑ként)*
 
@@ -212,8 +206,3 @@ Mindez az ötlet ugyanarra az alapproblémára épül — **HTML dokumentum lét
 Most már tudod, hogyan **hozz létre HTML dokumentumot C#‑ben**, stílusozd az elemeket, és **rendereld az HTML‑t PNG‑be** az Aspose.HTML segítségével. A fenti teljes kód lefedi a teljes **convert HTML to image** munkafolyamatot, a dokumentum létrehozásától a PNG fájl mentéséig. Nyugodtan kísérletezz betűtípusokkal, színekkel és elrendezési módosításokkal — végül is a képzeleted az egyetlen határ.
 
 Boldog kódolást, és legyenek a képernyőképeid mindig pixel‑tökéletesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: query selector div class – Hogyan válasszunk ki egy div-et osztály sz
 url: /hu/java/css-html-form-editing/query-selector-div-class-how-to-select-a-div-by-class-and-ge/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # query selector div class – Teljes Java útmutató
 
 Valaha is elgondolkodtál, hogyan **query selector div class**-t használj Java-ban anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor *select element by class*-ra van szüksége, majd el kell olvasnia a végső CSS értékeket, például a szövegszínt. A jó hír? Az Aspose.HTML for Java-val az egész folyamat egy könnyű feladat.
@@ -242,8 +238,3 @@ A teljes, futtatható példa bemutatja a szükséges kódot, a magyarázatok ped
 A **query selector div class** minta elsajátítása hatalmas lehetőségeket nyit meg, ha programozottan kell HTML-t ellenőrizned vagy átalakítanod. Legyen szó crawler‑ről, UI‑tesztelő eszközről vagy dinamikus e‑mail generátorról, a **get element computed style** és **retrieve text color** (vagy bármely más tulajdonság) képesség finomhangolt vezérlést biztosít böngésző nélkül.
 
 Futtasd a kódot, módosítsd a CSS‑t, és figyeld, ahogy a konzol megmutatja a weboldalad pontos színeit. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 以编程方式应用字体样式 – 快速 C# 指南
 url: /zh/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式应用字体样式 – 快速 C# 指南
 
 是否曾经需要**apply font style**到 UI 元素，却不知从何入手？你并非唯一——大多数开发者在首次尝试动态文本格式化时都会遇到这个难题。好消息是？只需几分钟，你就能准确地了解如何更改标签的外观、去除文本下划线，以及以编程方式设置粗体文本，而无需在海量文档中搜索。
@@ -214,10 +210,3 @@ namespace FontStyleDemo
 接下来可以做什么？尝试将此方法与用户驱动的设置结合，或实验其他 `FontStyle` 标志，如 `Strikeout`。你甚至可以提供一个小型 UI 面板，让非技术用户在运行时选择粗体、斜体或下划线——无需重新编译。
 
 如果你觉得本**text formatting tutorial**有帮助，欢迎留下评论或分享你的变体。祝编码愉快，愿你的 UI 始终如你所愿！
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

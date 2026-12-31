@@ -23,10 +23,6 @@ title: Cách lấy style trong Java – Truy xuất CSS đã tính toán với A
 url: /vi/java/css-html-form-editing/how-to-get-style-in-java-retrieve-computed-css-with-aspose-h/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy style trong Java – Truy xuất CSS đã tính toán với Aspose.HTML
 
 Bạn đã bao giờ tự hỏi **cách lấy style** của một phần tử cụ thể khi xử lý HTML trong Java chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần CSS đã được render chính xác — chẳng hạn như màu nền của một div được đánh dấu — mà không cần mở trình duyệt.  
@@ -209,8 +205,3 @@ Bước tiếp theo? Hãy thử lấy các thuộc tính khác như `color`, `bo
 Chúc lập trình vui vẻ, và hy vọng việc trích xuất CSS của bạn luôn chính xác! 
 
 ![How to get style in Java screenshot](/images/how-to-get-style-java.png "how to get style in Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

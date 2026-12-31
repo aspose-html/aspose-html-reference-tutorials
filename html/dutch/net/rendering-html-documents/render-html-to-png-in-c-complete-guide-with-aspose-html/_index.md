@@ -24,10 +24,6 @@ title: HTML renderen naar PNG in C# – Complete gids met Aspose.HTML
 url: /nl/net/rendering-html-documents/render-html-to-png-in-c-complete-guide-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render HTML naar PNG in C# – Complete gids met Aspose.HTML
 
 Heb je ooit **HTML naar PNG moeten renderen** maar wist je niet welke bibliotheek je scherpe resultaten zou geven? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze een live webpagina willen vastleggen voor rapporten, miniatuurafbeeldingen of e‑mailvoorbeelden.  
@@ -200,8 +196,3 @@ Met deze basis kun je **webpagina naar afbeelding converteren**, **HTML als PNG 
 - Combineer meerdere renders tot één spritesheet voor UI‑asset‑pijplijnen.
 
 Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

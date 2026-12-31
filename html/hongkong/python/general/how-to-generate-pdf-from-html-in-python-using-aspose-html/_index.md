@@ -58,10 +58,6 @@ title: 如何在 Python 中使用 Aspose.HTML 從 HTML 生成 PDF
 url: /zh-hant/python/general/how-to-generate-pdf-from-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 Aspose.HTML 從 HTML 產生 PDF
 
 如果您需要在 Python 專案中 **從 HTML 產生 PDF**，本指南將示範使用 Aspose.HTML 的完整步驟。您將獲得一個完整、單次呼叫的解決方案，將 HTML 檔案直接轉換為 PDF，無需任何中間檔案，解答常見的 *如何將 HTML 轉換為 PDF* 問題，提供乾淨且可投入生產的方式。
@@ -92,7 +88,7 @@ url: /zh-hant/python/general/how-to-generate-pdf-from-html-in-python-using-aspos
 首先，從 PyPI 安裝官方的 Aspose.HTML 套件。此函式庫包含本教學中多次使用的 `Converter` 類別。
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **為何需要此步驟？** 安裝套件可確保您擁有最新、功能完整的 API，支援 **python convert HTML to PDF**，並能高保真地呈現 CSS、SVG 與 JavaScript。
@@ -196,7 +192,7 @@ Converter.convert(str(html_path), str(pdf_path), settings)
 Generate PDF from HTML in Python using Aspose.HTML.
 
 This script demonstrates a complete workflow:
-1. Install Aspose.HTML (`pip install aspose-html`).
+1. Install Aspose.HTML (`pip install aspose-html-net`).
 2. Load a local or remote HTML source.
 3. Convert the source to PDF with a single call.
 4. Verify the result and handle common edge cases.
@@ -262,8 +258,3 @@ if __name__ == "__main__":
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – 完整操作指南](/html/english/)
 - [如何使用 Aspose.HTML for Java 轉換 HTML 為 PDF – Java 範例](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [使用 Aspose.HTML 轉換 HTML 為 PDF – Java 環境設定](/html/english/java/configuring-environment/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

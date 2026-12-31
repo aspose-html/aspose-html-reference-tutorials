@@ -59,11 +59,8 @@ tags:
 - javascript
 - aspose.html
 - async programming
+title: "Come chiamare Java da JavaScript con fetch asincrono e motore JS"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come chiamare Java da JavaScript con fetch asincrono e motore JS
 
@@ -302,17 +299,12 @@ Buona programmazione!
 
 ---
 
-**Last Updated:** 2026-10-09  
-**Tested With:** Aspose.HTML for Java 23.7  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-09  
+**Testato con:** Aspose.HTML for Java 23.7  
+**Autore:** Aspose
 
 ## Tutorial correlati
 
 - [Chiamare Java da Javascript Aggiungi Oggetto Host ed Esegui Javascript](/html/java/advanced-usage/call-java-from-javascript-add-host-object-and-run-javascript/)
 - [Come Eseguire Javascript in Java Guida Completa](/html/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [Abilitare l'Esecuzione di Script in Java Guida Completa Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

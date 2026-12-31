@@ -61,10 +61,6 @@ url: /sv/java/handling-zip-files/zip-file-schema-handler/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs ZIP‑post Java – ZIP‑hanterare i Aspose.HTML
 
 ## Introduktion
@@ -198,14 +194,8 @@ A: Implementera HTTP‑range‑förfrågningar genom att kontrollera `Range`‑h
 **Q: Kan den här hanteraren användas säkert i en flertrådad miljö?**  
 A: Ja, förutsatt att varje begäran skapar sin egen `ZipFile`‑instans (som visas). Undvik att dela mutabelt tillstånd mellan trådar.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [ZIP‑arkiv‑meddelandehanterare i Aspose.HTML för Java](/html/java/handling-zip-files/zip-archive-message-handler/)
 - [Hur man skapar en anpassad schemahante­rare med Aspose.HTML för Java](/html/java/custom-schema-message-handling/custom-schema-message-handler/)
 - [Anpassat schemafiltrering och meddelandehantering i Aspose.HTML för Java](/html/java/custom-schema-message-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

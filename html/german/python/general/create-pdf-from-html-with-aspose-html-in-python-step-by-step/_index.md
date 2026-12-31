@@ -57,10 +57,6 @@ title: PDF aus HTML mit Aspose.HTML in Python erstellen – Schritt‑für‑Sch
 url: /de/python/general/create-pdf-from-html-with-aspose-html-in-python-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aus HTML mit Aspose.HTML in Python erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **PDF aus HTML** in einem Python‑Projekt erstellen müssen, zeigt Ihnen dieses Tutorial genau, wie Sie das mit der Aspose.HTML‑Bibliothek erledigen. Sie erhalten ein sofort ausführbares **html to pdf example**, das eine HTML‑Seite mit nur drei Code‑Zeilen als PDF‑Datei speichert.
@@ -82,7 +78,7 @@ Keine zusätzlichen Drittanbieter‑Tools sind erforderlich – das SDK übernim
 Aspose.HTML wird über PyPI bereitgestellt, daher ist die Installation ein einziger `pip`‑Befehl.
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro‑Tipp:** Führen Sie den Befehl innerhalb einer virtuellen Umgebung aus, um Abhängigkeiten von anderen Projekten zu isolieren.
@@ -256,17 +252,10 @@ Versuchen Sie als Nächstes, einen mehrseitigen Bericht zu konvertieren, experim
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create PDF from HTML in Java – Complete Step‑by‑Step Guide](/html/english/java/conversion-html-to-other-formats/create-pdf-from-html-in-java-complete-step-by-step-guide/)
 - [Create PDF from HTML in C# – Complete Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/create-pdf-from-html-in-c-complete-step-by-step-guide/)
 - [How to Use Aspose.HTML to Configure Fonts for HTML‑to‑PDF Java](/html/english/java/configuring-environment/configure-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: ZipArchive Nasıl Kullanılır – HTML ve Kaynakları ZIP Dosyasına Kay
 url: /tr/net/html-extensions-and-conversions/how-to-use-ziparchive-save-html-and-resources-to-a-zip-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZipArchive Nasıl Kullanılır – HTML ve Kaynakları ZIP Dosyasına Kaydetme
 
 Hiç **ZipArchive nasıl kullanılır** diye merak ettiniz mi, bir HTML sayfasını resimleri, CSS'i ve diğer varlıklarıyla birlikte bir ZIP dosyasına paketlemek için? Tek başınıza değilsiniz. Birçok geliştirici, özellikle sayfa dış kaynaklara referans verdiğinde, kendine özgü bir HTML paketini dağıtmak zorunda kaldığında bir duvara çarpar. İyi haber? Birkaç C# satırı ve Aspose.HTML ile **HTML'yi ZIP'e dönüştürebilir**, **HTML'yi ZIP'e kaydedebilir** ve hatta **HTML resimlerini sıkıştırabilirsiniz** IDE'nizden çıkmadan.
@@ -274,8 +270,3 @@ Artık **ZipArchive**'i C# içinde **HTML'yi ZIP'e dönüştürmek**, **HTML'yi 
 - **ASP.NET Core ile bütünleştirme**; zip'i doğrudan istemci tarayıcısına akıtma (`FileStreamResult`).
 
 HTML zipleme, font yönetimi veya resim boyutu optimizasyonu hakkında daha fazla sorunuz mu var? Yorum bırakın ya da Stack Overflow'da bana ulaşın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

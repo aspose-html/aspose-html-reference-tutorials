@@ -22,10 +22,6 @@ title: C#에서 HTML을 이미지로 변환하기 – 완전 가이드
 url: /ko/net/html-extensions-and-conversions/convert-html-to-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 HTML을 이미지로 변환 – 완전 가이드
 
 대시보드 썸네일, 이메일 미리보기, 혹은 PDF 보고서용 **HTML을 이미지로 변환**해야 할 때가 있나요? 동적인 웹 콘텐츠를 다른 곳에 삽입해야 할 때 이런 상황이 생각보다 자주 발생합니다.  
@@ -180,8 +176,3 @@ Aspose.HTML은 파싱 중에 JavaScript를 동기식으로 실행하지만, 장�
 간단한 스크린샷부터 자동화된 보고서 생성까지, 이 기술은 규모에 따라 유연하게 확장됩니다. 다음 단계로 JPEG나 BMP 같은 다른 포맷을 시도하거나, ASP.NET Core API에 통합해 호출자에게 PNG를 직접 반환하도록 해보세요. 가능성은 사실상 무한합니다.
 
 Happy coding, and may your rendered images always look pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

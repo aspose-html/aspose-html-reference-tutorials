@@ -10,10 +10,6 @@ url: /hi/java/advanced-usage/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Java के साथ पेज नंबर जोड़ें – उन्नत उपयोग
 
 आधुनिक वेब विकास में, आपके HTML आउटपुट की दिखावट को बारीकी से समायोजित करना पठनीयता और पेशेवरता में बड़ा अंतर ला सकता है। **Aspose.HTML for Java के साथ आप आसानी से पेज नंबर जोड़ सकते हैं, मार्जिन सेट कर सकते हैं, और दस्तावेज़ लेआउट को नियंत्रित कर सकते हैं**—बिना Java छोड़े। इस गाइड में हम कई उन्नत परिदृश्यों को देखेंगे, जैसे पेज मार्जिन को अनुकूलित करना, DOM परिवर्तन की निगरानी करना, HTML5 Canvas को हेरफेर करना, फ़ॉर्म भरने को स्वचालित करना, और PDF/XPS पेज आकार को समायोजित करना।
@@ -113,7 +109,6 @@ A: नहीं। एक ही Aspose.HTML for Java लाइसेंस स�
 
 ## Aspose.HTML Java ट्यूटोरियल्स का उन्नत उपयोग
 
-
 ### [Aspose.HTML के साथ HTML पेज मार्जिन को अनुकूलित करें](./css-extensions-adding-title-page-number/)
 HTML दस्तावेज़ों में पेज मार्जिन, पेज नंबर और शीर्षक को Aspose.HTML for Java का उपयोग करके कैसे अनुकूलित करें, जानें।  
 ### [Aspose.HTML for Java के साथ DOM म्यूटेशन ऑब्ज़र्वर](./dom-mutation-observer-observing-node-additions/)
@@ -195,45 +190,27 @@ Aspose.HTML for Java के साथ Java एप्लिकेशन में
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
-
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 
 ### [MHTML से HTML निकालें – पूर्ण Java गाइड](./extract-html-from-mhtml-complete-java-guide/)
 MHTML फ़ाइल से HTML सामग्री निकालने और प्रोसेस करने के लिए Aspose.HTML for Java का उपयोग कैसे करें, सीखें।  
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
-
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 
 ### [Java में JavaScript निष्पादित करें – Java से JS चलाने की पूर्ण गाइड](./execute-javascript-in-java-complete-guide-to-running-js-from/)
 Java से JavaScript को कैसे चलाएँ, Aspose.HTML for Java का उपयोग करके पूर्ण मार्गदर्शिका।  
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
-
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose  
 
 ### [HTML से PDF Java के लिए सैंडबॉक्स का उपयोग कैसे करें – चरण‑दर‑चरण गाइड](./how-to-use-sandbox-for-html-to-pdf-java-step-by-step-guide/)
 HTML को PDF में बदलने के लिए सैंडबॉक्स सेटअप, कॉन्फ़िगरेशन और उपयोग के चरणों को सीखें।  
@@ -245,13 +222,6 @@ Aspose.HTML for Java का उपयोग करके Java एप्लिक
 
 ---
 
-**Last Updated:** 2025-11-29  
-**Tested With:** Aspose.HTML for Java 24.11  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2025-11-29  
+**परीक्षित संस्करण:** Aspose.HTML for Java 24.11  
+**लेखक:** Aspose

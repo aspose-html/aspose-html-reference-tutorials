@@ -47,10 +47,6 @@ title: Cara memuat HTML dengan Aspose.HTML di Python
 url: /id/python/general/how-to-load-html-with-aspose-html-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memuat HTML dengan Aspose.HTML di Python
 
 Jika Anda perlu **cara memuat html** dengan cepat dan aman dalam proyek Python, panduan ini menunjukkan langkah‑langkah tepatnya. Pada akhir dua kalimat pertama Anda akan mengetahui cara mengonfigurasi penanganan sumber daya, memuat file, dan menyiapkan proses untuk **HTML conversion** atau pengeditan lebih lanjut.
@@ -192,7 +188,7 @@ How to load HTML with Aspose.HTML in Python – complete demo
 """
 
 # 1️⃣ Install Aspose.HTML for Python (run once)
-# pip install aspose-html
+# pip install aspose-html-net
 
 # 2️⃣ Import required classes
 from aspose.html import HTMLDocument, ResourceHandlingOptions, PDFSaveOptions, PageSetup
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yan
 - [How to Parse HTML Java – Load, Query & Count Elements](/html/english/java/creating-managing-html-documents/how-to-parse-html-java-load-query-count-elements/)
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Handle Document Load Events in Aspose.HTML for Java](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

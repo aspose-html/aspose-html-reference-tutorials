@@ -22,10 +22,6 @@ title: HTML'yi PDF'ye Dönüştür – PDF'yi Azure Blob'a Kaydetme Tam Kılavuz
 url: /tr/java/conversion-html-to-other-formats/convert-html-to-pdf-complete-guide-to-saving-pdf-to-azure-bl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'yi PDF'ye Dönüştür – PDF'yi Azure Blob'a Kaydetme Tam Kılavuzu
 
 Hiç **HTML'yi PDF'ye dönüştürmek** ve ardından PDF'yi doğrudan Azure Blob depolama alanına bırakmak zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok geliştirici, raporlama boru hatları, fatura oluşturucular veya statik‑site dışa aktarıcıları oluştururken bu aynı sorunu yaşıyor. İyi haber? Aspose HTML Cloud ile bunu birkaç satır Java koduyla yapabilirsiniz—yerel PDF kütüphanelerine ihtiyaç yok.
@@ -162,8 +158,6 @@ Eğer boyut sıfır ise, kaynak HTML yolunu ve `PdfSaveOptions` ayarlarını tek
 
 ---
 
-![Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür](https://example.com/images/convert-html-to-pdf-azure.png "Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür")
-
 *Görsel alt metni:* **Aspose ve Azure Blob kullanarak html'yi pdf'ye dönüştür**
 
 ---
@@ -175,8 +169,3 @@ Artık **html'yi pdf'ye dönüştür** ve **pdf'yi azure blob'a kaydet** işleml
 Sırada ne var? `PdfSaveOptions` yerine `ImageSaveOptions` kullanarak PDF yerine PNG üretmeyi deneyin ya da fonksiyonu bir Azure Event Grid tetikleyicisine bağlayarak her yeni HTML dosyasının otomatik olarak dönüştürülmesini sağlayın. Bulut depolama ile isteğe bağlı dönüşümü birleştirdiğinizde sınır yoktur.
 
 İyi kodlamalar, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

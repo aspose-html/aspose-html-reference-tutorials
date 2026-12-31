@@ -24,10 +24,6 @@ title: Cómo guardar HTML con Aspose.Html – Guía completa de C#
 url: /es/net/working-with-html-documents/how-to-save-html-with-aspose-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar HTML con Aspose.Html – Guía completa en C#
 
 ¿Alguna vez te has preguntado **cómo guardar HTML** que obtienes de la web sin escribir un archivo temporal en disco? No estás solo. Muchos desarrolladores necesitan obtener una página, modificarla y luego transmitirla a un cliente o almacenarla en memoria. En este tutorial recorreremos exactamente eso—usando Aspose.Html para **cargar HTML desde URL**, convertir la URL a HTML, obtener el resultado **como una cadena**, y, lo que es crucial, mostrar **cómo crear un handler** para la gestión personalizada de recursos.
@@ -200,8 +196,3 @@ Hemos cubierto **cómo guardar HTML** usando Aspose.Html, demostrado **cargar ht
 Si encontraste útil esta guía, dale una estrella, compártela con tus compañeros, o deja un comentario con tus propias variantes. ¡Feliz codificación y disfruta de la libertad de manejar HTML completamente en memoria!  
 
 ![Cómo guardar HTML](/images/how-to-save-html.png "cómo guardar html")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

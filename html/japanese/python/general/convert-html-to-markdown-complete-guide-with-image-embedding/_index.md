@@ -26,10 +26,6 @@ title: HTML を Markdown に変換 – 画像埋め込み付き完全ガイド
 url: /ja/python/general/convert-html-to-markdown-complete-guide-with-image-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML を Markdown に変換 – 画像埋め込み完全ガイド
 
 HTML を markdown に変換する際に、貴重なインライン画像を失わない方法を考えたことはありませんか？ あなただけではありません。レガシー CMS からコンテンツを取得したり、オフラインで読むためにブログをスクレイピングしたりする場合でも、HTML をクリーンな markdown に変換するのは一般的な作業ですが、画像が関わると少し厄介に感じることがあります。
@@ -199,8 +195,3 @@ md_options.resource_saving_callback = SelectiveEmbedCallback()
 - [Java 用 Aspose.HTML で HTML を Markdown に変換](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [.NET 用 Aspose.HTML で HTML を Markdown に変換](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Java 用 Aspose.HTML で Markdown を HTML に変換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

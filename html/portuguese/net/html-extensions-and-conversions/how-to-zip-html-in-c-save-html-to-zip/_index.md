@@ -24,10 +24,6 @@ title: Como compactar HTML em C# – Salvar HTML em Zip
 url: /pt/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Compactar HTML em C# – Salvar HTML em Zip
 
 Compactar HTML em C# é uma necessidade comum quando você quer empacotar páginas web para uso offline. Seja agrupando uma única página com suas imagens ou exportando um site inteiro, **salvar HTML em zip** mantém tudo organizado e portátil. Neste tutorial vamos percorrer uma solução completa, pronta‑para‑executar, que não apenas compacta o markup HTML, mas também transmite cada recurso referenciado diretamente para o arquivo.
@@ -222,8 +218,3 @@ image.png
 Se você descompactar o arquivo e abrir `index.html` em um navegador, a imagem será exibida corretamente porque o caminho relativo foi preservado.
 
 ## Perguntas Frequentes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

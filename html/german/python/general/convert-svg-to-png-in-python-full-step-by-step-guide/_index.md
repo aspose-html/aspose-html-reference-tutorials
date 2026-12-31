@@ -62,10 +62,6 @@ title: SVG in PNG mit Python konvertieren – Vollständige Schritt‑für‑Sch
 url: /de/python/general/convert-svg-to-png-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG in PNG mit Python – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **SVG in PNG** mit Python konvertieren müssen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollten? Sie sind nicht allein; viele Entwickler stoßen auf dieses Problem, wenn sie Rasterbilder für Web‑Thumbnails oder PDF‑Berichte benötigen. In diesem Leitfaden zeigen wir, wie man eine SVG‑Datei lädt, einen soliden *python svg converter* auswählt und schließlich **SVG als PNG speichern** mit nur wenigen Codezeilen. Am Ende haben Sie ein wiederverwendbares Skript, das unter Windows, macOS und Linux funktioniert.
@@ -194,8 +190,6 @@ python convert_svg.py ./assets/logo.svg ./output/logo.png
 
 Sie sollten ein grünes Häkchen sehen und die PNG‑Datei erscheint in `./output`.  
 
-![SVG zu PNG Ausgabe](https://example.com/images/convert-svg-to-png.png "Ergebnis der SVG‑zu‑PNG‑Umwandlung")
-
 *Das obige Bild zeigt ein kleines Logo, das ursprünglich ein SVG war und jetzt als scharfes PNG gerastert ist.*
 
 ## Umgang mit Sonderfällen und häufigen Fallstricken
@@ -257,8 +251,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [svg zu png java – SVG in Bild konvertieren mit Aspose.HTML für Java](/html/english/java/conversion-html-to-other-formats/convert-svg-to-image/)
 - [SVG-Dokument als PNG rendern in .NET mit Aspose.HTML](/html/english/net/rendering-html-documents/render-svg-doc-as-png/)
 - [Aspose.HTML in .NET verwenden, um SVG-Dokument als PNG zu rendern](/html/chinese/net/rendering-html-documents/render-svg-doc-as-png/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

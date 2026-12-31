@@ -41,7 +41,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -51,10 +51,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Δημιουργία markdown από HTML – Πλήρης οδηγός Python (Aspose.HTML)
 url: /el/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Δημιουργία markdown από html – Πλήρης Οδηγός Python (Aspose.HTML)
 
@@ -98,7 +93,7 @@ url: /el/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 Μπορείτε να εγκαταστήσετε τη βιβλιοθήκη με μια εντολή pip:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Pro tip:** Αν εργάζεστε μέσα σε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πρώτα για να διατηρήσετε τις εξαρτήσεις οργανωμένες.
@@ -250,7 +245,7 @@ python convert.py
 ## Συχνές Ερωτήσεις (FAQs)
 
 **Q: Λειτουργεί αυτό σε Windows, macOS και Linux;**  
-A: Ναι. Το Aspose.HTML είναι καθαρό Python με εγγενή δυαδικά αρχεία για όλες τις κύριες πλατφόρμες. Απλώς βεβαιωθείτε ότι έχετε το σωστό wheel (`pip install aspose-html` το διαχειρίζεται).
+A: Ναι. Το Aspose.HTML είναι καθαρό Python με εγγενή δυαδικά αρχεία για όλες τις κύριες πλατφόρμες. Απλώς βεβαιωθείτε ότι έχετε το σωστό wheel (`pip install aspose-html-net` το διαχειρίζεται).
 
 **Q: Τι γίνεται αν το HTML μου περιέχει JavaScript που τροποποιεί το DOM;**  
 A: Το Aspose.HTML αναλύει μόνο το στατικό markup· δεν εκτελεί σενάρια. Για δυναμικό περιεχόμενο, αποδώστε τη σελίδα σε έναν headless browser (π.χ., Playwright) πρώτα, μετά δώστε το προκύπτον HTML στον μετατροπέα.
@@ -295,8 +290,3 @@ A: Η βιβλιοθήκη λειτουργεί με έγγραφα έως αρ�
 - [Μετατροπή HTML σε Markdown στο Aspose.HTML για Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Μετατροπή HTML σε Markdown στο .NET με Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown σε HTML Java - Μετατροπή με Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Aspose.HTML Python'da max_handling_depth Nasıl Ayarlanır – Tam Kılav
 url: /tr/python/general/how-to-set-max-handling-depth-in-aspose-html-python-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML Python'da max_handling_depth Nasıl Ayarlanır – Tam Kılavuz
 
 Hiç **max_handling_depth** değerini Aspose.HTML ile Python’da devasa bir HTML dosyası yüklerken nasıl ayarlayacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Büyük sayfalar, sonsuz iframe’ler, stil importları veya script‑tarafından oluşturulan parçalar gibi derinlemesine iç içe geçmiş kaynaklar içerebilir; bu da ayrıştırıcınızın sonsuza kadar dönmesine ya da aşırı bellek tüketmesine yol açabilir.
@@ -80,7 +76,7 @@ Aspose.HTML ile önceden deneyiminiz olmasa da sorun değil—sadece temel bir P
 ## Ön Koşullar
 
 1. Makinenizde Python 3.8 veya daha yeni bir sürüm kurulu.  
-2. .NET üzerinden Aspose.HTML for Python paketi (`aspose-html`) yüklü (`pip install aspose-html`).  
+2. .NET üzerinden Aspose.HTML for Python paketi (`aspose-html`) yüklü (`pip install aspose-html-net`).  
 3. Kontrol etmek istediğiniz iç içe kaynakları barındıran bir örnek HTML dosyası (ör. `big_page.html`).  
 
 Bu gereksinimlere sahipseniz, harika—hadi başlayalım.
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Message Handling and Networking in Aspose.HTML for Java](/html/english/java/message-handling-networking/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
 - [Data Handling and Stream Management in Aspose.HTML for Java](/html/english/java/data-handling-stream-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: كيفية تشغيل السكريبتات – تنفيذ JavaScript وا
 url: /ar/java/advanced-usage/how-to-run-scripts-in-java-complete-guide-to-execute-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل النصوص البرمجية – تنفيذ JavaScript واستخراج البيانات
 
 إذا كنت بحاجة إلى **كيفية تشغيل النصوص البرمجية** المضمنة في صفحة HTML من تطبيق Java بسيط، فقد وجدت المكان المناسب. العديد من سيناريوهات استخراج الويب أو الأتمتة تفشل لأن البيانات لا تظهر إلا بعد تنفيذ JavaScript الخاص بالصفحة. في هذا الدرس ستتعلم طريقة كاملة وجاهزة للإنتاج **لتشغيل النصوص البرمجية**، ثم **الحصول على العنصر بواسطة المعرف**، وأخيرًا **استخراج النص الداخلي** باستخدام Aspose.HTML for Java. سنتطرق أيضًا إلى **كيفية تنفيذ JavaScript** في بيئات أخرى ولماذا **تشغيل JavaScript في Java** يمكن أن يكون نقطة تحول للأتمتة بدون واجهة.
@@ -347,11 +343,3 @@ A: ضع ملف `.lic` على مسار الفئة (classpath) أو استدعِ `
 - [تمكين تنفيذ النص البرمجي في Java دليل Aspose HTML الكامل](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [تنفيذ Javascript في Java دليل Aspose HTML الكامل](/html/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/)
 - [تشغيل Javascript في HTML باستخدام Aspose Html For Java دليل كامل](/html/java/editing-html-documents/run-javascript-in-html-with-aspose-html-for-java-full-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

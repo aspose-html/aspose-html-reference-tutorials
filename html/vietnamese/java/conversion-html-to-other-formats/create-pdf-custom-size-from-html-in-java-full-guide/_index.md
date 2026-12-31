@@ -52,10 +52,6 @@ title: Cách đặt kích thước trang PDF khi chuyển đổi HTML sang PDF t
 url: /vi/java/conversion-html-to-other-formats/create-pdf-custom-size-from-html-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt kích thước trang PDF khi chuyển HTML sang PDF trong Java
 
 Bạn đã bao giờ cần **tạo tệp PDF kích thước tùy chỉnh** từ nguồn HTML nhưng không chắc cách kiểm soát kích thước hoặc độ nét của hình ảnh? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi đầu ra A4 mặc định trông không đúng với mẫu hoá đơn hoặc tờ rơi marketing của họ.  
@@ -186,9 +182,7 @@ Biên dịch lớp, thực thi nó, và mở `output.pdf`. Bạn sẽ thấy HTM
 - **DPI không mong muốn** – Kiểm tra lại rằng bạn không ghi đè độ phân giải ở bước sau trong pipeline (ví dụ, qua một công cụ xử lý PDF).
 
 ## Tham chiếu hình ảnh
-Dưới đây là một ảnh chụp nhanh của PDF đã tạo (A5 dọc). Văn bản alt cố ý chứa từ khóa chính để mục đích SEO.
-
-![Ví dụ tạo PDF kích thước tùy chỉnh](https://example.com/images/create-pdf-custom-size.png "Ví dụ tạo PDF kích thước tùy chỉnh")
+Dưới đây là một ảnh chụp nhanh của PDF đã tạo (A5 dọc).
 
 ## Tóm tắt: những gì chúng ta đã đạt được
 Chúng tôi **đã tạo một chương trình Java chuyển HTML sang PDF**, **đặt kích thước trang tùy chỉnh**, và **tăng DPI** để có đầu ra sắc nét hơn. Giải pháp tự chứa, chỉ sử dụng Aspose.HTML, và có thể đưa vào bất kỳ dự án Maven nào.
@@ -221,20 +215,12 @@ A: Cần giấy phép thương mại Aspose.HTML cho production; giấy phép đ
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.HTML for Java 23.9  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.HTML for Java 23.9  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Chuyển HTML sang PDF Java – Cấu hình môi trường trong Aspose.HTML](/html/java/configuring-environment/)
 - [Cách chuyển HTML sang PDF Java - Đặt lề trang với Aspose.HTML](/html/java/advanced-usage/css-extensions-adding-title-page-number/)
 - [Chuyển Canvas sang PDF với Aspose.HTML cho Java](/html/java/advanced-usage/html5-canvas-manipulation-using-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hogyan töltsünk be nagy HTML fájlt Pythonban az Aspose.HTML segítség
 url: /hu/python/general/how-to-load-large-html-file-in-python-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be nagy HTML fájlt Pythonban az Aspose.HTML segítségével
 
 Ha **nagy HTML fájlt** kell betöltenie Pythonban, az Aspose.HTML gyors, memóriahatékony módot biztosít a dokumentum elemzésére és feldolgozására. Ez az útmutató bemutatja a teljes munkafolyamatot, a SDK telepítésétől a forráskezelés konfigurálásáig, hogy tudja, **hogyan állítsa be a maximális mélységet** a biztonságos elemzéshez.
@@ -90,7 +86,7 @@ Az alábbi lépések Python 3.9+ környezetben Windows, macOS vagy Linux alatt
 Nyisson egy terminált, és futtassa:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 A csomag tartalmazza a `HTMLDocument` osztályt és a `ResourceHandlingOptions` típust, amelyek a **load html document python** szkriptekhez szükségesek.
@@ -234,7 +230,7 @@ A konzolon meg kell jelennie a címnek és egy HTML forrásrészletnek, ami mege
 | **Out‑of‑memory hibák**, ha a HTML fájl több száz megabájtnál nagyobb | Az Aspose.HTML az egész DOM-ot memóriába tölti | Használja a `max_handling_depth`‑t a mély erőforráslekérés leállításához, és fontolja meg a nagy eszközök streamingjét külön |
 | **Hiányzó külső képek vagy CSS** | A mélységkorlát túl alacsony, ezért az erőforrások figyelmen kívül maradnak | Növelje a `max_handling_depth`‑t `2`‑re vagy `3`‑ra, ha ezekre az erőforrásokra szüksége van |
 | **Helytelen fájlútvonal** | A relatív útvonalak a jelenlegi munkakönyvtárhoz vannak relatívak | Használjon abszolút útvonalakat vagy `os.path.abspath`‑t a normalizáláshoz |
-| **Nem támogatott HTML5 funkciók** | Régebbi Aspose.HTML verziók nem támogatják teljesen a legújabb specifikációkat | Frissítse a legújabb SDK‑ra (`pip install --upgrade aspose-html`) |
+| **Nem támogatott HTML5 funkciók** | Régebbi Aspose.HTML verziók nem támogatják teljesen a legújabb specifikációkat | Frissítse a legújabb SDK‑ra (`pip install --upgrade aspose-html-net`) |
 
 **Pro tipp:** Nagy mennyiségű fájl kötegelt feldolgozásakor használjon egyetlen `ResourceHandlingOptions` példányt, hogy elkerülje az ismételt allokációkat.
 
@@ -266,8 +262,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [HTML dokumentumok betöltése fájlból az Aspose.HTML Java verzióban](/html/english/java/creating-managing-html-documents/load-html-documents-from-file/)
 - [Dokumentum betöltési események kezelése az Aspose.HTML Java verzióban](/html/english/java/creating-managing-html-documents/handle-document-load-events/)
 - [Időkorlát beállítása – Hálózati időkorlát kezelése az Aspose.HTML Java verzióban](/html/english/java/message-handling-networking/network-timeout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

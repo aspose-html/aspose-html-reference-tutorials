@@ -24,10 +24,6 @@ title: Egyéni erőforráskezelő C#-ban – HTML betöltése és ZIP-ként ment
 url: /hu/net/html-extensions-and-conversions/custom-resource-handler-in-c-load-html-and-save-as-zip/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi erőforráskezelő – HTML betöltése URL‑ről és HTML mentése ZIP‑ként
 
 Szükséged volt már **custom resource handler**‑re, hogy egy élő oldalt lekérj, minden képet, szkriptet és stíluslapot elments, majd az egészet egy rendezett ZIP‑fájlban szállítsd? Nem vagy egyedül. Sok automatizálási projektben – gondolj offline olvasókra, archiváló eszközökre vagy tesztkészletekre – **load HTML from URL**‑t szeretnél, minden külső erőforrást rögzíteni, majd **save HTML as ZIP**‑t anélkül, hogy a lemezhez nyúlnál.  
@@ -212,8 +208,3 @@ Most bemutattuk, hogyan lehet egy **custom resource handler** a kulcs a **load H
 Következő lépések? Próbáld meg a `MemoryStream`‑et fájl‑alapú stream‑re cserélni, hogy nagyobb oldalakat kezelj, vagy kísérletezz a `HtmlSaveOptions`‑szel a kimeneti elrendezés testreszabásához. Érdemes megvizsgálni az Aspose.HTML PDF konverziós képességeit is, ha valaha **download HTML with resources**-t PDF‑ként szeretnéd, a ZIP helyett.
 
 Boldog kódolást, és legyenek a archiváid mindig rendezettek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Comment enregistrer du HTML au format PDF avec Aspose.HTML pour Python
 url: /fr/python/general/how-to-save-html-as-pdf-with-aspose-html-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer du HTML en PDF avec Aspose.HTML pour Python
 
 Si vous devez **save HTML as PDF** sans installer un navigateur lourd, Aspose.HTML pour Python fournit une solution légère côté serveur. Que le fichier source soit une page Web modeste ou un document massif de plusieurs mégaoctets, vous pouvez le convertir en PDF en quelques lignes de code tout en contrôlant l'utilisation de la mémoire.
@@ -73,7 +69,7 @@ Dans ce guide, vous apprendrez comment **convert HTML to PDF**, configurer la ge
 
 * Python 3.8 ou une version plus récente installé.
 * Une licence active d'Aspose.HTML pour Python (ou une clé d'évaluation temporaire).
-* Le package `aspose-html` installé via `pip install aspose-html`.
+* Le package `aspose-html` installé via `pip install aspose-html-net`.
 * Une copie locale du fichier HTML que vous souhaitez convertir (le tutoriel utilise `huge.html` comme espace réservé).
 
 > **Astuce :** Conservez le fichier HTML et le PDF de sortie dans le même répertoire pour simplifier la gestion des chemins, surtout lors du test de gros fichiers.
@@ -220,8 +216,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Convertir du HTML en PDF avec Aspose.HTML – Guide complet de manipulation](/html/english/)
 - [Comment convertir du HTML en PDF Java – Utilisation d'Aspose.HTML pour Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convertir du HTML en PDF en .NET avec Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ schemas:
       it to a file, and link it as shown above.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Edit CSS: Advanced External CSS Editing with Aspose.HTML for Java
 
 ## Introduction
@@ -176,14 +172,6 @@ You now have a complete, end‑to‑end example of **how to edit css** using Asp
 
 ## Related Tutorials
 
-- [Add CSS to HTML Documents with Aspose.HTML for Java]({{< relref "html/java/editing-html-documents/apply-external-css-html-documents/_index.md" >}})
-- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java]({{< relref "html/java/editing-html-documents/add-inline-css-html-documents/_index.md" >}})
-- [Advanced CSS Extension Techniques with Aspose.HTML for Java]({{< relref "html/java/css-html-form-editing/advanced-css-extension/_index.md" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Add CSS to HTML Documents with Aspose.HTML for Java](../apply-external-css-html-documents/)
+- [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](../add-inline-css-html-documents/)
+- [Advanced CSS Extension Techniques with Aspose.HTML for Java](../../css-html-form-editing/advanced-css-extension/)

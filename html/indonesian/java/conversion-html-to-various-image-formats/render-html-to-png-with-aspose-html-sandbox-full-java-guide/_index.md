@@ -24,10 +24,6 @@ title: Render HTML ke PNG dengan Aspose.HTML Sandbox – Panduan Lengkap Java
 url: /id/java/conversion-html-to-various-image-formats/render-html-to-png-with-aspose-html-sandbox-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # render html ke png dengan Aspose.HTML Sandbox – Panduan Lengkap Java
 
 Pernah membutuhkan untuk **render html to png** tetapi tidak yakin perpustakaan mana yang akan memberikan hasil pixel‑perfect? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mereka mencoba mengubah halaman web live menjadi gambar statis untuk thumbnail, pratinjau email, atau pembuatan PDF.  
@@ -199,8 +195,6 @@ renderingOptions.setOutputFile("output/example.jpeg");
 
 ## Konfirmasi Visual  
 
-![contoh output render html ke png](https://example.com/assets/rendered-example.png "contoh output render html ke png")
-
 *Gambar di atas menunjukkan PNG yang dihasilkan oleh potongan kode, mengonfirmasi bahwa halaman dirender persis seperti yang diharapkan.*
 
 ---
@@ -212,8 +206,3 @@ Anda kini memiliki solusi menyeluruh untuk **render html to png** menggunakan AP
 Langkah selanjutnya? Coba ganti URL dengan dasbor dinamis, bereksperimen dengan dimensi viewport berbeda untuk screenshot seluler, atau rangkaikan kode ini ke dalam pipeline pembuatan PDF. Kemungkinannya tak terbatas, dan dengan isolasi sandbox Anda tidak perlu khawatir tentang efek samping pada aplikasi utama Anda.
 
 Masih ada pertanyaan? Tinggalkan komentar, bereksperimen, dan selamat merender!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

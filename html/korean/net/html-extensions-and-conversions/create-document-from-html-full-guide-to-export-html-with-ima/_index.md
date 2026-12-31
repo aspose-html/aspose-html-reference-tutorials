@@ -58,10 +58,6 @@ title: HTML에서 문서 만들기 – 이미지와 함께 HTML을 내보내고 
 url: /ko/net/html-extensions-and-conversions/create-document-from-html-full-guide-to-export-html-with-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에서 문서 만들기 – 전체 튜토리얼
 
 HTML에서 **문서를 만들고** 이미지를 함께 유지하는 방법을 몰라 고민해 본 적이 있나요? 당신만 그런 것이 아닙니다. 많은 웹‑투‑문서 시나리오에서 이미지가 사라져 원본과 전혀 다른 깨진 페이지가 됩니다.  
@@ -303,8 +299,3 @@ ZIP을 탐색하면 `Resources` 폴더와 함께 HTML 파일이 존재하고, �
 - [How to Zip HTML in C# – Save HTML to Zip](/html/english/net/html-extensions-and-conversions/how-to-zip-html-in-c-save-html-to-zip/)
 - [Save HTML as ZIP – Complete C# Tutorial](/html/english/net/html-extensions-and-conversions/save-html-as-zip-complete-c-tutorial/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

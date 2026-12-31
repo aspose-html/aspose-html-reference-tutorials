@@ -43,10 +43,6 @@ title: Cách chèn hình ảnh trong chuyển đổi HTML‑to‑Markdown
 url: /vi/python/general/how-to-embed-images-in-html-to-markdown-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng hình ảnh trong chuyển đổi HTML‑to‑Markdown
 
 Bạn đã bao giờ tự hỏi **cách nhúng hình ảnh** khi cần chuyển một trang web thành Markdown sạch sẽ chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi Markdown được tạo ra chứa các liên kết hình ảnh bị hỏng thay vì hình ảnh thực tế.  
@@ -60,7 +56,7 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp hoàn ch�
 ## Yêu cầu trước
 
 - Đã cài đặt Python 3.8 hoặc mới hơn.
-- Có giấy phép Aspose.HTML for Python đang hoạt động (hoặc dùng bản dùng thử miễn phí). Bạn có thể cài đặt gói bằng `pip install aspose-html`.
+- Có giấy phép Aspose.HTML for Python đang hoạt động (hoặc dùng bản dùng thử miễn phí). Bạn có thể cài đặt gói bằng `pip install aspose-html-net`.
 - Một tệp HTML mẫu chứa ít nhất một thẻ `<img>` (chúng tôi sẽ gọi nó là `page-with-images.html`).
 - Hiểu biết cơ bản về các script Python và môi trường ảo.
 
@@ -83,7 +79,7 @@ Mỗi bước được chia thành một phần riêng, đầy đủ mã và gi�
 First, install the library if you haven’t already:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv .venv`) để giữ các phụ thuộc riêng biệt. Điều này ngăn ngừa xung đột phiên bản với các dự án khác.
@@ -164,8 +160,6 @@ Những mẹo này giúp bạn tinh chỉnh quy trình **chuyển đổi html sa
 
 Dưới đây là script hoàn chỉnh, tự chứa, tích hợp mọi bước đã thảo luận. Thay thế `YOUR_DIRECTORY` bằng thư mục thực tế chứa tệp HTML của bạn.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -173,8 +167,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Chuyển đổi HTML sang Markdown trong .NET với Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Chuyển đổi HTML sang Markdown trong Aspose.HTML cho Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Cách chuyển đổi HTML sang PDF Java – Sử dụng Aspose.HTML cho Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

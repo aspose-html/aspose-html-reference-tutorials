@@ -49,10 +49,6 @@ title: Vytvořte PDF z HTML – Průvodce Aspose.HTML pro Python
 url: /cs/python/general/create-pdf-from-html-aspose-html-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z HTML – Průvodce Aspose.HTML pro Python
 
 Už jste někdy potřebovali **vytvořit PDF z HTML** pomocí Pythonu? V tomto tutoriálu vás provedeme přesně kroky, jak **vytvořit PDF z HTML** s Aspose.HTML, abyste mohli exportovat HTML jako PDF bez hledání služeb třetích stran.  
@@ -76,7 +72,7 @@ Pokud jste někdy zírali na obrovskou HTML zprávu a přemýšleli, jak ji pře
 Nejprve si stáhněte knihovnu z PyPI. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Pokud používáte virtuální prostředí (vřele doporučeno), aktivujte jej před instalací. Tím zajistíte, že váš projekt zůstane přehledný a nedojde ke konfliktu s jinými balíčky.
@@ -236,17 +232,10 @@ Klidně experimentujte s různými nastaveními `PdfSaveOptions`, vkládejte pí
 
 Šťastné programování a ať se vaše PDF vždy vykreslí přesně tak, jak jste si představovali!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

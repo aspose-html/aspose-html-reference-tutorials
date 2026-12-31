@@ -23,10 +23,6 @@ title: Aspose.HTML로 HTML 출력 생성 – 전체 C# 가이드
 url: /ko/net/html-extensions-and-conversions/generate-html-output-with-aspose-html-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML를 사용한 HTML 출력 생성 – 전체 C# 가이드
 
 템플릿에서 파일 시스템을 건드리지 않고 **HTML 출력 생성**을 할 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 서버‑사이드 시나리오에서 HTML을 스트림으로 필요로 합니다—예를 들어 압축하거나, HTTP로 전송하거나, 다른 문서에 삽입할 때.  
@@ -236,8 +232,3 @@ class Program
 * **ASP.NET Core 엔드포인트로 스트림 전송**하여 실시간 PDF 변환
 
 위 항목들을 시도해 보세요. Aspose.HTML 렌더링 엔진이 얼마나 유연한지 금방 체감하실 겁니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

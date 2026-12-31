@@ -40,10 +40,6 @@ url: /ko/java/editing-html-documents/advanced-external-css-editing/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS 편집 방법: Aspose.HTML for Java를 사용한 고급 외부 CSS 편집
 
 ## 소개
@@ -171,20 +167,12 @@ A: 물론입니다. 런타임 데이터에 기반해 Java에서 CSS 문자열을
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.HTML for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-19  
+**테스트 환경:** Aspose.HTML for Java 23.12 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose.HTML for Java를 사용하여 HTML 문서에 CSS 추가](/html/java/editing-html-documents/apply-external-css-html-documents/)
 - [Aspose.HTML for Java에서 HTML 문서에 인라인 CSS 추가 방법](/html/java/editing-html-documents/add-inline-css-html-documents/)
 - [Aspose.HTML for Java를 사용한 고급 CSS 확장 기술](/html/java/css-html-form-editing/advanced-css-extension/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

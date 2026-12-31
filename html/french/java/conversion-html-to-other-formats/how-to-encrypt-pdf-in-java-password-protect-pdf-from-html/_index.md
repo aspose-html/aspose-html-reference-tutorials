@@ -24,10 +24,6 @@ title: Comment chiffrer un PDF en Java – Protéger un PDF par mot de passe dep
 url: /fr/java/conversion-html-to-other-formats/how-to-encrypt-pdf-in-java-password-protect-pdf-from-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment chiffrer un PDF en Java – Protéger un PDF par mot de passe depuis HTML
 
 Vous vous êtes déjà demandé **comment chiffrer des PDF** directement depuis votre code Java ? Peut‑être que vous créez un portail web qui permet aux utilisateurs de télécharger des rapports, mais vous devez garder ces documents à l’abri des regards indiscrets. Bonne nouvelle ? Avec Aspose.HTML for Java, vous pouvez **protéger les PDF par mot de passe** lors de la conversion de pages HTML en PDF—sans outils supplémentaires, sans étapes manuelles.
@@ -172,8 +168,6 @@ Converter.convertDocument(
 
 ### Vue d’ensemble visuelle
 
-![schéma de chiffrement PDF](https://example.com/images/pdf-encryption.png "schéma de chiffrement PDF")
-
 *Le diagramme illustre le flux : HTML → Converter → PdfSaveOptions (avec chiffrement) → PDF chiffré.*
 
 ---
@@ -207,8 +201,3 @@ Nous avons commencé avec la question **comment chiffrer un PDF** lors de la con
 - **Explorer d’autres combinaisons de permissions** : essayez de désactiver l’impression pour les documents hautement confidentiels.
 - **Traitement par lots de plusieurs fichiers HTML** : encapsulez la conversion dans une boucle et générez un zip de PDF chiffrés.
 - **Combiner avec des signatures numériques** : après le chiffrement, utilisez Aspose.PDF pour ajouter une signature cryptographique afin d’assurer la non‑répudiation
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak načíst HTML v Pythonu pomocí Aspose.HTML
 url: /cs/python/general/how-to-load-html-in-python-using-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst HTML v Pythonu pomocí Aspose.HTML
 
 Pokud potřebujete **how to load html** v Python aplikaci, tento průvodce vám ukáže přesné kroky s Aspose.HTML. Ať už parsujete webovou stránku, extrahujete data nebo jen zobrazujete obsah, uvidíte, jak načíst HTML soubor, který Python dokáže zpracovat, a jak vytvořit objekt `HTMLDocument` z něj.
@@ -57,7 +53,7 @@ Pokud potřebujete **how to load html** v Python aplikaci, tento průvodce vám 
 Než budete moci **load html file python**, nainstalujte oficiální balíček z PyPI:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv .venv`), aby byly závislosti izolovány.
@@ -216,8 +212,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [how to use handler in Aspose.HTML – Load HTML, Save as ZIP](/html/english/net/html-extensions-and-conversions/how-to-use-handler-in-aspose-html-load-html-save-as-zip/)
 - [How to Enable JavaScript in Aspose HTML – Load HTML & Get Text](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

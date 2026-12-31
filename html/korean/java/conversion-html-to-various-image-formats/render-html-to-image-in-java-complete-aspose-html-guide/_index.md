@@ -53,10 +53,6 @@ title: Java에서 HTML을 이미지로 렌더링 – 완전한 Aspose.HTML 가�
 url: /ko/java/conversion-html-to-various-image-formats/render-html-to-image-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 이미지로 렌더링 – 완전한 Aspose.HTML 가이드
 
 HTML을 이미지로 **렌더링**해야 할 때, 브라우저 없이 할 수 있는 Java 라이브러리가 무엇인지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—예를 들어 자동 스크린샷 서비스, 이메일 썸네일 생성기, 혹은 PDF‑우선 워크플로우—에서 실시간 웹 페이지를 PNG로 변환하는 것이 일상적인 요구사항입니다.  
@@ -215,8 +211,3 @@ imgOpts.setBackgroundColor(java.awt.Color.TRANSPARENT);
 - [Aspose.HTML for Java를 사용한 HTML을 PNG로 변환](/html/english/java/converting-html-to-various-image-formats/convert-html-to-png/)
 - [Aspose.HTML 메시지 핸들러를 사용한 Java에서 HTML을 PNG로 변환](/html/english/java/configuring-environment/use-message-handlers/)
 - [HTML to Image Java – Aspose.HTML로 HTML을 TIFF로 변환](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

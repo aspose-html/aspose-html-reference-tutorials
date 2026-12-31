@@ -46,10 +46,6 @@ title: HTML konvertálása AVIF formátumba az Aspose.HTML segítségével – T
 url: /hu/java/conversion-html-to-various-image-formats/convert-html-to-avif-with-aspose-html-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML konvertálása AVIF formátumba Aspose.HTML – Teljes Java útmutató
 
 Gondolkodtál már azon, hogyan **konvertálhatod a HTML‑t AVIF‑be** anélkül, hogy parancssori eszközökkel vagy ismeretlen könyvtárakkal küzdenél? Nem vagy egyedül. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan **konvertálhatod a HTML‑t AVIF‑be** az erőteljes Aspose.HTML for Java API segítségével, és érintjük a **aspose html convert image** feladatok szélesebb témáját is.
@@ -213,15 +209,8 @@ Következő lépések? Kísérletezz különböző `quality` beállításokkal, 
 
 Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz! 🚀
 
-![HTML AVIF konvertálás diagram](placeholder-image.png){alt="HTML AVIF konvertálás"}
-
 ## Mit érdemes még megtanulni?
 
 - [HTML konvertálása WebP‑re – Teljes Java útmutató Aspose.HTML‑vel](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [Hogyan konvertáljunk HTML‑t JPEG‑re az Aspose.HTML for Java használatával](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
 - [HTML képpé Java – HTML konvertálása TIFF‑re az Aspose.HTML‑vel](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Wie man ein HTML‑Dokument aus einer Datei mit Aspose.HTML in C# lädt
 url: /de/net/working-with-html-documents/how-to-load-html-document-from-file-with-aspose-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein HTML-Dokument aus einer Datei mit Aspose.HTML in C# lädt
 
 Wenn Sie ein **HTML-Dokument aus einer Datei laden** und dessen Rendering steuern müssen, zeigt Ihnen dieses Tutorial eine komplette, sofort ausführbare Lösung. Sie sehen, wie Sie die Bilddarstellung konfigurieren, Text‑Hinting aktivieren und einen benutzerdefinierten Resource‑Handler bereitstellen, der leere Streams für externe Ressourcen zurückgibt. Am Ende der Anleitung können Sie das verarbeitete HTML in einen Memory‑Stream oder ein anderes gewünschtes Ziel speichern.
@@ -229,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [HTML mit einem Remote‑Server in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-remote-server/)
 - [HTML über URL in .NET mit Aspose.HTML laden](/html/english/net/html-document-manipulation/load-html-using-url/)
 - [Wie man HTML in C# speichert – Komplett‑Leitfaden mit benutzerdefiniertem Resource‑Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

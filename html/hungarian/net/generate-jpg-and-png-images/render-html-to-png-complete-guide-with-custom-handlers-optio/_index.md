@@ -42,10 +42,6 @@ title: HTML renderelése PNG‑be – Teljes útmutató egyedi kezelőkkel és b
 url: /hu/net/generate-jpg-and-png-images/render-html-to-png-complete-guide-with-custom-handlers-optio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML renderelése PNG‑be – Teljes útmutató egyedi kezelőkkel és beállításokkal
 
 Valaha is szükséged volt **HTML PNG‑be renderelésére**, de nem tudtad, melyik API‑hívásokat kellene használni? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába hírlevelek, bélyegképek vagy PDF‑szerű előnézetek készítésekor. A jó hír? Néhány C# sorral **HTML‑t képpé konvertálhatsz** futás közben, és még a *kép renderelési beállításokat* is finomhangolhatod a tökéletes eredményért.
@@ -284,8 +280,3 @@ Próbáld ki, finomhangold a beállításokat, és hagyd, hogy a renderelt képe
 - [Hogyan renderelj HTML‑t PNG‑be – Teljes C# útmutató](/html/english/net/rendering-html-documents/how-to-render-html-as-png-complete-c-guide/)
 - [Hogyan használjuk az Aspose‑t HTML PNG‑be rendereléshez – Lépésről‑lépésre útmutató](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [PNG létrehozása HTML‑ből – Teljes C# renderelési útmutató](/html/english/net/rendering-html-documents/create-png-from-html-full-c-rendering-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Mengompres HTML dengan Aspose HTML – Panduan Lengkap
 url: /id/net/advanced-features/how-to-zip-html-with-aspose-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meng‑zip HTML dengan Aspose HTML – Panduan Lengkap
 
 Pernah perlu **meng‑zip HTML** bersama semua gambar, file CSS, dan skrip yang direferensikannya? Mungkin Anda sedang membuat paket unduhan untuk sistem bantuan offline, atau hanya ingin mengirim situs statis sebagai satu file. Bagaimanapun, mempelajari **cara meng‑zip HTML** adalah keterampilan berguna dalam kotak peralatan pengembang .NET.
@@ -246,8 +242,3 @@ Kami baru saja mendemonstrasikan **cara meng‑zip HTML** menggunakan Aspose.HTM
 Sekarang Anda dapat dengan percaya diri membuat paket zip untuk situs statis, mengekspor bundel dokumentasi, atau bahkan mengotomatisasi backup offline—semua dengan beberapa baris kode C#.
 
 Ada trik lain yang ingin Anda bagikan? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

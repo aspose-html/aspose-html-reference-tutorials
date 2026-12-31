@@ -49,11 +49,8 @@ tags:
 - java
 - asynchronous
 - completablefuture
+title: "Cara menjalankan JavaScript di Java dengan CompletableFuture"
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara menjalankan javascript di java dengan CompletableFuture
 
@@ -153,7 +150,6 @@ Sekarang kami menempelkan callback dengan `thenAccept` untuk mencetak hasil, dan
 > **Mengapa kami memanggil `get()`:** Dalam aplikasi nyata Anda mungkin melanjutkan pemrosesan di tempat lain. Di sini kami memblokir untuk menjaga contoh tetap mandiri.
 
 ## Gambaran Visual
-![Diagram yang menunjukkan cara menjalankan JavaScript secara asynchronous dengan CompletableFuture](https://example.com/diagram.png "Cara Menjalankan JavaScript – Alur Async")
 
 [Diagram yang menunjukkan cara menjalankan JavaScript secara asynchronous dengan CompletableFuture](https://example.com/diagram.png "Cara Menjalankan JavaScript – Alur Async")
 
@@ -230,10 +226,3 @@ A: Ya. Gunakan `scriptEngine.put("myObject", javaObject)` sebelum evaluasi; obje
 - [Cara Menjalankan Javascript Secara Asynchronous Menggunakan Completablefuture](/html/java/advanced-usage/how-to-run-javascript-asynchronously-using-completablefuture/)
 - [Aktifkan Eksekusi Skrip di Java Panduan Lengkap Aspose Html](/html/java/advanced-usage/enable-script-execution-in-java-complete-aspose-html-guide/)
 - [Eksekusi Javascript di Java Panduan Lengkap Menjalankan Js Dari](/html/java/advanced-usage/execute-javascript-in-java-complete-guide-to-running-js-from/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

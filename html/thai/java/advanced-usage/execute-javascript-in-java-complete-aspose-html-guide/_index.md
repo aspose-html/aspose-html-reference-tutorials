@@ -33,10 +33,6 @@ title: เรียกใช้ JavaScript ใน Java – คู่มือ As
 url: /th/java/advanced-usage/execute-javascript-in-java-complete-aspose-html-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดำเนินการ JavaScript ใน Java – คู่มือเต็ม Aspose.HTML
 
 เคยสงสัยไหมว่า **execute JavaScript in Java** ทำได้อย่างไรโดยไม่ต้องเปิดเบราว์เซอร์? ในหลายสถานการณ์อัตโนมัติคุณต้องประเมินสคริปต์, อ่านค่า, หรือแค่บันทึกบางอย่างจากฝั่ง Java. ข่าวดีคือ Aspose.HTML ทำให้เรื่องนี้ง่ายดายมาก.
@@ -209,8 +205,3 @@ java -cp "out:libs/*" JsEngineDemo
 - [How to Run JavaScript in Java – Complete Guide](/html/english/java/advanced-usage/how-to-run-javascript-in-java-complete-guide/)
 - [How to Add CSS – Inline CSS to HTML Documents in Aspose.HTML for Java](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [How to Add Handler with Aspose.HTML for Java](/html/english/java/message-handling-networking/custom-message-handler/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

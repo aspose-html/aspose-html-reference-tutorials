@@ -28,10 +28,6 @@ title: Μετατροπή HTML σε Markdown – Πλήρης Οδηγός με 
 url: /el/python/general/convert-html-to-markdown-complete-guide-with-image-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή HTML σε Markdown – Πλήρης Οδηγός με Ενσωμάτωση Εικόνων
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετατρέψετε HTML σε markdown** χωρίς να χάσετε τις πολύτιμες ενσωματωμένες εικόνες; Δεν είστε μόνοι. Είτε εξάγετε περιεχόμενο από ένα παλιό CMS είτε «σκάβετε» ένα blog για ανάγνωση εκτός σύνδεσης, η μετατροπή HTML σε καθαρό markdown είναι μια συνηθισμένη εργασία που μπορεί να φαίνεται λίγο ευαίσθητη—ιδιαίτερα όταν εμπλέκονται εικόνες.
@@ -201,8 +197,3 @@ md_options.resource_saving_callback = SelectiveEmbedCallback()
 - [Convert HTML to Markdown in Aspose.HTML for Java](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [Convert HTML to Markdown in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown to HTML Java - Convert with Aspose.HTML](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

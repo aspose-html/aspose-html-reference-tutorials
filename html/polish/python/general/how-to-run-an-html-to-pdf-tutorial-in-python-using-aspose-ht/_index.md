@@ -35,10 +35,6 @@ title: Jak uruchomić samouczek HTML do PDF w Pythonie przy użyciu Aspose.HTML
 url: /pl/python/general/how-to-run-an-html-to-pdf-tutorial-in-python-using-aspose-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek HTML do PDF w Pythonie – szybki przewodnik z Aspose.HTML
 
 Jeśli potrzebujesz **samouczka html do pdf**, ten artykuł przeprowadzi Cię przez cały proces. Nauczysz się, jak **generować pdf z html** przy użyciu Pythona i konwertera Aspose HTML, nie opuszczając swojego IDE.
@@ -60,7 +56,7 @@ Pierwszym krokiem jest zainstalowanie oficjalnego pakietu Aspose.HTML. Dostarcza
 
 ```bash
 # Install the Aspose.HTML package from PyPI
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Uruchomienie powyższego polecenia dodaje moduł `aspose.html` do Twojego środowiska Pythona. Po instalacji możesz zaimportować klasę `Converter`, która jest rdzeniem **aspose html converter**.
@@ -206,8 +202,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak konwertować HTML do PDF w Javie – używając Aspose.HTML dla Javy](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [Konwertuj HTML do PDF za pomocą Aspose.HTML – pełny przewodnik krok po kroku](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Jak konwertować HTML do PDF w Javie – ustaw marginesy strony przy użyciu Aspose.HTML](/html/english/java/advanced-usage/css-extensions-adding-title-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

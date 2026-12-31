@@ -51,10 +51,6 @@ title: Как читать HTML и извлекать текст в Java — п�
 url: /ru/java/conversion-html-to-other-formats/how-to-read-html-and-extract-text-in-java-a-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать HTML и извлекать текст в Java – пошаговое руководство
 
 Если вам нужно **how to read html** из локального файла, это руководство предоставляет полное решение. Вы научитесь загружать HTML‑документ, извлекать чистый текст и при необходимости конвертировать HTML в текст с тонким контролем. К концу урока вы сможете запустить пример кода и увидеть извлечённый текст, выведенный в консоль.
@@ -307,8 +303,3 @@ java -cp .:jsoup-1.17.2.jar HtmlToTextDemo
 - [Как использовать XPath в Java – чтение HTML и извлечение текста](/html/english/java/creating-managing-html-documents/how-to-use-xpath-in-java-read-html-and-extract-text/)
 - [Как парсить HTML в Java – извлечение текста из HTML‑статей](/html/english/java/creating-managing-html-documents/how-to-parse-html-in-java-extract-text-from-html-articles/)
 - [Извлечение текста из HTML с помощью Java – полное пошаговое руководство](/html/english/java/creating-managing-html-documents/extract-text-from-html-with-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

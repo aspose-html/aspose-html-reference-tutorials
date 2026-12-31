@@ -23,10 +23,6 @@ title: Buat PDF dari HTML dengan Aspose – Panduan Langkah demi Langkah
 url: /id/net/html-extensions-and-conversions/create-pdf-from-html-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari HTML dengan Aspose – Panduan Lengkap
 
 Butuh **membuat PDF dari HTML** tetapi tidak yakin bagaimana menata konten secara dinamis? Dalam tutorial ini kami akan menunjukkan cara **memuat HTML dari string**, **menambahkan atribut style**, dan kemudian **mengonversi HTML ke PDF** dengan Aspose.HTML untuk .NET. Baik Anda sedang membangun generator faktur atau mesin laporan dinamis, pendekatan ini bekerja dengan cara yang sama—tanpa layanan eksternal, hanya kode murni.
@@ -99,8 +95,6 @@ class Program
 Buka `styled.pdf` dan Anda akan melihat frasa **Cross‑platform text** ditampilkan **tebal** dan *miring*. Petunjuk visual kecil ini membuktikan bahwa kami berhasil **menambahkan atribut style** ke HTML sebelum konversi **aspose html to pdf**.
 
 ![Output PDF yang Diformat setelah Membuat PDF dari HTML](/images/styled-pdf.png)
-
-> *Teks alt gambar mencakup kata kunci utama, memenuhi persyaratan SEO.*
 
 ## Memuat HTML dari String
 
@@ -198,8 +192,3 @@ Setiap topik ini berlandaskan pada konsep inti yang telah kami bahas: memuat HTM
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.HTML untuk detail API yang lebih mendalam.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

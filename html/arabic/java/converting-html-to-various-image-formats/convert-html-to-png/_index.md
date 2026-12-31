@@ -39,10 +39,6 @@ url: /ar/java/converting-html-to-various-image-formats/convert-html-to-png/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java HTML إلى صورة: تحويل HTML إلى PNG باستخدام Aspose.HTML
 
 ## إجابات سريعة
@@ -69,58 +65,46 @@ weight: 13
 
 ### استيراد الحزم
 الفئات `HTMLDocument` و `ImageSaveOptions` و `ImageFormat` هي جوهر واجهة برمجة تطبيقات التحويل. `HTMLDocument` هو الكائن الأعلى مستوى في Aspose.HTML الذي يمثل ملف HTML واحد في الذاكرة. `ImageSaveOptions` يحدد معلمات حفظ الصورة المرسومة، مثل الصيغة والدقة. `ImageFormat` يعدد صيغ الصور المدعومة مثل PNG و JPEG. `Converter` يوفر طرقًا ثابتة لأداء التحويل الفعلي من HTML إلى صورة.  
-```text
 ```java
 import com.aspose.html.HTMLDocument;
 import com.aspose.html.saving.ImageSaveOptions;
 import com.aspose.html.converters.Converter;
 import com.aspose.html.rendering.image.ImageFormat;
 ```
-```
 
 ### تحضير محتوى HTML
 يمكنك توفير HTML خام، قراءته من ملف، أو الإشارة إلى URL مباشر. في هذا المثال نكتب سلسلة HTML بسيطة إلى `document.html` للتوضيح.  
-```text
 ```java
 String htmlCode = "<span>Hello</span> <span>World!!</span>";
-```
 ```
 
 ### حفظ HTML إلى ملف (اختياري)
 `java.io.FileWriter` يكتب بيانات الأحرف إلى ملف باستخدام تدفق. حفظ HTML إلى ملف يجعل من السهل تتبع مشاكل العرض.  
-```text
 ```java
 try (java.io.FileWriter fileWriter = new java.io.FileWriter("document.html")) {
     fileWriter.write(htmlCode);
 }
 ```
-```
 
 ### تهيئة مستند HTML
 `HTMLDocument` يحمل ويحلل ملف HTML للعرض. أنشئ كائن `HTMLDocument` من الملف الذي حفظته للتو. يقوم هذا الكائن بتحليل العلامات، بناء DOM، وتحضير الموارد للعرض.  
-```text
 ```java
 HTMLDocument document = new HTMLDocument("document.html");
-```
 ```
 
 ### تحويل HTML إلى PNG
 `ImageSaveOptions` يضبط خصائص الصورة الناتجة مثل الصيغة و DPI. `Converter` ينفذ التحويل من `HTMLDocument` إلى ملف الصورة المحدد. قم بتكوين `ImageSaveOptions` – يمكنك ضبط DPI، لون الخلفية، وصيغة الإخراج. ثم استدعِ `document.save` مع خيار PNG.  
-```text
 ```java
 ImageSaveOptions options = new ImageSaveOptions(ImageFormat.Png);
 Converter.convertHTML(document, options, "output.png");
 ```
-```
 
 ### تنظيف
 `dispose()` يحرر الموارد الأصلية التي يحتفظ بها كائن `HTMLDocument`. قم بإلغاء تهيئة `HTMLDocument` لتحرير الموارد الأصلية وإغلاق أي تدفقات مفتوحة.  
-```text
 ```java
 if (document != null) {
     document.dispose();
 }
-```
 ```
 
 تهانينا! الآن لديك تحويل **java html to image** يعمل في تطبيق Java الخاص بك. يمكن تخزين PNG المُنشأ، إرساله عبر HTTP، أو تضمينه في التقارير.
@@ -157,13 +141,7 @@ if (document != null) {
 **تم الاختبار مع:** Aspose.HTML for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 - [HTML إلى صورة Java – تحويل HTML إلى TIFF باستخدام Aspose.HTML](/html/java/conversion-html-to-various-image-formats/convert-html-to-tiff/)
 - [تحويل Html إلى Webp دليل Java كامل مع Aspose Html](/html/java/conversion-html-to-various-image-formats/convert-html-to-webp-complete-java-guide-with-aspose-html/)
 - [تحويل HTML إلى صيغ صور مختلفة](/html/java/converting-html-to-various-image-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

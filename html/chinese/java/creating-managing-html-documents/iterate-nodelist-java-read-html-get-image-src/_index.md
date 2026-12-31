@@ -22,10 +22,6 @@ title: 遍历 NodeList Java – 读取 HTML 并获取图片 src
 url: /zh/java/creating-managing-html-documents/iterate-nodelist-java-read-html-get-image-src/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 遍历 NodeList Java – 读取 HTML 并获取 Image src
 
 是否曾经需要 **iterate nodelist java** 来从 HTML 页面中提取图片 URL？你并不是唯一遇到这个难题的 Java 开发者——很多人在爬取或处理网页内容时都会碰到同样的问题。好消息是，只需几行 Aspose.HTML 代码，你就可以加载 HTML 文档、解析它，并快速提取每个 `<img>` `src` 属性。
@@ -51,8 +47,6 @@ url: /zh/java/creating-managing-html-documents/iterate-nodelist-java-read-html-g
 - 任意 IDE 或文本编辑器——IntelliJ IDEA、VS Code、Eclipse 均可。
 
 就这些。无需额外的解析器，也不需要 Selenium，只要纯 Java 加上 Aspose.HTML。
-
-![遍历 NodeList Java 示例](https://example.com/iterate-nodelist-java.png "遍历 NodeList Java 示例")
 
 *图片替代文字: iterate nodelist java example*
 
@@ -219,8 +213,3 @@ htmlDoc.getOptions().setEnableCss(false);
 不妨动手试一试——如果需要链接，可将 XPath 改为 `//a/@href`；如果想处理在线页面，只需先使用 `HttpClient` 抓取 HTML。模式保持不变，可能性几乎无限。
 
 如果你在实践中遇到问题或有改进建议，欢迎在下方留言。祝编码愉快，尽情遍历你的 NodeList 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Come creare opzioni di gestione delle risorse per caricare grandi documen
 url: /it/python/general/how-to-create-resource-handling-options-for-loading-large-ht/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare opzioni di gestione delle risorse per caricare grandi documenti HTML in Python
 
 Se hai bisogno di **creare opzioni di gestione delle risorse** per un file HTML enorme, questo tutorial ti mostra esattamente come farlo. Caricare grandi documenti HTML può consumare rapidamente memoria o raggiungere i limiti di ricorsione, ma configurando le opzioni corrette mantieni il processo stabile e performante.
@@ -80,7 +76,7 @@ In questa guida imparerai anche come **caricare grandi documenti html** con Aspo
 ## Prerequisiti
 
 * Python 3.8 o versioni successive installato.
-* La libreria Aspose.HTML per Python (`aspose-html`) installata tramite `pip install aspose-html`.
+* La libreria Aspose.HTML per Python (`aspose-html`) installata tramite `pip install aspose-html-net`.
 * Un file HTML di dimensioni considerevoli (ad esempio `bigpage.html`) che contiene risorse annidate come immagini, CSS o iframe.
 
 Se uno di questi elementi manca, installalo prima; i passaggi seguenti presumono che l'ambiente sia pronto.
@@ -261,8 +257,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come salvare HTML in C# – Guida completa usando un gestore di risorse personalizzato](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
 - [Creare HTML da stringa in C# – Guida al gestore di risorse personalizzato](/html/english/net/html-document-manipulation/create-html-from-string-in-c-custom-resource-handler-guide/)
 - [Creare documento HTML con Aspose.HTML – Guida passo‑passo](/html/english/net/html-document-manipulation/create-html-document-with-aspose-html-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Aspose kullanarak Python'da HTML'yi PDF olarak kaydetme
 url: /tr/python/general/how-to-save-html-as-pdf-in-python-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Aspose kullanarak HTML'yi PDF olarak kaydetme
 
 HTML'yi PDF olarak hızlı bir şekilde **HTML'yi PDF olarak kaydet** istiyorsanız, Aspose.HTML for Python temiz, tek satırlık bir API sunar. Raporlama hizmeti oluşturuyor olun ya da web sayfalarını arşivlemeniz gerekiyor olsun, bu kılavuz HTML'yi PDF'ye Python tarzında nasıl dönüştüreceğinizi ve büyük belgeleri bellek tükenmeden nasıl işleyeceğinizi tam olarak gösterir.
@@ -88,7 +84,7 @@ Bu gereksinimlere zaten sahipseniz, doğrudan kurulum adımına geçebilirsiniz.
 Aspose.HTML saf‑Python tekerleği (wheel) olarak dağıtılır. Pip ile kurun:
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 Paket tüm yerel ikili dosyaları içerir, bu yüzden ayrı bir çalışma zamanı (runtime) yüklemenize gerek yoktur.
@@ -263,8 +259,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Convert HTML to PDF with Aspose.HTML – Full Step‑by‑Step Guide](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf-with-aspose-html-full-step-by-step-guide/)
 - [Convert HTML to PDF with Aspose.HTML – Full Manipulation Guide](/html/english/)
 - [Convert HTML to PDF in .NET with Aspose.HTML](/html/english/net/html-extensions-and-conversions/convert-html-to-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

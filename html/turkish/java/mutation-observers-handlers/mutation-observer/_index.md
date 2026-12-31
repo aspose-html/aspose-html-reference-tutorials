@@ -58,10 +58,6 @@ url: /tr/java/mutation-observers-handlers/mutation-observer/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML ile HTML Belgesi Java Oluşturma – Gelişmiş Mutation Observer
 
 ## Giriş
@@ -207,11 +203,3 @@ System.in.read();
 - [DOM Mutation Observer Kullanarak Aspose.HTML for Java ile Gövdeye Eleman Ekleme](/html/java/advanced-usage/dom-mutation-observer-observing-node-additions/)
 - [Aspose.HTML for Java'da Dizeden HTML Belgeleri Oluşturma](/html/java/creating-managing-html-documents/create-html-documents-from-string/)
 - [Aspose.HTML for Java'da Belge Yükleme Olaylarını İşleme](/html/java/creating-managing-html-documents/handle-document-load-events/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

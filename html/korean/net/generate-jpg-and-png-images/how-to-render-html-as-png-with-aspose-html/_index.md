@@ -54,10 +54,6 @@ title: Aspose.HTML를 사용하여 HTML을 PNG로 렌더링하는 방법
 url: /ko/net/generate-jpg-and-png-images/how-to-render-html-as-png-with-aspose-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.HTML으로 HTML을 PNG로 렌더링하는 방법
 
 브라우저 스크린샷을 찍지 않고 **HTML을 직접 이미지 파일**로 렌더링하고 싶으신가요? 혼자가 아닙니다. 뉴스레터용 썸네일 생성기든, 사용자‑생성 마크업을 빠르게 미리 보기 하든, HTML을 이미지로 변환하는 기술은 매우 유용합니다. 이 튜토리얼에서는 **HTML을 이미지로 변환**, **이미지 크기 설정**, **텍스트 옵션 지정** 전체 과정을 단계별로 살펴보며, 몇 줄의 C# 코드만으로 **HTML을 PNG로 저장**하는 방법을 알려드립니다.
@@ -260,8 +256,3 @@ namespace HtmlToPngDemo
 - [How to Render HTML to PNG with Aspose – Complete Guide](/html/english/net/rendering-html-documents/how-to-render-html-to-png-with-aspose-complete-guide/)
 - [How to Use Aspose to Render HTML to PNG – Step‑by‑Step Guide](/html/english/net/rendering-html-documents/how-to-use-aspose-to-render-html-to-png-step-by-step-guide/)
 - [How to Save HTML in C# – Complete Guide Using a Custom Resource Handler](/html/english/net/working-with-html-documents/how-to-save-html-in-c-complete-guide-using-a-custom-resource/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

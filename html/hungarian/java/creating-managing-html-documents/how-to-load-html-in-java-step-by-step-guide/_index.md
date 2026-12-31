@@ -24,10 +24,6 @@ title: HTML betöltése Java-ban – Lépésről lépésre útmutató
 url: /hu/java/creating-managing-html-documents/how-to-load-html-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML betöltése Java-ban – Teljes programozási útmutató
 
 Elmélkedtél már azon, **hogyan töltsünk be HTML-t** egy Java‑alkalmazásba anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor egy statikus oldalt kell beolvasni, néhány linket kinyerni, vagy megszámolni, hány kép található benne. A jó hír? Az Aspose.HTML‑del mindezt – s még többet – néhány sor kóddal megteheted.
@@ -41,8 +37,6 @@ Ebben a tutorialban végigvezetünk egy HTML‑fájl betöltésén, elemek kivá
 - Egy minta HTML‑fájl (`sample.html`) egy olyan mappában, amelyre hivatkozhatsz, pl. `C:/myproject/resources/`.
 
 Ha érzed magad otthonosan egy alap IDE‑ben, mint az IntelliJ IDEA vagy az Eclipse, akkor készen állsz. Egy egyszerű `javac`/`java` parancssor is megteszi a dolgot.
-
-![how to load html example](placeholder.png){alt="hogyan töltsünk be html"}
 
 ## HTML betöltése és a tartalmához való hozzáférés
 
@@ -200,8 +194,3 @@ A számaid a `sample.html` tartalmától függenek, de a struktúra változatlan
 Készen állsz a következő lépésre? Próbálj meg egy rutinra, amely minden `src` attribútumot egy CDN‑re irányít, vagy építs egy apró site‑map generátort, amely mélységi bejárással járja be a DOM‑ot. A lehetőségek határtalanok, amint elsajátítottad az alapokat.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, hagyj egy megjegyzést a saját felhasználási esetedről, vagy fedezd fel az Aspose további HTML‑manipulációs funkcióit, mint a PDF‑konverzió vagy a képernyőkép‑készítés. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

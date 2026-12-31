@@ -22,10 +22,6 @@ title: Java에서 HTML을 Markdown으로 저장하기 – 완전 단계별 가�
 url: /ko/java/conversion-html-to-other-formats/save-html-as-markdown-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 HTML을 Markdown으로 저장하기 – 완전 단계별 가이드
 
 머리카락을 뽑지 않고 **HTML을 markdown으로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 정적 사이트 생성기나 문서 파이프라인을 위해 *html을 markdown으로 내보내야* 할 때 벽에 부딪히곤 합니다.  
@@ -176,8 +172,3 @@ Java에서 HTML 문서를 로드하고, 변환 옵션을 조정한 뒤 최종 `.
 다음 단계가 궁금하신가요? 디렉터리 전체를 변환해 보거나, 다른 `MarkdownSaveOptions` 플래그를 실험해 보거나, CI/CD 파이프라인에 통합해 보세요. 어떤 선택을 하든 이제 Java 프로젝트에서 HTML을 markdown으로 내보내는 탄탄하고 인용 가능한 기반을 갖추게 되었습니다.
 
 행복한 코딩 되시고, 여러분의 Markdown이 언제나 깔끔하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

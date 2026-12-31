@@ -14,16 +14,12 @@ url: /zh/java/configuring-environment/use-message-handlers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 转 PNG 转换与 Aspose.HTML 消息处理程序（Java）
 
 ## HTML 转 PNG 转换简介
 在本教程中，您将了解 **如何将 HTML 转换为 PNG**，并使用 Aspose.HTML for Java 优雅地处理缺失资源。我们将演示如何创建一个指向不存在图像的简易 HTML 页面，绑定一个 **自定义消息处理程序** 来 **拦截网络请求**，配置 **网络服务**，加载文档，最后执行 **html 到图像的转换**。完成后，您将掌握一个既能 **处理 broken links java** 又能生成高质量 PNG 输出的可靠模式——非常适合报告、缩略图或邮件预览。
 
-## 常见问题快速解答
+## 快速答案
 - **Message handler 的作用是什么？** 它拦截网络操作（如图像请求），并允许您对诸如 404 的状态码作出响应。  
 - **Aspose.HTML 能将 HTML 转换为 PNG 吗？** 可以——`Converter.convertHTML` 在一次调用中完成转换。  
 - **这个示例需要许可证吗？** 临时许可证可移除评估限制；生产环境需要正式许可证。  
@@ -157,10 +153,3 @@ A: 代码适用于 Aspose.HTML for Java 22.10 及更高版本。
 **最后更新：** 2026-05-04  
 **测试环境：** Aspose.HTML for Java 24.11  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

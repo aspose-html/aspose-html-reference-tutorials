@@ -31,10 +31,6 @@ title: Python ile Simge İndirme – Tam Rehber
 url: /tr/python/general/how-to-download-icons-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile İkonları İndirme – Tam Kılavuz
 
 Hiç bir web sitesinden **ikonları nasıl indireceğinizi** merak ettiniz mi? Sadece sağ‑tıklayıp tek tek kaydetmek zorunda kalmadan? Tek değilsiniz. İster bir marka‑denetim aracı geliştirin, ister karşılaştığınız her favicon'un yerel bir kopyasını elde etmek isteyin, bu görevi hâkim olmak zaman ve tuş vuruşu tasarrufu sağlar.
@@ -51,8 +47,6 @@ Bu öğreticide, **ikonları nasıl indireceğinizi** bir HTML dosyasından saf�
 - Harici paket gerekmez, ancak `beautifulsoup4` tercih ederseniz işleri kolaylaştırabilir (isteğe bağlı)
 
 Hepsi hazır mı? Harika—hadi başlayalım.
-
-![How to download icons example](https://example.com/placeholder.png "how to download icons example")
 
 ---
 
@@ -245,8 +239,3 @@ Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiy
 - [How to Edit HTML Document Tree in Aspose.HTML for Java](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [How to Convert HTML to PDF Java – Using Aspose.HTML for Java](/html/english/java/conversion-html-to-other-formats/convert-html-to-pdf/)
 - [How to Convert HTML to JPEG Using Aspose.HTML for Java](/html/english/java/conversion-html-to-various-image-formats/convert-html-to-jpeg/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

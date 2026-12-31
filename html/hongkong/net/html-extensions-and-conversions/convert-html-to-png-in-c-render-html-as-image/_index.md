@@ -21,10 +21,6 @@ title: 在 C# 中將 HTML 轉換為 PNG – 將 HTML 渲染為圖像
 url: /zh-hant/net/html-extensions-and-conversions/convert-html-to-png-in-c-render-html-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 HTML 轉換為 PNG – 將 HTML 渲染為圖像
 
 曾經需要在 C# 中 **convert HTML to PNG**，但不確定哪個函式庫能產生清晰的結果嗎？你並不孤單。無論是匯出動態圖表、將電子郵件範本轉成縮圖，或只是需要網頁的靜態快照，**render HTML as image** 的能力都是開發者工具箱中實用的技巧。
@@ -208,8 +204,3 @@ namespace HtmlToPngDemo
 ## 結論
 
 您現在已經擁有一個堅實的，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

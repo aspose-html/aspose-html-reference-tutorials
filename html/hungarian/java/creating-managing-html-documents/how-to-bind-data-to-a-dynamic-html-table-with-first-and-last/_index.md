@@ -37,10 +37,6 @@ title: Hogyan kössünk adatot egy dinamikus HTML táblázathoz, amelynek keresz
 url: /hu/java/creating-managing-html-documents/how-to-bind-data-to-a-dynamic-html-table-with-first-and-last/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kössük össze az adatokat egy dinamikus HTML táblázattal, amely tartalmazza a keresztnév és vezetéknév oszlopokat
 
 Ha **hogyan kössük össze az adatokat** egy olyan táblázatba, amely minden rekord hozzáadásával nő, ez az útmutató egy teljes megoldást mutat be. Meg fogod látni, hogyan generálj egy dinamikus HTML táblázatot, töltsd fel a táblázatsorokat, és jelenítsd meg minden személy keresztnév és vezetéknév értékét anélkül, hogy ismétlődő markupot írnál.
@@ -319,8 +315,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan adjunk hozzá CSS‑t – Inline CSS HTML dokumentumokhoz Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/add-inline-css-html-documents/)
 - [Hogyan szerkesszük a HTML dokumentumfát Aspose.HTML for Java-ban](/html/english/java/editing-html-documents/edit-html-document-tree/)
 - [Hogyan engedélyezzük a JavaScriptet az Aspose HTML‑ben – HTML betöltése és szöveg kinyerése](/html/english/java/advanced-usage/how-to-enable-javascript-in-aspose-html-load-html-get-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

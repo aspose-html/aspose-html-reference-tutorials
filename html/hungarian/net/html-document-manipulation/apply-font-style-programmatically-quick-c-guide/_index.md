@@ -25,10 +25,6 @@ title: Betűstílus alkalmazása programozottan – Gyors C# útmutató
 url: /hu/net/html-document-manipulation/apply-font-style-programmatically-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűstílus alkalmazása programozottan – Gyors C# útmutató
 
 Valaha is szükséged volt **betűstílus alkalmazására** egy UI elemhez, de nem tudtad, hol kezdjed? Nem vagy egyedül – a legtöbb fejlesztő ebben a helyzetben van, amikor először foglalkozik a dinamikus szövegformázással. A jó hír? Néhány perc alatt pontosan tudni fogod, hogyan változtasd meg egy címke megjelenését, hogyan távolítsd el az aláhúzást a szövegből, és hogyan állíts be félkövér szöveget programozottan anélkül, hogy végtelen dokumentációk között keresgélnél.
@@ -232,10 +228,3 @@ Mi a következő lépés? Próbáld meg kombinálni ezt a megközelítést felha
 Ha hasznosnak találtad ezt a **szövegformázási oktatóanyagot**, nyugodtan hagyj megjegyzést vagy oszd meg saját variációidat. Boldog kódolást, és legyen a UI‑d mindig úgy, ahogy elképzelted!
 
 ---
-
-![Screenshot showing how to apply font style to a label in C#](https://example.com/images/apply-font-style.png
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

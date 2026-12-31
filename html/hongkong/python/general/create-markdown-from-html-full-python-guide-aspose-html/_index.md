@@ -39,7 +39,7 @@ schemas:
   type: HowTo
 - questions:
   - answer: Yes. Aspose.HTML is pure Python with native binaries for all major platforms.
-      Just ensure you have the correct wheel (`pip install aspose-html` handles it).
+      Just ensure you have the correct wheel (`pip install aspose-html-net` handles it).
     question: Does this work on Windows, macOS, and Linux?
   - answer: Aspose.HTML parses the static markup only; it doesn’t execute scripts.
       For dynamic content, render the page in a headless browser (e.g., Playwright)
@@ -49,10 +49,9 @@ schemas:
       loading from disk. ```python doc = HTMLDocument.from_string("<h1>Hello</h1>")
       Converter.convert_html(doc, "inline.md", MarkdownSaveOptions()) ```
     question: Can I convert a string of HTML without writing a file first?
-  - answer: 'The library works with documents up to several hundred megabytes, limited
+  - answer: The library works with documents up to several hundred megabytes, limited
       mainly by your machine’s memory. For massive files, consider streaming or chunking
-      the conversion. --- ## Wrap‑Up – What We Achieved We’ve **created markdown from
-      html** using Aspose.HTML for Python, covering the whole pipelin'
+      the conversion.
     question: Is there a size limit?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: 從 HTML 建立 Markdown – 完整 Python 指南 (Aspose.HTML)
 url: /zh-hant/python/general/create-markdown-from-html-full-python-guide-aspose-html/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 從 HTML 建立 Markdown – 完整 Python 指南 (Aspose.HTML)
 
@@ -96,7 +91,7 @@ url: /zh-hant/python/general/create-markdown-from-html-full-python-guide-aspose-
 你可以使用以下單一 pip 指令安裝此函式庫：
 
 ```bash
-pip install aspose-html
+pip install aspose-html-net
 ```
 
 > **專業提示：** 如果你在虛擬環境中工作（強烈建議），請先啟動它，以保持相依性整潔。
@@ -262,7 +257,7 @@ python convert.py
 ## 常見問題 (FAQs)
 
 **Q: 這在 Windows、macOS 與 Linux 上都能運作嗎？**  
-A: 可以。Aspose.HTML 為純 Python 套件，提供所有主要平台的原生二進位檔。只要確保已安裝正確的 wheel（`pip install aspose-html` 會自動處理）。
+A: 可以。Aspose.HTML 為純 Python 套件，提供所有主要平台的原生二進位檔。只要確保已安裝正確的 wheel（`pip install aspose-html-net` 會自動處理）。
 
 **Q: 如果我的 HTML 包含會操作 DOM 的 JavaScript 會怎樣？**  
 A: Aspose.HTML 只會解析靜態標記，不會執行腳本。若需處理動態內容，請先在無頭瀏覽器（例如 Playwright）中渲染頁面，然後將產生的 HTML 提供給轉換器。
@@ -311,8 +306,3 @@ A: 此函式庫可處理高達數百 MB 的文件，主要受限於機器記憶�
 - [將 HTML 轉換為 Markdown（Aspose.HTML for Java）](/html/english/java/saving-html-documents/convert-html-to-markdown/)
 - [將 HTML 轉換為 Markdown（.NET with Aspose.HTML）](/html/english/net/html-extensions-and-conversions/convert-html-to-markdown/)
 - [Markdown 轉 HTML（Java）- 使用 Aspose.HTML 轉換](/html/english/java/conversion-html-to-other-formats/convert-markdown-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

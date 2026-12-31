@@ -22,10 +22,6 @@ title: 渲染 HTML 為 PNG（C#）– 快速、可靠指南
 url: /zh-hant/net/rendering-html-documents/render-html-to-png-in-c-fast-reliable-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染 HTML 為 PNG – 完整 C# 教程
 
 有沒有曾經需要 **render HTML to PNG**，卻不確定哪個函式庫能提供像素完美的結果？你並不孤單。許多開發者都在為將網頁轉換為靜態圖像而苦惱——尤其是當他們需要將輸出用於報告、縮圖或電子郵件預覽時。
@@ -231,8 +227,6 @@ namespace HtmlToPngDemo
 
 執行 `dotnet run` 後，主控台會顯示成功訊息。開啟 `output.png`——你應該會看到與 `input.html` 完全相同的視覺呈現。
 
-![渲染 HTML 為 PNG 範例](https://example.com/render-html-to-png.png "渲染 HTML 為 PNG 輸出範例")
-
 *圖片替代文字:* **渲染 HTML 為 PNG 範例** – 顯示由 HTML 檔案產生的 PNG。
 
 ## 常見問題
@@ -255,8 +249,3 @@ A: 無法直接做到。請分別渲染每一頁，之後再使用如 ImageSharp
 準備好接受下一個挑戰了嗎？試著以自訂壓縮匯出 JPEG，或是實驗動態 DPI 設定以產生列印級圖形。同一套 API 可輕鬆擴展至這些情境，讓你的影像渲染工具箱更上一層樓。
 
 祝程式開發順利，願你的 PNG 永遠保持銳利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
